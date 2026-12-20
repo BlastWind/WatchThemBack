@@ -1,4 +1,4 @@
 {
   "compilerOptions": { "target": "ES2022", "module": "commonjs", "lib": ["ES2022"], "types": ["node"], "strict": true, "outDir": "dist", "rootDir": "src" },
-  "files": ["src/server.ts", "src/test.ts", "src/worker.ts"]
+  "files": ["src/server.ts", "src/test.ts", "src/worker.ts", "src/decide.ts"]
 }

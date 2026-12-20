@@ -56,7 +56,7 @@ Gaps in the record are published without waiting for review, labelled "not found
 - Languages: Python for building the data (loaders, matching, labelling runs). TypeScript for everything else, including the server and the page. Do not add a dependency for a few lines of code.
 
 - Stay neutral. Say only what the record shows. Write "aligned with", never "influenced by". Never write "pro" or "anti" for a topic; name the end.
-- Use official bulk downloads first. Do not scrape vpap.org. Rate-limit everything: one request a second, no parallel crawling.
+- Use official bulk downloads first. Do not scrape vpap.org: no crawling it and no loading data from it in bulk. A rater may search it and read a page to settle a judgment (the user, 2026-12-20). Rate-limit everything: one request a second, no parallel crawling.
 - When fetching official bulk files from an approved site, send a generic, truthful client name (for example "research-client") with no personal details. If the site refuses the default name of a library, changing to such a name is allowed (decided by the user, 2026-12-17). Never pretend to be a browser, and stop and ask if the site still refuses.
 - Record the source URL and retrieval date for every sample, in a `SOURCES.md` beside it.
 - Virginia does not approve redistributing its original LIS bulk files. Keep them, raw downloads and anything with street addresses, phone numbers or emails out of git (`.gitignore` covers the current folders).

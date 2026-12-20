@@ -1,10 +1,10 @@
 """The decision page's questions (plan.md, "Reorganisation, 2026-12-20": decisions through a small page).
 
-The page (scripts/decide_page/index.html) shows sections of questions kept in its own database, one document per
-section, and saves each answer as the user clicks it. This script writes those section documents from the review
-files of the funder second pass. The agent uploads them, and later reads the answers back.
+The page (app/src/decide.ts, app/decide/) runs on the user's computer, shows sections of questions from
+<folder>/queues/*.json and saves each answer to <folder>/answers.json. This script writes those section files from
+the review files of the funder second pass (format and how to run the page: app/decide/README.md).
 
-  queues <database> <repo root> <out dir>   one JSON file per section, to upload as queues/<name>
+  queues <database> <repo root> <out dir>   one JSON file per section
 
 An item id says where its answer goes: pair_<a>_<b> (same / different, a ledger ruling), conflict_<a>_<b> (an
 earlier "different" ruling: keep it or change it), name_<funder> (the number of the spelling to show),

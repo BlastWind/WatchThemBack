@@ -535,13 +535,18 @@ Decided since (the user, 2026-12-20):
   time; the parent link is for finding one's way between them and for rolling a local topic up to its broader one.
 - **Raters may search the web** (the user: "can we provide the raters with web access?"). They had none because the
   earlier prompts said so, to keep a rater to the item in front of it. Search is for facts about what an
-  organisation is; a rater still sees no earlier ruling and nothing of the other rater. Search only, never vpap.org,
-  and each decision that rests on a search records the page that settled it. A rater judging a bill's topic or end
+  organisation is; a rater still sees no earlier ruling and nothing of the other rater. vpap.org is
+  allowed for this (the user, later the same day: "You can search vpap.org as well, that shouldn't be barred"); what
+  stays barred is crawling it or loading data from it in bulk. Each decision that rests on a search records the page
+  that settled it. A rater judging a bill's topic or end
   still sees only the topic list and the bill.
-- **The decision page is built** (`scripts/decide_page/`, `scripts/decide.py`): a private page in the user's Claude
-  account that lists what waits for a ruling in sections, saves each answer as it is clicked, and that the agent
-  reads back when the user says they are done. This settles "where the decision page runs" for now; a page in the
-  local server remains possible if the answers should never leave the user's computer.
+- **The decision page is built, and runs on the user's computer** (the user: "Can it just be a local website that
+  the agent launches and listens to? That way, we can also store some basic templates for how we prepare that
+  site"). `app/src/decide.ts` serves it on 127.0.0.1; an agent writes the questions as files, starts it in the
+  background, and is told when the user presses "I am done", because the server then exits. Answers land in a file
+  beside the run. The templates are in `app/decide/`: the page, a `README.md` on how to ask and the format of a
+  question file, and an example. A first version was a page in the user's Claude account; the local one replaced it
+  the same day.
 - **The naming rule is the user's now** (2026-12-20: "I agree with that naming rule ... make sure that the merged
   identifier still maps back to the PAC"): a funder is shown under its organisation's name unless nearly all the
   money came under PAC spellings. Every PAC folded into a funder stays listed on it with its own name, kind and

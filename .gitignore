@@ -18,6 +18,7 @@ app/trackva.db
 # Built by app/build_db.py (page data derived from the LIS files) and by npm (compiled TypeScript, packages).
 app/static/data/
 app/static/app.js
+app/decide/decide_page.js
 app/dist/
 app/node_modules/
 # Whole-session topic run: files holding LIS summaries in bulk (scripts/build_axes_session.py regenerates them).

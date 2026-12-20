@@ -377,9 +377,9 @@ companies at one address (Emerson Companies and Emerson Ventures) rests on a sha
 
 ### What waits for the user, and where
 
-A private page in the user's Claude account ("Funder rulings"; `scripts/decide_page/index.html`, filled by
-`scripts/decide.py`, the questions as asked kept in `merge_second_pass/decide/queues/`). 146 questions:
+The decision page on the user's computer (`app/decide/README.md`; the questions are written by
+`scripts/decide.py` and kept as asked in `merge_second_pass/decide/queues/`, the answers in `decide/answers.json`). 146 questions:
 1 rule (what share of the money counts as "nearly all" for showing a PAC's name), 51 pairs (20 splits, 25 both
 unsure, 6 held), 6 earlier "different" rulings that the 23 held-back pairs would overturn, and 88 name splits.
-Answers are saved by the page as they are clicked; the agent reads them back and writes them to the review files
-and the ledger. That last step is not written yet.
+Answers are saved as they are clicked. Writing them from `answers.json` into the ledger and `shown_names.csv` is
+not written yet. (The counts in this paragraph are from before the round with vpap.org, below.)

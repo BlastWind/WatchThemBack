@@ -1,6 +1,7 @@
 // Checks for the server, without touching the network. Run: npm test
 import assert from 'node:assert/strict';
 import { checkAddress, lisId, lookup, staticFile, Roster } from './server';
+import { checkAnswer, Item } from './decide';
 
 const CAPITOL = '1000 Bank St, Richmond, VA 23219';
 const roster: Roster = { H0212: { id: 'va-member-H0212', name: 'Betsy B. Carr' }, S0114: { id: 'va-member-S0114', name: 'Lamont Bagby' } };
@@ -9,6 +10,14 @@ const upstream = (state: string, whosmy: unknown) => async (url: string) => (url
 const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' } };
 
 (async () => {
+  // Decision page: only a known question, one of its own answers or none, and a short note are stored.
+  const qs = new Map<string, Item>([['pair_a_b', { id: 'pair_a_b', options: [{ value: 'same', label: 'Same' }] }]]);
+  assert.deepEqual(checkAnswer({ id: 'pair_a_b', value: 'same', note: ' x ' }, qs), { id: 'pair_a_b', value: 'same', note: 'x' });
+  assert.ok(checkAnswer({ id: 'pair_a_b', value: '', note: '' }, qs));
+  for (const bad of [null, 'x', {}, { id: 'nope', value: 'same', note: '' }, { id: '__proto__', value: '', note: '' },
+    { id: 'pair_a_b', value: 'other', note: '' }, { id: 'pair_a_b', value: 'same', note: 'n'.repeat(2001) }, { id: 'pair_a_b', value: 'same' }])
+    assert.equal(checkAnswer(bad, qs), null);
+
   // Static files: only plain names with a known type, never outside app/static.
   assert.ok(staticFile('/')?.endsWith('index.html') && staticFile('/data/topic/T01.json') && staticFile('/v3.js'));
   for (const p of ['/../package.json', '/data/../../package.json', '/.env', '/data/.x.json', '//etc/passwd', '/a%2e%2e/b.json', '/trackva.db', '', '/data/'])

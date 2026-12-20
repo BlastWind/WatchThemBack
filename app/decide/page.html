@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rulings for you to make</title>
+<link rel="stylesheet" href="/page.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Rulings for you to make</h1>
+    <p class="muted">Each answer is saved the moment you click it. Click a chosen answer again to clear it. Press "I am done" when you have answered what you want to; anything left unanswered stays undecided.</p>
+  </header>
+  <div class="bar">
+    <span class="count" id="progress">Loading</span>
+    <span class="grow"></span>
+    <button type="button" id="filter" aria-pressed="false">Show only what is left</button>
+    <button type="button" id="done" class="primary">I am done</button>
+  </div>
+  <div class="status" id="status" role="status">Loading the questions.</div>
+  <div id="list"></div>
+</main>
+<script src="/decide_page.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+ "name": "funder merges, second pass: the still-open pairs, with web search including vpap.org",
+ "input": "data/money/merge_second_pass/web_round_vpap/pairs.csv",
+ "id": "pair",
+ "show": [
+  "name_a",
+  "kind_a",
+  "total_a",
+  "name_b",
+  "kind_b",
+  "total_b"
+ ],
+ "prompt": "data/money/merge_second_pass/web_round_vpap/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 1,
+ "fields": {
+  "decision": [
+   "same",
+   "different",
+   "unsure"
+  ]
+ },
+ "agree_on": [
+  "decision"
+ ],
+ "free": [
+  "reason",
+  "evidence_url"
+ ],
+ "out": "data/money/merge_second_pass/web_round_vpap"
+}
