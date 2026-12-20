@@ -1,0 +1,31 @@
+{
+ "name": "funder merges, second pass: the unsure pairs again, with web search",
+ "input": "data/money/merge_second_pass/web_round/pairs.csv",
+ "id": "pair",
+ "show": [
+  "name_a",
+  "kind_a",
+  "total_a",
+  "name_b",
+  "kind_b",
+  "total_b"
+ ],
+ "prompt": "data/money/merge_second_pass/web_round/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 1,
+ "fields": {
+  "decision": [
+   "same",
+   "different",
+   "unsure"
+  ]
+ },
+ "agree_on": [
+  "decision"
+ ],
+ "free": [
+  "reason",
+  "evidence_url"
+ ],
+ "out": "data/money/merge_second_pass/web_round"
+}

@@ -355,3 +355,31 @@ Weak points:
   a later merge cannot attach a name to the wrong funder; it then falls back to the most used spelling.
 - The shown-name rulings are in `shown_names.csv`, not in the ledger, which has no relation for them.
 - Not rebuilt: nothing on the site changes until `app/build_money.py` is run.
+
+### The unsettled pairs again, with web search (2026-12-20)
+
+The user: "can we provide the raters with web access? Why don't they have them?" The first round's prompt forbade
+it. The 66 pairs it left open (29 splits, 37 both unsure) went to two fresh blind raters who could search
+(`merge_second_pass/web_round/`): search only, never vpap.org, and the page that settled a row recorded in
+`evidence_url`. Rater 1 on the session's model, rater 2 on a different one.
+- Both said same on 20 and different on 1; both stayed unsure on 25; they split on 20 (every split is unsure against
+  a decision).
+- 15 went to the ledger (14 same, 1 different; 2,806 rows, checks pass). Among them: Dominion Employee PAC with the
+  Dominion PACs, Republic Services with AWIN Management, Associated Distributors with Breakthru Beverage Virginia.
+- 6 agreed pairs were kept for the user (`web_round/held_for_user.csv`): five are one candidate's committees, four of
+  them for different offices (Ghazala Hashmi, Margaret Franklin, Suhas Subramanyam), which the first round's raters
+  had called different and for which the user has given no rule; one joins the Virginia Hospital Association PAC
+  with the association's for-profit affiliate under a very different name.
+
+Weak points: the sources are whatever a search returned (company sites, FEC and state filings, but also
+aggregators such as transparencyusa.org and virginia-company.com); nobody opened them to check. "Same" for two
+companies at one address (Emerson Companies and Emerson Ventures) rests on a shared address, not a stated link.
+
+### What waits for the user, and where
+
+A private page in the user's Claude account ("Funder rulings"; `scripts/decide_page/index.html`, filled by
+`scripts/decide.py`, the questions as asked kept in `merge_second_pass/decide/queues/`). 146 questions:
+1 rule (what share of the money counts as "nearly all" for showing a PAC's name), 51 pairs (20 splits, 25 both
+unsure, 6 held), 6 earlier "different" rulings that the 23 held-back pairs would overturn, and 88 name splits.
+Answers are saved by the page as they are clicked; the agent reads them back and writes them to the review files
+and the ledger. That last step is not written yet.

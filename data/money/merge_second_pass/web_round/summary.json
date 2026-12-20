@@ -1,0 +1,12 @@
+{
+ "name": "funder merges, second pass: the unsure pairs again, with web search",
+ "items": 66,
+ "agreed": 46,
+ "disagreed": 20,
+ "agreed_by_value": {
+  "unsure": 25,
+  "same": 20,
+  "different": 1
+ },
+ "blind_test": {}
+}

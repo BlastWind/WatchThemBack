@@ -7,7 +7,7 @@ asked. This pass compares committees and organisations on their distinctive word
 judging is done by raters through scripts/raters.py (data/money/merge_second_pass/).
 
   find   <database> <repo root>   pairs.csv (to judge) and known.csv (pairs the user already ruled, for the blind test)
-  apply  <repo root>              add the pairs both raters called the same or different to the ledger
+  apply  <repo root> [folder] [items to skip]   add the pairs both raters called the same or different to the ledger
   names  <database> <repo root>   names/groups.csv (committees and organisations) and names/people.csv: every
                                   funder that will have two or more spellings, to pick one
   shown  <repo root>              data/money/shown_names.csv from the names both raters picked
@@ -136,11 +136,12 @@ def hold_back(in_force, new):
     return [x for x in new if x not in held], held
 
 
-def apply(root):
+def apply(root, sub="", skip=""):
     """Both raters agreed: 'same' and 'different' go to the ledger, except those that would contradict a ruling
     (held_back.csv, for the user). 'unsure' and splits wait for the user too (disagreements.csv, agreed.csv)."""
-    out = Path(root) / OUT
-    rows = {tuple(r["pair"].split("|")): r for r in read(out / "agreed.csv") if r["decision"] in ("same", "different")}
+    out, left = Path(root) / OUT / sub, set(skip.split(",")) - {""}  # skip: pairs kept for the user, by item id
+    rows = {tuple(r["pair"].split("|")): r for r in read(out / "agreed.csv")
+            if r["decision"] in ("same", "different") and r["item"] not in left}
     now = {k: r["relation"] for k, r in LG.current(LG.load(LG.path(root)), "funder").items()}
     safe, held = hold_back(now, [(a, b, r["decision"]) for (a, b), r in rows.items()])
     names_of = {tuple(r["pair"].split("|")): r for r in read(out / "pairs.csv")}
@@ -148,7 +149,7 @@ def apply(root):
           [{**names_of[(a, b)], "raters_said": r, "your_ruling": "",
             "why_held": "joining these would put two funders ruled different into one group"} for a, b, r in held])
     done = LG.import_review(LG.path(root), "funder", [(a, b, f"{r} (two raters agreed, {TODAY})") for a, b, r in safe],
-                            f"{OUT}/agreed.csv")
+                            str((Path(OUT) / sub / "agreed.csv").as_posix()))
     LG.groups(LG.load(LG.path(root)), "funder")
     print(f"ledger: {done} funder rulings added; {len(held)} held back for the user (held_back.csv)")
 

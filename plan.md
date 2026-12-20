@@ -520,8 +520,8 @@ Each step ends with something the user can check. Nothing here adds a second gov
 
 ### Still to decide (the agent's recommendation first)
 
-1. **Where the decision page runs.** On the user's computer, as above. A hosted form is quicker to make but puts
-   the answers outside the repository.
+1. **"Nearly all" in the naming rule.** The raters read it as 80% in one batch and 85% in the others; 85% unless
+   the user says otherwise (asked on the decision page).
 
 Decided since (the user, 2026-12-20):
 - **Each government is analysed on its own.** The reader picks one government: the federal government, Virginia's
@@ -529,6 +529,23 @@ Decided since (the user, 2026-12-20):
   The local offices named in Virginia's Elections files belong to their own local governments and wait until that
   government is added. What stays shared is what was already shared: the topic and industry lists, and the ids of
   people and funders, so a donor or a politician seen in two governments is one entity.
+- **Governments nest, and the nesting is recorded.** Each government's `record.md` names its parent: Fairfax County
+  is in Virginia, Virginia is in the United States. The Open Civic Data id already spells this out
+  (`country:us/state:va/county:fairfax`), and the folder name follows it. The analysis stays one government at a
+  time; the parent link is for finding one's way between them and for rolling a local topic up to its broader one.
+- **Raters may search the web** (the user: "can we provide the raters with web access?"). They had none because the
+  earlier prompts said so, to keep a rater to the item in front of it. Search is for facts about what an
+  organisation is; a rater still sees no earlier ruling and nothing of the other rater. Search only, never vpap.org,
+  and each decision that rests on a search records the page that settled it. A rater judging a bill's topic or end
+  still sees only the topic list and the bill.
+- **The decision page is built** (`scripts/decide_page/`, `scripts/decide.py`): a private page in the user's Claude
+  account that lists what waits for a ruling in sections, saves each answer as it is clicked, and that the agent
+  reads back when the user says they are done. This settles "where the decision page runs" for now; a page in the
+  local server remains possible if the answers should never leave the user's computer.
+- **The naming rule is the user's now** (2026-12-20: "I agree with that naming rule ... make sure that the merged
+  identifier still maps back to the PAC"): a funder is shown under its organisation's name unless nearly all the
+  money came under PAC spellings. Every PAC folded into a funder stays listed on it with its own name, kind and
+  dollars (`merged_from`, `funder_merge`; checked in `app/test_money.py`).
 - **Licences.** MIT for the code. CC BY 4.0 for what this project makes (labels, rulings, topic wording). Each
   government's own terms for its facts, recorded in `record.md`. No licence file has been added yet.
 - **Funder merges get a second pass with two raters, and two raters pick the name a merged funder is shown under.**
