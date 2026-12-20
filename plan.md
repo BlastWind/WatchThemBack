@@ -380,22 +380,25 @@ Scripts for fetching, processing, rating and building sit together in `scripts/`
 
 ### Decided by the user
 
-1. **Four top-level nouns:** Legislator, Funder, Bill, Topic. The grid is four by four (10 distinct pairs).
-2. **Hidden nouns:** Committee, Industry, Office, Election, Law. A hidden noun has its own table, permanent ids and
+1. **Four top-level nouns:** Politician, Funder, Bill, Topic. The grid is four by four (10 distinct pairs).
+   "Politician" replaces "Legislator": anyone who holds or runs for an elected office, candidates who lost included.
+2. **Hidden nouns:** Committee, Industry, Office, Election, Law, News. A hidden noun has its own table, permanent ids and
    rows in the names table. It links top-level nouns and can be filtered and sorted on, but it is never a row or
    column of the grid. Agency and Award are skipped for now.
-3. **More people.** Everyone who has to be voted in and everyone who can take campaign money is tracked. In Virginia
-   that adds the governor, the lieutenant governor and the attorney general to the 140 members.
+3. **More people, and the list of offices is researched first.** Everyone who has to be voted in and everyone who can
+   take campaign money is tracked. For each government an agent first works out which offices those are, with its
+   sources, and the user agrees the list before anyone is loaded. Nobody assumes the list: one state elects a
+   comptroller, another does not.
 4. **News** is tracked for each person and for each PAC.
 5. **Every PAC is found and labelled with AI**, and carries an industry, so PACs can be sorted by industry.
 6. **Shared lists.** One topic registry for every government (already so) and one industry list.
-7. **Two raters is the default.** This replaces "one by default, and the agent asks first" above.
+7. **Two raters is the default, and the agent still asks before each run.** This replaces "one by default" above.
 8. **What is published.** Raw downloads never. The processed tables and the page data are. The code is open source.
    Each government's terms decide what may be published from its record.
 9. **Decisions through a small page.** When the user has rulings to make, the agent serves a page, the answers are
    stored as they are given, and the agent picks them up.
-10. **How money is spent** is tracked. Read by the agent as campaign spending: what each person's committee and each
-    PAC pays out, to whom and for what. Government budget spending stays with Award, which is skipped for now.
+10. **How money is spent** is tracked, meaning campaign spending (confirmed by the user): what each politician's
+    committee and each PAC pays out, to whom and for what. Government budget spending stays with Award, skipped for now.
 
 ### The pipeline in three stages
 
@@ -457,9 +460,16 @@ steps that need the user to open accounts.
 committee an id and names rows, load the seats, and link a bill to every committee it was referred to, not only
 those where it got a named vote.
 
-**People and Office (hidden).** An Office is a seat that someone holds for a term: Delegate for the 12th district,
-Governor. A person holds one or more over time. Money for the three statewide officials comes through the same
-Elections files as the members'. The governor's signing, amending and vetoing of bills come from the bill history
+**Politicians, Office and Election (hidden).** An Office is a seat that someone holds for a term: Delegate for the
+12th district, Governor. An Election is one contest for one office, with its candidates and result. A politician
+runs in elections and holds offices over time. The offices are found first (decision 3). For Virginia the starting
+evidence is the Elections files themselves: every committee's report names the office sought, typed by hand, in 194
+spellings across 2024 to 2026 ("Member, House Of Delegates", "House of Delegate", "HD"). Besides the General
+Assembly they name Governor and Lieutenant Governor, and local offices in large numbers: school board, board of
+supervisors, city and town council, sheriff, Commonwealth's attorney, treasurer, commissioner of revenue, clerk of
+court, mayor. The research turns those spellings into one list of offices, checks it against the state's own list of
+elected offices, and says which have a public record of votes and which only of money. Money for every one of them
+comes through the same Elections files as the members'. The governor's signing, amending and vetoing of bills come from the bill history
 already on disk (28 vetoes in 2026). Cells that cannot apply (the attorney general has no bill votes) are marked
 "does not apply", which is not a gap.
 
@@ -480,7 +490,7 @@ Cause groups (gun rights, abortion rights) get the cause as their industry. The 
 are: readers propose it from the funders themselves, the user approves the names, then raters tag. Individuals come
 last: Phase 0 found the employer field uninformative for about half of them.
 
-**News (a sixth hidden noun, Article, proposed).** An article is its outlet, date, address and headline; a mention
+**News (hidden).** An article is its outlet, date, address and headline; a mention
 links it to a person or a funder and says whether it is about a named bill or policy. No article text is kept, only
 short quotes, each attributed and linked. Phase 0 on ten PACs: 60 usable articles, between 0 and 10 each, and news
 names the sponsoring organisation, not the PAC, so the PAC labels above come first. Raters judge whether an article
@@ -501,30 +511,27 @@ Each step ends with something the user can check. Nothing here adds a second gov
    private backup of the raw files.
 3. **Committee** as a hidden noun, from data on disk.
 4. **The decision page**, tried first on the review files that are already waiting.
-5. **People and Office:** the three statewide officials, their money and the governor's actions on bills.
+5. **Offices, then politicians:** research the list of elected offices (ask), then load Office and Election, the
+   officials and candidates for the offices agreed, their money, and the governor's actions on bills.
 6. **Spending:** fetch Schedule D, load payments, match payees that are committees, propose the categories (ask).
 7. **Industry and PAC labels:** propose the list (ask), then tag the 803 committees, then the 1,500 organisations.
 8. **News** for people and PACs, from the approved outlets (ask before any outlet not yet approved).
-9. Later: Election, Law, the permanent archive.
+9. Later: Law, the permanent archive.
 
 ### Still to decide (the agent's recommendation first)
 
-1. **The name of the widened noun.** "Person": a governor is not a legislator, and the ledger already says "person".
-2. **Candidates who lost.** Include them for the offices covered, general election only at first. This needs
-   Election sooner than step 9.
-3. **Article as a hidden noun.** Yes.
-4. **Where the decision page runs.** On the user's computer, as above. A hosted form is quicker to make but puts
+1. **Which offices, and how far down.** The research in step 5 proposes the list. The open part is whether local
+   offices (2,000 or more committees in these files) come in now or wait for local governments.
+2. **Where the decision page runs.** On the user's computer, as above. A hosted form is quicker to make but puts
    the answers outside the repository.
-5. **Licences.** MIT for the code. CC BY 4.0 for what this project makes (labels, rulings, topic wording). Each
+3. **Licences.** MIT for the code. CC BY 4.0 for what this project makes (labels, rulings, topic wording). Each
    government's own terms for its facts, recorded in `record.md`.
-6. **Asking about raters.** With two as the default, the agent no longer asks before each run; the user says so
-   when they want one, or more than two.
 
 ### Weak points
 
-- "How money is spent" was read as campaign spending. If the user meant public money, that is the Award noun.
 - "Derived, not original" is this project's reading of Virginia's terms, not something LIS has confirmed.
-- Not checked: that the Elections files on disk hold the statewide officials' committees; that the LIS vote file
+- The Elections files on disk name committees for Governor (13) and Lieutenant Governor (20); the Attorney General's
+  were not looked for. Not checked: that the LIS vote file
   holds the lieutenant governor's tie-breaking votes; whether a funder's `detail` holds anything address-like.
 - The standard tables are not designed yet. Step 2 is where their columns are fixed, and a mistake there is
   frozen into every snapshot.
