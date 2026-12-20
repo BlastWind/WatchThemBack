@@ -1,0 +1,645 @@
+funder,item,pick,r1_pick,r1_reason,r2_pick,r2_reason
+funder-6b6e80b592,i0002,8,8,PAC share not nearly all; formal company name,8,PAC under ~80% of money; org name
+funder-24b27e9f24,i0003,2,2,"fuller, includes surname",2,fuller candidate name
+funder-b51a3f283b,i0005,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-af072a192c,i0007,1,1,full name of the fund,1,"most dollars, clean"
+funder-2ffd67b911,i0008,1,1,"organisation, known name",1,"most dollars, clean"
+funder-08bd4edb35,i0009,2,2,"fuller, clean",2,complete name
+funder-dc168dda05,i0011,1,1,PAC not nearly all,1,PAC only 1/3 of money
+funder-11533bad0e,i0012,1,1,"complete, punctuated",1,"most dollars, clean"
+funder-24d6612a5c,i0013,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-36ae7ee86f,i0014,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-9d25772cea,i0015,2,2,1 is cut off,2,"complete name, tie"
+funder-edebb8e491,i0016,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-848158f3ff,i0017,1,1,"PAC nearly all, most dollars",1,PAC ~87% of money
+funder-67d1133009,i0018,1,1,"association name, most dollars",1,"most dollars, clean"
+funder-4ec1888c11,i0019,1,1,"known acronym, capitals correct",1,"most dollars, clean"
+funder-ffdca2a0f9,i0020,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-6d95292df4,i0021,1,1,mostly not PAC; organisation,1,org got most money
+funder-9fa09b4e9b,i0022,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-28e24414dc,i0023,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-f2ec06a4c0,i0024,1,1,"equally good, most dollars",1,"most dollars, clean"
+funder-e3371239b5,i0025,1,1,"fuller, most dollars",1,full candidate name
+funder-307651c66f,i0026,1,1,not all capitals,1,not all caps
+funder-4512007542,i0027,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-41846a2fe4,i0028,1,1,DRIVE is an acronym,1,DRIVE is an acronym
+funder-f95d65e596,i0029,1,1,2 repeats a word,1,"most dollars, clean"
+funder-44ff2cd6b3,i0030,1,1,firm name without stray word,1,"most dollars, clean"
+funder-f2091b5d4b,i0031,2,2,"fuller, equal dollars",2,tie; formal suffix
+funder-342bbd72af,i0032,1,1,dominant plain name,1,"most dollars, clean"
+funder-5213118546,i0033,2,2,lower-case of,2,correct case 'of'
+funder-13dd49f700,i0034,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-bc45c7649f,i0035,1,1,"brand spelling, fullest",1,"most dollars, clean"
+funder-15a6fdb98e,i0036,1,1,"equally good, most dollars",1,"most dollars, clean"
+funder-bd61c72aad,i0037,1,1,brand capitalisation,1,"most dollars, clean"
+funder-944902b111,i0038,1,1,"full name, most dollars",1,"most dollars, clean"
+funder-b2c1f2ec13,i0039,1,1,other is lower case,1,not lowercase
+funder-03d6c8a8ca,i0041,1,1,"complete, most dollars",1,"most dollars, clean"
+funder-b850616642,i0042,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-69295f3bb2,i0043,2,2,"fuller, equal dollars",2,tie; fuller name
+funder-de33114567,i0045,1,1,apostrophe correct,1,apostrophe correct
+funder-49aa7cebd2,i0046,1,1,PAC share small; organisation,1,PAC minority of money
+funder-fbac88432a,i0047,2,2,PAC not nearly all; firm name,2,PAC ~58%; org name
+funder-2d1015cf4c,i0048,1,1,formal firm name,1,"most dollars, clean"
+funder-55489599a4,i0049,1,1,capitalised,1,proper case
+funder-e6117b92f0,i0051,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-79ffcf865d,i0052,1,1,"committee name, most dollars",1,"most dollars, clean"
+funder-7d55187abe,i0053,1,1,PAC nearly all,1,PAC ~89% of money
+funder-7484021261,i0055,1,1,fully punctuated,1,"most dollars, clean"
+funder-2fd46ca30a,i0056,1,1,2 has LCC typo,1,other has typo LCC
+funder-5e71d4ac84,i0057,1,1,fully punctuated,1,"most dollars, clean"
+funder-08a6312634,i0059,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-94c16439cf,i0060,1,1,fully punctuated,1,"most dollars, clean"
+funder-c1ca60013e,i0061,1,1,most dollars by far,1,"most dollars, clean"
+funder-23dfd1abd9,i0062,1,1,2 is a typo,1,other misspelled
+funder-9e82c7e989,i0063,1,1,fully punctuated,1,"most dollars, clean"
+funder-7d7305bb03,i0064,1,1,PAC nearly all,1,"most dollars, clean"
+funder-cad6cbc676,i0065,1,1,"equally good, most dollars",1,"most dollars, clean"
+funder-5be4748d8b,i0066,1,1,"most dollars, clean",1,"most dollars, clean"
+funder-61ccf16746,i0067,1,1,PAC not nearly all,1,tie; PAC half of money
+funder-cbc73a1348,i0068,1,1,not abbreviated,1,no abbreviation
+funder-ed61e8f34c,i0071,1,1,Company spelled out,1,"most dollars, clean"
+funder-e57c38cc49,i0072,1,1,"full name, most dollars",1,"most dollars, clean"
+funder-0fb07d0cfb,i0073,2,2,PAC not nearly all; full association name,2,PAC ~67%; org name
+funder-29f8188d4b,i0074,2,2,PAC not nearly all; union name,2,PAC ~58%; org name
+funder-72abe490d4,i0075,1,1,"most dollars, clean",1,"most dollars, clean"
+funder-335c44ec74,i0076,1,1,"complete, most dollars",1,"most dollars, clean"
+funder-7c5ea491e6,i0077,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-914298918f,i0078,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-1073b51bbf,i0079,2,2,"fuller, includes first name",2,full candidate name
+funder-b67f3d9f2e,i0080,1,1,committee share not nearly all; company,1,PAC ~65%; org name
+funder-a8a1715aba,i0081,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-8373cc923f,i0082,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-c46aacec87,i0083,2,2,Virginia spelled out,2,Virginia spelled out
+funder-19dd5fb036,i0084,1,1,PAC nearly all,1,PAC ~93%
+funder-15568fc36e,i0086,1,1,"dominant, clean",1,"most dollars, clean"
+funder-c8c35182a3,i0087,1,1,"name spelled right, complete",1,"most dollars, clean"
+funder-335fab9075,i0088,2,2,PAC nearly all; AgPAC styling,2,PAC ~87%; AgPAC not caps
+funder-ee7303f04d,i0090,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-47310e0d2d,i0091,1,1,2 misspells surname,1,other misspelled
+funder-bf91d2282b,i0093,2,2,PAC not nearly all,2,PAC ~69%; org name
+funder-2a3d9cc1b6,i0094,1,1,"complete, most dollars",1,"most dollars, clean"
+funder-a09ebb7052,i0095,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-a94771ae65,i0096,1,1,lower-case of,1,"most dollars, clean"
+funder-94bbf2ea50,i0097,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-ea1c55586d,i0099,1,1,"organisation, dominant",1,"most dollars, clean"
+funder-811294564b,i0100,2,2,PAC not nearly all,2,PAC ~60%; org name
+funder-e19d644b44,i0101,1,1,"firm, most dollars",1,org got most money
+funder-e59166e4ec,i0102,1,1,PAC not nearly all; no capitals,1,org got most money
+funder-8150f62fa1,i0103,1,1,lower-case for,1,"most dollars, clean"
+funder-74709d43fd,i0105,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-cd9921e2cc,i0106,2,2,Inc. with period,2,tie; Inc. punctuated
+funder-d5b8b7dd1f,i0107,1,1,"full name, most dollars",1,"most dollars, clean"
+funder-142ef29c2b,i0108,1,1,"spelled out, most dollars",1,"most dollars, clean"
+funder-99774c293e,i0109,1,1,PAC capitalised,1,"most dollars, clean"
+funder-7d8feef476,i0110,2,2,Virginia spelled out,2,Virginia spelled out
+funder-7e41ca939c,i0112,1,1,Company spelled out,1,"most dollars, clean"
+funder-5add9fe288,i0113,1,1,most dollars,1,"most dollars, clean"
+funder-7c00a4bd96,i0116,1,1,dominant known name,1,not all caps
+funder-27f8027275,i0117,1,1,PAC half; association,1,PAC half; org name
+funder-07db9dc197,i0119,1,1,Physician Assistants correct,1,correct plural
+funder-0bf3a84edf,i0120,1,1,current firm name,1,"most dollars, clean"
+funder-75cbf04f3c,i0121,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-742a4ba84b,i0122,1,1,2 has typo,1,other misspelled
+funder-faeb9c6972,i0123,1,1,"EPIC is capitals, most dollars",1,"most dollars, clean"
+funder-187e2ed2f6,i0124,1,1,"company, not one store",1,no branch suffix
+funder-e9f950cb13,i0125,2,2,Womens closer to Women's,2,Womans is a typo
+funder-b421149809,i0126,2,2,brand capitalisation,2,brand styled ValleyStar
+funder-8bcf6fe7b5,i0127,2,2,brand capitalisation,2,brand styled TruGreen
+funder-2af732ae96,i0128,1,1,most dollars,1,"most dollars, clean"
+funder-7ad651bb9b,i0130,2,2,proper capitals,2,normal spacing
+funder-3124f94002,i0131,1,1,PAC nearly all,1,PAC ~94%
+funder-cd4ceb9bd1,i0132,1,1,PAC not nearly all,1,org got most money
+funder-c29db419d3,i0133,2,2,lower-case the,2,title case 'the'
+funder-cdfcc31111,i0134,8,8,PAC not nearly all; apostrophe,8,PAC ~69%; org name with apostrophe
+funder-50d514eaa6,i0135,1,1,"most dollars, clean",1,"most dollars, clean"
+funder-0c87f2602d,i0138,1,1,PAC not nearly all,1,org got most money
+funder-d91871e533,i0140,1,1,"complete, most dollars",1,"most dollars, clean"
+funder-f19d6c1af2,i0141,1,1,"punctuated, most dollars",1,"most dollars, clean"
+funder-6d51466cc5,i0143,1,1,equally good,1,"most dollars, clean"
+funder-8aa943a2e6,i0144,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-7a2187fdd4,i0145,1,1,"most dollars, clean",1,"most dollars, clean"
+funder-77cd3d4eed,i0146,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-e2881c9bef,i0147,1,1,PAs capitalised right,1,"most dollars, clean"
+funder-91ba56b1eb,i0148,1,1,PAC share small,1,"most dollars, clean"
+funder-084ffaa645,i0150,2,2,usual form of county name,2,tie; common form
+funder-7914d5b172,i0151,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-9830f32133,i0152,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-2bef691584,i0153,2,2,fuller formal name,2,full name
+funder-e200439e60,i0154,2,2,lower-case for,2,proper case 'for'
+funder-c296944f33,i0155,1,1,"most dollars, clean",1,"most dollars, clean"
+funder-24f728a73e,i0156,2,2,PAC under half,2,PAC ~49%; org name
+funder-6e7fd2a122,i0157,1,1,equally good,1,"tie, first"
+funder-397fda245a,i0158,1,1,PAC not nearly all,1,org name
+funder-15b65b663b,i0159,1,1,PAC nearly all,1,PAC ~87%
+funder-cf5bd2e82d,i0161,1,1,PAC not nearly all,1,org name
+funder-ec764b4403,i0162,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-85f35b4224,i0163,1,1,PAC not nearly all; company,1,"most dollars, clean"
+funder-1ce7c10ead,i0164,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-4ff7ae14d7,i0165,1,1,fully punctuated,1,"most dollars, clean"
+funder-307046befb,i0167,1,1,PAC nearly all,1,PAC ~91%
+funder-78a366fd78,i0169,1,1,apostrophe correct,1,"most dollars, clean"
+funder-a8c53712c0,i0170,1,1,capitals correct,1,"most dollars, clean"
+funder-44142451d8,i0171,1,1,normal capitals,1,"most dollars, clean"
+funder-14d421f53b,i0172,1,1,"simpler, equal dollars",1,"tie, first"
+funder-6c252f8dc4,i0173,2,2,PAC not nearly all; current name,2,PAC ~72%; org name
+funder-6d7cf09259,i0175,3,3,PAC not nearly all,3,PAC ~82%; org name
+funder-f8bbb19902,i0177,1,1,not all capitals,1,"most dollars, clean"
+funder-44bdeea502,i0178,2,2,lower-case and,2,proper case 'and'
+funder-8ac70ce474,i0179,1,1,PAC nearly all,1,"most dollars, clean"
+funder-77c4d1ce3f,i0180,1,1,"spelled out, most dollars",1,"most dollars, clean"
+funder-d034f1b4cb,i0181,1,1,"Inc. with period, most dollars",1,"most dollars, clean"
+funder-ba2fe179e0,i0182,2,2,lower-case of,2,proper case 'of'
+funder-fb83eabc5a,i0183,1,1,most dollars,1,"most dollars, clean"
+funder-78027c548e,i0184,1,1,"spelled out, capitalised",1,"most dollars, clean"
+funder-58ec8de474,i0186,1,1,PAC half,1,PAC half; org name
+funder-dd20950a28,i0187,2,2,of Commerce fuller,2,complete org name
+funder-4d197eb303,i0188,1,1,"no typo, not abbreviated",1,"most dollars, clean"
+funder-6357ce6f81,i0189,1,1,PAC half,1,PAC half; org name
+funder-4a26c4ca4b,i0191,1,1,2 has capital An,1,"most dollars, clean"
+funder-28880b7b78,i0192,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-ca29255063,i0193,1,1,fully punctuated,1,"most dollars, clean"
+funder-6af894c5cb,i0194,1,1,spelled out in full,1,"most dollars, clean"
+funder-fbd04bf72e,i0195,1,1,PAC about half,1,tie; org name
+funder-631ad225fc,i0196,1,1,"no typo, most dollars",1,"most dollars, clean"
+funder-1ad89f4760,i0197,1,1,PAC not nearly all; company,1,PAC ~75%; org name
+funder-48af603c50,i0199,1,1,PAC share small,1,"most dollars, clean"
+funder-1fd5e9ccb6,i0200,1,1,lower-case the,1,"most dollars, clean"
+funder-c58d43d344,i0202,2,2,PAC not nearly all,2,PAC ~80%; org name
+funder-59d38a0095,i0203,1,1,brand capitals,1,"most dollars, clean"
+funder-6803745730,i0204,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-7633cd29b8,i0205,2,2,PAC not nearly all,2,PAC ~80%; org name
+funder-d8985f4643,i0206,2,2,PAC not nearly all,2,PAC ~73%; org name
+funder-b9acbc8571,i0207,2,2,PAC not nearly all; company,2,PAC ~68%; org name
+funder-70beadaf1a,i0208,1,1,other is all capitals,1,org spelling only all caps
+funder-fd5512e605,i0209,1,1,"nearly all money, full name",1,"most dollars, clean"
+funder-f4ee640cfa,i0210,2,2,PAC not nearly all,2,PAC ~79%; org name
+funder-2019dcded5,i0211,1,1,dominant,1,"most dollars, clean"
+funder-b02166b49f,i0213,2,2,PAC under half,2,org got most money
+funder-8af4f7317d,i0214,1,1,dominant,1,"most dollars, clean"
+funder-18cb450ba6,i0216,2,2,"fuller, equal dollars",2,tie; fuller name
+funder-2f0937f8b8,i0217,2,2,not all capitals,2,tie; not all caps
+funder-cbf4d8c603,i0218,1,1,PAC not nearly all,1,"most dollars, clean"
+funder-6d74500802,i0219,1,1,"full name, most dollars",1,"most dollars, clean"
+funder-4cebadf788,i0220,1,1,"equally good, most dollars",1,"most dollars, clean"
+funder-742fe907d8,i0221,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-7f5bc32d96,i0222,2,2,Virginia spelled out,2,Virginia spelled out
+funder-5056ae115a,i0223,1,1,most dollars,1,"most dollars, clean"
+funder-1c15f2e5cb,i0224,1,1,brand capitals,1,"most dollars, clean"
+funder-17e9600ced,i0225,1,1,"has middle initial, complete",1,"most dollars, clean"
+funder-c0b418179b,i0226,1,1,dominant,1,"most dollars, clean"
+funder-58ab6b3842,i0227,2,2,not inverted,2,not inverted 'The'
+funder-9255626e74,i0228,1,1,PAC nearly all,1,PAC ~91%
+funder-c252a32373,i0229,1,1,"known name, most dollars",1,"most dollars, clean"
+funder-052e806818,i0230,1,1,"clean, punctuated",1,"most dollars, clean"
+funder-d8ae45577a,i0231,1,1,PAC under half,1,org got most money
+funder-5d9c151883,i0232,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-db9e31512a,i0233,1,1,most dollars,1,"most dollars, clean"
+funder-002afcc0f6,i0234,1,1,spelled out,1,"most dollars, clean"
+funder-0fca8913a2,i0235,2,2,PAC not nearly all,2,PAC ~69%; org name
+funder-6cf7a2a351,i0237,1,1,normal word order,1,"most dollars, clean"
+funder-0da7aaf510,i0238,2,2,"compact initials, comma",2,tie; standard form
+funder-0c33b2b62e,i0239,1,1,"correct spelling, most dollars",1,"most dollars, clean"
+funder-9309c5eb15,i0240,2,2,PAC not nearly all,2,PAC ~69%; org name
+funder-5c13c8956a,i0241,1,1,NOW is an acronym,1,NOW is acronym
+funder-78074f0f31,i0242,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-815e52b812,i0243,1,1,"full, normal capitals",1,"most dollars, clean"
+funder-608eda99f5,i0244,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-5ec59c564e,i0245,1,1,"spelled out, most dollars",1,"most dollars, clean"
+funder-2d9683d3e6,i0246,2,2,lower-case for,2,proper case 'for'
+funder-44148a2b02,i0247,1,1,most dollars,1,"most dollars, clean"
+funder-f916d42aa9,i0248,2,2,correct name of NCSL,2,other is garbled
+funder-eb6863f506,i0249,1,1,PAC nearly all,1,"most dollars, clean"
+funder-3aace23154,i0250,1,1,Virginia spelled out,1,"most dollars, clean"
+funder-85ca2d2437,i0252,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-ad5f645588,i0253,3,3,PAC not nearly all; and spelled out,3,PAC ~80%; org name
+funder-b5577cb649,i0254,1,1,dominant,1,"most dollars, clean"
+funder-f1539501a4,i0255,2,2,No. with period,2,No. punctuated
+funder-bbd9392d83,i0257,1,1,fully punctuated,1,"most dollars, clean"
+funder-cc6267a80b,i0258,1,1,fuller,1,"tie, first"
+funder-5fffa10e8e,i0259,1,1,"plural correct, most dollars",1,"most dollars, clean"
+funder-b0f5ee854b,i0260,1,1,most dollars,1,"most dollars, clean"
+funder-50f2cbb1cd,i0261,2,2,"normal capitals, punctuated",2,not caps INC
+funder-f4877fcd5d,i0262,1,1,lower-case of,1,"most dollars, clean"
+funder-c7752116b1,i0265,1,1,most dollars,1,"most dollars, clean"
+funder-91266cb0f8,i0266,1,1,"full name, most dollars",1,"most dollars, clean"
+funder-9406162b94,i0267,2,2,PAC forms not nearly all; company,2,"company name, not account"
+funder-4e4c4582d6,i0269,1,1,spelled out in full,1,"most dollars, clean"
+funder-e8a56820bd,i0270,1,1,"lower-case and, most dollars",1,"most dollars, clean"
+funder-a7358fed8e,i0271,1,1,SMART is an acronym,1,"most dollars, clean"
+funder-5131984113,i0272,1,1,fuller,1,"most dollars, clean"
+funder-fe920d1bd5,i0273,1,1,PAC not nearly all,1,org got most money
+funder-bb5f229352,i0275,1,1,"complete, capitalised",1,"most dollars, clean"
+funder-05ece5fa23,i0277,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-14b886e449,i0278,1,1,plural correct,1,"most dollars, clean"
+funder-e2a1c51333,i0279,2,2,Fund is the right name,2,plain fund name
+funder-79cde24b4e,i0280,1,1,most dollars by far,1,"most dollars, clean"
+funder-b863c0f8c2,i0282,2,2,brand capitalisation,2,brand styled EarnIn
+funder-abf747f42a,i0283,1,1,"complete, most dollars",1,"most dollars, clean"
+funder-9ddc2248a5,i0284,1,1,PAC half,1,"most dollars, clean"
+funder-4ccc650e73,i0285,2,2,fuller with Inc.,2,complete name
+funder-24dca8f68d,i0286,2,2,Health-System Pharmacists correct,2,"correct plural, hyphen"
+funder-5d4245d22a,i0289,1,1,PAC share small,1,"most dollars, clean"
+funder-7bd618e9ac,i0290,2,2,PAC not nearly all,2,PAC ~75%; org name
+funder-862ecba92c,i0291,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-0c432c3bfd,i0292,1,1,"PAC nearly all, current name",1,"most dollars, clean"
+funder-246ec205d2,i0293,2,2,Company spelled out,2,tie; fuller name
+funder-1bb7c436e9,i0294,1,1,equally good,1,"tie, first"
+funder-3294107029,i0295,2,2,Virginia spelled out,2,Virginia spelled out
+funder-40306f38a3,i0296,1,1,"and spelled out, most dollars",1,"most dollars, clean"
+funder-53df61d2f3,i0297,1,1,"known by AES, dominant",1,AES is the known name
+funder-498f9b411c,i0298,2,2,PAC not nearly all,2,PAC ~68%; org name
+funder-420ef8e4af,i0299,1,1,fuller,1,"most dollars, clean"
+funder-fd7d6304aa,i0300,4,4,PAC not nearly all,4,PAC ~83%; org name
+funder-e2697554e0,i0301,1,1,fully punctuated,1,"most dollars, clean"
+funder-6dbf91c362,i0302,1,1,acronym in capitals,1,acronym caps
+funder-d1e9de623c,i0303,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-e6c48ffdcf,i0304,1,1,not abbreviated,1,no abbreviation
+funder-29430fa933,i0306,2,2,North spelled out,2,tie; no typo
+funder-9976b2693f,i0308,2,2,"acronym in capitals, known name",2,GEICO is acronym
+funder-914db471ac,i0312,1,1,normal capitals,1,"most dollars, clean"
+funder-fb71160456,i0315,1,1,capital W,1,"most dollars, clean"
+funder-f97d65368a,i0316,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-5dc77a0804,i0317,1,1,"fuller, spelled right",1,"most dollars, clean"
+funder-d47858c483,i0319,1,1,PAC not nearly all,1,PAC ~67%; org name
+funder-0ef82c491d,i0320,1,1,PAC not nearly all,1,org got most money
+funder-1d110c7e77,i0321,1,1,initials punctuated,1,"most dollars, clean"
+funder-a824857241,i0322,1,1,PAC nearly all,1,PAC ~86%
+funder-a5ce8fbc7a,i0324,2,2,fuller,2,fuller name
+funder-fbe7d5f21a,i0325,2,2,Behavioral spelled out,2,no abbreviation
+funder-e40fcedef8,i0327,1,1,PAC not nearly all,1,"most dollars, clean"
+funder-0ee4964d20,i0328,1,1,PAC nearly all,1,"most dollars, clean"
+funder-182d26c2cf,i0329,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-d1c5cb4da3,i0330,2,2,Virginia spelled out,2,Virginia spelled out
+funder-2b06f2d4b3,i0331,1,1,"clean, most dollars",1,"most dollars, clean"
+funder-f44e1f762e,i0332,1,1,PAC nearly all,1,"most dollars, clean"
+funder-4507c1127f,i0333,1,1,PAC not nearly all,1,"most dollars, clean"
+funder-83394b97c6,i0335,2,2,1 has capital I typo,2,no typo caps
+funder-69c6683ae3,i0336,2,2,Virginia spelled out,2,Virginia spelled out
+funder-d1e62fc730,i0337,1,1,PAC share small,1,"most dollars, clean"
+funder-352a57fc14,i0338,1,1,most dollars,1,"most dollars, clean"
+funder-76ecf81336,i0339,2,2,no apostrophe in company name,2,tie; no stray apostrophe
+funder-e65adac0da,i0340,1,1,most dollars,1,"most dollars, clean"
+funder-5ecf635779,i0341,1,1,most dollars,1,"most dollars, clean"
+funder-34457d5ee9,i0342,2,2,1 misspells Solutions,2,other misspelled
+funder-ee0ca2a15c,i0343,1,1,"normal capitals, most dollars",1,"most dollars, clean"
+funder-066165b62a,i0344,2,2,brand capitalisation,2,brand styled PrizePicks
+funder-a4514e2317,i0345,1,1,apostrophe correct,1,"tie, apostrophe"
+funder-49bfd2afde,i0347,1,1,brand capitals,1,"most dollars, clean"
+funder-c4275f09eb,i0348,1,1,dominant,1,"most dollars, clean"
+funder-85583a175f,i0349,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-ad53ccda5a,i0350,2,2,Inc. with period,2,tie; Inc. punctuated
+funder-294f0fe3db,i0351,1,1,most dollars,1,"most dollars, clean"
+funder-0c2fdaaa1d,i0352,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-a4bc734938,i0353,1,1,"known name, most dollars",1,"most dollars, clean"
+funder-f6caaa9711,i0354,1,1,dominant,1,"most dollars, clean"
+funder-94eccc1069,i0355,1,1,"fuller, most dollars",1,"most dollars, clean"
+funder-5015951e2f,i0356,1,1,correct styling,1,"most dollars, clean"
+funder-f6289dd238,i0357,2,2,lower-case for,2,proper case 'for'
+funder-e1a43ffec0,i0358,1,1,"dominant, spelled right",1,"most dollars, clean"
+funder-ec416c5e50,i0362,1,1,"most dollars, clean",1,"most dollars, clean"
+funder-ec447107a0,i0363,1,1,"complete, most dollars",1,"most dollars, clean"
+funder-61fbed52bf,i0364,1,1,fully punctuated,1,"most dollars, clean"
+funder-ab00467bee,i0365,5,5,PAC under half; Virginia spelled out,5,Virginia spelled out; PAC ~half
+funder-69135b13fe,i0366,2,2,PAC not nearly all,2,PAC ~77%; org name
+funder-e594703aaf,i0367,1,1,"clean spelling, most dollars",1,org; PAC minority
+funder-cabe46b0af,i0368,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-c08cb1b1f8,i0369,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-919a937c96,i0370,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-88697e3d21,i0371,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-dada8d7485,i0372,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-feb4ca1b4a,i0373,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-2f6cc0b17e,i0374,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b99f2d1dc7,i0375,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-8339301539,i0376,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-abc21a363c,i0377,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-73d830e150,i0378,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-e856367609,i0379,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-50563f5c00,i0380,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-46c02f48e4,i0381,2,2,"lowercase ""of""",2,lowercase 'of'
+funder-27d175b0ba,i0382,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-655d70efbd,i0383,1,1,"clean spelling, most dollars",1,PAC minority
+funder-d06965ae8f,i0385,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-6c15da7c46,i0386,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-6a24dd99ca,i0387,2,2,"complete name, spelling 1 cut off",2,complete name
+funder-bae44085bf,i0388,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-30a3fa6e91,i0389,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5cc349152c,i0390,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-6f34792da3,i0391,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-6e78a45333,i0392,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-d3f692ad0f,i0393,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1983e72f07,i0394,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-894f775ade,i0395,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8957655708,i0396,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-78927a8b6e,i0397,2,2,"organisation; PAC share about 70%, not nearly all",2,PAC not nearly all; org name
+funder-08e10f29b2,i0398,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-08f1f4413c,i0399,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f3a421e103,i0400,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-eebf6beb91,i0401,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-bae65afbdf,i0402,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-301783b794,i0403,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a3e80fb9a2,i0404,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c8d1277db9,i0405,2,2,"no stray ""?""",2,slot 1 corrupt apostrophe
+funder-1a53bf7611,i0406,1,1,"clean spelling, most dollars",1,PAC not nearly all; org name
+funder-bd3d3e9bb2,i0407,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-86eb8ba4ca,i0408,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b0115ecba9,i0409,1,1,"clean spelling, most dollars",1,org; PAC minority
+funder-0310572175,i0410,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-10fe910a78,i0411,2,2,not all capitals,2,slot 1 all caps
+funder-4884cdbc7b,i0412,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8c1547ad19,i0413,2,2,"normal casing of ""and""",2,"proper case, full name"
+funder-cee81db4d1,i0414,1,1,"clean spelling, most dollars",1,PAC ~82% of money
+funder-0e3b1d09b5,i0415,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9c28b78144,i0417,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c6309966bd,i0418,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8b7d2255c6,i0420,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-090ee1f040,i0421,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f04dc139a5,i0422,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-4ace164612,i0423,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7a4ad7a40f,i0424,1,1,"clean spelling, most dollars",1,PAC ~87% of money
+funder-c402697691,i0425,2,2,organisation; PAC share about 70%,2,PAC ~70%; org name
+funder-8523637c33,i0426,3,3,"Virginia spelled out, no account suffix",3,Virginia spelled out
+funder-a7ce124bee,i0427,1,1,"clean spelling, most dollars",1,PAC ~85% of money
+funder-21025868d3,i0428,3,3,"complete ""Trust""",3,complete name
+funder-089995c916,i0429,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-03583d418a,i0430,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-050280f299,i0431,3,3,"fuller, initial punctuated",3,"complete, punctuated"
+funder-f7d3dc8e90,i0432,1,1,"clean spelling, most dollars",1,PAC ~83% of money
+funder-808d9db532,i0433,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-63989a9e2e,i0434,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5a927490d1,i0435,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-0dde62edd5,i0436,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-cdee3123c7,i0437,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7744011055,i0438,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f53cfdbb57,i0439,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-4183dca308,i0440,2,2,organisation; PAC share about two thirds,2,PAC ~67%; org name
+funder-c5940bc8cc,i0441,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-89c5bbfd2e,i0442,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b68ac719c3,i0443,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-036c669115,i0444,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-27da526b5d,i0445,2,2,"fuller, normal casing",2,"slot 1 all caps, cut"
+funder-cd42e565b3,i0446,2,2,no parenthetical acronym,2,no parenthetical
+funder-0f13baffef,i0447,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-2ef7c7d213,i0449,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-6888253cc2,i0450,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-62fbe6457c,i0451,5,5,organisation full name; PAC share about 73%,5,PAC ~73%; org name
+funder-0524121363,i0452,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-45865ba018,i0453,3,3,organisation; PAC share about 79%,3,PAC ~79%; org name
+funder-ca473e9760,i0454,2,2,organisation; PAC share about 56%,2,PAC minority; org name
+funder-756132b925,i0455,2,2,"lowercase ""a""",2,title case
+funder-9599eef5b0,i0456,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-394bc5ead1,i0457,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5597ef728e,i0458,1,1,"clean spelling, most dollars",1,COPE ~88% of money
+funder-7c739c1821,i0459,1,1,"clean spelling, most dollars",1,both misspell; most dollars
+funder-c781ac4072,i0460,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8db844f8f3,i0461,2,2,fuller name,2,complete casino name
+funder-aca221b7b8,i0462,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-144569a324,i0463,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-cff88de829,i0464,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-cce5d96bd9,i0465,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-eae5815a2b,i0466,2,2,apostrophe correct,2,apostrophe correct
+funder-f65da89dd6,i0467,1,1,"clean spelling, most dollars",1,PAC ~65%; org name
+funder-cd0eb4f248,i0468,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f40df8be27,i0469,1,1,"clean spelling, most dollars",1,all misspell; most dollars
+funder-21a403db20,i0470,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-4cb267304a,i0471,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-52858515a3,i0472,1,1,"clean spelling, most dollars",1,PAC ~86% of money
+funder-bb2163aed4,i0473,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f3114b1d6e,i0474,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7b66ec82b1,i0475,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f0aa5846a2,i0476,2,2,organisation; PAC share about 71%,2,PAC ~71%; org name
+funder-f52889d1b1,i0477,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-4ff800f8df,i0478,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-75d3263e14,i0479,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c71c7f5b74,i0480,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-502226ef29,i0481,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5dc89c1c3e,i0483,2,2,organisation; PAC share about 73%,2,PAC ~73%; org name
+funder-e8146820ba,i0484,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9a45fd0bfe,i0485,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9b074a1697,i0486,2,2,"lowercase ""for"", dollar tie",2,lowercase 'for'
+funder-534a4aa0bd,i0488,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-0a53627c42,i0489,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-d0ed49fc23,i0490,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-bef96d952b,i0491,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a6206fd979,i0492,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b733908e5d,i0493,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a46ce57e88,i0494,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-2dde7f3de4,i0495,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-26afc4a45d,i0496,1,1,"clean spelling, most dollars",1,PAC ~89% of money
+funder-724496d395,i0497,2,2,organisation; PAC spellings under half,2,PAC minority; org name
+funder-da4a2ada1c,i0498,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-277f0208bb,i0499,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f74f52c089,i0500,1,1,"clean spelling, most dollars",1,PAC ~75%; org name
+funder-db3543779e,i0501,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9ab2a51803,i0502,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-0a73abda86,i0503,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-61deabf802,i0504,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8ea707a9da,i0505,1,1,"clean spelling, most dollars",1,PAC minority; org name
+funder-129224cd3a,i0506,2,2,"lowercase ""for""",2,lowercase 'for'
+funder-44b66994ff,i0507,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-46227187ff,i0508,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7d61020d39,i0509,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-eb07791be3,i0510,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-eba8e0bb26,i0511,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b66fb4880e,i0512,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-d9278c6a39,i0513,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7033dc3e01,i0514,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-dd09af0016,i0515,2,2,hyphen and Company spelled out,2,"correct hyphen, full"
+funder-a06d8698cd,i0516,2,2,Association spelled out,2,Association spelled out
+funder-c1a30126ee,i0517,2,2,organisation; COPE fund share about two thirds,2,COPE ~69%; org name
+funder-a393055017,i0518,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a4cc9007a8,i0519,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-93874c63d3,i0520,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c3cbb384a5,i0521,2,2,no stray code prefix,2,slot 1 has stray code
+funder-bff79dbc7a,i0522,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-d3711dc948,i0523,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-cf8bb8feae,i0524,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1081fbb35e,i0525,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-4490db96c4,i0526,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1cbfcdcc09,i0527,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-ae814fc137,i0529,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1663dfc969,i0530,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-275e46d441,i0531,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1727d0d959,i0532,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-ad92efa655,i0533,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f08f5bceec,i0534,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-709d639b16,i0535,2,2,organisation; PAC share about 76%,2,PAC ~76%; org name
+funder-f1a9f17bb5,i0536,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9f5a1ea658,i0537,2,2,organisation; PAC share about 63%,2,PAC ~63%; org name
+funder-f03908703b,i0538,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8b1c24961c,i0539,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a601f6988c,i0540,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9d5277452b,i0541,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-958e77c83d,i0542,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-5130f9c1b7,i0543,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1fd97d37f8,i0544,1,1,"clean spelling, most dollars",1,PAC ~86% of money
+funder-dc85ac86e7,i0545,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-4d02668cc4,i0546,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-ea1b5d6bcb,i0547,2,2,organisation; PAC share about 75%,2,PAC ~75%; org name
+funder-206552757b,i0548,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-491ca026cc,i0549,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-3b946ea766,i0551,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-11d01c5cc5,i0552,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a06cdf449e,i0553,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-95e5f8ad8d,i0555,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-91f77e9db0,i0556,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-2e50f8be4f,i0557,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-395c7336cd,i0558,3,3,"plural as in most spellings, with LLC",3,"plural, complete"
+funder-fb85bd1137,i0559,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c9aab9afee,i0560,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9056d83413,i0561,3,3,hyphenated spelling is correct,3,correct hyphen
+funder-0df36b62a2,i0562,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-58973714e4,i0563,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-0746561474,i0564,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b3df41b3dd,i0565,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-aeba01b711,i0567,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-0543553285,i0568,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-3e4cc6cba6,i0569,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9e92e55c18,i0570,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-31531902cd,i0571,1,1,"clean spelling, most dollars",1,PAC ~90% of money
+funder-dae024d05c,i0572,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-2a839ba80b,i0573,2,2,"dollar tie, fuller",2,tie; fuller name
+funder-99c5e16ba9,i0574,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7c8f08f15b,i0575,2,2,organisation; PAC share about 70%,2,PAC ~70%; org name
+funder-41bf759d81,i0576,2,2,Production spelled out,2,not abbreviated
+funder-59941f3378,i0577,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c1a068f5b7,i0578,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-6e2830e040,i0579,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-91c7604113,i0580,2,2,organisation; PAC share 60%,2,PAC ~60%; org name
+funder-7557fb4a3c,i0581,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-4eb2286678,i0582,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-4a8ac4587e,i0584,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-0e1a45b987,i0585,2,2,no dangling FBO,2,slot 1 cut-off FBO
+funder-401f34154c,i0586,2,2,"dollar tie, full stop after Inc",2,tie; Inc. punctuated
+funder-e13c107d27,i0587,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-3de188bd65,i0588,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-fbaab246f0,i0589,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-6926e147f0,i0590,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-99b579f147,i0591,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5b2f4963b2,i0592,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-397a2d9007,i0593,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-cfa7f9f050,i0594,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f30ee8e455,i0595,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-90e2b69e0a,i0596,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-498c2156b3,i0597,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-af132f4efa,i0598,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-9074565107,i0599,1,1,"clean spelling, most dollars",1,PAC ~69%; org name
+funder-db87ec7dc7,i0600,1,1,"clean spelling, most dollars",1,PAC minority; org name
+funder-804ab554b3,i0601,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5dbc961f98,i0603,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-931abf9e4c,i0604,2,2,"Association spelled out, lowercase ""of""",2,not abbreviated
+funder-dbf08267ca,i0605,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-e01b32f324,i0606,2,2,"lowercase ""for""",2,lowercase 'for'
+funder-bb63dbee14,i0607,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9f5661a6f0,i0608,3,3,organisation; PAC share about 63%,3,PAC ~63%; org name
+funder-f64dbf62b9,i0609,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-04dc6a4e03,i0611,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-d1c32b4871,i0612,2,2,organisation; PAC share about 70%,2,PAC ~70%; org name
+funder-166f8b50d6,i0613,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f13b1495bb,i0614,1,1,"clean spelling, most dollars",1,PAC ~89% of money
+funder-cf52187249,i0615,2,2,organisation; PAC share about 72%,2,PAC ~72%; org name
+funder-2f78ba33e6,i0616,1,1,"clean spelling, most dollars",1,PAC ~85% of money
+funder-293f863925,i0617,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1b75d15136,i0618,1,1,"clean spelling, most dollars",1,both misspell; most dollars
+funder-c9af2e30d1,i0619,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-891c4e0576,i0620,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9402dfb9be,i0621,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a75c3ba67d,i0622,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-87d4b05df2,i0623,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-866539dc08,i0624,1,1,"clean spelling, most dollars",1,AFSCME widely known
+funder-1db523b103,i0626,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-518259c96e,i0627,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-61579c3a31,i0629,2,2,Virginia spelled out,2,Virginia spelled out
+funder-eed220166e,i0630,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-714ecad6cd,i0631,3,3,"organisation, AIA spelled out; PAC under half",3,org; AIA spelled out
+funder-d77be56992,i0632,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1d8b030438,i0633,4,4,"clean PAC name, no parenthetical",4,PAC; no parenthetical
+funder-a3e41c4707,i0634,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-766ef5cfa0,i0635,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-f07520eae6,i0636,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9f03f2fc22,i0637,3,3,organisation; PAC share about 78%,3,PAC ~78%; org name
+funder-ea418abeef,i0638,2,2,"dollar tie, fuller",2,tie; Inc form
+funder-d72305cc6d,i0640,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-03a49e0e97,i0641,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7a3d9c8537,i0642,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-91455ef284,i0643,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c30b7df578,i0644,2,2,"organisation, Virginia spelled out; PAC under half",2,PAC ~47%; org name
+funder-96c862b4a1,i0645,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-76234bd0e7,i0646,2,2,NoVA casing used in most spellings,2,NoVA proper case
+funder-35150a2d9f,i0649,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-05194f371b,i0650,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-4726d9a824,i0651,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-42dcd062e2,i0652,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-3b9e202c59,i0653,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-654e52cde1,i0654,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-249585e06a,i0656,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5227a8a0ea,i0657,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-3628b181f1,i0658,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b5d2661fed,i0659,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5098796ab4,i0660,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-9745003e2b,i0661,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-23ff9ea989,i0662,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-040b9588ab,i0663,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-69159c587d,i0664,2,2,organisation; PAC share about 76%,2,PAC ~76%; org name
+funder-2ab30acfc2,i0667,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-760cd232e6,i0668,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c86566b1ae,i0669,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-0ea48754af,i0670,2,2,initial punctuated,2,initial punctuated
+funder-0c38a8cb60,i0671,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5158faf2c8,i0672,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c147d06d85,i0673,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-55035c4d02,i0674,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-4ebd80bb99,i0675,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-44618449b6,i0676,2,2,organisation; PAC share about 62%,2,PAC ~62%; org name
+funder-986a05765f,i0677,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-0a80184c10,i0678,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-bd08fdbdc3,i0679,2,2,"dollar tie, hyphenated, more gifts",2,tie; hyphenated
+funder-70b7a77056,i0680,2,2,Inc not INC,2,slot 1 caps INC
+funder-a4e6614a23,i0682,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-357cc05f3e,i0683,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8d6c3b097f,i0684,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-4516a00469,i0685,8,8,"Virginia spelled out, with LLC",8,Virginia spelled out
+funder-ed755990c3,i0686,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-05d92b3ebc,i0687,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a590058585,i0688,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-d221630289,i0689,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b25d29d901,i0690,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a9d6b1a8af,i0691,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-b38c3b5356,i0693,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-2035762271,i0694,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-15f34383d7,i0695,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-22ab61f814,i0696,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-325931cbca,i0697,2,2,"lowercase ""for""",2,lowercase 'for'
+funder-25235428c3,i0698,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7199bcea9f,i0699,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-67df041684,i0700,2,2,"dollar tie, full stop after Inc",2,tie; Inc. punctuated
+funder-80e460cfee,i0701,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-cbd9902acf,i0702,2,2,"dollar tie, fuller",2,tie; fuller name
+funder-58191ff98a,i0703,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-4751fe2587,i0704,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-a420100850,i0705,2,2,"capitalised, words spelled out",2,"proper case, full"
+funder-24c9c3398d,i0706,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-27343ef670,i0707,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-eabc766f30,i0708,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-c4e2cd5b0e,i0709,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-5cb6000a2a,i0710,2,2,correct spelling,2,apostrophe correct
+funder-eb9dddc550,i0711,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-1ec03d6da1,i0712,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-b3f5790fdf,i0713,2,2,"lowercase ""for"", plain apostrophe",2,lowercase 'for'
+funder-02e4fbf98a,i0714,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8bf93911ce,i0715,1,1,"clean spelling, most dollars",1,PAC nearly all money
+funder-a7e80fa30b,i0717,2,2,"no ""Operating Account""",2,no account suffix
+funder-6f9898ddf7,i0718,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-8e35064d8b,i0719,1,1,"clean spelling, most dollars",1,PAC minority; org name
+funder-2c3f6a2eae,i0720,1,1,"clean spelling, most dollars",1,PAC minority; org name
+funder-1bdf394851,i0721,2,2,"Company spelled out, no ""CO.""",2,Company spelled out
+funder-fd62d1db62,i0722,2,2,"lowercase ""for""",2,lowercase 'for'
+funder-41e623aee5,i0723,2,2,"dollar tie, fuller",2,tie; LLC included
+funder-edd95830e9,i0724,1,1,"clean spelling, most dollars",1,PAC minority; org name
+funder-50612f1f95,i0725,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-d9ffef7557,i0726,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-dce019094f,i0728,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-7174059fd6,i0729,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-2d709e40ec,i0730,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-916d6d765d,i0731,1,1,"clean spelling, most dollars",1,"clean, most dollars"
+funder-31b646de07,i0732,1,1,"clean spelling, most dollars",1,"clean, most dollars"

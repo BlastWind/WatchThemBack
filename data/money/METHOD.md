@@ -332,3 +332,26 @@ spellings once the ledger's merges apply: 1,560, of which 732 are committees and
 individuals ($4.7M). `app/build_money.py` (`shown_name`) now shows the spelling in `data/money/shown_names.csv` when
 there is one for the funder or for a funder merged into it, and otherwise the most used spelling as before. Every
 other spelling stays on the funder: the names table, and `spellings` and `merged_from` on its page.
+
+Run of 2026-12-20, committees and organisations (`merge_second_pass/names/`; two blind raters, rater 1 on the
+session's model and rater 2 on a different one; each saw up to eight spellings with gift counts and dollars):
+- 732 funders: both raters picked the same spelling for 644, now in `shown_names.csv`. For 503 of those it is the
+  spelling with the most dollars; for 141 it is another one ("VA Operators for Skill" becomes "Virginia Operators for
+  Skill"; "The PAC for America?s Future" becomes the spelling with the apostrophe intact).
+- 88 splits wait for the user in `names/disagreements.csv`. Until ruled, those funders keep the most used spelling.
+  Many are a full stop or comma apart ("Jushi Inc." / "Jushi Inc").
+- The 828 individuals with two or more spellings (`names/people.csv`) were not put to raters.
+
+Weak points:
+- What makes a good shown name is the agent's wording in `names/method/rater_prompt.md`, not the user's. Two of its
+  rules change what a reader sees. "The organisation's name unless nearly all the money came under PAC spellings"
+  shows 'Virginia Trial Lawyers PAC' as 'Virginia Trial Lawyers Association'. "The fuller name over an abbreviation"
+  prefers 'Virginia' to 'VA' even where 'VA' carried more dollars.
+- "Nearly all" was not given a number. The raters used 80% in one batch and 85% in the others, so rows between
+  those lines split or agree by chance.
+- No blind test: there were no earlier rulings on shown names to test against. `names/handcheck.csv` has 30 agreed
+  picks with an empty column.
+- A pick is stored against the funder's id and applies only while that spelling is still one of the funder's own, so
+  a later merge cannot attach a name to the wrong funder; it then falls back to the most used spelling.
+- The shown-name rulings are in `shown_names.csv`, not in the ledger, which has no relation for them.
+- Not rebuilt: nothing on the site changes until `app/build_money.py` is run.
