@@ -1,0 +1,257 @@
+item,decision,reason
+i0257,same,Clean Virginia Fund is Clean Virginia's own PAC.
+i0258,unsure,"Same candidate, but cannot tell whether these are one committee or two."
+i0259,same,"Auto dealers association and its own PAC, abbreviated."
+i0260,same,Same PAC with its acronym added.
+i0261,different,Unrelated education funds (VEA and GOPAC).
+i0262,same,AFSCME spelled out versus with acronym.
+i0263,different,A Republican women's club and a local party committee are separate bodies.
+i0264,same,"WALPAC is Walmart's own PAC, named as such."
+i0265,same,CVS Pharmacy is the operating subsidiary of CVS Health.
+i0266,unsure,Short name could be the same local PAC or the international union's PAC.
+i0267,same,Same chiropractic PAC abbreviated.
+i0268,same,Amazon subsidiary.
+i0269,same,Same association PAC with and without 'Convenience' (its older name).
+i0270,unsure,Second record is a consultant paying on Mondelez's behalf; unclear whose money to count.
+i0271,same,"Same Eye PAC, spacing differs."
+i0272,unsure,Could be Dominion Energy's employee-funded PAC or another Dominion-named body.
+i0273,different,Towing company is not the energy company's PAC.
+i0274,same,Same Sierra Club Virginia chapter PAC.
+i0275,same,Same lobbying firm before and after dropping 'Pepper'.
+i0276,unsure,Probably affiliated Comstock entities but cannot confirm from the names.
+i0277,same,Genentech with and without USA.
+i0278,same,Same PAC with and without 'Inc.'.
+i0279,different,Same candidate but committees for different offices.
+i0280,unsure,United Coal was once part of The United Company but may now be separately owned.
+i0281,different,Physical therapy practice is unrelated to the energy PAC.
+i0282,same,Misspelling of American Chemistry Council.
+i0283,different,State society PAC versus national society PAC.
+i0284,different,Funeral company PAC versus a labour union.
+i0285,same,Same candidate committee with and without first name.
+i0286,different,Unrelated organisations sharing 'United'.
+i0287,same,"Same Realtors PAC, misspelled long form."
+i0288,different,A candidate committee and a company sharing a surname.
+i0289,different,"Different organisations (Virginia Future PAC, Virginia FREE)."
+i0290,same,Garbled spelling of Virginia Assisted Living Association PAC.
+i0291,different,Unrelated organisations sharing 'United'.
+i0292,same,Same Verizon entity with words reordered.
+i0293,same,Virginia Association of Realtors and its own PAC.
+i0294,different,Dental association versus hospital association.
+i0295,same,Same candidate committee with and without first name.
+i0296,same,Truist and its Virginia PAC.
+i0297,different,State credit union league PAC versus one credit union.
+i0298,different,Trade association versus one insurer.
+i0299,same,AFSCME acronym versus acronym with full name.
+i0300,different,Waste company versus amusement company.
+i0301,same,"VA versus Virginia, with and without PAC."
+i0302,different,Accountants' society versus architects' society.
+i0303,unsure,Fund and PAC share the Juno name but I do not know the organisation.
+i0304,different,State society versus the national institute.
+i0305,different,Cable association PAC versus Chamber PAC.
+i0306,same,WALPAC for Responsible Government is the Walmart PAC's full name.
+i0307,same,Boeing and its own PAC.
+i0308,same,"Democratic Party of Virginia (DPVA), with a memo word 'Rent'."
+i0309,same,Local 32BJ SEIU and its own Dream Fund.
+i0310,different,Statewide firefighters fund versus the Arlington local's PAC.
+i0311,same,"Dominion Power is the energy company, whose PAC this is."
+i0312,same,Same auto dealers PAC with 'Association' and acronym.
+i0313,different,Bankers versus loggers.
+i0314,unsure,"Same person, but 'Campaign Fund' may be a different (federal) committee."
+i0315,same,TransCanada and its own PAC.
+i0316,same,"Same caucus, words reordered."
+i0317,same,"Same 32BJ American Dream Fund, 'Foundation' versus 'Fund'."
+i0318,unsure,I believe AWIN Management is a Republic Services payer entity but the names do not show it.
+i0319,same,Plural typo of the same PAC.
+i0320,different,State labour federation versus one member union.
+i0321,same,"Same chiropractic PAC, words reordered."
+i0322,same,"Same chiropractic PAC, truncated."
+i0323,same,Verizon and Verizon Communications.
+i0324,same,Misspelled association behind the same PAC.
+i0325,same,"Bizzack and Bizzack Construction, a distinctive name."
+i0326,same,Typo of the same auto dealers PAC.
+i0327,same,"Same company, 'Operating Account' added."
+i0328,same,Geico with its full name.
+i0329,same,"Same IUPAT committee, shortened."
+i0330,different,Store owners association PAC versus a national action fund.
+i0331,same,Same company without 'Holdings LLC'.
+i0332,same,Plural typo of the same committee.
+i0333,same,Same chiropractic PAC abbreviated.
+i0334,unsure,"Could be the same realty firm with 'Lawson' dropped, or two firms."
+i0335,same,"Same LKQ employee fund, shortened."
+i0336,same,PEF abbreviates Political Education Fund.
+i0337,same,Same CRNA PAC with and without Virginia.
+i0338,same,Verizon subsidiary.
+i0339,unsure,Only the common word 'Franklin' is shared.
+i0340,same,"Auto dealers association and its PAC, misspelled."
+i0341,different,Energy pipeline company versus the Williams Mullen law firm.
+i0342,same,Same casino PAC with 'Board' added.
+i0343,same,Atmos Energy and its own PAC.
+i0344,same,Typo of Virginia.
+i0345,unsure,Could be one store of the chain or an unrelated shop.
+i0346,same,"The Doctors Company and its PAC, same name."
+i0347,unsure,'Reynolds' alone could be Reynolds American or another Reynolds.
+i0348,same,Dharma Pharmaceuticals is the Green Thumb Industries subsidiary named in both.
+i0349,same,Typo of Operators.
+i0350,different,Local 32BJ's fund versus the international union with no local number.
+i0351,same,Auto dealers association and its own PAC.
+i0352,same,Comcast subsidiary.
+i0353,different,Same person but committees for different offices.
+i0354,same,Same Woodbridge committee with and without surname.
+i0355,different,Property management firm versus a differently named holding company.
+i0356,different,State society versus the national institute.
+i0357,different,State federation versus the Northern Virginia regional federation.
+i0358,same,Same treasurers' PAC with acronym.
+i0359,different,Funeral company PAC versus a union fund.
+i0360,different,State chamber PAC versus a regional chamber.
+i0361,unsure,'Reynolds' alone could be Reynolds American or another Reynolds.
+i0362,unsure,'Committee on Political Education' with no union named could be any union's COPE.
+i0363,different,International union's COPE versus Local 32BJ's COPE.
+i0364,same,Merck Sharp & Dohme is Merck & Co.'s operating subsidiary.
+i0365,same,Fluor subsidiary.
+i0366,different,Lobbying firm versus a candidate committee sharing a surname.
+i0367,different,Nothing in the names ties the unnamed COPE to the transit union.
+i0368,same,Typo of Virginia.
+i0369,same,"Same March On PAC fund, 'Victory' dropped."
+i0370,unsure,Could be the same restaurant or another Kelly's.
+i0371,same,"UFCW Local 400 and its own PAC, same local number."
+i0372,same,Eye physicians' society and its own Eye PAC.
+i0373,same,Same company with 'Division' added.
+i0374,same,Same Connect Holding II entity with brand name added.
+i0375,same,Sentara and its health plans arm.
+i0376,unsure,'Comstock' alone may be this company or another Comstock.
+i0377,same,Merck and its operating subsidiary.
+i0378,same,An account of the same dental PAC (VADPAC).
+i0379,same,Typo of Operators.
+i0380,same,"Zillow Group and Zillow, Inc."
+i0381,same,"Same Virginia society of the AIA, words reordered."
+i0382,same,Rocket Mortgage is a Rocket Companies subsidiary.
+i0383,different,Health plans association versus Realtors.
+i0384,different,One contractor versus the contractors' association.
+i0385,different,Unrelated committees sharing 'Spirit of'.
+i0386,same,Same Sierra Club Virginia chapter PAC.
+i0387,different,Only the common word 'Paragon' is shared.
+i0388,different,Sheriffs versus spirits.
+i0389,same,Beer wholesalers association and its PAC.
+i0390,unsure,'United Air' is probably United Airlines but could be another business.
+i0391,different,Two differently named cannabis associations.
+i0392,different,Trade association versus one health plan.
+i0393,different,Liquor distributor versus the healthcare company's PAC.
+i0394,same,"Same beer wholesalers PAC, 'Assoc' added."
+i0395,different,A numbered local versus a record with no local number.
+i0396,same,Everytown and its action fund.
+i0397,unsure,'Sheriffs PAC' may be the association's PAC or another sheriffs' group.
+i0398,same,Typo of the same PAC.
+i0399,same,Same cable PAC with acronym.
+i0400,same,Same candidate committee with and without first name.
+i0401,same,"Same hospital association PAC, older shorter name."
+i0402,same,Misnaming of Associated General Contractors of Virginia.
+i0403,same,Safelite with and without 'Auto Glass'.
+i0404,different,Unrelated organisations sharing 'United'.
+i0405,different,Asphalt versus hospital association.
+i0406,different,Nothing in the names ties the unnamed COPE to the CWA.
+i0407,same,Both are Walmart's PAC.
+i0408,unsure,Could be Dominion Energy's employee-funded PAC or another Dominion-named body.
+i0409,same,Typo of Pamunkey.
+i0410,different,ACE and AES are different companies.
+i0411,same,Walgreens and its family of companies.
+i0412,same,Same Virginia dental PAC with registration number.
+i0413,different,Bankers association versus mortgage bankers association.
+i0414,same,Smithfield Foods shortened.
+i0415,unsure,Could be Dominion Energy's PAC or Old Dominion Electric Cooperative's.
+i0416,unsure,May be the same group or a separate PAC with the same brand.
+i0417,different,Same candidate but committees for different offices.
+i0418,same,Same PAC with 'Association' added.
+i0419,same,Same casino company without 'Rivers'.
+i0420,same,Typo of Virginia.
+i0421,same,Typo of Inc.
+i0422,same,"Same Realtors PAC, misspelled long form."
+i0423,different,Unrelated organisations sharing 'Johnson'.
+i0424,same,COPE spelled out.
+i0425,same,Same CRNA PAC with and without Virginia.
+i0426,same,Same PAC with acronym added.
+i0427,same,Comstock Hospitality Holdings is an affiliate of Comstock Holdings.
+i0428,different,State association PAC versus one practice.
+i0429,different,Wrecker service is not the energy company's PAC.
+i0430,same,GEICO's full name.
+i0431,different,Nursing home association versus hospital association.
+i0432,different,Trade association PAC versus one company.
+i0433,different,State chamber PAC versus a regional chamber.
+i0434,same,Same PAC with registration number.
+i0435,same,Both name Dominion Energy's Virginia PAC.
+i0436,different,Differently named 'Metropolitan' PACs.
+i0437,same,Same candidate committee with and without first name.
+i0438,same,Typo of LLC.
+i0439,same,Same candidate committee with and without first name.
+i0440,same,"Same CRNA PAC, shortened."
+i0441,same,Same Ortho PAC with society named.
+i0442,different,Two real estate firms.
+i0443,same,Virginia Sierra Club and its PAC.
+i0444,same,Legal name with the same DBA.
+i0445,different,Radiology PAC versus a urology practice.
+i0446,same,Transurban with legal ending.
+i0447,different,Oil and gas association versus propane association.
+i0448,unsure,"May be the hospital association's services arm, but the names differ."
+i0449,different,Trade association PAC versus one company.
+i0450,different,Trade association versus one insurer's PAC.
+i0451,different,Nursing home association versus health plans association.
+i0452,unsure,'Rocket' alone may be Rocket Mortgage or another company.
+i0453,unsure,"Same surname, but 'Sen' suggests a different committee."
+i0454,same,Walmart and its own PAC.
+i0455,same,Insurance association and its PAC.
+i0456,same,"Same CRNA PAC, shortened."
+i0457,same,Same laborers PAC with LiUNA prefix.
+i0458,same,"Same CRNA PAC, shortened and misspelled."
+i0459,different,'Youth' marks a separate PAC.
+i0460,different,Business owners association PAC versus a national action fund.
+i0461,same,Virginia House Democratic Caucus with and without Virginia.
+i0462,same,Same SMART Local 100.
+i0463,different,Company versus a local party committee.
+i0464,different,Wrecker service is not the energy company's PAC.
+i0465,same,Same Brightspeed PAC with parent named.
+i0466,same,Amazon subsidiary.
+i0467,different,Company versus a local party committee.
+i0468,same,PhRMA and its own PAC.
+i0469,different,County party committee versus a Republican women's club.
+i0470,same,Orthopaedic society and its own PAC.
+i0471,same,Identical name apart from Vantage mistyped as Virginia.
+i0472,same,Nurse anesthetists association and its own PAC.
+i0473,same,Same PAC with 'VA' dropped.
+i0474,different,Law firm versus the pipeline company.
+i0475,same,Joshco with and without 'Group'.
+i0476,same,MVP is Mountain Valley Pipeline.
+i0477,same,VA versus Virginia.
+i0478,unsure,I believe AWIN Management is a Republic Services payer entity but the names do not show it.
+i0479,different,Same person but committees for different offices.
+i0480,same,NRDC and its action fund.
+i0481,unsure,'Comstock' alone may be this company or another Comstock.
+i0482,different,Unrelated organisations sharing 'United'.
+i0483,different,ACE and AES are different companies.
+i0484,same,BusPatrol with legal ending.
+i0485,unsure,Could be a rename or two sportsmen's groups.
+i0486,same,Both are Reynolds American (RAI) entities.
+i0487,same,"Same coalition, 'Operator' dropped."
+i0488,different,Sheriffs versus spirits.
+i0489,same,Same HCA PAC with its Virginia unit named.
+i0490,same,Lifepoint Hospitals PAC with and without Virginia.
+i0491,same,Newport News Shipbuilding is a division of Huntington Ingalls Industries.
+i0492,same,Coca-Cola Consolidated's former full name.
+i0493,unsure,Association versus Council may be two charitable gaming groups.
+i0494,same,Same candidate's Senate committee.
+i0495,same,Same CVS Pharmacy entity.
+i0496,different,Asphalt versus spirits.
+i0497,different,Company versus a local party committee.
+i0498,different,Funeral company PAC versus a union local.
+i0499,same,Virginia AFL-CIO and its own political fund.
+i0500,same,Comcast's cable arm.
+i0501,same,Delta Dental of Virginia's legal name.
+i0502,same,"Same casino company, 'River(s)' dropped."
+i0503,unsure,'Reynolds' alone could be Reynolds American or another Reynolds.
+i0504,same,Verizon subsidiary.
+i0505,unsure,'Blueline' is a common business name.
+i0506,different,State committee versus a federal committee.
+i0507,same,Publix described as a grocery store.
+i0508,same,Sentara and its employees' PAC.
+i0509,same,CATPAC is Caterpillar's employee PAC.
+i0510,same,Local 32BJ SEIU and its own COPE.
+i0511,same,MGM Resorts International subsidiary.
+i0512,same,DaVita's former full name.

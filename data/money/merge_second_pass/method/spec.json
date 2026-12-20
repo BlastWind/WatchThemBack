@@ -1,0 +1,14 @@
+{
+ "name": "funder merges, second pass: committees and organisations",
+ "input": "data/money/merge_second_pass/pairs.csv",
+ "known": "data/money/merge_second_pass/known.csv",
+ "id": "pair",
+ "show": ["name_a", "kind_a", "total_a", "name_b", "kind_b", "total_b", "why_listed"],
+ "prompt": "data/money/merge_second_pass/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 2,
+ "fields": {"decision": ["same", "different", "unsure"]},
+ "agree_on": ["decision"],
+ "free": ["reason"],
+ "out": "data/money/merge_second_pass"
+}

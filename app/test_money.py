@@ -41,6 +41,9 @@ with tempfile.TemporaryDirectory() as _d:
                           unordered=True) == [["a", "b", "same (user)"]]  # an answer follows a pair listed the other way round
 from collections import Counter  # noqa: E402
 assert B.by_count(Counter({"b": 2, "a": 2, "c": 5})) == [("c", 5), ("a", 2), ("b", 2)]  # ties never follow file order
+# the shown name: the raters' pick for the funder or one merged into it, only while it is still a spelling of it
+assert B.shown_name(Counter({"Dominion PAC": 9, "Dominion Energy PAC": 2}), ["f1", "f2"], {"f2": "Dominion Energy PAC"}) == "Dominion Energy PAC"
+assert B.shown_name(Counter({"Dominion PAC": 9}), ["f1"], {"f1": "Gone Name", "f9": "Dominion PAC"}) == "Dominion PAC"
 
 # Name normalisation.
 org = L.norm_org

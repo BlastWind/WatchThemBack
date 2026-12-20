@@ -1,0 +1,15 @@
+{
+ "name": "funder merges, second pass: committees and organisations",
+ "items": 437,
+ "agreed": 408,
+ "disagreed": 29,
+ "agreed_by_value": {
+  "same": 263,
+  "different": 108,
+  "unsure": 37
+ },
+ "blind_test": {
+  "agreed, right": 74,
+  "split, -": 1
+ }
+}

@@ -277,3 +277,58 @@ different on 51, and they split on 23. The 72 are now "same" in `possible_same_f
 and the 23 splits stay apart (when in doubt, different). Weak points: a name's rarity was judged by a model from the
 name alone, without addresses or employers; two raters of the same model; a raters' note shows two calls leaned on
 identical dollar totals. `same_name_raters/handcheck.csv` holds 30 agreed pairs for a person to check.
+
+## Committees and organisations, second pass (2026-12-20)
+
+The user: "there may be worth a different two-rater pass over the funder name merge, because right now there are
+some ones that are obviously the same." Files: `merge_second_pass/`; code: `scripts/funder_second_pass.py`.
+
+Why they were missed: the first search lists a pair only when the two spellings are at least 0.85 alike. "Virginia
+House Democratic Caucus" and "House Democratic Caucus" score 0.84, so the pair was never put to anyone. Nobody had
+ruled these different; nobody had been asked.
+
+The new search (`find`): committees and organisations only (2,303; individuals had their own pass). Each name is cut
+down to its distinctive words by dropping "Virginia", "VA", "PAC", "political action committee", legal endings and
+similar. Two funders are listed when any of their spellings have the same distinctive words, or one's are all inside
+the other's (a single word counts only as the other's first word, five letters or more). 437 pairs, plus 33 already
+ruled and left out. This only lists pairs; it groups nothing.
+
+The raters: two, blind, through `scripts/raters.py` (`method/spec.json`, `method/rater_prompt.md`). They saw the two
+names, each one's kind and dollars and why the pair was listed. Rater 1 ran on the session's model and rater 2 on a
+different model. 75 organisation pairs the user had ruled personally were mixed in unmarked.
+
+Results (`summary.json`):
+- Blind test: both raters gave the user's answer on 74 of 75. On the other (Delta Dental of Virginia / Delta Dental)
+  one said same, as the user had, and one said unsure.
+- 437 pairs: both said same on 263, both different on 108, both unsure on 37, and they split on 29. Every split is
+  "unsure" against a decision; no pair was called same by one and different by the other.
+- Into the ledger (`apply`): 240 same and 108 different, as "two raters agreed". At the next build 207 funder ids
+  fold into others, leaving 15,070 funders. The two House Democratic Caucus entries ($13.0M and $9.6M) and the three
+  Dominion PAC entries ($9.3M, $1.7M, $1.2M) are among them.
+- Held back, 23 pairs in four families (Sierra Club, Amazon, Verizon, Reynolds): both raters said same, but joining
+  them would put two funders the user ruled different into one group. `held_back.csv`, with an empty column.
+
+For the user, 89 pairs in all: `disagreements.csv` (29), the 37 rows of `agreed.csv` marked unsure, `held_back.csv`
+(23). `handcheck.csv` holds 30 agreed pairs with an empty column.
+
+Weak points:
+- The raters had no web access. Some "same" calls rest on what a model remembers about a company (Elevance and
+  Anthem; Coca-Cola Consolidated and CCBCC), not on the names.
+- 54 of the 240 merges join a committee with an organisation (SEIU COPE with Service Employees International Union;
+  Virginia Automobile & Truck Dealers PAC with Va Auto Dealers Assoc.). The user's rule of 2026-12-19 joins a PAC and
+  its parent only when the names are very similar; where a rater stretched "very similar" was not measured.
+- The list of words dropped is the agent's. A pair whose shared word is on that list ("Virginia Fund") is never
+  listed, and neither is a pair that shares no distinctive word (a company under an old name).
+- Agreement between two raters is not an accuracy rate. The blind test covers pairs the first search found, which
+  are easier than these.
+- Not rebuilt: the database and the pages still show the old groups until `app/build_money.py` is run.
+
+### The name a funder is shown under
+
+The user: "the name that you pick out to be the one to represent all of them, which I think you should use the
+two-rater system again to decide on ... but you should remember what are the other ways that they're named."
+Until now the shown name was the most used spelling. `names` lists every funder that will have two or more
+spellings once the ledger's merges apply: 1,560, of which 732 are committees and organisations ($69.6M) and 828 are
+individuals ($4.7M). `app/build_money.py` (`shown_name`) now shows the spelling in `data/money/shown_names.csv` when
+there is one for the funder or for a funder merged into it, and otherwise the most used spelling as before. Every
+other spelling stays on the funder: the names table, and `spellings` and `merged_from` on its page.

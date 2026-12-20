@@ -1,0 +1,409 @@
+pair,item,decision,r1_decision,r1_reason,r2_decision,r2_reason
+funder-4bf742f462|funder-c45c4e4607,i0001,same,same,Special Payables is an AFSCME paying account.,same,AFSCME and an AFSCME payment account.
+funder-724496d395|funder-62670acd5d,i0002,same,same,Brightspeed company entity and its PAC.,same,Brightspeed company and its PAC.
+funder-35150a2d9f|funder-1d4ba5306b,i0003,same,same,Rivers Gaming is a short form of the Rivers casino operator in Portsmouth.,same,Rivers Portsmouth is a Rivers Gaming property.
+funder-5597ef728e|funder-7904772430,i0004,same,same,SEIU COPE is the union's own political committee.,same,SEIU and its COPE political fund.
+funder-90352babf3|funder-0b90f56055,i0006,same,same,Misspelling of Associated General Contractors of Virginia.,same,"Associated General Contractors of Virginia, misspelled."
+funder-c252a32373|funder-ef2d8d5c64,i0007,same,same,Publix and its North Carolina entity.,same,Publix and a Publix subsidiary.
+funder-f2af197d48|funder-4c3a4de2f5,i0008,same,same,Same name with a word dropped.,same,Same truckers PAC with a word dropped.
+funder-9f5a1ea658|funder-944902b111,i0009,different,different,Nursing home association versus nurse anesthetists.,different,Health care facilities association vs nurse anesthetists PAC.
+funder-46227187ff|funder-c5d2614767,i0010,different,different,All Points Broadband and All Point Services are different names and businesses.,different,Broadband company vs a different services company.
+funder-187e2ed2f6|funder-7a9931b507,i0011,same,same,A Sheetz store location.,same,Sheetz and one of its stores.
+funder-73c1543447|funder-e20996d17b,i0012,same,same,Two Novartis corporate entities.,same,Two Novartis subsidiaries.
+funder-c5940bc8cc|funder-401f34154c,i0013,different,different,Franchisee coalition is separate from the franchisor.,different,Franchisee coalition is not 7-Eleven Inc.
+funder-a824857241|funder-62c421010e,i0014,same,same,Sierra Club and its Virginia chapter PAC.,same,Sierra Club and its Virginia chapter PAC.
+funder-b5041f7b75|funder-6002dc7b1f,i0015,same,same,Same PAC name with Virginians added.,same,"Same CRNA PAC, Virginians prefix added."
+funder-7b576a7864|funder-56b4b1592f,i0016,different,different,Suburban Republican Women's Club and Virginia Beach Republican Women's Club are separate clubs.,different,Different Republican women's clubs in Virginia Beach.
+funder-c252a32373|funder-8740ef91df,i0017,same,same,Publix with legal ending.,same,Publix and its legal name.
+funder-2ffd67b911|funder-a4bc734938,i0018,same,same,Amazon and its subsidiary.,same,Amazon and its AWS subsidiary.
+funder-4cb267304a|funder-eb3b7c99b5,i0019,same,same,Law firm and its state PAC.,same,Law firm and its state PAC.
+funder-44618449b6|funder-d5b0c87ce4,i0020,same,same,Electric cooperatives association and its PAC.,same,Virginia electric co-ops and their PAC.
+funder-420ef8e4af|funder-c9925139fb,i0021,same,same,JD Spain's Arlington County Board committee under a short name.,same,Same JD Spain Arlington board campaign.
+funder-61deabf802|funder-eac3066bed,i0022,same,same,Diageo and its North America entity.,same,Diageo and its North America arm.
+funder-8af4f7317d|funder-569dd7b419,i0023,same,same,Verizon paying entity.,same,Verizon and its Verizon Group Resources entity.
+funder-e6117b92f0|funder-1be310ceab,i0027,same,same,AOBA's Metro Virginia PAC.,same,AOBA's Metro Virginia PAC.
+funder-3a268bc46e|funder-65ef4e4bbd,i0028,different,different,Unrelated organisations sharing Valley.,different,Urgent care practice vs unrelated Valley Inc.
+funder-e45016fc30|funder-3ea7772cd8,i0029,same,same,Chiropractic PAC with and without Virginia.,same,Virginia chiropractic PAC with words dropped.
+funder-cabe46b0af|funder-ecc285dc98,i0030,same,same,Same PAC name without Virginia.,same,Realtors PAC with and without of Virginia.
+funder-3e4cc6cba6|funder-7c5ea491e6,i0031,unsure,unsure,I believe Breakthru Beverage Virginia was formerly Associated Distributors but names give no proof.,unsure,Distributor names share nothing; cannot confirm a corporate link.
+funder-f2af197d48|funder-5dbe298fca,i0032,same,same,Abbreviation of the same truckers PAC.,same,Truckers PAC abbreviated.
+funder-2c3f6a2eae|funder-fc5488b3d8,i0033,same,same,Walmart with legal ending.,same,Walmart and Wal-Mart Stores Inc.
+funder-5227a8a0ea|funder-d2d4903ce5,i0034,same,same,CareFirst and its management company.,same,CareFirst and its management company.
+funder-cabe46b0af|funder-394569675e,i0035,same,same,Realtors association and its PAC.,same,Virginia Realtors association and its PAC.
+funder-6d7cf09259|funder-801f188f52,i0038,same,same,Same PAC with abbreviation.,same,Same GSK PAC with acronym.
+funder-6cf7a2a351|funder-77b4959c27,i0039,same,same,Same words reordered.,same,"Same Tidewater Builders PAC, words reordered."
+funder-5597ef728e|funder-f1145d44aa,i0040,unsure,unsure,Committee on Political Education is a generic name used by several unions.,unsure,COPE is used by several unions; cannot tell it is SEIU's.
+funder-7904772430|funder-f1145d44aa,i0041,unsure,unsure,Committee on Political Education is a generic name used by several unions.,unsure,COPE is used by several unions; cannot tell it is SEIU's.
+funder-8b7d2255c6|funder-c330020385,i0042,same,same,"Reynolds American services company, short and long form.",same,Reynolds American services company.
+funder-45865ba018|funder-51638c06fa,i0043,same,same,Deloitte entity and Deloitte PAC.,same,Deloitte PAC and Deloitte Consulting.
+funder-5597ef728e|funder-5cc349152c,i0044,different,different,A union PAC and a funeral company PAC.,different,SEIU union fund vs funeral company PAC.
+funder-fe920d1bd5|funder-894f775ade,i0045,different,different,State association and national association are separate bodies.,different,State mutual insurers association vs national NAMIC.
+funder-848158f3ff|funder-4d035cba8d,i0046,different,different,Trade association PAC versus one firm.,different,Engineering trade group PAC vs a testing firm.
+funder-0310572175|funder-1fa35fe12c,i0047,different,different,Unrelated real estate firms.,different,Two unrelated real estate firms.
+funder-0a80184c10|funder-1240765606,i0048,same,same,"Same candidate committee, longer name.",same,Same Timmy French senate campaign.
+funder-70beadaf1a|funder-5fd6923290,i0049,same,same,VoteVets and its federal PAC.,same,VoteVets and its federal PAC.
+funder-1ce7c10ead|funder-8c1547ad19,i0050,different,different,Unrelated organisations sharing United.,different,United Company vs food workers union.
+funder-866539dc08|funder-c86566b1ae,i0051,different,different,AFSCME is not the AFL-CIO state federation.,different,AFSCME vs state AFL-CIO federation.
+funder-fb83d13a97|funder-dc8bae260a,i0052,different,different,Party committee versus a company.,different,County party committee vs holding company.
+funder-638c2b9a37|funder-3e09155454,i0053,same,same,CCBCC Operations is Coca-Cola Consolidated's operating subsidiary.,same,CCBCC Operations is Coca-Cola Consolidated's operating subsidiary.
+funder-c8925730ff|funder-d2d4903ce5,i0054,same,same,CareFirst short and full brand name.,same,CareFirst BCBS and CareFirst.
+funder-ecc285dc98|funder-bfabe4b810,i0055,same,same,Virginia Realtors and its PAC.,same,Virginia Realtors and its PAC.
+funder-6f34792da3|funder-379a808728,i0056,same,same,Same candidate with first name.,same,Aaron Rouse's senate campaign.
+funder-08f1f4413c|funder-cce5d96bd9,i0057,same,same,Paid by a vendor for the benefit of Amazon.com Services.,same,Payment processor on behalf of Amazon.com Services.
+funder-f1539501a4|funder-55b5061e8f,i0059,same,same,Same local 602.,same,Same Steamfitters Local 602.
+funder-ecc285dc98|funder-394569675e,i0061,same,same,Realtors association and its PAC.,same,Virginia Realtors association and its PAC.
+funder-b51a3f283b|funder-68c9b75892,i0062,same,same,NiSource PAC with subsidiary named.,same,NiSource PAC with subsidiary named.
+funder-ec447107a0|funder-b3a98591fd,i0063,same,same,Capital One entities.,same,Capital One entities.
+funder-1ce7c10ead|funder-9402dfb9be,i0066,different,different,Company versus mine workers union.,different,United Company vs mine workers union.
+funder-3ee8c7b9e3|funder-b6423ff2e7,i0067,different,different,Party committee versus county government.,different,County party committee vs county government.
+funder-944902b111|funder-6002dc7b1f,i0068,same,same,Virginia/Virginians variant of one PAC.,same,"Same CRNA PAC, Virginians spelling."
+funder-0e3b1d09b5|funder-a10c54fd99,i0069,same,same,Altria and its services entity.,same,Altria and its services company.
+funder-79cde24b4e|funder-76ace1eb84,i0070,same,same,Same name with VA.,same,Sports Betting Alliance with VA prefix.
+funder-d4c3021a28|funder-2986056f42,i0071,unsure,unsure,Bare 'Enterprise' could be several companies.,unsure,Bare 'Enterprise' could be many businesses.
+funder-0efdbead91|funder-12899dbf07,i0072,same,same,Tenaska Virginia Partners with Virginia dropped and a typo.,same,Tenaska partnership with and without Virginia.
+funder-ae814fc137|funder-084ffaa645,i0073,different,different,Party committee versus county government.,different,County party committee vs county government.
+funder-f0d21d8660|funder-dc1a87ea69,i0074,same,same,Dominion Power is the utility behind the Dominion PAC.,same,Dominion's PAC and Dominion Power.
+funder-401f34154c|funder-2c4646e776,i0075,different,different,Franchisor versus franchisee coalition.,different,Franchisee coalition is not 7-Eleven Inc.
+funder-18946d939a|funder-55e42e5de8,i0076,same,same,Jushi with and without Holdings.,same,Jushi and its holding company.
+funder-3b946ea766|funder-a62d843b4c,i0077,unsure,unsure,Franklin Group may or may not be The Franklin Johnston Group.,unsure,Franklin Group may or may not be Franklin Johnston Group.
+funder-1f71132e2d|funder-bfabe4b810,i0078,same,same,Misspelled Realtors PAC and the association behind it.,same,"Virginia Realtors and its PAC, typos."
+funder-c3cbb384a5|funder-1d8d4654b0,i0079,same,same,Same company with a prefix code.,same,Same Awin Management with an ID prefix.
+funder-f07520eae6|funder-71a1bbcf3a,i0080,same,same,VGW Luckyland under two entity names.,same,Same VGW Luckyland entity.
+funder-f0d21d8660|funder-5e71d4ac84,i0081,different,different,Towing company is not the energy company.,different,Energy PAC vs towing company.
+funder-d3b933e8f9|funder-1f4f0922d9,i0082,different,different,Parking company versus a PAC.,different,Parking company vs political fund.
+funder-1ba31fc015|funder-5a07e41540,i0083,same,same,VEA is Virginia Education Association.,same,VEA abbreviated.
+funder-e2697554e0|funder-9e2ae422f0,i0084,same,same,Micron short form.,same,Micron and Micron Technology.
+funder-5dbe298fca|funder-4c3a4de2f5,i0085,same,same,Same truckers PAC abbreviated.,same,Truckers PAC variants.
+funder-50f0acf813|funder-523beb68a3,i0086,same,same,Shortened name of the same CRNA PAC.,same,"Same Virginia CRNA PAC, words dropped."
+funder-69c6683ae3|funder-928d0d68b1,i0087,same,same,Same words reordered.,same,"Same digital infrastructure PAC, words reordered."
+funder-91d6ce1846|funder-51638c06fa,i0088,same,same,Two Deloitte entities.,same,Two Deloitte entities.
+funder-c3df2e61e8|funder-e20996d17b,i0089,same,same,Novartis and its pharmaceuticals entity.,same,Novartis and its pharma arm.
+funder-23dfd1abd9|funder-d05aa87d8c,i0090,unsure,unsure,Bare 'Prime' is too thin to tie to Prime Therapeutics.,unsure,Bare 'Prime' could be many businesses.
+funder-3294107029|funder-62c421010e,i0091,same,same,Sierra Club and its Virginia PAC.,same,Sierra Club and its Virginia PAC.
+funder-751faefee2|funder-5d5e5bd376,i0092,same,same,Same insurance agency with owner's first name.,same,Same Alderson insurance agency with owner's name.
+funder-1ce7c10ead|funder-48af603c50,i0093,different,different,Unrelated companies sharing United.,different,United Company vs United Airlines.
+funder-73c1543447|funder-c3df2e61e8,i0095,same,same,Novartis and its services entity.,same,Novartis and its services entity.
+funder-2dde7f3de4|funder-db9f314e7f,i0096,same,same,Cintra and its US services entity.,same,Cintra and its US services entity.
+funder-cf55d42864|funder-fc5488b3d8,i0097,same,same,WALPAC is Walmart's PAC.,same,Walmart's PAC and Walmart.
+funder-c1a30126ee|funder-91f77e9db0,i0098,different,different,State firefighters fund versus a county local's PAC.,different,State firefighters fund vs York County local.
+funder-31531902cd|funder-542f88d5a0,i0100,same,same,Association dropped from the same PAC name.,same,Bankers PAC with Association dropped.
+funder-089995c916|funder-abd9070a75,i0101,same,same,Anthem Blue Cross Blue Shield is Elevance Health's subsidiary brand.,same,Anthem BCBS is an Elevance Health subsidiary.
+funder-b7b64ad639|funder-87b31d7395,i0103,unsure,unsure,Bare 'Acadia' could be another company.,unsure,Bare 'Acadia' could be a different company.
+funder-f30ee8e455|funder-16cb9d71f7,i0104,same,same,Sideprize with and without its trade name.,same,Sideprize LLC with its DBA.
+funder-89c5bbfd2e|funder-85fada5ddf,i0105,same,same,Transurban and its USA entity.,same,Transurban and its US entity.
+funder-8b7d2255c6|funder-479aac777e,i0106,same,same,Reynolds American and its services company.,same,Reynolds American and its services company.
+funder-d7d696c827|funder-0310572175,i0107,different,different,Unrelated real estate firms.,different,Two unrelated real estate firms.
+funder-1ce7c10ead|funder-231474a637,i0108,different,different,Company versus steelworkers union.,different,United Company vs steelworkers union.
+funder-42dcd062e2|funder-39684db41e,i0109,same,same,The Doctors Company and its Virginia PAC.,same,Doctors Company and its Virginia PAC.
+funder-91266cb0f8|funder-237c8ff69e,i0110,same,same,PhRMA with Association for America.,same,PhRMA with Association/of America variant.
+funder-1ce7c10ead|funder-c4275f09eb,i0112,different,different,Unrelated companies sharing United.,different,United Company vs UnitedHealth Group.
+funder-810cab30fa|funder-a1add1fecd,i0113,same,same,Amgen and its state PAC.,same,Amgen and its state PAC.
+funder-479aac777e|funder-7a49c0d774,i0114,same,same,Reynolds American with abbreviation.,same,Reynolds American with RAI acronym.
+funder-d82a8b4fa3|funder-2d808c77b5,i0115,unsure,unsure,Two Emerson LLCs may or may not be one business.,unsure,Emerson Companies and Emerson Ventures may be unrelated.
+funder-1ba31fc015|funder-f6c33dcd0d,i0116,same,same,VEA and its fund.,same,VEA and its fund.
+funder-cc1a8a16e0|funder-57c2a8e856,i0117,different,different,State association versus the Central Virginia local association.,different,State home builders association vs Central Virginia local.
+funder-d1c32b4871|funder-e56461c0ed,i0118,same,same,Pharmacist Care PAC is the pharmacists association's PAC.,same,"Pharmacists association PAC, prefix dropped."
+funder-cff88de829|funder-ec9a96b8e3,i0119,same,same,Two names for HCA's PAC.,same,Two names for HCA's PAC.
+funder-bb5f229352|funder-a4d4c07760,i0120,same,same,Marcia Price's committee without the first name.,same,"Marcia Price's committee, first name dropped."
+funder-2a839ba80b|funder-62735fe8e6,i0121,same,same,"Philip Morris International US corporate services, two spellings.",same,"PMI US Corporate Services, International dropped."
+funder-1a53bf7611|funder-470e043c99,i0123,same,same,EYEPAC is the society's PAC.,same,Eye physicians society and its EYEPAC.
+funder-0bf3a84edf|funder-17da0ee7a7,i0124,same,same,Law firm and its lobbying affiliate.,same,Troutman Pepper and its lobbying affiliate.
+funder-fbac88432a|funder-3b4d0fae58,i0127,same,same,Law firm and its Virginia PAC.,same,Reed Smith and its VA PAC.
+funder-709d639b16|funder-839d4936a5,i0128,same,same,Virginia Natural Gas's committee under its formal name.,same,Virginia Natural Gas PAC under its full committee name.
+funder-f08f5bceec|funder-4726d9a824,i0129,different,different,Waste company versus liquor distributor.,different,Waste company vs liquor distributor.
+funder-45865ba018|funder-91d6ce1846,i0131,same,same,Deloitte entity and Deloitte PAC.,same,Deloitte PAC and Deloitte Services.
+funder-498f9b411c|funder-d1e62fc730,i0132,unsure,unsure,Maritime Issues Council may be the association's PAC but the names do not show it.,unsure,Maritime Issues Council may or may not be the association's.
+funder-944902b111|funder-fd2750126b,i0134,same,same,Virginia CRNA PAC under a short name.,same,Same Virginia CRNA PAC.
+funder-f03908703b|funder-1e22834786,i0135,same,same,Mondelez with legal form.,same,Mondelez and Mondelez Global.
+funder-68c9b75892|funder-021fb295dc,i0136,same,same,"NiSource PAC, typo.",same,"NiSource PAC, typo."
+funder-a824857241|funder-4183dca308,i0137,same,same,Same words reordered.,same,"Sierra Club VA chapter PAC, reordered."
+funder-c86566b1ae|funder-8c1547ad19,i0138,different,different,State federation versus one international union.,different,State AFL-CIO vs UFCW union.
+funder-d77be56992|funder-fdae5256b1,i0139,same,same,Smithfield and its support services entity.,same,Smithfield and its support services company.
+funder-342bbd72af|funder-6bb9427687,i0143,different,different,A political committee versus an unrelated LLC.,different,Political group vs a business.
+funder-08f1f4413c|funder-ff762138b4,i0144,same,same,Two Amazon subsidiaries.,same,Two Amazon subsidiaries.
+funder-c9af2e30d1|funder-86b62f3c3f,i0145,unsure,unsure,Similar words but cannot tell if one organisation.,unsure,Two 'Good' funds; cannot tell if related.
+funder-2035762271|funder-7836bd107c,i0146,same,same,Auto/Automobile abbreviation.,same,Auto dealers PAC abbreviated.
+funder-542f88d5a0|funder-cb992a13ef,i0148,same,same,Typo and dropped word of the same PAC.,same,"Bankers PAC, typo."
+funder-e79ad554ec|funder-cc1a8a16e0,i0149,same,same,Association dropped from the name.,same,"Home Builders Association of Virginia, word dropped."
+funder-1ea8af0bdc|funder-ee29385ff6,i0150,same,same,State Farm agents PAC with Virginia.,same,State Farm agents PAC with Virginia prefix.
+funder-b3df41b3dd|funder-9294adca98,i0151,different,different,Trade association PAC versus a single company.,different,Trade association PAC vs one concrete company.
+funder-5dc77a0804|funder-72f2ca36ff,i0152,same,same,Same caucus without Virginia.,same,House Democratic Caucus with and without Virginia.
+funder-f0163a3078|funder-2986056f42,i0153,unsure,unsure,Bare 'Enterprise' could be several companies.,unsure,Bare 'Enterprise' could be many businesses.
+funder-1ce7c10ead|funder-18898a7d1a,i0155,different,different,Company versus auto workers union.,different,United Company vs auto workers union.
+funder-4cb267304a|funder-03ee35e26b,i0156,same,same,Law firm and its consulting subsidiary.,same,McGuireWoods and its consulting arm.
+funder-af132f4efa|funder-3c89709006,i0157,same,same,"Dominion's PAC, short form.",same,"Dominion PAC, word dropped."
+funder-ea1c55586d|funder-f8bfd860e6,i0158,same,same,Copart paying account.,same,Copart disbursement account.
+funder-9255626e74|funder-836ed6343f,i0159,same,same,Appalachian Power and its PAC.,same,Appalachian Power and its PAC.
+funder-1ce7c10ead|funder-4fd8f41a3e,i0160,different,different,Unrelated companies sharing United.,different,United Company vs USAA.
+funder-d5b8b7dd1f|funder-6185fe5766,i0161,same,same,McKesson and its employees fund.,same,McKesson and its employee fund.
+funder-42dcd062e2|funder-e2fe357993,i0162,same,same,"Same PAC, words reordered.",same,"Doctors Company PAC, reordered."
+funder-9e92e55c18|funder-963255ca60,i0163,same,same,Same candidate with first name.,same,Mark Sickles campaign.
+funder-6926e147f0|funder-66e0d6f274,i0164,different,different,Different PAC names sharing Future.,different,Different PACs sharing 'Future'.
+funder-c1a30126ee|funder-23d2da781e,i0166,different,different,State fund versus a county local.,different,State firefighters fund vs Augusta County local.
+funder-1e22834786|funder-2f6edf85bd,i0167,same,same,Mondelez short and full.,same,Mondelez International.
+funder-cee81db4d1|funder-88c09e068e,i0168,same,same,Same PAC with VA.,same,Commissioner of Revenue PAC with VA prefix.
+funder-dc85ac86e7|funder-e4c686fddf,i0169,same,same,Law firm and its government relations arm.,same,Williams Mullen and its government relations arm.
+funder-394569675e|funder-bfabe4b810,i0170,same,same,Virginia Realtors is the Virginia Association of Realtors.,same,Virginia Association of Realtors renamed Virginia Realtors.
+funder-d4173b4f19|funder-e32da66f42,i0171,same,same,"Same society, words reordered.",same,"AIA Virginia society, reordered."
+funder-1ce7c10ead|funder-1557c93519,i0172,different,different,Company versus pipefitters union.,different,United Company vs plumbers union.
+funder-0310572175|funder-3678a88a72,i0173,different,different,Unrelated real estate firms.,different,Two unrelated real estate firms.
+funder-8cd83b2a11|funder-f448a01b19,i0174,same,same,CWA's COPE under two labels.,same,"CWA's COPE fund, with VA label."
+funder-f08f5bceec|funder-9bfb7a46ab,i0175,different,different,Waste company versus liquor distributor.,different,Waste company vs liquor distributor.
+funder-8af4f7317d|funder-3aace23154,i0176,same,same,Verizon's Virginia PAC.,same,Verizon and its Virginia PAC.
+funder-bb15c3c327|funder-f0537f8686,i0177,same,same,WALPAC is Walmart's PAC.,same,Walmart's PAC and Wal-Mart Stores.
+funder-1ce7c10ead|funder-37f084740e,i0179,different,different,Company versus a union local's PAC.,different,United Company vs food workers local.
+funder-7a3d9c8537|funder-4e6e683698,i0180,same,same,Services/Solutions slip for the same Caesars entity.,same,Services/Solutions variant of Caesars Enterprise entity.
+funder-44b66994ff|funder-5987c21438,i0181,different,different,Law firm versus a candidate committee.,different,Law firm vs a candidate committee named McGuire.
+funder-0c432c3bfd|funder-26bb6f9f0b,i0182,same,same,Cigna and its employee PAC.,same,Cigna and its employee PAC.
+funder-a824857241|funder-df1e8a12ad,i0183,same,same,Sierra Club Virginia chapter and its PAC.,same,Sierra Club Virginia chapter.
+funder-e45016fc30|funder-0047a3b865,i0184,same,same,Abbreviation of Political Action.,same,Chiropractic PAC abbreviated.
+funder-e9653a9633|funder-fd2750126b,i0185,same,same,Same PAC with Virginia.,same,CRNA PAC with and without of Virginia.
+funder-f1145d44aa|funder-d3711dc948,i0186,unsure,unsure,Generic COPE name may or may not be the CWA's.,unsure,Bare COPE could be CWA's or another union's.
+funder-c5940bc8cc|funder-2c4646e776,i0187,same,same,"Same coalition, words dropped.",same,"7-Eleven franchisee coalition, words dropped."
+funder-117484af5a|funder-96edaebf1f,i0189,different,different,Franchised dealers association versus independent dealers association.,different,Franchise dealers association vs independent dealers association.
+funder-3124f94002|funder-d30b669ada,i0190,same,same,Typo of Virginia.,same,Virginia misspelled.
+funder-8404209be7|funder-e75d00d184,i0191,same,same,Typo of Allen.,same,Allen misspelled.
+funder-d034f1b4cb|funder-0182d0f977,i0193,same,same,Safelite and its fulfillment entity.,same,Safelite and its subsidiary.
+funder-1880e1641a|funder-b26cb9cb14,i0195,different,different,Law firm versus a farm.,different,Law firm vs farm.
+funder-2dbd4943c7|funder-b754b2381b,i0198,same,same,NAMIC paying account.,same,NAMIC and its admin fund.
+funder-c4cea98485|funder-65ef4e4bbd,i0199,different,different,Unrelated organisations sharing Valley.,different,Valley Distributing vs unrelated Valley Inc.
+funder-3c89709006|funder-f0d21d8660,i0201,same,same,Same PAC with VA suffix.,same,Dominion PAC with VA suffix.
+funder-2af732ae96|funder-d7d696c827,i0202,same,same,"Distinctive name Abyon, same business.",same,Abyon entities.
+funder-714ecad6cd|funder-d4173b4f19,i0203,same,same,AIA spelled out.,same,AIA spelled out.
+funder-62670acd5d|funder-bb96e7c157,i0204,same,same,Brightspeed entity and its PAC.,same,Brightspeed entity and its PAC.
+funder-089995c916|funder-239ab558e8,i0206,same,same,Elevance short form.,same,Elevance Health.
+funder-f8767c4ea5|funder-e79ad554ec,i0207,same,same,HBAV is the Home Builders Association of Virginia.,same,HBAV's Build PAC.
+funder-4512007542|funder-b47d7f3efd,i0209,same,same,Reworld short form.,same,Reworld.
+funder-2ab30acfc2|funder-f33f7e8617,i0210,same,same,Genworth short form.,same,Genworth.
+funder-cdee3c8f51|funder-8433bf71d8,i0211,same,same,SEIU and its own COPE.,same,SEIU and its COPE fund.
+funder-f0163a3078|funder-d4c3021a28,i0213,same,same,Enterprise Holdings was renamed Enterprise Mobility.,same,Enterprise Holdings renamed Enterprise Mobility.
+funder-7904772430|funder-cdee3c8f51,i0214,same,same,SEIU spelled out and its own COPE.,same,SEIU and its COPE fund.
+funder-31531902cd|funder-cb992a13ef,i0215,same,same,Typo of Virginia.,same,Virginia misspelled.
+funder-a5151de559|funder-5335ea28a1,i0216,different,different,A regional council's PAC versus the international union.,different,Regional Laborers district body vs the union itself.
+funder-1d8b030438|funder-6d36376f5d,i0218,same,same,Caterpillar's PAC under two names.,same,Caterpillar PAC variants.
+funder-d91871e533|funder-4bd438c5db,i0219,different,different,Energy company versus an unrelated media LLC.,different,Energy company vs a media firm.
+funder-85f35b4224|funder-fa0f7cd8d1,i0220,same,same,Universal Leaf Tobacco is Universal Corporation's operating company.,same,Universal Leaf is Universal Corporation's subsidiary.
+funder-aa578a63bf|funder-1545d4cd8c,i0221,same,same,Merck with legal ending.,same,Merck.
+funder-944902b111|funder-e9653a9633,i0222,same,same,CRNA PAC short form.,same,Virginia CRNA PAC abbreviated.
+funder-e59166e4ec|funder-e9cb8a4583,i0223,same,same,Tremco and its parent group name.,same,Tremco and its CPG parent label.
+funder-73ab692a91|funder-0310572175,i0224,different,different,Unrelated real estate firms.,different,Two unrelated real estate firms.
+funder-8466331adf|funder-45c88d3b27,i0225,same,same,Sentara's self-insurance account.,same,Sentara self-insured account.
+funder-fd7d6304aa|funder-7f0a2241a2,i0226,same,same,Typo plus registration number.,same,Anesthesiologists misspelled.
+funder-6d95292df4|funder-fb5b18ab5d,i0227,unsure,unsure,"Likely a shortened name, but the dropped word changes the meaning.",unsure,Construction may mark a different alliance.
+funder-a46ce57e88|funder-6c745987fa,i0228,different,different,Office building association versus an apartment association PAC.,different,AOBA vs Virginia Apartment Association.
+funder-3af8848402|funder-f20f671efd,i0229,same,same,PEC spelled out.,same,Carpenters PEC spelled out.
+funder-3c89709006|funder-58577f1bc2,i0230,different,different,Physical therapy practice is not the energy company.,different,Energy PAC vs physical therapy practice.
+funder-57d40e54f4|funder-5924739bbe,i0231,unsure,unsure,Law firms sharing a surname; may be successor or separate.,unsure,Alleman law firms may be predecessor/successor or separate.
+funder-f97d65368a|funder-798d43807a,i0232,unsure,unsure,Bare 'Comstock' could be any of several Comstock entities or another firm.,unsure,Several Comstock companies exist; bare name unclear.
+funder-c1ca60013e|funder-5dc89c1c3e,i0233,different,different,A health plan versus the plans' trade association.,different,Sentara insurer vs health plans association.
+funder-ba365bc20c|funder-0c9356dcbd,i0234,same,same,Same law firm before and after its merger name.,same,Troutman Sanders merged into Troutman Pepper Hamilton Sanders.
+funder-bef96d952b|funder-d7f865c5be,i0235,same,same,Invenergy and its project subsidiary.,same,Invenergy and its solar development subsidiary.
+funder-90352babf3|funder-b9763f1f4c,i0237,different,different,Trade association versus one contractor.,different,Trade association vs one contractor.
+funder-b25d29d901|funder-c5ca5872d8,i0238,unsure,unsure,Possibly affiliated but names differ.,unsure,Solar fund and solar coalition may be related.
+funder-3db4326b27|funder-a96e81ad5c,i0239,same,same,JPMorgan Chase bank and its PAC.,same,JPMorgan Chase and its PAC.
+funder-4183dca308|funder-df1e8a12ad,i0240,same,same,Sierra Club Virginia chapter and its PAC.,same,Sierra Club Virginia chapter.
+funder-0bf3a84edf|funder-0c9356dcbd,i0241,same,same,Same law firm under successive names.,same,Troutman Pepper Hamilton Sanders became Troutman Pepper Locke.
+funder-e6117b92f0|funder-f93bcb02bb,i0242,same,same,Same words reordered.,same,Metro Virginia PAC reordered.
+funder-084ffaa645|funder-71c7e072ae,i0243,same,same,Same county government.,same,Fairfax County government.
+funder-b67f3d9f2e|funder-bb15c3c327,i0246,different,different,Unrelated companies' committees.,different,AEP vs Walmart's PAC.
+funder-928d0d68b1|funder-a5cfc7712d,i0247,unsure,unsure,Bare 'Infrastructure' is too thin.,unsure,Bare 'Infrastructure' is too thin to link.
+funder-cabe46b0af|funder-bfabe4b810,i0248,same,same,Virginia Realtors and its PAC.,same,Virginia Realtors and its PAC.
+funder-c30b7df578|funder-72bb28b21d,i0250,same,same,Beverage association and its PAC.,same,Beverage association and its PAC.
+funder-1ec03d6da1|funder-0d85c5ae39,i0251,unsure,unsure,"Probably the same group misnamed, but could be separate.",unsure,Commonwealth vs Virginia sportsmen's alliances may be separate.
+funder-7bd618e9ac|funder-45aca7686c,i0255,same,same,Spelled out with typo.,same,Textron PAC spelled out.
+funder-24b27e9f24|funder-1437b42d88,i0258,unsure,unsure,"Same candidate, but cannot tell whether these are one committee or two.",unsure,Same candidate; cannot tell if both are the lieutenant governor committee.
+funder-117484af5a|funder-7836bd107c,i0259,same,same,"Auto dealers association and its own PAC, abbreviated.",same,Virginia Automobile & Truck Dealers Association and its own PAC.
+funder-5a07e41540|funder-97b307439e,i0261,different,different,Unrelated education funds (VEA and GOPAC).,different,Teachers' association fund and an unrelated national Republican group.
+funder-866539dc08|funder-0d594b2efa,i0262,same,same,AFSCME spelled out versus with acronym.,same,AFSCME written out and abbreviated.
+funder-f13c3ebbe9|funder-50565425de,i0263,different,different,A Republican women's club and a local party committee are separate bodies.,different,A women's Republican club and a city Republican committee are separate bodies.
+funder-2c3f6a2eae|funder-cf55d42864,i0264,same,same,"WALPAC is Walmart's own PAC, named as such.",same,Walmart and its own PAC.
+funder-22ab61f814|funder-686141f6f6,i0265,same,same,CVS Pharmacy is the operating subsidiary of CVS Health.,same,CVS Pharmacy is a subsidiary of CVS Health.
+funder-e57c38cc49|funder-0047a3b865,i0267,same,same,Same chiropractic PAC abbreviated.,same,"Same chiropractic PAC, shortened."
+funder-2ffd67b911|funder-ff762138b4,i0268,same,same,Amazon subsidiary.,same,Amazon Fulfillment Services is an Amazon subsidiary.
+funder-6c252f8dc4|funder-415e2278e8,i0269,same,same,Same association PAC with and without 'Convenience' (its older name).,same,"Same petroleum marketers association PAC, older and newer name."
+funder-f03908703b|funder-737515b0f0,i0270,unsure,unsure,Second record is a consultant paying on Mondelez's behalf; unclear whose money to count.,unsure,Second name joins a consultant to Mondelez; unclear who gave.
+funder-824f1b7474|funder-470e043c99,i0271,same,same,"Same Eye PAC, spacing differs.",same,"Same eye physicians PAC, spacing differs."
+funder-f0d21d8660|funder-b002a01f28,i0272,unsure,unsure,Could be Dominion Energy's employee-funded PAC or another Dominion-named body.,unsure,Cannot tell whether Dominion's employee PAC is the same committee as Dominion PAC - VA.
+funder-3c89709006|funder-5e71d4ac84,i0273,different,different,Towing company is not the energy company's PAC.,different,A towing company is not the energy company's PAC.
+funder-a824857241|funder-3294107029,i0274,same,same,Same Sierra Club Virginia chapter PAC.,same,Same Sierra Club Virginia chapter PAC.
+funder-17da0ee7a7|funder-ac8ca9f777,i0275,same,same,Same lobbying firm before and after dropping 'Pepper'.,same,Same lobbying firm with and without Pepper.
+funder-f97d65368a|funder-753e9dee70,i0276,unsure,unsure,Probably affiliated Comstock entities but cannot confirm from the names.,unsure,Both may be Comstock real estate entities but the link is not clear from names.
+funder-5131984113|funder-5832fea543,i0277,same,same,Genentech with and without USA.,same,Genentech and its US entity.
+funder-c629bc36c9|funder-6f34792da3,i0279,different,different,Same candidate but committees for different offices.,different,Separate candidate committees for different offices.
+funder-f0d21d8660|funder-58577f1bc2,i0281,different,different,Physical therapy practice is unrelated to the energy PAC.,different,Physical therapy practice is unrelated to Dominion Energy.
+funder-fd7d6304aa|funder-14b886e449,i0283,different,different,State society PAC versus national society PAC.,different,State and national anesthesiologist societies are separate organisations.
+funder-7904772430|funder-5cc349152c,i0284,different,different,Funeral company PAC versus a labour union.,different,SEIU union and a funeral services company PAC are unrelated.
+funder-e3371239b5|funder-2439845254,i0285,same,same,Same candidate committee with and without first name.,same,Same delegate committee with and without first name.
+funder-1ce7c10ead|funder-0fca8913a2,i0286,different,different,Unrelated organisations sharing 'United'.,different,Unrelated: a company and a rail union PAC.
+funder-6a3ae9df1d|funder-e3dc30330b,i0288,different,different,A candidate committee and a company sharing a surname.,different,A candidate committee and an unrelated company share a surname.
+funder-19dd5fb036|funder-15fafadee8,i0290,same,same,Garbled spelling of Virginia Assisted Living Association PAC.,same,Typo of Virginia Assisted Living Association PAC.
+funder-1ce7c10ead|funder-2b06f2d4b3,i0291,different,different,Unrelated organisations sharing 'United'.,different,A company and a steelworkers union district are unrelated.
+funder-2fd46ca30a|funder-569dd7b419,i0292,same,same,Same Verizon entity with words reordered.,same,Same Verizon entity with garbled word order.
+funder-394569675e|funder-1f71132e2d,i0293,same,same,Virginia Association of Realtors and its own PAC.,same,Virginia Realtors association and its own PAC.
+funder-1073b51bbf|funder-75e2fffd4d,i0295,same,same,Same candidate committee with and without first name.,same,Same delegate committee with and without first name.
+funder-21a403db20|funder-f6b36222db,i0296,same,same,Truist and its Virginia PAC.,same,Truist and its Virginia PAC.
+funder-26afc4a45d|funder-97227251e8,i0297,different,different,State credit union league PAC versus one credit union.,different,A state credit union PAC and PenFed are different.
+funder-fe920d1bd5|funder-f7fc160eaf,i0298,different,different,Trade association versus one insurer.,different,A trade association and one insurer are different.
+funder-4bf742f462|funder-0d594b2efa,i0299,same,same,AFSCME acronym versus acronym with full name.,same,AFSCME abbreviated and written out.
+funder-f08f5bceec|funder-395c7336cd,i0300,different,different,Waste company versus amusement company.,different,Waste company and amusement company unrelated.
+funder-d4173b4f19|funder-1663dfc969,i0304,different,different,State society versus the national institute.,different,Virginia AIA component and national AIA are separate organisations.
+funder-bb15c3c327|funder-ae03845113,i0306,same,same,WALPAC for Responsible Government is the Walmart PAC's full name.,same,WALPAC is Walmart's PAC for Responsible Government.
+funder-f65da89dd6|funder-0776441eff,i0307,same,same,Boeing and its own PAC.,same,Boeing and its own PAC.
+funder-23ff9ea989|funder-cd110717cc,i0308,same,same,"Democratic Party of Virginia (DPVA), with a memo word 'Rent'.",same,DPVA rent account belongs to the Democratic Party of Virginia.
+funder-59941f3378|funder-242fd6da0d,i0309,same,same,Local 32BJ SEIU and its own Dream Fund.,same,Dream Fund is 32BJ SEIU's own political fund.
+funder-c1a30126ee|funder-2d2c9e8a52,i0310,different,different,Statewide firefighters fund versus the Arlington local's PAC.,different,State fire fighters fund and Arlington local PAC are separate bodies.
+funder-3c89709006|funder-dc1a87ea69,i0311,same,same,"Dominion Power is the energy company, whose PAC this is.",same,Dominion Power and the Dominion PAC are the energy company and its PAC.
+funder-d02b44a986|funder-f6289dd238,i0314,unsure,unsure,"Same person, but 'Campaign Fund' may be a different (federal) committee.",unsure,Same candidate; cannot tell if these are one committee or committees for different offices.
+funder-6b6e80b592|funder-4daa6ea982,i0315,same,same,TransCanada and its own PAC.,same,TransCanada and its US PAC.
+funder-db3543779e|funder-e25eb4644b,i0316,same,same,"Same caucus, words reordered.",same,"Same DPVA Women's Caucus, words reordered."
+funder-e2a1c51333|funder-c02163e04d,i0317,same,same,"Same 32BJ American Dream Fund, 'Foundation' versus 'Fund'.",same,Same 32BJ American Dream fund.
+funder-c86566b1ae|funder-bae44085bf,i0320,different,different,State labour federation versus one member union.,different,State labor federation and a painters union are separate.
+funder-e57c38cc49|funder-3ea7772cd8,i0321,same,same,"Same chiropractic PAC, words reordered.",same,"Same Virginia chiropractic PAC, reordered."
+funder-e57c38cc49|funder-e45016fc30,i0322,same,same,"Same chiropractic PAC, truncated.",same,"Same chiropractic PAC, truncated."
+funder-8af4f7317d|funder-96c862b4a1,i0323,same,same,Verizon and Verizon Communications.,same,Verizon and Verizon Communications.
+funder-a5ce8fbc7a|funder-c2a90ccd0c,i0325,same,same,"Bizzack and Bizzack Construction, a distinctive name.",same,Bizzack shortened.
+funder-9976b2693f|funder-85897c7068,i0328,same,same,Geico with its full name.,same,GEICO with full name.
+funder-4e4c4582d6|funder-df05b1deb6,i0329,same,same,"Same IUPAT committee, shortened.",same,Same IUPAT legislative education committee.
+funder-f4ee640cfa|funder-d527c85569,i0330,different,different,Store owners association PAC versus a national action fund.,different,Store owners association PAC and Asian American Action Fund differ.
+funder-3ea7772cd8|funder-0047a3b865,i0333,same,same,Same chiropractic PAC abbreviated.,same,"Same chiropractic PAC, shortened."
+funder-be54db6098|funder-8a8c05d8b8,i0334,unsure,unsure,"Could be the same realty firm with 'Lawson' dropped, or two firms.",unsure,LOC Realty may or may not be LOC Lawson Realty.
+funder-d72305cc6d|funder-c7c023d4e6,i0335,same,same,"Same LKQ employee fund, shortened.",same,LKQ employee fund shortened.
+funder-87bbb522fe|funder-82c2e7a023,i0336,same,same,PEF abbreviates Political Education Fund.,same,PEF abbreviates Political Education Fund.
+funder-944902b111|funder-b5041f7b75,i0337,same,same,Same CRNA PAC with and without Virginia.,same,Same CRNA PAC with and without Virginia.
+funder-8af4f7317d|funder-1e6e901316,i0338,same,same,Verizon subsidiary.,same,Verizon and its corporate services subsidiary.
+funder-117484af5a|funder-70857b455e,i0340,same,same,"Auto dealers association and its PAC, misspelled.",same,"Auto dealers association and its PAC, typo."
+funder-d91871e533|funder-e4c686fddf,i0341,different,different,Energy pipeline company versus the Williams Mullen law firm.,different,Williams Companies (energy) and Williams Mullen (law firm) are unrelated.
+funder-1fd97d37f8|funder-92068c2485,i0343,same,same,Atmos Energy and its own PAC.,same,Atmos Energy and its PAC.
+funder-5dc77a0804|funder-f22bed1c31,i0344,same,same,Typo of Virginia.,same,Typo of Virginia House Democratic Caucus.
+funder-76d3247718|funder-bad90fb819,i0345,unsure,unsure,Could be one store of the chain or an unrelated shop.,unsure,Best Bet Minit Mart may be a separate store using the Minit Mart name.
+funder-39684db41e|funder-e2fe357993,i0346,same,same,"The Doctors Company and its PAC, same name.",same,The Doctors Company and its PAC.
+funder-479aac777e|funder-f916d7d923,i0347,unsure,unsure,'Reynolds' alone could be Reynolds American or another Reynolds.,unsure,Reynolds alone is too generic to tie to Reynolds American.
+funder-faa3729a9e|funder-c95ab8e210,i0348,same,same,Dharma Pharmaceuticals is the Green Thumb Industries subsidiary named in both.,same,Dharma Pharmaceuticals is the Green Thumb subsidiary named in both.
+funder-7904772430|funder-e2a1c51333,i0350,different,different,Local 32BJ's fund versus the international union with no local number.,different,International union and a local's fund are different bodies.
+funder-2035762271|funder-117484af5a,i0351,same,same,Auto dealers association and its own PAC.,same,Auto dealers association and its PAC.
+funder-b5d2661fed|funder-c1ebd6e034,i0352,same,same,Comcast subsidiary.,same,Comcast and its financial subsidiary.
+funder-85583a175f|funder-f27419a306,i0354,same,same,Same Woodbridge committee with and without surname.,same,Same Woodbridge committee with and without surname.
+funder-a62d843b4c|funder-dc8bae260a,i0355,different,different,Property management firm versus a differently named holding company.,different,Franklin Johnston Group and Franklin Holdings unrelated.
+funder-714ecad6cd|funder-1663dfc969,i0356,different,different,State society versus the national institute.,different,Virginia AIA component and national AIA are separate organisations.
+funder-c86566b1ae|funder-76234bd0e7,i0357,different,different,State federation versus the Northern Virginia regional federation.,different,State AFL-CIO and Northern Virginia labor council are separate bodies.
+funder-cdfcc31111|funder-9511994fe7,i0358,same,same,Same treasurers' PAC with acronym.,same,TAV-PAC is the Treasurers' Association PAC.
+funder-5cc349152c|funder-e2a1c51333,i0359,different,different,Funeral company PAC versus a union fund.,different,Funeral company PAC and a union fund unrelated.
+funder-dd20950a28|funder-032b9be6d0,i0360,different,different,State chamber PAC versus a regional chamber.,different,Statewide chamber and Hampton Roads chamber differ.
+funder-8b7d2255c6|funder-f916d7d923,i0361,unsure,unsure,'Reynolds' alone could be Reynolds American or another Reynolds.,unsure,Reynolds alone is too generic to tie to Reynolds Services Company.
+funder-cdee3c8f51|funder-f1145d44aa,i0362,unsure,unsure,'Committee on Political Education' with no union named could be any union's COPE.,unsure,Committee on Political Education alone could be any union's COPE.
+funder-5597ef728e|funder-5c465256aa,i0363,different,different,International union's COPE versus Local 32BJ's COPE.,different,SEIU international COPE and Local 32BJ COPE are different bodies.
+funder-c71c7f5b74|funder-1545d4cd8c,i0364,same,same,Merck Sharp & Dohme is Merck & Co.'s operating subsidiary.,same,Merck Sharp & Dohme is a Merck subsidiary.
+funder-b0115ecba9|funder-5ac3ae0bdc,i0365,same,same,Fluor subsidiary.,same,Fluor Enterprises is a Fluor subsidiary.
+funder-4ace164612|funder-5987c21438,i0366,different,different,Lobbying firm versus a candidate committee sharing a surname.,different,Law-firm consultancy and a candidate committee differ.
+funder-f1145d44aa|funder-cfa7f9f050,i0367,different,different,Nothing in the names ties the unnamed COPE to the transit union.,different,Generic COPE name and transit union not linkable.
+funder-62fbe6457c|funder-797316c6fe,i0368,same,same,Typo of Virginia.,same,Typo of Virginia Trial Lawyers PAC.
+funder-d9ffef7557|funder-c40e61c9bc,i0369,same,same,"Same March On PAC fund, 'Victory' dropped.",same,Both are March On PAC funds.
+funder-ea418abeef|funder-9bb88016d9,i0370,unsure,unsure,Could be the same restaurant or another Kelly's.,unsure,Kelly's is too generic to tie to Kelly's at Strawbridge.
+funder-40306f38a3|funder-37f084740e,i0371,same,same,"UFCW Local 400 and its own PAC, same local number.",same,UFCW Local 400 and its own PAC.
+funder-1a53bf7611|funder-824f1b7474,i0372,same,same,Eye physicians' society and its own Eye PAC.,same,Eye physicians society and its Eye PAC.
+funder-62670acd5d|funder-4891fbf103,i0374,same,same,Same Connect Holding II entity with brand name added.,same,"Same Connect Holding II entity, Brightspeed brand."
+funder-c1ca60013e|funder-8466331adf,i0375,same,same,Sentara and its health plans arm.,same,Sentara Health Plans is a Sentara subsidiary.
+funder-28e24414dc|funder-798d43807a,i0376,unsure,unsure,'Comstock' alone may be this company or another Comstock.,unsure,Comstock alone may be a different Comstock entity than the hospitality company.
+funder-c71c7f5b74|funder-aa578a63bf,i0377,same,same,Merck and its operating subsidiary.,same,Merck Sharp & Dohme is Merck.
+funder-c58d43d344|funder-93c3758418,i0378,same,same,An account of the same dental PAC (VADPAC).,same,VADPAC exempt account is the dental PAC's own account.
+funder-5a927490d1|funder-59de9d5c10,i0380,same,same,"Zillow Group and Zillow, Inc.",same,Zillow Group and Zillow Inc.
+funder-714ecad6cd|funder-e32da66f42,i0381,same,same,"Same Virginia society of the AIA, words reordered.",same,Same Virginia Society of the AIA.
+funder-654e52cde1|funder-e3a51f8604,i0382,same,same,Rocket Mortgage is a Rocket Companies subsidiary.,same,Rocket Mortgage is part of Rocket Companies.
+funder-56fdecae1c|funder-90352babf3,i0384,different,different,One contractor versus the contractors' association.,different,A contractor firm and the contractors association differ.
+funder-34ff40ac34|funder-c9b0ba3797,i0385,different,different,Unrelated committees sharing 'Spirit of'.,different,Spirit of Virginia and Spirit of VMI are different PACs.
+funder-3294107029|funder-4183dca308,i0386,same,same,Same Sierra Club Virginia chapter PAC.,same,Same Sierra Club Virginia chapter PAC.
+funder-83a4169212|funder-8497948dee,i0387,different,different,Only the common word 'Paragon' is shared.,different,Paragon Group and Paragon Payroll unrelated.
+funder-4d197eb303|funder-07ef0d58cb,i0391,different,different,Two differently named cannabis associations.,different,Cannabis Small Business Association and Virginia Cannabis Association differ.
+funder-5dc89c1c3e|funder-213e256781,i0392,different,different,Trade association versus one health plan.,different,Health plans association and one insurer differ.
+funder-1db523b103|funder-f13b1495bb,i0393,different,different,Liquor distributor versus the healthcare company's PAC.,different,Liquor distributor and Johnson & Johnson unrelated.
+funder-83116f35cf|funder-6c15da7c46,i0395,different,different,A numbered local versus a record with no local number.,different,Unnumbered SMART local and Local 100 cannot be assumed the same.
+funder-6d74500802|funder-f828e1d7fa,i0396,same,same,Everytown and its action fund.,same,Everytown and its action fund.
+funder-edd95830e9|funder-c57cfc8513,i0397,unsure,unsure,'Sheriffs PAC' may be the association's PAC or another sheriffs' group.,unsure,Sheriffs PAC may or may not be the Sheriffs' Association PAC.
+funder-2035762271|funder-70857b455e,i0398,same,same,Typo of the same PAC.,same,Typo of auto dealers PAC.
+funder-9cb7f9b885|funder-af31f416ac,i0399,same,same,Same cable PAC with acronym.,same,VCTA is the Virginia Cable association; same PAC.
+funder-862ecba92c|funder-06a4954397,i0400,same,same,Same candidate committee with and without first name.,same,Same delegate committee with and without first name.
+funder-ca473e9760|funder-cc89297c0c,i0401,same,same,"Same hospital association PAC, older shorter name.",same,Hospital association PAC under old shorter name.
+funder-8ea707a9da|funder-90352babf3,i0402,same,same,Misnaming of Associated General Contractors of Virginia.,same,Associated/Association General Contractors of Virginia typo.
+funder-7f237549f8|funder-0182d0f977,i0403,same,same,Safelite with and without 'Auto Glass'.,same,Safelite shortened.
+funder-1ce7c10ead|funder-83a89429e6,i0404,different,different,Unrelated organisations sharing 'United'.,different,The United Company and an airline unrelated.
+funder-f1145d44aa|funder-a832230df4,i0406,different,different,Nothing in the names ties the unnamed COPE to the CWA.,different,Generic COPE name and CWA not linkable.
+funder-cf55d42864|funder-ae03845113,i0407,same,same,Both are Walmart's PAC.,same,WALPAC is Walmart's PAC.
+funder-3c89709006|funder-b002a01f28,i0408,unsure,unsure,Could be Dominion Energy's employee-funded PAC or another Dominion-named body.,unsure,Cannot tell whether Dominion's employee PAC is the same committee as Dominion PAC.
+funder-a6206fd979|funder-be9ee9773a,i0410,different,different,ACE and AES are different companies.,different,ACE Development and AES Development differ.
+funder-498c2156b3|funder-83055f608e,i0411,same,same,Walgreens and its family of companies.,same,Walgreens and its family of companies.
+funder-c58d43d344|funder-add7c5a76c,i0412,same,same,Same Virginia dental PAC with registration number.,same,Virginia Dental PAC is VADPAC.
+funder-8d65f2c8ee|funder-fdae5256b1,i0414,same,same,Smithfield Foods shortened.,same,Smithfield Foods shortened.
+funder-f0d21d8660|funder-071da895f5,i0415,unsure,unsure,Could be Dominion Energy's PAC or Old Dominion Electric Cooperative's.,unsure,Dominion Electric PAC could be Dominion Energy or Dominion Electric Supply.
+funder-d0f155b6f9|funder-24b27e9f24,i0417,different,different,Same candidate but committees for different offices.,different,Hashmi's Senate committee and a statewide committee are separate.
+funder-35150a2d9f|funder-7012bae656,i0419,same,same,Same casino company without 'Rivers'.,same,Rivers Portsmouth Gaming is Portsmouth Gaming.
+funder-944902b111|funder-523beb68a3,i0420,same,same,Typo of Virginia.,same,Typo of Virginia CRNAs PAC.
+funder-b51a3f283b|funder-021fb295dc,i0421,same,same,Typo of Inc.,same,Typo of NiSource Inc. PAC.
+funder-cabe46b0af|funder-1f71132e2d,i0422,same,same,"Same Realtors PAC, misspelled long form.",same,Typo of Realtors PAC of Virginia.
+funder-f13b1495bb|funder-5a83314348,i0423,different,different,Unrelated organisations sharing 'Johnson'.,different,J&J PAC and a realty firm unrelated.
+funder-5597ef728e|funder-cdee3c8f51,i0424,same,same,COPE spelled out.,same,COPE abbreviates Committee on Political Education; SEIU's.
+funder-b5041f7b75|funder-523beb68a3,i0425,same,same,Same CRNA PAC with and without Virginia.,same,Same CRNA PAC.
+funder-1d8b030438|funder-08a9b5588c,i0426,same,same,Same PAC with acronym added.,same,"Same Caterpillar PAC, CATPAC added."
+funder-8d6c3b097f|funder-58577f1bc2,i0428,different,different,State association PAC versus one practice.,different,State PT association PAC and a PT practice differ.
+funder-f0d21d8660|funder-919a937c96,i0429,different,different,Wrecker service is not the energy company's PAC.,different,Wrecker service is unrelated to Dominion Energy.
+funder-11a890bc05|funder-85897c7068,i0430,same,same,GEICO's full name.,same,GEICO full name.
+funder-9f5a1ea658|funder-ca473e9760,i0431,different,different,Nursing home association versus hospital association.,different,Health Care Association (nursing homes) and Hospital & Healthcare Association differ.
+funder-9f5a1ea658|funder-ca49d472bc,i0432,different,different,Trade association PAC versus one company.,different,Association PAC and a company differ.
+funder-dd20950a28|funder-f74f52c089,i0433,different,different,State chamber PAC versus a regional chamber.,different,Statewide chamber and Northern Virginia chamber differ.
+funder-af132f4efa|funder-f0d21d8660,i0435,same,same,Both name Dominion Energy's Virginia PAC.,same,Both are Dominion Energy's Virginia PAC.
+funder-b733908e5d|funder-6b69eebb7b,i0437,same,same,Same candidate committee with and without first name.,same,Same delegate committee with and without first name.
+funder-a8ca495afb|funder-9d024792c5,i0439,same,same,Same candidate committee with and without first name.,same,Same senate committee with and without first name.
+funder-b5041f7b75|funder-50f0acf813,i0440,same,same,"Same CRNA PAC, shortened.",same,"Same CRNA PAC, name shortened."
+funder-307046befb|funder-04429ba529,i0441,same,same,Same Ortho PAC with society named.,same,Same Ortho PAC.
+funder-0310572175|funder-76ea0d4be8,i0442,different,different,Two real estate firms.,different,Two unrelated real estate firms.
+funder-3294107029|funder-df1e8a12ad,i0443,same,same,Virginia Sierra Club and its PAC.,same,Sierra Club Virginia and its PAC.
+funder-7c5ea491e6|funder-e6620f5fb5,i0444,same,same,Legal name with the same DBA.,same,"Same Breakthru Beverage Virginia, legal name added."
+funder-85fada5ddf|funder-2871eec040,i0446,same,same,Transurban with legal ending.,same,Transurban and Transurban Limited.
+funder-502226ef29|funder-cc89297c0c,i0448,unsure,unsure,"May be the hospital association's services arm, but the names differ.",unsure,Shared services corporation may be a hospital association affiliate; not clear.
+funder-9f5a1ea658|funder-0a3dfe6059,i0449,different,different,Trade association PAC versus one company.,different,Association PAC and a home care company differ.
+funder-fe920d1bd5|funder-1ea8af0bdc,i0450,different,different,Trade association versus one insurer's PAC.,different,Mutual insurers association and State Farm PAC differ.
+funder-9f5a1ea658|funder-5dc89c1c3e,i0451,different,different,Nursing home association versus health plans association.,different,Health care and health plans associations differ.
+funder-50563f5c00|funder-7391de79dc,i0453,unsure,unsure,"Same surname, but 'Sen' suggests a different committee.",unsure,Helmer Sen VA may be a different committee from Helmer for Virginia.
+funder-2c3f6a2eae|funder-ae03845113,i0454,same,same,Walmart and its own PAC.,same,Walmart and its PAC.
+funder-9ddc2248a5|funder-1a09195672,i0455,same,same,Insurance association and its PAC.,same,APCIA and its PAC.
+funder-944902b111|funder-50f0acf813,i0456,same,same,"Same CRNA PAC, shortened.",same,"Same CRNA PAC, shortened."
+funder-f1a9f17bb5|funder-a5151de559,i0457,same,same,Same laborers PAC with LiUNA prefix.,same,Same Laborers PAC with LiUNA prefix.
+funder-6002dc7b1f|funder-50f0acf813,i0458,same,same,"Same CRNA PAC, shortened and misspelled.",same,Same CRNA PAC.
+funder-05194f371b|funder-ff1b63ec01,i0459,different,different,'Youth' marks a separate PAC.,different,Youth Save Democracy PAC is a separate PAC.
+funder-99b579f147|funder-d527c85569,i0460,different,different,Business owners association PAC versus a national action fund.,different,Business owners association PAC and Action Fund differ.
+funder-72f2ca36ff|funder-f22bed1c31,i0461,same,same,Virginia House Democratic Caucus with and without Virginia.,same,"Same House Democratic Caucus, typo."
+funder-6c15da7c46|funder-839e83bb21,i0462,same,same,Same SMART Local 100.,same,SMART Local 100 is the former Sheet Metal Workers Local 100.
+funder-dc8bae260a|funder-4c5a501044,i0463,different,different,Company versus a local party committee.,different,A company and a Republican committee differ.
+funder-3c89709006|funder-919a937c96,i0464,different,different,Wrecker service is not the energy company's PAC.,different,Wrecker service is unrelated to Dominion PAC.
+funder-724496d395|funder-bb96e7c157,i0465,same,same,Same Brightspeed PAC with parent named.,same,Same Brightspeed PAC.
+funder-08f1f4413c|funder-2ffd67b911,i0466,same,same,Amazon subsidiary.,same,Amazon and its services subsidiary.
+funder-3b946ea766|funder-fb83d13a97,i0467,different,different,Company versus a local party committee.,different,A company and a county Republican committee differ.
+funder-5f8027dc37|funder-51a6cd2f7a,i0469,different,different,County party committee versus a Republican women's club.,different,County committee and Republican women's club differ.
+funder-c763722005|funder-04429ba529,i0470,same,same,Orthopaedic society and its own PAC.,same,Orthopaedic society and its Ortho PAC.
+funder-dc85ac86e7|funder-d91871e533,i0474,different,different,Law firm versus the pipeline company.,different,Law firm and energy company unrelated.
+funder-090ee1f040|funder-2d4e6b117e,i0475,same,same,Joshco with and without 'Group'.,same,Joshco with and without Group.
+funder-05ece5fa23|funder-a0d1a2c0e9,i0476,same,same,MVP is Mountain Valley Pipeline.,same,MVP is Mountain Valley Pipeline.
+funder-af072a192c|funder-d1760f1fbc,i0480,same,same,NRDC and its action fund.,same,NRDC and its Action Fund.
+funder-1ce7c10ead|funder-40306f38a3,i0482,different,different,Unrelated organisations sharing 'United'.,different,The United Company and UFCW unrelated.
+funder-a6206fd979|funder-b5577cb649,i0483,different,different,ACE and AES are different companies.,different,ACE Development and AES unrelated.
+funder-bd61c72aad|funder-bcc0b64788,i0484,same,same,BusPatrol with legal ending.,same,BusPatrol shortened.
+funder-0d85c5ae39|funder-c38c4b5b0a,i0485,unsure,unsure,Could be a rename or two sportsmen's groups.,unsure,Virginia and Commonwealth Sportsmen's Alliance PACs may differ.
+funder-7a49c0d774|funder-c330020385,i0486,same,same,Both are Reynolds American (RAI) entities.,same,RAI and its services company.
+funder-631ad225fc|funder-de63632485,i0487,same,same,"Same coalition, 'Operator' dropped.",same,Fantasy Sports Coalition shortened.
+funder-b0f5ee854b|funder-4e01144b2f,i0490,same,same,Lifepoint Hospitals PAC with and without Virginia.,same,Lifepoint Hospitals PAC and its Virginia PAC.
+funder-0c33b2b62e|funder-be5062af16,i0491,same,same,Newport News Shipbuilding is a division of Huntington Ingalls Industries.,same,Newport News Shipbuilding is a Huntington Ingalls division.
+funder-638c2b9a37|funder-efcaec297a,i0492,same,same,Coca-Cola Consolidated's former full name.,same,Coca-Cola Consolidated full name.
+funder-e856367609|funder-2b299beca4,i0494,same,same,Same candidate's Senate committee.,same,Same Saslaw senate committee.
+funder-686141f6f6|funder-2bf4d2e2d6,i0495,same,same,Same CVS Pharmacy entity.,same,Same CVS Pharmacy.
+funder-3b946ea766|funder-4c5a501044,i0497,different,different,Company versus a local party committee.,different,A company and a Republican committee differ.
+funder-5cc349152c|funder-c1137206c8,i0498,different,different,Funeral company PAC versus a union local.,different,Funeral company PAC and SEIU local unrelated.
+funder-c86566b1ae|funder-73e970c314,i0499,same,same,Virginia AFL-CIO and its own political fund.,same,Virginia AFL-CIO and its political fund.
+funder-b5d2661fed|funder-ab9d1f6bb1,i0500,same,same,Comcast's cable arm.,same,Comcast Cable is part of Comcast.
+funder-e228802a0c|funder-7012bae656,i0502,same,same,"Same casino company, 'River(s)' dropped.",same,River(s) Portsmouth Gaming is Portsmouth Gaming.
+funder-f916d7d923|funder-c330020385,i0503,unsure,unsure,'Reynolds' alone could be Reynolds American or another Reynolds.,unsure,Reynolds alone is too generic to tie to RAI Services.
+funder-8af4f7317d|funder-2fd46ca30a,i0504,same,same,Verizon subsidiary.,same,Verizon and its corporate subsidiary.
+funder-50563f5c00|funder-129224cd3a,i0506,different,different,State committee versus a federal committee.,different,State committee and congressional committee are separate.
+funder-c252a32373|funder-489fabbec3,i0507,same,same,Publix described as a grocery store.,same,Publix shortened.
+funder-8466331adf|funder-c85ed8dae4,i0508,same,same,Sentara and its employees' PAC.,same,Sentara and its employees PAC.
+funder-08a9b5588c|funder-6d36376f5d,i0509,same,same,CATPAC is Caterpillar's employee PAC.,same,CATPAC is the Caterpillar employees PAC.
+funder-59941f3378|funder-5c465256aa,i0510,same,same,Local 32BJ SEIU and its own COPE.,same,32BJ SEIU and its COPE.
+funder-50612f1f95|funder-4880ef5724,i0512,same,same,DaVita's former full name.,same,DaVita full name.

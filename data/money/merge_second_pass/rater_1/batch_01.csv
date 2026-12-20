@@ -1,0 +1,257 @@
+item,decision,reason
+i0001,same,Special Payables is an AFSCME paying account.
+i0002,same,Brightspeed company entity and its PAC.
+i0003,same,Rivers Gaming is a short form of the Rivers casino operator in Portsmouth.
+i0004,same,SEIU COPE is the union's own political committee.
+i0005,unsure,Probably Bobby Scott but other Scotts run for Congress.
+i0006,same,Misspelling of Associated General Contractors of Virginia.
+i0007,same,Publix and its North Carolina entity.
+i0008,same,Same name with a word dropped.
+i0009,different,Nursing home association versus nurse anesthetists.
+i0010,different,All Points Broadband and All Point Services are different names and businesses.
+i0011,same,A Sheetz store location.
+i0012,same,Two Novartis corporate entities.
+i0013,different,Franchisee coalition is separate from the franchisor.
+i0014,same,Sierra Club and its Virginia chapter PAC.
+i0015,same,Same PAC name with Virginians added.
+i0016,different,Suburban Republican Women's Club and Virginia Beach Republican Women's Club are separate clubs.
+i0017,same,Publix with legal ending.
+i0018,same,Amazon and its subsidiary.
+i0019,same,Law firm and its state PAC.
+i0020,same,Electric cooperatives association and its PAC.
+i0021,same,JD Spain's Arlington County Board committee under a short name.
+i0022,same,Diageo and its North America entity.
+i0023,same,Verizon paying entity.
+i0024,same,Same PAC with abbreviation added.
+i0025,same,Typo of Virginia.
+i0026,same,Typo of Altria Client Services.
+i0027,same,AOBA's Metro Virginia PAC.
+i0028,different,Unrelated organisations sharing Valley.
+i0029,same,Chiropractic PAC with and without Virginia.
+i0030,same,Same PAC name without Virginia.
+i0031,unsure,I believe Breakthru Beverage Virginia was formerly Associated Distributors but names give no proof.
+i0032,same,Abbreviation of the same truckers PAC.
+i0033,same,Walmart with legal ending.
+i0034,same,CareFirst and its management company.
+i0035,same,Realtors association and its PAC.
+i0036,same,Same name missing 'and'.
+i0037,same,Plural typo.
+i0038,same,Same PAC with abbreviation.
+i0039,same,Same words reordered.
+i0040,unsure,Committee on Political Education is a generic name used by several unions.
+i0041,unsure,Committee on Political Education is a generic name used by several unions.
+i0042,same,"Reynolds American services company, short and long form."
+i0043,same,Deloitte entity and Deloitte PAC.
+i0044,different,A union PAC and a funeral company PAC.
+i0045,different,State association and national association are separate bodies.
+i0046,different,Trade association PAC versus one firm.
+i0047,different,Unrelated real estate firms.
+i0048,same,"Same candidate committee, longer name."
+i0049,same,VoteVets and its federal PAC.
+i0050,different,Unrelated organisations sharing United.
+i0051,different,AFSCME is not the AFL-CIO state federation.
+i0052,different,Party committee versus a company.
+i0053,same,CCBCC Operations is Coca-Cola Consolidated's operating subsidiary.
+i0054,same,CareFirst short and full brand name.
+i0055,same,Virginia Realtors and its PAC.
+i0056,same,Same candidate with first name.
+i0057,same,Paid by a vendor for the benefit of Amazon.com Services.
+i0058,same,Truncated name.
+i0059,same,Same local 602.
+i0060,different,House body and Senate body.
+i0061,same,Realtors association and its PAC.
+i0062,same,NiSource PAC with subsidiary named.
+i0063,same,Capital One entities.
+i0064,unsure,Could be the manufactured housing group or a typo of Virginia Manufacturers Association.
+i0065,same,Same PAC with registration number.
+i0066,different,Company versus mine workers union.
+i0067,different,Party committee versus county government.
+i0068,same,Virginia/Virginians variant of one PAC.
+i0069,same,Altria and its services entity.
+i0070,same,Same name with VA.
+i0071,unsure,Bare 'Enterprise' could be several companies.
+i0072,same,Tenaska Virginia Partners with Virginia dropped and a typo.
+i0073,different,Party committee versus county government.
+i0074,same,Dominion Power is the utility behind the Dominion PAC.
+i0075,different,Franchisor versus franchisee coalition.
+i0076,same,Jushi with and without Holdings.
+i0077,unsure,Franklin Group may or may not be The Franklin Johnston Group.
+i0078,same,Misspelled Realtors PAC and the association behind it.
+i0079,same,Same company with a prefix code.
+i0080,same,VGW Luckyland under two entity names.
+i0081,different,Towing company is not the energy company.
+i0082,different,Parking company versus a PAC.
+i0083,same,VEA is Virginia Education Association.
+i0084,same,Micron short form.
+i0085,same,Same truckers PAC abbreviated.
+i0086,same,Shortened name of the same CRNA PAC.
+i0087,same,Same words reordered.
+i0088,same,Two Deloitte entities.
+i0089,same,Novartis and its pharmaceuticals entity.
+i0090,unsure,Bare 'Prime' is too thin to tie to Prime Therapeutics.
+i0091,same,Sierra Club and its Virginia PAC.
+i0092,same,Same insurance agency with owner's first name.
+i0093,different,Unrelated companies sharing United.
+i0094,same,Same PAC with VA suffix.
+i0095,same,Novartis and its services entity.
+i0096,same,Cintra and its US services entity.
+i0097,same,WALPAC is Walmart's PAC.
+i0098,different,State firefighters fund versus a county local's PAC.
+i0099,same,Typo of Pamunkey.
+i0100,same,Association dropped from the same PAC name.
+i0101,same,Anthem Blue Cross Blue Shield is Elevance Health's subsidiary brand.
+i0102,same,for/of typo.
+i0103,unsure,Bare 'Acadia' could be another company.
+i0104,same,Sideprize with and without its trade name.
+i0105,same,Transurban and its USA entity.
+i0106,same,Reynolds American and its services company.
+i0107,different,Unrelated real estate firms.
+i0108,different,Company versus steelworkers union.
+i0109,same,The Doctors Company and its Virginia PAC.
+i0110,same,PhRMA with Association for America.
+i0111,same,"Association and its PAC, with typo."
+i0112,different,Unrelated companies sharing United.
+i0113,same,Amgen and its state PAC.
+i0114,same,Reynolds American with abbreviation.
+i0115,unsure,Two Emerson LLCs may or may not be one business.
+i0116,same,VEA and its fund.
+i0117,different,State association versus the Central Virginia local association.
+i0118,same,Pharmacist Care PAC is the pharmacists association's PAC.
+i0119,same,Two names for HCA's PAC.
+i0120,same,Marcia Price's committee without the first name.
+i0121,same,"Philip Morris International US corporate services, two spellings."
+i0122,same,Automobile/Automotive variant.
+i0123,same,EYEPAC is the society's PAC.
+i0124,same,Law firm and its lobbying affiliate.
+i0125,same,Abbreviated Association.
+i0126,same,Holding/Holdings typo.
+i0127,same,Law firm and its Virginia PAC.
+i0128,same,Virginia Natural Gas's committee under its formal name.
+i0129,different,Waste company versus liquor distributor.
+i0130,same,Abbreviated Association.
+i0131,same,Deloitte entity and Deloitte PAC.
+i0132,unsure,Maritime Issues Council may be the association's PAC but the names do not show it.
+i0133,same,Same name without Virginia.
+i0134,same,Virginia CRNA PAC under a short name.
+i0135,same,Mondelez with legal form.
+i0136,same,"NiSource PAC, typo."
+i0137,same,Same words reordered.
+i0138,different,State federation versus one international union.
+i0139,same,Smithfield and its support services entity.
+i0140,same,Same law firm with a stray prefix.
+i0141,unsure,Bare 'Rocket' could be Rocket Companies or another firm such as Rocket Lab.
+i0142,same,Same PAC with Virginia suffix.
+i0143,different,A political committee versus an unrelated LLC.
+i0144,same,Two Amazon subsidiaries.
+i0145,unsure,Similar words but cannot tell if one organisation.
+i0146,same,Auto/Automobile abbreviation.
+i0147,same,Auto/Automobile abbreviation.
+i0148,same,Typo and dropped word of the same PAC.
+i0149,same,Association dropped from the name.
+i0150,same,State Farm agents PAC with Virginia.
+i0151,different,Trade association PAC versus a single company.
+i0152,same,Same caucus without Virginia.
+i0153,unsure,Bare 'Enterprise' could be several companies.
+i0154,same,Same PAC with VA suffix.
+i0155,different,Company versus auto workers union.
+i0156,same,Law firm and its consulting subsidiary.
+i0157,same,"Dominion's PAC, short form."
+i0158,same,Copart paying account.
+i0159,same,Appalachian Power and its PAC.
+i0160,different,Unrelated companies sharing United.
+i0161,same,McKesson and its employees fund.
+i0162,same,"Same PAC, words reordered."
+i0163,same,Same candidate with first name.
+i0164,different,Different PAC names sharing Future.
+i0165,unsure,"ARDA-ROC is an affiliated owners' coalition PAC, possibly distinct from ARDA itself."
+i0166,different,State fund versus a county local.
+i0167,same,Mondelez short and full.
+i0168,same,Same PAC with VA.
+i0169,same,Law firm and its government relations arm.
+i0170,same,Virginia Realtors is the Virginia Association of Realtors.
+i0171,same,"Same society, words reordered."
+i0172,different,Company versus pipefitters union.
+i0173,different,Unrelated real estate firms.
+i0174,same,CWA's COPE under two labels.
+i0175,different,Waste company versus liquor distributor.
+i0176,same,Verizon's Virginia PAC.
+i0177,same,WALPAC is Walmart's PAC.
+i0178,unsure,CO-OP PAC may abbreviate Community-Owned Power or be another cooperative PAC.
+i0179,different,Company versus a union local's PAC.
+i0180,same,Services/Solutions slip for the same Caesars entity.
+i0181,different,Law firm versus a candidate committee.
+i0182,same,Cigna and its employee PAC.
+i0183,same,Sierra Club Virginia chapter and its PAC.
+i0184,same,Abbreviation of Political Action.
+i0185,same,Same PAC with Virginia.
+i0186,unsure,Generic COPE name may or may not be the CWA's.
+i0187,same,"Same coalition, words dropped."
+i0188,unsure,Could be a slip or the separate Retail Merchants Association.
+i0189,different,Franchised dealers association versus independent dealers association.
+i0190,same,Typo of Virginia.
+i0191,same,Typo of Allen.
+i0192,same,PhRMA and its Better Government Committee.
+i0193,same,Safelite and its fulfillment entity.
+i0194,different,Oil and gas association versus propane gas association.
+i0195,different,Law firm versus a farm.
+i0196,unsure,Could be Dominion's PAC or a truncated Old Dominion Electric Cooperative PAC.
+i0197,same,"Association and its PAC, with typo."
+i0198,same,NAMIC paying account.
+i0199,different,Unrelated organisations sharing Valley.
+i0200,same,Same PAC spelled out.
+i0201,same,Same PAC with VA suffix.
+i0202,same,"Distinctive name Abyon, same business."
+i0203,same,AIA spelled out.
+i0204,same,Brightspeed entity and its PAC.
+i0205,same,Association dropped.
+i0206,same,Elevance short form.
+i0207,same,HBAV is the Home Builders Association of Virginia.
+i0208,same,MGM Resorts short form.
+i0209,same,Reworld short form.
+i0210,same,Genworth short form.
+i0211,same,SEIU and its own COPE.
+i0212,same,Same PAC with Virginia suffix.
+i0213,same,Enterprise Holdings was renamed Enterprise Mobility.
+i0214,same,SEIU spelled out and its own COPE.
+i0215,same,Typo of Virginia.
+i0216,different,A regional council's PAC versus the international union.
+i0217,same,Same PAC with registration number.
+i0218,same,Caterpillar's PAC under two names.
+i0219,different,Energy company versus an unrelated media LLC.
+i0220,same,Universal Leaf Tobacco is Universal Corporation's operating company.
+i0221,same,Merck with legal ending.
+i0222,same,CRNA PAC short form.
+i0223,same,Tremco and its parent group name.
+i0224,different,Unrelated real estate firms.
+i0225,same,Sentara's self-insurance account.
+i0226,same,Typo plus registration number.
+i0227,unsure,"Likely a shortened name, but the dropped word changes the meaning."
+i0228,different,Office building association versus an apartment association PAC.
+i0229,same,PEC spelled out.
+i0230,different,Physical therapy practice is not the energy company.
+i0231,unsure,Law firms sharing a surname; may be successor or separate.
+i0232,unsure,Bare 'Comstock' could be any of several Comstock entities or another firm.
+i0233,different,A health plan versus the plans' trade association.
+i0234,same,Same law firm before and after its merger name.
+i0235,same,Invenergy and its project subsidiary.
+i0236,unsure,Bare 'Accel' is too thin.
+i0237,different,Trade association versus one contractor.
+i0238,unsure,Possibly affiliated but names differ.
+i0239,same,JPMorgan Chase bank and its PAC.
+i0240,same,Sierra Club Virginia chapter and its PAC.
+i0241,same,Same law firm under successive names.
+i0242,same,Same words reordered.
+i0243,same,Same county government.
+i0244,same,Abbreviation added.
+i0245,same,Typo of Pamunkey.
+i0246,different,Unrelated companies' committees.
+i0247,unsure,Bare 'Infrastructure' is too thin.
+i0248,same,Virginia Realtors and its PAC.
+i0249,unsure,Could be one candidate's two committees or two Hensons.
+i0250,same,Beverage association and its PAC.
+i0251,unsure,"Probably the same group misnamed, but could be separate."
+i0252,same,Typo of America.
+i0253,same,Abbreviation.
+i0254,same,Stray PAC in the same name.
+i0255,same,Spelled out with typo.
+i0256,same,Abbreviated Association.

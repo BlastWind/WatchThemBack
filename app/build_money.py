@@ -53,6 +53,14 @@ def by_count(counter):
     """Spellings, most used first; a tie goes to alphabetical order, so the shown name never depends on file order."""
     return sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))
 
+def shown_name(spellings, part_ids, shown):
+    """The name a funder is shown under: the spelling two raters picked for it, or for a funder merged into it
+    (data/money/shown_names.csv), while that is still one of its spellings; otherwise the most used. Every other
+    spelling stays on the funder."""
+    picks = [shown[i] for i in part_ids if shown.get(i) in spellings]
+    return picks[0] if picks else by_count(spellings)[0][0]
+
+
 def iso(mdy):
     """'06/11/2025' -> '2025-06-11'; '' if it is not a date."""
     try:
@@ -414,8 +422,14 @@ def build():
         g["spellings"] += f["spellings"]
         g["total"] += f["total"]
         g["parts"] += f["parts"]
+    shown = {}
+    if (OUT / "shown_names.csv").exists():
+        with open(OUT / "shown_names.csv", encoding="utf-8", newline="") as fh:
+            shown = {r["funder_id"]: r["shown_name"] for r in csv.DictReader(fh)}
     for f in funders.values():
-        f["name"] = by_count(f["spellings"])[0][0]
+        f["name"] = shown_name(f["spellings"], [x["id"] for x in f["parts"]], shown)
+    m["funders_shown_under_a_name_two_raters_picked"] = sum(
+        any(shown.get(x["id"]) == f["name"] for x in f["parts"]) for f in funders.values())
     m["funders_merged_by_user_ruling"] = len(merged)
     m["funder_groups_after_merges"] = len(funders)
     for f in funders.values():
