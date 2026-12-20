@@ -2805,3 +2805,7 @@ n,date,entity,relation,id_a,id_b,detail,decided_by,basis,source
 2804,2026-12-20,funder,same,funder-5fffa10e8e,funder-eba8e0bb26,,user,"same (two raters agreed, 2026-12-20)",data/money/merge_second_pass/web_round/agreed.csv
 2805,2026-12-20,funder,different,funder-1ce7c10ead,funder-c442e9b7d8,,user,"different (two raters agreed, 2026-12-20)",data/money/merge_second_pass/web_round/agreed.csv
 2806,2026-12-20,funder,same,funder-d6d78bc8b6,funder-69295f3bb2,,user,"same (two raters agreed, 2026-12-20)",data/money/merge_second_pass/web_round/agreed.csv
+2807,2026-12-20,funder,same,funder-99774c293e,funder-9d5277452b,,user,"same (two raters agreed, 2026-12-20)",data/money/merge_second_pass/web_round_vpap/agreed.csv
+2808,2026-12-20,funder,same,funder-498f9b411c,funder-d1e62fc730,,user,"same (two raters agreed, 2026-12-20)",data/money/merge_second_pass/web_round_vpap/agreed.csv
+2809,2026-12-20,funder,same,funder-91d99fb120,funder-47fa4db8c5,,user,"same (two raters agreed, 2026-12-20)",data/money/merge_second_pass/web_round_vpap/agreed.csv
+2810,2026-12-20,funder,different,funder-c9af2e30d1,funder-86b62f3c3f,,user,"different (two raters agreed, 2026-12-20)",data/money/merge_second_pass/web_round_vpap/agreed.csv

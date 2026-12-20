@@ -383,3 +383,15 @@ The decision page on the user's computer (`app/decide/README.md`; the questions 
 unsure, 6 held), 6 earlier "different" rulings that the 23 held-back pairs would overturn, and 88 name splits.
 Answers are saved as they are clicked. Writing them from `answers.json` into the ledger and `shown_names.csv` is
 not written yet. (The counts in this paragraph are from before the round with vpap.org, below.)
+
+### The open pairs once more, with vpap.org allowed (2026-12-20)
+
+The user: "You can search vpap.org as well, that shouldn't be barred." The 45 pairs still open went to two fresh
+blind raters (`merge_second_pass/web_round_vpap/`). vpap.org answered page requests with 403, so neither rater read
+a page there: both worked from search results, some of which quote vpap.org. The site was not worked around.
+- Both said same on 5 and different on 1; both unsure on 23; 16 splits.
+- 4 went to the ledger (2,810 rows, checks pass). The two Dominion Electric PAC pairs were kept for the user
+  (`held_for_user.csv`): one rater noted the name may be Old Dominion Electric Cooperative's.
+- Left for the user on the decision page: 47 pairs (16 splits, 23 both unsure, 8 held across the two web rounds),
+  6 earlier rulings, 88 name splits and 1 rule: 142 questions.
+- `names/groups.csv` is the list the name raters saw and is not regenerated: their picks refer to it by position.

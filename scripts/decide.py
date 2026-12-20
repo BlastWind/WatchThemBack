@@ -37,23 +37,28 @@ def said(r, n):
 
 
 def pair_queue(root):
-    """Pairs still unsettled after the round with web search: the raters split, or both stayed unsure."""
-    w = Path(root) / P2 / "web_round"
-    names = {r["pair"]: r for r in read(w / "pairs.csv")}
-    held = {r["item"]: r["why_held"] for r in read(w / "held_for_user.csv")}  # agreed, but a rule question
-    rows = read(w / "disagreements.csv") + [r for r in read(w / "agreed.csv") if r["decision"] == "unsure" or r["item"] in held]
-    rows.sort(key=lambda r: -float(names[r["pair"]]["total_b"]))
+    """Pairs still unsettled after the rounds with web search: the raters split, both stayed unsure, or they agreed
+    but the pair turns on a rule the user has not given (held_for_user.csv). A pair left open by the first web
+    round went to the second, so only the last round's open pairs are asked, plus every round's held ones."""
     items = []
-    for r in rows:
-        p = names[r["pair"]]
-        items.append({"id": pair_id("pair", r["pair"]),
-                      "lines": [{"k": "A", "v": p["name_a"], "num": f"{p['kind_a']} · {money(p['total_a'])}"},
-                                {"k": "B", "v": p["name_b"], "num": f"{p['kind_b']} · {money(p['total_b'])}"},
-                                said(r, 1), said(r, 2)] + ([{"k": "Held", "v": held[r["item"]]}] if r["item"] in held else []),
-                      "options": [{"value": "same", "label": "Same funder"}, {"value": "different", "label": "Different"}]})
+    for folder, last in (("web_round", False), ("web_round_vpap", True)):
+        w = Path(root) / P2 / folder
+        names = {r["pair"]: r for r in read(w / "pairs.csv")}
+        held = {r["item"]: r["why_held"] for r in read(w / "held_for_user.csv")}
+        rows = [r for r in read(w / "agreed.csv") if r["item"] in held or (last and r["decision"] == "unsure")]
+        rows += read(w / "disagreements.csv") if last else []
+        for r in rows:
+            p = names[r["pair"]]
+            items.append({"id": pair_id("pair", r["pair"]), "_sort": -float(p["total_b"]),
+                          "lines": [{"k": "A", "v": p["name_a"], "num": f"{p['kind_a']} · {money(p['total_a'])}"},
+                                    {"k": "B", "v": p["name_b"], "num": f"{p['kind_b']} · {money(p['total_b'])}"},
+                                    said(r, 1), said(r, 2)] + ([{"k": "Held", "v": held[r["item"]]}] if r["item"] in held else []),
+                          "options": [{"value": "same", "label": "Same funder"}, {"value": "different", "label": "Different"}]})
+    items.sort(key=lambda i: i.pop("_sort"))
     return {"order": 2, "title": "One funder or two?",
-            "about": "Two raters, with web search, split on these or were both unsure. Dollars are what each gave to "
-                     "Virginia legislators, 2024 to 2026. Unanswered pairs stay apart.", "items": items}
+            "about": "Two raters, with web search, split on these, were both unsure, or agreed on a pair that turns on "
+                     "a rule you have not given. Dollars are what each gave to Virginia legislators, 2024 to 2026. "
+                     "Unanswered pairs stay apart.", "items": items}
 
 
 def conflict_queue(db, root):
