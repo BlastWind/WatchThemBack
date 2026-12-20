@@ -13,12 +13,14 @@ Status: Phase 0 (data feasibility) is done. A first slice exists in `app/` (2026
 The datasets are built with AI help, not only displayed with it. There are two layers, and you treat them differently.
 
 **The scaffold is fixed.** Do not change it without the user.
-- Five nouns: Legislator, Funder, Bill, Topic, Committee.
-- Five input relationships between them, and the pairs derived by chaining those. The five-by-five grid of pairs is always there.
+- Four top-level nouns: Legislator, Funder, Bill, Topic. "Legislator" covers everyone who has to be voted in or can take campaign money (a governor too).
+- Hidden nouns: Committee, Industry, Office, Election, Law. Each has its own table and permanent ids and links the top-level nouns, but is never a row or column of the grid.
+- The input relationships between the nouns, and the pairs derived by chaining those. The four-by-four grid of top-level pairs is always there.
 - The record checklist: the questions asked of every government's public record.
 - The names table: every entity has a permanent ID, and names are dated labels on it.
 - A topic is a neutral question with two named ends.
 - Since 2026-12-19 (the user agreed): subjects are tags, not homes; topics form a tree of narrower cases (at most three levels); topics live in one registry (`data/registry/topics.json`) with permanent ids; every same / different / narrower / rename ruling, for any entity, goes in the ledger (`data/ledger/rulings.csv`, `scripts/ledger.py`), which builds read. See `plan.md`, "Reorganisation, 2026-12-19".
+- Since 2026-12-20 (the user decided): the four top-level and five hidden nouns above; one industry list shared by every government, like the topic registry; raw downloads are never published, the processed tables and page data are. The file layout and order of work in `plan.md`, "Reorganisation, 2026-12-20", are a proposal until the user agrees.
 
 **How the scaffold gets filled is yours to work out.** For each cell of the grid, in each jurisdiction, an agent is expected to:
 - find the public sources that could fill it,
@@ -44,7 +46,7 @@ Gaps in the record are published without waiting for review, labelled "not found
 - **Keep the method with the result.** For anything a model produced, save the instructions it was given, the inputs, the outputs and the date, so it can be re-run and disputed.
 - **Test blind.** When checking a model's judgment against an answer key, the model doing the judging must not see the key. See `data/partB/` for the pattern.
 - **Use one pipeline.** New model judgments run through `scripts/raters.py` (a spec kept with the results; agreements applied, disagreements to the user, a hand-check sample).
-- **Ask how many raters.** Before any run that proposes topics or assigns bills, ask the user whether they want one reader and rater (the default) or more than one, and wait for the answer. A rater sees only the topic list and the bill. One-rater assignments are marked "one rater, unchecked" until a person checks them. See `plan.md`, "How axes are found", and `data/axes/energy/` for the two-rater pattern.
+- **Two raters by default** (the user, 2026-12-20). Use one, or more than two, only when the user says so. A rater sees only the topic list and the bill. One-rater assignments are marked "one rater, unchecked" until a person checks them. See `plan.md`, "How axes are found", and `data/axes/energy/` for the two-rater pattern.
 - **Leave something for a person to check.** Every model-made dataset ships with a small sample and an empty column for the user's own judgment.
 - **Report the weak points first.** Say what was not verified. A confidence level a model gave itself is not an accuracy rate.
 - **Every claim about a named person or group links to its evidence** and can be disputed.

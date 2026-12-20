@@ -74,7 +74,7 @@ Rows 1 to 5 carry the most risk. Rows 1 and 2 decide the whole money side. Row 3
 
 Treat this as the working design. Phase 0 may show parts of it are not feasible; say so if it does.
 
-**Five nouns.** Legislator, Funder (PAC, corporation or individual), Bill, Topic, Committee.
+**Five nouns.** Legislator, Funder (PAC, corporation or individual), Bill, Topic, Committee. (Superseded 2026-12-20: four top-level nouns and hidden nouns; see "Reorganisation, 2026-12-20".)
 
 **Five input relationships.** Everything else is derived by chaining these.
 
@@ -176,7 +176,7 @@ How axes are found. The original plan asked for automatic clustering and said no
 5. A person approves each topic's name and end wording before it is shown. It is an editorial claim.
 6. Each session, assign new bills to existing topics first; cluster what is left over to propose new topics. Splits and merges keep the old IDs in history.
 
-How many readers and raters. Decided by the user: one by default, and the agent asks first.
+How many readers and raters. Decided by the user: one by default, and the agent asks first. (Superseded 2026-12-20: two by default; see "Reorganisation, 2026-12-20".)
 - Before starting any run that proposes topics or assigns bills, the agent asks the user one question: one reader and rater, or more than one? It does not start until it has the answer for that run.
 - With one: a single reader proposes the questions for a subject and a single rater assigns each bill. Assignments are shown as "one rater, unchecked" until a person has checked them.
 - With more than one: readers and raters work independently and see none of each other's work. Agreed assignments stand as "agreed by N raters"; differences go to the user and show as unsettled until decided. Two runs of the same model agree more than they should, so agreement shows the wording can be applied consistently, not that it is right; a different model as one of the raters makes it mean more.
@@ -370,3 +370,166 @@ Not done, by design: placing parts of bills (provisions) instead of whole bills 
 Weak points: candidate pairs for the tree were only those already flagged (the overlap review, and pairs in one
 subject sharing two or more main bills); nested pairs that share no bill were not looked for. Agreement between two
 raters is not an accuracy rate. The hand-check files are what would measure it.
+
+## Reorganisation, 2026-12-20 (the decisions are the user's; the file layout and the order of work are the agent's proposal)
+
+Why: the five-by-five grid had a whole row (Committee) with nothing in it and a Funder side that stops at "who they
+gave to". Raw downloads (640 MB), the database (37 MB) and the page data live only on the user's computer, and the
+one public copy of the page data is overwritten at every upload, so a source that closes takes its past with it.
+Scripts for fetching, processing, rating and building sit together in `scripts/` and `app/`.
+
+### Decided by the user
+
+1. **Four top-level nouns:** Legislator, Funder, Bill, Topic. The grid is four by four (10 distinct pairs).
+2. **Hidden nouns:** Committee, Industry, Office, Election, Law. A hidden noun has its own table, permanent ids and
+   rows in the names table. It links top-level nouns and can be filtered and sorted on, but it is never a row or
+   column of the grid. Agency and Award are skipped for now.
+3. **More people.** Everyone who has to be voted in and everyone who can take campaign money is tracked. In Virginia
+   that adds the governor, the lieutenant governor and the attorney general to the 140 members.
+4. **News** is tracked for each person and for each PAC.
+5. **Every PAC is found and labelled with AI**, and carries an industry, so PACs can be sorted by industry.
+6. **Shared lists.** One topic registry for every government (already so) and one industry list.
+7. **Two raters is the default.** This replaces "one by default, and the agent asks first" above.
+8. **What is published.** Raw downloads never. The processed tables and the page data are. The code is open source.
+   Each government's terms decide what may be published from its record.
+9. **Decisions through a small page.** When the user has rulings to make, the agent serves a page, the answers are
+   stored as they are given, and the agent picks them up.
+10. **How money is spent** is tracked. Read by the agent as campaign spending: what each person's committee and each
+    PAC pays out, to whom and for what. Government budget spending stays with Award, which is skipped for now.
+
+### The pipeline in three stages
+
+| Stage | What it is | Made by | Kept where |
+|---|---|---|---|
+| 1. Raw | Files exactly as the government serves them | fetch scripts, one set per government | private; never published |
+| 2. Standard tables | The facts in one schema for every government, with the holes still open (which names are one funder, what industry, which topic and end) | normalize scripts, one set per government | published as dated snapshots |
+| 3. Page data | Standard tables with the holes filled from the rulings | shared build code | published; rebuilt at will |
+
+The holes are filled by rulings: two raters where a model can judge, the user where they differ or where the ruling
+moves many records. Rulings are kept apart from stage 2, so a snapshot from 2026 can be rebuilt with 2028's rulings.
+Stage 2 does not exist as a separate thing today: `app/build_db.py` reads raw files and rulings in one step.
+
+### Files
+
+```
+goal/           what to fill, in plain words: the nouns, the grid, the standard tables, the record checklist
+governments/    one folder per government; the only government-specific code
+  us-va/
+    record.md     sources, terms of use, checklist answers, gaps, retrieval dates
+    fetch/        download the raw files
+    normalize/    raw files -> standard tables
+    raw/          not in git
+raters/         prompts and the pipeline (raters.py, ledger.py), shared by every government
+rulings/        the ledger, the topic and industry registries, and every run: spec, inputs, outputs, hand-check
+build/          shared: standard tables + rulings -> database and page data
+app/            the server and the page
+catalog.json    every published snapshot: government, date, address, checksum
+```
+
+Rules that keep it sane:
+- A government's folder may only turn its sources into the standard tables. Anything after that is shared code.
+  Adding a government is adding one folder.
+- Folder names are the short form of the Open Civic Data id (`us-va`, `us`, `us-va-richmond`); `record.md` holds
+  the full id.
+- A rater prompt is written once per kind of judgment, for every government. A government may add a short note of
+  local terms that is given to the rater with the prompt.
+- `rulings/` is the only part that cannot be regenerated, so all of it stays in git.
+
+### What is shared, and how
+
+| Thing | Public | Where |
+|---|---|---|
+| Code, prompts, goal, each government's record | Yes | git |
+| Rulings and every rater run | Yes | git |
+| Standard tables | Yes | one dated release per snapshot (`us-va/2026-12-19`), never overwritten, listed in `catalog.json` |
+| Page data | Yes | the `data` release Cloudflare reads stays as "latest"; each upload also keeps a dated copy |
+| Raw downloads | No | a private backup; the snapshot's manifest lists each raw file's checksum, so a person holding the same file can show it matches |
+
+A snapshot is plain compressed tables plus a manifest: source addresses, retrieval dates, raw checksums, the git
+commit, and the terms it is published under. It holds no original file, no street address, phone number or email.
+Building starts from a snapshot named in `catalog.json`; fetching is only for making a new snapshot.
+Start with GitHub Releases (in use, no new account). A permanent archive (Zenodo) and Cloudflare R2 are later
+steps that need the user to open accounts.
+
+### The new pieces
+
+**Committee (hidden).** 25 committees, 71 subcommittees and 1,041 seats are already downloaded and unused. Give each
+committee an id and names rows, load the seats, and link a bill to every committee it was referred to, not only
+those where it got a named vote.
+
+**People and Office (hidden).** An Office is a seat that someone holds for a term: Delegate for the 12th district,
+Governor. A person holds one or more over time. Money for the three statewide officials comes through the same
+Elections files as the members'. The governor's signing, amending and vetoing of bills come from the bill history
+already on disk (28 vetoes in 2026). Cells that cannot apply (the attorney general has no bill votes) are marked
+"does not apply", which is not a gap.
+
+**Spending.** Not a new noun: a payment runs from a campaign committee or PAC to a payee, the mirror of a donation.
+Phase 0 found it feasible (`data/findings/money.md`, "Update: expenditures"): every itemised payment in Schedule D has
+a payee, date, amount and purpose, and the lines add up to each report's own total to the cent. Three holes for
+raters and rules: the purpose is free text, so any category (advertising, staff, consultants, gifts to other
+committees) is our labelling; payees have no id and 13% of repeat payees are spelled more than one way; nothing flags
+a payee as a committee, though about 31% of dollars go to other committees. Those transfers are the useful part: they
+show money passing from one PAC through another to a candidate. Payees share the funders' id pool, so an organisation
+that both gives and is paid is one entity. The monthly folders on disk hold only Report.csv and ScheduleA.csv, so
+Schedule D has to be fetched (same approved site).
+
+**Industry (hidden) and PAC labels.** Of 15,277 funders today, 803 are political committees and 1,500 are businesses
+or organisations; both kinds rest on name words and a flag, checked by nobody. For each, raters decide: what it is,
+the organisation behind it, and its industry. Party, caucus and candidate committees get a kind and no industry.
+Cause groups (gun rights, abortion rights) get the cause as their industry. The industry list is made the way topics
+are: readers propose it from the funders themselves, the user approves the names, then raters tag. Individuals come
+last: Phase 0 found the employer field uninformative for about half of them.
+
+**News (a sixth hidden noun, Article, proposed).** An article is its outlet, date, address and headline; a mention
+links it to a person or a funder and says whether it is about a named bill or policy. No article text is kept, only
+short quotes, each attributed and linked. Phase 0 on ten PACs: 60 usable articles, between 0 and 10 each, and news
+names the sponsoring organisation, not the PAC, so the PAC labels above come first. Raters judge whether an article
+is about this entity and not a namesake.
+
+**The decision page.** One page in the local server that shows any review file the rater pipeline writes
+(disagreements, hand-checks), one item at a time with the allowed answers, and saves each answer into that file's
+empty column as it is given. The ledger already reads those files at the next build, so nothing else changes.
+"Submit" writes a marker file: an agent with the session open is waiting on it, and otherwise the user says "done"
+and the agent reads the file. It listens on the user's own computer only and is never deployed.
+
+### Order of work
+
+Each step ends with something the user can check. Nothing here adds a second government.
+1. **Move the files** into the layout above with no change in behaviour: the tests pass, the page is unchanged, and
+   `.gitignore` still keeps every raw and LIS file out of git.
+2. **Split the build at the standard tables** and publish the first Virginia snapshot, with `catalog.json` and a
+   private backup of the raw files.
+3. **Committee** as a hidden noun, from data on disk.
+4. **The decision page**, tried first on the review files that are already waiting.
+5. **People and Office:** the three statewide officials, their money and the governor's actions on bills.
+6. **Spending:** fetch Schedule D, load payments, match payees that are committees, propose the categories (ask).
+7. **Industry and PAC labels:** propose the list (ask), then tag the 803 committees, then the 1,500 organisations.
+8. **News** for people and PACs, from the approved outlets (ask before any outlet not yet approved).
+9. Later: Election, Law, the permanent archive.
+
+### Still to decide (the agent's recommendation first)
+
+1. **The name of the widened noun.** "Person": a governor is not a legislator, and the ledger already says "person".
+2. **Candidates who lost.** Include them for the offices covered, general election only at first. This needs
+   Election sooner than step 9.
+3. **Article as a hidden noun.** Yes.
+4. **Where the decision page runs.** On the user's computer, as above. A hosted form is quicker to make but puts
+   the answers outside the repository.
+5. **Licences.** MIT for the code. CC BY 4.0 for what this project makes (labels, rulings, topic wording). Each
+   government's own terms for its facts, recorded in `record.md`.
+6. **Asking about raters.** With two as the default, the agent no longer asks before each run; the user says so
+   when they want one, or more than two.
+
+### Weak points
+
+- "How money is spent" was read as campaign spending. If the user meant public money, that is the Award noun.
+- "Derived, not original" is this project's reading of Virginia's terms, not something LIS has confirmed.
+- Not checked: that the Elections files on disk hold the statewide officials' committees; that the LIS vote file
+  holds the lieutenant governor's tie-breaking votes; whether a funder's `detail` holds anything address-like.
+- The standard tables are not designed yet. Step 2 is where their columns are fixed, and a mistake there is
+  frozen into every snapshot.
+- News coverage is uneven: in Phase 0 two of ten PACs had almost none, and two of the six approved outlets could
+  not be reached.
+- Industry tags and PAC labels are model judgments about named groups. Two raters agreeing shows the list can be
+  applied consistently, not that a tag is right; the hand-check sample is what measures it.
+- Not in this plan, though the data for it exists today: Funder × Topic, how a funder's money lines up with topics.
