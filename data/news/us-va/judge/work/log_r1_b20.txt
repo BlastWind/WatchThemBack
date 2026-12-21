@@ -1,0 +1,6 @@
+I wrote judgments for all 146 rows (i2775–i2920) to `data/news/us-va/judge/rater_1/batch_20.csv`.
+
+As instructed, I judged only from the headline and first quoted sentence, without searching. These are one rater's unchecked calls, and rows marked `unclear` need a person or a second source to settle them.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,6 @@
+I wrote judgments for all 146 rows (i1169–i1314) to `data/news/us-va/judge/rater_1/batch_09.csv`.
+
+I judged only from the lines shown, without searching, so these are one rater's calls and unchecked. I marked `mentioned` for company-named PACs (Humana, GM, Motorola) when the article names only the parent company, so check that rule if the parent company shouldn't count.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

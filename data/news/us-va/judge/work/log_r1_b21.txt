@@ -1,0 +1,9 @@
+I wrote ratings for all 146 rows (i2921–i3066) to `data/news/us-va/judge/rater_1/batch_21.csv`. These are one rater's calls from the lines shown, with nothing searched.
+
+Check these judgment calls, since they affect many rows or are shaky:
+- **Company named, row is a PAC:** where the row's name says "PAC" but the article names only the parent company or organisation (NiSource, Home Depot, Boeing, Medical Society, Jushi, Maximus), I marked `other`. If those should count as the funder, these rows need changing. VoteVets and UnitedHealth Group, whose row names match the organisation, are `mentioned`.
+- **Name cut off in the quote:** where the shown text didn't include the name but the headline fit (for example Tata, Atkins, Williams Companies, Milde), I marked `mentioned`.
+- **Possible namesakes:** I assumed the same person for John Thomas (i2946), Priddy, Paul Goldman, Mosby and Jennifer Lewis. Cosby, Andrew Ferguson and Timothy Anderson are `unclear`.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

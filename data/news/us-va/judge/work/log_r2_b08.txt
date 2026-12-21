@@ -1,0 +1,7 @@
+I wrote judgments for all 146 rows (i1023–i1168) to `data/news/us-va/judge/rater_2/batch_08.csv`. I judged only from the batch lines and searched nothing.
+
+- **Company PACs:** where the article is about the parent organisation (Boeing, Eli Lilly, NiSource, VCDL and so on), I counted it as the funder, not a namesake. This is my own reading, so check it if the other rater handled these differently.
+- **Not settled:** i1079, i1109, i1113, i1136, i1161 and i1164 are marked `unclear`, mostly because the lines shown are empty or don't include the name.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

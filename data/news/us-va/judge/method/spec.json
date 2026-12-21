@@ -1,0 +1,33 @@
+{
+ "name": "news mentions: is this article about this politician or funder (two raters, no web)",
+ "input": "data/news/us-va/judge/items.csv",
+ "id": "mention_id",
+ "show": [
+  "entity",
+  "what",
+  "outlet",
+  "date",
+  "headline",
+  "quote"
+ ],
+ "prompt": "data/news/us-va/judge/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 23,
+ "fields": {
+  "about": [
+   "subject",
+   "mentioned",
+   "other",
+   "unclear"
+  ],
+  "bill": [
+   "yes",
+   "no"
+  ]
+ },
+ "agree_on": [
+  "about"
+ ],
+ "free": [],
+ "out": "data/news/us-va/judge"
+}

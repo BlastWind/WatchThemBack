@@ -1,0 +1,6 @@
+I wrote the ratings to `data/news/us-va/judge/rater_1/batch_12.csv`, one row for each of the 146 items (i1607–i1752).
+
+I judged only from the lines shown and did no search, so these are one rater's unchecked calls. PAC rows where the text names only the parent company (Eli Lilly, Boeing, Deloitte) were counted as that entity, not as a namesake, so check those if you want the PAC alone.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,6 @@
+I judged all 146 rows of batch 21 (i2921–i3066) and wrote them to `data/news/us-va/judge/rater_2/batch_21.csv`.
+
+Not checked: I judged only from the lines shown, and ran no row-count script on the output. For company PACs, I counted a mention of the parent company as the funder, so check that rule if you meant the PAC alone.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

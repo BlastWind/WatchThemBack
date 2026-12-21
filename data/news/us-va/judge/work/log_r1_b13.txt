@@ -1,0 +1,7 @@
+I rated all 146 rows (i1753–i1898) and wrote them to `data/news/us-va/judge/rater_1/batch_13.csv`. I judged from the batch lines only, with no searching.
+
+- **PACs named for a company:** I treated news about the company (United Airlines, Home Depot, Pfizer and the like) as being about the PAC, counted as `subject` or `mentioned`. If only the PAC itself should count, those rows would become `other`.
+- **Unconfirmed identities:** where the lines didn't settle a row I marked it `unclear`. Some same-name matches I did accept rest only on context, so they are worth spot-checking.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

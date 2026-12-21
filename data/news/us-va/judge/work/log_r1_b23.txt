@@ -1,0 +1,6 @@
+I judged all 138 rows (i3213–i3350) and wrote them to `data/news/us-va/judge/rater_1/batch_23.csv`.
+
+I judged only from the headline and quoted sentence, as instructed, so namesake calls are unchecked; three rows are marked `unclear` (i3228, i3274, i3331).
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

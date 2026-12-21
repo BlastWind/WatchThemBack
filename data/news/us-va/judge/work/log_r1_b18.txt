@@ -1,0 +1,11 @@
+I wrote all 146 judgments (i2483–i2628) to `data/news/us-va/judge/rater_1/batch_18.csv`, judging only from the lines in the batch.
+
+The weak points, for checking:
+
+- **Marked `unclear` (6):** i2487, i2490, i2537, i2582, i2589 and i2590. The lines shown don't settle whether it is the same person.
+- **Companies behind PACs:** where a funder is listed as a PAC (such as Pfizer, Maximus or Appalachian Power), I counted an article about the company itself as being about the funder. The instructions don't cover this, so change it if a PAC should only match the PAC by name.
+- **Names not visible in the quote:** in a few rows with long, cut-off lists (for example i2506, i2561 and i2598), I assumed the person appears later in the text and marked `mentioned`.
+- **Outside knowledge:** in a few rows, such as i2512 (Richard Anderson), I also relied on what I already knew about the person.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

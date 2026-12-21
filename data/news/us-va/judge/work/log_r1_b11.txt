@@ -1,0 +1,6 @@
+I wrote all 146 rows (i1461–i1606) to `data/news/us-va/judge/rater_1/batch_11.csv`, judged only from the lines shown.
+
+Check one rule I applied: where the text names only a PAC's parent organisation (GM, Textron, Eli Lilly, IBEW, the Virginia Citizens Defense League and the like), I marked it `mentioned`, never `subject`. I marked separate foundations, such as the Virginia Dental Association Foundation, `other`. The prompt doesn't cover either case, so another rater may split these differently.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,6 @@
+I judged all 146 rows of batch 02 (i0147–i0292) and wrote them to `data/news/us-va/judge/rater_1/batch_02.csv`.
+
+I didn't run a separate row-count check. Calls rest only on the headline and quote shown, so rows with no quote or an ambiguous name (mostly marked `unclear`) are the weak points.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

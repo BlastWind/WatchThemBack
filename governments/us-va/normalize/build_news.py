@@ -17,6 +17,7 @@ N = W / "data/news/us-va"
 J = N / "judge"
 DB = W / "app/trackva.db"
 PAGE = W / "app/static/data/us-va"
+CAP = 10
 SCHEMA = """
 CREATE TABLE news_article (id TEXT PRIMARY KEY, outlet TEXT, date TEXT, url TEXT, headline TEXT);
 CREATE TABLE news_mention (article_id TEXT, entity_kind TEXT, entity_id TEXT, about TEXT, bill TEXT, quote TEXT, decided_by TEXT);
@@ -42,8 +43,15 @@ def items():
     con = sqlite3.connect(DB)
     wh = what(con)
     rows = [{"mention_id": f"{r['article_id']}~{r['entity_id']}", "entity": r["entity_name"], "what": wh.get(r["entity_id"], ""),
-             "outlet": r["outlet"], "date": r["date"], "headline": r["headline"], "quote": r["quote"]} for r in read(N / "candidates.csv")]
+             "outlet": r["outlet"], "date": r["date"], "headline": r["headline"], "quote": r["quote"], "_n": int(r["times_named"]),
+             "_e": r["entity_id"]} for r in read(N / "candidates.csv")]
     rows = list({r["mention_id"]: r for r in rows}.values())
+    # shortcut: the CAP articles naming each entity most often (then newest) are judged; the rest wait for a later run
+    per = defaultdict(list)
+    for r in rows:
+        per[r["_e"]].append(r)
+    newest = lambda r: -int(r["date"].replace("-", "") or 0)
+    rows = [{k: v for k, v in r.items() if not k.startswith("_")} for e in per.values() for r in sorted(e, key=lambda r: (-r["_n"], newest(r)))[:CAP]]
     J.mkdir(parents=True, exist_ok=True)
     with open(J / "items.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")

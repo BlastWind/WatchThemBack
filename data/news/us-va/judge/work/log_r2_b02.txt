@@ -1,0 +1,8 @@
+I wrote judgments for all 146 rows (i0147–i0292) to `data/news/us-va/judge/rater_2/batch_02.csv`. I judged only from the lines in the batch and didn't search.
+
+Check these calls before relying on the results:
+- **Company PACs:** where the entry is explicitly a PAC (Boeing PAC, Home Depot PAC, Maximus PAC and the like) and the article is only about the company, I marked it `other`. Entries listed under the company's own name (UnitedHealth, Vertex, AdvanSix) count as that company. If a company's news should count for its PAC, those rows need changing.
+- **Thin evidence:** rows with an empty or uninformative quote are the weakest, and some are marked `unclear`. I didn't re-check the row count or item ids with a script.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

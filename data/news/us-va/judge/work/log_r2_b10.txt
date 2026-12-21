@@ -1,0 +1,6 @@
+I wrote all 146 judgments (i1315–i1460) to `data/news/us-va/judge/rater_2/batch_10.csv`. I judged only from the lines shown and opened no other repository files beyond the prompt and the batch.
+
+Unchecked: these are one rater's calls, and I did not run a row-count script on the output. The weakest ones are same-name matches and cut-off or empty quotes, where I used `unclear` or my best reading (for example i1324, i1391, i1409 and i1456).
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,6 @@
+I wrote ratings for all 146 rows of the batch (i0439–i0584) to `data/news/us-va/judge/rater_2/batch_04.csv`.
+
+These are one rater's calls, made only from the lines shown, so nothing was looked up. I marked i0451, i0516 and i0576 `unclear`; same-name matches such as Duane Adams (i0442) and John Thomas (i0553, i0559, i0572) are judgement calls, and I didn't run a separate row-count check on the file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

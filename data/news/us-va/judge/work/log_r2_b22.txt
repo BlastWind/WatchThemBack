@@ -1,0 +1,6 @@
+I wrote judgments for all 146 rows (i3067–i3212) to `data/news/us-va/judge/rater_2/batch_22.csv`.
+
+Judged only from the headline and first quote, as instructed; I didn't check the output with a script, and rows marked `unclear` or resting on a same-name match (e.g. `i3083`/`i3116`, FTC Chairman Andrew Ferguson marked `other`) are the ones most worth a person's check.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
