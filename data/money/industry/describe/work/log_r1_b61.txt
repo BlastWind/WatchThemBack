@@ -1,4 +1,24 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 3pm (America/New_York)
+I wrote `data/money/industry/describe/rater_1/batch_61.csv` with all 30 rows. 23 are settled and 7 are marked `unclear`.
+
+**Unclear, with fields left empty:**
+- **KO Import (i1802):** a search excerpt from VPAP called it an import-export business, but the page refused access (403).
+- **Joscho Group (i1812):** the closest match is "Joshco Group LLC" of Las Vegas, listed under "Veterans Affairs". The spelling differs.
+- **Rossy Group (i1813):** a real estate team in Gainesville, Virginia has this name, but its page refused access (403).
+- **Orion Capital (i1823):** it appears in state reports only as a donor's employer, with no line of business given.
+- **Grower's Source (i1805) and Doc Stone Office (i1817):** I found no page saying what either one is.
+
+That list covers six of them; see the correction below.
+
+**Weakest of the settled rows:**
+- **Entertainment Experts (i1806):** I matched a Colorado games company to the donor by name and a "Gaming" label. The state filing gives an Arvada address, while a directory lists the company in Denver.
+- **AEE Action Fund (i1825):** the link to Advanced Energy Economy rests on the initials and an "Energy Company Association" label. The row says "appears to be".
+- **Tejada Victory Fund (i1815):** no page states its purpose. I inferred the category from its name and from J. Walter Tejada's own contribution.
+- **Virginia Asian American Store PAC (i1830):** I placed it in retail, but skill-game companies are also among its large contributors, so gambling is arguable.
+- **HMJ Dirt Works (i1807) and Princess Anne Republican Club (i1816):** these rest on the name alone.
+
+**Correction to the count:** the file has 6 `unclear` rows and 24 settled ones, not 7 and 23.
+
+Helper agents read the pages and reported back, so I did not see the pages myself. I did not open the FEC page cited as RELX's second source; that address came from the batch file. I did not run a CSV parser over the finished file.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

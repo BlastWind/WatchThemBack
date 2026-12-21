@@ -1,4 +1,21 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 3pm (America/New_York)
+I wrote all 30 rows to `data/money/industry/describe/rater_1/batch_56.csv`. 26 have a description with a cited source. I did not run a check on the CSV after writing it.
+
+**Check these first**
+- **VAD Pac (i1665):** I called this the Virginia Dental Association's PAC because a donor site lists "VADPAC" as one of its names. The state record for the dental PAC shows no such alias. The auto dealers' association (VADA) is the other possibility.
+- **SBM Enterprises (i1656):** industry is `unclear`. A 2024 filing lists the LLC as "Management", while 2023 filings list an "SBM Enterprises" as "Contractor", and I found nothing else to settle it.
+- **Zinc Collective (i1668):** I matched this to the Democratic-aligned group by name. No page I found mentions an LLC of that name.
+- **OneMain (i1658):** the link to the consumer lender rests on the shared name, the Evansville base and the former Springleaf name. No page states the parent company outright.
+- **Davis Management (i1664):** "property management" comes from a search extract of the filing. A direct read of that PDF failed.
+
+**Industry calls that could go another way**
+- Melio and CallTime.AI are under technology.
+- The landscapers and the print shop are under business and professional.
+- The Farmville detention operator is under government contracting.
+- Melio is also a payment service, so "Melio Solutions" may only be the processor for someone else's gift.
+
+**Settled by name only, no description:** Webb's Lawn Service, Hamilton Legal Services, Letter Carriers (which union or branch is not stated) and JRM Real Estate.
+
+**How sources were read:** most citations rest on text returned by web search, not on opening the full page. Only a handful were opened directly. Several sites refused access (VPAP's search page, Manta, RocketReach, Transparency USA), and I did not retry them. The dental PAC alias page also refused a direct read, so that alias comes from search text only.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

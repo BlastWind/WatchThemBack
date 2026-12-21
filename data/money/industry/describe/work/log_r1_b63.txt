@@ -1,4 +1,17 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 3pm (America/New_York)
+I described all 30 funders in batch 63. 29 cite a page, and one (i1877) rests on its name alone. I haven't run a script to check the CSV's format.
+
+These calls are the weakest and should be checked first:
+
+- **i1865 Velocity Biogroup:** The page I found describes a consulting firm in Denver. Nothing ties it to Virginia, so the match rests on the name.
+- **i1867 Accomack County Treasurer:** No industry entry covers a government office. I used `business-professional` as the nearest fit, with kind `other`. The page describing a treasurer's duties is Bland County's.
+- **i1864 FIBER Virginia:** Its kind and industry come from the donor list in the batch. No page I could read describes the PAC itself, and the cited article covers only two of its donors.
+- **i1873 11th Congressional District of VA:** I read this as the Republican committee because its website uses the same wording. A Democratic committee for the district also exists. The industry is the same either way.
+- **i1877 Scott R. Miller DDS PC:** There are dentists with this name in both Bristol and Troutville. The source is `name` and the description is empty.
+- **i1881 Affordable Outdoors:** The only page I read is an unverified boat-dealer listing that says it was made with AI. It doesn't confirm the "Inc."
+- **i1869 Robert C. Darby & Sons:** The evidence is a farm subsidy database entry. A directory calling it a hog farm refused access, so I left that out.
+- **i1880 Kerr Government Strategies:** The firm's own site failed to load. The description uses the "Lobbyist" label in a state campaign finance record.
+
+Helper agents opened the pages and reported back, so I worked from their reports and from search results. For i1871, "statewide offices" comes from a search excerpt of the cited page. For i1883, the details come from a machine summary of the article.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

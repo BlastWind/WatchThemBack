@@ -1,4 +1,18 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 3pm (America/New_York)
+I've written all 30 rows to `data/money/industry/describe/rater_1/batch_55.csv`. 29 have an industry and a source; VHDC (i1623, $75,000) is `unclear` because no search turned up anything on it.
+
+These rows most need a second look:
+
+- **New Vision Virginia Pac (i1622):** I matched it to "New Vision VA PAC". I couldn't find who runs it, so kind is `unclear`. Industry is energy only because the contributions I saw all came from Dominion Energy's PAC. It gave $8,000 to the Republican Party of Virginia, so it may really be a party or candidate group.
+- **Fusion Therapeutics (i1649, $35,000):** I matched it by name to a Virginia Beach massage business. A search result also showed a Chesapeake medical-equipment wholesaler with the same name, but that page refused to open. Health care fits either one, but the description may be of the wrong company.
+- **Agro-Industrial Management (i1643):** I matched it to a Florida company, but no Virginia filing confirms that. The agriculture label rests on a business directory that shows Florida Crystals' description on its page.
+- **Same-name matches:** Tri-County Real Estate, Edwards Seafood, Environmental Consultants & Contractors and Trinity Turf were also matched by name and business type, not by a filing.
+- **SMART Local 100 (i1634):** The page cited is a 2014 federal letter that uses the union's older name, because the union's own page wouldn't load.
+- **Judgment calls on industry:**
+  - TruGreen and Trinity Turf are under business and professional, as fitting no other entry.
+  - ESI Total Fuel Management is under energy.
+  - Edwards Seafood is under retail.
+
+Helper agents opened most of the pages and I worked from their reports. Several sites refused access, including vpap.org and Rocket's own site, so I cited other pages (Wikipedia for Rocket and JBG Smith). I didn't run a check on the finished CSV, such as the 35-word limit or whether it parses.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
