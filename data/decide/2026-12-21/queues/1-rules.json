@@ -1,0 +1,139 @@
+{
+ "order": 1,
+ "title": "Rules that settle many items at once",
+ "about": "Each question says what happens if you leave it unanswered: my suggestion applies.",
+ "stack": true,
+ "items": [
+  {
+   "id": "news_outlets",
+   "lines": [
+    {
+     "k": "Outlets",
+     "v": "News comes from Cardinal News, VPM, WRIC and Virginia Business, searched through each site's own search. VPM, WRIC and Virginia Business block AI training crawlers (ClaudeBot, anthropic-ai) in robots.txt but not Claude's agent for fetching on a person's behalf (Claude-User), and we fetch under our own client name. WTOP blocks Claude-User and Virginia Mercury refused us (403), so neither was used."
+    },
+    {
+     "k": "Ask",
+     "v": "Keep using VPM, WRIC and Virginia Business?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Keep: we read headlines and one sentence for a person's research, not to train a model."
+    }
+   ],
+   "options": [
+    {
+     "value": "keep",
+     "label": "Keep them"
+    },
+    {
+     "value": "drop",
+     "label": "Drop them, Cardinal News only"
+    }
+   ]
+  },
+  {
+   "id": "news_more",
+   "lines": [
+    {
+     "k": "Coverage",
+     "v": "Ten articles per person or group were judged (3,350 of 22,335 found). 440 of 1,228 people and groups have at least one."
+    },
+    {
+     "k": "Ask",
+     "v": "Judge the other 18,985 later the same way (two raters, about one more hour of runs)?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Yes, after you have checked the sample."
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Yes"
+    },
+    {
+     "value": "no",
+     "label": "No, ten each is enough"
+    }
+   ]
+  },
+  {
+   "id": "law_2026",
+   "lines": [
+    {
+     "k": "Law",
+     "v": "33,139 Code of Virginia sections are loaded, with the bills that changed them in 2024 and 2025 (86% agree with LIS's own 2024 file). For 2026 there is no source yet: the Code online does not yet cite any 2026 law, and LIS's 2026 bill-to-section file is missing (404). LIS's new web API would have bill text, but its own documentation says a key is required, which means registering."
+    },
+    {
+     "k": "Ask",
+     "v": "Wait for the Code to be updated (bill pages say 'not found by us yet'), or register for an LIS API key?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Wait; re-check the Code each month."
+    }
+   ],
+   "options": [
+    {
+     "value": "wait",
+     "label": "Wait"
+    },
+    {
+     "value": "key",
+     "label": "I will register for a key"
+    }
+   ]
+  },
+  {
+   "id": "zenodo",
+   "lines": [
+    {
+     "k": "Archive",
+     "v": "Licence files are added (MIT for code; CC BY 4.0 for what the project makes; each government's own terms for its facts) and .zenodo.json describes the dataset. Zenodo archives every GitHub release with a permanent DOI once someone with a Zenodo account switches the repository on (zenodo.org, sign in with GitHub, Settings > GitHub)."
+    },
+    {
+     "k": "Ask",
+     "v": "Will you do that?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Yes; it needs an account, so it is yours to do."
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "I will"
+    },
+    {
+     "value": "later",
+     "label": "Later"
+    }
+   ]
+  },
+  {
+   "id": "industry_rest",
+   "lines": [
+    {
+     "k": "Industry",
+     "v": "Where the two description raters disagree, the larger ones are on the next page. The rest, and any you leave unanswered, are shown as Unclear."
+    },
+    {
+     "k": "My suggestion",
+     "v": "Agree."
+    }
+   ],
+   "options": [
+    {
+     "value": "agree",
+     "label": "Agree"
+    },
+    {
+     "value": "hold",
+     "label": "Show no industry for them at all"
+    }
+   ]
+  }
+ ]
+}

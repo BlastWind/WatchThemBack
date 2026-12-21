@@ -66,7 +66,7 @@ def build():
     rul = {}
     for r in read(J / "agreed.csv"):
         rul[r["mention_id"]] = (r["about"], r["r1_bill"] if r["r1_bill"] == r["r2_bill"] else "unclear", "two raters agreeing")
-    ans = J / "decide/answers.json"
+    ans = W / "data/decide/2026-12-21/answers.json"  # the decision page of 2026-12-21 (all of steps 7-9)
     if ans.exists():  # the user's rulings on splits: value is the "about" chosen
         for k, v in json.loads(ans.read_text()).items():
             if k.startswith("m_") and v.get("value"):

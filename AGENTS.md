@@ -49,7 +49,7 @@ Actions that Claude Code's own permission settings block (pushing, uploading to 
 
 - **Keep the method with the result.** For anything a model produced, save the instructions it was given, the inputs, the outputs and the date, so it can be re-run and disputed.
 - **Test blind.** When checking a model's judgment against an answer key, the model doing the judging must not see the key. See `data/partB/` for the pattern.
-- **Use one pipeline.** New model judgments run through `raters/raters.py` (a spec kept with the results; agreements applied, disagreements to the user, a hand-check sample).
+- **Use one pipeline.** New model judgments run through `raters/raters.py` (a spec kept with the results; agreements applied, disagreements to the user, a hand-check sample). Raters run on the Haiku model, web-search lookups included, to save tokens (the user, 2026-12-21): `python3 -I raters/run_claude.py <spec> <parallel> haiku` runs each batch as its own `claude -p` session.
 - **Ask how many raters.** Before any rater run (proposing or assigning topics, merging or naming funders, labelling industries or spending, judging news), ask the user how many readers and raters they want, and wait for the answer. Two is the default (the user, 2026-12-20). A rater sees only the topic list and the bill. One-rater assignments are marked "one rater, unchecked" until a person checks them. See `plan.md`, "How axes are found", and `data/axes/energy/` for the two-rater pattern.
 - **Leave something for a person to check.** Every model-made dataset ships with a small sample and an empty column for the user's own judgment.
 - **Report the weak points first.** Say what was not verified. A confidence level a model gave itself is not an accuracy rate.
