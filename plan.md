@@ -441,6 +441,12 @@ not move, and why:
 - `scripts/` keeps Phase 0's one-off scripts as the method behind FINDINGS.md.
 - `build/` still imports Virginia's `build_db.py` for paths; step 2 ends that.
 
+Step 2, first part (2026-12-20): `build/snapshot.py make us-va 2026-12-20` writes the standard tables (12 tables,
+273,281 rows, about 2.7 MB) with a manifest of sources, terms, the git commit and the checksums of the 126 raw files.
+Rulings are left out; gifts carry `donor_id`, the donor before any merge. `publish` uploads it as the release
+`snapshot-us-va-2026-12-20` and adds it to `catalog.json`; that upload is the user's step. Still to do: the build
+reading a snapshot instead of the raw files, so someone without the raw files can rebuild.
+
 Rules that keep it sane:
 - A government's folder may only turn its sources into the standard tables. Anything after that is shared code.
   Adding a government is adding one folder.

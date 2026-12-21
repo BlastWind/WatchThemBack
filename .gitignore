@@ -28,3 +28,5 @@ __pycache__/
 # Cloudflare's local tool state, and the data bundle while npm run publish-data uploads it.
 app/.wrangler/
 app/data.tar.gz
+# Snapshots of standard tables (build/snapshot.py): published as GitHub releases, listed in catalog.json
+app/snapshots/

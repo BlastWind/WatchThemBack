@@ -42,7 +42,8 @@ CREATE TABLE funder_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ruling TEXT, 
 CREATE TABLE campaign_committee (id TEXT PRIMARY KEY, member_id TEXT, jurisdiction TEXT, code TEXT, name_raw TEXT,
                                  evidence TEXT, status TEXT);
 CREATE TABLE contribution (funder_id TEXT, committee_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT,
-                           date TEXT, amount REAL, report_id TEXT, raw_donor_name TEXT, source TEXT);
+                           date TEXT, amount REAL, report_id TEXT, raw_donor_name TEXT, source TEXT, donor_id TEXT);
+-- donor_id: the donor's id before any ruling merged it (funder_id is after); blank in the small-gift aggregate.
 -- Spending: Schedule D payments by the member's candidate committees (latest version of each report). payee_committee
 -- is the committee type when the payee's name is a registered committee's name, else ''. purpose_raw is the
 -- committee's own words: no category is ours yet.
@@ -504,7 +505,7 @@ def build():
 
     # ---- step 6: database
     con.executescript("DROP TABLE IF EXISTS funder; DROP TABLE IF EXISTS campaign_committee; "
-                      "DROP TABLE IF EXISTS contribution; DROP TABLE IF EXISTS funder_merge; DELETE FROM names WHERE kind = 'funder';" + SCHEMA)
+                      "DROP TABLE IF EXISTS contribution; DROP TABLE IF EXISTS funder_merge; DROP TABLE IF EXISTS payment; DELETE FROM names WHERE kind = 'funder';" + SCHEMA)
     for x in matches:
         con.execute("INSERT INTO campaign_committee VALUES (?,?,?,?,?,?,?)",
                     (f"{JUR}-cf-{x['committee_code']}", mid(x["lis_id"]), JUR, x["committee_code"], x["committee_name"],
@@ -531,10 +532,10 @@ def build():
                             (fid, "funder", s, a["date"], JUR, f"{SOURCE}{a['rep']['folder']}/ScheduleA.csv report {a['ReportId']}"))
         for a in f["rows"]:
             lis_id = owner[a["rep"]["CommitteeCode"]]
-            con.execute("INSERT INTO contribution VALUES (?,?,?,?,?,?,?,?,?,?)",
+            con.execute("INSERT INTO contribution VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                         (fid, f"{JUR}-cf-{a['rep']['CommitteeCode']}", mid(lis_id), JUR, body_of[lis_id], a["date"],
                          a["amount"], a["ReportId"], "" if f["small"] else a["raw"],
-                         f"https://cfreports.elections.virginia.gov/Report/Index/{a['ReportId']}"))
+                         f"https://cfreports.elections.virginia.gov/Report/Index/{a['ReportId']}", "" if f["small"] else ids[a["key"]]))
     payments = load_payments(folders, kept, m)
     for d in payments:
         lis_id, payee = owner[d["rep"]["CommitteeCode"]], CONTACT.sub("[removed]", L.raw_name(d)) or "(no name given)"
