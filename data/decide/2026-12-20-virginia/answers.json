@@ -1,0 +1,92 @@
+{
+ "offices_us-va": {
+  "value": "agree",
+  "note": "",
+  "at": "2026-12-21T01:18:30.092Z"
+ },
+ "site_law-lis-virginia-gov": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:18:35.830Z"
+ },
+ "raters_spending-categories": {
+  "value": "2",
+  "note": "",
+  "at": "2026-12-21T01:18:49.985Z"
+ },
+ "raters_industry": {
+  "value": "2",
+  "note": "",
+  "at": "2026-12-21T01:18:53.231Z"
+ },
+ "raters_merge-recheck": {
+  "value": "2",
+  "note": "",
+  "at": "2026-12-21T01:18:56.040Z"
+ },
+ "raters_people-names": {
+  "value": "2",
+  "note": "",
+  "at": "2026-12-21T01:19:01.066Z"
+ },
+ "site_virginiamercury-com": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:04.323Z"
+ },
+ "site_cardinalnews-org": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:05.469Z"
+ },
+ "site_vpm-org": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:06.315Z"
+ },
+ "site_richmond-com": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:07.074Z"
+ },
+ "site_pilotonline-com": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:07.903Z"
+ },
+ "site_washingtonpost-com": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:08.682Z"
+ },
+ "site_apnews-com": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:09.554Z"
+ },
+ "site_wtop-com": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:10.462Z"
+ },
+ "plan_layout": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:18.635Z"
+ },
+ "plan_publish": {
+  "value": "agree",
+  "note": "",
+  "at": "2026-12-21T01:19:20.971Z"
+ },
+ "plan_backup": {
+  "value": "none",
+  "note": "",
+  "at": "2026-12-21T01:19:25.590Z"
+ },
+ "artifact_delete": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-21T01:19:37.847Z"
+ }
+}

@@ -371,7 +371,7 @@ Weak points: candidate pairs for the tree were only those already flagged (the o
 subject sharing two or more main bills); nested pairs that share no bill were not looked for. Agreement between two
 raters is not an accuracy rate. The hand-check files are what would measure it.
 
-## Reorganisation, 2026-12-20 (the decisions are the user's; the file layout and the order of work are the agent's proposal)
+## Reorganisation, 2026-12-20 (the decisions are the user's; the file layout and the order of work were the agent's proposal, agreed by the user the same day)
 
 Why: the five-by-five grid had a whole row (Committee) with nothing in it and a Funder side that stops at "who they
 gave to". Raw downloads (640 MB), the database (37 MB) and the page data live only on the user's computer, and the
@@ -520,9 +520,7 @@ Each step ends with something the user can check. Nothing here adds a second gov
 
 ### Still to decide (the agent's recommendation first)
 
-1. **How data is published.** One repository; each government's data as dated GitHub release files, never
-   overwritten; a `catalog.json` listing them (the agent's recommendation, 2026-12-20, not yet answered).
-2. **A query service.** Not now: pages stay static files, one folder per government. Revisit when search across
+1. **A query service.** Not now: pages stay static files, one folder per government. Revisit when search across
    every donor or the chat needs it (the agent's recommendation, 2026-12-20).
 
 Decided since (the user, 2026-12-20):
@@ -570,6 +568,19 @@ Decided since (the user, 2026-12-20):
   per-government; filing one in a list stars it, and unstarring takes it out of every list. Download is one
   `.tar.gz` per government from the `data` release (`npm run publish-data` makes `data-<government>.tar.gz`); for
   now it holds the page data, and later the dated standard tables.
+- **Answers on the decision page, 2026-12-20** (`data/decide/2026-12-20-virginia/answers.json`):
+  - Virginia's state government has five offices whose holders and candidates are Politicians: Governor, Lieutenant
+    Governor, Attorney General, Senator, Delegate (evidence: `scripts/offices_research.py`, `data/offices/us-va/`).
+    Local offices belong to the local governments.
+  - Two raters for each of the next runs: spending categories, industry list and PAC labels, re-checking the 240
+    funder merges made from names alone, and shown names for the 828 individual donors.
+  - Sites approved: law.lis.virginia.gov and eight news sites (Virginia Mercury, Cardinal News, VPM, Richmond
+    Times-Dispatch, Virginian-Pilot, Washington Post, AP, WTOP). Later the same day the user approved any public
+    website (AGENTS.md).
+  - The file layout above is agreed: move the files. Data is published as dated release files in this one
+    repository, listed in `catalog.json`. No private backup of the raw downloads for now: a closed source then
+    means its raw files are kept only on the user's computer.
+  - The first decision page, a Claude artifact, is to be deleted.
 - **Funder merges get a second pass with two raters, and two raters pick the name a merged funder is shown under.**
   The other names stay on the funder. Run of 2026-12-20: `data/money/merge_second_pass/`, written up in
   `data/money/METHOD.md`.
