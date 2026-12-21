@@ -1,6 +1,6 @@
 """Add campaign money to app/trackva.db and write the money page data.
 
-Run after app/build_db.py (which recreates the database and empties app/static/data):
+Run after app/build_db.py (which recreates the database and empties app/static/data/us-va):
     python3 -I app/build_money.py
 Reads data/samples/01_contributions/raw/<YYYY_MM>/Report.csv and ScheduleA.csv (scripts/money_fetch.py gets
 them) as data only. Drops and recreates its own tables (funder, campaign_committee, contribution) and its own
@@ -20,7 +20,7 @@ import ledger as LG  # noqa: E402
 RAW = W / "data/samples/01_contributions/raw"
 OUT = W / "data/money"
 DB = W / "app/trackva.db"
-PAGE = W / "app/static/data"
+PAGE = W / "app/static/data/us-va"  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 SOURCE = "https://apps.elections.virginia.gov/SBE_CSV/CF/"
 MONTHS = re.compile(r"202[456]_\d\d$")
 PERIOD_FROM = "2024-01-01"  # gifts dated earlier reach us only through late amendments, so they are left out

@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { checkAddress, lisId, lookup, staticFile, Roster } from './server';
 import { checkAnswer, Item } from './decide';
+import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
 
 const CAPITOL = '1000 Bank St, Richmond, VA 23219';
 const roster: Roster = { H0212: { id: 'va-member-H0212', name: 'Betsy B. Carr' }, S0114: { id: 'va-member-S0114', name: 'Lamont Bagby' } };
@@ -10,6 +11,18 @@ const upstream = (state: string, whosmy: unknown) => async (url: string) => (url
 const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' } };
 
 (async () => {
+  // Stars and lists of governments, as on GitHub. What localStorage holds is checked, not trusted.
+  assert.deepEqual(readStars(null), { stars: [], lists: [] });
+  assert.deepEqual(readStars('not json'), { stars: [], lists: [] });
+  assert.deepEqual(readStars('{"stars":["us-va","us-va","<b>",3],"lists":[{"name":" Mine ","ids":["us-va"]},{"name":"mine","ids":[]},{"name":"","ids":[]},null]}'),
+    { stars: ['us-va'], lists: [{ name: 'Mine', ids: ['us-va'] }] });
+  const one = toggleInList(addList(addList({ stars: [], lists: [] }, 'Watch'), 'watch'), 'Watch', 'us-va');
+  assert.deepEqual(one, { stars: ['us-va'], lists: [{ name: 'Watch', ids: ['us-va'] }] }); // a list name once, case aside; filing it stars it
+  assert.deepEqual(toggleInList(one, 'Watch', 'us-va').stars, ['us-va']); // out of the list, still starred
+  assert.deepEqual(toggleStar(one, 'us-va'), { stars: [], lists: [{ name: 'Watch', ids: [] }] }); // unstarring empties it from every list
+  assert.deepEqual(dropList(one, 'WATCH'), { stars: ['us-va'], lists: [] });
+  assert.equal(toggleInList(one, 'nope', 'us-va'), one);
+
   // Decision page: only a known question, one of its own answers or none, and a short note are stored.
   const qs = new Map<string, Item>([['pair_a_b', { id: 'pair_a_b', options: [{ value: 'same', label: 'Same' }] }]]);
   assert.deepEqual(checkAnswer({ id: 'pair_a_b', value: 'same', note: ' x ' }, qs), { id: 'pair_a_b', value: 'same', note: 'x' });

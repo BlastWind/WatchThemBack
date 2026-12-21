@@ -27,7 +27,7 @@ export default {
     } catch {
       return json(400, { error: 'bad request' });
     }
-    const roster = await (await env.ASSETS.fetch(new URL('/data/roster.json', url).toString())).json() as Roster;
+    const roster = await (await env.ASSETS.fetch(new URL('/data/us-va/roster.json', url).toString())).json() as Roster;
     return json(...(await lookup(address, roster)));
   },
 };

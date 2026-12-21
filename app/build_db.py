@@ -1,4 +1,4 @@
-"""Build app/trackva.db and the page data in app/static/data/.
+"""Build app/trackva.db and the page data in app/static/data/us-va/.
 
 Run: python3 -I app/build_db.py
 Reads the LIS 2026 bulk CSVs, the topic files in data/axes/energy/final/ and two months of campaign
@@ -558,5 +558,5 @@ if __name__ == "__main__":
     build()
     sys.path.insert(0, str(W / "app"))  # -I leaves the script's folder off the path
     import export_json
-    print("page data: %d topic and %d member files in app/static/data" % export_json.export())
+    print("page data: %d topic and %d member files in %s" % (*export_json.export(), export_json.OUT))
     print("campaign money is a separate step, run after this one: python3 -I app/build_money.py")

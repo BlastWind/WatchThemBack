@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrackVA: how Virginia's legislators voted and who funded them</title>
+<title>TrackVA: how legislators voted and who funded them</title>
 <link rel="stylesheet" href="/v3.css">
 </head>
 <body>
 <a class="skip" href="#app">Skip to the page</a>
 <header class="top">
-  <a class="brand" href="#/">TrackVA</a>
-  <nav id="nav" aria-label="Main"><a href="#/">Money web</a><a href="#/bills">Bills</a><a href="#/members">Members</a><a href="#/topics">Topics</a><a href="#/funders">Funders</a></nav>
-  <form id="search" role="search">
+  <a class="brand" href="#/" title="Every government">TrackVA</a>
+  <nav id="nav" aria-label="Main" hidden><a data-p="">Money web</a><a data-p="bills">Bills</a><a data-p="members">Members</a><a data-p="topics">Topics</a><a data-p="funders">Funders</a></nav>
+  <form id="search" role="search" hidden>
     <label class="hide" for="q">Search members, bills, topics, donors or your address</label>
     <input id="q" type="search" autocomplete="off" placeholder="Search a member, bill, donor or your address" maxlength="200">
     <kbd aria-hidden="true">/</kbd>
     <ul id="results" hidden></ul>
   </form>
-  <span class="session">2026 session · Virginia</span>
+  <span id="where"></span>
 </header>
 <p id="said" role="status"></p>
 <main id="app"></main>

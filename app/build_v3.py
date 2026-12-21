@@ -13,7 +13,7 @@ from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I leaves the script's folder off the path
 import build_db  # noqa: E402
 
-D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'static', 'data')
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 
 
 def iso(d):

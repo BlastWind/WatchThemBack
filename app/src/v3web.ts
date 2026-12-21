@@ -2,7 +2,7 @@
 // Senate inside), and a line for each gift from the donors in view. Lines follow the list as it scrolls.
 // A match of money and seats, never a cause.
 import { h, s, flat, db, get, usd, usdK, pct, plural, cap, num, share, shares, face, mark, partyBar, partyChip, bar, track, fold, link, memberHref, funderHref,
-  title, sourceMoney, sourceVotes, kindsBar, ROLE, type Kid, type Member, type FunderRow, type FunderPage, type View, type Dir } from './v3lib.js';
+  title, sourceMoney, sourceVotes, kindsBar, ROLE, govHref, here, type Kid, type Member, type FunderRow, type FunderPage, type View, type Dir } from './v3lib.js';
 
 interface Gift { m: Member; total: number; gifts: number; first: string; last: string }
 interface FNode { id: string; name: string; kind: string; spellings: number; total: number; toD: number; to: Gift[] }
@@ -10,7 +10,7 @@ interface Gifts { members: string[]; gifts: Record<string, [number, number][]> }
 interface Pair { f: FunderRow; m: Member; amt: number }
 const ROW = 40, HEAD = 48; // heights of a donor row and of the list's search bar, as the stylesheet sets them
 const state = { focus: '', picked: '', last: 'funder' as 'funder' | 'member' };
-let byF: Map<string, Pair[]> | null = null, byM = new Map<string, Pair[]>();
+let byF: Map<string, Pair[]> | null = null, byM = new Map<string, Pair[]>(), byGov = ''; // byGov: the government these were built for
 
 async function node(id: string): Promise<FNode> {
   const f = await get<FunderPage>('funder/' + id);
@@ -41,7 +41,9 @@ const clamp = (v: number, lo: number, hi: number): number => Math.max(lo, Math.m
 const PARTY_ORDER = (p: string): number => p === 'D' ? 0 : p === 'R' ? 2 : 1; // any other party sits between the two, at the bottom of the ring
 
 export async function web(focusId: string): Promise<View> {
-  if (!byF) {
+  if (!byF || byGov !== here.gov) {
+    Object.assign(state, { focus: '', picked: '', last: 'funder' }); // ids from another government mean nothing here
+    byGov = here.gov;
     const g = await get<Gifts>('v3-gifts'), members = g.members.map(id => db.member.get(id));
     byF = new Map(); byM = new Map();
     for (const f of db.site.funders) {
@@ -176,7 +178,7 @@ export async function web(focusId: string): Promise<View> {
     h('section', { class: 'stage', 'aria-label': 'Donors and the members they gave to' },
       h('header', { class: 'whead' }, h('h1', { tabindex: -1 }, 'Money web')), canvas,
       h('div', { class: 'wkey' }, status, h('span', null, h('i', { class: 'key pD' }), 'Democrat'), h('span', null, h('i', { class: 'key pR' }), 'Republican'), h('span', null, 'Outer ring House, inner ring Senate'),
-        h('span', null, 'A line is money given since ' + db.site.period.from.slice(0, 4) + '; thicker is more'), link('#/funders', 'Donors as a table'))), panel) };
+        h('span', null, 'A line is money given since ' + db.site.period.from.slice(0, 4) + '; thicker is more'), link(govHref('funders'), 'Donors as a table'))), panel) };
 }
 
 function funderPanel(f: FNode): Kid {

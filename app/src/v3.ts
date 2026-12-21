@@ -3,9 +3,10 @@
 // Wording stays neutral: what was voted, what was given, never why.
 import { h, flat, db, get, load, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, funderHref, billHref, link, out, icon, title, face, who, partyChip, partyBar, tallyBar, bar, track, statePill, tone, label, billRow,
-  tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics,
-  type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View } from './v3lib.js';
+  tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref,
+  type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov } from './v3lib.js';
 import { web } from './v3web.js';
+import { readStars, toggleStar, addList, toggleInList, dropList, listName, type Stars } from './v3stars.js';
 
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | '';
 interface Tally { yeas: number; nays: number; by_party: Split; date: string; lis_url: string }
@@ -70,7 +71,7 @@ async function bill(key: string, tab: string): Promise<View> {
     h('section', null, out(b.lis_url, 'This bill on LIS', icon('ext'))));
 
   return { title: name + ': ' + b.title, body: [
-    h('header', { class: 'head' }, crumbs(['Bills', '#/bills'], [name]),
+    h('header', { class: 'head' }, crumbs(['Bills', govHref('bills')], [name]),
       h('h1', { tabindex: -1 }, b.title, ' ', h('span', { class: 'hnum' }, name)),
       h('p', { class: 'meta' }, statePill(o?.outcome || null), h('span', null, patron ? link(memberHref(patron), title(patron)) : b.patron?.name || 'Patron not found', ' introduced it', b.introduced ? ' ' + day(b.introduced, true) : '',
         ' · ' + plural(b.history.length, 'step') + ' · ' + plural(rolls.length, 'recorded vote'), o?.date ? ' · last action ' + day(o.date, true) : ''))),
@@ -181,7 +182,7 @@ async function member(id: string, tab: string): Promise<View> {
   const patroned = (): Kid => introduced.length ? [h('p', { class: 'sub' }, plural(introduced.length, 'bill') + ' introduced as chief patron and placed on a topic; ' + introduced.filter(b => b[3] === 'became law').length + ' became law.'),
     h('div', { class: 'box flush' }, h('ul', { class: 'list' }, fold(introduced.map(billRow), 30, 'bills'))), sourceVotes()] : h('p', { class: 'blank' }, 'No bill placed on a topic names this member as chief patron.');
   const body = tab === 'breaks' ? breaks() : tab === 'money' ? await money() : tab === 'bills' ? patroned() : await overview();
-  return { title: m.name, body: [crumbs(['Members', '#/members'], [m.name]),
+  return { title: m.name, body: [crumbs(['Members', govHref('members')], [m.name]),
     h('div', { class: 'profile' }, col, h('div', { class: 'main' }, tabs(memberHref(m), tab, [['', 'Overview'], ['breaks', 'Broke with party', m.breaks], ['money', 'Money'], ['bills', 'Bills', introduced.length]]), body))] };
 }
 
@@ -230,7 +231,7 @@ async function topic(id: string): Promise<View> {
     h('small', null, b.title, b.outcome ? ' · ' + cap(b.outcome) : '', b.via ? [' · from the narrower topic ', link(topicHref(b.via.id), b.via.question)] : null),
     h('span', { class: 'tallies' }, (['House', 'Senate'] as Body[]).map(body => b.votes[body] ? h('a', { class: 'tally', href: b.votes[body]!.lis_url, rel: 'noopener', title: 'Roll call on LIS' }, h('span', { class: 'mono' }, body + ' ' + b.votes[body]!.yeas + '–' + b.votes[body]!.nays), tallyBar(b.votes[body]!)) : null))));
   return { title: t.question, body: [
-    h('header', { class: 'head' }, crumbs(['Topics', '#/topics'], [t.id]), h('h1', { tabindex: -1 }, t.question),
+    h('header', { class: 'head' }, crumbs(['Topics', govHref('topics')], [t.id]), h('h1', { tabindex: -1 }, t.question),
       h('p', { class: 'labels' }, d.subjects.map(x => label(x.name)), d.parent ? h('span', null, 'Part of ', link(topicHref(d.parent.id), d.parent.question)) : null)),
     h('div', { class: 'ends' }, h('div', { class: 'box' }, label('End A', undefined, 'eA'), h('p', null, cap(t.end_a))), h('div', { class: 'box' }, label('End B', undefined, 'eB'), h('p', null, cap(t.end_b)))),
     box([h('b', null, 'Where each member stands'), seg('Chamber', [['House', 'House'], ['Senate', 'Senate']], topicBody, v => { topicBody = v; route(); })], view),
@@ -262,6 +263,47 @@ function funders(): View {
     h('div', { class: 'box flush' }, h('ol', { class: 'list' }, fold(rows, 40, 'funders'))), sourceMoney()] };
 }
 
+// ---- governments ----
+// Stars and lists live in this browser only (v3stars.ts). Each change redraws the page and puts focus back where it was.
+const STARS = 'trackva-stars';
+const govState = { show: 'all' };
+let menuOpen = '', refocus = '';
+const stars = (): Stars => readStars(localStorage.getItem(STARS));
+function keep(s: Stars, focus: string): void { localStorage.setItem(STARS, JSON.stringify(s)); refocus = focus; route(); }
+const starButton = (g: Gov, st: Stars, id: string): HTMLElement => {
+  const on = st.stars.includes(g.id);
+  return h('button', { type: 'button', class: 'btn star', id, 'aria-pressed': String(on), title: on ? 'Unstar ' + g.name : 'Star ' + g.name, onclick: () => keep(toggleStar(stars(), g.id), id) }, icon('star'), on ? 'Starred' : 'Star');
+};
+function listMenu(g: Gov, st: Stars): HTMLElement {
+  const make = (e: Event): void => {
+    e.preventDefault();
+    const name = listName(((e.target as HTMLFormElement).elements.namedItem('list') as HTMLInputElement).value);
+    const s = addList(stars(), name), has = s.lists.some(l => l.name.toLowerCase() === name.toLowerCase() && l.ids.includes(g.id));
+    if (name) keep(has ? s : toggleInList(s, name, g.id), 'new-' + g.id);
+  };
+  return h('details', { class: 'lists', open: menuOpen === g.id, ontoggle: (e: Event) => { const open = (e.target as HTMLDetailsElement).open; if (open || menuOpen === g.id) menuOpen = open ? g.id : ''; } },
+    h('summary', { class: 'btn' }, 'Lists'),
+    h('div', { class: 'menu' }, h('p', { class: 'sub' }, 'Add ' + g.name + ' to a list'),
+      st.lists.map((l, i) => h('label', null, h('input', { type: 'checkbox', id: 'in-' + g.id + '-' + i, checked: l.ids.includes(g.id), onchange: () => keep(toggleInList(stars(), l.name, g.id), 'in-' + g.id + '-' + i) }), ' ' + l.name)),
+      h('form', { onsubmit: make }, h('input', { name: 'list', id: 'new-' + g.id, maxlength: 40, placeholder: 'New list', 'aria-label': 'Name of a new list' }), h('button', { type: 'submit', class: 'btn' }, 'Create'))));
+}
+function governments(): View {
+  const st = stars(), list = st.lists.find(l => 'list:' + l.name === govState.show);
+  if (govState.show !== 'all' && govState.show !== 'starred' && !list) govState.show = 'all';
+  const shown = govs.filter(g => govState.show === 'all' || (govState.show === 'starred' ? st.stars : list!.ids).includes(g.id));
+  const cards = shown.map(g => h('article', { class: 'box gov', 'data-text': g.name + ' ' + g.level + ' ' + (g.parent?.name || '') + ' ' + g.body },
+    h('header', null, h('span', null, link('#/' + g.id, h('b', null, g.name)), h('small', null, ' ' + cap(g.level) + (g.parent ? ' · within ' + g.parent.name : '')))),
+    h('p', null, g.body + ', ' + g.session),
+    h('p', { class: 'govbar' }, starButton(g, st, 'star-' + g.id), listMenu(g, st), out(g.download, icon('down'), 'Download data'))));
+  return { title: 'Governments', body: [
+    pageHead('Governments', 'Pick a government to see how its legislators voted and who funded them. Each is analysed on its own, and only the one you open is downloaded.'),
+    h('div', { class: 'toolbar' }, filterBox('Find a government', () => cards),
+      seg('Show', [['all', 'All ' + govs.length], ['starred', 'Starred ' + st.stars.length], ...st.lists.map(l => ['list:' + l.name, l.name + ' ' + l.ids.length] as [string, string])], govState.show, v => { govState.show = v; route(); }),
+      list ? h('button', { type: 'button', class: 'btn', onclick: () => { if (confirm('Delete the list "' + list.name + '"? The stars stay.')) { govState.show = 'all'; keep(dropList(stars(), list.name), ''); } } }, 'Delete this list') : null),
+    cards.length ? h('div', { class: 'govs' }, cards) : h('p', { class: 'blank' }, govState.show === 'starred' ? 'Nothing starred yet. Press Star on a government.' : 'This list is empty. Add a government to it from its Lists button.'),
+    h('p', { class: 'source' }, 'Stars and lists are kept in this browser only. Downloads are the files this site shows for that government, as one .tar.gz from the project\'s GitHub releases.')] };
+}
+
 // ---- search ----
 const q = document.getElementById('q') as HTMLInputElement, results = document.getElementById('results')!, said = document.getElementById('said')!;
 type Hit = { href?: string; run?: () => void; kind: string; text: string; sub?: string };
@@ -269,7 +311,7 @@ function find(text: string): Hit[] {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean), has = (t: string): boolean => words.every(w => t.toLowerCase().includes(w));
   if (!words.length) return [];
   const compact = text.toUpperCase().replace(/\s+/g, ''), hits: Hit[] = [];
-  if (/^\d+\s+\S+.*\s\S+/.test(text.trim())) hits.push({ run: () => lookup(text), kind: 'Address', text: 'Find the legislators for ' + text.trim(), sub: 'Sent to the U.S. Census geocoder and Virginia\'s Who\'s My Legislator. Not saved.' });
+  if (govs.find(g => g.id === here.gov)?.lookup && /^\d+\s+\S+.*\s\S+/.test(text.trim())) hits.push({ run: () => lookup(text), kind: 'Address', text: 'Find the legislators for ' + text.trim(), sub: 'Sent to the U.S. Census geocoder and Virginia\'s Who\'s My Legislator. Not saved.' });
   hits.push(...db.site.members.filter(m => has(m.name)).slice(0, 5).map(m => ({ href: memberHref(m), kind: ROLE[m.body], text: m.name, sub: partyWord(m.party) + ', district ' + m.district })));
   hits.push(...db.bills.filter(b => b[0] === compact).concat(db.bills.filter(b => b[0] !== compact && has(b[2])).slice(0, 3)).slice(0, 4).map(b => ({ href: billHref(b[0]), kind: 'Bill', text: billName(b[0]), sub: b[2] })));
   hits.push(...db.topics.topics.filter(t => has(t.question)).slice(0, 4).map(t => ({ href: topicHref(t.id), kind: 'Topic', text: t.question })));
@@ -292,7 +334,7 @@ async function lookup(address: string): Promise<void> {
   if (got.error || !got.delegate || !got.senator) { said.textContent = got.error || 'The lookup gave an answer we could not read. Search by name instead.'; return; }
   localStorage.setItem('trackva-pin', JSON.stringify({ delegate: got.delegate, senator: got.senator })); // the two members only; the address is never stored
   said.textContent = 'Found: ' + got.delegate.name + ' and ' + got.senator.name + '.';
-  if (location.hash === '#/members') route(); else location.hash = '#/members';
+  if (location.hash === govHref('members')) route(); else location.hash = govHref('members');
 }
 q.addEventListener('input', showResults);
 q.addEventListener('focus', () => { if (q.value.trim()) showResults(); });
@@ -309,30 +351,48 @@ document.addEventListener('keydown', e => { // "/" jumps to the search box, as o
 });
 
 // ---- shell ----
-const app = document.getElementById('app')!;
+// Addresses: #/ lists the governments; #/<government>/<page>/<id>/<tab> is a page of one government.
+const app = document.getElementById('app')!, nav = document.getElementById('nav')!, search = document.getElementById('search')!, where = document.getElementById('where')!;
 const HOME: Record<string, string> = { '': '', funder: '', funders: 'funders', bill: 'bills', bills: 'bills', member: 'members', members: 'members', topic: 'topics', topics: 'topics' };
-let turn = 0, last = '';
+let govs: Gov[] = [], turn = 0, last = '';
+const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, lede)) });
+/** The top bar: a government's views and search inside one, nothing but the brand on the list of governments. */
+function topBar(gov: Gov | undefined, name: string): void {
+  nav.hidden = search.hidden = !gov;
+  for (const a of nav.querySelectorAll<HTMLAnchorElement>('a')) { a.href = govHref(a.dataset.p); a.setAttribute('aria-current', String(a.dataset.p === (HOME[name] ?? 'none'))); }
+  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, gov.session + ' · ' + gov.name), starButton(gov, stars(), 'star-top')] : []));
+}
 async function route(): Promise<void> {
-  const mine = ++turn, [, name = '', arg = '', extra = ''] = location.hash.split('/').map(decodeURIComponent);
-  for (const a of document.querySelectorAll<HTMLAnchorElement>('#nav a')) a.setAttribute('aria-current', String(a.getAttribute('href') === '#/' + (HOME[name] ?? 'none')));
-  let view: View;
+  const mine = ++turn, [, g = '', name = '', arg = '', extra = ''] = location.hash.split('/').map(decodeURIComponent);
+  if (Object.hasOwn(HOME, g) && g) { location.replace('#/us-va/' + location.hash.slice(2)); return; } // links made before there were several governments were all Virginia's
+  const gov = govs.find(x => x.id === g);
+  let view: View, loaded = false;
   try {
-    view = name === 'member' ? await member(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg) : name === 'funder' ? await web(arg)
-      : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === '' ? await web('') : (() => { throw new Error('no page'); })();
+    if (!g) view = governments();
+    else if (!gov) view = notFound(['No government with that id. ', link('#/', 'See every government'), '.']);
+    else {
+      await load(gov.id);
+      loaded = true;
+      view = name === 'member' ? await member(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg) : name === 'funder' ? await web(arg)
+        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === '' ? await web('') : (() => { throw new Error('no page'); })();
+    }
   } catch {
-    view = { title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, 'The link may be old. ', link('#/', 'Start from the money web'), ' or use the search above.')) };
+    view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('#/', 'See every government'), '.'])
+      : notFound(['The link may be old. ', link(govHref(), 'Start from the money web'), ' or use the search above.']);
   }
   if (mine !== turn) return; // a newer page was asked for while this one loaded
-  const same = last === name + '/' + arg; // a tab or a filter of the same page: stay where the reader is
-  last = name + '/' + arg;
+  topBar(gov, name);
+  const same = last === g + '/' + name + '/' + arg; // a tab or a filter of the same page: stay where the reader is
+  last = g + '/' + name + '/' + arg;
   const swap = (): void => {
     results.hidden = true;
     app.classList.toggle('wide', !!view.wide);
     app.replaceChildren(...flat(view.body));
     document.title = view.title + ' | TrackVA';
     if (!same) { scrollTo(0, 0); app.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true }); }
+    if (refocus) { document.getElementById(refocus)?.focus(); refocus = ''; }
   };
   if ('startViewTransition' in document && !same && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap); else swap();
 }
-load().then(() => { addEventListener('hashchange', route); route(); },
-  () => app.replaceChildren(h('header', { class: 'head' }, h('h1', null, 'The data has not been built yet.'), h('p', { class: 'lede' }, 'Run python3 -I app/build_v2.py and python3 -I app/build_v3.py, then reload this page.'))));
+fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; addEventListener('hashchange', route); route(); },
+  () => app.replaceChildren(h('header', { class: 'head' }, h('h1', null, 'The list of governments could not be loaded.'), h('p', { class: 'lede' }, 'Reload the page to try again.'))));

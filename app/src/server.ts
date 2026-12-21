@@ -57,7 +57,7 @@ async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> 
   } catch {
     return send(res, 400, { error: 'bad request' });
   }
-  const roster: Roster = JSON.parse(await readFile(join(STATIC, 'data', 'roster.json'), 'utf8'));
+  const roster: Roster = JSON.parse(await readFile(join(STATIC, 'data', 'us-va', 'roster.json'), 'utf8'));
   send(res, ...(await lookup(address, roster)));
 }
 

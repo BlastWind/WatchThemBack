@@ -1,16 +1,16 @@
-"""Summarise the page data (members with photos, money and direction counts; the largest funders): static/data/lab.json.
+"""Summarise the page data (members with photos, money and direction counts; the largest funders): static/data/us-va/lab.json.
 The design lab page that first used it is gone; app/build_v2.py builds on this summary for the site.
 Reads only what app/export_json.py and app/build_money.py already wrote; adds no new judgment.
 Run: python3 -I app/build_lab.py"""
 import glob, json, os, shutil
 
-D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'static', 'data')
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 load = lambda *p: json.load(open(os.path.join(D, *p), encoding='utf-8'))
 PHOTOS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'samples', '08_rosters', 'raw', 'photos')  # scripts/roster_fetch.py photos
 TOP_FUNDERS = 120  # ponytail: the web shows the largest givers only; raise or page it if the lab becomes the product
 
 def copy_photos():
-    """Copy each downloaded official photo to static/data/photos/<member id>.<ext>; returns {member id: file name}."""
+    """Copy each downloaded official photo to static/data/us-va/photos/<member id>.<ext>; returns {member id: file name}."""
     out = os.path.join(D, 'photos')
     os.makedirs(out, exist_ok=True)
     names = {}

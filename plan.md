@@ -520,8 +520,10 @@ Each step ends with something the user can check. Nothing here adds a second gov
 
 ### Still to decide (the agent's recommendation first)
 
-1. **"Nearly all" in the naming rule.** The raters read it as 80% in one batch and 85% in the others; 85% unless
-   the user says otherwise (asked on the decision page).
+1. **How data is published.** One repository; each government's data as dated GitHub release files, never
+   overwritten; a `catalog.json` listing them (the agent's recommendation, 2026-12-20, not yet answered).
+2. **A query service.** Not now: pages stay static files, one folder per government. Revisit when search across
+   every donor or the chat needs it (the agent's recommendation, 2026-12-20).
 
 Decided since (the user, 2026-12-20):
 - **Each government is analysed on its own.** The reader picks one government: the federal government, Virginia's
@@ -553,6 +555,21 @@ Decided since (the user, 2026-12-20):
   dollars (`merged_from`, `funder_merge`; checked in `app/test_money.py`).
 - **Licences.** MIT for the code. CC BY 4.0 for what this project makes (labels, rulings, topic wording). Each
   government's own terms for its facts, recorded in `record.md`. No licence file has been added yet.
+- **The naming rule, final form** (the user on the decision page, 2026-12-20: "always the organization. Just make
+  sure the children organizations are recorded. Also, if the PAC is in the name and is the parent organization,
+  definitely still record it as such."): the organisation's name, whatever share came under the PAC; the PAC's own
+  name only when the PAC is itself the organisation. This replaces "nearly all" above.
+- **Several governments in the app, one at a time** (the user, 2026-12-20: "the current, money bill, that whole view
+  that we have right now is just the view for one government. And you should only be able to see one of them";
+  "make sure that we don't fetch a jurisdiction's data unless we need it"). The site opens on a list of governments
+  (`app/static/governments.json`); `#/<government>/...` is one government's pages; page data lives in
+  `app/static/data/<government>/` and only the open government's folder is downloaded. Links made before this, all
+  Virginia's, are sent to `#/us-va/...`.
+- **Star, list and download a government, as on GitHub** (the user, 2026-12-20). Stars and lists are kept in the
+  reader's browser (there are no accounts, so they do not follow a reader to another device). Starring is
+  per-government; filing one in a list stars it, and unstarring takes it out of every list. Download is one
+  `.tar.gz` per government from the `data` release (`npm run publish-data` makes `data-<government>.tar.gz`); for
+  now it holds the page data, and later the dated standard tables.
 - **Funder merges get a second pass with two raters, and two raters pick the name a merged funder is shown under.**
   The other names stay on the funder. Run of 2026-12-20: `data/money/merge_second_pass/`, written up in
   `data/money/METHOD.md`.

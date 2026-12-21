@@ -1,4 +1,4 @@
-"""Write the JSON files the page reads, from app/trackva.db into app/static/data/.
+"""Write the JSON files the page reads, from app/trackva.db into app/static/data/us-va/ (one folder per government).
 
 Run by app/build_db.py. The TypeScript server only serves these files; which end a vote moved toward is
 decided here, as part of the data build.
@@ -8,7 +8,7 @@ from pathlib import Path
 
 APP = Path(__file__).resolve().parent
 DB = APP / "trackva.db"
-OUT = APP / "static" / "data"
+OUT = APP / "static" / "data" / "us-va"  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 BODIES = ("House", "Senate")
 SAFE_ID = re.compile(r"[A-Za-z0-9-]+")  # ids become file names
 

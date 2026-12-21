@@ -37,20 +37,34 @@ export interface BillPage { number: string; title: string; lis_url: string; summ
   history: [date: string, chamber: string, text: string, roll: string][]; rolls: Record<string, Roll> }
 export interface FunderPage { id: string; name: string; kind: string; status: string; spellings: string[]; gave_to: { member_id: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 export type View = { title: string; body: Kid; wide?: boolean };
+/** One government the site has data for (static/governments.json). */
+export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; lookup: boolean; download: string }
 
 export const db = { site: null as unknown as Site, topics: null as unknown as Topics, meta: null as unknown as Meta, bills: [] as BillRow[],
   member: new Map<string, Member>(), topic: new Map<string, TopicCard>(), bill: new Map<string, BillRow>(), usable: [] as boolean[] };
+/** The government being looked at. Every data file, link and photo below is under its id, so one government's data
+ *  is only downloaded when that government is opened. */
+export const here = { gov: '' };
 const cache = new Map<string, Promise<unknown>>();
 export function get<X>(path: string): Promise<X> {
-  if (!cache.has(path)) cache.set(path, fetch('/data/' + path + '.json').then(r => { if (!r.ok) throw new Error(path); return r.json(); }));
-  return cache.get(path) as Promise<X>;
+  const url = '/data/' + here.gov + '/' + path + '.json';
+  if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(path); return r.json(); }));
+  return cache.get(url) as Promise<X>;
 }
 const ENOUGH = 10; // a direction is shown only when the median member has this many counted votes on it
-export async function load(): Promise<void> {
-  const [site, topics, meta, bills] = await Promise.all([get<Site>('v2'), get<Topics>('topics'), get<Meta>('meta'), get<BillRow[]>('v3-bills')]);
-  Object.assign(db, { site, topics, meta, bills });
-  db.member = new Map(site.members.map(m => [m.id, m])); db.topic = new Map(topics.topics.map(t => [t.id, t])); db.bill = new Map(bills.map(b => [b[0], b]));
-  db.usable = site.directions.map((_, d) => median(site.members.map(m => m.dirs[d][0] + m.dirs[d][1])) >= ENOUGH);
+let loading = { gov: '', done: Promise.resolve() };
+/** Make `gov` the government in view and load its summary files; a no-op when it already is. */
+export function load(gov: string): Promise<void> {
+  if (loading.gov === gov) return loading.done;
+  here.gov = gov;
+  const done = Promise.all([get<Site>('v2'), get<Topics>('topics'), get<Meta>('meta'), get<BillRow[]>('v3-bills')]).then(([site, topics, meta, bills]) => {
+    if (here.gov !== gov) return; // another government was opened while this one loaded
+    Object.assign(db, { site, topics, meta, bills });
+    db.member = new Map(site.members.map(m => [m.id, m])); db.topic = new Map(topics.topics.map(t => [t.id, t])); db.bill = new Map(bills.map(b => [b[0], b]));
+    db.usable = site.directions.map((_, d) => median(site.members.map(m => m.dirs[d][0] + m.dirs[d][1])) >= ENOUGH);
+  });
+  loading = { gov, done };
+  return done;
 }
 
 // ---- words and numbers ----
@@ -74,10 +88,12 @@ export const share = (m: Member, d: number): number | null => { const [a, b] = m
 export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.site.members.filter(keep).map(m => share(m, d)).filter((v): v is number => v != null);
 
 // ---- addresses ----
-export const memberHref = (m: { id: string }): string => '#/member/' + encodeURIComponent(m.id);
-export const topicHref = (id: string): string => '#/topic/' + encodeURIComponent(id);
-export const funderHref = (id: string): string => '#/funder/' + encodeURIComponent(id);
-export const billHref = (key: string): string => '#/bill/' + encodeURIComponent(key.replace(/\s/g, ''));
+/** An address inside the government in view: govHref('bills') is '#/us-va/bills'. */
+export const govHref = (path = ''): string => '#/' + here.gov + (path ? '/' + path : '');
+export const memberHref = (m: { id: string }): string => govHref('member/' + encodeURIComponent(m.id));
+export const topicHref = (id: string): string => govHref('topic/' + encodeURIComponent(id));
+export const funderHref = (id: string): string => govHref('funder/' + encodeURIComponent(id));
+export const billHref = (key: string): string => govHref('bill/' + encodeURIComponent(key.replace(/\s/g, '')));
 export const link = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href }, kids);
 export const out = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href, class: 'out', rel: 'noopener' }, kids);
 
@@ -89,6 +105,8 @@ const ICONS: Record<string, string> = {
   vote: 'M3 2.5h10a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Zm3.9 7.9 4.5-4.5-1-1-3.5 3.5-1.5-1.5-1 1 2.5 2.5Z',
   dot: 'M8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
   ext: 'M9 2.5h4.5V7h-1.4V4.9L7.7 9.3l-1-1 4.4-4.4H9V2.5ZM3.5 4h3v1.4H4.9v5.7h5.7V9.5H12v3H3.5V4Z',
+  star: 'M8 1.2l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.9l-4.2 2.3.8-4.7-3.4-3.3 4.7-.7L8 1.2Z',
+  down: 'M7.3 2h1.4v6.6l2.4-2.4 1 1L8 11.3 3.9 7.2l1-1 2.4 2.4V2ZM3 12.6h10V14H3v-1.4Z',
   search: 'M7 2.5a4.5 4.5 0 0 1 3.6 7.2l3 3-1 1-3-3A4.5 4.5 0 1 1 7 2.5Zm0 1.4a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Z',
 };
 export const icon = (name: string): SVGElement => s('svg', { class: 'ic', viewBox: '0 0 16 16', 'aria-hidden': 'true' }, s('path', { d: ICONS[name], 'fill-rule': 'evenodd' }));
@@ -99,7 +117,7 @@ const initials = (name: string): string => name.replace(/"[^"]*"/g, '').split(/[
 /** A member's face in a ring of their party's colour. The party letter is always in the text beside or under it. */
 export function face(m: Member, opts: { link?: boolean; note?: string } = {}): HTMLElement {
   const label = title(m) + ' (' + m.party + ')' + (opts.note ? ', ' + opts.note : '');
-  const inner = m.photo ? h('img', { src: '/data/photos/' + m.photo, alt: '', loading: 'lazy' }) : h('span', { 'aria-hidden': 'true' }, initials(m.name));
+  const inner = m.photo ? h('img', { src: '/data/' + here.gov + '/photos/' + m.photo, alt: '', loading: 'lazy' }) : h('span', { 'aria-hidden': 'true' }, initials(m.name));
   return opts.link === false ? h('span', { class: 'face p' + m.party, role: 'img', 'aria-label': label }, inner)
     : h('a', { class: 'face p' + m.party, href: memberHref(m), title: label, 'aria-label': label }, inner);
 }
@@ -180,6 +198,7 @@ export function seg<T extends string>(name: string, options: [T, string][], curr
 }
 export const box = (heading: Kid, ...kids: Kid[]): HTMLElement => h('section', { class: 'box' }, heading ? h('header', null, heading) : null, kids);
 export const sourceVotes = (): HTMLElement => h('p', { class: 'source' }, 'Votes: roll calls of the ' + db.meta.session + ', from the ', out(db.meta.source_url, db.meta.source_name), ', retrieved ' + db.meta.retrieved + '.');
+// shortcut: names Virginia's money source; move it into each government's meta.json when a second government has money.
 export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out('https://apps.elections.virginia.gov/SBE_CSV/CF/', 'Virginia Department of Elections'),
   ', ' + db.site.period.from + ' to ' + db.site.period.to + '. Donor names were matched by rule and have not been checked by a person.');
 export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters and have not been checked by a person.');

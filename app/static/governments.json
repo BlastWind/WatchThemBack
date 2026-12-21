@@ -1,0 +1,15 @@
+{
+  "about": "Every government the site has data for. The page downloads only static/data/<id>/ for the one being opened. Ids follow Open Civic Data (us, us-va, us-va-fairfax); parent records where a government sits.",
+  "governments": [
+    {
+      "id": "us-va",
+      "name": "Virginia",
+      "level": "state",
+      "parent": { "id": "us", "name": "United States" },
+      "body": "General Assembly",
+      "session": "2026 session",
+      "lookup": true,
+      "download": "https://github.com/BlastWind/TrackVA/releases/download/data/data-us-va.tar.gz"
+    }
+  ]
+}

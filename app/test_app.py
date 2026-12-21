@@ -116,11 +116,11 @@ assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senat
 app = Path(__file__).resolve().parent
 # Checked in our own wording (the page and the topic wording), not in bill titles, which are LIS's text.
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
-PAGE = [app / "src" / n for n in ("v3.ts", "v3lib.ts", "v3web.ts")]
+PAGE = [app / "src" / n for n in ("v3.ts", "v3lib.ts", "v3web.ts", "v3stars.ts")]
 for f in PAGE + [app / "static/index.html"]:
     assert not BANNED.search(f.read_text()), f
 import json  # noqa: E402
-for t in json.loads((app / "static/data/topics.json").read_text())["topics"]:
+for t in json.loads((server.OUT / "topics.json").read_text())["topics"]:
     assert not BANNED.search(" ".join((t["question"], t["end_a"], t["end_b"]))), t["id"]
 assert not any("innerHTML" in f.read_text() for f in PAGE)
 
@@ -187,13 +187,13 @@ for name in ("T01", next(iter(con.execute("SELECT id FROM topic ORDER BY id DESC
     assert all(c["motion"] in ("report", "kill", "other") and c["name"] for bill in t["bills"] for c in bill["committee"])
 assert server.api_topic(server.db(), {"id": "nope' OR 1=1"}) is None
 # The exported files are what the functions above return.
-data = app / "static/data"
+data = server.OUT
 assert json.loads((data / "topic/T01.json").read_text()) == server.plain(server.api_topic(server.db(), {"id": "T01"}))
 assert len(list((data / "member").iterdir())) == one("SELECT COUNT(*) FROM member") == len(json.loads((data / "roster.json").read_text()))
 print(f"all checks pass ({printed} roll calls with a printed tally compared)")
 
 # The party split shown beside each tally adds up to the tally (it is counted from the same named votes).
-for _f in (Path(__file__).resolve().parent / "static/data/topic").glob("*.json"):
+for _f in (server.OUT / "topic").glob("*.json"):
     for _b in json.loads(_f.read_text())["bills"]:
         for _t in list(_b.get("votes", {}).values()) + _b.get("committee", []):
             _s = _t["by_party"]
