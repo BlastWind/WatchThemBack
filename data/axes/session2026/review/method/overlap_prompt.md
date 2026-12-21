@@ -2,7 +2,7 @@
 
 Date: 2026-12-18. One model, one pass. Its output is a suggestion for the user's ruling, never applied by itself
 (plan.md: each merge is the user's ruling). Input: review/overlap_candidates.csv (built by
-raters/topic_overlaps.py). Output: review/overlap_suggestions.csv.
+scripts/topic_overlaps.py). Output: review/overlap_suggestions.csv.
 
 ---
 

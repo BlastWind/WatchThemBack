@@ -4,7 +4,7 @@ Date: 2026-12-19. TWO model raters, each blind to the other and to the earlier o
 (overlap_suggestions.csv), by the user's decision: "You can make the decision on which to merge into by using two
 rater subagents, only leave the ones that both didn't agree on, to me." A pair is merged only when both raters say
 "same" and agree on the home subject and on whether the ends line up. Every other disagreement goes to the user.
-Input: review/overlap_candidates.csv (built by raters/topic_overlaps.py). Output: review/raters/rater_{n}.csv.
+Input: review/overlap_candidates.csv (built by scripts/topic_overlaps.py). Output: review/raters/rater_{n}.csv.
 
 ---
 

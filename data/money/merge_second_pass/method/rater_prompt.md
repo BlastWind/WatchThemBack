@@ -2,7 +2,7 @@
 
 Date: 2026-12-20. TWO blind raters, by the user's decision ("there may be worth a different two-rater pass over the
 funder name merge, because right now there are some ones that are obviously the same"). Pairs come from
-`raters/funder_second_pass.py find`: committees and organisations whose names share their distinctive words but
+`scripts/funder_second_pass.py find`: committees and organisations whose names share their distinctive words but
 were under the first search's 0.85 spelling cut-off. The raters see the two names, each one's kind and dollars, and
 why the pair was listed: no ids, addresses or earlier rulings. 75 pairs the user ruled personally in the first pass
 are mixed in unmarked. Rater 1 runs on the session's model and rater 2 on a different model (the agent's choice:
