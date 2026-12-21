@@ -9,7 +9,8 @@ One row is one ruling about two ids:
             narrower   a is a narrower case of b (a's parent is b). Topics only.
             rename     b is a's new name or wording, same meaning. Not merged; recorded for the names table.
   detail    topics, same or narrower: "aligned" (a's end A is toward b's end A) or "flipped"
-  decided_by  who decided: user; user accepted one rater; user took the agent's suggestion; two raters agreed
+  decided_by  who decided: user; user accepted one rater; user took the agent's suggestion; two raters agreed;
+            one rater with web search (the user's choice)
             (the user ruled that agreements apply); agent; follows from other rulings
   basis     the decision as first written, and why
   source    the review file the proposal came from
@@ -72,6 +73,10 @@ def who(text):
         return "user took the agent's suggestion"
     if "one rater" in t and "accepted by the user" in t:
         return "user accepted one rater"
+    if "two raters agreed" in t:
+        return "two raters agreed"
+    if "one rater with web search" in t:
+        return "one rater with web search (the user's choice)"
     if "agent web search at the user's request" in t:
         return "agent (web search, at the user's request)"
     if "(agent" in t:
@@ -212,6 +217,9 @@ def _self_check():
         ("different", "different (y, 2026-12-18)"), ("same", "same (x, 2026-12-19; was different (y, 2026-12-18))")]
     assert who("same") == "user" and who("different (one rater, high confidence; accepted by the user, 2026-12-18)") == "user accepted one rater"
     assert date_of("same (user, 2026-12-17)") == "2026-12-17"
+    assert who("same (two raters agreed, 2026-12-20)") == "two raters agreed"  # not the user's
+    assert who("same (one rater with web search, 2026-12-20)").startswith("one rater")
+    assert who("same (user, decision page, 2026-12-20)") == "user"
 
 
 _self_check()

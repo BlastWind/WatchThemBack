@@ -1,0 +1,47 @@
+{
+ "rule_pac_share": {
+  "value": "",
+  "note": "always the organization. Just make sure the children organizations are recorded. Also, if the PAC is in the name and is the parent organization, definitely still record it as such.",
+  "at": "2026-12-20T23:35:53.649Z"
+ },
+ "pair_funder-28e24414dc_funder-753e9dee70": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-20T23:36:33.995Z"
+ },
+ "pair_funder-f97d65368a_funder-753e9dee70": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-20T23:36:46.078Z"
+ },
+ "pair_funder-ecc285dc98_funder-1f71132e2d": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-20T23:36:48.092Z"
+ },
+ "pair_funder-3c89709006_funder-071da895f5": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-20T23:36:51.260Z"
+ },
+ "pair_funder-f0d21d8660_funder-071da895f5": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-20T23:36:52.187Z"
+ },
+ "pair_funder-5597ef728e_funder-f1145d44aa": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-20T23:37:17.360Z"
+ },
+ "pair_funder-cdee3c8f51_funder-f1145d44aa": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-20T23:37:18.911Z"
+ },
+ "pair_funder-24b27e9f24_funder-1437b42d88": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-20T23:37:29.100Z"
+ }
+}

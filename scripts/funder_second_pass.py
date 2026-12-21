@@ -11,6 +11,7 @@ judging is done by raters through scripts/raters.py (data/money/merge_second_pas
   names  <database> <repo root>   names/groups.csv (committees and organisations) and names/people.csv: every
                                   funder that will have two or more spellings, to pick one
   shown  <repo root>              data/money/shown_names.csv from the names both raters picked
+  final  <repo root>              the one rater's last word on what stayed open: ledger and shown_names.csv
   selfcheck
 """
 import csv, json, re, sqlite3, sys
@@ -199,6 +200,47 @@ def shown(root):
     print(f"{len(rows)} shown names written")
 
 
+def final(root):
+    """The last word on what was still open (the user, 2026-12-20: "one more rater that is web search enabled to make
+    a single conclusion"). Funder questions: pair_ rulings to the ledger; a conflict_ ruled same overturns the
+    earlier "different", after which the pairs held back for crossing it are applied if nothing else blocks them.
+    Names: data/money/shown_names.csv from the two raters' agreed picks, with the one rater's pick wherever it was
+    asked (the splits, and the PAC spellings rechecked under the user's rule)."""
+    f = Path(root) / OUT / "final_rater"
+    tag = f"one rater with web search, {TODAY}"
+    calls = {r["question_id"]: r for r in read(f / "pairs/agreed.csv")}
+    rulings = [(*q.split("_")[1:], r["decision"]) for q, r in calls.items() if q.startswith("pair_")]
+    rulings += [(*q.split("_")[1:], "same") for q, r in calls.items() if q.startswith("conflict_") and r["decision"] == "same"]
+    now = {k: r["relation"] for k, r in LG.current(LG.load(LG.path(root)), "funder").items()}
+    for a, b, _ in rulings:  # a new ruling on a pair replaces the one standing on it (the latest row wins)
+        now.pop((a, b), None)
+        now.pop((b, a), None)
+    safe, held = hold_back(now, rulings)
+    assert not held, f"the rater's calls contradict standing rulings: {held}"
+    added = LG.import_review(LG.path(root), "funder", [(a, b, f"{v} ({tag})") for a, b, v in safe],
+                             f"{OUT}/final_rater/pairs/agreed.csv")
+    # the pairs both raters called the same but that crossed an earlier "different": apply what is now unblocked
+    waiting = [(*r["pair"].split("|"), "same") for r in read(Path(root) / OUT / "held_back.csv")]
+    now = {k: r["relation"] for k, r in LG.current(LG.load(LG.path(root)), "funder").items()}
+    ok, still = hold_back(now, waiting)
+    added_held = LG.import_review(LG.path(root), "funder", [(a, b, f"same (two raters agreed, {TODAY}; held until "
+                                  f"the earlier ruling was settled)") for a, b, _ in ok], f"{OUT}/held_back.csv")
+    LG.groups(LG.load(LG.path(root)), "funder")
+    print(f"ledger: {added} rulings from the one rater; {added_held} held-back pairs now applied; {len(still)} stay "
+          f"apart because the earlier ruling stands")
+    # shown names
+    groups = {r["funder"]: r for r in read(Path(root) / OUT / "names/groups.csv")}
+    picks = {r["funder"]: (r["pick"], "two raters agreed") for r in read(Path(root) / OUT / "names/agreed.csv")}
+    picks.update({r["funder"]: (r["pick"], f"one rater with web search (the user's choice), under the user's naming "
+                                f"rule") for r in read(f / "names/agreed.csv")})
+    rows = [{"funder_id": fid, "shown_name": groups[fid][f"name_{k}"], "decided_by": who, "date": TODAY,
+             "source": f"{OUT}/names/agreed.csv" if who.startswith("two") else f"{OUT}/final_rater/names/agreed.csv"}
+            for fid, (k, who) in sorted(picks.items())]
+    assert all(r["shown_name"] for r in rows), "a pick names an empty slot"
+    write(Path(root) / "data/money/shown_names.csv", ["funder_id", "shown_name", "decided_by", "date", "source"], rows)
+    print(f"shown names: {len(rows)} ({sum(r['decided_by'].startswith('one') for r in rows)} from the one rater)")
+
+
 def _self_check():
     assert core("Dominion Energy Inc. Political Action Committee - Virginia") == ("dominion", "energy")
     assert core("VADPAC") == () and core("Virginia PAC") == ()
@@ -220,4 +262,4 @@ if __name__ == "__main__":
         _self_check()
         print("funder_second_pass.py self-check passes")
     else:
-        {"find": find, "apply": apply, "names": names, "shown": shown}[step](*args)
+        {"find": find, "apply": apply, "names": names, "shown": shown, "final": final}[step](*args)

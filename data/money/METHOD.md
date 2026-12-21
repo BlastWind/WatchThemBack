@@ -395,3 +395,37 @@ a page there: both worked from search results, some of which quote vpap.org. The
 - Left for the user on the decision page: 47 pairs (16 splits, 23 both unsure, 8 held across the two web rounds),
   6 earlier rulings, 88 name splits and 1 rule: 142 questions.
 - `names/groups.csv` is the list the name raters saw and is not regenerated: their picks refer to it by position.
+
+### The user's answers, and one rater's last word on the rest (2026-12-20)
+
+The user answered 8 questions on the decision page (all "same": the Comstock pairs, Realtors PAC, the two Dominion
+Electric PAC pairs, SEIU's Committee on Political Education twice, Ghazala Hashmi's two committees) and gave the
+naming rule in a note: "always the organization. Just make sure the children organizations are recorded. Also, if
+the PAC is in the name and is the parent organization, definitely still record it as such." The 8 went to the ledger
+as the user's (`scripts/decide.py apply`). Then: "For the rest, I would like you to use one more rater that is web
+search enabled to make a single conclusion."
+
+One rater with web search (`merge_second_pass/final_rater/`), not blind: it saw what the earlier raters said and the
+pages they cited, the user's 8 rulings as examples, and had to decide every row.
+- 45 funder questions: 39 pairs (16 same, 23 different) and the 6 earlier "different" rulings that held-back pairs
+  crossed. It overturned 4 (Reynolds American, Amazon twice, Verizon: one parent company) and kept 2 (the national
+  Sierra Club is not its Virginia chapter). With those settled, 15 of the 23 held-back pairs were applied; 8 stay
+  apart.
+- 153 names: the 88 splits and 65 funders where both raters had picked a PAC spelling under the old rule. Shown
+  names now: 732 (579 agreed by two raters, 153 from the one rater). "Virginia Trial Lawyers PAC" is shown as
+  "Virginia Trial Lawyers Association". Every other spelling, and every PAC folded in, stays on the funder.
+- Ledger: 2,876 rows; checks pass. Rows from this rater say "one rater with web search (the user's choice)".
+
+Fixed on the way: `ledger.who` read "(two raters agreed, ...)" as the user, so the 367 rater rulings added earlier
+the same day were labelled "user". Those rows (added on this branch, not yet merged) were corrected to "two raters
+agreed", and a check was added.
+
+Weak points:
+- One rater, not blind, unchecked by a person. Some "same" calls rest on names alone (Juno Fund / Juno PAC, the
+  Sportsmen's Alliance PACs, the bare "Comstock" rows). It reports checking about 11 of the 19 pages it cited; the
+  rest are earlier raters' links it did not reopen.
+- The overturned rulings had been the user's (accepting one rater, 2026-12-18) or the agent's web search.
+- Names: some picks are an abbreviation or odd capitals because no better spelling was offered ("VPTA", "vhca",
+  "VOTEVETS"); one Forestry PAC may sit in a wrong merge (the rater's note on item i0124 of `final_rater/names`).
+- `final_rater/pairs/handcheck.csv` and `final_rater/names/handcheck.csv` hold 30 rows each with an empty column.
+- Not rebuilt: the site shows none of this until `app/build_money.py` runs.

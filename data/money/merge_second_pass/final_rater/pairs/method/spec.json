@@ -1,0 +1,30 @@
+{
+ "name": "final call on open funder questions: one rater with web search",
+ "input": "data/money/merge_second_pass/final_rater/pairs/items.csv",
+ "id": "question_id",
+ "show": [
+  "kind_of_question",
+  "name_a",
+  "about_a",
+  "name_b",
+  "about_b",
+  "earlier"
+ ],
+ "prompt": "data/money/merge_second_pass/final_rater/pairs/method/rater_prompt.md",
+ "raters": 1,
+ "batches": 1,
+ "fields": {
+  "decision": [
+   "same",
+   "different"
+  ]
+ },
+ "agree_on": [
+  "decision"
+ ],
+ "free": [
+  "reason",
+  "evidence_url"
+ ],
+ "out": "data/money/merge_second_pass/final_rater/pairs"
+}

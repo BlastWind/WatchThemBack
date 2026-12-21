@@ -1,0 +1,78 @@
+item,pick,reason,evidence_url
+i0001,2,PAC is itself the group; its FEC name is VoteVets (only spelling of that name is all caps),https://www.fec.gov/data/committee/C00418897/?cycle=2024
+i0002,4,"organisation behind Ortho PAC: Virginia Orthopaedic Society, full spelling",
+i0003,2,"organisation; Virginia Beach firefighters are IAFF Local 2924, so slot 1's 2923 is a typo","https://causeiq.com/organizations/international-association-of-fire-fighters-l2924-v,541294504"
+i0004,3,organisation: Virginia Farm Bureau Federation,
+i0005,1,"company name, clean, most dollars; legal suffix not needed",
+i0006,1,"clean, most dollars; legal suffix not needed",
+i0007,2,dollar tie; fuller legal name,
+i0008,1,"clean, most dollars",
+i0009,2,organisation: Virginia Retail Federation,
+i0010,2,"industry PAC with no single organisation behind it; PAC's own name, Virginia over VA",https://cfreports.elections.virginia.gov/Committee/Index/43e35166-9b8d-4dc5-bb5a-86233e494fef
+i0011,2,organisation: Engineering Companies of Virginia,
+i0012,1,"no spelling of the company (JBG Smith) offered; PAC's name, normal capitals, most dollars",
+i0013,3,organisation: Old Dominion Highway Contractors Association,
+i0014,2,standalone PAC; registered as Building a Remarkable Virginia PAC (lower-case a),https://cfreports.elections.virginia.gov/Committee/Index/b232cc95-f6ce-4e57-ad95-50fc92b59274
+i0015,2,dollar tie with slot 1; fuller company name,
+i0016,1,"organisation (AOBA) not offered alone; PAC's name, most dollars",
+i0017,5,organisation is the Virginia Hospitality & Travel Association; slot 1 lacks Association,
+i0018,1,"clean, most dollars",
+i0019,1,"clean, most dollars",
+i0020,2,Company spelled out over Co.,
+i0021,7,organisation: Virginia Wine Wholesalers Association; slot 1 lacks Association,
+i0022,2,proper lower-case of; most dollars among clean spellings,
+i0023,3,organisation: the cooperative; only spelling of it,
+i0024,1,PAC is itself the group (The Next 50 PAC); PAC's own name,https://projects.propublica.org/itemizer/committee/C00716423/2024
+i0025,1,"clean, most dollars",
+i0026,1,"the contributing entity, clean, most dollars",
+i0027,2,Corporation spelled out over Corp,
+i0028,6,"organisation; only correctly capitalised org spelling (CPAs), though VA abbreviated",
+i0029,1,"clean, most dollars",
+i0030,1,no organisation spelling offered; slot 3 is a cut-off PAC name; PAC's name,
+i0031,3,organisation: Virginia Bankers Association,
+i0032,2,organisation: Atmos Energy Corporation,
+i0033,3,organisation is VPTA (Virginia Physical Therapy Association); only org spelling offered,https://pathlms.com/apta-virginia/courses/66527/in_person_events/9665
+i0034,4,organisation: Virginia Cable Telecommunications Association,
+i0035,1,organisation (Ballad Health) not offered; PAC's name,
+i0036,1,"organisation (RTX) not offered; PAC's name, most dollars",
+i0037,2,"the donor company is Dharma Pharmaceuticals, LLC; slot 1 joins two names",
+i0038,5,"organisation behind the agents' PAC: State Farm, most dollars of org spellings",
+i0039,7,organisation's proper name is Virginia Independent Automobile Dealers Association,https://www.dmv.virginia.gov/locations/viada
+i0040,1,"clean, most dollars",
+i0041,8,only complete name of the union; others are cut off,
+i0042,2,firm's name has commas; most dollars of correct spellings,
+i0043,2,dollar tie; fuller legal name,
+i0044,1,"clean, most dollars",
+i0045,1,"clean, most dollars",
+i0046,2,organisation: Service Employees International Union,
+i0047,3,"organisation: Acadia Healthcare Company, most dollars of company spellings",
+i0048,1,standalone PAC; slot 2 is a cut-off of its name,
+i0049,2,no CWA org spelling offered; committee's name without stray spaces,
+i0050,4,organisation: HNTB Holdings,
+i0051,2,no company spelling offered; dollar tie; full PAC name,
+i0052,1,"brand capitals, most dollars",
+i0053,1,"no correctly spelled org name offered; PAC's name, most dollars",
+i0054,1,"company, clean, most dollars",
+i0055,2,"complete name with 2/19, no typo; slot 1 is incomplete",
+i0056,1,"organisation not offered; PAC's name, most dollars",
+i0057,1,"clean, most dollars",
+i0058,1,no evidence the internal capital is the firm's style; most dollars,
+i0059,1,"current registered committee name (CC-23-00095), most dollars",https://cfreports.elections.virginia.gov/Committee/Index/dbe3c39d-e9fa-4241-8ad6-eae0a9c0c97d
+i0060,5,organisation: Caterpillar Inc,
+i0061,3,"leadership PAC registered as Newman For Virginia; its own name, normal capitals",https://cfreports.elections.virginia.gov/Committee/Index/ae5059a0-b3d7-e411-924b-984be103f032
+i0062,3,registered PAC name is Commonwealth Sportsmen's Alliance (no PAC suffix),https://cfreports.elections.virginia.gov/Report/Index/413069
+i0063,3,organisation: Service Corporation International,
+i0064,1,"clean, most dollars",
+i0065,6,"organisation: Cigna, most dollars of normal-capital org spellings",
+i0066,2,organisation: The Doctors Company,
+i0067,1,"clean, most dollars",
+i0068,1,"organisation (IBEW) not offered; PAC's name, most dollars",
+i0069,1,"organisation not offered; PAC's full name, most dollars",
+i0070,1,organisation not offered; slot 2 is cut off; PAC's full name,
+i0071,2,dollar tie; fuller legal name,
+i0072,1,registered committee name is McPike for Senate,https://cfreports.elections.virginia.gov/Report/ReportPDF/478336
+i0073,1,"clean, most dollars",
+i0074,2,dollar tie; fuller legal name,
+i0075,7,"organisation: Virginia Credit Union League, Virginia over VA",https://vacul.org/advocate/vacupac
+i0076,3,company is Comstock Holding Companies; slots 1 and 2 misspell Holding,
+i0077,4,organisation behind the PAC is CP&O LLC (main funder),https://cfreports.elections.virginia.gov/Committee/Index/eed560c3-d560-4dac-8f45-993b3d25f289

@@ -5,6 +5,7 @@ The page (app/src/decide.ts, app/decide/) runs on the user's computer, shows sec
 the review files of the funder second pass (format and how to run the page: app/decide/README.md).
 
   queues <database> <repo root> <out dir>   one JSON file per section
+  apply  <repo root> <folder> <date>       the user's pair and conflict answers in <folder>/answers.json -> the ledger
 
 An item id says where its answer goes: pair_<a>_<b> (same / different, a ledger ruling), conflict_<a>_<b> (an
 earlier "different" ruling: keep it or change it), name_<funder> (the number of the spelling to show),
@@ -143,5 +144,22 @@ def queues(db, root, out):
         print(f"{k}: {len(q['items'])} questions, {(out / f'{k}.json').stat().st_size} bytes")
 
 
+def apply(root, folder, date):
+    """The user's answers on the decision page: pair_ and conflict_ answers go to the ledger as the user's rulings.
+    Stops, writing nothing, if they would put two funders ruled different into one group."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from funder_second_pass import hold_back
+    answers = json.loads((Path(folder) / "answers.json").read_text())
+    new = [(*k.split("_")[1:], a["value"]) for k, a in answers.items()
+           if k.split("_")[0] in ("pair", "conflict") and a.get("value") in ("same", "different")]
+    now = {k: r["relation"] for k, r in LG.current(LG.load(LG.path(root)), "funder").items()}
+    safe, held = hold_back(now, [(a, b, v) for a, b, v in new])
+    assert not held, f"the user's answers contradict standing rulings: {held}"
+    added = LG.import_review(LG.path(root), "funder", [(a, b, f"{v} (user, decision page, {date})") for a, b, v in safe],
+                             str(Path(folder).relative_to(Path(root).resolve()) / "answers.json") if Path(folder).is_absolute() else f"{folder}/answers.json")
+    LG.groups(LG.load(LG.path(root)), "funder")
+    print(f"ledger: {added} of the user's rulings added")
+
+
 if __name__ == "__main__":
-    {"queues": queues}[sys.argv[1]](*sys.argv[2:])
+    {"queues": queues, "apply": apply}[sys.argv[1]](*sys.argv[2:])
