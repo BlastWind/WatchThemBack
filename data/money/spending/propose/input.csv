@@ -1,0 +1,487 @@
+purpose_id,purpose,dollars,payments
+p00001,Ad Buy,50343594.0,89
+p00002,Advertising,50233638.69,1160
+p00003,Contribution,28348745.03,3072
+p00004,Media,7688031.98,119
+p00005,Media Buy,7195692.39,72
+p00006,Credit Card Processing Fees,6614645.56,1519
+p00007,Donation,6494549.35,1599
+p00008,Consulting,6423304.2,2050
+p00009,Campaign Contribution,5287530.55,756
+p00010,TV Buy,5062713.49,46
+p00011,Salary,4947091.51,1929
+p00012,Digital Advertising,4878127.94,404
+p00013,Paid Media,4734604.32,109
+p00014,Campaign Services,4009959.45,477
+p00015,Payroll,3852155.0,2646
+p00016,Payroll Taxes,3058510.47,1083
+p00017,Media buying,2908624.0,32
+p00018,Digital Services,2232522.35,162
+p00019,TV Advertising,2152980.81,33
+p00020,Consulting fees,1954143.13,294
+p00021,Printing,1875073.25,1250
+p00022,Postage,1629783.11,1170
+p00023,TV buyer,1596735.0,13
+p00024,TV Ads,1343091.0,12
+p00025,Media purchase,1322943.0,32
+p00026,Credit Card Processing Fee,1314239.77,1049
+p00027,Event Production,1287338.45,14
+p00028,Direct Mail Expense,1231598.68,92
+p00029,Committee Transfer,1222800.43,1
+p00030,Media placement,1221879.0,32
+p00031,Caucus Dues,1164027.73,138
+p00032,Polling,1102389.5,31
+p00033,Direct Mail Services,1050037.09,62
+p00034,Cable Media Buy,1039119.17,12
+p00035,Charitable Donation,1031231.87,30
+p00036,Fundraising Consulting,957595.57,186
+p00037,Digital Buy,949928.13,45
+p00038,Event expense,876456.72,417
+p00039,Mail,868849.97,67
+p00040,List Acquisition,845250.0,29
+p00041,Consulting Services,804796.06,208
+p00042,Research Consulting,799757.14,30
+p00043,Dues,769688.21,122
+p00044,Texting Services,754060.51,126
+p00045,Ad Production,740445.14,17
+p00046,Television Advertising,722618.0,5
+p00047,Advertising - Digital and TV,722084.0,6
+p00048,Campaign materials,702511.13,352
+p00049,Advertisement,687476.44,115
+p00050,Caucus Contribution,682750.0,21
+p00051,Campaign Donation,680556.62,111
+p00052,Political Contribution,680121.32,179
+p00053,Rent,677857.28,318
+p00054,Campaign work,674396.16,689
+p00055,Software,649728.54,1891
+p00056,TV Ad Space,642060.0,2
+p00057,Video Production,640234.22,36
+p00058,Production,635081.73,45
+p00059,Office Rent,591954.76,368
+p00060,Employee Salary,583384.3,314
+p00061,Digital,574151.56,52
+p00062,Texting,534093.01,251
+p00063,Finance Consulting,532681.99,58
+p00064,Communications,503170.05,218
+p00065,Transfer,493451.97,5
+p00066,Compliance Services,485530.91,152
+p00067,Research,481908.64,38
+p00068,Broadcast Ad Placement,476290.0,5
+p00069,Mailing Service,457690.89,53
+p00070,Fundraising expense,455281.68,65
+p00071,Digital Ads,427160.7,68
+p00072,Office Supplies,405338.19,3066
+p00073,Communications Consultant,399778.76,33
+p00074,Fundraising Services,378585.25,98
+p00075,Media buy and placement,372543.84,1
+p00076,Travel,365399.13,2199
+p00077,Contribution Refund,357273.19,1141
+p00078,Staff,354701.0,236
+p00079,Miscellaneous,354617.84,81
+p00080,Direct Mail,352979.33,47
+p00081,Refund,350865.38,2150
+p00082,Travel expense,327540.45,1873
+p00083,Legal Services,326836.97,75
+p00084,General Campaign Consulting,317522.36,72
+p00085,Security Services,314776.04,58
+p00086,Invoice 11061 - Partial,311000.0,1
+p00087,Taxes,308509.13,148
+p00088,Media Production,295438.79,26
+p00089,Production Costs,290279.86,16
+p00090,Traditional Placement,285620.0,4
+p00091,Event Sponsorship,279826.56,303
+p00092,Cable / Broadcast,278784.0,1
+p00093,Mailer,276178.15,14
+p00094,Broadcast / Cable Media Buy,268000.6,3
+p00095,Caucus Donation,264100.0,8
+p00096,Health Insurance,262032.59,28
+p00097,Sponsorship,256481.55,242
+p00098,Literature,253950.02,68
+p00099,Television Ad,251817.0,3
+p00100,Voter survey,242100.0,4
+p00101,Broadcast,236500.0,4
+p00102,Mailing expense,235470.45,52
+p00103,Catering,228651.62,249
+p00104,Paid Media Buy (GMMB),225863.0,8
+p00105,Digital Media Buy,225828.0,8
+p00106,Campaign Manager Salary,214743.89,55
+p00107,Invoice,210116.5,36
+p00108,Cable Ad Placement,209160.0,7
+p00109,Lodging,206666.89,433
+p00110,(no purpose given),205927.32,28
+p00111,Campaign Consulting,205561.48,89
+p00112,Wire Tranfer,200000.0,1
+p00113,Digital ad buys,197542.0,8
+p00114,Database Software,187322.58,81
+p00115,Contribution to Non-Contribution Account,186441.63,14
+p00116,Field,168851.06,31
+p00117,Digital Consulting,164013.72,56
+p00118,Production Cost,161453.9,12
+p00119,Production fees,156776.58,4
+p00120,Catering/Events,156026.48,152
+p00121,Software Subscription,155869.15,555
+p00122,Reimbursement,155283.07,217
+p00123,"Accounting, reporting and consulting services",153093.95,102
+p00124,Mileage reimbursement,152914.06,214
+p00125,Processing Fee,152688.78,1630
+p00126,Compliance Consulting,152258.28,145
+p00127,Legal Fees,150054.92,18
+p00128,check #:2936,150000.0,1
+p00129,Digital advertising costs,149132.0,11
+p00130,Media services,147890.57,25
+p00131,Subscription,145231.75,2000
+p00132,Yard Signs,142552.09,101
+p00133,"Mailers, Cable TV Buy, Consulting, Tracker Poll",142303.0,1
+p00134,Traditional/Digital Placement,141265.0,2
+p00135,Advertising Production,137582.7,6
+p00136,Online Services,136346.11,1021
+p00137,Mailing,130907.72,68
+p00138,Media Buy: Digital,130000.0,5
+p00139,Consulting fees and travel expenses,129335.94,6
+p00140,Consulting Fee,127602.05,63
+p00141,Canvassing,127529.44,234
+p00142,Digital Media,126101.31,20
+p00143,Donation Processing Fee,126009.4,95
+p00144,Caucus Support,124000.0,8
+p00145,TV,122950.0,5
+p00146,Mail production cost,121500.0,11
+p00147,Transfer between Committees,119366.63,1
+p00148,Candidate Donation,118750.0,11
+p00149,Signs,117439.5,77
+p00150,Survey Polling,117000.0,3
+p00151,Campaign Compliance,116283.06,123
+p00152,Mileage and gasoline,114851.37,59
+p00153,Payroll Tax,114454.43,92
+p00154,TV Ad,114403.0,1
+p00155,TV ad filming & production,113356.47,9
+p00156,Campaign Staff,113017.96,75
+p00157,Federal payroll taxes and withholding,112344.01,15
+p00158,TV Ad Buy,110000.0,2
+p00159,Political Strategy Consulting,108868.82,14
+p00160,Event Catering,108790.11,99
+p00161,Fundraising Fee,107305.38,125
+p00162,Contribution to House Democratic Caucus,106500.0,2
+p00163,mailing services,106362.39,44
+p00164,Survey,105587.0,3
+p00165,Database Services,104412.44,141
+p00166,Fundraising Commission,103770.43,25
+p00167,Printing Services,103499.06,92
+p00168,Advertisment,103227.94,7
+p00169,Event,103071.35,139
+p00170,TV filming & production,103047.93,10
+p00171,"Mailers, Poll, Robo Calls",102925.44,1
+p00172,Event Supplies,102917.16,453
+p00173,TV ad production,101887.46,9
+p00174,Donation/Dues,101040.0,3
+p00175,Fundraising Event Expense,100634.96,12
+p00176,Service Fee,100273.2,1221
+p00177,check #: 2939,100000.0,1
+p00178,special election & dues,100000.0,1
+p00179,Video Production and Polling,99220.58,1
+p00180,"Media Buy Cable, Digital, Broadcast",98665.0,2
+p00181,Campaign Management,97843.9,37
+p00182,Campaign mailers,97053.25,7
+p00183,Ad Production and Placement,96256.56,5
+p00184,Food,95968.42,928
+p00185,Field Consulting,95425.44,20
+p00186,ActBlue Fee,94424.8,647
+p00187,Services,93753.44,44
+p00188,Mail Services,93751.84,25
+p00189,TV production & filming,91232.08,3
+p00190,Printing Services and Mail,89997.85,1
+p00191,Event food and beverage,89475.34,25
+p00192,District office rent,89327.31,96
+p00193,Staff Salary,89302.78,60
+p00194,Operations Consulting,88997.83,50
+p00195,Paid Digital,88925.4,4
+p00196,Digital paid media,88045.0,4
+p00197,marketing/advertising,87964.71,54
+p00198,Petitioning Services,87320.5,3
+p00199,Campaign Advertisement,87075.0,4
+p00200,staff wages,87000.25,65
+p00201,Supplies,86160.05,867
+p00202,Ad Shoot,85839.39,2
+p00203,Advertising Buy,83190.0,1
+p00204,Communications Consulting,83042.67,31
+p00205,Event Expenses,82280.0,95
+p00206,Consulting and Campaign Materials,82113.32,6
+p00207,Digital Consultant,81991.16,19
+p00208,Phones,81714.37,88
+p00209,Contract Services,81257.86,97
+p00210,Email Services,81250.12,857
+p00211,Fundraising Fees,80687.5,177
+p00212,Campaign staff payroll,80069.22,57
+p00213,Virginia Democratic Caucus,80000.0,2
+p00214,candidate support,77534.0,3
+p00215,Campaign work performed,76292.07,53
+p00216,Web Services,76262.17,313
+p00217,Marketing,74567.13,165
+p00218,Political Consulting,73652.54,40
+p00219,Staff Pay,73427.5,35
+p00220,Field Support,73255.44,138
+p00221,Digital Fundraising,73164.2,30
+p00222,PAC Contribution,73000.0,4
+p00223,Door Canvassing,71920.0,3
+p00224,Petition Collection,71744.23,42
+p00225,Campaign,71479.06,82
+p00226,Advertising - TV,71288.0,1
+p00227,Political Donation,70284.36,44
+p00228,Invoice 11071 - Tv,70000.0,1
+p00229,Security,69531.66,31
+p00230,Digital Ad Buy,69106.0,8
+p00231,Mail Printing,67158.24,5
+p00232,Bank Fee,66401.0,1232
+p00233,Meals,66338.74,744
+p00234,Mailers,65131.56,11
+p00235,Campaign Manager,64265.9,42
+p00236,Event expenses and management,63654.58,3
+p00237,Office Space,63347.14,45
+p00238,Security and travel expenses,63042.52,10
+p00239,Campaign cable TV ad buy,62600.0,1
+p00240,Processing Fees,62218.49,310
+p00241,Printed Materials,62212.48,35
+p00242,Direct Mail Postage,61598.0,1
+p00243,Marketing Purchase,61432.0,1
+p00244,Photography,60060.52,89
+p00245,Donation to VA House Democratic Caucus,60000.0,2
+p00246,Mail Piece,59849.94,5
+p00247,Fundraising Event,58691.18,27
+p00248,Travel Reimbursement,58511.08,192
+p00249,Credit Card Fees,58454.02,536
+p00250,Marketing Services,57433.94,40
+p00251,Consultation Fees,56918.49,6
+p00252,Session Postage,56169.86,29
+p00253,Digital Advertising and Texting,55900.0,5
+p00254,Stipend,55641.18,70
+p00255,PAC transfer,55500.0,1
+p00256,Gas,55270.82,1016
+p00257,Event Space,55016.73,48
+p00258,"campaign contribution, campaign contribution",55000.0,6
+p00259,Sine Die Letter Production and Mailing Expenses,54963.81,2
+p00260,Bonus,54875.0,27
+p00261,Strategic Consulting,54381.15,17
+p00262,Rent Expense,53950.5,34
+p00263,Media Purchases,53282.0,1
+p00264,Website,52452.83,515
+p00265,Net Pay,51790.89,31
+p00266,Staff payroll,50821.49,46
+p00267,Billboards,50582.25,10
+p00268,Dues/Contribution,50040.0,1
+p00269,Campaign Promotions - John G. Selph,50000.0,1
+p00270,"party contribution, GOP party contribution",50000.0,1
+p00271,VHDC Dues,50000.0,2
+p00272,Wire Transfer - Campaign Mass Mailings,50000.0,1
+p00273,Security and lodging expenses,49661.63,8
+p00274,Advertising - Digital,49499.0,1
+p00275,Wages,49382.48,65
+p00276,Event Tickets,49189.75,235
+p00277,Television Ad Buy,49180.0,2
+p00278,Insurance,49101.18,161
+p00279,Food and Beverage,48749.96,278
+p00280,Website expense,48653.99,181
+p00281,2026 Caucus Dues,48500.0,3
+p00282,"campaign donation, campaign donation",48500.0,6
+p00283,Campaign Literature,48354.52,45
+p00284,Transfer Surplus Funds,48298.75,1
+p00285,Transfer Funds to PAC,48029.26,1
+p00286,General Consulting,47896.05,21
+p00287,"Consulting, polling, research, travel",47673.24,1
+p00288,Flowers,47494.65,169
+p00289,advertising expense,47461.72,12
+p00290,Filing Fee,47380.81,101
+p00291,Contribution to Non-Federal Committee,47364.75,11
+p00292,Ad Shoot + Production,47246.75,1
+p00293,Social media advertising,46893.49,60
+p00294,Coordinated Field Reimbursement,46784.71,2
+p00295,Ad Testing,46738.0,4
+p00296,"Printing, postage and mailing",46536.59,11
+p00297,Staff Salaries,46131.02,52
+p00298,Walk cards,46049.4,21
+p00299,Session Aide,46029.0,23
+p00300,"Accounting, reporting and consulting",46000.0,9
+p00301,Media Wire,45940.74,2
+p00302,Cable and Radio Ad Production,45075.99,1
+p00303,Donation to House Democratic Caucus,45000.0,2
+p00304,Communications Services,44964.65,8
+p00305,Printing and postage,44837.96,13
+p00306,Ads,44683.33,116
+p00307,Storage,44646.51,252
+p00308,Phone Service,44578.74,118
+p00309,Television Wire,44572.0,2
+p00310,mail expense,44195.33,10
+p00311,District Director Payroll,44150.0,54
+p00312,Campaign communications,43858.12,11
+p00313,Refund of Contribution,43413.93,91
+p00314,Payroll Fees,43349.5,383
+p00315,Campaign Consultancy,42932.64,15
+p00316,Radio Ads,42545.3,18
+p00317,Fees,42406.15,699
+p00318,Petition collections,42400.0,4
+p00319,Employee Compensation,42273.0,28
+p00320,Primary Advertising,42025.0,2
+p00321,Radio Ad Placement,42000.0,6
+p00322,Advance Consulting Services,41900.0,11
+p00323,Campaign Consulting Services,41871.34,12
+p00324,Campaign Event,41722.95,54
+p00325,Campaign Supplies,41424.97,210
+p00326,Print and Digital Advertising,40912.08,2
+p00327,"Direct Mail, Texting, and Digital Ad",40620.2,2
+p00328,Campaign Software,40507.88,150
+p00329,"Payroll, Vasthy Lamadrid",40084.96,17
+p00330,"party contribution, Republican Party contribution",40000.0,1
+p00331,Travel Expenses,39760.87,150
+p00332,Voter contacts,39636.05,16
+p00333,Campaign Staff Salary,39213.38,12
+p00334,Mileage,39164.94,163
+p00335,Event Ticket,39101.61,260
+p00336,Victory Bonus,38750.0,8
+p00337,Web Hosting,38670.61,250
+p00338,Campaign Support,38541.58,24
+p00339,Bank Fees,38502.14,861
+p00340,Ad Production (MVAR),38463.32,2
+p00341,"Ellis, Carson Payroll Salary",38360.06,18
+p00342,Phone Services,38330.39,85
+p00343,Membership Dues,38291.86,46
+p00344,Fee,38247.83,547
+p00345,ROMP Dues,37750.0,4
+p00346,Regional Field Director - Weekly,37570.0,50
+p00347,2024 Session Postage,37506.74,9
+p00348,2024 Caucus Dues,37500.0,4
+p00349,2024 Dues,37500.0,4
+p00350,Consulting Service Canvass Program,37470.0,2
+p00351,Contribution Processing Fee,37442.54,215
+p00352,Software fees,37430.18,243
+p00353,Rally expenses,37312.63,2
+p00354,Caging Services,37114.38,22
+p00355,Stamps,36569.07,174
+p00356,Office & Event Supplies,36179.99,212
+p00357,Charitable Contribution,35954.52,27
+p00358,Payroll - Taxes,35947.35,62
+p00359,Consultant fee,35930.62,11
+p00360,"Cable TV, Robo Calls, Mailer",35914.0,1
+p00361,Annual Caucus Dues,35000.0,2
+p00362,Campaign database,34995.5,66
+p00363,Fuel,34784.0,638
+p00364,Platform Fee,34703.61,176
+p00365,Service Fees,34476.77,241
+p00366,Member dues,34129.0,8
+p00367,Session Pay,34015.0,12
+p00368,Treasurer and Campaign Work,34000.0,9
+p00369,Digital Marketing,33447.46,35
+p00370,Database Management,33100.0,73
+p00371,Communications expense,33061.84,11
+p00372,Catering for event,33024.89,18
+p00373,Video Services,32401.48,16
+p00374,Staffing,32314.0,46
+p00375,Campaign Ads,32128.1,20
+p00376,Digital Advertising and List Acquisition,32000.0,1
+p00377,"Direct Mail, Texting, General Consulting Fee, Digital Advertising, and Peer to Peer Texting",31864.18,1
+p00378,Palm Cards,31609.51,27
+p00379,"Accounting, reporting and consulting fees",31525.0,6
+p00380,Media Shoot (MVAR),31428.9,1
+p00381,NGP VAN,31269.88,88
+p00382,CC Processing,31209.51,193
+p00383,Data Base,31004.32,11
+p00384,Newsletter,30417.27,37
+p00385,Data Software,30414.42,49
+p00386,Fall Fest Catering,30233.62,2
+p00387,TV Media,30200.0,1
+p00388,Website Hosting,30164.26,331
+p00389,Travel Reimburse,30051.05,13
+p00390,Consulting and production fees,30000.0,1
+p00391,Media Advertisement,30000.0,2
+p00392,Political Action Committee Contribution,30000.0,1
+p00393,Special Election,30000.0,2
+p00394,Contractor Payment,29972.97,34
+p00395,Field Services,29930.19,68
+p00396,Fundraiser,29865.62,49
+p00397,ActBlue Fees,29537.51,575
+p00398,Event Fee,29378.65,97
+p00399,Intern pay,29251.8,72
+p00400,Digital List Buy,29191.96,4
+p00401,Fundraising Software,29109.02,60
+p00402,Text Messaging,29036.14,15
+p00403,Email Service,28947.43,257
+p00404,Digital Advertisement,28905.0,7
+p00405,Campaign Management Services,28819.35,15
+p00406,Fundraising Consultant,28747.67,16
+p00407,Social Media,28665.24,79
+p00408,Campaign Manager Payment,28650.0,18
+p00409,Printing of Mail,28585.59,4
+p00410,Finance Director Fee,28250.0,9
+p00411,General Consultant Fees,28223.78,11
+p00412,media expense,27647.91,6
+p00413,Consultant - Finance,27603.0,5
+p00414,Health Care Stipend,27400.0,135
+p00415,Website Services,27285.44,201
+p00416,Radio,27257.5,18
+p00417,Office Rental,27171.31,13
+p00418,Office Equipment,27089.47,58
+p00419,Campaign Payroll,27050.0,47
+p00420,Digital Consulting Services,27003.25,1
+p00421,Invoice 11079,27000.0,1
+p00422,Legislative Services,27000.0,11
+p00423,Party Committee Donation,27000.0,1
+p00424,Voter file,26936.6,6
+p00425,Fundraising Consulting & Travel,26897.33,1
+p00426,Staff Bonus,26483.9,10
+p00427,Advertising Services,26383.69,8
+p00428,Database Fee,26374.39,31
+p00429,Events,26264.22,26
+p00430,internet services,26234.03,195
+p00431,Federal Payroll Taxes,26197.81,33
+p00432,Data Consulting,26171.09,44
+p00433,"Campaign manager salary, benefits, and taxes",26000.0,6
+p00434,Intern Stipend,25810.97,52
+p00435,shoot/production cost,25774.7,2
+p00436,Messaging Service,25750.0,1
+p00437,Dinner Fundraiser - Blue Crescendo,25668.0,1
+p00438,Fundraising,25644.26,39
+p00439,Website Design,25585.88,48
+p00440,Graphic Design,25543.66,90
+p00441,Mileage and travel reimbursement,25425.9,24
+p00442,Consulting - Media Buy,25100.0,1
+p00443,Accounting Services,25062.0,62
+p00444,Loan to Friends of Gretchen Bulova,25025.0,1
+p00445,2025 Fees,25000.0,1
+p00446,Annual Caucus Donation,25000.0,1
+p00447,Cable TV ads,25000.0,1
+p00448,Campaign Funds,25000.0,1
+p00449,Campaign Services - Performance bonus,25000.0,1
+p00450,Ck. 1236 - Republican Commonwealth Leadership PAC - ROMP Dues,25000.0,1
+p00451,Ck. 1240 - Republican Commonwealth Leadership - Romp Dues,25000.0,1
+p00452,Ck. 1245 - Republican Commonwealth Leadership PAC - ROMP Dues,25000.0,1
+p00453,Ck. 1247 - Moving Mountains PAC - Campaign Donation,25000.0,1
+p00454,Ck. 1252 - Moving Mountains PAC - Campaign Donation,25000.0,1
+p00455,DNCC Sponsorship,25000.0,1
+p00456,Invoice 11086,25000.0,1
+p00457,Policy Consulting,25000.0,15
+p00458,Special election assessment,25000.0,1
+p00459,sponsorships,25000.0,1
+p00460,Consulting - Media,24900.0,4
+p00461,Parking,24832.67,675
+p00462,Campaigning - Media Buy,24450.0,2
+p00463,"Direct Mail, Postage",24230.0,1
+p00464,Compliance Services and Postage,24051.95,3
+p00465,Campaign digital services,24048.0,3
+p00466,2023 Campaign Consulting,24000.0,1
+p00467,Direct mailing costs,24000.0,1
+p00468,Printing & Postage,23831.6,8
+p00469,Security Deposit,23809.75,7
+p00470,Campaign Signs,23754.72,21
+p00471,State withholding taxes,23576.2,8
+p00472,"Robo Call, Mailer, Poll",23488.0,1
+p00473,Postage advance,23408.63,1
+p00474,Reconciliation Adjustment,23198.43,1
+p00475,Telephone Calls,23148.72,1
+p00476,Media Consulting and Production,23016.14,5
+p00477,Committee Donation,22635.0,4
+p00478,phone program,22600.22,1
+p00479,Digital Ad,22495.0,4
+p00480,Food for event,22415.68,102
+p00481,Administrative Consulting,22415.0,32
+p00482,Travel and Lodging,22311.34,47
+p00483,Airfare,22216.16,60
+p00484,Admin Payroll,22125.0,15
+p00485,Text Messaging Services,22040.55,2
+p00486,Database Access,22016.3,3
