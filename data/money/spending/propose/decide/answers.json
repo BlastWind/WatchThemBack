@@ -1,0 +1,37 @@
+{
+ "cat_list": {
+  "value": "approve",
+  "note": "",
+  "at": "2026-12-21T05:54:18.949Z"
+ },
+ "cat_production": {
+  "value": "inside",
+  "note": "",
+  "at": "2026-12-21T05:54:25.727Z"
+ },
+ "cat_office": {
+  "value": "three",
+  "note": "",
+  "at": "2026-12-21T06:04:22.637Z"
+ },
+ "cat_fundraising": {
+  "value": "own",
+  "note": "",
+  "at": "2026-12-21T06:04:40.857Z"
+ },
+ "cat_refunds": {
+  "value": "own",
+  "note": "",
+  "at": "2026-12-21T06:04:41.920Z"
+ },
+ "cat_sponsorships": {
+  "value": "split",
+  "note": "",
+  "at": "2026-12-21T06:04:45.216Z"
+ },
+ "cat_names": {
+  "value": "agree",
+  "note": "",
+  "at": "2026-12-21T06:37:50.447Z"
+ }
+}

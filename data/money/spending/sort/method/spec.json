@@ -1,0 +1,37 @@
+{
+ "name": "spending categories: every purpose",
+ "input": "data/money/spending/sort/items.csv",
+ "id": "purpose_id",
+ "show": [
+  "purpose",
+  "dollars",
+  "payments"
+ ],
+ "prompt": "data/money/spending/sort/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 26,
+ "fields": {
+  "category": [
+   "advertising",
+   "mail",
+   "canvassing",
+   "polling",
+   "consultants",
+   "staff",
+   "fundraising",
+   "fees",
+   "events",
+   "software",
+   "travel",
+   "office",
+   "giving",
+   "refunds",
+   "unclear"
+  ]
+ },
+ "agree_on": [
+  "category"
+ ],
+ "free": [],
+ "out": "data/money/spending/sort"
+}

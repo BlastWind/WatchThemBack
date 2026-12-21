@@ -1,0 +1,16 @@
+category_id,name,description,not_included
+advertising,Advertising,"Buying and making ads: TV, radio, cable, streaming, digital and social media ads, newspaper ads, and producing the ads.","Mailers and printed signs (Mail, printing and signs); ad consultants paid a fee for strategy (Consultants and campaign services)."
+mail,"Mail, printing and signs","Mailers and their printing and postage, yard signs, palm cards, banners, literature and other printed material.",Digital or broadcast ads (Advertising).
+canvassing,"Canvassing, texts and calls","Reaching voters directly: canvassers, door-knocking, phone banks, robocalls, text messages, petition and field work.","Ads (Advertising); polls (Polling and research)."
+polling,Polling and research,"Polls, surveys, focus groups and opposition or issue research.",
+consultants,Consultants and campaign services,"Campaign, strategy, media, digital and general consultants and outside campaign services not named more precisely.","Staff on payroll (Staff pay); fundraising consultants (Fundraising costs); lawyers and accountants (Office, legal and administration)."
+staff,Staff pay,"Salaries, wages, payroll, payroll taxes and benefits of the campaign's own staff.",Outside consultants (Consultants and campaign services).
+fundraising,Fundraising costs,"The cost of raising money: fundraising consultants, donor lists, fundraising software and events held to raise money.","Fees on card payments (Payment and bank fees)."
+fees,Payment and bank fees,"Credit card and online payment processing fees, bank fees and charges.",
+events,Events and food,"Event venues, catering, food and drink, and tickets to events.","Sponsorships (Giving to other campaigns and groups); fundraising events (Fundraising costs)."
+software,"Software, web and data","Software, websites, hosting, email services, voter files and data services.","Digital ads (Advertising)."
+travel,Travel,"Mileage, airfare, lodging, car rental, fuel and parking.",
+office,"Office, legal and administration","Rent, utilities, office supplies, phones, equipment, legal, accounting and compliance services, insurance and taxes other than payroll.",Payroll taxes (Staff pay).
+giving,Giving to other campaigns and groups,"Money given to other candidates, parties, PACs, caucuses, charities and other organisations, including transfers to other committees, sponsorships and membership dues.",Refunds to the campaign's own donors (Refunds to donors).
+refunds,Refunds to donors,Money returned to people or groups who gave to the campaign.,
+unclear,Unclear,"The purpose does not say what was bought or done: a name alone, ""payment"", ""reimbursement"", ""expenses"", ""fees"", an invoice number.",
