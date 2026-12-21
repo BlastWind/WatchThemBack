@@ -1,5 +1,19 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 funders in batch 41 to `data/money/industry/describe/rater_1/batch_41.csv`, one row per item. The rows aren't in item order, but each carries its own id.
+
+**Left `unclear` for kind and industry:**
+- **i1201 Pinckney Corp, i1206 CMF Services LLC, i1219 Cellular Systems:** I found no matching organisation.
+- **i1229 CNA:** the IRS lead is the CNA Corporation research nonprofit, which can't give to campaigns, so that lead is probably the wrong organisation. The donor may be the insurer CNA Financial, which gave to a Virginia campaign in 2013, but nothing confirmed it.
+- **i1205 Join Our Effort PAC:** its two largest givers ($30,000 each) are an auto dealer and a management company, so no single industry stands behind it.
+- **i1216 Greater Than:** this is the largest unknown here ($81,565 across 15 gifts). Its FEC page shows a Vermont PAC with no connected organisation, and nothing says who runs it.
+
+**Calls resting on thin evidence:**
+- **i1202 Black Dog Properties II LLC and i1203 BenDanCo Construction:** placed from the name alone (real estate; construction).
+- **i1220 Allen T Herndon and Sons:** marked construction only because its one hit is a profile on a construction-payments site, and nothing on that page confirms it is in Virginia. No description.
+- **i1214 "Phillips North America, LLC PAC":** I read the spelling as Philips (the health-technology company), not Phillips 66.
+- **i1217 Two Rivers Communication:** matched to the Kilmarnock radio company Two Rivers Communications, Inc.; the names differ by one letter.
+- **i1210 Bipartisan Network and i1215 Democracy for All Now:** both are federal PACs whose cause no page states, so the kind is "other" and the industry "unclear".
+
+Pages on the FEC site, the state's campaign-finance site and ProPublica that came up in searches or were already linked as leads were never opened, and the Greater Than filing couldn't be read. Several descriptions therefore rest on search-result summaries.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

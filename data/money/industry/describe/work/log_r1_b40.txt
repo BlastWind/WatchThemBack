@@ -1,5 +1,15 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written `data/money/industry/describe/rater_1/batch_40.csv`. It has one row for each of the 30 funders (i1171–i1200), in the requested format.
+
+- **Placed with a cited page (20):** for example, Brambleton Group (real estate), Caesars Enterprise Services (gambling), Vectre Corporation (lobbying), Chesapeake Utilities (energy and utilities), Titan America (manufacturing), Energized for Change (Eileen Filler-Corn's PAC), Virginia Equine PAC (gambling, from horse racing), EDF Action (environment and energy policy) and National Popular Vote (elections and representation).
+- **Placed from the name alone (3):** Spence Crossing Properties, Pungo Square Shopping Center and Coastal Virginia Green Homes are marked business / real estate with `name` as the source and no description. Coastal Virginia Green Homes is the weakest of these: it could be an energy-efficiency contractor rather than a builder.
+- **Left unclear (5):** Eagle Corporation ($30,000; the federal lead was a different committee in Illinois), the generically named "Political Action Committee", Shdow LLC, Communi Carriers and In-Tek. No page settled any of them.
+
+**Weak points:**
+- **Next Chapter PAC (i1190):** "Democratic leadership committee" comes from a search-result snippet of the VPAP page. Fetching that page failed, and the state record names no sponsor, but the row still cites the VPAP page as its second source.
+- **2023 PAC (i1179):** placed as a party or candidate group only from who gave to it (Kathy Byron's campaign committee and the Senate Republican Caucus). No sponsor is named in the record.
+- **Crow Family Branch Partnership (i1200):** linked to Crow Family Holdings on the strength of its distinctive name. I didn't confirm which of the family's three branch partnerships it is.
+- **Blacks Electing Conservatives (i1181):** filed under multi-issue without a mission page.
+- **Carnival/Princess (i1184):** filed under retail and hospitality as tourism, but transportation is arguable.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

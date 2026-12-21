@@ -1,5 +1,24 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 funders in batch 45 to `data/money/industry/describe/rater_1/batch_45.csv`, one row per item, in batch order and with every field quoted.
+
+**What could not be settled.** Ten funders are marked `unclear`, mostly because nothing exact turned up on the web:
+- i1325 West Coast Properties
+- i1327 Blueline (only a different "Blue Line Solutions" appeared)
+- i1328 Waldo MED
+- i1331 Canal Media Partners (only a similarly named political media buyer, "Canal Partners Media", turned up)
+- i1332 Guardian Leadership PAC
+- i1333 Sterling Management Group
+- i1334 Carter's Bridge
+- i1335 Remarkable Outdoor Living
+- i1343 Triumph Family Solutions
+- i1338 Estate Of Camilla Kay Goodson Drew is kind `other`, but has no industry.
+
+**Weak points:**
+- **I never opened a page.** Every call rests on search-engine summaries of the pages I cite. Several of those are directory or listing sites rather than the organisation's own site (MHB Grill, Joynes and Gaidies, J. Michael Duke Agency, Alleman Law Group, the two optometry practices).
+- **Three rows rest on the name alone** (source `name`, no description): i1336 Tony's Auto Repairs (auto), i1345 Meads Liquors (alcohol) and i1346 Eddie Edwards Signs (I put sign-making under manufacturing, which is a judgment call).
+- **i1342 County of Loudoun** is a local government, and no entry in the industry list fits one. I used kind `other` and industry `unclear`, but `unclear` is meant for funders whose name says nothing, so this may need a ruling.
+- **i1348 VA Digital Infrastructure PAC:** the link to the Data Center Coalition comes from a news article, read only through its search summary. The batch's own list of donors fits it.
+- **i1350 ACE Development:** I marked it as tied to AES only because the funder's name says "c/o AES Renewable Holdings". No page I found connects the two.
+- **i1337 J. Michael Duke Agency:** the only listing that fits is dated 2014.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

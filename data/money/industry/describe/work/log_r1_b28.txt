@@ -1,4 +1,21 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 rows of batch 28 to `data/money/industry/describe/rater_1/batch_28.csv`, in the column format the prompt asks for.
+
+**Weak points first:**
+- **Most rows rest on search-result summaries, not pages I opened.** I opened no source page directly; the cited addresses came from search results. A hand-check should start with the larger-money rows: i0834 River Portsmouth Gaming ($535k, placed as the company behind Rivers Casino Portsmouth because of the name), i0820 Roanoke Gas PAC, i0816 Mortgage Bankers PAC and i0832 Strata.
+- **Five funders are `unclear`, with every other field empty:** i0813 Cal's Inc., i0818 Galaxy Corporation, i0819 Bellflower Financial Group, i0826 Bonterra LLC and i0830 Life Stories with Dr. Gloria Crosslin.
+  - For Galaxy, the registry lead was an Iowa nonprofit, so I didn't use it.
+  - For Bonterra, there is a software company called Bonterra Tech LLC, but nothing ties it to this Virginia gift.
+  - For Life Stories, the search tool returned a profile of the host's TV programme, but the page wasn't in its result list.
+- **Two rows rest on the name alone (`source` = `name`):** i0817 Virginia Charitable Gaming Council (association, gambling) and i0827 Evergreen Lawn Maintenance (business, business-professional). No page confirmed either one.
+- **i0825 "HCCA PAC" has no committee code in the batch.** I matched it to the Heavy Construction Contractors Association PAC in Manassas from state records. Another group with the same initials can't be ruled out.
+- **Some calls could reasonably go either way:**
+  - i0835 (social workers) went under health care rather than business and professional groups.
+  - i0829 (a granite quarry) went under manufacturing, because that entry covers mining other than coal.
+  - i0815 (a local Republican PAC, not a formal party committee) went under party and candidate groups.
+  - i0824 AES Development is assumed to be part of AES, the power company.
+- **No private person is named in a description.** i0821 names Frankie Edmondson, because the funder is his own campaign committee and he holds elected office.
+
+I wrote no other file.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,5 +1,28 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 funders in batch 42 to `data/money/industry/describe/rater_1/batch_42.csv`, items i1231 to i1260. 20 rows are labelled with a cited page, 3 are labelled from the name alone, and 7 are unclear.
+
+**Weak points first:**
+- **I didn't open most pages myself.** I worked from web-search summaries of each page. A summary can be wrong, so the cited pages should be spot-checked before anything is published.
+- **Labelled from the name alone (source `name`, no description):**
+  - A.P. Democratic Club (i1232): a party group.
+  - Mallard Family RLV Trust (i1239): kind "other", industry unclear.
+  - IPC Farm LLC (i1244): kind "business", industry unclear.
+  - CG Shared Services LLC (i1246): kind "business", industry unclear.
+
+  For the last three the name settles only the kind, not the industry, so this stretches the prompt's rule for `name`.
+- **CG Shared Services (i1246) is the biggest open question.** Virginia's campaign-finance reports list it under business services, at an Arundel Mills Circle address in Hanover, Maryland, with 2024 gifts up to about $254k. That address may be linked to the casino company Cordish, but no page I found connects the two, so I didn't record it.
+- **Marked unclear because no page tied the donor to a single organisation:**
+  - Relix Inc. (i1231): possibly a misspelling of RELX.
+  - Arcadia (i1236): possibly Arcadia Power, a community-solar company, but the name fits others.
+  - Special Projectx (i1245), Breez-In Associates (i1251).
+  - Outdoor Supply Inc (i1258): there is a Chesapeake seller by that name, but nothing confirms it's the donor.
+- **Calls a person might rule differently:**
+  - **First Principles Action (i1238):** I used the Virginia committee code it was listed with, which belongs to First Principles PAC. I labelled it a cause group under multi-issue, not a party group, because nothing shows it belongs to a party.
+  - **Government That Works PAC (i1256):** same reasoning, a Democratic-aligned committee labelled cause group under multi-issue.
+  - **Henrico County's finance department (i1255):** the industry list has no entry for governments, so I used the catch-all, business and professional groups.
+  - **Shops:** I put the dry cleaner in business and professional groups, and the NAPA parts store and the Taco Bell franchisee in retail and hospitality.
+- **Misspelled names I matched:** "Sentera" to Sentara Health, and "Northern Virginia Electronic Cooperative" to the electric cooperative NOVEC. I matched these by name only.
+
+Also not done: I didn't open any vpap.org or fec.gov pages directly; the FEC links in the file come from the batch's leads or search results.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

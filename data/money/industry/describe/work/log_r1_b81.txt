@@ -1,4 +1,21 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+Batch 81 is finished. `data/money/industry/describe/rater_1/batch_81.csv` has all 30 funders, each on its own item id, with every field in double quotes.
+
+**Weakest calls, to check first:**
+- **I read search-result summaries, not the pages themselves.** I had no tool for opening a page directly, so the `source` links are pages the search returned, not pages I read in full.
+- **Six marked unclear:**
+  - Victory Parking Management (i2403) and Grove Development (i2421): kind `business` from the name alone; I found no page for either.
+  - Cherayil Family Trust (i2413): kind `other`, from the name alone.
+  - Virginia Manufactured Association (i2402): kind `association`. The name could mean the Virginia Manufacturers Association (manufacturing) or the manufactured and modular housing association (real estate).
+  - Just PAC (i2424): unclear on both kind and industry. Its only two listed givers work at law firms ($650 in all), which was too little to settle it. I left the FEC lead (a Texas PAC) unused, since it may be a different committee with the same name.
+- **Law Office of Anthony T. DiPietro (i2423):** I matched it to a New York medical-malpractice firm with exactly that name. Nothing ties that firm to Virginia, so it could be a different office.
+- **The Cigma Group Employee PAC (i2425):** I treated it as a misspelling of The Cigna Group's PAC. An aggregator site lists "Cigma" as one of the spellings of that PAC's name.
+- **Treatment Centers Holdco (i2422):** placed as Crossroads Treatment Centers (South Carolina) using aggregator profiles only.
+- **Zeneca Inc. (i2428):** industry `health` assumes Zeneca Inc. is part of AstraZeneca. I found no page that says so, so the description states only what the FEC filings show.
+- **Thin sources:** Smith, Vicars & Company (i2411), placed in finance from state campaign records only; Green Amusements (i2418), a gambling call resting on one state filing that shows a gift to the Virginia Skill Game PAC; Columbus Station Apartments (i2410), from one directory listing; Heas Energy (i2419), from one oil-industry directory.
+
+**Calls you may want to revisit:**
+- **American Traffic Solutions (i2404)** went under defense and government contracting, because its business is camera-enforcement contracts with cities.
+- **Animal welfare, abortion and children's programs:** these have no industry entry of their own, so Humane Society Legislative Fund (i2405), All Above All (i2429) and Save the Children Action Network (i2409) went under multi-issue.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

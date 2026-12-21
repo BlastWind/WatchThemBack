@@ -1,4 +1,18 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written `data/money/industry/describe/rater_1/batch_76.csv` with one row for each of the 30 funders in batch 76, every field quoted. Weak points first:
+
+- **I opened no pages.** Every cited source came up in a web search, and I relied on the search tool's summary of it. I never fetched any page myself, so each source still needs a click to confirm it says what I wrote.
+- **7 funders have no settled industry.** North Fork Ventures, The Metzler Family Revocable Trust, Farnsworth and Taylor Reporting, ABC Family LLC and JBLC LLC are marked `unclear`. Searches found no matching organisation, and for a trust or a plain "LLC" or "Inc" the name doesn't say what it does. The same 5 have empty descriptions. So do the 5 below.
+- **5 rows rest on the name alone** (`source` = `name`, no description): LOC Realty and S & S Real Properties (real estate), Mason District Dems (party group), Philly Style Steak & Sub (restaurant), and the Virginia Association of Residential Treatment Providers (health care). That last one gave $50,000, but I found no page about it. Philly Style is probably the Norfolk sub shop, but I couldn't confirm it's the same business, so I left it at the name.
+- **Calls a reviewer might make differently:**
+  - **Habematolel Pomo of Upper Lake** (a California tribe): `other` / gambling. The only business its pages show is its casino.
+  - **Virginia State Police Associations PAC**: `union`, because the labour-unions entry covers police employee associations. The evidence that it's a troopers' association is thin.
+  - **Clancy Systems** (parking enforcement software): technology rather than government contracting.
+  - **UPSPAC** and the **Virginia Maritime Association PAC**: transportation.
+  - **Virginia Beverage Association**: alcohol and beverages, since that entry includes soft-drink bottlers and the bottlers are its main donors.
+  - **Loudoun Conservatives Care**: a party group. Its gala page says it raises money for Republican causes in Loudoun County.
+- **Christopher Management** is placed as a homebuilder from one business-directory listing. It may be linked to Christopher Companies, an Oakton homebuilder, but nothing I found confirms that.
+
+All rows are one rater, unchecked.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

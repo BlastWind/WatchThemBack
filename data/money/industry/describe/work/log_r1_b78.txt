@@ -1,4 +1,17 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written the output file `data/money/industry/describe/rater_1/batch_78.csv` with all 30 funders in batch 78, each on its own item id.
+
+**Where my evidence is weak:**
+- **Mostly search summaries, not pages:** I opened only one page myself, the FEC page for Proud Patriots. The anedot page I also tried returned 403, so I moved on. For everything else, the cited address is a page the web search surfaced and summarised.
+- **10 left `unclear`, with no page to settle them:**
+  - No page found: Foster Farms of Virginia, Zaremba and Woodfin, Joshco, Ikenberry Family, Fortress Consulting, B2L Consulting, Sullivan Newport.
+  - Federal PAC record found but no backer: Proud Patriots of Smith Mountain Lake, The Good Fund. Their source column gives the FEC page I checked. The Good Fund has two FEC registrations, and I couldn't link them.
+  - Foster Farms of Virginia: the only Foster Farms I found is the California poultry company, which shows no Virginia site, so I didn't assume a link.
+- **2 placed by name alone:** Graves Funeral Home went to business groups and Pounding Mill Land & Cattle to agriculture, with `name` as the source and no description. Several Graves Funeral Homes exist in Virginia and I couldn't tell which this is.
+- **Judgement calls a checker should look at:**
+  - GOPAC Virginia: I linked it to the national Republican group GOPAC because of the name. A page confirming the two are one group was not found.
+  - Youth Save Democracy: placed under multi-issue rather than elections, because its stated aim is youth turnout and it gives to candidates.
+  - Niagara Bottling: placed under alcohol and beverages, since that entry includes soft-drink bottlers.
+  - Copart General Disbursement: the state records list it as a PAC, but I classed it as the company (vehicle auctions, under transportation).
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,5 +1,15 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I wrote `data/money/industry/describe/rater_1/batch_48.csv` with one row for each of the 30 funders (i1411 to i1440). I settled them from search-result text and didn't open any of the cited pages myself.
+
+**Weak points:**
+- **Six are `unclear`:** FGM Entertainment Group, Yamuna Consultants, Patriot Consulting Group, Marland Fields Operations, UDDUP and Church of Danville. No page matched any of them. Church of Danville has kind `other`, because the name says it's a church but no industry entry fits a church.
+- **Seven rest on the name alone** (`source` = `name`, no description): Chance Farm, Diamond S Farms, Richard Sports Bar, Lee Land Company, Mullsteff Properties, Contracting Unlimited and Democratic Leadership Project PAC. "Land Company", "Contracting" and the Democratic PAC are the least certain of these.
+- **Judgement calls a checker should look at:**
+  - **Atlantic Dominion Distributors (i1438):** filed under tobacco and cannabis because it is also known as Old Dominion Tobacco Company. It also distributes groceries and drinks, so retail and hospitality would be a defensible alternative.
+  - **Main Street Virginia PAC (i1428):** put under party and candidate groups because VPAP classes it as a Republican leadership committee. Its five largest givers are mostly real estate, though, which would point to the real estate industry instead. I couldn't find which official it belongs to.
+  - **Northeast Line NECA (i1415):** taken to be the Northeastern Line Constructors Chapter of NECA. The names differ slightly.
+  - **The Vogel Group (i1418):** taken to be the Washington, D.C. lobbying firm. The FEC lead in the batch (a Florida PAC) was unrelated and I didn't use it.
+  - **Rappahannock Conservative Women's Coalition (i1440):** put under multi-issue causes. The only source is its state campaign-finance record.
+- **Bloomberg** is `source2` for E.M. Gray & Son (i1435). It may be behind a login wall, and the first source doesn't depend on it.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

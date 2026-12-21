@@ -1,4 +1,21 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written `data/money/industry/describe/rater_1/batch_79.csv`, with one row for each of the 30 funders in the batch (i2341 to i2370) and every field in double quotes.
+
+**What isn't verified:**
+- **Search summaries only.** I didn't open any page directly. Every source is a link that appeared in web search results, and my calls rest on the search tool's summaries of those pages, not on reading them in full.
+- **Same name, unconfirmed match.** For Anderson Oil (Fredericksburg fuel distributor), East Coast Amusements (Richmond arcade and jukebox operator) and Tenaska, I couldn't confirm the page is about the same business as the donor. East Coast Amusements gave $100,000 in 7 gifts, which is large for an arcade operator. The only page I found mentions arcade games and jukeboxes, nothing about skill games, so I coded it `business-professional`, not `gambling`. It's worth a look by hand.
+- **Placed from the name alone (`source` = `name`, no description):**
+  - Silverline Realty: real estate.
+  - Gateway Hospitality Strasburg: retail and hospitality.
+  - Gateway Paving and Brock Construction: construction. A Brock Construction Inc. in Farmville exists, but I couldn't tie it to the donor.
+  - The Fishman family trust: kind `other`, industry `unclear`. Its behind field says "a family trust" and names no one.
+- **Unclear, nothing found:** Kellum Properties, Bajco Express, Club 77 PAC, Home Associates of Virginia, The Jones Firm, and 207-[removed] LLC.
+- **Leads I set aside:**
+  - **Ferguson Victory Fund:** the federal records are a Georgia congressman's committees, not this one. I placed it as Arlington circuit court clerk Paul Ferguson's committee, because its largest giver is his clerk campaign.
+  - **D.R.I.V.E.:** the IRS lead is a California charity that only shares the name.
+
+**Judgment calls:**
+- **REPRO Rising Virginia** is under `multi-issue`, because abortion has no entry of its own in the industry list. The description uses the group's own words, attributed to it.
+- **DOCPAC (The Doctors Company)** is under `finance-insurance`, because the industry list puts malpractice insurers there and not under health.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

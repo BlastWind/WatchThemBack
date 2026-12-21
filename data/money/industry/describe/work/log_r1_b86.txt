@@ -1,5 +1,20 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written `data/money/industry/describe/rater_1/batch_86.csv`, with one row for each of the 30 funders in batch 86.
+
+**Weak points first:**
+- **Mostly from search summaries.** Most of the cited pages were read through web-search summaries, not opened directly. I didn't open any FEC page.
+- **Twelve funders are `unclear`** (nine) **or have a doubtful industry** (three).
+  - Unclear: Bedell Building LLC, Paragon Group LLC, ITNOVASYS INC, The Farmers Daughters, Care and Cure Partners LLC, Invesntions Unlimited LLC, RCube It LLC, Stuart Alexander & Ass, and ELG Management Group. For each, either nothing turned up or several unrelated businesses share a similar name.
+  - Karlaron Coal Company (i2576) is placed in energy-utilities from its name alone, because I found no page about it. Its source is `name` and its description is empty.
+  - For the Good PAC (i2570) is marked kind `business` with industry `unclear`. Its only large donor in the state record is "Yamuna Consultants Inc", and I couldn't find out what that firm does.
+  - Metropolitan Washington PAC (i2562) is linked to the Apartment and Office Building Association of Metropolitan Washington only because they share an office address. The `behind` field says "apparently" for that reason.
+- **Judgment calls:**
+  - National Democratic Redistricting Committee (i2564): I put it under `cause group` / `elections-representation` because its stated issue is redistricting. Its Democratic alignment could argue for `party-candidate` instead.
+  - Virginia HBPA (i2569), the association of thoroughbred racehorse owners and trainers: I put it under `gambling`, as horse racing with wagering. `agriculture-food` is the other possible reading.
+  - Tommy Garner Air Conditioning & Heating (i2574): treated as a construction contractor.
+  - Givens Group and Coyner Spring Service Center (i2563, i2572): put under `transport-automotive` as logistics and towing businesses.
+  - Virginia Skill Game PAC (i2557): kind `business`, because its main donors are skill-game companies and gas stations.
+
+Not checked: whether the directory listings I cited for small Virginia firms (naicslist, LoopNet) are still current.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

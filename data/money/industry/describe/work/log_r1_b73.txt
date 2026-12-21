@@ -1,4 +1,23 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 funders in batch 73 to `data/money/industry/describe/rater_1/batch_73.csv`. Every field is double-quoted. The rows are not in item order, but each one carries its item id.
+
+**Weak points first:**
+- **Unclear (4):** RRAI LLC, The Cedrus Group, Brookfield LLC and River Point Holdings LLC. No page settled any of them. The Cedrus Group gave $60,000 and is the largest unknown. The IRS lead for Brookfield was a charity (a 501(c)(3)), which can't give to campaigns, so I didn't use it.
+- **Placed from the name alone, no description (4):**
+  - "8th Congressional District": a party district committee, but which party isn't shown.
+  - Smart Insurance: an Annandale agency has that name, but nothing ties it to this gift.
+  - Puryear Trucking: the only carrier I found is in North Carolina.
+  - Packaging Products of Virginia: listed as manufacturing, but the name doesn't say whether it makes packaging or only supplies it.
+- **BEEPAC:** the FEC page calls it a leadership PAC but doesn't show who sponsors it. It gives mostly to Democratic House candidates, several from Connecticut, but I didn't guess a name.
+- **VA Operators for Skill** ($856,750, the largest giver in the batch): I called it a business PAC funded by skill-game companies, based on the donors its reports list. I found no page saying who runs it.
+- **NARAL Pro-Choice Virginia PAC:** I gave it `multi-issue` because the industry list has no entry for abortion.
+- **Political vendors:** American Target Advertising, Buying Time and SB Digital went under law, lobbying and consulting, treated as political consultants.
+
+**Settled with linked pages:**
+- **Leadership PACs:** Seal Team PT PAC is U.S. Rep. John McGuire's leadership PAC. Virginians for Jay Jones gave its balance to his attorney general campaign.
+- **Businesses:** Swedish Match (tobacco and cannabis), Williams Mullen and Messman & Alleman (law), LKQ and G&C Tire (automotive), JK Land Holdings (real estate), Griffin & Errera Orthodontics (health).
+- **Associations and the union:** the independent auto dealers' company, the Williamsburg Hotel & Motel Association, the Virginia State Dairymen's Association, the National Conference of State Legislatures, and a local of the SMART union.
+
+I mostly relied on search-result summaries and opened only one page myself (BEEPAC's FEC page). So the wording of each description hasn't been checked against the page it cites.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

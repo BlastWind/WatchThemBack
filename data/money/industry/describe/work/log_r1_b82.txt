@@ -1,4 +1,24 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written `data/money/industry/describe/rater_1/batch_82.csv`. It has one row for each of the 30 funders (i2431–i2460), and every field is in double quotes.
+
+**What isn't settled, most uncertain first:**
+- **No page found (rated from the name alone, no description):**
+  - Courthouse Law Group and Byler Iaquinto Law P.C.: law firms.
+  - Affordable Towning: towing; the name is probably a misspelling, and several Virginia towing firms carry "Affordable".
+  - Haulover Creek Developments Co.: real estate, from the name. It gave $175,000, so it's worth a person checking.
+  - Phillips Logistics Management Corp., WILYAQ LLC and AJILLOFALLTRADES LLC: business, industry `unclear`.
+- **LSG Strategies Group** is `unclear` on both kind and industry. It may be Legislative Strategies Group, a lobbying division of Organization Management Group, but the names don't match exactly, so I didn't rely on it.
+- **Name matches I accepted:**
+  - "WIN VA" taken as Win Virginia (PAC-17-00392).
+  - "Betting On Jobs PAC" taken as Betting on VA Jobs (PAC-19-00555), which state filings tie to the Bristol casino backers.
+  - "Reed Elsevier, Inc." taken as the U.S. arm of RELX.
+  
+  None of these is an exact match.
+- **Thin Blue Line Virginia** is rated a cause group on public safety on the strength of its name. Its own filings don't state a purpose. Its largest givers in `va_donors` are a hospitality company and a general contractor, not one industry.
+- **Judgement calls on the industry list:**
+  - Four Democratic-aligned PACs that aren't party committees (Virginia is for Voters, Defend the Vote, Win Virginia) and the Greater McLean Republican Women's Club are filed under `party-candidate`, not `multi-issue`.
+  - The Virginia Housing Coalition, an affordable-housing advocacy group, went to `multi-issue`.
+  - Potomac Graphics, a commercial printer, went to `manufacturing`.
+- **Sources:** I worked from search results and didn't open each page myself. Some sources are directory pages (naicslist, dealerrater, influencewatch), not the organisations' own sites. The Virginia Housing Coalition has merged into the Virginia Housing Alliance, but it still appears as a funder under its own name.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

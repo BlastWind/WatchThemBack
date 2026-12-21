@@ -1,5 +1,20 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written `data/money/industry/describe/rater_1/batch_30.csv` with all 30 funders (i0871–i0900) in the required columns, every field in double quotes. I opened only the industry list and the batch.
+
+Some calls rest on thin or indirect evidence, so check these first:
+
+- **i0894 Moving Mountains:** I've labelled it Del. Terry Kilgore's Republican leadership PAC. That comes from VPAP pages as quoted in search results. When I tried to open the VPAP page I cite, it refused with a 403, and I did not retry. The IRS lead (a 501(c)(3) of the same name) looks like a different organisation, so I didn't use it.
+- **i0884 Defend Virginia PAC:** I've labelled it Attorney General Jay Jones's leadership PAC, citing a Virginia Scope article. I saw it only through search results and did not open it.
+- **i0874 Restore Conservative Virginia:** marked unclear. Its state committee page names no candidate, sponsor or purpose, and the donors are education and consulting businesses.
+- **i0882 Lincoln Brothers Holdings and i0899 Henderson Inc:** kind is business (from the name), industry unclear. No page matched Lincoln Brothers. Several Virginia companies are called Henderson, the closest being a Williamsburg contractor, but nothing ties it to this gift.
+- **i0879 R & J Rental Properties, i0895 Jones Road and Bridge, i0897 Wood Property Management:** placed from the name alone (source "name", no description). I found no page for any of them.
+- **Judgement calls on the industry list:**
+  - i0890 Liga Union Latina de Futbol, an amateur soccer league in Roanoke, went under business-professional, since no entry fits a community league.
+  - i0891 Whitfield A Russell & Associates, an electric-utility consulting firm, went under law-lobbying as a consultant, not energy-utilities.
+  - i0876 AIA Virginia, the architects' association, went under construction.
+- **Two descriptions come from directory sites:** i0898 Plus Management (village.ai) and i0885 B&T Towing (naicslist). Their company websites were not checked.
+- **i0900 IBEW:** the IRS lead points to a Pennsylvania organisation, which I did not rely on. I described the national union instead.
+
+Most other descriptions are based on search-result summaries rather than pages I opened myself. The only pages read directly were the AIA Virginia page, Everytown's "about" page and the state committee page for Restore Conservative Virginia.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

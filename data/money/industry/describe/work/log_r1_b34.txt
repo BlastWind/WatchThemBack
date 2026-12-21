@@ -1,5 +1,21 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written `data/money/industry/describe/rater_1/batch_34.csv` with all 30 rows of batch 34. Weak points first:
+
+- **I read search-result summaries, not the pages themselves.** Each cited page backed its call only through the search engine's excerpt. I never opened a page or the FEC/IRS records directly.
+- **11 rows rest on the name alone** (source `name`, no description):
+  - **Kind and industry both from the name:**
+    - D.E Yancey Development: real estate
+    - Alpha Electoral Strategies: law, lobbying and consulting
+    - Roadrunner Wheel Service: transportation and automotive
+    - Virginia Association of Dentists PAC: health care. It is probably the Virginia Dental Association's PAC, but I couldn't confirm that.
+  - **Industry left unclear:** Statesmen Strategy Group, Sun Tribe Trading, RJ Digital Media, R5, Brown & Son and The Pearson Companies. No page settled any of them, and several Virginia firms are called "Brown and Son".
+  - **Scott C. Plein Revocable Trust:** kind `other`, industry unclear. I left the person's name out.
+- **HMP:** I took it to be House Majority PAC because the FEC lead has the exact name in DC. No page I found shows its $250,000 Virginia gift.
+- **Judgement calls on industry:**
+  - **House Majority PAC and Andy Beshear's In This Together PAC:** both put under party and candidate groups. They are super PACs, not party committees, so a reviewer may disagree.
+  - **Wood Products PAC:** connected to the Virginia Forest Products Association only because they share an address. I put it under agriculture and food (timber and forestry).
+  - **Clean Virginia Fund:** almost all its money comes from one person. Because that donor is a person, not a company, I classed it by its issue, environment and energy policy.
+
+The other 15 rows each cite a page found in the search results, and descriptions stay neutral and within 35 words. I didn't open or change any other file.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

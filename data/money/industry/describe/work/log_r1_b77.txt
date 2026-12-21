@@ -1,4 +1,17 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+Waiting on the background fetch for the last two funders (i2298, i2303).
+
+I've written all 30 funders in batch 77 to `data/money/industry/describe/rater_1/batch_77.csv`, one row per funder and every field quoted.
+
+**What I couldn't settle (7 rows marked `unclear`, with empty `behind` and `description`):** KG1 Military LLC, Tristate Gaming, "q", Saunders & Wells Investments, Hazzard Investments LLC, Zeep Pk inc and Singh PAC NC. Searches turned up no page about any of them. For Singh PAC NC, the FEC record is a nonconnected PAC based in Michigan, but nothing says who stands behind it.
+
+**Rows resting on thin evidence:**
+- **Underground to Uplift PAC (i2298):** about $2M of its money came from Dominion Energy, so I gave it the industry `energy-utilities` under the batch's rule for PACs funded mostly by one company. I left `kind` as `unclear` because the state filing names no sponsor or purpose. It shares an address with Sen. Mamie Locke's campaign committee, which gave it large sums, so it may really be a candidate group (`party-candidate`). I didn't record that because no page says so. It needs a person's check.
+- **The Good Fund (i2303):** I filed it as a party or candidate group linked to former U.S. Rep. Bob Goodlatte. FEC records show money moving between it and his committees, but the FEC page itself names no sponsor.
+- **Preston Homes (i2310):** I put it under real estate on the strength of its name. The directory page I cite only says it is a small corporation in Chesapeake.
+- **VACBP Behavioral Health Improvement PAC (i2309):** the source linking "VACBP" to community-based behavioral health providers is a third-party training listing, not the group's own site.
+- **Doctor and dentist practices, Stanley Construction, C.D. West and Allfirst:** these rest on directory listings rather than the businesses' own sites.
+
+I read about half the sources only through search summaries, not by opening the pages. The FEC pages for Nelnet, Sanofi, Motorola Solutions, Amgen and CWA are examples. Pages actually fetched were the state committee page for Underground to Uplift and the FEC page for The Good Fund.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

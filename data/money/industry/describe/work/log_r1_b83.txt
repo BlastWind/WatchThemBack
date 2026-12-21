@@ -1,4 +1,18 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I wrote all 30 funders in batch 83 to `data/money/industry/describe/rater_1/batch_83.csv`, in the batch's order, with every field quoted.
+
+**Results:**
+- **Settled from a cited page (12):** Roanoke Valley Republican Women, Pivot Energy, Permit Power, the Northern Virginia Labor Federation AFL-CIO, Get Out the Vote PAC (formerly Down Ballot Allies), Kopstein & Associates, PXI, National Mentor Holdings (Sevita), Phelan Petty, Sentara Health Plans, the Virginia Land Title Association and Hidden Leaf.
+- **Name only (8):** these say `name` in the source column and have no description. The name gave the kind and industry and I found no page: Nistor Facility Services, Asgard Automotive, Moran Strategies, Rhythm Psychological Services, the Law Office of Shirley A Norman-Taylor, Thornton Commercial Property Services and 601 Chestnut Realty. Ovidio Baten is a private person, so it is marked `other`/`unclear` and left undescribed.
+- **Unclear (10):** Peace Pieces, Safelight Fulfillment, Morrissette Companies, Warehouse Amusements, Cummings Management, All in PAC, Liberty Holmes, Buettner Family Living Partnership, Free Americans and J. Randolph Clements LLC.
+
+**Weak points, worth a person's check:**
+- **Hidden Leaf** (tobacco-cannabis) rests on one directory page that lists it as a head shop. The state campaign report calls it "Wellness".
+- **Get Out the Vote PAC** isn't a party committee. I classed it as a party or candidate group because it endorses one party's candidates; the industry list could also be read as putting it under multi-issue.
+- **PXI**, a commercial printer, went under manufacturing. That is my call: no industry entry names printing.
+- **The eight name-only rows** have no evidence page behind them, so they should not be published until a source is found.
+- **Liberty Holmes** is probably a misspelling of Liberty Homes of Virginia, a home builder. **All in PAC** might be the Texas leadership PAC in the federal records. I could not confirm either, so both stay unclear.
+- I did not check the Virginia business registry (SCC) for any of the LLCs.
+- The two fec.gov pages were fetched by a helper agent. It could not confirm the 10-second gap between them that fec.gov's robots.txt asks for.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

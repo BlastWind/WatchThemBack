@@ -1,4 +1,20 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 funders in batch 84 to `data/money/industry/describe/rater_1/batch_84.csv`. Every row has its own item id and every field is double-quoted. 28 rows have a page behind them. One rests on its name alone (i2501), and one is "unclear" (i2491).
+
+Weak points first:
+- **i2491 Long Land Company LLC:** marked unclear, with all other fields empty. Two searches found nothing.
+- **i2501 Robbins Nursery & Landscape:** no page found, so the source is `name` and the description is empty. I put it under agriculture-food because of "Nursery", but a landscaping firm could just as well count as construction.
+- **i2506 Chemung Contacting Corp:** I took this as a misspelling of Chemung Contracting Corp., a construction firm in Pine City, New York. Nothing ties that firm to this $1,250 Virginia gift beyond the name.
+- **i2507 Remedy PAC:** recorded as Rep. Eric Swalwell's leadership PAC, based on a Washington Examiner article. I fetched the FEC page, but the sponsor field wasn't in what came back, so the sponsor rests on the article.
+- **i2512 VA Radiology PAC:** recorded as a business PAC funded by radiology practices. That rests on a search snippet showing a $5,000 gift from a radiology practice. I didn't open the report I cited to confirm the gift is on that page.
+- **i2520 Virginia Electric Cooperatives:** I assumed this is the cooperatives' trade association, and the "behind" field says "likely". No committee by this exact name turned up.
+
+Judgment calls a second rater might make differently:
+- **Luck Stone (i2505):** filed as manufacturing, because quarrying is "mining other than coal". Construction is also arguable.
+- **Professional PACs under health:** the social workers' PAC (i2509) and the veterinarians' PAC (i2514).
+- **ARDA's timeshare PAC (i2492):** filed under retail-hospitality, not real-estate.
+- **i2497 and i2502:** the Bipartisan Network PAC and the LEE Fund are both cause groups under multi-issue.
+
+Most rows rest on search-result summaries, not pages I opened. The only page fetched was FEC's Remedy PAC page. Several sources are directory sites (naicslist, mapquest, hotels.com), and some of those listings may be old or for a business that has closed. I read no file other than the industry list and the batch, and wrote only the output file.
 
 [stderr]
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,5 +1,18 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 rows of batch 39 to `data/money/industry/describe/rater_1/batch_39.csv`. They are not in item order, since I added each row once its evidence was settled.
+
+- **Settled from a page (18):** these include the plasterers' and cement masons' union, VoteVets, Vote Mama, the Farm Bureau's AgPAC, OppFi, CNX Gas, the Caesars entity, State Farm's PAC, Erie Insurance, Capitol Counsel and The UPS Store.
+- **Tomorrow Today PAC (i1161):** I put this under party and candidate groups. The state's own campaign-finance page shows $50,000 in 2023 from Friends of Siobhan Dunnavant, a candidate's campaign committee. The IRS lead (a Michigan charity) is a different organisation.
+- **Name only (6):** Paragon Payroll Solutions, Bay Escrow Company, Wilson Realty, E F Motorsports, Avery Point Democratic Club and GSW Properties have `source` = `name` and an empty description.
+- **Unclear (6):** GALA's Signature Events, Prime, The Miles Agency, Panta Inc, Punita Group and The Noonan Company. No page settled any of them.
+
+The weak points, most doubtful first:
+- **AGPAC (i1147):** I matched it to the Virginia Farm Bureau's AgPAC because the name matches. The construction contractors' PAC (AGC Virginia) is the other candidate, and I did not open the state record to tell them apart.
+- **Caesars (i1157):** the funder is reported as "Caesars Enterprise Solutions". The records I found say "Caesars Enterprise Services", so this rests on a near match.
+- **Directory listings only:** Seven Hills Holdings, Jarrell Properties, the surveying firm Bagby, Foroughi and Goodpasture, and Engage Labs rest on third-party business directories, not official records.
+- **E F Motorsports (i1167):** filing it under transportation and automotive is a guess from the word "Motorsports".
+- **Capitol Counsel (i1166):** I assumed it is the Washington lobbying firm of that name; nothing ties that firm to these Virginia gifts.
+
+Every page I cite came from web search results. The only pages actually opened were the two state campaign-finance pages for Tomorrow Today PAC, so the other citations deserve a spot-check before publication.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

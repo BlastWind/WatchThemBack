@@ -1,5 +1,18 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 rows of batch 87 to `data/money/industry/describe/rater_1/batch_87.csv`. Every source came from web search results. I did not open the pages themselves, so a check against the cited pages is worth doing.
+
+**Weak points:**
+- **Left `unclear` (4):**
+  - David Xavier Law (i2589): no lawyer or firm by that name turned up.
+  - Creative Nation (i2593): several unrelated organisations share the name. The IRS lead is a Missouri charity, and I found nothing tying any of them to Virginia.
+  - KS Cuba, Inc. (i2605): no match found.
+  - Marcia M Carlucci Rev Trust (i2606): I set kind to `other` with no industry, because a person's revocable trust fits no industry entry.
+- **Settled by name alone, no page (5):** Garcia Familt Farm (farm), Adams Family Handyman (construction), Om Shri Hari / J and G Food Mart (retail), and Jack Properties (real estate). These have `name` as source and no description. Handyman → construction and Properties → real estate are guesses from the name.
+- **Name matches I couldn't confirm are the Virginia donor:**
+  - American Vending Sales (i2596) is a Chicago-area amusement and gaming distributor that now trades as AVS Companies. I put it under `gambling` because its catalog includes skill games, but it could instead belong under retail or manufacturing.
+  - Capital Eye Care (i2597): I picked the Richmond optometry practice. A different eye practice in Annandale has the same name, but either way the industry is health.
+- **HELO PAC (i2588):** I made it a leadership PAC of U.S. Representative Jennifer Kiggans because a 2024 FEC filing reportedly names her as its sponsor. I did not open the filing.
+- **EyePAC (i2609):** the link to the Virginia Society of Eye Physicians and Surgeons rests on localcandidates.org, a third-party site, and the state committee page.
+- **WALPAC (i2608):** in source2, the Virginia report link (366597) may not be the exact page that lists the Walmart PAC's gift.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

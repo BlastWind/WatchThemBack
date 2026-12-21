@@ -1,5 +1,18 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written all 30 rows of batch 35 to `data/money/industry/describe/rater_1/batch_35.csv`. Here is what to check first.
+
+**Weak points:**
+- **Search summaries only.** I worked from web search results and did not open the cited pages myself. The descriptions rest on what the search tool reported each page says.
+- **Unclear: 5 funders** (i1029 Frederick Business District LLC, i1036 77 Pack State, i1040 Rio 17 Midlothian LLC, i1050 Reedville Claws & Scales LLC, i1022–none others). No public page settled any of them. A federal committee called "77 Pac" exists, but nothing tied it to "77 Pack State", so I didn't use it.
+- **Settled by name alone: 5 funders**, with no page and an empty description: i1026 the revocable trust (kind other, industry unclear, the person not named), i1030 Pittman Law, i1037 Richard T. Hayden's law office, i1044 Nxgen Retail and i1047 Quest Realty Partnership.
+  - Nxgen Retail is placed in retail only because of its name. A retailer of alcohol or gaming would belong elsewhere.
+- **Judgement calls on industry:**
+  - i1025, the Lynchburg city treasurer's office, went into Business and professional groups. A government office has no entry of its own.
+  - i1045 Reworld, the waste-to-energy company, went into Energy and utilities because it generates power. Its CEO says power is only part of what its plants do.
+  - i1032 Coca-Cola went into Alcohol and beverages, which covers soft drinks.
+- **Matches I couldn't confirm against the record:**
+  - i1034 Branscome Paving could be the Manassas company or the Williamsburg Branscome Inc. Both are paving firms, so the industry holds either way.
+  - i1039 Holcomb Law and i1038 the Statesville painter (a North Carolina business) were matched on name only.
+  - i1031 Stillman Electric is shown as closed in one directory listing.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

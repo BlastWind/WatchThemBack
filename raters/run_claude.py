@@ -30,7 +30,7 @@ def run(prompt, model):
     ask = f"Your whole task is in this file; follow it exactly: {prompt}"
     try:
         p = subprocess.run(["claude", "-p", ask, "--allowedTools", TOOLS, "--disallowedTools", "Bash", "--model", model],
-                           cwd=W, capture_output=True, text=True, timeout=3600)
+                           cwd=W, capture_output=True, text=True, timeout=3600, stdin=subprocess.DEVNULL)
         log = p.stdout + ("\n[stderr]\n" + p.stderr if p.stderr else "")
     except subprocess.TimeoutExpired:
         log = "[timed out after 60 minutes]"

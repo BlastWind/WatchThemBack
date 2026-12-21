@@ -1,5 +1,20 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 5:30am (America/New_York)
+I've written the output for batch 37 to `data/money/industry/describe/rater_1/batch_37.csv`, with one row for each of the 30 funders. The rows are not in item order.
+
+**Weak points:**
+- **No pages were opened.** Every call rests on web-search result summaries, not on reading the cited page itself. The cited addresses came up in those searches, but I did not confirm each page says exactly what my description says.
+- **Seven are marked `unclear`:**
+  - Newport News Forward PAC: its state filings don't say what it is for or who is behind it.
+  - Columbus Station Associates LLC: probably the owner of Columbus Station Apartments in Virginia Beach, but no page confirms it.
+  - Mountain Air Aviation LLC, Hewitt Holdings LLC and University Education Services: no matching organisation found.
+  - Sanghani Holdings Inc: VPAP shows its gifts but not what the company does.
+- **Three rest on the name alone** (`source` = `name`, description left empty): Granada Properties (real estate), Edsel J Smith Farm LLC (agriculture and food) and Landsdowne Woods Democratic Club (party or candidate group).
+- **Judgement calls worth a hand check:**
+  - **Diego North America Inc:** I treated it as a misspelling of Diageo North America (alcohol) and said so in `behind`.
+  - **Trucker's Political Action Committee:** its link to the Virginia Trucking Association isn't proven, so I recorded it as a business PAC in transportation, based on its donors, who are mostly trucking companies.
+  - **Spirit of VMI PAC:** I put it under multi-issue, since the list has no entry for its issue, the institute's diversity, equity and inclusion initiatives. Its description rests on one Virginia Mercury item citing the Washington Post.
+  - **Coalition for Community Solar Access** went under energy and utilities, not environment and energy policy.
+  - **Bigley INC** is matched to Bigley Incorporated, a Hampton construction contractor; the names are not an exact match.
+  - **Shanks Towing South** is matched to Shanks' Towing in Fredericksburg; nothing confirms the "South" business is the same one.
 
 [stderr]
-Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
