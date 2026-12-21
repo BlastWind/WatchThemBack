@@ -1,0 +1,221 @@
+{
+ "about": "One industry list shared by every government (AGENTS.md, 2026-12-20). Ids are permanent; a change of meaning gets a new id and a ruling in the ledger. Proposed by two raters (data/money/industry/propose/), approved with these names by the user on the decision page, 2026-12-21 (propose/decide/answers.json). Cause groups are named by issue, never by side. Party and candidate groups get no industry.",
+ "industries": [
+  {
+   "id": "party-candidate",
+   "name": "Party and candidate groups",
+   "description": "Party committees, party-aligned associations of governors, attorneys general, lieutenant governors or legislators, legislative caucuses, leadership PACs and candidates' own committees. They get no industry.",
+   "not_included": "Groups that back a kind of candidate without belonging to a party or caucus (Multi-issue and other causes); a company's or union's PAC (its industry).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "energy-utilities",
+   "name": "Energy and utilities",
+   "description": "Electric, gas and water utilities and cooperatives, power generators of any fuel, pipelines, oil, gas and coal producers, fuel marketers, and their trade associations and employee PACs.",
+   "not_included": "Groups whose issue is energy or climate policy (Environment and energy policy); makers of equipment (Manufacturing and industry).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "environment-energy-policy",
+   "name": "Environment and energy policy",
+   "description": "Advocacy groups and PACs whose stated issue is the environment, climate, conservation or how energy and utilities are regulated.",
+   "not_included": "Energy companies and their trade associations (Energy and utilities); hunting and shooting groups (Guns).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "gambling",
+   "name": "Gambling and gaming",
+   "description": "Casinos and casino developers, sports betting and fantasy sports, skill-game makers and operators, lottery and charitable-gaming suppliers, horse racing with wagering, and their associations.",
+   "not_included": "Hotels and venues without gambling (Retail and hospitality); video-game makers (Technology, telecom and media).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "labour-unions",
+   "name": "Labour unions",
+   "description": "Labour unions of any field and their PACs and funds, including police and firefighter unions and employee associations.",
+   "not_included": "Associations of elected officials, such as sheriffs (Business and professional groups); employers' associations (their industry).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "health",
+   "name": "Health care",
+   "description": "Hospitals and health systems, doctors, nurses, dentists and other practitioners and their associations, pharmaceutical and medical-device companies, nursing homes, and health insurers.",
+   "not_included": "Malpractice insurers (Finance and insurance); cannabis businesses (Tobacco and cannabis).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "finance-insurance",
+   "name": "Finance and insurance",
+   "description": "Banks, credit unions, lenders, investment firms, insurers other than health insurers, accountants, and their associations.",
+   "not_included": "Real-estate developers and agents (Real estate); health insurers (Health care).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "real-estate",
+   "name": "Real estate",
+   "description": "Developers, builders of homes, realtors, landlords and apartment owners, property managers, title companies, and their associations.",
+   "not_included": "Construction contractors and engineers (Construction and engineering).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "construction",
+   "name": "Construction and engineering",
+   "description": "Construction contractors, road builders, engineering and architecture firms, building trades suppliers, and their associations.",
+   "not_included": "Building-trades unions (Labour unions); home builders and developers (Real estate).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "law-lobbying",
+   "name": "Law, lobbying and consulting",
+   "description": "Law firms and lawyers' associations, lobbying firms, and political, public-relations and management consultants.",
+   "not_included": "Accountants (Finance and insurance).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "alcohol",
+   "name": "Alcohol and beverages",
+   "description": "Beer, wine and spirits makers, importers, wholesalers and retailers, soft-drink bottlers, and their associations.",
+   "not_included": "Restaurants and grocery stores (Retail and hospitality); tobacco and cannabis (Tobacco and cannabis).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "tobacco-cannabis",
+   "name": "Tobacco and cannabis",
+   "description": "Tobacco, vaping and nicotine companies, medical and adult-use cannabis businesses, and their associations.",
+   "not_included": "Alcohol (Alcohol and beverages); pharmaceutical companies (Health care).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "technology-media",
+   "name": "Technology, telecom and media",
+   "description": "Software, data and internet companies, data centres, telephone, cable and wireless companies, broadcasters and publishers, and their associations.",
+   "not_included": "Defense and government IT contractors (Defense and government contracting).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "transport-automotive",
+   "name": "Transportation and automotive",
+   "description": "Car dealers and makers, trucking, railroads, airlines, ports, towing and ride-hailing, and their associations.",
+   "not_included": "Road builders (Construction and engineering).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "defense-contracting",
+   "name": "Defense and government contracting",
+   "description": "Defense companies and firms whose main business is contracts with governments, including government IT and services contractors.",
+   "not_included": "General manufacturers (Manufacturing and industry).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "manufacturing",
+   "name": "Manufacturing and industry",
+   "description": "Manufacturers, chemical and industrial companies, mining other than coal, and their associations.",
+   "not_included": "Defense contractors (Defense and government contracting); coal, oil and gas (Energy and utilities).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "agriculture-food",
+   "name": "Agriculture and food",
+   "description": "Farms, farm bureaus, timber and forestry, horse breeding, poultry and food processing, and their associations.",
+   "not_included": "Grocery stores and restaurants (Retail and hospitality); horse racing with wagering (Gambling and gaming).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "retail-hospitality",
+   "name": "Retail and hospitality",
+   "description": "Shops and chains, grocery stores, restaurants, hotels and tourism businesses, and their associations.",
+   "not_included": "Alcohol retailers (Alcohol and beverages); casinos (Gambling and gaming).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "business-professional",
+   "name": "Business and professional groups",
+   "description": "General business groups such as chambers of commerce, associations of public officials such as sheriffs or commissioners of the revenue, professional services, and businesses that fit no other entry.",
+   "not_included": "Unions (Labour unions); a trade association of one industry (that industry).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "elections-representation",
+   "name": "Elections and representation",
+   "description": "Groups whose stated issue is how elections are run or districts are drawn: voting, redistricting, campaign finance, ballot access.",
+   "not_included": "Groups that back a kind of candidate (Multi-issue and other causes); party groups (Party and candidate groups).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "multi-issue",
+   "name": "Multi-issue and other causes",
+   "description": "Advocacy groups with several issues or an issue with no entry of its own, and groups that back candidates of one background (for example veterans, women or scientists) without belonging to a party.",
+   "not_included": "Groups whose issue has its own entry (that entry).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "guns",
+   "name": "Guns",
+   "description": "Groups whose stated issue is firearms, including hunting and shooting groups and groups on either side of gun laws.",
+   "not_included": "Groups whose issue is crime or policing in general (Public safety and criminal justice).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "public-safety-justice",
+   "name": "Public safety and criminal justice",
+   "description": "Advocacy groups whose stated issue is crime, policing, courts, prisons or criminal-justice law.",
+   "not_included": "Police and firefighter unions (Labour unions); gun groups (Guns).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  },
+  {
+   "id": "unclear",
+   "name": "Unclear",
+   "description": "The name does not say what the funder is, and no public source found by the rater settles it.",
+   "not_included": "",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/money/industry/propose/decide/answers.json"
+  }
+ ]
+}
