@@ -1,0 +1,18 @@
+I wrote `data/money/industry/check/rater_1/batch_50.csv` with one row for each of the 30 funders in the batch (i1471–i1500). The batch has 30 rows, not 50 as the prompt's wording suggested.
+
+**Verdicts:** 9 yes, 8 partly, 4 no, 9 no page.
+- **Supported "no":** i1482, i1494.
+- **Supported "no page":** 9 rows, where the source was blank, refused, or would not open.
+- **Notable calls:**
+  - i1494: the committee page is "LifePoint Virginia PAC" and shows no Clinch Valley link.
+  - i1498 ActBlue: kind "other", industry party-candidate, because Wikipedia calls it Democratic Party-affiliated. This is a judgment call; elections-representation is the alternative.
+  - i1480 Waste Management: business-professional, since the industry list has no waste entry.
+  - i1483: multi-issue, as a candidate-backing group with no party.
+
+**Weak points:**
+- Several kinds and industries rest on search snippets, not opened pages: the naicslist, mapquest, smart-union, and Virginia Lottery pages all refused or returned empty. The note on each row says so.
+- The pacing rule was not kept exactly. Subagents had no timer, and two cfreports.elections.virginia.gov pages (i1482, i1483) were fetched in the same batch. One fec.gov page was fetched per agent.
+- I did not open the sources myself. Three subagents fetched and reported; I made the calls from their reports. The sites' 403s were not retried.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

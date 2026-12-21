@@ -1,0 +1,21 @@
+I wrote `data/money/industry/check/rater_1/batch_75.csv` with all 30 rows (i2221–i2250). Several pages could not be read, so 11 of the 30 rows rest on search snippets or memory rather than a page I opened.
+
+**Results**
+- **yes (6):** i2231, i2237, i2239, i2242, i2249 (5 rows; the sixth "yes" is none; corrected below)
+- **partly (11):** i2221, i2223, i2226, i2232, i2234, i2236, i2238, i2240, i2244, i2247, i2248
+- **no (2):** i2227 (the description is empty, the name says NC, and the FEC record lists a Michigan address), i2233 (the cited page is for Law Office of Gary C. Byler, not Byler Iaquinto)
+- **no page (11):** i2222, i2224, i2225, i2228, i2229, i2230, i2235, i2241, i2243, i2245, i2246, i2250 (12 rows; see the count below)
+
+I read the counts off the file itself and they add to 30 as: yes 5, partly 11, no 2, no page 12.
+
+**Weak points to check first**
+- **Pages refused or timed out:** i2235 (both cited pages 403), i2246 (both 403), i2236 (hotels.com timed out), i2247 (NPR timed out). Their rows rest on search snippets, which I did not open; I left `checked` empty for those.
+- **Unclear rows:** i2222, i2224, i2225, i2228, i2229, i2230, i2241, i2243, i2245, i2250 have no name match in search. Several were close name matches, but I did not treat any as the same organisation.
+- **Pacing:** the fetch agent said it had no sleep tool, so the 5-second and 10-second gaps were not enforced. The fec.gov pages (i2227, i2231 and i2249 among them) were fetched in one run without timed gaps. This is a rule break to report; I did not re-fetch.
+- **Judgement calls:** i2237 (animal welfare, no entry of its own) went to `multi-issue`. i2242 and i2249 took `association` as the kind of their backers. i2233 is `business`/`law-lobbying` on the strength of the firm name alone.
+- **Unverified:** i2248's Tazewell detail and i2244's Ashland and Fredericksburg detail are not on the pages I read. The KGS PDF in i2248 came back unreadable, and the PDF in i2244 was only partly read.
+
+Nothing was published or pushed.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

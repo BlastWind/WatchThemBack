@@ -1,0 +1,19 @@
+I wrote the rater 1 output for batch 73: `data/money/industry/check/rater_1/batch_73.csv`, one row for each of the 30 funders (i2161–i2190).
+
+Summary of the 30 rows:
+- **supported:** 9 yes, 11 partly, 2 no, 8 no page. Several "no page" rows are name-only or have no source. Two pages I cited (Dharma and CH Construction) were refused with 403, so those rows rest on search snippets and a listing at the same address.
+- **Kind and industry:** most are settled. Five are `unclear`: Robert Ward, Marlene Malek Rev Trust, AAJ Enterprises, BS PAC and Courthouse Law Group have no description and no source that settles them. For the Good PAC and Changemakers are also unclear. Their pages show no sponsor, and a donor (Yamuna Consultants) does not make a sponsor.
+
+Judgment calls to check:
+- **Able Dems PAC** is `party or candidate group` / `party-candidate`, since it backs Democrats by name.
+- **WinRed** is `business` / `technology-media`, treating it as a donation-processing platform rather than a party committee.
+- **Dolce Vita Salon** is `business-professional`, because no salon entry exists and that entry covers businesses that fit no other.
+- **Network NoVA** is `cause group` / `multi-issue`.
+
+What I did not verify:
+- The web-fetch agent ran out of turns twice before I split the work into smaller agents. The final sources came from those agents' summaries, not from my own reading of each page.
+- Pages that refused access or returned PDFs or empty bodies: Cannabis Business Times, Benzinga, LevelSet, VEDP (404), SMART union page (socket hang-up), TransparencyUSA (403, also for For the Good PAC), Arlington Magazine (403), Ballotpedia (202, empty), the Betting on Jobs filing PDF, the 32BJ filing PDF, and the LDA lobbying filing (DNS error).
+- The fec.gov 10-second gap was not kept. The agent had no timer. I did not re-fetch any fec page.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,29 @@
+The fetch agent for the batch's web pages is still running. Once it reports, I'll judge the remaining funders and write `rater_1/batch_35.csv`. The eight funders without a page are searched and mostly unresolved; those are noted in my working.
+
+The fetch agent has finished, but it loaded no pages. Its report is the same rate-limit result I already have. I've scheduled a retry in about 10 minutes, and I'll try one page first and then continue one page at a time with delays. The CSV is not written yet. Until pages load, I won't mark any funder "yes" from search snippets alone.
+
+I wrote `rater_1/batch_35.csv` with all 30 rows, but most of the batch rests on search results rather than the pages it cites. The auto-mode classifier blocked my last fetch batch, and I did not route around it.
+
+**What happened**
+- The first fetch attempt loaded nothing. The fetch proxy's safety check rate-limited every host.
+- Retries loaded 17 of the cited pages. Four returned 403 (Angi, ProPublica 527, Justia, and the ProPublica 527 explorer). Zurich's page came back empty. SMART's robots.txt failed twice.
+- The last batch of about 15 remaining pages was denied by the classifier. I did not try another tool or script to get them.
+- For funders with no page, or no description, I used web search results. I did not open those pages, so the note column says so.
+
+**Result (rater 1 only, not checked by a person)**
+- yes: 9 (VoteVets, EMILYs List, Freedom Virginia, Hunton, Everytown, Engineering & Testing Services, Equipping Businesses, the Virginia Beach Treasurer, United Company)
+- partly: 13
+- no page: 8, including Philly Style, Deese Bunny, MARC Associates, Archer Consulting, Eddie Edwards Signs, K12 PAC, Anderson and Associates, and Gill Engineering
+- kind or industry left "unclear": 5 funders. Kind is unclear for Deese Bunny, MARC Associates, Archer Consulting, Eddie Edwards Signs and K12 PAC, so their industry is also unclear. Va Beach Treasurer is a city office that fits no industry on the list.
+
+**Weak points to check first**
+- Zurich, Hawthorne & Hawthorne, John T Morgan Roofing, NEA Fund, League for Sportsmen, and Christopher Management are judged from search snippets or directory listings, not the cited pages.
+- The Anderson and Associates match is a state report of an attorneys' office with a generic name, and identity is unconfirmed.
+- The batch name "Huntington Andrews Kirth" is a misspelling of Hunton Andrews Kurth. The page is the same firm.
+- Gill Engineering's job postings say "PLC", not "LLC", so the registered entity may differ.
+
+**To finish**
+The remaining pages need the fetch to be allowed. Once you approve it, I'll rerun the unread pages and update the rows that depend on them. Could you tell me whether to retry, or to allow the fetches in your permission settings?
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

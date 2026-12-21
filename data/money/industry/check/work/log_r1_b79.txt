@@ -1,0 +1,25 @@
+The batch is 30 funders. I've handed the page-opening and web searches to a background agent, and I'll make the kind and industry calls and write the CSV once its findings come back. Nothing is written yet.
+
+I've written `data/money/industry/check/rater_1/batch_79.csv` with one row for each of the 30 funders in batch 79. The file is complete.
+
+The fetching and web searches were done by a subagent that only reported what the pages said. I made the kind, industry and supported calls from that report, not from the pages myself. I did not open the pages directly, and the subagent did not enforce the 3-second and 10-second gaps because it had no shell to sleep with. It also did not read robots.txt for the new hosts.
+
+Results:
+- **yes (6):** CVS, Bowers Family Chiropractic, Blue Ridge Beverage, Arnold Henderson, National Construction Rental, Virginia Assisted Living PAC. Medallion Swim Pool is also yes, but its only source is a sponsored segment by the company.
+- **partly (13):** Saund Builders, Juntos Por Virginia, 314Action, the Virginia wine/beer PAC, Powerhouse Va., Christian & Barton, BlueWaveAmerica, VA Oil and Gas Association, GM PAC, Remedy PAC, 77 PAC, and others.
+- **no page (11):** Gateway Paving, Alliance Baseball, The Judith Burns Fishman Fam Trust, The Andoni Trust, The Murphy Group, Meeks Construction, East Coast Trackchairs, Club 77 PAC, and others. I set these to unclear.
+- **Judged on search snippets, not the page:** Al Pugh Distributing (listed page refused with a 403) and Protogyrou Law (pages empty or refused). Both are marked "no page" with the reason in the note.
+
+Calls to check:
+- **Local 25 General Political Account** (i2362): kind union, industry labour-unions, from search snippets only. No description or URL was given, and the link from the account to the union was not confirmed from a filing.
+- **Leadership PACs** (i2369, i2370): I used party or candidate group and party-candidate, following the rule that a PAC takes the kind of whoever stands behind it.
+- **BlueWaveAmerica** (i2360): I used party or candidate group, because InfluenceWatch calls it party-affiliated. The FEC page does not say super PAC.
+- **Juntos Por Virginia** (i2342) and **314Action** (i2344): I used cause group with multi-issue, the entry for candidates of one background.
+- **Virginia Assisted Living PAC** (i2348): I used health, since assisted living falls under health care in this list.
+- **Gaming (Powerhouse Va.):** the page supports "Gaming Industry", but the South Chesterfield location is not on the page the subagent read.
+- **Arnold Henderson** (i2361): the description is supported, but the VSB page shows a one-year licence suspension from 2024 that the description leaves out. The note field is for mismatches only, so I did not add it there. Please check whether this should be published.
+
+Things not verified: I did not open any page directly, so every "partly" and "yes" rests on the subagent's summary. The subagent reported some quotes as paraphrases from a summarising fetch tool, not verbatim text.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

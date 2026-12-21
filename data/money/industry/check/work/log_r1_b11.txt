@@ -1,0 +1,31 @@
+The state record confirms the Edwards committee. The other four pages in that set hit a temporary limit in our own fetch tool, not a refusal by the sites. I'm waiting on the remaining page readers and will retry those four after that.
+
+I checked all 30 funders in batch 11 and wrote the results, one row per funder.
+
+| Description supported by its cited page | Funders |
+|---|---|
+| Yes | 12 |
+| Partly | 7 |
+| No | 0 |
+| No page (none given, or it would not open) | 11 |
+
+**Left as unclear (4):**
+- 207-[removed] LLC
+- Sky Mall LLC
+- MVP Enterprises, INC
+- Osint Technologies, Inc
+
+**Weakest judgments, worth a person's check:**
+- **Americas Export Corporation (i0325):** matched on name only, to a trading company in Florida.
+- **Alpha Training and Consulting LLC (i0312):** this rests on a Better Business Bureau category, "Training Programs". A search result showed the donor under a different Virginia Beach address, with "Legal" as its business.
+- **Carter's Bridge, LLC (i0309) and Arnold Technology LLC (i0317):** each industry rests on the type of business written in a campaign report. Trucking registrations also turned up for Arnold Technology's name and address.
+- **John Edward's Senate Campaign (i0327):** I took this to be the state committee of former Virginia senator John S. Edwards. The page names the committee, but nothing ties this exact spelling to it.
+- **Virginia Federation of Chapters (i0328):** I called it an association and placed it under Labour unions, because that entry includes employee associations.
+- **Three Rivers Republican Women (i0301):** the Suffolk location appeared only in a machine summary of the directory, so I marked it partly supported.
+
+**How it was checked:** helper agents opened most of the pages and reported quotes to me; I read four PDFs myself. No timer was available to confirm the 10-second gap on fec.gov, so those pages were fetched one at a time with other sites in between. I did not run a CSV parser on the finished file.
+
+The file is `data/money/industry/check/rater_1/batch_11.csv`.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

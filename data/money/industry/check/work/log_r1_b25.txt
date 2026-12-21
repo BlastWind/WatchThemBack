@@ -1,0 +1,26 @@
+I checked all 30 funders in batch 25 and wrote one row for each to `data/money/industry/check/rater_1/batch_25.csv`.
+
+| `supported` | Rows |
+|---|---|
+| `yes` | 13 |
+| `partly` | 3 (i0736, i0740, i0750) |
+| `no page` | 14 |
+| `no` | 0 |
+
+Of the 14 `no page` rows, 10 had no usable source in the batch. Three had sources that would not open (i0730, i0746, i0748). For i0739, the page opened but there was no description to check.
+
+**Left unclear**
+- **i0728 American Healthcare Group:** the only exact name match is a Pittsburgh company with no Virginia link shown.
+- **i0730 Commonwealth Conservative PAC:** the source returned a 403, and no other page I found says who is behind it.
+- **i0747 Orion Capital LLC:** marked as a business, but no page I opened says what it does, so its industry is unclear.
+
+**Weakest calls**
+- **i0732 Hawthorne Farms, i0724 Earley Insurance and i0733 F Street Partners:** these were matched by name only. I did not confirm that any of them is the actual donor.
+- **i0734 Washington John Baptist Church:** no industry entry fits a church, so I used "Multi-issue and other causes" as the nearest.
+- **i0737 Hidden Leaf:** a head shop could go under either tobacco and cannabis or retail. I chose tobacco and cannabis.
+- **i0740 Light Tech:** a fiber and cabling contractor could go under either construction or telecom. I chose construction.
+
+I read the pages through a page-reading helper, not directly, so the `supported` calls rest on its reports. I did not run a separate check on the finished CSV.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

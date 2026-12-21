@@ -1,0 +1,15 @@
+The seven unnamed-funder lookups are still running in the background. I've read the cited pages for the other 23 rows. When the lookups come back I'll decide those seven rows, write `rater_1/batch_52.csv`, and report.
+
+I wrote `data/money/industry/check/rater_1/batch_52.csv` with all 30 rows (i1531–i1560), in the required columns, every field quoted.
+
+**Result by support:** 11 yes, 13 partly, 1 no, 1 no page with a page found, and 4 "no page" rows with no address given.
+
+- **Not checked:** i1544 (Plumbright Plumbing): the only cited page refused (403) and I did not search for it, so its kind and industry are `unclear`. i1534 (Smithfield Support Services): the cited page is a different committee and I did not search for the real entity, so it is `unclear` too.
+- **Unresolved, no source found:** i1533, i1538, i1550, i1552 and i1551 (also a 403 on its search result) are `unclear`. The search agent found no match for them.
+- **Weak points:** i1546 (Fantast Sports Operator Coalition) is `gambling` on my judgment. Its pages describe advocacy for fantasy sports and representing three fantasy operators; neither says "gambling". Its `supported` value is `no page` because the batch gave no address, though I found pages by search.
+- **Church with no industry fit:** i1547 (Martinsville Church of Truth) is `other` / `unclear`. No industry entry covers a church, so the industry list may need a decision.
+- **Rater role:** I decided the kind and industry as the rater; I did not record a user or a second rater's ruling.
+- **Fetch agents:** the first web-fetch agent ran out of turns; I finished the reads in smaller passes, one at a time. Some fetches broke the one-site-at-a-time order and I could not enforce the sleep gaps exactly, so this run should be checked against the fetch rule.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

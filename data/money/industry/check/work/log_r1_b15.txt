@@ -1,0 +1,26 @@
+I checked all 30 funders in batch 15 and wrote the results to `data/money/industry/check/rater_1/batch_15.csv`.
+
+| `supported` | Funders |
+|---|---|
+| `yes` | 13 |
+| `partly` | 7 |
+| `no` | 0 |
+| `no page` | 10 |
+
+**Weak points**
+- **Judged from the name only:** I found no page for the Tuckahoe Republican Womans Club (i0423), Thorpe Construction & Management (i0444) or Jrm Real Estate (i0449). I still gave each a kind and industry, with `name` in `checked`. The prompt can be read as wanting `unclear` when no page settles it; if so, change these three.
+- **Left `unclear`:** Seven funders have no kind or industry. No page identified i0421, i0422, i0426, i0428, i0429 or i0436. For the Bipartisan Network (i0445), the pages confirm a super PAC but not its issue.
+- **Cited pages that failed:**
+  - UPS PAC, Thompson & Litton and the Virginia Harness Horse Association pages returned 404.
+  - The Fraim & Fiorella page returned 403.
+  - The Boeing PDF had moved, and its new address returned 404.
+- **Close calls on industry:**
+  - Boeing: defense, though it also makes commercial aircraft.
+  - Allsafe Self Storage: real estate.
+  - Southwest Emergency Restoration: construction.
+  - River City Sportsplex: a retail and hospitality business, though Chesterfield County reportedly bought it in 2016.
+
+**How it was checked:** Helper agents opened the pages and reported what they said, so I judged from their reports, not the pages themselves. I didn't check the Virginia corporation registry for the unidentified LLCs. I also didn't run an automated check on the CSV.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

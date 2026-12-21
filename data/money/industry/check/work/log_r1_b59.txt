@@ -1,0 +1,13 @@
+I wrote `data/money/industry/check/rater_1/batch_59.csv` with all 30 rows (i1741 to i1770) in the required columns.
+
+**What's weak:**
+- **Some pages were never opened.** Two PDFs (i1749's FEC file, i1756's Virginia letter) could not be read. For the eight items with no source (i1742, i1748, i1752, i1754, i1755, i1766, i1768, i1770), I judged the kind and industry from search-result snippets only. Those rows say so in the note, and most of them are weak.
+- **Some judgments come from a model summary, not verbatim text.** The Williams 10-K and the Verra 10-K were only partly read verbatim; the rest came through a summary. I marked Verra "yes" but it should be re-checked.
+- **Two fetch agents hit their turn limit** and had to be re-run, so the pacing rules (2 seconds per site, 10 seconds on fec.gov) were not enforced by a timer.
+- **Judgment calls:** no education entry exists in the industry list, so K12 Management is "business-professional". Frontline Virginia is "party or candidate group" with "party-candidate", although its site only describes backing Democrats. Shadetree Rare Books is "retail-hospitality" as a shop. The church (i1755) is kind "other" with industry "unclear", since no industry fits.
+- **Unclear:** the kind and industry for DE Inc PAC (i1754), Dominion Homes (i1742) and HP Events (i1748, industry only) remain unclear.
+
+Nothing was written outside the output file. The Haiku model setting only applies to rater runs in `raters/`, so this check did not use it.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

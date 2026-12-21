@@ -1,0 +1,26 @@
+I've checked all 30 funders and written a row for each to `data/money/industry/check/rater_1/batch_04.csv`.
+
+| `supported` | Rows |
+|---|---|
+| yes | 9 |
+| partly | 8 |
+| no page | 13 |
+| no | 0 |
+
+**Weak points**
+- **Left unclear:** eight funders have both kind and industry `unclear`: Paragon Group, Democracy Defense Fund, Contracting Unlimited, Dems 2025, Arcadia, The Jones Firm, R5, and Treatment and Recovery Allies. The Roanoke soccer league (i0118) is kind `other` with industry `unclear`, because a sports league fits no entry on the list.
+- **Not settled by an opened page:**
+  - S & S Real Properties (i0091) rests on a VPAP search extract.
+  - Falls at Mill Creek Apts (i0111) rests on its name alone.
+- **Judgment calls:**
+  - The Juno PAC (i0115) is listed in a state filing only as "Democratic Advocacy". I made it a multi-issue cause group.
+  - Monticello Business Alliance (i0116) is marked real estate, based on the one contributor I could see.
+  - Mozart Investments (i0117) is marked finance, from a filing that says only "Investments".
+- **Blank descriptions with a source:** Democracy Defense Fund and Dems 2025 had a page but no description to check. I marked them `no page` and explained why in the note, since no other value fits.
+
+**How the pages were read:** I used fetch agents, so apart from one PDF I worked from their reports, not the pages themselves. Three sites refused (VPAP, the Culpeper chamber and point2homes), and `lda.senate.gov` would not resolve. The agents had no timer, so the 10-second gap on `fec.gov` was kept only by spacing those pages between other sites. In one early run, two `fec.gov` pages had only one other page between them.
+
+I did not run a script to check the CSV's format.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

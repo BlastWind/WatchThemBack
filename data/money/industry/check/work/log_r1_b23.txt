@@ -1,0 +1,27 @@
+Batch 23 is checked: all 30 funders have a row in `data/money/industry/check/rater_1/batch_23.csv`.
+
+| `supported` | Rows |
+|---|---|
+| yes | 15 |
+| partly | 4 |
+| no | 0 |
+| no page | 11 |
+
+Of the 11 `no page` rows, 8 had no source given. The other 3 cited pages that refused to open: AG Events, First American Title and Chan-Can.
+
+**Weakest rows**
+- **Thin Blue Line Virginia (i0684) and AeroStadt Aviation (i0685):** kind and industry rest on search-result excerpts, because the pages themselves would not open.
+- **Trilogy Advisors (i0679) and Brookstone Homes (i0675):** the pages match the name, but I could not confirm they are the same entity as the donor. The Brookstone page is for an LLC, not the Inc.
+- **AG Events (i0664):** sources disagree. A campaign report says event planning, and a loan listing says brewery. I chose `business-professional`.
+- **Black Eagle Holdings (i0674):** `finance-insurance` rests only on a campaign report that lists its business as "Investors and Investments".
+- **Church of Danville (i0661):** it is a church, and no industry entry fits, so its industry is `unclear`.
+- **2023 PAC (i0681):** marked as a party or candidate group because another committee's filing calls it "Leadership Committee (Delegate Byron)".
+
+**Judgment call:** I put BusPatrol (i0665) under `defense-contracting`, because its customers are school districts and local governments.
+
+**How pages were read:** helper agents opened most pages and reported back, so I did not read most of them directly. I read the campaign-report and Dominion PDFs myself. One helper did not add the requested pause between pages on the same site, and it retried one failed page once.
+
+I did not run a separate check on the finished CSV.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

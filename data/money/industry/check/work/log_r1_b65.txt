@@ -1,0 +1,24 @@
+I wrote `data/money/industry/check/rater_1/batch_65.csv` with all 30 rows (i1921 to i1950). The file is complete.
+
+**Result:** 14 rows are `yes`, 4 are `partly`, and 12 are `no page`. Of those, 9 have kind and industry set to `unclear`, and 3 are placed from evidence that was not fully read.
+
+**Weak points to check first:**
+- **Fetched pages were read through a subagent.** I did not read the page text myself. Each judgment rests on that agent's summary, so the `supported` values are only as good as its reading.
+- **Several sources refused us.** naicslist.com returned 403 for A-Able Plumbing, B&T Towing, Preston Homes and Battlefield Corporation. Crunchbase and ProPublica returned 403 as well. Huckabee.tv failed DNS, expertclick returned 502, and the Cavalier Rifle and Pistol Club page returned 404. Under the rules these are final, so I used other sources where I could.
+- **Placements that rest on thin evidence:**
+  - Peninsula Hardwood Mulch went to `construction` (sand and gravel, building-trades supply). Nursery and landscape supply could also fit `agriculture-food`.
+  - Battlefield Corporation's `transport-automotive` comes from a search snippet of the refused naicslist page, not a page read.
+  - Friends of Cavalier PAC is `unclear`. Its filings are only search snippets, and they mention a firearms business and a link to the rifle club.
+- **Name-only or no-source rows are `unclear`:** M M Gunter & Son, DWR Construction LLC, Innovation Development LLC, Sterne Consulting Group, Bellatrix Consulting Group, E F Motorsports, Roadrunner, and Democracy on the Line. Searches found nothing matching, or only different companies with similar names.
+- **Two rows are judgment calls on `supported`:** Vote Save America is `partly` because the page never says "federal". Sporting Dog Coalition is `partly` because the DWR page does not name it in the text I read.
+- **Party and candidate rows:** the Hunter Mill Republican Women's Club row is `partly` because the club name was not confirmed in the text read.
+
+**Process notes:**
+- One fetch subagent sent two requests (Huckabee and Expertclick) in parallel, against the one-at-a-time rule. Both failed, and the rest ran in sequence.
+- One fetch agent requested a second naicslist URL after the first one on that host returned 403. Its own report flagged this as a mistake.
+- One fetched page carried embedded instructions about other tools. I ignored them.
+- I ran 13 web searches, all standard mode, and no vpap.org pages.
+- The Cavalier PDF on the Virginia elections site was unreadable as text, so it was not used.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

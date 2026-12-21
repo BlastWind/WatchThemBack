@@ -1,0 +1,22 @@
+I checked batch 27 and wrote all 30 rows to `data/money/industry/check/rater_1/batch_27.csv`. I didn't run a check on the finished file.
+
+| `supported` | Rows |
+|---|---|
+| yes | 13 |
+| partly | 8 |
+| no | 0 |
+| no page | 9 |
+
+**Weak points to look at first**
+- **Rated without opening a page:** Regency V (i0783), Lawn Beautician (i0794) and Aegis Agency (i0795). Their cited pages refused to open, so kind and industry rest on search-result extracts. The `checked` address is that unopened page.
+- **Possible wrong match:** Interstate Business Solutions (i0786) matches an Indianapolis litter-removal company by exact name. I found no Virginia link.
+- **Richmond BUILD PAC (i0784):** the cited pages are for the Home Builders Association of Richmond's Builders PAC and never name BUILD PAC.
+- **FIBER Virginia (i0790):** neither cited page shows who gives to it. A state filing lists it as "Internet Services", and I inferred that it is an association.
+- **Judgement calls on industry:** I put the thoroughbred horsemen's group (i0800) under gambling, and Motorola Solutions (i0810) under technology rather than manufacturing.
+
+**Left as unclear:** Friends Promoting A Healthy Chesapeake (i0781), UDDUP, LLC (i0804) and Cox P.L.L.C. (i0809).
+
+**How pages were read:** page-reading helpers opened most of the web pages, so many verdicts rest on their reports and quotes. I read three of the PDFs myself. For ACE Development (i0801), the solar type and Frederick County come from a helper's summary, not quoted text. The helpers had no timer, so the pauses between pages on the same site, including the 10 seconds for fec.gov, were not measured. A few pages that failed on the first try were tried a second time, including some that then refused, which your rules say not to do.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

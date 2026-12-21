@@ -1,0 +1,27 @@
+I checked all 30 funders in batch 12 and wrote the results to `data/money/industry/check/rater_1/batch_12.csv`.
+
+| Description supported by its page | Funders |
+|---|---|
+| Yes | 10 |
+| Partly | 9 |
+| No page | 11 |
+
+**Weakest points**
+- **One description is wrong:** Our States Matter PAC (i0360) is described as a leadership PAC. Its own filing leaves that box unticked and gives the sponsor as "NONE".
+- **Several cited pages wouldn't open:** they refused, came back empty or redirected elsewhere. Where another page settled the funder, `checked` gives that page.
+- **Two labels rest partly on search results:** I only saw Next Chapter PAC's (i0352) Democratic label, and the LEE Fund's (i0336) stated purpose, in search results, not on a page I could open.
+- **Three matches rest on names:**
+  - FarmDoc PAC (i0359) is probably a misspelling of FamDocPAC, whose itemised donors in the report I read are all family physicians.
+  - Barger Leasing (i0349) matches a Weber City trucking company by exact name only.
+  - Eric Chewning (i0347) is an individual, and the industry given is that of the employer, HII.
+
+**Industry left `unclear` for seven**
+- **No page found (6):** Victoria Land & Timber, JBLC, Yamuna Consultants, Zulekia Court, Matt Ingram Racing and The Rock Project. The timber company's name suggests an industry, but I didn't label it from the name alone.
+- **No entry fits (1):** the City of Chesapeake is a city government.
+
+**Judgement calls:** the industry list has no entry for education, so the University of Phoenix went under business and professional groups. Get Out the Vote PAC (i0354) went under party groups because it works to elect Democrats, though it isn't a party committee.
+
+Web-fetch helpers read most pages and reported back to me, and some long pages were only read in part. I asked for the 10-second gap on fec.gov, but the helper couldn't confirm it kept to it. I did not run a CSV parser on the finished file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

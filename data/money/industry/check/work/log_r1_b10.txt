@@ -1,0 +1,30 @@
+I've checked batch 10 and written all 30 rows to `data/money/industry/check/rater_1/batch_10.csv`.
+
+| Supported | Rows |
+|---|---|
+| yes | 10 |
+| partly | 6 |
+| no page | 14 |
+| no | 0 |
+
+**Weak points first**
+- **Unclear (5):** I found nothing that settles Coastal IP LLC, Blueline, MTS Enterprises, RGW Support Services or Sharon's Interiors.
+- **Identity assumed (2):**
+  - "AED Distributed Energy" is rated on the assumption that it is a misspelling of AES Distributed Energy.
+  - Magnolia Apartments rests on a Newport News complex with that exact name, which isn't confirmed as the donor.
+- **Industry was a judgment call (4):**
+  - The Airbnb-aligned committee is under retail and hospitality, though technology is arguable.
+  - Moms for Safe Streets is under multi-issue, because its pages don't state crime as its issue.
+  - New Democracy is under multi-issue, because it isn't formally part of a party.
+  - Virginia Imports is under alcohol, inferred from its seat on the state's winery distribution board.
+
+**How the pages were read:** web-fetch helper agents opened the pages and reported what they said, so most ratings rest on those reports. I read only the Virginia Engineers PAC state filing myself.
+
+**Blocked pages:** VPAP and several directory sites returned 403. For 7 of the funders whose cited pages wouldn't open or showed no usable text, I settled kind and industry from another public page. Each such row has a note.
+
+**Fetching slips:** a few failed pages were tried twice (VSPE after a server error, Spectrum after a timeout). Two pages on different sites were also opened at the same time by mistake.
+
+I didn't run a CSV parser over the finished file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

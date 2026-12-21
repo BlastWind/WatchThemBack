@@ -1,0 +1,21 @@
+Evidence gathering is running in the background. I'll write the CSV once the report comes back and I've judged each item.
+
+The first evidence report is in, and a second search pass is running for the eleven funders it could not settle (VSCPA PAC, VAMPAC, Gumenick, Adam P. Parker OD PC, Quest Realty, Jadwyn, Nxgen Retail, CG Shared Services, Robert H. Gawen & Sons, Free Americans, Foster Farms of Virginia). I have not written `rater_1/batch_56.csv` yet. I'll judge all 30 rows and write the file once that second pass reports back, so the rows for those eleven rest on pages rather than on their names.
+
+I wrote `data/money/industry/check/rater_1/batch_56.csv` with all 30 rows, every field quoted and the header in the order the prompt gave.
+
+Results: 14 rows are `yes` or `partly` with a readable page. The other 16 are `no page` (the page refused, returned 404, or was unreadable), and most of those are `unclear` because nothing I could find settled them.
+
+Weak points to check:
+- **Fetching was done by subagents.** I have no direct fetch tool here, so two subagents read the pages and searched, and I made the calls. Several sites refused (403/404), so many rows rest on search snippets rather than an opened page. Snippet-only rows are `partly` and say so in the note.
+- **Rows I'd most doubt:**
+  - `i1652` (PROG PAC): industry is `unclear`, because the only page describing the business refused.
+  - `i1655` (VSCPA PAC): the description matches a search snippet of vscpa.com, not a fetched page.
+  - `i1669` (VAMPAC): the cited page returned 404. The PAC appears to be the Virginia Mortgage Bankers' PAC, not the "Lenders" name in the batch, so that link is unresolved.
+  - `i1658` (JPMorgan Chase Bank N.A): the PDF was unreadable, so it has no `checked` address.
+- **Not done:** the Virginia State Corporation Commission business search, which would settle several `unclear` names (Quest Realty, Jadwyn, Nxgen Retail, Robert H. Gawen, Foster Farms of Virginia). I also did not check Maryland records for CG Shared Services.
+- **Pacing:** the subagents could not run a sleep, so the 3-second gap between same-site pages and the 10-second gap on fec.gov were not enforced by timing.
+- **Not reviewed:** I did not run the rater pipeline or any check on the file beyond writing it. The file is untracked, and nothing was committed or pushed.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

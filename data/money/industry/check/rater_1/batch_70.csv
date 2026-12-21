@@ -1,0 +1,31 @@
+item,supported,kind,industry,checked,note
+"i2071","no","business","unclear","https://cfreports.elections.virginia.gov/Report/Index/373309","no description; the page is a PAC report that lists G&B Amusements as a contributor, not a page about G&B"
+"i2072","partly","business","construction","https://www.buildzoom.com/contractor/luxury-pools-and-hardscapes","page gives Powhatan, not Williamsburg; pool and spa work and residential license match"
+"i2073","no page","unclear","unclear","","both pages refused (403); beer distributor claim not checked"
+"i2074","no page","business","unclear","","no description or page; name only; search found several Marshall Farms in Virginia and could not settle which, if any, is this LLC"
+"i2075","yes","business","retail-hospitality","https://dancessportinggoods.com/about-us","",
+"i2076","partly","unclear","unclear","https://cfreports.elections.virginia.gov/Committee/Index/be13b44e-e4f8-4945-9746-de489227532d","committee page lists Dominion Energy PAC as a large contributor; sponsor not named; the one-contributor and party claims not checked"
+"i2077","partly","business","gambling","https://cfreports.elections.virginia.gov/Committee/Index/4c01c1de-f717-4482-b3c1-afff07a8ce9c","contributors shown are amusement and skill-game companies; Queen of Virginia Skill not seen on pages read"
+"i2078","no page","party or candidate group","party-candidate","","no page for this name; a Republican women's club is party-aligned by name; search found nothing under this exact name"
+"i2079","no page","unclear","unclear","","no description or source; search found a Norton VA site-preparation firm with a similar name, not opened and not settled"
+"i2080","no","unclear","unclear","https://www.dmv.virginia.gov/vehicles/general/consumer","DMV page does not mention the association or this company; dealer-trade link not verified"
+"i2081","yes","party or candidate group","party-candidate","https://www.fec.gov/data/committee/C00840462/","",
+"i2082","yes","party or candidate group","party-candidate","https://www.influencewatch.org/political-party/democratic-victory-pac/","",
+"i2083","partly","business","gambling","https://www.caesars.com/myrewards/promotions/terms-and-conditions/2025-terms-and-conditions","terms page names Caesars Enterprise Services LLC; the Solutions name, shared-asset role and licensing claim not seen; investor page refused (403)"
+"i2084","no page","business","health","","naicslist page refused (403); the name is a dental professional corporation (DDS PC)"
+"i2085","partly","business","retail-hospitality","https://www.virginia.org/listing/kellys-tavern-(colley-avenue)/1952/amp/","restaurant chain confirmed; the Strawbridge company name, 1983 date and Strawbridge location not seen"
+"i2086","no page","unclear","unclear","","no description or source; search found no PXI Corp in Virginia"
+"i2087","partly","party or candidate group","party-candidate","https://new.patch.com/virginia/centreville/wanted-women-members-liberty-republican-womens-club-0","Republican club and candidate work confirmed; monthly meetings and registration drives not on page; second source 404"
+"i2088","no","unclear","unclear","https://cfreports.elections.virginia.gov/Report/Index/436737","report shows the committee and its balance only; leadership status and Miyares link not seen; vpap refused (403)"
+"i2089","yes","business","law-lobbying","https://www.martindale.com/organization/ackerman-falcon-llp-156421419","",
+"i2090","partly","party or candidate group","party-candidate","https://cfreports.elections.virginia.gov/Committee/Index/9a60026b-0c43-46fd-908b-517c315a7402","school board candidate committee with 2023 reports confirmed; at-large seat not on page"
+"i2091","partly","business","construction","https://www.constructionequipmentguide.com/w-l-construction-works-to-restore-route-58/67972?markdown=1","road contractor and VDOT Route 58 work confirmed; CRH parent not on page"
+"i2092","partly","business","energy-utilities","https://craft.co/tiger-fuel-company","petroleum distributor in Charlottesville confirmed; convenience stores and car washes not seen"
+"i2093","partly","cause group","multi-issue","https://thenext50.substack.com/p/the-next-50s-2024-impact-report","PAC supporting under-50 candidates confirmed; Democratic alignment and 2019 founding not seen"
+"i2094","no page","business","unclear","","vpap refused (403) and barchart returned no text; tobacco link from description not checked"
+"i2095","partly","business","energy-utilities","https://www.firstenergycorp.com/investor/corporate_governance/responsibility/corporate_political_activity_policy.html","employee PAC of FirstEnergy confirmed (federal); state giving not seen on pages"
+"i2096","yes","business","health","https://www.questdiagnostics.com/our-company/about-us/licenses-accreditations/va-chantilly","",
+"i2097","no page","business","unclear","","name only; search found a Virginia lobbying registration under Moran Strategies, not opened and not confirmed to be this LLC"
+"i2098","partly","union","labour-unions","https://nlrb.gov/case/05-RC-322456","union local Plumbers and Gasfitters Local 5 confirmed in NLRB record; United Association affiliation and apprenticeship not seen (skillup page empty)"
+"i2099","no page","unclear","unclear","","no description or source; search found RELX Inc., a different company"
+"i2100","partly","association","real-estate","https://issuu.com/rarealtors/docs/impact_report_2025","Richmond Association of REALTORS publisher confirmed; PAC tie and largest givers not seen"

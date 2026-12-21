@@ -1,0 +1,28 @@
+I checked all 30 funders and wrote `data/money/industry/check/rater_1/batch_26.csv`, one row per funder.
+
+| `supported` | Rows |
+|---|---|
+| yes | 11 |
+| partly | 13 |
+| no page | 6 |
+| no | 0 |
+
+**Still unclear (2):**
+- **Restore Conservative Virginia (i0764):** the state page opens but doesn't say who is behind it.
+- **Jack Properties LLC (i0769):** I found no page about it.
+
+**Weakest calls, worth a person's look:**
+- **Compass Cove (i0751) and Westerre 1 and 2 (i0772):** I marked both as real estate because their names match a known property. No page names either LLC.
+- **Shanks Associates (i0767):** neither cited page would open. "Construction" rests on a search result's extract of the MapQuest page.
+- **Elect Dems Now (i0758):** the pages show a federal PAC that gives to other committees. The party label rests on its name.
+- **Coca-Cola bottler (i0776):** I filed it under `alcohol`, because that entry covers soft-drink bottlers.
+
+**How to read the results:**
+- **`no page` also covers blank descriptions:** Westerre and Restore Conservative Virginia had pages that opened but no description to check, and no allowed value fits that. Their notes say so.
+- **Pages were read through helper agents:** I can't open web pages directly here, so most rows rest on the agents' reports and quotes, not on my own reading.
+- **Three small departures from the web rules:** the helpers retried three pages once each, two after a rate limit in our own fetching tool and one after a timeout. They also opened two pages at the same moment, on different sites. No refused page was retried.
+
+I did not run a separate check on the CSV after writing it.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

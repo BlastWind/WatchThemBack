@@ -1,0 +1,17 @@
+I wrote `data/money/industry/check/rater_1/batch_74.csv` with all 30 rows (i2191 to i2220), in the required columns and quoting.
+
+Outcome across the batch:
+- **yes (5):** Fusion Therapeutics, Caesars Entertainment, LPAC, Covius, VHHA PAC.
+- **partly (13):** the page supports part of the description, or it is about a similar name. Examples: Garten Trucking (the page is "Garten Trucking II LC"), CUPAC (the league site redirected, so the link is inferred), Bluegrass PAC, Supreme Petroleum (the family-owned detail was not seen).
+- **no page (12):** the cited page refused or failed, or there was no description or address. Several of these are the 403/404 pages; the rest had no source at all.
+
+Weak points to check first:
+- **Bluegrass PAC (i2198):** its leadership-PAC status comes from a search snippet of the FEC form. The cited PDF could not be read.
+- **Southern Classic (i2216):** the match is a near-name (Southern Classic, Inc., Charlottesville), not confirmed as this funder.
+- **Greater PA Carpenters (i2210):** both pages refused (403), so it is `unclear`.
+- **Unclear rows:** about ten funders with no description and no entity found in search are marked `unclear`: Wheatland, Walker Real Estate, Mena Investments, Fit Life, Atlantic Foundations, Grove Development, Extended Service Corp, Wahoo 2, and County of Stafford (a government, not a company).
+
+Page reads were done by web-fetch subagents, and searches were run by me. I wrote no other file in the repository.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

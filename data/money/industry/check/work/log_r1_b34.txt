@@ -1,0 +1,22 @@
+I wrote `data/money/industry/check/rater_1/batch_34.csv` with all 20 rows (i0991–i1020). Several judgments rest on weak evidence, so check these first.
+
+**Weak points**
+- **Unclear or no page (6 rows):** i0994 EXP PAC, i0995 Eyescience Enterprises, i0996 Peace Pieces, i0999 Schuler Heating, i1004 JMGT, i1014 Metzler Family Revocable Trust. Search found nothing that settles any of them. i0998 Virginia Beach Hospitality PAC is also `unclear`: the PAC exists, but no readable page shows its donors.
+- **Access Point Public Affairs (i1019):** the chamber pages redirected in a loop or refused, so there is no readable page. Its description came only from search snippets.
+- **Conflicting EXP PAC reads:** one fetch said the FEC page names the connected organisation "EXP"; a later search said it names none. I went with `unclear`.
+- **Davis Brothers (i1002):** the industry rests on an rva.gov page reported by a search agent, which I did not open myself. The obituary page returned 404.
+- **Caesars (i1000):** the investor page was rate-limited. The industry rests on a 10-K found by search; the Danville casino and the state of organisation are unconfirmed.
+- **Not checked in full:** the LKQ 10-K's business description was not quoted, and the Comcast Wikipedia read covered only part of the page.
+
+**Decisions**
+- Rows marked `partly` (19 in all, counting the 6 unclear and 1 no-page rows separately) mostly confirm the organisation's name and core activity but leave out a detail the description claims, such as an address, a donor mix or a sponsor.
+- Two calls are judgment rather than text on the page: i1002 and i1007 took `construction` (contractor licence) rather than `real-estate`, and i1010 took `transport-automotive` for an auto-parts distributor.
+- Party and candidate groups (i1017, i1018) took `party or candidate group` with `party-candidate`, and i1006 and i1009 took `cause group` with `multi-issue`, per the industry list.
+
+**Not done**
+- No second rater; this is one rater, unchecked.
+- Three of the five search results (EXP PAC, Davis Brothers, Access Point) came from a search agent. I did not open those pages myself, so treat them as reported, not read.
+- Virginia State Police Association PAC (i1020): the PAC itself is not named on the page read; the classification rests on the association's 501(c)(5) status.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

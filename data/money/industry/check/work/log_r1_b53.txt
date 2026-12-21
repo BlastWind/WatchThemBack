@@ -1,0 +1,32 @@
+The batch check is running in the background. I delegated it to a general-purpose agent because this session has no direct fetch tool, and the work means many page reads, paced at the rate limits the prompt sets.
+
+Scope: the agent reads `prompt_r1_b53.md` and the batch (30 funders, `i1561` to `i1590`). For each one it checks the cited pages, decides `supported`, `kind` and `industry` from the industry list, and writes `data/money/industry/check/rater_1/batch_53.csv`. It is the only file it may write.
+
+I'll report the row counts and the weak points when it finishes.
+
+Batch 53 is done: `data/money/industry/check/rater_1/batch_53.csv` has a header and all 30 rows (i1561 to i1590). I read the file back and the format matches the prompt.
+
+**Counts**
+- supported = yes: 4 (i1561, i1573, i1574, i1580)
+- supported = partly: 10
+- supported = no: 2 (i1568, i1583)
+- supported = no page: 14
+- kind and industry unclear: 9 (i1565, i1566, i1567, i1568, i1571, i1572, i1577, i1583, i1589)
+
+**Weak points, in order of importance**
+- **robots.txt was not checked for about 15 hosts.** The agent read it only for dredgewire.com. The prompt requires it before the first fetch from a new host, so this batch is not ready to use until that is done.
+- **Several rows rest on search snippets, not opened pages.** Their checked column is blank and the note says so: i1562, i1585, i1587, i1588, i1582. The industry for i1562 and i1576 comes from the name alone, and i1587 and i1585 are name-based too.
+- **i1581:** the state report PDF could not be read. McDougle as authorizer comes only from a search snippet.
+- **i1588:** the cited Justia page returned 403, so it is marked "no page".
+- **i1582 (The Gala 417):** the venue comes from search. No page was opened.
+- **Fetch failures:** 403 on thebluebook.com (i1564, search only) and lawyers.justia.com (i1588). The veteranbusinessowners.com link redirected to veteranownedbusiness.com, and the agent followed it.
+
+**Judgment calls to check**
+- i1573 is "multi-issue": it backs women and abortion-rights candidates and has no entry of its own.
+- i1580 is "party-candidate": RSLC is a Republican state-legislator association.
+- i1579 is "environment-energy-policy". The page names Clean Virginia Fund as its PAC, not the Action Fund in the batch row.
+
+The agent wrote no other files and opened no repository files beyond the industry list, the batch and the output. The batch's `kind` and `industry` values are not yet checked by a second rater or a person.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

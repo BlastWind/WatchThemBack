@@ -1,0 +1,18 @@
+The page fetches for batch 64 are still running in the background, and I have not written the output file yet. I'll finish the kind and industry calls and write `rater_1/batch_64.csv` once the fetch results arrive.
+
+Searches for the ten funders that had no source page (rows i1891, i1892, i1896, i1902, i1904, i1906, i1912, i1915, i1918, i1919) came back without a settling page for most of them. Partial leads:
+- i1892 Veterans Business Alliance: a Virginia Beach LLC that gave $15,000 to Spirit of Virginia (PAC-21-00010) in 2023. Its business is not described on any page.
+- i1902 SD PAC: FEC committee C00757419 exists, but the link to Blue Wave Political Partners is unconfirmed.
+- i1904 Punita Group: third-party profiles only (an importer of leather goods and electronics, Chantilly VA). No state registry record.
+- The rest (Redfern Market, JCH 102, Movement Joint Ventures, EUG at John Rolfe, Rooted and Grounder Farm, TJ Holdings, Asgard Automotive) returned nothing matching the exact name.
+
+I'll go over the fetch results when they arrive.
+
+The fetch agent stopped at its 15-turn limit without a report. I've sent it a message to continue the remaining URLs and deliver the full report. It is still running, so the batch 64 CSV is not written yet.
+
+The no-source searches are done. Most of those funders (Redfern Market, JCH 102, Movement Joint Ventures, EUG at John Rolfe, Rooted and Grounder Farm, TJ Holdings, Asgard Automotive) have no matching Virginia record in search. Those rows will likely come out `unclear`, unless the fetch results turn up something. Veterans Business Alliance and Punita Group have partial leads, and SD PAC's link to Blue Wave is unconfirmed.
+
+I'll wait for the agent's report before setting `supported`, `kind` and `industry` for the rest.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

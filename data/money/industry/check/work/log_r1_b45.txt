@@ -1,0 +1,20 @@
+I wrote `data/money/industry/check/rater_1/batch_45.csv` with all 30 rows (i1321 to i1350), each field quoted.
+
+**Result:** 13 rows are `supported = yes`, 9 are `partly`, and 8 are `no page` (six with no address or description, one with a source the site refused, and the Tony's Auto Repairs name-only row). Six rows I could not place: Keystone Holdings, Ikenberry Family, Indiantown Road, Bedell Building, Reedville Claws & Scales, and Girnar Inc. Their industry is `unclear`, and the searches found no Virginia entity of those names.
+
+**Weak points, first:**
+- **Rate limit on fec.gov not kept to the letter.** I have no shell tool here, so I could not sleep 10 seconds between fec.gov pages. I fetched three FEC pages (i1323, i1342 and its source2 check), each one after several other fetches, but the gap was not measured.
+- **Several `checked` addresses were read only through a search excerpt or a fetch agent's summary, not a page I read myself.** That applies to the VEA union page (i1330), the Virginia Spirits Association row (i1347, source refused with 403), and MNM of Chantilly (i1335, naicslist refused with 403). The note on each row says so.
+- **Searches were standard mode.** None of the empty-name rows got an extended search.
+
+**Judgment calls to check:**
+- **i1323 Future Democrats PAC:** I set `party or candidate group` / `party-candidate`. No sponsor is shown, and the group's stated aim is to flip seats for Democrats. Multi-issue is the alternative.
+- **i1345 Democracy PAC:** backed by Geosor Corp, a Soros investment company, so I set `business` / `finance-insurance` on that backer. The Fund for Policy Reform is also a backer, and I did not weigh it.
+- **i1348 Bombardier:** the page does not say it is Canadian, which the description says. I set `manufacturing`, since aircraft are not named in any industry entry.
+- **i1330 Piedmont PAC:** the report shows no sponsor and no VEA giving, so the `union` kind rests on the Virginia Education Association being an NEA-affiliated union, from a search excerpt of its own site.
+- **i1333, i1340 and others:** one or more details in the description do not appear on the page (a PLLC, a Kelly's chain, Canadian status). I marked them `partly` and wrote the gap in the note.
+
+**Not done:** nothing outside the output file was written. I did not publish, merge, or record any ruling, and the rater run did not go through `raters/raters.py`, so none of this is in the ledger yet.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

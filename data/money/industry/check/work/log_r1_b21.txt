@@ -1,0 +1,30 @@
+I've finished checking batch 21: all 30 funders are in `data/money/industry/check/rater_1/batch_21.csv`. I didn't run a CSV parser on the file.
+
+| Is the description supported? | Funders |
+|---|---|
+| yes | 10 |
+| partly | 12 |
+| no page | 8 |
+| no | 0 |
+
+"Partly" usually means one of the two cited pages was blocked, or a detail wasn't on the page. The `note` column says which.
+
+**Weakest calls, worth a person's look:**
+- **Rest on search-result excerpts, not a page I could open:**
+  - CS Xperts (i0618): an IT recruiting firm.
+  - Southcliff Strategies (i0625): a government relations firm.
+  - Thin Blue Line PAC (i0611): its purpose. The news page wouldn't open.
+  - Athena Public Affairs (i0609): its marketing work. I did open a page showing it runs DemsGive.org.
+- **Bhatt Brothers (i0624):** finance rests on one campaign report that lists its business as "Venture Capital".
+- **Simpson Insurance Services (i0608):** matched by name to a business in Prospect, VA. The page shows little more than the name.
+- **Terra Farms (i0626):** left `unclear`, because several businesses share the name.
+
+**Judgment calls where the industry list doesn't fit neatly:**
+- **County of Fairfax (i0621):** no entry covers a local government, so I used kind `other` and `business-professional`.
+- **CGL Management Group (i0616):** I chose `defense-contracting`, because its core work is jails, prisons and courts for governments.
+- **Bloom Energy (i0606):** I chose `manufacturing`, because it makes the equipment.
+
+**How pages were read:** web-fetch helper agents opened the pages and reported what they said, so I worked from their reports. Those agents ran side by side, and two of them read different pages on the state campaign finance site one after the other.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

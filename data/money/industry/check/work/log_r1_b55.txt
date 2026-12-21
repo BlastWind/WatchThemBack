@@ -1,0 +1,20 @@
+The batch check is running in the background. I delegated it to one agent, since fetching 30 funder pages with the required rate limits would fill this session's context. I'll check the output file when it reports back.
+
+The batch 55 check is done. The output is at `data/money/industry/check/rater_1/batch_55.csv`: 30 rows, one per item i1621–i1650, every field double-quoted, with the header row.
+
+- **Supported:** 8 yes, 13 partly, 9 no page, 0 no.
+- **Set to unclear:** i1623 BFC Inc, i1627 Vow PAC, i1634 Kwik Stop, i1641 Virginia Project, i1644 Ganesh 1959 June LLC, i1645 Virginia Aviation.
+- **Judgement calls to check first:**
+  - i1648 Virginia Federation of Republican Women is set to party-candidate. It is a federation of clubs, which may not fit that list entry.
+  - i1643 House Majority PAC is set to party-candidate as a party-aligned leadership PAC.
+  - i1639 GOPAC Virginia is also party-candidate, on the same reasoning.
+  - i1624 vending-operator association is set to retail-hospitality, because no vending entry exists.
+  - i1629 Virginia Coalition of Motorcyclists is set to multi-issue.
+- **Thin sourcing:** several kind or industry calls rest on search snippets, not pages the agent could open. The cause is 403s and 504s on Justia, Henrico, VSCPA, the SGLA news pages and VFRW, and unreadable PDFs for VA Bankers and CareFirst. The agent's report lists each one.
+
+I did not open the pages myself. The agent did the fetching and judging, and I checked the file's format and row count, not the individual judgements. The agent's report says it opened no vpap.org pages.
+
+Not checked: whether the agent's claims about the 2013 McAuliffe campaign and the donor claims for i1625 hold, since those were not verified.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

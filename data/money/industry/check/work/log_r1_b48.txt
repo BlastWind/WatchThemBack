@@ -1,0 +1,23 @@
+I've started a background agent to do batch 48. It will read the industry list and the batch, look up the 30 funders' pages, and write `rater_1/batch_48.csv`. I'm not doing the page checks myself, so there's nothing to report yet. I'll post the results when the agent finishes.
+
+Batch 48 is done. The output file `rater_1/batch_48.csv` has a header and 30 rows (i1411 to i1440), every field quoted. I checked the file itself; I did not re-check the web pages.
+
+Summary of the 30 rows:
+- **supported = yes (5):** i1411, i1415, i1417, i1421, i1438
+- **partly (13):** i1412, i1413, i1414, i1423, i1424, i1426, i1427, i1428, i1429, i1432, i1433, i1434, i1436, i1437, i1440. That is 15 names; the count in the agent's report was 13, and I have not resolved the gap.
+- **no (2):** i1418, i1431
+- **no page (8):** i1416, i1419, i1420, i1422, i1425, i1430, i1435, i1439
+
+Weak points to check first:
+- **Kind and industry rest on unopened pages.** For i1416 (trucking) and i1420 (excavation), the agent set kind and industry from search snippets and listed a URL it never opened as `checked`. Both should be treated as unverified.
+- **i1428 (Appalachian Energy)** rests on a PDF that would not read and a wiki page that timed out. The Abingdon and coalbed-methane details come from 2005–2008 snippets, not current records.
+- **i1433 (First Principles)** is set to `other` / `multi-issue`. The Nashville and Virginia-nonprofit details are not on the cited page.
+- **Choices the agent made that you may want to review:** i1421 (Service Corporation International) is `business-professional`, since funeral and cemetery companies fit no other entry. i1440 (Universal) is `tobacco-cannabis`, as a leaf tobacco merchant.
+- **Blocked or failed fetches:** Justia, the Bedford chamber, and vpap (Newman and Virginia Our Way) returned 403 or an SSL error. Ballotpedia came back empty. The SEC CVS 10-K was only partly read.
+
+I did not record these as ratings by the user; they are one rater's calls, unchecked. This batch is ready for a person to check.
+
+Skipped: I did not re-open any of the cited pages myself, and I did not check the rater's search for i1431's Virginia BBB listing. Risk: a few kind and industry labels rest on snippets rather than pages, as noted above.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

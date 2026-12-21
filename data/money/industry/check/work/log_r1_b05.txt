@@ -1,0 +1,23 @@
+I've just finished the batch: all 31 funders are checked and written to `data/money/industry/check/rater_1/batch_05.csv`.
+
+| Does the page support the description? | Funders |
+|---|---|
+| yes | 8 |
+| partly | 11 |
+| no | 1 |
+| no page | 11 |
+
+**Weak points**
+- **Left `unclear` (5):** I found nothing that settles Eye Sciences Enterprise, Ritchie-Built, Harrison Family Enterprises, GPB LLC or Culco.
+- **Resting on the name alone (2):** KD Golf and Chain Bridge Realty have an industry but no `checked` address. Under the project's rule on labels without a page, don't publish them yet.
+- **Matched by similar name (3):**
+  - BST Holding is matched to a filing for "BST Holdings, LLC".
+  - ACE Home Improvement is matched to a Virginia Beach firm, though other firms share the name.
+  - Hotel PAC is matched to the American Hotel and Lodging Association's PAC.
+- **GNA Corporation is the one `no`:** there was no description to check. The cited filing gives its business as "Finance", so I used finance and insurance.
+- **Judgment calls:** Democratic Majority Action and Sister District went under party and candidate groups, although neither is a formal party committee.
+
+**How it was read:** helper agents opened most of the web pages and reported back, and I read three of the PDFs myself. Some `partly` ratings mean a detail wasn't in the text they reported, so it could still be on the page. I didn't open the second Davis Management filing because the first one settled it. I also didn't run a script to check the CSV's format.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

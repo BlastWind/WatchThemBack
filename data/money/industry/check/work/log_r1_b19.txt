@@ -1,0 +1,25 @@
+Batch 19 is finished: all 30 funders are in `data/money/industry/check/rater_1/batch_19.csv`. I had no script tool here, so the file's CSV format hasn't been machine-checked.
+
+| Description supported by its page? | Funders |
+|---|---|
+| Yes | 10 |
+| Partly | 7 |
+| No | 1 (Auto Haus) |
+| No page | 12 (8 had no page cited; 4 had pages that would not open) |
+
+**Unclear funders**
+- **Kind and industry both unclear:** Olive Branch LLC, Mallard Family RLV Trust and Conservative Campaig Committee. A federal PAC has a name close to the last one, but nothing ties it to this donor.
+- **Industry only:** KG1 Military LLC is a Virginia Beach business. State filings variously call it security, retail trade and military.
+
+**Weakest calls, worth a hand check**
+- **Bay Escrow Company:** I put it in finance because a state filing says "Financial services". It could be a real-estate settlement firm.
+- **Uptown Petro Holdings:** it runs a Shell station, which I counted as a fuel marketer under energy. Retail or automotive would also be arguable.
+- **ModivCare:** I chose transportation because it brokers rides, though the rides are for Medicaid.
+- **EyePAC:** its donors are eye doctors and practices, but I could not confirm its tie to the Virginia Society of Eye Physicians and Surgeons.
+- **Wood products PACs (i0561 and i0567):** both cite the same committee page, so they look like one PAC under two names. One of the cited filings belongs to a different PAC.
+- **Vitos Pizza and Auto Haus:** several businesses share each name. The industry holds either way, but I don't know which one gave.
+
+**How pages were read:** fetch agents opened the web pages and reported back, and I read two PDFs directly. A few notes also draw on search-result summaries, such as the other KG1 filings. Pages that refused access were not retried, except that one CareFirst page was tried twice after a timeout.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

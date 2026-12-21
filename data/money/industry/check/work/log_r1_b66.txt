@@ -1,0 +1,18 @@
+I wrote `data/money/industry/check/rater_1/batch_66.csv` with one row for each of the 30 funders in the batch (i1951–i1980).
+
+Results: 12 rows are `yes`, 12 are `partly`, and 10 are `no page`. Most of the `no page` rows are unclear.
+
+**Weak points:**
+- **Unclear, not settled:** 9 rows are `unclear` because nothing I could reach settled them. That covers the 8 with no source or description (i1958, i1959, i1961, i1964, i1965, i1968, i1970, i1971). It also covers i1962 (PDFs unreadable or 404), i1975 (dealer page 404), and i1979 (both pages 403). The name-only searches found no matching record.
+- **Not searched:** I did not run the extra web search the prompt asks for on i1962, i1975 and i1979. Those three could likely be settled with one more search each.
+- **Partly, not fully checked:** several `partly` rows rest on a page that confirms the core of the description but not every detail. Examples: i1951 (school and intercity bus work), i1963 (ammonium sulfate), i1969 (the government-affairs staff claim), i1972 (Virginia terminals). The `note` column names each gap.
+- **Judgment calls:**
+  - i1954 (VFRW) is `party or candidate group`, because it is a Republican women's federation. The VFRW's own page timed out, so the call rests on a 2019 news item.
+  - i1976 (A. Ross Myers) is a person, so I used `other` for kind. The industry is construction, from the employer on the page.
+  - i1964 is `unclear`, although the search surfaced Historic Richmond Foundation, a preservation nonprofit. I did not confirm it is the same organisation.
+- **Pages that refused:** several pages returned 403 or 429 and were not retried. Those are i1956's vpap page, i1979's two pages, and i1980's novartis.com page. Some cited pages were 404 and could not be used.
+
+I did not change any other file. The rater pipeline and ledger are untouched, and this output has not been run through `raters/raters.py`.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

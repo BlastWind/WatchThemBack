@@ -1,0 +1,18 @@
+I wrote `data/money/industry/check/rater_1/batch_76.csv` with all 30 rows (i2251 to i2280). The file is complete, but several rows rest on weaker evidence than the file format shows.
+
+**Tally:** 9 rows are `yes`, 8 `partly`, 1 `no`, and 12 `no page`. Kinds and industries:
+- **Party and candidate groups** (party-candidate): i2260, i2267, i2275, i2279.
+- **Unclear**: i2254, i2257, i2259, i2265, i2269, i2271, i2278.
+- **Other kinds**: the rest, mostly businesses.
+
+**Weak points, most important first:**
+- **Search summaries, not pages.** Many `no page` rows (i2255, i2264, i2270, i2274, i2277) and the Cintra and Military Produce judgments rest on WebSearch snippets. The pages themselves refused or failed (403, 404, 410). The `checked` field points to a URL I never opened. Those rows should not be treated as verified.
+- **Unclear on purpose.** Helmer, Moving Mountains, Tusk & Trunk and the name-only Republican women's clubs are `unclear` or `no page`. I did not find a page that settles who stands behind them, and I did not assume their affiliation. The Republican women's clubs with a 2006 federation article (i2267, i2275) are the only club rows marked as party-candidate.
+- **Judgment calls.** Cintra, a toll-road developer and operator, is classed as transport-automotive. Caterpillar's PAC takes manufacturing. Sierra Club's chapter has no page text and is classed from its name. The Kilmarnock Inn is `yes` although the page did not confirm the presidential theme. The Curo Group row follows the state report's "gaming" label without checking it further.
+- **Fetch limits.** The web-fetch helper ran out of turns twice, so I split the fetches into smaller groups. Two pages (vpap.org and the Caterpillar political-engagement page) were refused or timed out. I did not retry them.
+- **LinkedIn.** The Trinity Turf LinkedIn page is behind a login. I treated it as `no page` and did not use its About text.
+
+I did not write any other file. I did not change the industry list, and every kind and industry value is one of its ids.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

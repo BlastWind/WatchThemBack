@@ -1,0 +1,27 @@
+I checked all 30 funders in batch 14 and wrote the results to `data/money/industry/check/rater_1/batch_14.csv`. I gave every funder a kind and industry except Christopher Connelly (i0415), who is `unclear` because no page identified this donor.
+
+| `supported` | Funders | Why |
+|---|---|---|
+| `yes` | 9 | The cited page says what the description says |
+| `partly` | 4 | Part of the description is not on a page I could open |
+| `no page` | 17 | 12 had no address to check; 5 had addresses that would not open |
+| `no` | 0 | |
+
+**Weakest calls, worth a person's look:**
+- **Glaize Developments (i0411):** the article would not open, so real estate rests on search excerpts of it.
+- **The Mitchell Law Firm PC (i0408):** the page I found is for a Blacksburg firm styled "APLC". I could not confirm it is the same firm.
+- **White Bay Holdings (i0397):** manufacturing rests on its former business, London Bridge Trading, which was reported sold in 2023.
+- **Randy Hostetter Excavating (i0399):** a news page confirms the firm, but the trade comes from its name and search excerpts.
+- **Church and Community in Action (i0417):** one state filing calls it "Community Outreach", and I found little else.
+- **Dan River Blairs Civic League (i0416):** its candidate forums and endorsements appear only in search excerpts.
+
+**Industry list gaps:** the list has no entry for education, dry cleaning or interior design. I put Novateur Education, Senseny Cleaners and Elizabeth Hartz under "Business and professional groups".
+
+**How pages were read:**
+- Fetch agents read the web pages and reported back; I read only two PDFs myself.
+- Pages on the same site were fetched one after another but not timed, so the 10-second gap on fec.gov is not guaranteed.
+- One agent retried a failed nabtu.org page once, after a dropped connection rather than a refusal.
+- I did not run a CSV parser over the file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
