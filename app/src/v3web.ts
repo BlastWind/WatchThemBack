@@ -17,7 +17,7 @@ async function node(id: string): Promise<FNode> {
   const to = f.gave_to.map(g => ({ m: db.member.get(g.member_id), total: g.total, gifts: g.gifts, first: g.first_date, last: g.last_date }))
     .filter((g): g is Gift => !!g.m).sort((a, b) => b.total - a.total);
   const others = f.gave_to.filter(g => !g.member_id && g.politician_id).map(g => ({ id: g.politician_id!, name: g.name, total: g.total })); // candidates who are not members
-  return { id: f.id, name: f.name, kind: f.kind, spellings: f.spellings.length, to, others, total: to.reduce((a, g) => a + g.total, 0), toD: to.filter(g => g.m.party === 'D').reduce((a, g) => a + g.total, 0) };
+  return { id: f.id, name: f.name, kind: f.kind + (f.industry ? ' · ' + f.industry.name : ''), spellings: f.spellings.length, to, others, total: to.reduce((a, g) => a + g.total, 0), toD: to.filter(g => g.m.party === 'D').reduce((a, g) => a + g.total, 0) };
 }
 /** n points evenly spaced along an ellipse of half-axes a and b, from the top and down the left side first. */
 function ring(n: number, a: number, b: number): [number, number][] {

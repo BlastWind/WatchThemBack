@@ -44,6 +44,10 @@ assert CONTACT.sub("[removed]", "rent of 12000 for May") == "rent of 12000 for M
 
 SCHEMA = """
 CREATE TABLE funder (id TEXT PRIMARY KEY, kind TEXT, detail TEXT, kind_basis TEXT, status TEXT);
+-- Industry (a hidden noun): the shared list (data/registry/industries.json) and the published tags
+-- (data/money/industry/assignments.csv: two raters agreeing, with their evidence; memory-only tags are held).
+CREATE TABLE industry (id TEXT PRIMARY KEY, name TEXT, description TEXT, not_included TEXT, decided_by TEXT, source TEXT);
+CREATE TABLE funder_industry (funder_id TEXT PRIMARY KEY, industry_id TEXT, kind TEXT, behind TEXT, decided_by TEXT, basis TEXT, source TEXT);
 -- A funder id merged into another by the user's "same funder" ruling: the old id points to the one kept.
 -- from_name/kind/detail/total: what the merged id was on its own, so a parent organisation's page can list the
 -- names folded into it (its PAC, other spellings) with their own kind and dollars (user, 2026-12-19).
@@ -572,7 +576,7 @@ def build():
 
     # ---- step 6: database
     con.executescript("DROP TABLE IF EXISTS funder; DROP TABLE IF EXISTS campaign_committee; "
-                      "DROP TABLE IF EXISTS contribution; DROP TABLE IF EXISTS funder_merge; DROP TABLE IF EXISTS payment; DROP TABLE IF EXISTS committee_politician; DELETE FROM names WHERE kind = 'funder';" + SCHEMA)
+                      "DROP TABLE IF EXISTS contribution; DROP TABLE IF EXISTS funder_merge; DROP TABLE IF EXISTS payment; DROP TABLE IF EXISTS committee_politician; DROP TABLE IF EXISTS industry; DROP TABLE IF EXISTS funder_industry; DELETE FROM names WHERE kind = 'funder';" + SCHEMA)
     con.executemany("INSERT INTO committee_politician VALUES (?,?,?,?,?)",
                     [(x["committee_code"], mid(x["lis_id"]), mid(x["lis_id"]), x["committee_name"], "member's committee") for x in matches]
                     + [(code, rec[code][0], "", re.sub(r"\s+", " ", r["CandidateName"]).strip(), P.five(r["OfficeSought"], r["CommitteeName"]))
@@ -607,6 +611,14 @@ def build():
                         (fid, f"{JUR}-cf-{a['rep']['CommitteeCode']}", member, JUR, body, a["date"],
                          a["amount"], a["ReportId"], "" if f["small"] else a["raw"],
                          f"https://cfreports.elections.virginia.gov/Report/Index/{a['ReportId']}", "" if f["small"] else ids[a["key"]], pid))
+    reg = json.loads((W / "data/registry/industries.json").read_text())["industries"]
+    con.executemany("INSERT INTO industry VALUES (?,?,?,?,?,?)", [(e["id"], e["name"], e["description"], e["not_included"], e["decided_by"], e["source"]) for e in reg])
+    industry_name = {e["id"]: e["name"] for e in reg}
+    with open(W / "data/money/industry/assignments.csv", newline="", encoding="utf-8") as f:
+        tags = {r["funder_id"]: r for r in csv.DictReader(f)}
+    con.executemany("INSERT INTO funder_industry VALUES (?,?,?,?,?,?,?)", [(k, r["industry"], r["kind"], r["behind"], r["decided_by"], r["basis"], r["source"]) for k, r in tags.items()])
+    m["industry_tags_published"] = len(tags)
+    industry_of = lambda fid: {"id": tags[fid]["industry"], "name": industry_name[tags[fid]["industry"]], "behind": tags[fid]["behind"], "source": tags[fid]["source"]} if fid in tags else None
     payments = load_payments(folders, kept, m)
     with open(W / "data/money/spending/assignments.csv", newline="", encoding="utf-8") as f:
         category = {r["key"]: r["category"] for r in csv.DictReader(f)}
@@ -644,7 +656,7 @@ def build():
     per_member, per_funder = defaultdict(list), defaultdict(list)
     for pid, member, fid, total, n, d0, d1 in agg:
         row = {"total": total, "gifts": n, "first_date": d0, "last_date": d1}
-        per_member[pid].append({"id": fid, "name": name_of[fid], "kind": kind_of[fid], **row})
+        per_member[pid].append({"id": fid, "name": name_of[fid], "kind": kind_of[fid], "industry": (industry_of(fid) or {}).get("name", ""), **row})
         per_funder[fid].append({"politician_id": pid, "member_id": member, "name": display.get(member) or cand_name.get(pid, ""), **row})
     their = defaultdict(list)  # politician -> its committees, as listed on the money page
     for x in matches:
@@ -682,7 +694,7 @@ def build():
         f = named[fid]
         gave = sorted(per_funder[fid], key=lambda r: (-r["total"], r["politician_id"]))
         (PAGE / "funder" / f"{fid}.json").write_text(json.dumps({
-            "id": fid, "name": f["name"], "kind": f["kind"], "detail": f["detail"], "kind_basis": f["basis"],
+            "id": fid, "name": f["name"], "kind": f["kind"], "detail": f["detail"], "kind_basis": f["basis"], "industry": industry_of(fid),
             "status": STATUS, "spellings": [s for s, _ in by_count(f["spellings"])], "period": period,
             # the funders merged into this one by the user's rulings (one entry, itself, if none), largest first
             "merged_from": sorted(f["parts"], key=lambda x: (-x["total"], x["id"])),

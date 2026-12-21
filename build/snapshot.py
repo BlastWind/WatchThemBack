@@ -36,6 +36,8 @@ TABLES = {
     "politician": "SELECT * FROM politician",
     "candidacy": "SELECT * FROM candidacy",
     "result": "SELECT * FROM result",
+    "industry": "SELECT * FROM industry",
+    "funder_industry": "SELECT * FROM funder_industry",
 }
 PRIVATE = re.compile(r"zip|address|phone|email|city|street", re.I)
 RAW = {  # the raw files the database was built from, by checksum only (never published)

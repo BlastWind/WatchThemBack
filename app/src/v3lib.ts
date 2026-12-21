@@ -38,7 +38,7 @@ export interface BillPage { number: string; title: string; lis_url: string; summ
   governor?: [date: string, action: string, chapter: string, name: string][] }
 /** Every committee and subcommittee (v3-committees.json): id -> [name, chamber, parent committee id or '', member ids]. */
 export type Committees = Record<string, [name: string, body: Body, parent: string, members: string[]]>;
-export interface FunderPage { id: string; name: string; kind: string; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
+export interface FunderPage { id: string; name: string; kind: string; industry: { id: string; name: string; behind: string; source: string } | null; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 export type View = { title: string; body: Kid; wide?: boolean };
 /** One government the site has data for (static/governments.json). */
 export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; lookup: boolean; download: string }

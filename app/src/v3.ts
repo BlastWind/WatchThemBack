@@ -15,7 +15,7 @@ interface TopicPage { topic: TopicCard; subjects: { id: string; name: string }[]
   chambers: Record<Body, { bills: string[]; members: { id: string; cells: Cell[] }[] }> }
 interface Break { number: string; lis_url: string; roll_url: string; date: string; vote: 'Y' | 'N'; by_party: Split; yeas: number; nays: number; topic: string; reason: string }
 interface MemberVotes { breaks: Break[]; topics: [id: string, a: number, b: number][] }
-interface Money { total_raised: number; contributions: number; committees: { name: string }[]; by_kind: Record<'individuals' | 'businesses_and_organisations' | 'political_committees', { total: number }>; top_funders: { id: string; name: string; kind: string; total: number; gifts: number }[];
+interface Money { total_raised: number; contributions: number; committees: { name: string }[]; by_kind: Record<'individuals' | 'businesses_and_organisations' | 'political_committees', { total: number }>; top_funders: { id: string; name: string; kind: string; industry?: string; total: number; gifts: number }[];
   spent?: { total: number; payments: number; to_committees: number; by_category: { id: string; name: string; total: number; payments: number }[]; top_payees: { name: string; total: number; payments: number; committee: string; purposes: string[] }[] } }
 type Days = Record<string, [date: string, cast: number, missed: number][]>;
 interface Pin { delegate: { id: string; name: string }; senator: { id: string; name: string } }
@@ -197,7 +197,7 @@ function moneyView(f: Money): Kid {
       f.total_raised ? kindsBar([k.individuals.total, k.businesses_and_organisations.total, k.political_committees.total], f.total_raised) : null,
       h('p', { class: 'sub' }, 'Counted: money given to ' + f.committees.map(c => c.name).join(' and ') + '.')),
     box(h('b', null, 'Largest funders'), h('ol', { class: 'list tight' }, f.top_funders.map(x => h('li', null, h('span', { class: 'line' }, link(funderHref(x.id), x.name), h('span', { class: 'mono' }, usd(x.total))),
-      bar(x.total, max), h('small', null, x.kind + ' · ' + plural(x.gifts, 'gift')))))),
+      bar(x.total, max), h('small', null, x.kind + (x.industry ? ' · ' + x.industry : '') + ' · ' + plural(x.gifts, 'gift')))))),
     f.spent?.payments ? box(h('b', null, 'Spent ' + usd(f.spent.total) + ' in ' + plural(f.spent.payments, 'payment')),
       h('ol', { class: 'list tight' }, f.spent.by_category.map(c => h('li', null, h('span', { class: 'line' }, h('span', null, c.name), h('span', { class: 'mono' }, usd(c.total))),
         bar(c.total, f.spent!.by_category[0].total), h('small', null, plural(c.payments, 'payment'))))),
