@@ -576,6 +576,16 @@ Each step ends with something the user can check. Nothing here adds a second gov
    splits are Unclear, marked "raters disagreed". The user left that question unanswered, so this is the default
    stated on the page. The user marked all 30 hand-checked agreed placements right. Method: data/money/METHOD.md.
 7. **Industry and PAC labels:** propose the list (ask), then tag the 803 committees, then the 1,500 organisations.
+   2026-12-21: the user approved a 24-entry list (`data/registry/industries.json`). Two raters tagged the 548 largest
+   funders. The 244 tags with evidence are published; 170 tags rest on memory and are held. Next, with the user's
+   agreement: an evidence pass on the 304 untagged funders (registry leads in `data/money/industry/registry/`,
+   each PAC's own Virginia donors, the record's own page). Short descriptions of each organisation will follow,
+   from open sources before any search: IRS 990 mission statements, Wikidata, the organisation's own site. The
+   searches still needed will run as separate `claude -p` runs, each with its own search allowance. Test both on a
+   small sample first. Tier 2 (2,226 funders, 5% of dollars) waits for that test.
+8. **News** for people and PACs (ask before any outlet not yet approved; since 2026-12-20 any public website is
+   approved). The user agreed on 2026-12-21 to test open news indexes before any search: GDELT, Common Crawl News,
+   and Virginia outlets' feeds.
 8. **News** for people and PACs, from the approved outlets (ask before any outlet not yet approved).
 9. Later: Law, the permanent archive.
 
