@@ -99,8 +99,10 @@ def split(decision):
 def import_review(p, entity, decisions, source):
     """Append the decisions written in a review file that the ledger does not hold yet. decisions: [(a, b, text)],
     text starting "same" or "different" (anything else is not a decision and is skipped). Returns how many rows
-    were added."""
-    now = current(load(p), entity)
+    were added. A decision the ledger has recorded before, word for word, is not new even if a later ruling
+    overturned it: re-adding it would quietly undo the later ruling at every build."""
+    rows = load(p)
+    now, seen = current(rows, entity), {(frozenset((r["id_a"], r["id_b"])), r["basis"]) for r in rows if r["entity"] == entity}
     add = []
     for a, b, text in decisions:
         text = text.strip()
@@ -108,7 +110,7 @@ def import_review(p, entity, decisions, source):
         if rel not in ("same", "different"):
             continue
         held = now.get((a, b)) or now.get((b, a))
-        if held and held["relation"] == rel:
+        if (held and held["relation"] == rel) or (frozenset((a, b)), text) in seen:
             continue
         add.append({"date": date_of(text), "entity": entity, "relation": rel, "id_a": a, "id_b": b,
                     "decided_by": who(text), "basis": text, "source": source})
@@ -217,6 +219,14 @@ def _self_check():
         ("different", "different (y, 2026-12-18)"), ("same", "same (x, 2026-12-19; was different (y, 2026-12-18))")]
     assert who("same") == "user" and who("different (one rater, high confidence; accepted by the user, 2026-12-18)") == "user accepted one rater"
     assert date_of("same (user, 2026-12-17)") == "2026-12-17"
+    import tempfile  # an overturned review decision stays overturned (it once came back at every build)
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "rulings.csv"
+        old = [("x", "y", "different (user, 2026-12-18)")]
+        assert import_review(f, "funder", old, "review.csv") == 1
+        assert import_review(f, "funder", [("y", "x", "same (one rater with web search, 2026-12-20)")], "later.csv") == 1
+        assert import_review(f, "funder", old, "review.csv") == 0
+        assert current(load(f), "funder")[("y", "x")]["relation"] == "same"
     assert who("same (two raters agreed, 2026-12-20)") == "two raters agreed"  # not the user's
     assert who("same (one rater with web search, 2026-12-20)").startswith("one rater")
     assert who("same (user, decision page, 2026-12-20)") == "user"
