@@ -15,11 +15,11 @@ Governor, Lieutenant Governor, Attorney General, Senator (40 districts), Delegat
 |---|---|---|---|
 | Bills, history, votes, members, committees, seats, patrons | LIS bulk files, https://lis.blob.core.windows.net/lisfiles/20261/ | `fetch/lis_fetch.py`, `fetch/roster_fetch.py` | Copies and a public database approved; redistributing the original files is not (kept out of git) |
 | District, party, photo of members serving now | https://house.vga.virginia.gov/members, the Senate's member list | `fetch/roster_fetch.py` | public pages |
-| Contributions (Schedule A), payments (Schedule D), reports | Department of Elections bulk folder, https://apps.elections.virginia.gov/SBE_CSV/CF/ | `fetch/money_fetch.py` | public; files hold street addresses, phones and emails, which are never read into the tables |
+| Contributions (Schedule A), payments (Schedule D), reports | Department of Elections bulk folder, https://apps.elections.virginia.gov/SBE_CSV/CF/ | `fetch/money_fetch.py` (stopped 2026-12-20: the host's robots.txt disallows every agent, which the user ruled a refusal) | public; files hold street addresses, phones and emails, which are never read into the tables |
 | Election results: every candidate, votes, winner (2023 onward) | Department of Elections results site, https://enr.elections.virginia.gov/results/public/virginia | `fetch/results_fetch.py` | public; no robots.txt (see data/samples/11_results/SOURCES.md) |
 | Address to district | U.S. Census geocoder, Virginia's Who's My Legislator | `app/src/lookup.ts`, at the reader's request | public, no key |
 | The law naming the elected offices | https://law.lis.virginia.gov (approved 2026-12-20) | not fetched yet | public |
-| News | the eight sites approved 2026-12-20 (plan.md) and any public site since | not fetched yet | Virginia Mercury and VPM bar AI-training crawlers in robots.txt; we read for citation, not training |
+| News | the eight sites approved 2026-12-20 (plan.md) and any public site since | not fetched yet | Virginia Mercury and VPM bar AI crawlers by name in robots.txt, which the user ruled a refusal (2026-12-20): not fetched |
 
 Each sample's own `SOURCES.md` under `data/samples/` gives the exact files and retrieval dates.
 

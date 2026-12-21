@@ -1,0 +1,29 @@
+{ "order": 1,
+  "title": "Where the campaign finance data comes from now",
+  "about": "You ruled that robots.txt is a refusal. Every Department of Elections host that serves campaign finance refuses automated visitors: apps.elections.virginia.gov (the bulk files we used) and cfreports.elections.virginia.gov say Disallow: / to everyone, and www.elections.virginia.gov disallows *.csv. Virginia's open data portal has none. Pretending to be a person or another client is not an option (AGENTS.md). Until you answer, I fetch nothing from these hosts and change nothing on the site.",
+  "stack": true,
+  "items": [
+    { "id": "plan_money-source",
+      "lines": [
+        {"k": "Ask", "v": "How should we get the campaign finance files from now on?"},
+        {"k": "By hand", "v": "The Department publishes these files for people to download. You download them in your browser (about 36 months, three files each: Report, ScheduleA, ScheduleD), and I load them from disk. A person downloading is exactly what the site is for; I would give you the list of links."},
+        {"k": "Permission", "v": "Write to the Department of Elections and ask permission to fetch the bulk folder automatically at one request a second. Explicit permission settles the robots.txt question. Contacting them is yours to do or to allow; I can draft the message."},
+        {"k": "My suggestion", "v": "Both: ask for permission, and download by hand meanwhile, so the data never depends on a fetch the site refused."}
+      ],
+      "options": [
+        {"value": "both", "label": "Ask permission, and download by hand meanwhile"},
+        {"value": "by-hand", "label": "Download by hand only"},
+        {"value": "permission", "label": "Ask permission only, and wait for it"},
+        {"value": "drop", "label": "No campaign finance data", "sub": "money comes off the site"}
+      ] },
+    { "id": "plan_money-existing",
+      "lines": [
+        {"k": "Ask", "v": "What happens meanwhile to the money data already loaded and published (fetched automatically 2026-12-17 and 2026-12-20, before your ruling)?"},
+        {"k": "Facts", "v": "The files themselves are the public record the Department publishes for download; downloading them by hand would give the same files. What the site refused was the automated fetch. The published snapshot snapshot-us-va-2026-12-20 holds the contribution and payment tables; snapshots are never overwritten, so taking money out means deleting that release, which is yours to do."},
+        {"k": "My suggestion", "v": "Keep it while the files are re-obtained by hand or permission comes, then rebuild from the clean copies and note the change in SOURCES.md."}
+      ],
+      "options": [
+        {"value": "keep", "label": "Keep it until clean copies replace it"},
+        {"value": "take-down", "label": "Take it off the site now", "sub": "and delete the snapshot release yourself"}
+      ] }
+  ] }

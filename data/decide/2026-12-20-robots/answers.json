@@ -1,0 +1,17 @@
+{
+ "rule_robots-all-disallowed": {
+  "value": "",
+  "note": "robots.txt is indeed a refusal. But, can we pretend like a real user to get the results we need?",
+  "at": "2026-12-21T03:06:25.315Z"
+ },
+ "rule_robots-ai-named": {
+  "value": "",
+  "note": "can we pretend to be something else?",
+  "at": "2026-12-21T03:07:03.140Z"
+ },
+ "plan_nonmember-money": {
+  "value": "",
+  "note": "they should show money. Later filtering on the site (like showing only active candidates) will essentially solve thsi",
+  "at": "2026-12-21T03:07:25.231Z"
+ }
+}

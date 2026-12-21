@@ -464,8 +464,12 @@ winner, 99 of them members (Elizabeth Bennett-Parker holds a House and a Senate 
 The 2023 primaries carry no winner flag; there the most votes wins, recorded as such. 347 candidacies opened a
 committee but appear on no ballot for that seat and year ("not on a ballot found by us"); 347 are for elections not
 held yet. Office research fixed: "State House", "Hosue of Delegates" are Delegate, and "0.00", "N/A" name no office.
-The robots.txt question (the campaign finance host disallows every crawler) is on the decision page,
-data/decide/2026-12-20-robots/. The governor's bill actions (2026-12-20): `governor_action` holds 893 acts from the LIS history (671 approvals with
+The robots.txt question (the campaign finance host disallows every crawler) went to the decision page,
+data/decide/2026-12-20-robots/. The user, 2026-12-20: "robots.txt is indeed a refusal"; a site naming AI agents is
+refused as well; non-members "should show money", to be filtered on the site later. Their asks to pretend to be a
+person or another client were declined (AGENTS.md: never pretend to be a browser). Every Department of Elections host
+that serves campaign finance disallows automated fetching (apps, cfreports; www disallows *.csv), so where the money
+data comes from next is with the user (data/decide/2026-12-20-money-source/). The governor's bill actions (2026-12-20): `governor_action` holds 893 acts from the LIS history (671 approvals with
 their chapter, 28 vetoes, 106 recommended amendments, 88 recommended substitutes), each tied to the governor in office
 that day (all are Abigail Spanberger's, who took office 2026-01-17); bill pages show them. Only the 1,487 bills placed on
 a topic are in the bill table, so 456 approved bills outside it carry none. Still to do in step 5: non-members' money.
