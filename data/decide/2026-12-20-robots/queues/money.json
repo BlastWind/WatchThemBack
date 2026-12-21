@@ -1,0 +1,19 @@
+{ "order": 2,
+  "title": "Money of candidates who are not members",
+  "about": "The agreed order of work loads the money of every politician, losers included. Measured on the 2024 to 2026 filings (latest version of each report). Until you answer, non-members show no money.",
+  "stack": true,
+  "items": [
+    { "id": "plan_nonmember-money",
+      "lines": [
+        {"k": "Members now", "v": "155 committees, 74,868 gift lines, $123.3M, 21,355 donor names"},
+        {"k": "Others", "v": "485 committees of candidates who are not members (statewide campaigns included), 372,967 gift lines, $192.4M, 88,790 donor names not seen among members' donors"},
+        {"k": "Why it matters", "v": "Matching donors across spellings and to the organisations behind them runs on every donor: five times the names, several times the pairs for raters to judge (two raters, as you set), and funder pages would show gifts to losing candidates too."},
+        {"k": "My suggestion", "v": "Totals first: each candidacy's money raised, number of gifts and its ten largest donors as they are named in the filings, no matching. Then the full matching once you have seen the size of the rater run it needs."}
+      ],
+      "options": [
+        {"value": "totals-first", "label": "Totals first, as filed", "sub": "no donor matching yet; funder pages unchanged"},
+        {"value": "full", "label": "The full matching now", "sub": "same pipeline as members; the new pairs wait for a two-rater run"},
+        {"value": "statewide-first", "label": "Full matching for the statewide candidates only", "sub": "Governor, Lieutenant Governor, Attorney General; the rest later"},
+        {"value": "later", "label": "Not now"}
+      ] }
+  ] }
