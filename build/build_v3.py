@@ -112,18 +112,19 @@ def committees():
 
 
 def politicians():
-    """[[office name, body, district, [[cycle, kind, [[politician id, name, party, member id, result, votes, source]]]]]] for each seat that
+    """[[office name, body, district, [[cycle, kind, [[politician id, name, party, member id, result, votes, source, raised]]]]]] for each seat that
     had a candidate, statewide first, then Senate and House by district; [] before build_politicians.py has run."""
     con = sqlite3.connect(build_db.DB)
     if not con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'candidacy'").fetchone()[0]:
         return []
+    raised = dict(con.execute("SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY politician_id"))  # every committee of theirs, the whole period
     seats = {}
     for oid, oname, body, district, cyc, kind, pid, name, party, mid, result, votes, src in con.execute("""
             SELECT o.id, o.name, o.body, o.district, e.cycle, e.kind, p.id, p.name, c.party, p.member_id, c.result, c.votes, c.result_source
             FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
-            ORDER BY e.cycle DESC, c.result LIKE 'won%' DESC, c.votes IS NULL, c.votes DESC, p.name"""):
+            ORDER BY c.result = 'election not held yet', e.cycle DESC, c.result LIKE 'won%' DESC, c.votes IS NULL, c.votes DESC, p.name"""):
         seat = seats.setdefault(oid, [oname, body, district, {}])
-        seat[3].setdefault((cyc, kind), []).append([pid, name, party, mid, result, votes, src or ""])
+        seat[3].setdefault((cyc, kind), []).append([pid, name, party, mid, result, votes, src or "", raised.get(pid)])
     rank = {'Governor': 0, 'Lieutenant Governor': 1, 'Attorney General': 2, 'Senator': 3, 'Delegate': 4}
     order = lambda s: (rank[s[0]], int(s[2] or 0))
     return [[s[0], s[1], s[2], [[c, k, ps] for (c, k), ps in s[3].items()]] for s in sorted(seats.values(), key=order)]

@@ -226,6 +226,20 @@ def name_key(name):
     return last + "|" + " ".join(sorted(given))
 
 
+def politician_id(name):
+    """The id of a politician who is not a member: a hash of the name key, so the same name gives the same id."""
+    return f"{JUR}-politician-" + hashlib.sha1(name_key(name).encode()).hexdigest()[:10]
+
+
+def five(office_sought, committee_name):
+    """Which of the five offices a report is for, or None: a blank or placeholder office falls back on the committee's
+    own name ('... for Delegate'). Used by build_money.py, which has no member to fall back on for a non-member."""
+    o = office(office_sought)
+    if o == "not named":
+        o = {"H": "Delegate", "S": "Senator"}.get(L.chamber(office_sought, committee_name))
+    return o if o in ("Senator", "Delegate", *STATEWIDE) else None
+
+
 def build():
     reports = []
     for f in sorted(RAW.glob("202[456]_[0-9][0-9]/Report.csv")):
@@ -239,6 +253,8 @@ def build():
             latest[k] = r
     con = sqlite3.connect(DB)
     member_of = dict(con.execute("SELECT code, member_id FROM campaign_committee"))
+    # build_money.py gave each non-member committee its politician id (its money is filed under it): the same id here
+    committee_pol = dict(con.execute("SELECT code, politician_id FROM committee_politician WHERE member_id = ''"))
     seat = {m: (b, d) for m, b, d in con.execute("SELECT id, body, district FROM member")}
     any_district = {}  # (committee, cycle) -> a district any of its reports in that cycle gave
     for r in reports:
@@ -266,13 +282,15 @@ def build():
         eid = f"us-va-election-{oid.removeprefix('us-va-office-')}-{cyc}"
         elections[eid] = (eid, oid, cyc, kind)
         name = re.sub(r"\s+", " ", r["CandidateName"]).strip()
-        pid = member_of.get(code) or f"{JUR}-politician-" + hashlib.sha1(name_key(name).encode()).hexdigest()[:10]
+        pid = member_of.get(code) or committee_pol.get(code) or politician_id(name)
         people.setdefault(pid, (pid, JUR, lis_name.get(pid, shown(name)), pid if code in member_of else "", "member's own committee, matched by build_money.py" if code in member_of else "identical name key across committees"))
         rows.append((pid, eid, code, r["CommitteeName"].strip(), L.PARTY.get(r["Party"].strip(), r["Party"].strip()), name, "not found by us",
                      f"https://cfreports.elections.virginia.gov/Report/Index/{r['ReportId']}"))
     con.executemany("INSERT INTO office VALUES (?,?,?,?,?,?)", offices.values())
     con.executemany("INSERT INTO election VALUES (?,?,?,?)", elections.values())
     con.executemany("INSERT INTO politician VALUES (?,?,?,?,?)", people.values())
+    for code, pid, name in con.execute("SELECT code, politician_id, name FROM committee_politician WHERE member_id = ''"):
+        people.setdefault(pid, (pid, JUR, shown(name), "", "identical name key across committees"))  # money but no candidacy kept
     results = load_results(con)
     last_date = max(r[1] for r in results)
     # Everyone on an official ballot is a politician, a committee found or not (2023 candidates often filed nothing
@@ -296,7 +314,7 @@ def build():
             pid = member[0]
             people.setdefault(pid, (pid, JUR, lis_name[pid], pid, "a member, matched to the ballot by name"))
         else:
-            pid = f"{JUR}-politician-" + hashlib.sha1(name_key(name).encode()).hexdigest()[:10]
+            pid = politician_id(name)
             people.setdefault(pid, (pid, JUR, name, "", "on an official ballot; no campaign committee found in the 2024-2026 filings"))
         rows.append((pid, eid, "", "", r[6] or r[3], r[5], "", r[11]))
         filed[(r[4], r[1][:4])].append(r[5])

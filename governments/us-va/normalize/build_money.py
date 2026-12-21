@@ -16,6 +16,8 @@ sys.dont_write_bytecode = True
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(W / "raters")]  # -I leaves the script's folder off the path
 import money_load as L  # noqa: E402
 import ledger as LG  # noqa: E402
+import build_politicians as P  # noqa: E402  (the politician id and the five offices, shared)
+shown_candidate = P.shown
 
 RAW = W / "data/samples/01_contributions/raw"
 OUT = W / "data/money"
@@ -30,7 +32,15 @@ SMALL = "funder-individuals-under-100"  # one aggregate funder: individuals whos
 SMALL_NAME = "Individuals giving under $100 in total"
 FLOOR = 100.0
 SAFE_ID = re.compile(r"[A-Za-z0-9-]+")
-CONTACT = re.compile(r"\S+@\S+\.\w+|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b")  # an email or phone typed into a name field
+# an email, phone, street address or "VA 24112" typed into a name or purpose field
+CONTACT = re.compile(r"\S+@\S+\.\w+|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b"
+                     r"|\b\d{1,6}\s+(?:[A-Za-z0-9.'-]+\s+){1,4}(?:street|st|avenue|ave|road|rd|drive|dr|lane|ln|boulevard|blvd|court|ct|way|"
+                     r"parkway|pkwy|highway|hwy|place|pl|circle|cir|terrace|ter|pike|trail|trl|square|sq)\b\.?"
+                     r"|(?-i:\b[A-Z]{2}\s+\d{5}(?:-\d{4})?\b)", re.I)
+assert CONTACT.sub("[removed]", "Cards by Quantum Copy located at 1874 Virginia Ave Martinsville VA 24112 via Card") == \
+    "Cards by Quantum Copy located at [removed] Martinsville [removed] via Card"
+assert CONTACT.sub("[removed]", "Friends of 2025 for Delegate") == "Friends of 2025 for Delegate"
+assert CONTACT.sub("[removed]", "rent of 12000 for May") == "rent of 12000 for May"
 
 SCHEMA = """
 CREATE TABLE funder (id TEXT PRIMARY KEY, kind TEXT, detail TEXT, kind_basis TEXT, status TEXT);
@@ -42,15 +52,19 @@ CREATE TABLE funder_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ruling TEXT, 
 CREATE TABLE campaign_committee (id TEXT PRIMARY KEY, member_id TEXT, jurisdiction TEXT, code TEXT, name_raw TEXT,
                                  evidence TEXT, status TEXT);
 CREATE TABLE contribution (funder_id TEXT, committee_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT,
-                           date TEXT, amount REAL, report_id TEXT, raw_donor_name TEXT, source TEXT, donor_id TEXT);
+                           date TEXT, amount REAL, report_id TEXT, raw_donor_name TEXT, source TEXT, donor_id TEXT, politician_id TEXT);
+-- politician_id: whose committee received it (a member's id for a member, blank member_id otherwise).
+-- committee_politician: every candidate committee whose money is loaded, and the politician it belongs to.
+CREATE TABLE committee_politician (code TEXT PRIMARY KEY, politician_id TEXT, member_id TEXT, name TEXT, office TEXT);
 -- donor_id: the donor's id before any ruling merged it (funder_id is after); blank in the small-gift aggregate.
 -- Spending: Schedule D payments by the member's candidate committees (latest version of each report). payee_committee
 -- is the committee type when the payee's name is a registered committee's name, else ''. purpose_raw is the
 -- committee's own words: no category is ours yet.
 CREATE TABLE payment (committee_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, date TEXT, amount REAL,
                       payee_raw TEXT, payee_is_individual INTEGER, payee_committee TEXT, purpose_raw TEXT,
-                      report_id TEXT, source TEXT);
+                      report_id TEXT, source TEXT, politician_id TEXT);
 CREATE INDEX payment_member ON payment (member_id);
+CREATE INDEX payment_politician ON payment (politician_id);
 CREATE INDEX contribution_member ON contribution (member_id);
 CREATE INDEX contribution_funder ON contribution (funder_id);
 """
@@ -207,13 +221,48 @@ def check_against_schedule_g(lines_by_report, kept, m, folder="2025_07"):
     assert n == 0 or ok / n >= 0.98, f"Schedule A sums disagree with Schedule G on {n - ok} of {n} reports"
 
 
-def assign_ids(groups):
+REGISTER = W / "data/money/private/individual_ids.csv"  # (name, ZIP key) -> id; holds ZIP codes, so out of git
+
+
+def assign_ids(groups, base=None, register=REGISTER):
     """groups: {key: [lines]}. Returns {key: funder id}. Organisations: a hash of the normalised name.
-    Individuals: a hash of the normalised name plus a counter over the ZIP codes that name appears with,
-    ordered by first gift date.
-    # shortcut: the counter can shift if an older filing is amended to an earlier date, upgrade to a saved
-    # id register (kept outside git, since it would hold ZIP codes) before ids are published as permanent.
-    """
+    Individuals: a hash of the normalised name plus a counter over the ZIP codes that name appears with. Once given,
+    an individual's id is kept in the register and never changes; a new one takes the next counter for its name, in
+    order of first gift date. An empty register is seeded with the ids the members-only build gave (base: the same
+    groups restricted to gifts to members' committees), which are the ids the ledger and published data use."""
+    held = {}
+    if register.exists():
+        with open(register, encoding="utf-8", newline="") as f:
+            held = {(r["name"], r["zip_key"]): r["id"] for r in csv.DictReader(f)}
+    elif base is not None:
+        held = {k: v for k, v in counter_ids(base).items() if k[0] == "i"}
+        held = {(k[1], k[2]): v for k, v in held.items()}
+    ids, new = {}, defaultdict(list)
+    for key in groups:
+        if key[0] == "o":
+            ids[key] = "funder-" + L.name_hash("o", key[1])
+        elif (key[1], key[2]) in held:
+            ids[key] = held[(key[1], key[2])]
+        else:
+            new[key[1]].append(key)
+    top = defaultdict(int)
+    for (name, _), i in held.items():
+        top[name] = max(top[name], int(i.rsplit("-", 1)[1]))
+    for name, keys in new.items():
+        keys.sort(key=lambda k: (min(a["date"] for a in groups[k]), k[2]))
+        for n, k in enumerate(keys, top[name] + 1):
+            ids[k] = held[(k[1], k[2])] = f"funder-{L.name_hash('i', name)}-{n}"
+    assert len(set(held.values())) == len(held), "two individuals given one id"
+    register.parent.mkdir(parents=True, exist_ok=True)
+    with open(register, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["name", "zip_key", "id"])
+        w.writerows(sorted((n, z, i) for (n, z), i in held.items()))
+    return ids
+
+
+def counter_ids(groups):
+    """The ids as first given, before the register: a counter over a name's ZIP codes by first gift date."""
     ids, by_name = {}, defaultdict(list)
     for key in groups:
         if key[0] == "o":
@@ -397,11 +446,24 @@ def build():
         m[f"members_matched_{body}"] = sum(i[0] == letter for i in by_member)
     m["committees_matched"] = len(owner)
     m["matches_by_rule"] = dict(Counter(x["evidence"] for x in matches))
+    # every other candidate committee for the five offices (candidates who are not members, losers included): its money
+    # is filed under a politician id from the name on its latest report (build_politicians.py uses the same id)
+    other = {}
+    for r in reports:
+        code = r["CommitteeCode"]
+        if code not in owner and r["CommitteeType"].strip().lower().startswith("candidate") and P.five(r["OfficeSought"], r["CommitteeName"]):
+            if code not in other or int(r["ReportId"]) > int(other[code]["ReportId"]):
+                other[code] = r
+    rec = {code: (mid(lis), mid(lis), body_of[lis]) for code, lis in owner.items()}  # committee -> (politician, member, body)
+    for code, r in other.items():
+        o = P.five(r["OfficeSought"], r["CommitteeName"])
+        rec[code] = (P.politician_id(re.sub(r"\s+", " ", r["CandidateName"]).strip()), "", "Senate" if o == "Senator" else "House" if o == "Delegate" else "statewide")
+    m["other_candidate_committees"] = len(other)
 
     # ---- step 3: contributions, latest version of each report only
     latest = L.latest(reports)
-    kept = {r["ReportId"]: r for r in latest.values() if r["CommitteeCode"] in owner}
-    m["report_versions_of_matched_committees"] = sum(r["CommitteeCode"] in owner for r in reports)
+    kept = {r["ReportId"]: r for r in latest.values() if r["CommitteeCode"] in rec}
+    m["report_versions_of_matched_committees"] = sum(r["CommitteeCode"] in rec for r in reports)
     m["reports_kept_latest_version"] = len(kept)
     lines = load_contributions(folders, kept, m)
     m["lines_in_kept_reports"] = len(lines)
@@ -411,11 +473,13 @@ def build():
         a["key"] = L.funder_key(a, a["rep"]["CommitteeCode"])
     check_against_schedule_g(by_report, kept, m)
     lines = drop_large_report_repeats(lines, m)
-    # money moved between one member's own committees is not a gift from a funder
+    # money moved between one candidate's own committees is not a gift from a funder
     own = defaultdict(set)
     for x in matches:
-        own[x["lis_id"]] |= {L.norm_org(n) for n in x["committee_name"].split(" / ")}
-    is_own = lambda a: L.norm_org(L.raw_name(a)) in own[owner[a["rep"]["CommitteeCode"]]]
+        own[mid(x["lis_id"])] |= {L.norm_org(n) for n in x["committee_name"].split(" / ")}
+    for code, r in other.items():
+        own[rec[code][0]] |= {L.norm_org(n) for n in r["CommitteeName"].split(" / ")}
+    is_own = lambda a: L.norm_org(L.raw_name(a)) in own[rec[a["rep"]["CommitteeCode"]][0]]
     m["lines_dropped_from_members_own_committee"] = sum(map(is_own, lines))
     m["dollars_dropped_from_members_own_committee"] = round(sum(a["amount"] for a in lines if is_own(a)), 2)
     lines = [a for a in lines if not is_own(a)]
@@ -436,7 +500,9 @@ def build():
     for a in lines:
         a["raw"] = CONTACT.sub("[removed]", L.raw_name(a)) or "(no name given)"
         groups[a["key"]].append(a)
-    ids = assign_ids(groups)
+    member_codes = {c for c, (_, member, _) in rec.items() if member}
+    base = {k: [a for a in rows if a["rep"]["CommitteeCode"] in member_codes] for k, rows in groups.items()}
+    ids = assign_ids(groups, {k: v for k, v in base.items() if v})
     funders = {}
     for key, rows in groups.items():
         spell = Counter(a["raw"] for a in rows)
@@ -505,7 +571,11 @@ def build():
 
     # ---- step 6: database
     con.executescript("DROP TABLE IF EXISTS funder; DROP TABLE IF EXISTS campaign_committee; "
-                      "DROP TABLE IF EXISTS contribution; DROP TABLE IF EXISTS funder_merge; DROP TABLE IF EXISTS payment; DELETE FROM names WHERE kind = 'funder';" + SCHEMA)
+                      "DROP TABLE IF EXISTS contribution; DROP TABLE IF EXISTS funder_merge; DROP TABLE IF EXISTS payment; DROP TABLE IF EXISTS committee_politician; DELETE FROM names WHERE kind = 'funder';" + SCHEMA)
+    con.executemany("INSERT INTO committee_politician VALUES (?,?,?,?,?)",
+                    [(x["committee_code"], mid(x["lis_id"]), mid(x["lis_id"]), x["committee_name"], "member's committee") for x in matches]
+                    + [(code, rec[code][0], "", re.sub(r"\s+", " ", r["CandidateName"]).strip(), P.five(r["OfficeSought"], r["CommitteeName"]))
+                       for code, r in other.items()])
     for x in matches:
         con.execute("INSERT INTO campaign_committee VALUES (?,?,?,?,?,?,?)",
                     (f"{JUR}-cf-{x['committee_code']}", mid(x["lis_id"]), JUR, x["committee_code"], x["committee_name"],
@@ -531,19 +601,19 @@ def build():
                 con.execute("INSERT INTO names VALUES (?,?,?,?,NULL,?,?)",
                             (fid, "funder", s, a["date"], JUR, f"{SOURCE}{a['rep']['folder']}/ScheduleA.csv report {a['ReportId']}"))
         for a in f["rows"]:
-            lis_id = owner[a["rep"]["CommitteeCode"]]
-            con.execute("INSERT INTO contribution VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-                        (fid, f"{JUR}-cf-{a['rep']['CommitteeCode']}", mid(lis_id), JUR, body_of[lis_id], a["date"],
+            pid, member, body = rec[a["rep"]["CommitteeCode"]]
+            con.execute("INSERT INTO contribution VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                        (fid, f"{JUR}-cf-{a['rep']['CommitteeCode']}", member, JUR, body, a["date"],
                          a["amount"], a["ReportId"], "" if f["small"] else a["raw"],
-                         f"https://cfreports.elections.virginia.gov/Report/Index/{a['ReportId']}", "" if f["small"] else ids[a["key"]]))
+                         f"https://cfreports.elections.virginia.gov/Report/Index/{a['ReportId']}", "" if f["small"] else ids[a["key"]], pid))
     payments = load_payments(folders, kept, m)
     for d in payments:
-        lis_id, payee = owner[d["rep"]["CommitteeCode"]], CONTACT.sub("[removed]", L.raw_name(d)) or "(no name given)"
-        con.execute("INSERT INTO payment VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
-                    (f"{JUR}-cf-{d['rep']['CommitteeCode']}", mid(lis_id), JUR, body_of[lis_id], d["date"], d["amount"], payee,
+        (pid, member, body), payee = rec[d["rep"]["CommitteeCode"]], CONTACT.sub("[removed]", L.raw_name(d)) or "(no name given)"
+        con.execute("INSERT INTO payment VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (f"{JUR}-cf-{d['rep']['CommitteeCode']}", member, JUR, body, d["date"], d["amount"], payee,
                      int(d["IsIndividual"].strip().lower() == "true"), "" if d["IsIndividual"].strip().lower() == "true" else registered.get(L.norm_org(payee), ""),
                      CONTACT.sub("[removed]", d["ItemOrService"].strip()), d["ReportId"],
-                     f"https://cfreports.elections.virginia.gov/Report/Index/{d['ReportId']}"))
+                     f"https://cfreports.elections.virginia.gov/Report/Index/{d['ReportId']}", pid))
     m["payments"], m["payment_dollars"] = len(payments), round(sum(d["amount"] for d in payments), 2)
     m["payments_to_registered_committees"] = con.execute("SELECT COUNT(*) FROM payment WHERE payee_committee != ''").fetchone()[0]
     con.commit()
@@ -551,7 +621,7 @@ def build():
     # ---- step 6: page data, read back from the database so the files and the tables cannot disagree
     period = {"from": PERIOD_FROM, "to": con.execute("SELECT MAX(date) FROM contribution").fetchone()[0],
               "reports_submitted_through": last_day}
-    basis = ("Itemised cash contributions (Schedule A) to the member's candidate committees, latest version of "
+    basis = ("Itemised cash contributions (Schedule A) to the candidate's campaign committees, latest version of "
              "each report. Gifts too small to be itemised and in-kind gifts are not included.")
     KINDS = (("individuals", "individual"), ("businesses_and_organisations", "business or organisation"),
              ("political_committees", "political committee"))
@@ -561,16 +631,21 @@ def build():
     for d in ("money", "funder"):
         shutil.rmtree(PAGE / d, ignore_errors=True)
         (PAGE / d).mkdir(parents=True)
-    agg = con.execute("SELECT member_id, funder_id, ROUND(SUM(amount), 2), COUNT(*), MIN(date), MAX(date) FROM contribution "
-                      "GROUP BY member_id, funder_id").fetchall()
+    agg = con.execute("SELECT politician_id, member_id, funder_id, ROUND(SUM(amount), 2), COUNT(*), MIN(date), MAX(date) FROM contribution "
+                      "GROUP BY politician_id, member_id, funder_id").fetchall()
+    cand_name = {pid: shown_candidate(n) for _, pid, mem, n, _ in con.execute("SELECT * FROM committee_politician") if not mem}
     per_member, per_funder = defaultdict(list), defaultdict(list)
-    for member_id, fid, total, n, d0, d1 in agg:
+    for pid, member, fid, total, n, d0, d1 in agg:
         row = {"total": total, "gifts": n, "first_date": d0, "last_date": d1}
-        per_member[member_id].append({"id": fid, "name": name_of[fid], "kind": kind_of[fid], **row})
-        per_funder[fid].append({"member_id": member_id, "name": display.get(member_id, ""), **row})
+        per_member[pid].append({"id": fid, "name": name_of[fid], "kind": kind_of[fid], **row})
+        per_funder[fid].append({"politician_id": pid, "member_id": member, "name": display.get(member) or cand_name.get(pid, ""), **row})
+    their = defaultdict(list)  # politician -> its committees, as listed on the money page
+    for x in matches:
+        their[mid(x["lis_id"])].append({"id": f"{JUR}-cf-{x['committee_code']}", "name": x["committee_name"], "evidence": x["evidence"]})
+    for code, r in sorted(other.items()):
+        their[rec[code][0]].append({"id": f"{JUR}-cf-{code}", "name": r["CommitteeName"].strip(), "evidence": "the candidate's own committee"})
     in_top = set()
-    for lis_id in sorted(by_member):
-        member_id = mid(lis_id)
+    for member_id in sorted(their):  # a politician: a member's id for a member
         assert SAFE_ID.fullmatch(member_id)
         fs = per_member.get(member_id, [])
         total = round(sum(f["total"] for f in fs), 2)
@@ -579,32 +654,31 @@ def build():
             t = round(sum(f["total"] for f in fs if f["kind"] == kind), 2)
             by_kind[label] = {"total": t, "share": round(t / total, 4) if total else 0}
         top = sorted((f for f in fs if f["id"] != SMALL), key=lambda f: (-f["total"], f["id"]))[:25]
-        spent_total, spent_n = con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2), COUNT(*) FROM payment WHERE member_id = ?", (member_id,)).fetchone()
+        spent_total, spent_n = con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2), COUNT(*) FROM payment WHERE politician_id = ?", (member_id,)).fetchone()
         purposes = lambda payee: [r[0] for r in con.execute(  # the payee's most common purposes, as the committee typed them
-            "SELECT purpose_raw FROM payment WHERE member_id = ? AND payee_raw = ? AND purpose_raw != '' GROUP BY purpose_raw "
+            "SELECT purpose_raw FROM payment WHERE politician_id = ? AND payee_raw = ? AND purpose_raw != '' GROUP BY purpose_raw "
             "ORDER BY COUNT(*) DESC, purpose_raw LIMIT 3", (member_id, payee))]
         payees = [{"name": n, "total": t, "payments": c, "committee": k, "purposes": purposes(n)} for n, t, c, k in con.execute(
             "SELECT payee_raw, ROUND(SUM(amount), 2) t, COUNT(*), MAX(payee_committee) FROM payment "
-            "WHERE member_id = ? GROUP BY payee_raw ORDER BY t DESC, payee_raw LIMIT 15", (member_id,)).fetchall()]
+            "WHERE politician_id = ? GROUP BY payee_raw ORDER BY t DESC, payee_raw LIMIT 15", (member_id,)).fetchall()]
         spent = {"total": spent_total, "payments": spent_n, "top_payees": payees,
-                 "to_committees": con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2) FROM payment WHERE member_id = ? AND payee_committee != ''", (member_id,)).fetchone()[0]}
+                 "to_committees": con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2) FROM payment WHERE politician_id = ? AND payee_committee != ''", (member_id,)).fetchone()[0]}
         in_top |= {f["id"] for f in top}
         (PAGE / "money" / f"{member_id}.json").write_text(json.dumps({
-            "member_id": member_id, "period": period, "basis": basis, "status": STATUS, "total_raised": total,
+            "member_id": member_id if member_id.startswith(f"{JUR}-member-") else "", "politician_id": member_id, "period": period, "basis": basis, "status": STATUS, "total_raised": total,
             "contributions": sum(f["gifts"] for f in fs), "by_kind": by_kind, "top_funders": top, "spent": spent,
-            "committees": [{"id": f"{JUR}-cf-{x['committee_code']}", "name": x["committee_name"], "evidence": x["evidence"]}
-                           for x in by_member[lis_id]],
+            "committees": their[member_id],
             "source": SOURCE}, indent=1))
     for fid in sorted(in_top):
         f = named[fid]
-        gave = sorted(per_funder[fid], key=lambda r: (-r["total"], r["member_id"]))
+        gave = sorted(per_funder[fid], key=lambda r: (-r["total"], r["politician_id"]))
         (PAGE / "funder" / f"{fid}.json").write_text(json.dumps({
             "id": fid, "name": f["name"], "kind": f["kind"], "detail": f["detail"], "kind_basis": f["basis"],
             "status": STATUS, "spellings": [s for s, _ in by_count(f["spellings"])], "period": period,
             # the funders merged into this one by the user's rulings (one entry, itself, if none), largest first
             "merged_from": sorted(f["parts"], key=lambda x: (-x["total"], x["id"])),
             "total_given": round(sum(r["total"] for r in gave), 2), "gave_to": gave, "source": SOURCE}, indent=1))
-    m["member_files"], m["funder_files"] = len(by_member), len(in_top)
+    m["member_files"], m["politician_files"], m["funder_files"] = len(by_member), len(their), len(in_top)
     m["members_matched_with_no_contribution_in_period"] = sum(mid(i) not in per_member for i in by_member)
     con.close()
     (OUT / "measurements.json").write_text(json.dumps(m, indent=1, sort_keys=True))

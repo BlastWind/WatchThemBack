@@ -1,5 +1,5 @@
 """Checks for the money side. Run after a build: python3 -I governments/us-va/normalize/test_money.py"""
-import json, re, sqlite3, sys
+import csv, json, re, sqlite3, sys
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
@@ -121,14 +121,15 @@ kinds = dict(con.execute("SELECT id, kind FROM funder"))
 grand = 0
 for p in money:
     d = json.loads(p.read_text())
-    assert B.SAFE_ID.fullmatch(p.stem) and d["member_id"] == p.stem and p.stem in members
-    total, n = con.execute("SELECT ROUND(SUM(amount), 2), COUNT(*) FROM contribution WHERE member_id = ?", (p.stem,)).fetchone()
+    # one file per politician whose committees are loaded; a member's file is under the member id
+    assert B.SAFE_ID.fullmatch(p.stem) and d["politician_id"] == p.stem and (d["member_id"] in ("", p.stem)) and (p.stem in members) == bool(d["member_id"])
+    total, n = con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2), COUNT(*) FROM contribution WHERE politician_id = ?", (p.stem,)).fetchone()
     assert abs(d["total_raised"] - total) < 0.005 and d["contributions"] == n, p
     assert abs(sum(k["total"] for k in d["by_kind"].values()) - total) < 0.02, p
-    assert abs(sum(k["share"] for k in d["by_kind"].values()) - 1) < 0.001, p
+    assert not total or abs(sum(k["share"] for k in d["by_kind"].values()) - 1) < 0.001, p
     assert len(d["top_funders"]) <= 25 and all(f["id"] != B.SMALL for f in d["top_funders"])
     for f in d["top_funders"]:
-        t, = con.execute("SELECT ROUND(SUM(amount), 2) FROM contribution WHERE member_id = ? AND funder_id = ?", (p.stem, f["id"])).fetchone()
+        t, = con.execute("SELECT ROUND(SUM(amount), 2) FROM contribution WHERE politician_id = ? AND funder_id = ?", (p.stem, f["id"])).fetchone()
         assert abs(f["total"] - t) < 0.005 and kinds[f["id"]] == f["kind"]
         assert (B.PAGE / "funder" / f"{f['id']}.json").exists(), f["id"]
     grand += d["total_raised"]
@@ -146,7 +147,13 @@ for p in (B.PAGE / "funder").glob("*.json"):
 
 # The tables agree with each other.
 assert con.execute("SELECT COUNT(*) FROM contribution WHERE funder_id NOT IN (SELECT id FROM funder)").fetchone()[0] == 0
-assert con.execute("SELECT COUNT(*) FROM contribution WHERE committee_id NOT IN (SELECT id FROM campaign_committee)").fetchone()[0] == 0
+assert con.execute("SELECT COUNT(*) FROM contribution WHERE committee_id NOT IN (SELECT 'va-cf-' || code FROM committee_politician)").fetchone()[0] == 0
+assert con.execute("SELECT COUNT(*) FROM contribution c JOIN committee_politician k ON c.committee_id = 'va-cf-' || k.code WHERE c.politician_id != k.politician_id OR c.member_id != k.member_id").fetchone()[0] == 0
+# Individuals' ids come from the register and never move: every one in the tables is in it, once.
+if B.REGISTER.exists():
+    reg = [r["id"] for r in csv.DictReader(open(B.REGISTER, encoding="utf-8"))]
+    assert len(reg) == len(set(reg))
+    assert not {i for i, in con.execute("SELECT DISTINCT donor_id FROM contribution WHERE donor_id LIKE 'funder-%-%'")} - set(reg)
 assert con.execute("SELECT COUNT(*) FROM campaign_committee WHERE member_id NOT IN (SELECT id FROM member)").fetchone()[0] == 0
 assert con.execute("SELECT COUNT(*) FROM contribution WHERE report_id = '' OR date < ?", (B.PERIOD_FROM,)).fetchone()[0] == 0
 assert con.execute("SELECT COUNT(*) FROM funder WHERE id NOT IN (SELECT id FROM names WHERE kind = 'funder')").fetchone()[0] == 0
@@ -178,7 +185,18 @@ for p in (W / "governments/us-va/normalize/money_load.py", W / "governments/us-v
 assert not set(L.SCHED_D_COLS) & {"AddressLine1", "AddressLine2", "City", "StateCode", "ZipCode"}
 for f in money:
     d = json.loads(f.read_text())
-    got = con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2), COUNT(*) FROM payment WHERE member_id = ?", (d["member_id"],)).fetchone()
+    got = con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2), COUNT(*) FROM payment WHERE politician_id = ?", (d["politician_id"],)).fetchone()
     assert [d["spent"]["total"], d["spent"]["payments"]] == list(got), f.name
 assert con.execute("SELECT COUNT(*) FROM payment WHERE payee_is_individual = 1 AND payee_committee != ''").fetchone()[0] == 0
-print("money checks passed:", len(money), "member files,", len(list((B.PAGE / "funder").glob("*.json"))), "funder files")
+print("money checks passed:", len(money), "politician files,", len(list((B.PAGE / "funder").glob("*.json"))), "funder files")
+
+# The id register: an existing individual keeps the id even when a new donor of the same name gave earlier.
+with tempfile.TemporaryDirectory() as tmp:
+    reg = Path(tmp) / "ids.csv"
+    one = {("i", "jane doe", "22301"): [{"date": "2025-03-01"}]}
+    first = B.assign_ids(one, one, reg)
+    both = {**one, ("i", "jane doe", "23220"): [{"date": "2024-01-01"}]}
+    second = B.assign_ids(both, None, reg)
+    assert second[("i", "jane doe", "22301")] == first[("i", "jane doe", "22301")] and first[("i", "jane doe", "22301")].endswith("-1")
+    assert second[("i", "jane doe", "23220")].endswith("-2")
+print("id register check passed")

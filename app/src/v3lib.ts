@@ -38,7 +38,7 @@ export interface BillPage { number: string; title: string; lis_url: string; summ
   governor?: [date: string, action: string, chapter: string, name: string][] }
 /** Every committee and subcommittee (v3-committees.json): id -> [name, chamber, parent committee id or '', member ids]. */
 export type Committees = Record<string, [name: string, body: Body, parent: string, members: string[]]>;
-export interface FunderPage { id: string; name: string; kind: string; status: string; spellings: string[]; gave_to: { member_id: string; total: number; gifts: number; first_date: string; last_date: string }[] }
+export interface FunderPage { id: string; name: string; kind: string; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 export type View = { title: string; body: Kid; wide?: boolean };
 /** One government the site has data for (static/governments.json). */
 export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; lookup: boolean; download: string }
@@ -95,6 +95,7 @@ export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.
 export const govHref = (path = ''): string => '#/' + here.gov + (path ? '/' + path : '');
 export const memberHref = (m: { id: string }): string => govHref('member/' + encodeURIComponent(m.id));
 export const topicHref = (id: string): string => govHref('topic/' + encodeURIComponent(id));
+export const politicianHref = (id: string): string => govHref('politician/' + encodeURIComponent(id));
 export const funderHref = (id: string): string => govHref('funder/' + encodeURIComponent(id));
 export const billHref = (key: string): string => govHref('bill/' + encodeURIComponent(key.replace(/\s/g, '')));
 export const link = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href }, kids);

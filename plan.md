@@ -474,7 +474,17 @@ rule now in AGENTS.md: files a government agency publishes for public download m
 under our real client name, once per update, one request a second, never pretending to be a person or a browser. The governor's bill actions (2026-12-20): `governor_action` holds 893 acts from the LIS history (671 approvals with
 their chapter, 28 vetoes, 106 recommended amendments, 88 recommended substitutes), each tied to the governor in office
 that day (all are Abigail Spanberger's, who took office 2026-01-17); bill pages show them. Only the 1,487 bills placed on
-a topic are in the bill table, so 456 approved bills outside it carry none. Still to do in step 5: non-members' money.
+a topic are in the bill table, so 456 approved bills outside it carry none.
+
+Non-members' money (2026-12-20; the user: they "should show money", filtering on the site later): `build_money.py`
+now loads every candidate committee for the five offices, 488 beyond members' 155: 424,701 gifts ($259.8M), 114,905
+payments, 113,312 funder groups, 617 politicians with a money file and a politician page. Funder pages list gifts to
+candidates who are not members apart from the members they funded; the money web stays members only. The ids of
+individual donors are now kept in a register (data/money/private/, out of git: it holds ZIP codes), seeded from the
+members-only ids, so no id moves as gifts are added: all 60,157 gifts in the published snapshot keep their donor id,
+and the 1,553 merge rulings still apply. Possible same-funder pairs grew from 2,266 to 17,229 (10,778 of them the same
+name at a different ZIP code): the queue for the two-rater merge run. The text filter now also removes street
+addresses and "VA 24112" typed into names and purposes (a non-member's committee typed a vendor's address).
 
 Rules that keep it sane:
 - A government's folder may only turn its sources into the standard tables. Anything after that is shared code.

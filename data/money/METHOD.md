@@ -446,3 +446,13 @@ each report of a member's matched candidate committee. Table `payment`; each mem
   categories are proposed from the data and approved by the user before any labelling.
 - Not checked: whether each report's lines add up to its own Schedule D total (Phase 0 found they did on a sample;
   the summary file needed for the check is not on disk). PAC spending is not loaded yet.
+
+## Every candidate, and stable ids (2026-12-20)
+
+Gifts and payments are loaded for every candidate committee whose reports name one of the five offices the user agreed
+(Governor, Lieutenant Governor, Attorney General, Senator, Delegate; a blank office falls back on the committee's name),
+not only members' committees. A non-member's committee is filed under a politician id made from the candidate's name on
+its latest report (`build_politicians.politician_id`); `committee_politician` lists every committee and whose it is.
+An individual donor's id is written once to `data/money/private/individual_ids.csv` (out of git) and reused; a new
+(name, ZIP) takes the next counter for its name. The register was seeded with the ids of the members-only build, and a
+check against the published snapshot found all 60,157 gifts with the same donor id.

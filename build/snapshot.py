@@ -27,7 +27,8 @@ TABLES = {
     "bill_committee": "SELECT * FROM bill_committee",
     "campaign_committee": "SELECT * FROM campaign_committee",
     # donor_id is the id before any ruling; funder_id (after the merges) is left out
-    "contribution": "SELECT donor_id, committee_id, member_id, jurisdiction, body, date, amount, report_id, raw_donor_name, source FROM contribution",
+    "contribution": "SELECT donor_id, committee_id, member_id, politician_id, jurisdiction, body, date, amount, report_id, raw_donor_name, source FROM contribution",
+    "committee_politician": "SELECT * FROM committee_politician",
     "payment": "SELECT * FROM payment",
     "names": "SELECT * FROM names WHERE kind IN ('legislator', 'bill', 'committee')",
     "office": "SELECT * FROM office",
