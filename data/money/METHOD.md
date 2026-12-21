@@ -456,3 +456,35 @@ its latest report (`build_politicians.politician_id`); `committee_politician` li
 An individual donor's id is written once to `data/money/private/individual_ids.csv` (out of git) and reused; a new
 (name, ZIP) takes the next counter for its name. The register was seeded with the ids of the members-only build, and a
 check against the published snapshot found all 60,157 gifts with the same donor id.
+
+## Spending categories (2026-12-21)
+
+Every payment's purpose, in the committee's own words, is placed in one category. The data is in data/money/spending/,
+and the code is governments/us-va/normalize/spending_categories.py.
+
+**Weak points first.**
+- Two raters agreeing is not accuracy. The only measured error rate is the user's hand check: 30 random agreed
+  placements, all marked right. That is too few to rule out an error rate of a few percent.
+- Nothing in the list fits merchandise (T-shirts, pins), gifts and flowers, or check orders. The raters placed these
+  mostly in Mail, Office or Events.
+- Rows that name several purchases were placed by what the rater judged the largest cost.
+- The question about loans said "5 purposes, about $31,000, both in Unclear". That was wrong. Four are loan
+  repayments (about $6,000), and both raters had them in Unclear. The fifth is a $25,025 loan *to* another
+  committee, which both raters had in Giving. The user's new category Loan repayments holds the four repayments.
+  The loan to a committee stays in Giving.
+- The script that built purposes.csv first ran inline. It was saved afterwards; its rebuild of the file is
+  byte-identical to the one committed.
+
+**Method.**
+1. Purposes are grouped case- and space-insensitively (purposes.csv: 12,667 purposes).
+2. Stage 1: two raters, each alone, proposed categories from the 486 purposes that cover 95% of the dollars
+   (propose/). The user approved the list on the decision page (propose/decide/).
+3. Stage 2: two raters placed every purpose in 26 batches through raters/raters.py (sort/). Each saw only the
+   purpose, its dollars and its number of payments.
+4. Splits of $5,000 or more went to the user (sort/decide/).
+5. assignments.csv records, for each purpose, its category, who decided and the basis:
+   - two raters agreeing: 12,240;
+   - the user: 41;
+   - the default stated on the page: 386.
+6. build_money.py joins it on the purpose text, and payment.category holds the result. A purpose added by a later
+   refresh has no category until it is sorted, and test_money.py fails until it is.

@@ -59,10 +59,11 @@ CREATE TABLE committee_politician (code TEXT PRIMARY KEY, politician_id TEXT, me
 -- donor_id: the donor's id before any ruling merged it (funder_id is after); blank in the small-gift aggregate.
 -- Spending: Schedule D payments by the member's candidate committees (latest version of each report). payee_committee
 -- is the committee type when the payee's name is a registered committee's name, else ''. purpose_raw is the
--- committee's own words: no category is ours yet.
+-- committee's own words. category is the spending category of that purpose (data/money/spending/assignments.csv,
+-- matched case- and space-insensitively); '' when the purpose has not been sorted yet.
 CREATE TABLE payment (committee_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, date TEXT, amount REAL,
                       payee_raw TEXT, payee_is_individual INTEGER, payee_committee TEXT, purpose_raw TEXT,
-                      report_id TEXT, source TEXT, politician_id TEXT);
+                      report_id TEXT, source TEXT, politician_id TEXT, category TEXT);
 CREATE INDEX payment_member ON payment (member_id);
 CREATE INDEX payment_politician ON payment (politician_id);
 CREATE INDEX contribution_member ON contribution (member_id);
@@ -607,14 +608,20 @@ def build():
                          a["amount"], a["ReportId"], "" if f["small"] else a["raw"],
                          f"https://cfreports.elections.virginia.gov/Report/Index/{a['ReportId']}", "" if f["small"] else ids[a["key"]], pid))
     payments = load_payments(folders, kept, m)
+    with open(W / "data/money/spending/assignments.csv", newline="", encoding="utf-8") as f:
+        category = {r["key"]: r["category"] for r in csv.DictReader(f)}
+    with open(W / "data/money/spending/categories.csv", newline="", encoding="utf-8") as f:
+        category_name = {r["category_id"]: r["name"] for r in csv.DictReader(f)} | {"": "Not yet sorted"}
     for d in payments:
         (pid, member, body), payee = rec[d["rep"]["CommitteeCode"]], CONTACT.sub("[removed]", L.raw_name(d)) or "(no name given)"
-        con.execute("INSERT INTO payment VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        purpose = CONTACT.sub("[removed]", d["ItemOrService"].strip())
+        con.execute("INSERT INTO payment VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                     (f"{JUR}-cf-{d['rep']['CommitteeCode']}", member, JUR, body, d["date"], d["amount"], payee,
                      int(d["IsIndividual"].strip().lower() == "true"), "" if d["IsIndividual"].strip().lower() == "true" else registered.get(L.norm_org(payee), ""),
-                     CONTACT.sub("[removed]", d["ItemOrService"].strip()), d["ReportId"],
-                     f"https://cfreports.elections.virginia.gov/Report/Index/{d['ReportId']}", pid))
+                     purpose, d["ReportId"],
+                     f"https://cfreports.elections.virginia.gov/Report/Index/{d['ReportId']}", pid, category.get(purpose.lower(), "")))
     m["payments"], m["payment_dollars"] = len(payments), round(sum(d["amount"] for d in payments), 2)
+    m["payments_not_sorted"] = con.execute("SELECT COUNT(*) FROM payment WHERE category = ''").fetchone()[0]
     m["payments_to_registered_committees"] = con.execute("SELECT COUNT(*) FROM payment WHERE payee_committee != ''").fetchone()[0]
     con.commit()
 
@@ -661,7 +668,9 @@ def build():
         payees = [{"name": n, "total": t, "payments": c, "committee": k, "purposes": purposes(n)} for n, t, c, k in con.execute(
             "SELECT payee_raw, ROUND(SUM(amount), 2) t, COUNT(*), MAX(payee_committee) FROM payment "
             "WHERE politician_id = ? GROUP BY payee_raw ORDER BY t DESC, payee_raw LIMIT 15", (member_id,)).fetchall()]
-        spent = {"total": spent_total, "payments": spent_n, "top_payees": payees,
+        by_category = [{"id": c, "name": category_name[c], "total": t, "payments": n} for c, t, n in con.execute(
+            "SELECT category, ROUND(SUM(amount), 2) t, COUNT(*) FROM payment WHERE politician_id = ? GROUP BY category ORDER BY t DESC, category", (member_id,))]
+        spent = {"total": spent_total, "payments": spent_n, "top_payees": payees, "by_category": by_category,
                  "to_committees": con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2) FROM payment WHERE politician_id = ? AND payee_committee != ''", (member_id,)).fetchone()[0]}
         in_top |= {f["id"] for f in top}
         (PAGE / "money" / f"{member_id}.json").write_text(json.dumps({

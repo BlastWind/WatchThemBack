@@ -187,7 +187,11 @@ for f in money:
     d = json.loads(f.read_text())
     got = con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2), COUNT(*) FROM payment WHERE politician_id = ?", (d["politician_id"],)).fetchone()
     assert [d["spent"]["total"], d["spent"]["payments"]] == list(got), f.name
+    cs = d["spent"]["by_category"]  # the categories add up to the whole
+    assert sum(c["payments"] for c in cs) == got[1] and abs(sum(c["total"] for c in cs) - got[0]) < 0.01 * max(1, len(cs)), f.name
 assert con.execute("SELECT COUNT(*) FROM payment WHERE payee_is_individual = 1 AND payee_committee != ''").fetchone()[0] == 0
+# Every payment's purpose has a category; after a refresh, new purposes must go through the two raters first.
+assert con.execute("SELECT COUNT(*) FROM payment WHERE category = ''").fetchone()[0] == 0, "unsorted purposes: see spending_categories.py"
 print("money checks passed:", len(money), "politician files,", len(list((B.PAGE / "funder").glob("*.json"))), "funder files")
 
 # The id register: an existing individual keeps the id even when a new donor of the same name gave earlier.

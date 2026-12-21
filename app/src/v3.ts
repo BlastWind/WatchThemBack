@@ -16,7 +16,7 @@ interface TopicPage { topic: TopicCard; subjects: { id: string; name: string }[]
 interface Break { number: string; lis_url: string; roll_url: string; date: string; vote: 'Y' | 'N'; by_party: Split; yeas: number; nays: number; topic: string; reason: string }
 interface MemberVotes { breaks: Break[]; topics: [id: string, a: number, b: number][] }
 interface Money { total_raised: number; contributions: number; committees: { name: string }[]; by_kind: Record<'individuals' | 'businesses_and_organisations' | 'political_committees', { total: number }>; top_funders: { id: string; name: string; kind: string; total: number; gifts: number }[];
-  spent?: { total: number; payments: number; to_committees: number; top_payees: { name: string; total: number; payments: number; committee: string; purposes: string[] }[] } }
+  spent?: { total: number; payments: number; to_committees: number; by_category: { id: string; name: string; total: number; payments: number }[]; top_payees: { name: string; total: number; payments: number; committee: string; purposes: string[] }[] } }
 type Days = Record<string, [date: string, cast: number, missed: number][]>;
 interface Pin { delegate: { id: string; name: string }; senator: { id: string; name: string } }
 
@@ -199,7 +199,11 @@ function moneyView(f: Money): Kid {
     box(h('b', null, 'Largest funders'), h('ol', { class: 'list tight' }, f.top_funders.map(x => h('li', null, h('span', { class: 'line' }, link(funderHref(x.id), x.name), h('span', { class: 'mono' }, usd(x.total))),
       bar(x.total, max), h('small', null, x.kind + ' · ' + plural(x.gifts, 'gift')))))),
     f.spent?.payments ? box(h('b', null, 'Spent ' + usd(f.spent.total) + ' in ' + plural(f.spent.payments, 'payment')),
-      h('p', { class: 'sub' }, usd(f.spent.to_committees) + ' of it went to payees whose name is a registered campaign committee or PAC. The purpose is in the committee\'s own words.'),
+      h('ol', { class: 'list tight' }, f.spent.by_category.map(c => h('li', null, h('span', { class: 'line' }, h('span', null, c.name), h('span', { class: 'mono' }, usd(c.total))),
+        bar(c.total, f.spent!.by_category[0].total), h('small', null, plural(c.payments, 'payment'))))),
+      h('p', { class: 'sub' }, 'Categories: two AI raters each sorted every purpose the committees typed; where they differed, the site\'s editor ruled on the larger amounts and the rest are Unclear. ' +
+        usd(f.spent.to_committees) + ' went to payees whose name is a registered campaign committee or PAC.')) : null,
+    f.spent?.payments ? box(h('b', null, 'Largest payees'), h('p', { class: 'sub' }, 'The purpose is in the committee\'s own words.'),
       h('ol', { class: 'list tight' }, f.spent.top_payees.map(x => h('li', null, h('span', { class: 'line' }, h('span', null, x.name, x.committee ? [' ', label(x.committee === 'PAC' ? 'PAC' : x.committee + ' committee')] : null), h('span', { class: 'mono' }, usd(x.total))),
         bar(x.total, f.spent!.top_payees[0].total), h('small', null, plural(x.payments, 'payment') + (x.purposes.length ? ' · ' + x.purposes.join('; ') : '')))))) : null,
     sourceMoney()];

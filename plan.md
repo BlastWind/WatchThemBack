@@ -571,6 +571,10 @@ Each step ends with something the user can check. Nothing here adds a second gov
 5. **Offices, then politicians:** research the list of elected offices (ask), then load Office and Election, the
    officials and candidates for the offices agreed, their money, and the governor's actions on bills.
 6. **Spending:** fetch Schedule D, load payments, match payees that are committees, propose the categories (ask).
+   Done 2026-12-21. The user approved 15 categories, then added a 16th, Loan repayments. Two raters placed all 12,667
+   purposes and agreed on 12,244 (99.1% of dollars). The user ruled the 37 splits of $5,000 or more. The 386 smaller
+   splits are Unclear, marked "raters disagreed". The user left that question unanswered, so this is the default
+   stated on the page. The user marked all 30 hand-checked agreed placements right. Method: data/money/METHOD.md.
 7. **Industry and PAC labels:** propose the list (ask), then tag the 803 committees, then the 1,500 organisations.
 8. **News** for people and PACs, from the approved outlets (ask before any outlet not yet approved).
 9. Later: Law, the permanent archive.
