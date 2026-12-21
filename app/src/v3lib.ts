@@ -35,10 +35,11 @@ export interface Roll { body: Body; stage: string; date: string; yeas: number; n
 export interface BillPage { number: string; title: string; lis_url: string; summary: string; summary_kind: string; introduced: string; patron: { id: string | null; name: string } | null;
   outcome: { outcome: string; chamber: string; place: string; date: string; line: string } | null; topics: { id: string; end: string; reason: string; basis: string }[];
   history: [date: string, chamber: string, text: string, roll: string][]; rolls: Record<string, Roll>; referred: string[];
+  laws?: [section: string, heading: string, url: string][] | null;
   governor?: [date: string, action: string, chapter: string, name: string][] }
 /** Every committee and subcommittee (v3-committees.json): id -> [name, chamber, parent committee id or '', member ids]. */
 export type Committees = Record<string, [name: string, body: Body, parent: string, members: string[]]>;
-export interface FunderPage { id: string; name: string; kind: string; industry: { id: string; name: string; behind: string; source: string } | null; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
+export interface FunderPage { id: string; name: string; kind: string; industry: { id: string; name: string; behind: string; source: string } | null; about?: { text: string; source: string; decided_by: string } | null; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 export type View = { title: string; body: Kid; wide?: boolean };
 /** One government the site has data for (static/governments.json). */
 export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; lookup: boolean; download: string }
@@ -205,4 +206,11 @@ export const sourceVotes = (): HTMLElement => h('p', { class: 'source' }, 'Votes
 // shortcut: names Virginia's money source; move it into each government's meta.json when a second government has money.
 export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out('https://apps.elections.virginia.gov/SBE_CSV/CF/', 'Virginia Department of Elections'),
   ', ' + db.site.period.from + ' to ' + db.site.period.to + '. Donor names were matched by rule and have not been checked by a person.');
+/** One news item: date, outlet, headline, address, about (subject or mentioned), the sentence that names the entity, who judged it. */
+export type NewsItem = [date: string, outlet: string, headline: string, url: string, about: string, quote: string, who: string];
+export const news = (): Promise<Record<string, NewsItem[]>> => get<Record<string, NewsItem[]>>('news').catch(() => ({}));
+export const newsList = (items: NewsItem[], name: string): Kid => items.length ? [h('ul', { class: 'list' }, items.map(([date, outlet, headline, url, about, quote]) =>
+    h('li', null, h('span', { class: 'line' }, out(url, headline), h('small', null, outlet + ' · ' + date)), h('small', null, (about === 'subject' ? 'About ' + name + '. ' : 'Names ' + name + '. ') + (quote ? '“' + quote + '”' : ''))))),
+  sourceNews()] : [h('p', { class: 'blank' }, 'No article found by us in the outlets we read.'), sourceNews()];
+export const sourceNews = (): HTMLElement => h('p', { class: 'source' }, 'News: articles since 2024 from Cardinal News, VPM, WRIC and Virginia Business that name this person or group, found through each site\'s own search. Two AI raters agreed that each is about this one and not a namesake; nobody has checked them yet. Other outlets were not searched, so this is not all the coverage.');
 export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters and have not been checked by a person.');

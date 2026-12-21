@@ -75,7 +75,11 @@ def donor_states(ids):
 
 def main():
     with open(W / "data/money/industry/tag1/items.csv", newline="", encoding="utf-8") as f:
-        funders = list(csv.DictReader(f))
+        match(list(csv.DictReader(f)))
+
+
+def match(funders):
+    """funders: rows with funder_id and name. Writes matches.csv and returns its rows."""
     want = {norm(r["name"]) for r in funders}
     F, I = fec(), irs(want)
     S = donor_states({r["funder_id"] for r in funders})
@@ -101,6 +105,7 @@ def main():
         print(reg, "funders matched:", sum(1 for r in funders if (r["funder_id"], reg) in got))
     print("either:", len({m["funder_id"] for m in out}), "of", len(funders), "; confirmed by state:", len({m["funder_id"] for m in out if m["confirmed"] == "yes"}),
           "; funders with a reported state:", len(S))
+    return out
 
 
 if __name__ == "__main__":

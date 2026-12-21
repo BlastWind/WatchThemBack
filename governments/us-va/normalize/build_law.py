@@ -1,0 +1,109 @@
+"""Law, a hidden noun: the sections of the Code of Virginia and the bills that changed them (plan.md, step 9).
+
+Sources (raw, git-ignored; data/samples/13_code_of_virginia/SOURCES.md): the Code of Virginia, one CSV per title, from
+law.lis.virginia.gov; the LIS bill files of each session (Bills.csv names the Acts chapter a bill became).
+- law: one row per Code section, with a permanent id (va-law-<section>), its heading, title and chapter. No text of
+  the Code is kept, only numbers and headings.
+- law_change: from each section's own history line ("2024, cc. 12, 340."), one row per section, year and Acts chapter
+  of a regular session, and the bill that became that chapter, when the session's bill file is on disk.
+- bill_law: a bill in the bill table (2026 session) linked to each section it changed. Empty until the Code is updated
+  with the 2026 Acts (checked 2026-12-21: no section cites a 2026 chapter yet, and LIS's 2026 section file is a 404).
+The 2024 section file, which LIS did publish, is the check: test_law below compares it with the 2024 links found here.
+Run with python3 -I after build_db.py.
+"""
+import csv, glob, re, sqlite3, sys
+from collections import defaultdict
+from pathlib import Path
+
+W = Path(__file__).resolve().parents[3]
+CODE = W / "data/samples/13_code_of_virginia/raw"
+DB = W / "app/trackva.db"
+BILLS = {"2024": W / "data/samples/04_bill_history/2024_Bills.csv", "2025": W / "data/samples/06_bill_text/2025_csv/Bills.csv",
+         "2026": W / "data/samples/06_bill_text/2026_csv/Bills.csv"}
+SRC = "https://law.lis.virginia.gov/law-library/"
+SCHEMA = """
+CREATE TABLE law (id TEXT PRIMARY KEY, jurisdiction TEXT, section TEXT, heading TEXT, title_num TEXT, title_name TEXT,
+                  chapter_num TEXT, chapter_name TEXT, url TEXT, source TEXT);
+CREATE TABLE law_change (law_id TEXT, year TEXT, acts_chapter INTEGER, bill_number TEXT, bill_id TEXT, source TEXT);
+CREATE TABLE bill_law (bill_id TEXT, law_id TEXT, basis TEXT);
+"""
+# a regular-session citation: "2024, c. 12" or "2024, cc. 12, 340" (special sessions put "Sp. Sess." between)
+CITE = re.compile(r"\b(19\d\d|20\d\d), cc?\. ((?:\d+(?:, )?)+)")
+
+
+def history(body):
+    paras = re.findall(r"<p>(.*?)</p>", body or "", re.S)
+    return re.sub(r"<[^>]+>", "", paras[-1]) if paras else ""
+
+
+def changes(hist):
+    return [(y, int(c)) for y, cs in CITE.findall(hist) for c in re.findall(r"\d+", cs)]
+
+
+assert changes("Code 1950, § 1; 2020, c. 5; 2024, cc. 12, 340; 2025, Sp. Sess. I, c. 2.") == [("2020", 5), ("2024", 12), ("2024", 340)]
+
+
+def chapters(year):
+    """Acts chapter number -> bill number, from that session's Bills.csv."""
+    out = {}
+    with open(BILLS[year], encoding="utf-8-sig", errors="replace", newline="") as f:
+        for r in csv.DictReader(f):
+            for k, v in r.items():
+                if k and k.startswith("Full_text_doc") and v and v.strip().startswith("CHAP"):
+                    out[int(v.strip()[4:])] = r["Bill_id"].strip()
+    return out
+
+
+def test_law(links):
+    """Compare the 2024 bill-to-section links found from the Code with LIS's own 2024 section file."""
+    with open(W / "data/samples/06_bill_text/2024_csv/Section.csv", encoding="utf-8-sig", newline="") as f:
+        lis = {(r["Bill_Number"].strip(), s.replace("§", "").strip()) for r in csv.DictReader(f) for s in r["CodeSection"].split(",") if s.strip()}
+    ours = {(b, s) for b, s in links}
+    bills = {b for b, _ in ours}
+    lis_same_bills = {(b, s) for b, s in lis if b in bills}
+    both = ours & lis_same_bills
+    return {"2024 links found from the Code": len(ours), "of them also in LIS's 2024 file": len(both),
+            "LIS links for those bills": len(lis_same_bills), "found / LIS": round(len(both) / max(1, len(lis_same_bills)), 3)}
+
+
+def main():
+    csv.field_size_limit(10**9)
+    con = sqlite3.connect(DB)
+    con.executescript("DROP TABLE IF EXISTS law; DROP TABLE IF EXISTS law_change; DROP TABLE IF EXISTS bill_law;"
+                      "DELETE FROM names WHERE kind = 'law';" + SCHEMA)
+    chap = {y: chapters(y) for y in BILLS}
+    bill_ids = {r[0] for r in con.execute("SELECT id FROM bill")}
+    laws, ch, links24 = [], [], []
+    for f in sorted(glob.glob(str(CODE / "CoVTitle_*.csv"))):
+        with open(f, encoding="utf-8-sig", errors="replace", newline="") as fh:
+            for r in csv.DictReader(fh):
+                sec = r["Section"].strip()
+                if not sec:
+                    continue
+                lid = f"va-law-{sec}"
+                laws.append((lid, "va", sec, r["Title"].strip(), r["TitleNum"], r["TitleName"], r["ChapterNum"], r["ChapterName"],
+                             f"https://law.lis.virginia.gov/vacode/{sec}/", SRC))
+                for y, c in changes(history(r["Body"])):
+                    bn = chap.get(y, {}).get(c, "")
+                    bid = f"va-{y}1-{bn}" if bn and f"va-{y}1-{bn}" in bill_ids else ""
+                    ch.append((lid, y, c, bn, bid, SRC))
+                    if y == "2024" and bn:
+                        links24.append((bn, sec))
+    laws = list({l[0]: l for l in laws}.values())  # a section listed twice keeps one row
+    con.executemany("INSERT INTO law VALUES (?,?,?,?,?,?,?,?,?,?)", laws)
+    con.executemany("INSERT INTO law_change VALUES (?,?,?,?,?,?)", ch)
+    con.executemany("INSERT INTO bill_law VALUES (?,?,?)", sorted({(c[4], c[0], "the section's history cites the bill's Acts chapter") for c in ch if c[4]}))
+    con.executemany("INSERT INTO names VALUES (?,?,?,?,?,?,?)", [(l[0], "law", l[3], "", "", "va", SRC) for l in laws])
+    con.commit()
+    by_year = defaultdict(lambda: [0, 0])
+    for c in ch:
+        by_year[c[1]][0] += 1
+        by_year[c[1]][1] += bool(c[3])
+    print(len(laws), "sections;", len(ch), "changes cited;", "by year (cited, matched to a bill):",
+          {y: tuple(v) for y, v in sorted(by_year.items()) if y >= "2020"})
+    print("bill_law (2026 bills):", con.execute("SELECT COUNT(*) FROM bill_law").fetchone()[0])
+    print("check against LIS 2024:", test_law(links24))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

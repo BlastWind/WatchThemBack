@@ -618,6 +618,12 @@ def build():
         tags = {r["funder_id"]: r for r in csv.DictReader(f)}
     con.executemany("INSERT INTO funder_industry VALUES (?,?,?,?,?,?,?)", [(k, r["industry"], r["kind"], r["behind"], r["decided_by"], r["basis"], r["source"]) for k, r in tags.items()])
     m["industry_tags_published"] = len(tags)
+    about = {}
+    if (W / "data/money/industry/described.csv").exists():  # funder_descriptions.py apply: a description rater 2 found supported
+        with open(W / "data/money/industry/described.csv", newline="", encoding="utf-8") as f:
+            about = {r["funder_id"]: {"text": r["description"], "source": r["description_source"], "decided_by": "two raters (written, then checked against the page)"}
+                     for r in csv.DictReader(f) if r["description"]}
+    m["descriptions_published"] = len(about)
     industry_of = lambda fid: {"id": tags[fid]["industry"], "name": industry_name[tags[fid]["industry"]], "behind": tags[fid]["behind"], "source": tags[fid]["source"]} if fid in tags else None
     payments = load_payments(folders, kept, m)
     with open(W / "data/money/spending/assignments.csv", newline="", encoding="utf-8") as f:
@@ -694,7 +700,7 @@ def build():
         f = named[fid]
         gave = sorted(per_funder[fid], key=lambda r: (-r["total"], r["politician_id"]))
         (PAGE / "funder" / f"{fid}.json").write_text(json.dumps({
-            "id": fid, "name": f["name"], "kind": f["kind"], "detail": f["detail"], "kind_basis": f["basis"], "industry": industry_of(fid),
+            "id": fid, "name": f["name"], "kind": f["kind"], "detail": f["detail"], "kind_basis": f["basis"], "industry": industry_of(fid), "about": about.get(fid),
             "status": STATUS, "spellings": [s for s, _ in by_count(f["spellings"])], "period": period,
             # the funders merged into this one by the user's rulings (one entry, itself, if none), largest first
             "merged_from": sorted(f["parts"], key=lambda x: (-x["total"], x["id"])),
