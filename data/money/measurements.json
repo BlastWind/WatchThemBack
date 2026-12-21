@@ -61,6 +61,9 @@
  "merged_funders_including_a_political_committee_and_an_organisation": 143,
  "months_loaded": 36,
  "organisation_groups": 2053,
+ "payment_dollars": 105094291.57,
+ "payments": 68454,
+ "payments_to_registered_committees": 3795,
  "possible_same_funder_pairs": 413,
  "possible_same_funder_pairs_by_reason": {
   "one name begins with the other": 18,
@@ -74,5 +77,6 @@
  "report_versions_of_matched_committees": 4501,
  "reports_kept_latest_version": 3973,
  "schedule_a_rows_read": 1685542,
+ "schedule_d_rows_unparseable": 130,
  "schedule_g_check": "skipped: ScheduleG.csv for 2025_07 not on disk"
 }

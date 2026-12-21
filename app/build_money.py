@@ -43,6 +43,13 @@ CREATE TABLE campaign_committee (id TEXT PRIMARY KEY, member_id TEXT, jurisdicti
                                  evidence TEXT, status TEXT);
 CREATE TABLE contribution (funder_id TEXT, committee_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT,
                            date TEXT, amount REAL, report_id TEXT, raw_donor_name TEXT, source TEXT);
+-- Spending: Schedule D payments by the member's candidate committees (latest version of each report). payee_committee
+-- is the committee type when the payee's name is a registered committee's name, else ''. purpose_raw is the
+-- committee's own words: no category is ours yet.
+CREATE TABLE payment (committee_id TEXT, member_id TEXT, jurisdiction TEXT, body TEXT, date TEXT, amount REAL,
+                      payee_raw TEXT, payee_is_individual INTEGER, payee_committee TEXT, purpose_raw TEXT,
+                      report_id TEXT, source TEXT);
+CREATE INDEX payment_member ON payment (member_id);
 CREATE INDEX contribution_member ON contribution (member_id);
 CREATE INDEX contribution_funder ON contribution (funder_id);
 """
@@ -122,6 +129,31 @@ def load_contributions(folders, kept, m):
                 continue
             a["amount"], a["date"], a["rep"] = amount, iso(a["TransactionDate"]), rep
             lines.append(a)
+    return lines
+
+
+def load_payments(folders, kept, m):
+    """Schedule D lines (payments made) of the kept reports. A month without ScheduleD.csv on disk is counted, not
+    guessed (scripts/money_fetch.py 2024_01 2026_12 ScheduleD.csv fetches them)."""
+    lines = []
+    for fo in folders:
+        if not (fo / "ScheduleD.csv").exists():
+            m["payment_months_not_on_disk"] += 1
+            continue
+        for d in L.read_cols(fo / "ScheduleD.csv", L.SCHED_D_COLS):
+            if d is None:
+                m["schedule_d_rows_unparseable"] += 1
+                continue
+            rep = kept.get(d["ReportId"])
+            if rep is None:
+                continue
+            try:
+                d["amount"] = float(d["Amount"])
+            except ValueError:
+                m["payments_dropped_amount_not_a_number"] += 1
+                continue
+            d["date"], d["rep"] = iso(d["TransactionDate"]), rep
+            lines.append(d)
     return lines
 
 
@@ -503,6 +535,16 @@ def build():
                         (fid, f"{JUR}-cf-{a['rep']['CommitteeCode']}", mid(lis_id), JUR, body_of[lis_id], a["date"],
                          a["amount"], a["ReportId"], "" if f["small"] else a["raw"],
                          f"https://cfreports.elections.virginia.gov/Report/Index/{a['ReportId']}"))
+    payments = load_payments(folders, kept, m)
+    for d in payments:
+        lis_id, payee = owner[d["rep"]["CommitteeCode"]], CONTACT.sub("[removed]", L.raw_name(d)) or "(no name given)"
+        con.execute("INSERT INTO payment VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (f"{JUR}-cf-{d['rep']['CommitteeCode']}", mid(lis_id), JUR, body_of[lis_id], d["date"], d["amount"], payee,
+                     int(d["IsIndividual"].strip().lower() == "true"), "" if d["IsIndividual"].strip().lower() == "true" else registered.get(L.norm_org(payee), ""),
+                     CONTACT.sub("[removed]", d["ItemOrService"].strip()), d["ReportId"],
+                     f"https://cfreports.elections.virginia.gov/Report/Index/{d['ReportId']}"))
+    m["payments"], m["payment_dollars"] = len(payments), round(sum(d["amount"] for d in payments), 2)
+    m["payments_to_registered_committees"] = con.execute("SELECT COUNT(*) FROM payment WHERE payee_committee != ''").fetchone()[0]
     con.commit()
 
     # ---- step 6: page data, read back from the database so the files and the tables cannot disagree
@@ -536,10 +578,19 @@ def build():
             t = round(sum(f["total"] for f in fs if f["kind"] == kind), 2)
             by_kind[label] = {"total": t, "share": round(t / total, 4) if total else 0}
         top = sorted((f for f in fs if f["id"] != SMALL), key=lambda f: (-f["total"], f["id"]))[:25]
+        spent_total, spent_n = con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2), COUNT(*) FROM payment WHERE member_id = ?", (member_id,)).fetchone()
+        purposes = lambda payee: [r[0] for r in con.execute(  # the payee's most common purposes, as the committee typed them
+            "SELECT purpose_raw FROM payment WHERE member_id = ? AND payee_raw = ? AND purpose_raw != '' GROUP BY purpose_raw "
+            "ORDER BY COUNT(*) DESC, purpose_raw LIMIT 3", (member_id, payee))]
+        payees = [{"name": n, "total": t, "payments": c, "committee": k, "purposes": purposes(n)} for n, t, c, k in con.execute(
+            "SELECT payee_raw, ROUND(SUM(amount), 2) t, COUNT(*), MAX(payee_committee) FROM payment "
+            "WHERE member_id = ? GROUP BY payee_raw ORDER BY t DESC, payee_raw LIMIT 15", (member_id,)).fetchall()]
+        spent = {"total": spent_total, "payments": spent_n, "top_payees": payees,
+                 "to_committees": con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2) FROM payment WHERE member_id = ? AND payee_committee != ''", (member_id,)).fetchone()[0]}
         in_top |= {f["id"] for f in top}
         (PAGE / "money" / f"{member_id}.json").write_text(json.dumps({
             "member_id": member_id, "period": period, "basis": basis, "status": STATUS, "total_raised": total,
-            "contributions": sum(f["gifts"] for f in fs), "by_kind": by_kind, "top_funders": top,
+            "contributions": sum(f["gifts"] for f in fs), "by_kind": by_kind, "top_funders": top, "spent": spent,
             "committees": [{"id": f"{JUR}-cf-{x['committee_code']}", "name": x["committee_name"], "evidence": x["evidence"]}
                            for x in by_member[lis_id]],
             "source": SOURCE}, indent=1))

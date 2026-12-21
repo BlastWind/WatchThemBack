@@ -12,6 +12,8 @@ REPORT_COLS = ("ReportId", "CommitteeCode", "CommitteeName", "CommitteeType", "C
                "ReportUID")  # the address, phone and email columns are never read into memory
 SCHED_A_COLS = ("ReportId", "FirstName", "MiddleName", "LastOrCompanyName", "Suffix", "ZipCode", "IsIndividual",
                 "TransactionDate", "Amount", "ScheduleAId")  # ZipCode is used for matching only, never written
+SCHED_D_COLS = ("ReportId", "FirstName", "MiddleName", "LastOrCompanyName", "Suffix", "IsIndividual", "TransactionDate",
+                "Amount", "ItemOrService", "ScheduleDId")  # payments made; the payee's address is never read
 
 
 def read_cols(path, cols):

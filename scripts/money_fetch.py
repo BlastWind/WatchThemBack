@@ -1,6 +1,7 @@
-"""Download Report.csv and ScheduleA.csv for a range of months from the Department of Elections bulk folder.
+"""Download Report.csv and ScheduleA.csv (or the files named) for a range of months from the Department of Elections
+bulk folder.
 
-Usage: python3 -I scripts/money_fetch.py 2024_01 2026_12
+Usage: python3 -I scripts/money_fetch.py 2024_01 2026_12 [ScheduleD.csv ...]
 One request a second at most, one at a time, redirects refused, one host only. Files already on disk are
 not fetched again. 404 months are skipped. Appends one line per request to data/money/fetch_log.csv.
 """
@@ -33,7 +34,7 @@ def months(first, last):
 assert list(months("2024_11", "2025_02")) == ["2024_11", "2024_12", "2025_01", "2025_02"]
 
 
-def main(first, last):
+def main(first, last, *files):
     LOG.parent.mkdir(parents=True, exist_ok=True)
     new = not LOG.exists()
     with open(LOG, "a", newline="") as lf:
@@ -41,7 +42,7 @@ def main(first, last):
         if new:
             log.writerow(["month", "file", "url", "status", "bytes", "retrieved"])
         for mo in months(first, last):
-            for name in FILES + EXTRA.get(mo, ()):
+            for name in files or FILES + EXTRA.get(mo, ()):
                 dest = RAW / mo / name
                 if dest.exists():
                     continue
@@ -65,4 +66,5 @@ def main(first, last):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    assert all(f.endswith(".csv") and "/" not in f for f in sys.argv[3:]), "file names only, such as ScheduleD.csv"
+    main(*sys.argv[1:])

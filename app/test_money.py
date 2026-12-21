@@ -170,8 +170,16 @@ for p in files:
     assert not re.search(r"ZipCode|AddressLine|SubmitterPhone|SubmitterEmail", text), p
 for name, in con.execute("SELECT name FROM names WHERE kind = 'funder' UNION SELECT raw_donor_name FROM contribution"):
     assert not EMAIL.search(name) and not PHONE.search(name), name
-cols = [c[1] for t in ("funder", "campaign_committee", "contribution") for c in con.execute(f"PRAGMA table_info({t})")]
+cols = [c[1] for t in ("funder", "campaign_committee", "contribution", "payment") for c in con.execute(f"PRAGMA table_info({t})")]
 assert not [c for c in cols if re.search("zip|address|phone|email|city", c, re.I)], cols
 for p in (W / "scripts/money_load.py", W / "app/build_money.py"):
     assert not BANNED.search(p.read_text()), p
+# Spending: each member file's spent total is the database's, no address column was read (SCHED_D_COLS), and a
+# payee flagged as a committee is never an individual.
+assert not set(L.SCHED_D_COLS) & {"AddressLine1", "AddressLine2", "City", "StateCode", "ZipCode"}
+for f in money:
+    d = json.loads(f.read_text())
+    got = con.execute("SELECT ROUND(COALESCE(SUM(amount), 0), 2), COUNT(*) FROM payment WHERE member_id = ?", (d["member_id"],)).fetchone()
+    assert [d["spent"]["total"], d["spent"]["payments"]] == list(got), f.name
+assert con.execute("SELECT COUNT(*) FROM payment WHERE payee_is_individual = 1 AND payee_committee != ''").fetchone()[0] == 0
 print("money checks passed:", len(money), "member files,", len(list((B.PAGE / "funder").glob("*.json"))), "funder files")

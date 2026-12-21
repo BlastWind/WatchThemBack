@@ -429,3 +429,20 @@ Weak points:
   "VOTEVETS"); one Forestry PAC may sit in a wrong merge (the rater's note on item i0124 of `final_rater/names`).
 - `final_rater/pairs/handcheck.csv` and `final_rater/names/handcheck.csv` hold 30 rows each with an empty column.
 - Not rebuilt: the site shows none of this until `app/build_money.py` runs.
+
+## Spending: what the members' campaign committees paid out (2026-12-20)
+
+Schedule D (payments made) for 2024_01 to 2026_12, fetched from the Department of Elections bulk folder
+(`python3 -I scripts/money_fetch.py 2024_01 2026_12 ScheduleD.csv`: 36 files, 88 MB, one request a second; logged
+in `fetch_log.csv`). `app/build_money.py` keeps the lines of the same reports as the gifts: the latest version of
+each report of a member's matched candidate committee. Table `payment`; each member's `money/<id>.json` has `spent`.
+- 68,454 payments, $105,094,291.57; 130 source rows malformed and counted, not loaded.
+- Only names, dates, amounts and the stated purpose are read; the payee's address, city and ZIP are never read
+  (`money_load.SCHED_D_COLS`, checked in `app/test_money.py`).
+- `payee_committee`: the payee's name, normalised as donor names are, equals a registered committee's name. 3,795
+  payments, $20.5M. This undercounts: "Republican Commonwealth Leadership PAC" does not match its registered name.
+  Matching payees to committees, and the payees to the funder ids, is still to do.
+- The purpose is the committee's own text ("Office Supplies", "Payroll", "Consulting"). No category is ours: the
+  categories are proposed from the data and approved by the user before any labelling.
+- Not checked: whether each report's lines add up to its own Schedule D total (Phase 0 found they did on a sample;
+  the summary file needed for the check is not on disk). PAC spending is not loaded yet.
