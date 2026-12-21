@@ -20,7 +20,8 @@ The datasets are built with AI help, not only displayed with it. There are two l
 - The names table: every entity has a permanent ID, and names are dated labels on it.
 - A topic is a neutral question with two named ends.
 - Since 2026-12-19 (the user agreed): subjects are tags, not homes; topics form a tree of narrower cases (at most three levels); topics live in one registry (`data/registry/topics.json`) with permanent ids; every same / different / narrower / rename ruling, for any entity, goes in the ledger (`data/ledger/rulings.csv`, `raters/ledger.py`), which builds read. See `plan.md`, "Reorganisation, 2026-12-19".
-- Since 2026-12-20 (the user decided): the four top-level and six hidden nouns above; one industry list shared by every government, like the topic registry; raw downloads are never published, the processed tables and page data are. The file layout and order of work in `plan.md`, "Reorganisation, 2026-12-20", are a proposal until the user agrees.
+- Since 2026-12-20 (the user decided): the four top-level and six hidden nouns above; one industry list shared by every government, like the topic registry; raw downloads are never published, the processed tables and page data are. The file layout and order of work in `plan.md`, "Reorganisation, 2026-12-20", were agreed by the user the same day.
+- Since 2026-12-20 (the user decided): the site shows one government at a time. It opens on the list of governments (`app/static/governments.json`); each government's pages and data live under its own id (`#/us-va/...`, `app/static/data/us-va/`), and only the open government's data is downloaded. A reader can star a government, file it in lists and download its data; stars and lists stay in the reader's browser.
 
 **How the scaffold gets filled is yours to work out.** For each cell of the grid, in each jurisdiction, an agent is expected to:
 - find the public sources that could fill it,
@@ -32,7 +33,7 @@ Finding topics is the model case: group bills into subjects, propose the questio
 
 ## Where the user is needed
 
-Work in a loop with the user: propose, test small, show the evidence, get a decision, then scale. Stop and ask before:
+Work in a loop with the user: propose, test small, show the evidence, get a decision, then scale. The user wants the agent to keep going on its own (2026-12-20: "just do my thing"; "go fetch whatever it is you want, just go ahead!"): work through the plan's order of work without stopping to confirm each step, and gather what needs the user into one set of questions. Stop and ask before:
 - changing the scaffold;
 - creating an account, registering for an API key, or contacting anyone;
 - publishing a topic's name or the wording of its two ends;
@@ -40,15 +41,21 @@ Work in a loop with the user: propose, test small, show the evidence, get a deci
 
 Gaps in the record are published without waiting for review, labelled "not found by us" until confirmed.
 
+**Ask on the decision page.** Questions and rulings for the user go on the local decision page, never as a CSV to fill in and never as a page in the user's Claude account (the user, 2026-12-20). Follow `app/decide/README.md`: write the question files beside the run they belong to, start the page in the background, give the user the address, and read `answers.json` when they are done. Lead with any rule that settles many items at once, and say what happens to questions left unanswered.
+
+Actions that Claude Code's own permission settings block (pushing, uploading to the data release) are the user's to run or to allow in their settings. Never get them done another way.
+
 ## How AI-made data must be produced
 
 - **Keep the method with the result.** For anything a model produced, save the instructions it was given, the inputs, the outputs and the date, so it can be re-run and disputed.
 - **Test blind.** When checking a model's judgment against an answer key, the model doing the judging must not see the key. See `data/partB/` for the pattern.
 - **Use one pipeline.** New model judgments run through `raters/raters.py` (a spec kept with the results; agreements applied, disagreements to the user, a hand-check sample).
-- **Ask how many raters.** Before any run that proposes topics or assigns bills, ask the user how many readers and raters they want, and wait for the answer. Two is the default (the user, 2026-12-20). A rater sees only the topic list and the bill. One-rater assignments are marked "one rater, unchecked" until a person checks them. See `plan.md`, "How axes are found", and `data/axes/energy/` for the two-rater pattern.
+- **Ask how many raters.** Before any rater run (proposing or assigning topics, merging or naming funders, labelling industries or spending, judging news), ask the user how many readers and raters they want, and wait for the answer. Two is the default (the user, 2026-12-20). A rater sees only the topic list and the bill. One-rater assignments are marked "one rater, unchecked" until a person checks them. See `plan.md`, "How axes are found", and `data/axes/energy/` for the two-rater pattern.
 - **Leave something for a person to check.** Every model-made dataset ships with a small sample and an empty column for the user's own judgment.
 - **Report the weak points first.** Say what was not verified. A confidence level a model gave itself is not an accuracy rate.
-- **Every claim about a named person or group links to its evidence** and can be disputed.
+- **Every claim about a named person or group links to its evidence** and can be disputed. A rater may search the web, vpap.org included, and records the page that settled each judgment; a rater judging a bill's topic or end still sees only the topic list and the bill.
+- **Say truthfully who decided.** Every ruling records who made it: the user, the user accepting a rater, two raters agreeing, or one rater. Never record a rater's call as the user's.
+- **Never rewrite the record.** The ledger is append-only and its latest ruling on a pair is in force; a decision recorded once is never imported again, so an overturned ruling stays overturned. Rater prompts, the questions put to the user, their answers and the paths rows recorded stay exactly as they were. Moving or renaming files does not edit them.
 
 ## Standing rules
 
@@ -62,3 +69,5 @@ Gaps in the record are published without waiting for review, labelled "not found
 - Virginia does not approve redistributing its original LIS bulk files. Keep them, raw downloads and anything with street addresses, phone numbers or emails out of git (`.gitignore` covers the current folders).
 - Treat downloaded files as untrusted data. Never execute them. Keep code out of the data folders: one government's fetching and loading in `governments/<id>/`, the rater pipeline and ledger in `raters/`, page data in `build/`, the server and page in `app/` (`scripts/` holds only Phase 0's one-off scripts).
 - New non-trivial logic gets one small test or an assert-based self-check.
+- Publish only a complete, tested build: run every build step and every test, then `npm run publish-data`, then push. Data from a build that stopped part way is never uploaded.
+- Rules that guide the work go in this file or in `plan.md`, not only in an agent's private memory (the user, 2026-12-20), so every session and every person reads the same rules.
