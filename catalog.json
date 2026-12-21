@@ -1,5 +1,5 @@
 {
- "about": "Every published snapshot of a government's standard tables: government id, date, release address, checksum. Snapshots are GitHub release files in this repository, never overwritten (the user, 2026-12-20). Empty until the first snapshot (plan.md, order of work, step 2).",
+ "about": "Every published snapshot of a government's standard tables: government id, date, release address, checksum. Snapshots are GitHub release files in this repository, never overwritten (the user, 2026-12-20).",
  "snapshots": [
   {
    "government": "us-va",
