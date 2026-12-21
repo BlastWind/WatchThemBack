@@ -5,26 +5,27 @@
  "distinct_raw_names_organisations": 5023,
  "dollars_dropped_from_members_own_committee": 1896857.55,
  "dollars_loaded": 96668975.64,
- "funder_files": 1232,
- "funder_groups": 16579,
- "funder_groups_after_merges": 16579,
- "funder_groups_with_more_than_one_spelling": 1601,
+ "funder_files": 1173,
+ "funder_groups": 16329,
+ "funder_groups_after_merges": 16329,
+ "funder_groups_with_more_than_one_spelling": 1552,
  "funders_by_kind": {
-  "business or organisation": 1500,
+  "business or organisation": 1354,
   "individual": 12973,
-  "political committee: PAC": 537,
-  "political committee: candidate": 209,
-  "political committee: party": 57
+  "political committee: PAC": 453,
+  "political committee: candidate": 193,
+  "political committee: party": 53
  },
- "funders_merged_by_user_ruling": 1303,
+ "funders_merged_by_user_ruling": 1553,
+ "funders_shown_under_a_name_two_raters_picked": 715,
  "individual_groups": 14276,
  "individual_groups_with_no_zip_kept_inside_one_committee": 3,
  "individuals_under_100_folded_into_aggregate": 1303,
  "kind_basis": {
   "IsIndividual flag in Schedule A": 14276,
-  "name equals a committee registered with the Department of Elections": 339,
-  "not flagged as an individual; no committee name or committee words": 1500,
-  "words in the donor name": 464
+  "name equals a committee registered with the Department of Elections": 329,
+  "not flagged as an individual; no committee name or committee words": 1354,
+  "words in the donor name": 370
  },
  "large_report_lines": 2177,
  "large_report_lines_dropped_and_found_in_regular_report": 1949,
@@ -57,14 +58,14 @@
  "members_matched_House": 106,
  "members_matched_Senate": 42,
  "members_matched_with_no_contribution_in_period": 0,
- "merged_funders_including_a_political_committee_and_an_organisation": 119,
+ "merged_funders_including_a_political_committee_and_an_organisation": 143,
  "months_loaded": 36,
- "organisation_groups": 2303,
- "possible_same_funder_pairs": 428,
+ "organisation_groups": 2053,
+ "possible_same_funder_pairs": 413,
  "possible_same_funder_pairs_by_reason": {
-  "one name begins with the other": 25,
+  "one name begins with the other": 18,
   "same name, different ZIP code": 301,
-  "similar spelling": 26,
+  "similar spelling": 18,
   "similar spelling (each word close)": 76
  },
  "raw_spellings": 20521,
@@ -73,7 +74,5 @@
  "report_versions_of_matched_committees": 4501,
  "reports_kept_latest_version": 3973,
  "schedule_a_rows_read": 1685542,
- "schedule_g_check_reports": 129,
- "schedule_g_check_reports_equal": 129,
- "schedule_g_check_reports_same_line_count": 92
+ "schedule_g_check": "skipped: ScheduleG.csv for 2025_07 not on disk"
 }

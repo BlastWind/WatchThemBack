@@ -1,10 +1,10 @@
 """Page data for the site (static/index.html). Adds no new judgment: it only reshapes the public record
 that app/build_db.py already loaded (app/trackva.db) and three LIS files (Bills.csv, History.csv, Summaries.csv).
-Writes, under static/data/:
+Writes, under static/data/us-va/:
   v3-bills.json         one row per bill: number, title, outcome, chief patron, topics, final tallies
   v3/bill/<HB1>.json    one bill: summary, chief patron, every history line, every roll call with each member's vote
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
-  v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/funder/*.json)
+  v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
 Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
 Run: python3 -I app/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
 import csv, glob, html, json, os, re, sqlite3, sys

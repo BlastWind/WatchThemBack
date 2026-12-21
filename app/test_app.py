@@ -206,9 +206,9 @@ _approved = {r["direction_id"] for r in csv.DictReader(open(Path(__file__).resol
 assert {r[0] for r in _con.execute("SELECT id FROM direction")} == _approved
 assert not _con.execute("SELECT 1 FROM topic_direction x JOIN topic t ON t.id = x.topic_id WHERE t.status = 'merged' "
                         "OR x.direction_id NOT IN (SELECT id FROM direction) OR x.end_a_side NOT IN (1, 2)").fetchall()
-_dirs = json.loads((Path(__file__).resolve().parent / "static/data/directions.json").read_text())["directions"]
+_dirs = json.loads((server.OUT / "directions.json").read_text())["directions"]
 _sum = {}
-for _f in (Path(__file__).resolve().parent / "static/data/member").glob("*.json"):
+for _f in (server.OUT / "member").glob("*.json"):
     _m = json.loads(_f.read_text())
     for _d in _m["directions"]:
         assert not set(_d["side_1_bills"]) & set(_d["side_2_bills"])
