@@ -250,3 +250,6 @@ month,file,url,status,bytes,retrieved
 2026_10,ScheduleD.csv,https://apps.elections.virginia.gov/SBE_CSV/CF/2026_10/ScheduleD.csv,200,4863505,2026-12-20
 2026_11,ScheduleD.csv,https://apps.elections.virginia.gov/SBE_CSV/CF/2026_11/ScheduleD.csv,200,439306,2026-12-20
 2026_12,ScheduleD.csv,https://apps.elections.virginia.gov/SBE_CSV/CF/2026_12/ScheduleD.csv,200,1696213,2026-12-20
+2026_12,Report.csv,https://apps.elections.virginia.gov/SBE_CSV/CF/2026_12/Report.csv,200,506029,2026-12-20
+2026_12,ScheduleA.csv,https://apps.elections.virginia.gov/SBE_CSV/CF/2026_12/ScheduleA.csv,200,1725436,2026-12-20
+2025_07,ScheduleG.csv,https://apps.elections.virginia.gov/SBE_CSV/CF/2025_07/ScheduleG.csv,200,535212,2026-12-20

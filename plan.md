@@ -469,7 +469,9 @@ data/decide/2026-12-20-robots/. The user, 2026-12-20: "robots.txt is indeed a re
 refused as well; non-members "should show money", to be filtered on the site later. Their asks to pretend to be a
 person or another client were declined (AGENTS.md: never pretend to be a browser). Every Department of Elections host
 that serves campaign finance disallows automated fetching (apps, cfreports; www disallows *.csv), so where the money
-data comes from next is with the user (data/decide/2026-12-20-money-source/). The governor's bill actions (2026-12-20): `governor_action` holds 893 acts from the LIS history (671 approvals with
+data comes from next went to the user (data/decide/2026-12-20-money-source/, left unanswered). The user then set the
+rule now in AGENTS.md: files a government agency publishes for public download may be fetched despite robots.txt,
+under our real client name, once per update, one request a second, never pretending to be a person or a browser. The governor's bill actions (2026-12-20): `governor_action` holds 893 acts from the LIS history (671 approvals with
 their chapter, 28 vetoes, 106 recommended amendments, 88 recommended substitutes), each tied to the governor in office
 that day (all are Abigail Spanberger's, who took office 2026-01-17); bill pages show them. Only the 1,487 bills placed on
 a topic are in the bill table, so 456 approved bills outside it carry none. Still to do in step 5: non-members' money.

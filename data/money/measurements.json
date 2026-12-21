@@ -1,10 +1,10 @@
 {
  "committees_matched": 155,
- "contributions_loaded": 62259,
+ "contributions_loaded": 62260,
  "contributions_with_negative_amount": 0,
  "distinct_raw_names_organisations": 5023,
  "dollars_dropped_from_members_own_committee": 1896857.55,
- "dollars_loaded": 96668975.64,
+ "dollars_loaded": 96669975.64,
  "funder_files": 1173,
  "funder_groups": 16329,
  "funder_groups_after_merges": 16329,
@@ -27,13 +27,13 @@
   "not flagged as an individual; no committee name or committee words": 1354,
   "words in the donor name": 370
  },
- "large_report_lines": 2177,
+ "large_report_lines": 2178,
  "large_report_lines_dropped_and_found_in_regular_report": 1949,
  "large_report_lines_dropped_as_covered": 2045,
- "large_report_lines_kept_not_yet_covered": 132,
+ "large_report_lines_kept_not_yet_covered": 133,
  "lines_dropped_dated_outside_period_or_undated": 10557,
  "lines_dropped_from_members_own_committee": 7,
- "lines_in_kept_reports": 74868,
+ "lines_in_kept_reports": 74869,
  "matches_by_rule": {
   "confirmed by the user": 2,
   "confirmed by the user; office read from committee name": 2,
@@ -73,10 +73,12 @@
  },
  "raw_spellings": 20521,
  "report_rows_unparseable": 14,
- "report_versions": 61882,
- "report_versions_of_matched_committees": 4501,
- "reports_kept_latest_version": 3973,
- "schedule_a_rows_read": 1685542,
+ "report_versions": 61906,
+ "report_versions_of_matched_committees": 4502,
+ "reports_kept_latest_version": 3974,
+ "schedule_a_rows_read": 1685654,
  "schedule_d_rows_unparseable": 130,
- "schedule_g_check": "skipped: ScheduleG.csv for 2025_07 not on disk"
+ "schedule_g_check_reports": 129,
+ "schedule_g_check_reports_equal": 129,
+ "schedule_g_check_reports_same_line_count": 92
 }

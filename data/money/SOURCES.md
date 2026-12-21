@@ -68,3 +68,12 @@ but not in number of lines, which was not looked into.
 (17,438 before). Contributions and dollars unchanged (62,259; $96,668,975.64). The Schedule G check still passes
 on all 129 reports. The search listed one new pair (Virginia Pharmacists Association vs Virginia Spirits
 Association), which the agent marked different.
+
+## robots.txt and the refresh of 2026-12-20
+
+apps.elections.virginia.gov's robots.txt says `Disallow: /` to every agent; this was first noticed on 2026-12-20. The user
+ruled (AGENTS.md) that files a government agency publishes for public download may be fetched under our real client
+name ("research-client"), once per update, one request a second, never pretending to be a person or a browser. Under
+that rule, on 2026-12-20: 2026_12/Report.csv and ScheduleA.csv fetched again (the Department had updated the folder
+that day; the copies of 2026-12-18 are kept outside the build, in raw/superseded/), and 2025_07/ScheduleG.csv fetched
+for the report-total check (129 of 129 reports match). Every request is in fetch_log.csv.
