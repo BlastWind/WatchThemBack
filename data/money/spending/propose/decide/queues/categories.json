@@ -1,0 +1,51 @@
+{ "order": 1,
+  "title": "Spending categories: the list and its names",
+  "about": "Two raters, each alone, read the 486 purposes that cover 95% of the $300.8M spent by every candidate committee for the five offices (2024 to 2026) and proposed categories (data/money/spending/propose/). They saw only the purpose text and dollars, never the candidate or party. They agree on where most money goes; they differ on how finely to split. Each question below settles one split; a question you leave unanswered takes my suggestion, written in it. Nothing is published until you approve the list in the first question.",
+  "stack": true,
+  "items": [
+    { "id": "cat_list",
+      "lines": [
+        {"k": "Both raters have", "v": "Advertising (about 55% of dollars) · Giving to other candidates and committees (17%) · Consultants (6%) · Staff pay (5%) · Mail, printing and signs (4%) · Payment and bank fees (3%) · Events and food (1.4%) · Polling and research (1%) · Canvassing, texts and calls (0.8%) · Office costs · Unclear (1%)"},
+        {"k": "Plus", "v": "whatever your answers below add (fundraising costs, refunds, ad production, travel, software)."},
+        {"k": "Ask", "v": "Approve this list, with the names as your answers below settle them, for stage 2 (both raters place all 12,667 purposes) and for the site?"}
+      ],
+      "options": [
+        {"value": "approve", "label": "Approve"},
+        {"value": "change", "label": "Change something", "sub": "say what in the note"}
+      ] },
+    { "id": "cat_production",
+      "lines": [
+        {"k": "Split", "v": "Making the ads (video and ad production, 1.4%): its own category (rater 2) or inside Advertising (rater 1)?"},
+        {"k": "My suggestion", "v": "Inside Advertising: voters ask how much went to ads, and production is part of an ad."}
+      ],
+      "options": [{"value": "inside", "label": "Inside Advertising"}, {"value": "own", "label": "Its own category, \"Ad production\""}] },
+    { "id": "cat_fundraising",
+      "lines": [
+        {"k": "Split", "v": "Fundraising costs (list rental, fundraising consultants and software, 1.3%): its own category (rater 1), or spread over consultants, software and Unclear (rater 2)?"},
+        {"k": "My suggestion", "v": "Its own category: what it costs to raise money is something voters ask about."}
+      ],
+      "options": [{"value": "own", "label": "Its own category, \"Fundraising costs\""}, {"value": "spread", "label": "Spread over the others"}] },
+    { "id": "cat_refunds",
+      "lines": [
+        {"k": "Split", "v": "Money given back to donors (refunds, 0.3%): its own category (rater 1) or with giving to others (rater 2)?"},
+        {"k": "My suggestion", "v": "Its own category, \"Refunds to donors\": returning a gift is not giving to someone else."}
+      ],
+      "options": [{"value": "own", "label": "Its own category"}, {"value": "giving", "label": "With giving to others"}] },
+    { "id": "cat_office",
+      "lines": [
+        {"k": "Split", "v": "Office costs: one category \"Office, technology and travel\" (rater 1, 2.4%) or three: \"Software, web and data\" (1.1%), \"Travel\" (0.5%), \"Office, legal and administration\" (1.7%) (rater 2)?"},
+        {"k": "My suggestion", "v": "Three: software and data is a real and growing cost, and travel is something voters look for."}
+      ],
+      "options": [{"value": "three", "label": "Three categories"}, {"value": "one", "label": "One category"}] },
+    { "id": "cat_sponsorships",
+      "lines": [
+        {"k": "Split", "v": "Sponsorships, event tickets and membership dues: buying (events, office) as rater 1 did, or giving (with contributions) as rater 2 did?"},
+        {"k": "My suggestion", "v": "Tickets with Events (a seat was bought), sponsorships and dues with Giving (money to an organisation, nothing specific bought)."}
+      ],
+      "options": [{"value": "split", "label": "Tickets with events; sponsorships and dues with giving"}, {"value": "buying", "label": "All buying"}, {"value": "giving", "label": "All giving"}] },
+    { "id": "cat_names",
+      "lines": [
+        {"k": "Names", "v": "Where the raters named the same thing differently, I would use: \"Giving to other campaigns and groups\" (rater 1: Contributions to others; rater 2: Contributions, transfers and refunds), \"Payment and bank fees\" (r1: Processing and bank fees), \"Canvassing, texts and calls\" (r1: Voter contact and field), \"Consultants and campaign services\" (r1: Consultants and professional services; r2: Consulting and campaign services)."}
+      ],
+      "options": [{"value": "agree", "label": "Use these names"}, {"value": "change", "label": "Other names", "sub": "say which in the note"}] }
+  ] }
