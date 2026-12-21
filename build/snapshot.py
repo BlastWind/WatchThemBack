@@ -17,7 +17,7 @@ DB = W / "app/trackva.db"
 OUT = W / "app/snapshots"
 # Table -> the query that exports it. The record only: no table here is made from a ruling.
 TABLES = {
-    "politician": "SELECT id, jurisdiction, body, lis_id, name_raw, party, district, party_source_raw, seat_source FROM member",
+    "member": "SELECT id, jurisdiction, body, lis_id, name_raw, party, district, party_source_raw, seat_source FROM member",
     "bill": "SELECT * FROM bill",
     "outcome": "SELECT * FROM outcome",
     "roll_call": "SELECT * FROM roll_call",
@@ -30,6 +30,10 @@ TABLES = {
     "contribution": "SELECT donor_id, committee_id, member_id, jurisdiction, body, date, amount, report_id, raw_donor_name, source FROM contribution",
     "payment": "SELECT * FROM payment",
     "names": "SELECT * FROM names WHERE kind IN ('legislator', 'bill', 'committee')",
+    "office": "SELECT * FROM office",
+    "election": "SELECT * FROM election",
+    "politician": "SELECT * FROM politician",
+    "candidacy": "SELECT * FROM candidacy",
 }
 PRIVATE = re.compile(r"zip|address|phone|email|city|street", re.I)
 RAW = {  # the raw files the database was built from, by checksum only (never published)

@@ -4,6 +4,7 @@ Writes, under static/data/us-va/:
   v3-bills.json         one row per bill: number, title, outcome, chief patron, topics, final tallies
   v3/bill/<HB1>.json    one bill: summary, chief patron, every history line, every roll call with each member's vote
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
+  v3-politicians.json   every candidate for the five offices, by seat and election (build_politicians.py)
   v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids]]})
   v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
 Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
@@ -106,6 +107,24 @@ def committees():
     return out
 
 
+def politicians():
+    """[[office name, body, district, [[cycle, kind, [[politician id, name, party, member id]]]]]] for each seat that
+    had a candidate, statewide first, then Senate and House by district; [] before build_politicians.py has run."""
+    con = sqlite3.connect(build_db.DB)
+    if not con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'candidacy'").fetchone()[0]:
+        return []
+    seats = {}
+    for oid, oname, body, district, cyc, kind, pid, name, party, mid in con.execute("""
+            SELECT o.id, o.name, o.body, o.district, e.cycle, e.kind, p.id, p.name, c.party, p.member_id
+            FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
+            ORDER BY e.cycle DESC, p.name"""):
+        seat = seats.setdefault(oid, [oname, body, district, {}])
+        seat[3].setdefault((cyc, kind), []).append([pid, name, party, mid])
+    rank = {'Governor': 0, 'Lieutenant Governor': 1, 'Attorney General': 2, 'Senator': 3, 'Delegate': 4}
+    order = lambda s: (rank[s[0]], int(s[2] or 0))
+    return [[s[0], s[1], s[2], [[c, k, ps] for (c, k), ps in s[3].items()]] for s in sorted(seats.values(), key=order)]
+
+
 def gifts():
     """{members: [member id], gifts: {funder id: [[index into members, dollars], ...] largest first}} for members of this session."""
     members = [m['id'] for m in json.load(open(os.path.join(D, 'members.json'), encoding='utf-8'))]
@@ -129,10 +148,10 @@ if __name__ == '__main__':
     os.makedirs(os.path.join(D, 'v3', 'bill'), exist_ok=True)
     for k, b in bills.items():
         json.dump({f: v for f, v in b.items() if f != 'id'}, open(os.path.join(D, 'v3', 'bill', k + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
-    web, coms = gifts(), committees()
+    web, coms, pols = gifts(), committees(), politicians()
     assert all(c in coms for b in bills.values() for c in b['referred'])
     assert all(t > 0 for to in web['gifts'].values() for _, t in to[:1])
-    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-committees.json', coms)):
+    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-committees.json', coms), ('v3-politicians.json', pols)):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     print(len(bills), 'bills;', sum(1 for b in bills.values() if b['patron'] and b['patron']['id']), 'with a chief patron matched;',

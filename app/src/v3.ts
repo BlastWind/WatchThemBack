@@ -265,6 +265,30 @@ function topics(): View {
     h('div', { class: 'columns' }, groups.map(g => g.el)), sourceTopics()] };
 }
 
+// ---- politicians ----
+type Seat = [office: string, body: string, district: string, elections: [cycle: string, kind: string, people: [id: string, name: string, party: string, member: string][]][]];
+const PARTY_LETTER: Record<string, string> = { D: 'D', R: 'R', I: 'I' };
+async function politicians(): Promise<View> {
+  const seats = await get<Seat[]>('v3-politicians'), when = (c: string): string => new Date(c + '-15T12:00:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+  const people = new Set(seats.flatMap(s => s[3].flatMap(e => e[2].map(p => p[0]))));
+  const boxes = seats.map(([office, , district, elections]) => {
+    const heading = office + (district ? ', district ' + district : '');
+    return h('details', { class: 'box', open: !district, 'data-text': heading + ' ' + elections.flatMap(e => e[2].map(p => p[1])).join(' ') },
+      h('summary', null, h('b', null, heading), h('span', { class: 'count' }, elections.reduce((n, e) => n + e[2].length, 0))),
+      elections.map(([cycle, kind, ps]) => h('div', null, h('p', { class: 'sub' }, (kind === 'special' ? 'Special election, ' : 'Election, ') + when(cycle)),
+        h('ul', { class: 'plain' }, ps.map(([, name, party, member]) => {
+          const m = member ? db.member.get(member) : undefined;
+          return h('li', { class: 'line' }, m ? link(memberHref(m), name) : h('span', null, name),
+            h('span', { class: 'pchip p' + (PARTY_LETTER[party] || 'I') }, party || 'no party given'));
+        })))));
+  });
+  return { title: 'Politicians', body: [
+    pageHead('Politicians', plural(people.size, 'person', 'people') + ' who ran for Governor, Lieutenant Governor, Attorney General, the Senate or the House of Delegates, as their campaign committees filed with the Department of Elections, 2024 to 2026. Losers included; members link to their pages.'),
+    h('div', { class: 'toolbar' }, filterBox('Find a person or a district', () => boxes)),
+    h('div', null, boxes),
+    h('p', { class: 'source' }, 'Who won each election is not loaded yet. Each committee\'s office, district, party and election come from its latest report; one person filing under two slightly different names shows twice until raters check it.')] };
+}
+
 function funders(): View {
   const max = db.site.funders[0][3];
   const rows = db.site.funders.map(f => h('li', { 'data-text': f[1] + ' ' + f[2] }, h('span', { class: 'line' }, link(funderHref(f[0]), f[1]), h('span', { class: 'mono' }, usd(f[3]))),
@@ -365,7 +389,7 @@ document.addEventListener('keydown', e => { // "/" jumps to the search box, as o
 // ---- shell ----
 // Addresses: #/ lists the governments; #/<government>/<page>/<id>/<tab> is a page of one government.
 const app = document.getElementById('app')!, nav = document.getElementById('nav')!, search = document.getElementById('search')!, where = document.getElementById('where')!;
-const HOME: Record<string, string> = { '': '', funder: '', funders: 'funders', bill: 'bills', bills: 'bills', member: 'members', members: 'members', topic: 'topics', topics: 'topics' };
+const HOME: Record<string, string> = { '': '', funder: '', funders: 'funders', bill: 'bills', bills: 'bills', member: 'members', members: 'members', topic: 'topics', topics: 'topics', politicians: 'politicians' };
 let govs: Gov[] = [], turn = 0, last = '';
 const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, lede)) });
 /** The top bar: a government's views and search inside one, nothing but the brand on the list of governments. */
@@ -386,7 +410,7 @@ async function route(): Promise<void> {
       await load(gov.id);
       loaded = true;
       view = name === 'member' ? await member(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg) : name === 'funder' ? await web(arg)
-        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === '' ? await web('') : (() => { throw new Error('no page'); })();
+        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === 'politicians' ? await politicians() : name === '' ? await web('') : (() => { throw new Error('no page'); })();
     }
   } catch {
     view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('#/', 'See every government'), '.'])

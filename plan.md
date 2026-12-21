@@ -447,6 +447,13 @@ Rulings are left out; gifts carry `donor_id`, the donor before any merge. `publi
 `snapshot-us-va-2026-12-20` and adds it to `catalog.json`; that upload is the user's step. Still to do: the build
 reading a snapshot instead of the raw files, so someone without the raw files can rebuild.
 
+Step 5, first part (2026-12-20): `governments/us-va/normalize/build_politicians.py` loads Office (143 seats),
+Election (289) and Politician (608 people, 634 candidacies) from the candidate committees for the five agreed
+offices, 2024 to 2026; 142 of the 148 members are linked through their own committees. The site has a Politicians
+page. Still to do: who won (results are not in the filings; the Department of Elections publishes them), the money of
+candidates who are not members, the governor's actions on bills, and a rater pass on 7 groups that may be one person
+under two ids (Ghazala Hashmi's member and Lieutenant Governor committees, for one).
+
 Rules that keep it sane:
 - A government's folder may only turn its sources into the standard tables. Anything after that is shared code.
   Adding a government is adding one folder.
