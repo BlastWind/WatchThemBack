@@ -454,6 +454,19 @@ page. Still to do: who won (results are not in the filings; the Department of El
 candidates who are not members, the governor's actions on bills, and a rater pass on 7 groups that may be one person
 under two ids (Ghazala Hashmi's member and Lieutenant Governor committees, for one).
 
+Step 5, results (2026-12-20): `governments/us-va/fetch/results_fetch.py` takes the official results of all 32
+elections on the Department of Elections results site (2023 primaries to the 2026 November general; no robots.txt).
+`build_politicians.py` now keeps one candidacy per committee per election cycle (the first version kept only a
+committee's latest cycle and lost most 2025 runs), fills a blank office or district from the member or the
+committee's other reports, adds everyone on an official ballot with no committee in our filings (2023 candidates,
+mostly), and sets each candidacy's result: 677 politicians, 1,276 candidacies; all 100 House seats of 2025 have a
+winner, 99 of them members (Elizabeth Bennett-Parker holds a House and a Senate member id, a merge for the user).
+The 2023 primaries carry no winner flag; there the most votes wins, recorded as such. 347 candidacies opened a
+committee but appear on no ballot for that seat and year ("not on a ballot found by us"); 347 are for elections not
+held yet. Office research fixed: "State House", "Hosue of Delegates" are Delegate, and "0.00", "N/A" name no office.
+The robots.txt question (the campaign finance host disallows every crawler) is on the decision page,
+data/decide/2026-12-20-robots/. Still to do in step 5: non-members' money, the governor's bill actions.
+
 Rules that keep it sane:
 - A government's folder may only turn its sources into the standard tables. Anything after that is shared code.
   Adding a government is adding one folder.

@@ -1,0 +1,30 @@
+{ "order": 1,
+  "title": "Does a robots.txt file count as a site refusing us?",
+  "about": "Our rule says a login wall, a paywall or a refusal (403, a block page) is the site's answer. It says nothing about robots.txt, the file where a site asks automated visitors to stay away. While fetching election results I found that the host of all our campaign finance data asks every automated visitor to stay away. Until you answer, I fetch nothing new from either site below; the campaign finance data already loaded stays as it is.",
+  "stack": true,
+  "items": [
+    { "id": "rule_robots-all-disallowed",
+      "lines": [
+        {"k": "Site", "v": "apps.elections.virginia.gov (the Department of Elections' bulk files)", "url": "https://apps.elections.virginia.gov/robots.txt"},
+        {"k": "robots.txt", "v": "User-agent: * / Disallow: /  (every automated visitor, every page)"},
+        {"k": "Already used", "v": "Every campaign finance file we load (contributions, payments, reports: 36 months, fetched 2026-12-17 and 2026-12-20) came from here. The Department's own pages link these files for download (\"Download Campaign Finance Reports\")."},
+        {"k": "Would also give", "v": "Bulk results and winners CSVs for 2005 to 2023. Not needed now: results for 2023 onward came from the results site, which has no robots.txt."},
+        {"k": "My suggestion", "v": "Allowed for files the Department itself links for download, fetched one at a time at one a second, never crawling its folder listings. A robots.txt aimed at everyone usually keeps search engines out of folder listings; the Department publishes these files for the public to download."}
+      ],
+      "options": [
+        {"value": "allowed-linked", "label": "Allowed: the files the Department links for download", "sub": "keep the campaign finance data; no crawling of folder listings"},
+        {"value": "refusal", "label": "A refusal: stop using this host", "sub": "the campaign finance data comes off the site and out of the snapshot until another source is found; none is known"}
+      ] },
+    { "id": "rule_robots-ai-named",
+      "lines": [
+        {"k": "Sites", "v": "historical.elections.virginia.gov (Virginia results 1789 to today); per FINDINGS.md also Virginia Mercury and VPM, which you approved for news on 2026-12-20", "url": "https://historical.elections.virginia.gov/robots.txt"},
+        {"k": "robots.txt", "v": "Disallows a named list of AI crawlers (ClaudeBot, anthropic-ai, GPTBot, CCBot, Google-Extended and about fifteen more, mostly crawlers that gather training data); every other visitor is allowed."},
+        {"k": "Already decided?", "v": "governments/us-va/record.md says of the news sites: \"bar AI-training crawlers in robots.txt; we read for citation, not training\". That was written when you approved them; it was never put to you as a rule."},
+        {"k": "What I did", "v": "I read the historical site's home page and scripts before seeing its robots.txt, then stopped and kept nothing. Results from 2023 on do not need it."},
+        {"k": "My suggestion", "v": "A refusal. A site that names the AI agents it does not want is telling an AI agent to stay out, whatever the purpose; read such a site only to cite a single page a person could open, never to load data."}
+      ],
+      "options": [
+        {"value": "refusal", "label": "A refusal for us: stay out", "sub": "no data from these sites; the news sites only by citing single pages, if at all (say which in the note)"},
+        {"value": "training-only", "label": "Only about training: allowed", "sub": "we do not train models; fetch at one a second like any public site"}
+      ] }
+  ] }

@@ -34,14 +34,16 @@ TABLES = {
     "election": "SELECT * FROM election",
     "politician": "SELECT * FROM politician",
     "candidacy": "SELECT * FROM candidacy",
+    "result": "SELECT * FROM result",
 }
 PRIVATE = re.compile(r"zip|address|phone|email|city|street", re.I)
 RAW = {  # the raw files the database was built from, by checksum only (never published)
     "us-va": ["data/samples/06_bill_text/2026_csv/*.csv", "data/samples/08_rosters/2026_csv/*.csv",
-              "data/samples/03_committee_votes/2026_csv/*.csv", "data/samples/01_contributions/raw/202[456]_*/*.csv"],
+              "data/samples/03_committee_votes/2026_csv/*.csv", "data/samples/01_contributions/raw/202[456]_*/*.csv",
+              "data/samples/11_results/raw/*.json"],
 }
 TERMS = {"us-va": "Facts from Virginia's Legislative Information System (copies and a public database approved; the "
-                  "original files are not redistributed) and the Department of Elections campaign finance files (public). "
+                  "original files are not redistributed), the Department of Elections campaign finance files and official results (public). "
                   "Matching and labels made by this project: CC BY 4.0. See governments/us-va/record.md."}
 
 

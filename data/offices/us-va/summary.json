@@ -6,14 +6,14 @@
  "candidate_committees": 4070,
  "spellings": 138,
  "committees_by_office": {
-  "local: a county, city or town government": 3430,
-  "Delegate": 437,
+  "local: a county, city or town government": 3422,
+  "Delegate": 439,
   "Senator": 159,
   "Lieutenant Governor": 20,
+  "not named": 14,
   "Governor": 11,
-  "not named": 8,
   "Attorney General": 5
  },
- "general_assembly_committees_flagged_statewide_false": 596,
+ "general_assembly_committees_flagged_statewide_false": 598,
  "note": "IsGeneralAssembly is False and IsLocal True on every General Assembly committee in these files, so the office comes from the OfficeSought text, not the flags."
 }

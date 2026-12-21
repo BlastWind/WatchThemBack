@@ -234,6 +234,11 @@ print(f"committees: {_voted[1]} of {_voted[0]} bill-committee votes have a refer
 # linked through their own committees; every candidacy names an election of a known office.
 if one("SELECT COUNT(*) FROM sqlite_master WHERE name = 'politician'"):
     assert one("SELECT COUNT(*) FROM office") == 143, one("SELECT COUNT(*) FROM office")
+    # results: the 2025 statewide winners as the Department certified them
+    assert {r for r in con.execute("""SELECT p.name FROM candidacy c JOIN politician p ON p.id = c.politician_id JOIN election e ON e.id = c.election_id
+            WHERE e.cycle = '2025-11' AND e.office_id IN ('us-va-office-governor', 'us-va-office-lieutenant-governor', 'us-va-office-attorney-general') AND c.result = 'won'""")} \
+        == {("Abigail Spanberger",), ("Ghazala Firdous Hashmi",), ("Jerrauld Charles Corey Jones",)}
+    assert one("SELECT COUNT(*) FROM result WHERE winner IS NULL AND official = 1") == 0
     assert one("SELECT COUNT(DISTINCT member_id) FROM politician WHERE member_id != ''") >= 140
     assert one("SELECT COUNT(*) FROM candidacy WHERE election_id NOT IN (SELECT id FROM election)") == 0
     assert one("SELECT COUNT(*) FROM election WHERE office_id NOT IN (SELECT id FROM office)") == 0

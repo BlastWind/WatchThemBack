@@ -25,18 +25,20 @@ def office(spelling):
         return "Lieutenant Governor"
     if t in ("governor", "attorney general"):
         return t.title()
-    if re.search(r"house of delegate|^delegate|^hd\b|^(va |virginia )?house$|house district", t):
+    if re.search(r"house of delegate|delegate|^hd\b|^(va |virginia |state )?house$|house district", t):
         return "Delegate"
     if re.search(r"senate|senator|^sd\b", t):
         return "Senator"
-    return "not named" if not t else "local: a county, city or town government"
+    # a placeholder typed into the field names no office
+    return "not named" if t in ("", "0.00", "0", "n/a", "na", "none", "tbd") else "local: a county, city or town government"
 
 
 assert office("Member, House Of Delegates") == office("HD") == office("House of Delegate") == "Delegate"
 assert office("Member Senate of Virginia - 2001 SD Lines") == office("State Senator") == "Senator"
 assert office("LG") == office("Lieutenant Governor") == "Lieutenant Governor" and office("Attorney General") == "Attorney General"
 assert office("Member School Board") == office("Treasurer") == "local: a county, city or town government"
-assert office("Member, U.S. House of Representatives").startswith("federal") and office("") == "not named"
+assert office("Member, U.S. House of Representatives").startswith("federal") and office("") == office("0.00") == "not named"
+assert office("State House") == office("Hosue of Delegates") == "Delegate"
 
 
 def main(first, last):

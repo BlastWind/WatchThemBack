@@ -9,12 +9,14 @@ HD,Delegate,7
 "Member, House of Delegates",Delegate,4
 Member House Of Delegates - Ptr,Delegate,3
 Member House of Delegates - 2001 LD Lines,Delegate,2
+Hosue of Delegates,Delegate,1
 House,Delegate,1
 House Of Delegates,Delegate,1
 House of Delegate,Delegate,1
 "House of Delegates, Member",Delegate,1
 Member House Of Delegates - Old,Delegate,1
 "Member, House of Delegate",Delegate,1
+State House,Delegate,1
 VA House of Delegates,Delegate,1
 Virginia House of Delegates,Delegate,1
 Governor,Governor,11
@@ -68,7 +70,6 @@ Member Town Council - Special,"local: a county, city or town government",7
 Mayor - Purcellville,"local: a county, city or town government",5
 Chairman - School Board,"local: a county, city or town government",4
 Soil And Water Conservation Director Thomas Jefferson District,"local: a county, city or town government",4
-0.00,"local: a county, city or town government",3
 Chairman - Board Of Supervisors,"local: a county, city or town government",3
 Mayor - Lovettsville,"local: a county, city or town government",3
 Soil And Water Conservation Director Colonial District,"local: a county, city or town government",3
@@ -78,7 +79,6 @@ City Council,"local: a county, city or town government",2
 Mayor - Leesburg,"local: a county, city or town government",2
 Member City Council - Ward C,"local: a county, city or town government",2
 Member School Board - At Large Special,"local: a county, city or town government",2
-N/A,"local: a county, city or town government",2
 School Board,"local: a county, city or town government",2
 Soil And Water Conservation Director Big Sandy District,"local: a county, city or town government",2
 Soil And Water Conservation Director Blue Ridge District,"local: a county, city or town government",2
@@ -99,7 +99,6 @@ Do Not Use Member Board Of Supervisors,"local: a county, city or town government
 FFX BOS -- Braddock,"local: a county, city or town government",1
 Fairfax Board of Supervisors - Sully District,"local: a county, city or town government",1
 HML Supervisor,"local: a county, city or town government",1
-Hosue of Delegates,"local: a county, city or town government",1
 Mayor - Dumfries,"local: a county, city or town government",1
 Mayor - Keller,"local: a county, city or town government",1
 Mayor - Rocky Mount,"local: a county, city or town government",1
@@ -131,9 +130,10 @@ Soil And Water Conservation Director Skyline District,"local: a county, city or 
 Soil And Water Conservation Director Tidewater District,"local: a county, city or town government",1
 Soil And Water Conservation Director Tri-County/City District,"local: a county, city or town government",1
 Soil and Water Conservation Director Monacan District,"local: a county, city or town government",1
-State House,"local: a county, city or town government",1
 Supervisor,"local: a county, city or town government",1
 "Supervisor, Providence District","local: a county, city or town government",1
 Town Council,"local: a county, city or town government",1
-na,"local: a county, city or town government",1
 ,not named,8
+0.00,not named,3
+N/A,not named,2
+na,not named,1

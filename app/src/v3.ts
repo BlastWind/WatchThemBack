@@ -266,7 +266,7 @@ function topics(): View {
 }
 
 // ---- politicians ----
-type Seat = [office: string, body: string, district: string, elections: [cycle: string, kind: string, people: [id: string, name: string, party: string, member: string][]][]];
+type Seat = [office: string, body: string, district: string, elections: [cycle: string, kind: string, people: [id: string, name: string, party: string, member: string, result: string, votes: number | null, source: string][]][]];
 const PARTY_LETTER: Record<string, string> = { D: 'D', R: 'R', I: 'I' };
 async function politicians(): Promise<View> {
   const seats = await get<Seat[]>('v3-politicians'), when = (c: string): string => new Date(c + '-15T12:00:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
@@ -276,17 +276,18 @@ async function politicians(): Promise<View> {
     return h('details', { class: 'box', open: !district, 'data-text': heading + ' ' + elections.flatMap(e => e[2].map(p => p[1])).join(' ') },
       h('summary', null, h('b', null, heading), h('span', { class: 'count' }, elections.reduce((n, e) => n + e[2].length, 0))),
       elections.map(([cycle, kind, ps]) => h('div', null, h('p', { class: 'sub' }, (kind === 'special' ? 'Special election, ' : 'Election, ') + when(cycle)),
-        h('ul', { class: 'plain' }, ps.map(([, name, party, member]) => {
+        h('ul', { class: 'plain' }, ps.map(([, name, party, member, result, votes, source]) => {
           const m = member ? db.member.get(member) : undefined;
           return h('li', { class: 'line' }, m ? link(memberHref(m), name) : h('span', null, name),
-            h('span', { class: 'pchip p' + (PARTY_LETTER[party] || 'I') }, party || 'no party given'));
+            h('span', { class: 'pchip p' + (PARTY_LETTER[party] || 'I') }, party || 'no party given'),
+            h('span', { class: 'sub' }, source ? link(source, result + (votes != null ? ', ' + votes.toLocaleString() + ' votes' : '')) : result));
         })))));
   });
   return { title: 'Politicians', body: [
     pageHead('Politicians', plural(people.size, 'person', 'people') + ' who ran for Governor, Lieutenant Governor, Attorney General, the Senate or the House of Delegates, as their campaign committees filed with the Department of Elections, 2024 to 2026. Losers included; members link to their pages.'),
     h('div', { class: 'toolbar' }, filterBox('Find a person or a district', () => boxes)),
     h('div', null, boxes),
-    h('p', { class: 'source' }, 'Who won each election is not loaded yet. Each committee\'s office, district, party and election come from its latest report; one person filing under two slightly different names shows twice until raters check it.')] };
+    h('p', { class: 'source' }, 'Results are the Department of Elections\' official results (2023 onward); each links to its election. "Not on a ballot found by us" means a committee was opened but no ballot for that seat that year carries the name. A committee\'s office, district, party and election come from its reports; one person filing under two slightly different names shows twice until raters check it.')] };
 }
 
 function funders(): View {
