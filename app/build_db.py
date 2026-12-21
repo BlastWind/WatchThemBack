@@ -78,6 +78,12 @@ CREATE TABLE outcome (bill_id TEXT PRIMARY KEY, jurisdiction TEXT, outcome TEXT,
 -- A topic folded into another because both asked one question (ledger rulings "same"). Its bills now sit on
 -- into_id; ends 'flipped' means its end A was the kept topic's end B, so its bills' ends were swapped.
 CREATE TABLE topic_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ends TEXT, from_question TEXT, basis TEXT);
+-- Committee (a hidden noun): standing committees and their subcommittees (parent_id), who sits on each, and the
+-- bills referred to each committee. LIS gives no roles (chair) and no dates for seats: not found by us.
+CREATE TABLE committee (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, parent_id TEXT, code TEXT, name TEXT, source TEXT);
+CREATE TABLE committee_seat (committee_id TEXT, member_id TEXT, session TEXT, source TEXT, PRIMARY KEY (committee_id, member_id));
+-- One row per referral line in the bill's history ("Referred to Committee on Finance", "Rereferred from A to B").
+CREATE TABLE bill_committee (bill_id TEXT, committee_id TEXT, date_raw TEXT, history_raw TEXT);
 -- Directions that cut across subjects (data/axes/directions/). Only directions whose name and two sides the user
 -- approved for publishing are loaded; wording_basis says who approved them and when.
 -- vote_test: one plain sentence from scripts/directions_v2.py test, run on the previous build's votes ('' if not run).
@@ -281,6 +287,57 @@ def committee_names():
     return coms, subs
 
 
+REFERRED = re.compile(r"(?:Referred|Rereferred|Re-referred) (?:from .+? )?to (?:Committee (?:on|for) )?(.+?)(?: \(|$)", re.I)
+
+
+def referrals(text):
+    """The committee names a history line refers a bill to: 'Referred to Committee on Finance' -> ['Finance'];
+    'Rereferred from A to B' -> ['B']; '... A and rereferred to B' -> ['A', 'B']."""
+    m = REFERRED.search(text)
+    return [n.strip() for n in re.split(r"\s+and rereferred to\s+", m.group(1))] if m else []
+
+
+assert referrals("Referred to Committee on Finance and Appropriations") == ["Finance and Appropriations"]
+assert referrals("Rereferred from Health to Appropriations") == ["Appropriations"]
+assert referrals("Referred to Committee for Courts of Justice  and rereferred to Courts of Justice") == ["Courts of Justice", "Courts of Justice"]
+assert referrals("Reported from Finance (12-Y 3-N)") == []
+
+
+def load_committees(con, name, bill_id):
+    """Committees, subcommittees and seats from the LIS roster files; bills linked to the committees their history
+    lines refer them to. Returns counts for the build's printout."""
+    coms, subs = committee_names()
+    for (ch, n), cname in coms.items():
+        cid = f"{JUR}-committee-{ch}{n:02d}"
+        con.execute("INSERT INTO committee VALUES (?,?,?,?,?,?,?)", (cid, JUR, BODY[ch], None, f"{ch}{n:02d}", cname, LIS_FILES + "Committees.csv"))
+        name(cid, "committee", cname, LIS_FILES + "Committees.csv")
+    for (ch, n, sub), sname in subs.items():
+        sid = f"{JUR}-committee-{ch}{n:02d}-{sub}"
+        con.execute("INSERT INTO committee VALUES (?,?,?,?,?,?,?)", (sid, JUR, BODY[ch], f"{JUR}-committee-{ch}{n:02d}", f"{ch}{n:02d}-{sub}", sname, LIS_FILES + "SubCommittees.csv"))
+        name(sid, "committee", sname, LIS_FILES + "SubCommittees.csv")
+    members = {r[0] for r in con.execute("SELECT id FROM member")}
+    seats = [(f"{JUR}-committee-{r['CMB_COMNO'].strip()}", f"{JUR}-member-{r['CMB_MBRNO'].strip()}", "CommitteeMembers.csv") for r in read_csv(ROSTERS / "CommitteeMembers.csv")]
+    seats += [(f"{JUR}-committee-{r['COMMITTEE_NUMBER'].strip()}-{r['SUBCOMMITTEE_NUMBER'].strip()}", f"{JUR}-member-{r['MEMBER_NUMBER'].strip()}", "SubCommitteeMembers.csv")
+              for r in read_csv(ROSTERS / "SubCommitteeMembers.csv")]
+    known = {r[0] for r in con.execute("SELECT id FROM committee")}
+    assert all(c in known for c, _, _ in seats), "a seat names a committee not in the committee files"
+    kept = [(c, m, SESSION_NAME, LIS_FILES + f) for c, m, f in seats if m in members]
+    con.executemany("INSERT OR IGNORE INTO committee_seat VALUES (?,?,?,?)", kept)
+    by_name = {(ch, cname.lower()): f"{JUR}-committee-{ch}{n:02d}" for (ch, n), cname in coms.items()}
+    links, unmatched = [], []
+    for r in read_csv(LIS / "History.csv"):
+        b = norm(r["Bill_id"])
+        if b not in bill_id:
+            continue
+        chamber, _, text = r["History_description"].strip().partition(" ")
+        for cname in referrals(text):
+            cid = by_name.get((chamber, re.sub(r"\s+", " ", cname).lower()))
+            (links if cid else unmatched).append((bill_id[b], cid, r["History_date"], r["History_description"].strip()))
+    assert not unmatched, f"referral lines naming no known committee: {unmatched[:5]}"
+    con.executemany("INSERT INTO bill_committee VALUES (?,?,?,?)", links)
+    return len(coms), len(subs), len(kept), len(seats) - len(kept), len(links)
+
+
 def committee_calls(numbers):
     """Committee and subcommittee roll calls with named votes for the bills in numbers, in History.csv order:
     (bill, vote id, chamber letter, stage, committee name, date, history line, [(member id, vote)])."""
@@ -437,6 +494,7 @@ def build():
                     (bill_id[b], JUR, BODY[b[0]], SESSION_NAME, b, titles[b],
                      f"https://lis.virginia.gov/bill-details/{SESSION_CODE}/{b}"))
         name(bill_id[b], "bill", f"{prefix} {digits}", LIS_FILES + "BILLS.CSV")
+    print("committees: %d, subcommittees %d, seats %d (%d naming no member of this session), referrals %d" % load_committees(con, name, bill_id))
     # A second rater's verdict (scripts/second_rater_2026.py) changes only the basis of a one-rater placement:
     # agreed, or the two raters differ (kept as rater 1 made it until the user rules). Its new placements are not added.
     second = {}

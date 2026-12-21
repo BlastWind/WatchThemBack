@@ -4,6 +4,7 @@ Writes, under static/data/us-va/:
   v3-bills.json         one row per bill: number, title, outcome, chief patron, topics, final tallies
   v3/bill/<HB1>.json    one bill: summary, chief patron, every history line, every roll call with each member's vote
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
+  v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids]]})
   v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
 Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
 Run: python3 -I app/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
@@ -45,7 +46,10 @@ def build():
     bills = {key(n): {'id': i, 'number': n, 'title': t, 'lis_url': u} for i, n, t, u in con.execute('SELECT id, number, title_raw, lis_url FROM bill')}
     by_id = {b['id']: k for k, b in bills.items()}
     for b in bills.values():
-        b.update(topics=[], history=[], rolls={}, outcome=None, patron=None, introduced='', summary='', summary_kind='')
+        b.update(topics=[], history=[], rolls={}, outcome=None, patron=None, introduced='', summary='', summary_kind='', referred=[])
+    for bid, cid in con.execute('SELECT bill_id, committee_id FROM bill_committee ORDER BY rowid'):  # in history order, each committee once
+        if cid not in bills[by_id[bid]]['referred']:
+            bills[by_id[bid]]['referred'].append(cid)
     for bid, outcome, chamber, place, date, raw in con.execute('SELECT bill_id, outcome, chamber, place, date_raw, outcome_raw FROM outcome'):
         bills[by_id[bid]]['outcome'] = {'outcome': outcome, 'chamber': build_db.BODY.get(chamber, ''), 'place': place, 'date': iso(date), 'line': raw}
     for bid, topic, end, reason, basis in con.execute('SELECT bill_id, topic_id, end, reason, basis FROM assignment'):
@@ -93,6 +97,15 @@ def build():
     return bills, index, {m: sorted([d, c, x] for d, (c, x) in ds.items() if d) for m, ds in days.items()}
 
 
+def committees():
+    """{committee id: [name, body, parent id or '', [member ids]]} for every committee and subcommittee."""
+    con = sqlite3.connect(build_db.DB)
+    out = {i: [n, b, p or '', []] for i, n, b, p in con.execute('SELECT id, name, body, parent_id FROM committee ORDER BY id')}
+    for c, m in con.execute('SELECT committee_id, member_id FROM committee_seat ORDER BY committee_id, member_id'):
+        out[c][3].append(m)
+    return out
+
+
 def gifts():
     """{members: [member id], gifts: {funder id: [[index into members, dollars], ...] largest first}} for members of this session."""
     members = [m['id'] for m in json.load(open(os.path.join(D, 'members.json'), encoding='utf-8'))]
@@ -116,9 +129,10 @@ if __name__ == '__main__':
     os.makedirs(os.path.join(D, 'v3', 'bill'), exist_ok=True)
     for k, b in bills.items():
         json.dump({f: v for f, v in b.items() if f != 'id'}, open(os.path.join(D, 'v3', 'bill', k + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
-    web = gifts()
+    web, coms = gifts(), committees()
+    assert all(c in coms for b in bills.values() for c in b['referred'])
     assert all(t > 0 for to in web['gifts'].values() for _, t in to[:1])
-    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web)):
+    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-committees.json', coms)):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     print(len(bills), 'bills;', sum(1 for b in bills.values() if b['patron'] and b['patron']['id']), 'with a chief patron matched;',

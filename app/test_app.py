@@ -216,3 +216,16 @@ for _f in (server.OUT / "member").glob("*.json"):
         _c[0] += 1; _c[1] += len(_d["side_1_bills"]); _c[2] += len(_d["side_2_bills"])
 assert _sum == {(d["id"], b, p): [c["members"], c["side_1"], c["side_2"]] for d in _dirs for b, ps in d["parties"].items() for p, c in ps.items()}
 print("direction counts add up")
+
+# Committee (a hidden noun): the LIS files' 25 committees and 71 subcommittees, every subcommittee under a committee,
+# every member seated somewhere, and a bill voted on in a committee was referred to that committee (or rereferred).
+assert one("SELECT COUNT(*) FROM committee WHERE parent_id IS NULL") == 25 and one("SELECT COUNT(*) FROM committee WHERE parent_id IS NOT NULL") == 71
+assert one("SELECT COUNT(*) FROM committee c WHERE parent_id IS NOT NULL AND parent_id NOT IN (SELECT id FROM committee)") == 0
+# LIS's seat files list members serving now: those who left have no seat (9 in 2026), plus H0364, seated late.
+assert one("SELECT COUNT(*) FROM member WHERE id NOT IN (SELECT member_id FROM committee_seat) AND seat_source LIKE 'official%'") <= 1
+_voted = con.execute("""
+    SELECT COUNT(DISTINCT r.bill_id || r.committee), COUNT(DISTINCT CASE WHEN bc.bill_id IS NOT NULL THEN r.bill_id || r.committee END)
+    FROM roll_call r JOIN committee c ON c.name = r.committee AND c.parent_id IS NULL AND c.body = r.body
+    LEFT JOIN bill_committee bc ON bc.bill_id = r.bill_id AND bc.committee_id = c.id WHERE r.stage = 'committee'""").fetchone()
+assert _voted[0] > 500 and _voted[1] >= 0.95 * _voted[0], _voted
+print(f"committees: {_voted[1]} of {_voted[0]} bill-committee votes have a referral line to that committee")

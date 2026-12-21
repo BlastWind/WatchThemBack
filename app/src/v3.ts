@@ -4,7 +4,7 @@
 import { h, flat, db, get, load, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, funderHref, billHref, link, out, icon, title, face, who, partyChip, partyBar, tallyBar, bar, track, statePill, tone, label, billRow,
   tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref,
-  type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov } from './v3lib.js';
+  type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
 import { web } from './v3web.js';
 import { readStars, toggleStar, addList, toggleInList, dropList, listName, type Stars } from './v3stars.js';
 
@@ -27,7 +27,7 @@ const pageHead = (heading: string, lede: Kid, ...path: [string, string?][]): HTM
 const CHAMBER: Record<string, string> = { H: 'House', S: 'Senate', G: 'Governor' };
 const stageName = (r: Roll): string => r.stage === 'final passage' ? 'Floor vote' : (r.committee || cap(r.stage)) + (r.stage === 'subcommittee' ? ' (subcommittee)' : '');
 async function bill(key: string, tab: string): Promise<View> {
-  const b = await get<BillPage>('v3/bill/' + key), name = billName(key), patron = b.patron?.id ? db.member.get(b.patron.id) : null;
+  const [b, coms] = await Promise.all([get<BillPage>('v3/bill/' + key), get<Committees>('v3-committees')]), name = billName(key), patron = b.patron?.id ? db.member.get(b.patron.id) : null;
   const rolls = Object.entries(b.rolls).sort((x, y) => x[1].date.localeCompare(y[1].date)), topics = b.topics.map(t => ({ ...t, t: db.topic.get(t.id) })).filter((t): t is typeof t & { t: TopicCard } => !!t.t);
   const finals = (['House', 'Senate'] as Body[]).map(body => rolls.filter(([, r]) => r.body === body && r.stage === 'final passage').pop()?.[1]).filter((r): r is Roll => !!r);
   const committees = [...new Set(rolls.filter(([, r]) => r.committee).map(([, r]) => r.body + ' ' + r.committee))];
@@ -63,6 +63,7 @@ async function bill(key: string, tab: string): Promise<View> {
     h('section', null, h('h2', null, 'Chief patron'), patron ? who(patron) : h('p', null, b.patron?.name || 'Not found by us'), h('p', { class: 'sub' }, 'Co-patrons are not loaded yet.')),
     h('section', null, h('h2', null, 'Outcome'), statePill(o?.outcome || null), o ? h('p', { class: 'sub' }, o.line + (o.date ? ' · ' + day(o.date, true) : '')) : null),
     finals.length ? h('section', null, h('h2', null, 'Final votes'), finals.map(r => h('a', { class: 'tally', href: base + '/votes' }, h('span', { class: 'mono' }, r.body + ' ' + r.yeas + '–' + r.nays), tallyBar(r)))) : null,
+    b.referred?.length ? h('section', null, h('h2', null, 'Referred to'), h('ul', { class: 'plain' }, b.referred.map(c => h('li', null, coms[c] ? coms[c][1] + ' ' + coms[c][0] : c)))) : null,
     committees.length ? h('section', null, h('h2', null, 'Committees that voted'), h('ul', { class: 'plain' }, committees.map(c => h('li', null, c)))) : null,
     topics.length ? h('section', null, h('h2', null, 'Topics'), h('p', { class: 'labels' }, topics.map(t => label(t.t.question, topicHref(t.id))))) : null,
     patron?.top.length ? h('section', null, h('h2', null, 'Largest funders of the chief patron'),
@@ -131,13 +132,18 @@ async function member(id: string, tab: string): Promise<View> {
   const m = db.member.get(id);
   if (!m) throw new Error('No member with that id.');
   const pin = readPin(), mine = pin && (pin.delegate.id === id || pin.senator.id === id), own = partyWord(m.party) + 's';
-  const d = await get<MemberVotes>('v2/member/' + m.id), introduced = db.bills.filter(b => b[4] === m.id);
+  const [d, coms] = await Promise.all([get<MemberVotes>('v2/member/' + m.id), get<Committees>('v3-committees')]), introduced = db.bills.filter(b => b[4] === m.id);
+  const seats = Object.entries(coms).filter(([, c]) => c[3].includes(m.id)), subsOf = (id: string): string[] => seats.filter(([, c]) => c[2] === id).map(([, c]) => c[0]);
   const col = h('aside', { class: 'pcol' }, face(m, { link: false }),
     h('h1', { tabindex: -1 }, m.name), h('p', { class: 'lede' }, ROLE[m.body] + ' for district ' + m.district), h('p', null, partyChip(m), mine ? label('Your ' + ROLE[m.body].toLowerCase()) : null),
     h('dl', { class: 'facts' },
       h('div', null, h('dt', null, 'Raised since ' + db.site.period.from.slice(0, 4)), h('dd', { class: 'mono' }, m.raised == null ? 'Not found' : usd(m.raised))),
       h('div', null, h('dt', null, 'Voted with most ' + own), h('dd', { class: 'mono' }, m.compared ? pct(1 - m.breaks / m.compared) : 'No votes')),
       h('div', null, h('dt', null, 'Bills introduced'), h('dd', { class: 'mono' }, introduced.length))),
+    seats.length ? h('section', null, h('h2', null, 'Committees'), h('ul', { class: 'plain' }, seats.filter(([, c]) => !c[2]).map(([id, c]) =>
+      h('li', null, c[0], subsOf(id).length ? h('small', null, ' · subcommittees: ' + subsOf(id).join(', ')) : null))),
+      h('p', { class: 'sub' }, 'Seats as LIS lists them; roles such as chair are not in its files.'))
+      : h('section', null, h('h2', null, 'Committees'), h('p', { class: 'sub' }, 'No seat found by us. LIS lists the seats of members serving now, so a member who has left has none.')),
     m.top.length ? h('section', null, h('h2', null, 'Largest funders'), h('ol', { class: 'plain' }, m.top.map(([fid, name, total]) => h('li', { class: 'line' }, link(funderHref(fid), name), h('span', { class: 'mono' }, usdK(total)))))) : null);
 
   const overview = async (): Promise<Kid> => {
