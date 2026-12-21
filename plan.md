@@ -465,7 +465,10 @@ The 2023 primaries carry no winner flag; there the most votes wins, recorded as 
 committee but appear on no ballot for that seat and year ("not on a ballot found by us"); 347 are for elections not
 held yet. Office research fixed: "State House", "Hosue of Delegates" are Delegate, and "0.00", "N/A" name no office.
 The robots.txt question (the campaign finance host disallows every crawler) is on the decision page,
-data/decide/2026-12-20-robots/. Still to do in step 5: non-members' money, the governor's bill actions.
+data/decide/2026-12-20-robots/. The governor's bill actions (2026-12-20): `governor_action` holds 893 acts from the LIS history (671 approvals with
+their chapter, 28 vetoes, 106 recommended amendments, 88 recommended substitutes), each tied to the governor in office
+that day (all are Abigail Spanberger's, who took office 2026-01-17); bill pages show them. Only the 1,487 bills placed on
+a topic are in the bill table, so 456 approved bills outside it carry none. Still to do in step 5: non-members' money.
 
 Rules that keep it sane:
 - A government's folder may only turn its sources into the standard tables. Anything after that is shared code.

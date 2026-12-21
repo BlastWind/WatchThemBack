@@ -64,6 +64,8 @@ async function bill(key: string, tab: string): Promise<View> {
     h('section', null, h('h2', null, 'Chief patron'), patron ? who(patron) : h('p', null, b.patron?.name || 'Not found by us'), h('p', { class: 'sub' }, 'Co-patrons are not loaded yet.')),
     h('section', null, h('h2', null, 'Outcome'), statePill(o?.outcome || null), o ? h('p', { class: 'sub' }, o.line + (o.date ? ' · ' + day(o.date, true) : '')) : null),
     finals.length ? h('section', null, h('h2', null, 'Final votes'), finals.map(r => h('a', { class: 'tally', href: base + '/votes' }, h('span', { class: 'mono' }, r.body + ' ' + r.yeas + '–' + r.nays), tallyBar(r)))) : null,
+    b.governor?.length ? h('section', null, h('h2', null, 'Governor'), h('ul', { class: 'plain' }, b.governor.map(([date, action, chapter, name]) =>
+      h('li', null, cap(action) + (chapter ? ', Chapter ' + chapter : '') + ' · ' + day(date, true), h('p', { class: 'sub' }, name))))) : null,
     b.referred?.length ? h('section', null, h('h2', null, 'Referred to'), h('ul', { class: 'plain' }, b.referred.map(c => h('li', null, coms[c] ? coms[c][1] + ' ' + coms[c][0] : c)))) : null,
     committees.length ? h('section', null, h('h2', null, 'Committees that voted'), h('ul', { class: 'plain' }, committees.map(c => h('li', null, c)))) : null,
     topics.length ? h('section', null, h('h2', null, 'Topics'), h('p', { class: 'labels' }, topics.map(t => label(t.t.question, topicHref(t.id))))) : null,

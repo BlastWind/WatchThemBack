@@ -47,10 +47,14 @@ def build():
     bills = {key(n): {'id': i, 'number': n, 'title': t, 'lis_url': u} for i, n, t, u in con.execute('SELECT id, number, title_raw, lis_url FROM bill')}
     by_id = {b['id']: k for k, b in bills.items()}
     for b in bills.values():
-        b.update(topics=[], history=[], rolls={}, outcome=None, patron=None, introduced='', summary='', summary_kind='', referred=[])
+        b.update(topics=[], history=[], rolls={}, outcome=None, patron=None, introduced='', summary='', summary_kind='', referred=[], governor=[])
     for bid, cid in con.execute('SELECT bill_id, committee_id FROM bill_committee ORDER BY rowid'):  # in history order, each committee once
         if cid not in bills[by_id[bid]]['referred']:
             bills[by_id[bid]]['referred'].append(cid)
+    if con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'governor_action'").fetchone()[0]:  # build_politicians.py
+        for bid, date, action, chapter, name in con.execute("""SELECT g.bill_id, g.date, g.action, g.chapter, p.name FROM governor_action g
+                                                               JOIN politician p ON p.id = g.politician_id ORDER BY g.date, g.rowid"""):
+            bills[by_id[bid]]['governor'].append([date, action, chapter, name])
     for bid, outcome, chamber, place, date, raw in con.execute('SELECT bill_id, outcome, chamber, place, date_raw, outcome_raw FROM outcome'):
         bills[by_id[bid]]['outcome'] = {'outcome': outcome, 'chamber': build_db.BODY.get(chamber, ''), 'place': place, 'date': iso(date), 'line': raw}
     for bid, topic, end, reason, basis in con.execute('SELECT bill_id, topic_id, end, reason, basis FROM assignment'):

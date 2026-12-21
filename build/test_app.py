@@ -239,6 +239,9 @@ if one("SELECT COUNT(*) FROM sqlite_master WHERE name = 'politician'"):
             WHERE e.cycle = '2025-11' AND e.office_id IN ('us-va-office-governor', 'us-va-office-lieutenant-governor', 'us-va-office-attorney-general') AND c.result = 'won'""")} \
         == {("Abigail Spanberger",), ("Ghazala Firdous Hashmi",), ("Jerrauld Charles Corey Jones",)}
     assert one("SELECT COUNT(*) FROM result WHERE winner IS NULL AND official = 1") == 0
+    # the governor's actions: every approval matches a bill that became law; all acts are Governor Spanberger's (2026 session)
+    assert one("SELECT COUNT(*) FROM governor_action g WHERE g.action = 'approved' AND g.bill_id NOT IN (SELECT bill_id FROM outcome WHERE outcome = 'became law')") == 0
+    assert one("SELECT COUNT(DISTINCT politician_id) FROM governor_action") == 1
     assert one("SELECT COUNT(DISTINCT member_id) FROM politician WHERE member_id != ''") >= 140
     assert one("SELECT COUNT(*) FROM candidacy WHERE election_id NOT IN (SELECT id FROM election)") == 0
     assert one("SELECT COUNT(*) FROM election WHERE office_id NOT IN (SELECT id FROM office)") == 0

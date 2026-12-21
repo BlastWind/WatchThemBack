@@ -8,6 +8,8 @@ committees in the Department of Elections filings. Adds to app/trackva.db (run a
               anyone else gets va-politician-<hash of the name>, grouped only on an identical name key
   candidacy   a politician running in an election through one committee (a committee that filed under two
               election cycles is two candidacies), with its result (below)
+  governor_action  the governor's acts on each bill, from the LIS bill history: approved (with the chapter), vetoed,
+              recommended amendments or a substitute; politician_id is the governor in office that day
   result      every candidate in every contest for the five offices on the Department of Elections results site
               (2023 primaries onward; governments/us-va/fetch/results_fetch.py): votes and the Department's winner flag
 
@@ -41,11 +43,14 @@ CREATE TABLE election (id TEXT PRIMARY KEY, office_id TEXT, cycle TEXT, kind TEX
 CREATE TABLE politician (id TEXT PRIMARY KEY, jurisdiction TEXT, name TEXT, member_id TEXT, basis TEXT);
 CREATE TABLE candidacy (politician_id TEXT, election_id TEXT, committee_code TEXT, committee_name TEXT, party TEXT,
                         name_raw TEXT, result TEXT, source TEXT, votes INTEGER, result_source TEXT, PRIMARY KEY (politician_id, election_id, committee_code));
+DROP TABLE IF EXISTS governor_action;
+CREATE TABLE governor_action (bill_id TEXT, date TEXT, action TEXT, chapter TEXT, line TEXT, politician_id TEXT);
 DROP TABLE IF EXISTS result;
 CREATE TABLE result (contest TEXT, date TEXT, stage TEXT, primary_party TEXT, office_id TEXT, candidate TEXT, party TEXT,
                      votes INTEGER, contest_votes INTEGER, winner INTEGER, official INTEGER, source TEXT, winner_basis TEXT);
 """
 RESULTS = W / "data/samples/11_results/raw"
+HISTORY = W / "data/samples/06_bill_text/2026_csv/History.csv"
 RESULTS_URL = "https://enr.elections.virginia.gov/results/public/virginia/elections/"
 SUFFIX = {"jr", "sr", "ii", "iii", "iv"}
 
@@ -171,6 +176,51 @@ def outcome(cand, office_id, cyc, results, last_date):
     return text + ("" if r[10] else " (results not yet official)"), r[7], r[11]
 
 
+GOV_ACT = ((r"Approved by Governor\s*-\s*Chapter\s*(\d+)", "approved"), (r"^Vetoed by Governor$", "vetoed"),
+           (r"^Governor's Recommendation$", "recommended amendments"), (r"Governor's substitute printed", "recommended a substitute"))
+
+
+def governor_act(line):
+    """('approved', '12') for 'Approved by Governor-Chapter 12 (effective 7/1/26)'; None for any other history line."""
+    for pat, act in GOV_ACT:
+        m = re.search(pat, line.strip())
+        if m:
+            return act, (m.group(1) if m.groups() else "")
+    return None
+
+
+def inauguration(year):
+    """A governor elected in November of year takes office the Saturday after the second Wednesday of the next January."""
+    import datetime
+    d = datetime.date(year + 1, 1, 1)
+    wed = d + datetime.timedelta(days=(2 - d.weekday()) % 7 + 7)
+    return (wed + datetime.timedelta(days=3)).isoformat()
+
+
+assert governor_act("Approved by Governor - Chapter 7 (effective - see bill)") == ("approved", "7") and governor_act("Vetoed by Governor") == ("vetoed", "")
+assert governor_act("Governor's Action Deadline 11:59 p.m., April 13, 2026") is None and inauguration(2025) == "2026-01-17" and inauguration(2021) == "2022-01-15"
+
+
+def governor_actions(con):
+    """The governor's acts on this session's bills into governor_action, each tied to the governor then in office."""
+    terms = sorted((inauguration(int(c[:4])), p) for p, c in con.execute("""SELECT c.politician_id, e.cycle FROM candidacy c JOIN election e ON e.id = c.election_id
+                   WHERE e.office_id = 'us-va-office-governor' AND c.result = 'won'"""))
+    bills = {r[0] for r in con.execute("SELECT id FROM bill")}
+    rows = []
+    import csv
+    for r in csv.DictReader(open(HISTORY, encoding="utf-8-sig", errors="replace", newline="")):  # LIS files are UTF-8
+        act = governor_act(re.sub(r"^[HS] ", "", r["History_description"]))
+        bid = f"va-20261-{r['Bill_id'].strip()}"
+        if act and bid in bills:
+            m, d, y = r["History_date"].split("/")
+            date = f"{y}-{int(m):02d}-{int(d):02d}"
+            holder = [p for start, p in terms if start <= date]
+            assert holder, ("no governor in our results took office before", date)
+            rows.append((bid, date, act[0], act[1], r["History_description"].strip(), holder[-1]))
+    con.executemany("INSERT INTO governor_action VALUES (?,?,?,?,?,?)", rows)
+    return collections.Counter(r[2] for r in rows)
+
+
 def name_key(name):
     last, given = L.person_key(name)
     return last + "|" + " ".join(sorted(given))
@@ -259,6 +309,9 @@ def build():
     con.executemany("INSERT INTO candidacy VALUES (?,?,?,?,?,?,?,?,?,?)", rows)
     con.commit()
     tally = collections.Counter(r[6] for r in rows)
+    acts = governor_actions(con)
+    con.commit()
+    print("governor's actions:", dict(acts))
     # Check: the winners of the 2025 House general are this session's delegates, so nearly all must be members.
     won = con.execute("""SELECT COUNT(*), SUM(p.member_id != '') FROM candidacy c JOIN politician p ON p.id = c.politician_id
                          JOIN election e ON e.id = c.election_id WHERE e.cycle = '2025-11' AND e.office_id LIKE '%house%' AND c.result = 'won'""").fetchone()
