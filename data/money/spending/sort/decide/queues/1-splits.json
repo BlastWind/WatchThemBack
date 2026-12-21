@@ -1,0 +1,1243 @@
+{
+ "order": 1,
+ "title": "Spending categories: where the two raters split",
+ "about": "Stage 2: two raters, each alone, placed all 12,667 spending purposes in the 15 categories you approved (data/money/spending/sort/). Each saw only the purpose, its dollars and its number of payments. Your choice on each item is recorded as yours; an item you leave unanswered follows your answer to the first question.",
+ "stack": true,
+ "items": [
+  {
+   "id": "rule_rest",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "The two raters placed 12,244 of 12,667 purposes the same way ($297.9M of $300.8M, 99.1% of dollars); those are applied as \"two raters agreeing\". They split on 423 purposes worth $2.85M. Below are the 37 splits of $5,000 or more (93% of the disputed dollars)."
+    },
+    {
+     "k": "Ask",
+     "v": "What should happen to the 386 smaller splits, and to any split below you leave unanswered?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Show them as Unclear, marked \"raters disagreed\": honest, and under 0.3% of dollars."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear, marked \"raters disagreed\""
+    },
+    {
+     "value": "third",
+     "label": "A third rater decides them",
+     "sub": "one more run; marked \"third rater\""
+    }
+   ]
+  },
+  {
+   "id": "rule_loans",
+   "lines": [
+    {
+     "k": "Gap",
+     "v": "No category fits loan repayments (5 purposes, about $31,000). Both raters put them in Unclear."
+    },
+    {
+     "k": "My suggestion",
+     "v": "Leave them in Unclear for now; add a category only if loans grow."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Leave in Unclear"
+    },
+    {
+     "value": "new",
+     "label": "Add a category \"Loan repayments\""
+    }
+   ]
+  },
+  {
+   "id": "p00040",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "List Acquisition"
+    },
+    {
+     "k": "Spent",
+     "v": "$845,250 in 29 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Fundraising costs / Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "software",
+     "label": "Software, web and data"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00054",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign work"
+    },
+    {
+     "k": "Spent",
+     "v": "$674,396 in 689 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00064",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Communications"
+    },
+    {
+     "k": "Spent",
+     "v": "$503,170 in 218 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Unclear / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00211",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Fundraising Fees"
+    },
+    {
+     "k": "Spent",
+     "v": "$80,688 in 177 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Payment and bank fees / Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "fees",
+     "label": "Payment and bank fees"
+    },
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00215",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign work performed"
+    },
+    {
+     "k": "Spent",
+     "v": "$76,292 in 53 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Staff pay / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00244",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Photography"
+    },
+    {
+     "k": "Spent",
+     "v": "$60,061 in 89 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Advertising / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00338",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign Support"
+    },
+    {
+     "k": "Spent",
+     "v": "$38,542 in 24 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00371",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Communications expense"
+    },
+    {
+     "k": "Spent",
+     "v": "$33,062 in 11 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Unclear / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00377",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Direct Mail, Texting, General Consulting Fee, Digital Advertising, and Peer to Peer Texting"
+    },
+    {
+     "k": "Spent",
+     "v": "$31,864 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "mail",
+     "label": "Mail, printing and signs"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00400",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Digital List Buy"
+    },
+    {
+     "k": "Spent",
+     "v": "$29,192 in 4 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Fundraising costs / Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "software",
+     "label": "Software, web and data"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00432",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Data Consulting"
+    },
+    {
+     "k": "Spent",
+     "v": "$26,171 in 44 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "software",
+     "label": "Software, web and data"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00501",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign Staff/Consultants"
+    },
+    {
+     "k": "Spent",
+     "v": "$20,999 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00511",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "staff/consultants"
+    },
+    {
+     "k": "Spent",
+     "v": "$20,200 in 5 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Staff pay / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00515",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Subscription Services"
+    },
+    {
+     "k": "Spent",
+     "v": "$20,021 in 2 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Software, web and data / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "software",
+     "label": "Software, web and data"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00538",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Digital Services and Texting"
+    },
+    {
+     "k": "Spent",
+     "v": "$19,350 in 6 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Canvassing, texts and calls"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "canvassing",
+     "label": "Canvassing, texts and calls"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00580",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Photography Services"
+    },
+    {
+     "k": "Spent",
+     "v": "$17,032 in 20 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00625",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Service payment to campaign manager"
+    },
+    {
+     "k": "Spent",
+     "v": "$14,952 in 20 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Staff pay / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00756",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Photo Shoot"
+    },
+    {
+     "k": "Spent",
+     "v": "$10,811 in 3 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00769",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Supporter Gift"
+    },
+    {
+     "k": "Spent",
+     "v": "$10,625 in 190 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Events and food / Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00773",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "gas, office expense, event expense, website"
+    },
+    {
+     "k": "Spent",
+     "v": "$10,567 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Unclear / Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00782",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Fundraising Mailings"
+    },
+    {
+     "k": "Spent",
+     "v": "$10,316 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Fundraising costs / Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "mail",
+     "label": "Mail, printing and signs"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00783",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Staff Housing"
+    },
+    {
+     "k": "Spent",
+     "v": "$10,303 in 4 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Staff pay / Travel"
+    }
+   ],
+   "options": [
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "travel",
+     "label": "Travel"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00810",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Returned Item from Bank (Bounced Check)"
+    },
+    {
+     "k": "Spent",
+     "v": "$10,000 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Refunds to donors / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "refunds",
+     "label": "Refunds to donors"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00872",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Repairs"
+    },
+    {
+     "k": "Spent",
+     "v": "$8,873 in 3 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Office, legal and administration / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00904",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign Research and Consulting"
+    },
+    {
+     "k": "Spent",
+     "v": "$8,312 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Polling and research"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "polling",
+     "label": "Polling and research"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p00907",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Shipping"
+    },
+    {
+     "k": "Spent",
+     "v": "$8,288 in 180 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Office, legal and administration / Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "mail",
+     "label": "Mail, printing and signs"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01039",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Media Monitoring"
+    },
+    {
+     "k": "Spent",
+     "v": "$6,745 in 2 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Polling and research"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "polling",
+     "label": "Polling and research"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01066",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign Work Payment"
+    },
+    {
+     "k": "Spent",
+     "v": "$6,500 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01072",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Return Deposit Item"
+    },
+    {
+     "k": "Spent",
+     "v": "$6,479 in 5 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Unclear / Payment and bank fees"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "fees",
+     "label": "Payment and bank fees"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01104",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Data Consulting - Travel Fees"
+    },
+    {
+     "k": "Spent",
+     "v": "$6,152 in 2 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Travel"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "travel",
+     "label": "Travel"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01140",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Sorensen PLP"
+    },
+    {
+     "k": "Spent",
+     "v": "$5,900 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Office, legal and administration / Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01149",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Photos"
+    },
+    {
+     "k": "Spent",
+     "v": "$5,837 in 2 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01224",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Delegate Elect Administrative Support Services"
+    },
+    {
+     "k": "Spent",
+     "v": "$5,167 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Office, legal and administration / Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01288",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Political Outreach"
+    },
+    {
+     "k": "Spent",
+     "v": "$5,000 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Unclear / Canvassing, texts and calls"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "canvassing",
+     "label": "Canvassing, texts and calls"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01289",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "ROMP"
+    },
+    {
+     "k": "Spent",
+     "v": "$5,000 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Giving to other campaigns and groups / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01261",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign Manager Fee"
+    },
+    {
+     "k": "Spent",
+     "v": "$5,000 in 7 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Consultants and campaign services / Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "p01281",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Global Maternal Health Event"
+    },
+    {
+     "k": "Spent",
+     "v": "$5,000 in 1 payments"
+    },
+    {
+     "k": "Rater 1 / rater 2",
+     "v": "Events and food / Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  }
+ ]
+}

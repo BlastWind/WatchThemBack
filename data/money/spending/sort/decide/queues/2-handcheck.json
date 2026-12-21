@@ -1,0 +1,848 @@
+{
+ "order": 2,
+ "title": "Hand check: 30 placements both raters agreed on",
+ "about": "A random sample of the 12,244 agreed placements (fixed seed). Mark each right or wrong; the share you mark wrong is our only measured error rate for the agreed placements.",
+ "stack": true,
+ "items": [
+  {
+   "id": "hc_p04919",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Deposit for Food Truck & Bar Cart for Constituent Cookout"
+    },
+    {
+     "k": "Spent",
+     "v": "$500 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p10926",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Outdoor table"
+    },
+    {
+     "k": "Spent",
+     "v": "$37 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p08312",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Reimbursement for Domain"
+    },
+    {
+     "k": "Spent",
+     "v": "$131 in 2 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p05528",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Reimburse for office supplies & food for interns"
+    },
+    {
+     "k": "Spent",
+     "v": "$404 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p06077",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Screen Printing"
+    },
+    {
+     "k": "Spent",
+     "v": "$316 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p10483",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "CRM, marketing, tracking"
+    },
+    {
+     "k": "Spent",
+     "v": "$49 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p10441",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Website Marketing and Memes"
+    },
+    {
+     "k": "Spent",
+     "v": "$50 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p04002",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Ck. 1150 - WESR - Advertising New Year's Eve Ball"
+    },
+    {
+     "k": "Spent",
+     "v": "$750 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p08871",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Advertisement."
+    },
+    {
+     "k": "Spent",
+     "v": "$100 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p10409",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "payment for campaign website domain"
+    },
+    {
+     "k": "Spent",
+     "v": "$50 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p05960",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Rental truck for office move"
+    },
+    {
+     "k": "Spent",
+     "v": "$333 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p10739",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign Parter, Website for Campaign"
+    },
+    {
+     "k": "Spent",
+     "v": "$41 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p11465",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Non-Profit Contribution"
+    },
+    {
+     "k": "Spent",
+     "v": "$25 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p03642",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Invoice No 30269"
+    },
+    {
+     "k": "Spent",
+     "v": "$949 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p06407",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Reimbursement - Office Supplies, Postage & Mileage"
+    },
+    {
+     "k": "Spent",
+     "v": "$284 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p07498",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Staff Payroll - June & July"
+    },
+    {
+     "k": "Spent",
+     "v": "$190 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p04269",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Reimbursement for swearing in reception"
+    },
+    {
+     "k": "Spent",
+     "v": "$666 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p04646",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Lunch for Arlington Democratic Committee"
+    },
+    {
+     "k": "Spent",
+     "v": "$550 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p01480",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Tickets"
+    },
+    {
+     "k": "Spent",
+     "v": "$4,002 in 21 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p01235",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "In-Kind Contribution for Friends of Gretchen Bulova-website development"
+    },
+    {
+     "k": "Spent",
+     "v": "$5,102 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p00405",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign Management Services"
+    },
+    {
+     "k": "Spent",
+     "v": "$28,819 in 15 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p02366",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Campaign literature."
+    },
+    {
+     "k": "Spent",
+     "v": "$1,879 in 2 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p10940",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Reimbursement: Office Supplies"
+    },
+    {
+     "k": "Spent",
+     "v": "$36 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p11239",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Subscription video editing services"
+    },
+    {
+     "k": "Spent",
+     "v": "$30 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p10312",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Food and Beverages for Strategic Round Table on 9/27/25"
+    },
+    {
+     "k": "Spent",
+     "v": "$51 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p12500",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Act Blue Processing Fee for Donation Platform- June 30th Disbursement"
+    },
+    {
+     "k": "Spent",
+     "v": "$4 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Payment and bank fees"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p08589",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "food for volunteers and team"
+    },
+    {
+     "k": "Spent",
+     "v": "$116 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p01641",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Office Internet"
+    },
+    {
+     "k": "Spent",
+     "v": "$3,459 in 33 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p07967",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Bay days entry fee"
+    },
+    {
+     "k": "Spent",
+     "v": "$150 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "hc_p12354",
+   "lines": [
+    {
+     "k": "Purpose",
+     "v": "Cancel fee"
+    },
+    {
+     "k": "Spent",
+     "v": "$7 in 1 payments"
+    },
+    {
+     "k": "Both raters",
+     "v": "Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say which in the note"
+    }
+   ]
+  }
+ ]
+}

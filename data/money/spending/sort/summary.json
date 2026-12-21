@@ -1,0 +1,24 @@
+{
+ "name": "spending categories: every purpose",
+ "items": 12667,
+ "agreed": 12244,
+ "disagreed": 423,
+ "agreed_by_value": {
+  "fees": 654,
+  "office": 1911,
+  "giving": 1174,
+  "software": 1209,
+  "events": 2269,
+  "unclear": 624,
+  "mail": 1202,
+  "canvassing": 273,
+  "fundraising": 359,
+  "consultants": 407,
+  "advertising": 618,
+  "staff": 493,
+  "travel": 983,
+  "polling": 21,
+  "refunds": 47
+ },
+ "blind_test": {}
+}
