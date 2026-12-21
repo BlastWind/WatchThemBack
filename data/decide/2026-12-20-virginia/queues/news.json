@@ -1,0 +1,199 @@
+{
+ "order": 3,
+ "title": "Which news sites may I fetch for News?",
+ "about": "Articles on each politician and each PAC: outlet, date, address, headline and short attributed quotes, never the article text. Raters find articles by web search; these are the sites whose pages I may open. Unanswered sites stay unapproved.",
+ "items": [
+  {
+   "id": "site_virginiamercury-com",
+   "lines": [
+    {
+     "k": "Virginia Mercury",
+     "v": "virginiamercury.com",
+     "url": "https://virginiamercury.com"
+    },
+    {
+     "k": "Note",
+     "v": "nonprofit state-politics newsroom, free to read"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Approve"
+    },
+    {
+     "value": "no",
+     "label": "Not this one"
+    }
+   ]
+  },
+  {
+   "id": "site_cardinalnews-org",
+   "lines": [
+    {
+     "k": "Cardinal News",
+     "v": "cardinalnews.org",
+     "url": "https://cardinalnews.org"
+    },
+    {
+     "k": "Note",
+     "v": "nonprofit, Southwest and Southside Virginia, free"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Approve"
+    },
+    {
+     "value": "no",
+     "label": "Not this one"
+    }
+   ]
+  },
+  {
+   "id": "site_vpm-org",
+   "lines": [
+    {
+     "k": "VPM News",
+     "v": "vpm.org",
+     "url": "https://vpm.org"
+    },
+    {
+     "k": "Note",
+     "v": "public media, Richmond, free"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Approve"
+    },
+    {
+     "value": "no",
+     "label": "Not this one"
+    }
+   ]
+  },
+  {
+   "id": "site_richmond-com",
+   "lines": [
+    {
+     "k": "Richmond Times-Dispatch",
+     "v": "richmond.com",
+     "url": "https://richmond.com"
+    },
+    {
+     "k": "Note",
+     "v": "daily, metered paywall"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Approve"
+    },
+    {
+     "value": "no",
+     "label": "Not this one"
+    }
+   ]
+  },
+  {
+   "id": "site_pilotonline-com",
+   "lines": [
+    {
+     "k": "The Virginian-Pilot",
+     "v": "pilotonline.com",
+     "url": "https://pilotonline.com"
+    },
+    {
+     "k": "Note",
+     "v": "daily, Hampton Roads, paywall"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Approve"
+    },
+    {
+     "value": "no",
+     "label": "Not this one"
+    }
+   ]
+  },
+  {
+   "id": "site_washingtonpost-com",
+   "lines": [
+    {
+     "k": "The Washington Post",
+     "v": "washingtonpost.com",
+     "url": "https://washingtonpost.com"
+    },
+    {
+     "k": "Note",
+     "v": "paywall"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Approve"
+    },
+    {
+     "value": "no",
+     "label": "Not this one"
+    }
+   ]
+  },
+  {
+   "id": "site_apnews-com",
+   "lines": [
+    {
+     "k": "Associated Press",
+     "v": "apnews.com",
+     "url": "https://apnews.com"
+    },
+    {
+     "k": "Note",
+     "v": "wire, free"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Approve"
+    },
+    {
+     "value": "no",
+     "label": "Not this one"
+    }
+   ]
+  },
+  {
+   "id": "site_wtop-com",
+   "lines": [
+    {
+     "k": "WTOP",
+     "v": "wtop.com",
+     "url": "https://wtop.com"
+    },
+    {
+     "k": "Note",
+     "v": "Northern Virginia radio and web, free"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Approve"
+    },
+    {
+     "value": "no",
+     "label": "Not this one"
+    }
+   ]
+  }
+ ]
+}

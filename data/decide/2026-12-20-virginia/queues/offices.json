@@ -1,0 +1,82 @@
+{
+ "order": 1,
+ "title": "Which offices make someone a Politician of Virginia's state government?",
+ "about": "From scripts/offices_research.py: every candidate committee in the Elections filings, 2024 to 2026, sorted by the office it names (data/offices/us-va/). Nobody is loaded until you agree the list.",
+ "items": [
+  {
+   "id": "offices_us-va",
+   "lines": [
+    {
+     "k": "Governor",
+     "v": "statewide",
+     "num": "11 candidate committees"
+    },
+    {
+     "k": "Lieutenant Governor",
+     "v": "statewide",
+     "num": "20 committees"
+    },
+    {
+     "k": "Attorney General",
+     "v": "statewide",
+     "num": "5 committees"
+    },
+    {
+     "k": "Senator",
+     "v": "40 districts",
+     "num": "159 committees"
+    },
+    {
+     "k": "Delegate",
+     "v": "100 districts",
+     "num": "437 committees"
+    },
+    {
+     "k": "Left out",
+     "v": "school board, supervisors, council, sheriff, Commonwealth's attorney, treasurer, commissioner of revenue, clerk, mayor: each belongs to its own county, city or town government",
+     "num": "3430 committees"
+    },
+    {
+     "k": "Not named",
+     "v": "committees that typed no office",
+     "num": "8 committees"
+    },
+    {
+     "k": "Found",
+     "v": "No federal office appears in these filings, and no other statewide office. The files' own 'General Assembly' flag is false on every Delegate and Senator committee, so the office comes from the typed text."
+    }
+   ],
+   "options": [
+    {
+     "value": "agree",
+     "label": "Agree: these five",
+     "sub": "load the holders and every candidate, losers included"
+    },
+    {
+     "value": "change",
+     "label": "Change the list",
+     "sub": "say how in the note"
+    }
+   ]
+  },
+  {
+   "id": "site_law-lis-virginia-gov",
+   "lines": [
+    {
+     "k": "Ask",
+     "v": "May I fetch law.lis.virginia.gov (the Constitution of Virginia and the Code) to cite the list of elected offices from the law itself? It is a different host from lis.virginia.gov, so it needs your approval."
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Yes, approve it"
+    },
+    {
+     "value": "no",
+     "label": "No, the filings are enough"
+    }
+   ]
+  }
+ ]
+}

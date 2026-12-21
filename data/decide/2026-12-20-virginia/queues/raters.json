@@ -1,0 +1,115 @@
+{
+ "order": 2,
+ "title": "How many raters for each run?",
+ "about": "AGENTS.md asks before every run. Unanswered runs wait. A rater may search the web, vpap.org included, and records the page that settled each call.",
+ "items": [
+  {
+   "id": "raters_spending-categories",
+   "lines": [
+    {
+     "k": "Run",
+     "v": "Propose spending categories from the 68,454 payments' own purpose text (\"Payroll\", \"Consulting\", \"Office Supplies\"), then label each payee. You approve the category names before any labelling."
+    }
+   ],
+   "options": [
+    {
+     "value": "1",
+     "label": "One rater",
+     "sub": "marked \"one rater, unchecked\""
+    },
+    {
+     "value": "2",
+     "label": "Two raters",
+     "sub": "the default; splits come to you"
+    },
+    {
+     "value": "3",
+     "label": "Three raters"
+    }
+   ]
+  },
+  {
+   "id": "raters_industry",
+   "lines": [
+    {
+     "k": "Run",
+     "v": "Propose one industry list from the funders themselves, then tag the 803 political committees (what each is, the organisation behind it, its industry), then the 1,500 businesses and organisations. You approve the industry names first."
+    }
+   ],
+   "options": [
+    {
+     "value": "1",
+     "label": "One rater",
+     "sub": "marked \"one rater, unchecked\""
+    },
+    {
+     "value": "2",
+     "label": "Two raters",
+     "sub": "the default; splits come to you"
+    },
+    {
+     "value": "3",
+     "label": "Three raters"
+    }
+   ]
+  },
+  {
+   "id": "raters_merge-recheck",
+   "lines": [
+    {
+     "k": "Run",
+     "v": "Re-check, with web search, the 240 funder merges the first round made from names alone (SEIU COPE with Service Employees International Union, Elevance with Anthem, ...)."
+    }
+   ],
+   "options": [
+    {
+     "value": "0",
+     "label": "Don't re-check"
+    },
+    {
+     "value": "1",
+     "label": "One rater",
+     "sub": "marked \"one rater, unchecked\""
+    },
+    {
+     "value": "2",
+     "label": "Two raters",
+     "sub": "the default; splits come to you"
+    },
+    {
+     "value": "3",
+     "label": "Three raters"
+    }
+   ]
+  },
+  {
+   "id": "raters_people-names",
+   "lines": [
+    {
+     "k": "Run",
+     "v": "Pick the shown name for the 828 individual donors typed more than one way (\"Bill Smith\" or \"William J. Smith\")."
+    }
+   ],
+   "options": [
+    {
+     "value": "0",
+     "label": "Skip: keep the most-used spelling"
+    },
+    {
+     "value": "1",
+     "label": "One rater",
+     "sub": "marked \"one rater, unchecked\""
+    },
+    {
+     "value": "2",
+     "label": "Two raters",
+     "sub": "the default; splits come to you"
+    },
+    {
+     "value": "3",
+     "label": "Three raters"
+    }
+   ]
+  }
+ ]
+}

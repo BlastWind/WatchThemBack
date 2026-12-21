@@ -1,0 +1,95 @@
+{
+ "order": 4,
+ "title": "Publishing, backup and the file layout",
+ "about": "The steps in plan.md, \"Order of work\", that wait on you.",
+ "items": [
+  {
+   "id": "plan_layout",
+   "lines": [
+    {
+     "k": "Ask",
+     "v": "Move the files into the layout in plan.md (goal/, governments/us-va/, raters/, rulings/, build/, app/), with no change in behaviour: the tests pass and the page is unchanged."
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Yes, move them"
+    },
+    {
+     "value": "no",
+     "label": "Not yet"
+    }
+   ]
+  },
+  {
+   "id": "plan_publish",
+   "lines": [
+    {
+     "k": "Ask",
+     "v": "Publish each government's standard tables as dated GitHub release files that are never overwritten (us-va/2026-12-20), listed in catalog.json, in this one repository."
+    }
+   ],
+   "options": [
+    {
+     "value": "agree",
+     "label": "Agree"
+    },
+    {
+     "value": "change",
+     "label": "Something else",
+     "sub": "say what in the note"
+    }
+   ]
+  },
+  {
+   "id": "plan_backup",
+   "lines": [
+    {
+     "k": "Ask",
+     "v": "Where should the private backup of the raw downloads (about 730 MB, never published) live?"
+    }
+   ],
+   "options": [
+    {
+     "value": "github-private",
+     "label": "A private GitHub repository",
+     "sub": "as release files; needs a new private repo"
+    },
+    {
+     "value": "drive",
+     "label": "A Google Drive folder"
+    },
+    {
+     "value": "disk",
+     "label": "A disk you manage",
+     "sub": "I write a script that copies them"
+    },
+    {
+     "value": "none",
+     "label": "Not now"
+    }
+   ],
+   "stack": true
+  },
+  {
+   "id": "artifact_delete",
+   "lines": [
+    {
+     "k": "Ask",
+     "v": "Delete the superseded \"Funder rulings\" page in your Claude account (the first version of the decision page, replaced by this local one)?"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Delete it"
+    },
+    {
+     "value": "no",
+     "label": "Keep it"
+    }
+   ]
+  }
+ ]
+}
