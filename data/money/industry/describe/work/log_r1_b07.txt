@@ -1,0 +1,19 @@
+I've written `data/money/industry/describe/rater_1/batch_07.csv` with all 30 funders (i0181–i0210). Every field is quoted.
+
+**Weak points:**
+- **Most descriptions rest on search-result summaries.** I opened only two pages myself, the FEC pages for i0200 and i0209. The other sources are pages the search tool summarised, and many are business directories (naicslist, carriersource, LoopNet). They are leads, not confirmations.
+- **i0200 Budwinski PAC:** its FEC page now lists the committee as "Silicorn Valley PAC", a leadership PAC, and names no sponsor. I put it under party and candidate groups but left out who runs it.
+- **i0209 Virginia Highlands Leadership Fund:** I marked it unclear. The FEC calls it an "unauthorized" PAC and names no sponsor. Its treasurer's surname hints at someone, but I didn't infer a person from that.
+- **Matches made on the name alone:**
+  - i0185 Rhodes Consulting: matched to Rhodes Consulting Group, a fire and EMS lobbying firm.
+  - i0191 KD Golf.
+  - i0196 Johnson Realty Advisors.
+  - i0201 Mitchem Enterprises: three different Virginia companies use that name. I chose the Tazewell convenience-store company.
+- **i0197 VADPAC:** I tagged it as the Virginia Dental Association PAC because one donor-listing site counts "VADPAC-S" as one of its names. I didn't confirm VADPAC itself. It could also be an auto dealers' PAC.
+- **i0198 VDA PAC:** the IRS lead (VDA Inc, Wisconsin) is a different organisation, so I ignored it.
+- **No page found:** i0181 Village Self Storage (real estate) and i0190 Fentress Farms (agriculture) are tagged from the name alone, with `source` set to "name". i0189 Girnar, i0206 Gusto Capital, i0207 WJZP Management and i0210 Ultra Production are unclear.
+- **Two calls on where things belong:** I put the Virginia Food Industry Association PAC (i0186) under retail, since its members are grocery chains. I put Q.E.D. Systems (i0194) under defense and government contracting, since its work is Navy ship engineering.
+- **The 10-second gap on fec.gov wasn't enforced.** The helper that fetched the two FEC pages had no timer, so the second request may have followed the first by less than 10 seconds. Each page was fetched only once.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

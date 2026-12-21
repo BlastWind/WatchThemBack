@@ -1,0 +1,24 @@
+Rater 1's file for batch 06 is written: `data/money/industry/describe/rater_1/batch_06.csv`, one row for each of the 30 funders.
+
+**Results**
+- **Tagged with a source: 22.** These include 6 unions, 4 associations, 4 party or candidate groups and 8 businesses or others.
+- **Unclear: 7.**
+  - VOWPAC: the state's committee page and latest report name no sponsor, and the givers listed are individuals with no employer shown.
+  - Hunt Club of Virginia Beach Inc: probably Hunt Club Farm, but nothing confirms that legal name.
+  - CS Xperts LLC and HHD LLC: no match found.
+  - HRCC: could be the Hampton Roads Chamber's PAC or the House Republican Campaign Committee.
+  - BFC Inc: the IRS lead is a New Jersey charity that doesn't fit.
+  - Chase was tagged finance on its name alone, but the gift is only $423, so it may be a bank refund rather than a political gift.
+- **Name only: 1.** Historic Richmond Properties is tagged real estate with `source` set to `name` and no description.
+
+**Weak points**
+- **Few pages actually opened.** I opened only VOW PAC's state committee page. Every other source is an address the search tool returned with a summary of the page.
+- **Directory-only sources.** Pitsilambous (a restaurant, $41,000), Mao Pharmacy, Supreme Petroleum and Martinsville Church of Truth rest on business or church directories, not their own sites.
+- **Calls that need a check:**
+  - **ATU:** read as the Amalgamated Transit Union from the abbreviation alone.
+  - **A. Ross Myers:** an individual. I tagged construction because the name matches an executive of the construction firm Allan Myers, and left the description empty so no private person is named.
+  - **Legislative Majority PAC:** tagged party-candidate because federal records show its only listed PAC money in 2024 came from the DLCC's PAC. They don't show it is formally affiliated.
+- **Church industry:** "multi-issue" for Martinsville Church of Truth is a stretch, because the list has no entry for churches.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

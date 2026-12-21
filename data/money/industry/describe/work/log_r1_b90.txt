@@ -1,0 +1,19 @@
+I've written `data/money/industry/describe/rater_1/batch_90.csv`. It has one row for each of the 30 funders in batch 90, with every field quoted.
+
+**Weak points:**
+- **I opened only one page directly.** That was the Virginia campaign report for Powerhouse Va. Inc., which lists its business as "Gaming Industry". Every other call rests on the summaries my web searches returned for the pages I cite. Some cited pages are FEC records I never opened, so I kept the 10-second wait fec.gov asks for without ever needing it.
+- **4 funders are marked unclear:** Woodlands of Chesapeake Associates LC, Dismal Swamp Mitigation Bank LLC, Romaine LLC and M and D Pool Builders.
+  - For Dismal Swamp, I found only banks with similar names nearby.
+  - For Romaine, there was only one third-party directory.
+- **M and D Pool Builders is placed on its name alone.** It is marked as a construction business with `name` as the source and no description, because no page turned up.
+- **Several calls rest on a single directory listing** rather than the firm's own site: Hawthorne & Hawthorne, South West Insurance Agency, Tab Winborne, A-Able Plumbing and DRF Masonry. The DRF Masonry source is a list page from the Better Business Bureau (bbb.org), not a profile of the firm.
+- **Some choices could reasonably go another way:**
+  - **Virginia Federation of Chapters:** this is the Virginia arm of the National Active and Retired Federal Employees Association. I put it under labour unions, using the list's "employee associations" wording.
+  - **Inseparable Action:** a mental-health policy group. I put it under health care rather than multi-issue.
+  - **Highland Electric Fleets:** it supplies electric school buses as a subscription. I put it under transportation.
+  - **McGuireWoods** has a PAC flag. I described the law firm and named its state PAC only in the "behind" column.
+- **"pro-choice" is reworded.** Electing Women Denver calls itself a PAC for "pro-choice" women. Since the rules ban "pro", the description says women "who support abortion rights" instead of quoting its own words.
+
+[stderr]
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

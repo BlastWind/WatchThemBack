@@ -1,0 +1,19 @@
+I've finished batch 13: all 30 funders (i0361 to i0390) have a row in `data/money/industry/describe/rater_1/batch_13.csv`, with every field quoted as the prompt asks.
+
+**Weak points first:**
+- **Pages I didn't open:** every source comes from web search results and their summaries, not from reading the page itself. Before any of these are published, the cited pages should be checked directly.
+- **Five funders are left as `unclear`**, because no page I found pinned them down: MEC LLC, Keystone Holdings LLC, Iconic Designer Fashions LLP, Tiger Investments LLC and Moldovan American PAC. The last one gave $75,250, so a person may want to look it up in the state's campaign finance records. Flea Circus is also `unclear`: the only listing found, a Flea Circus LLC in Hampton, doesn't say what it does.
+- **Two rows rest on the name alone** (`source` = "name"):
+  - **Schuler Heating, Air and Electrical:** I put it under construction.
+  - **COMM ON POL ED:** I tagged it as a union, because "Committee on Political Education" is the usual name for a union's political committee. I couldn't find which union. This is the weakest call in the batch.
+- **Matched on name only:** for Allsafe Self Storage LLC (storage sites in Virginia Beach and Norfolk) and Hawkins Residential LLC (an assisted-living home in Richmond, tagged health care), nothing confirms that the donor is the business I found.
+- **The Impact Center:** I tagged it as a candidate group tied to Delegate Sam Rasoul. Its largest donor is his campaign committee, and he started the initiative. It could also be read as a cause group.
+- **Two industry choices where the list has no exact entry:**
+  - **Kubota of Lynchburg** (a tractor and equipment dealer) went under agriculture and food.
+  - **Rivers Bend Children's Center** (a day care) went under business and professional groups.
+- **Leads I rejected:** the IRS record for Greenwood Homes is a different organisation in Alabama. The Greenwood Homes that gave is a Charlottesville homebuilder.
+
+I didn't open any FEC pages, so the 10-second spacing for fec.gov never came up, and I read no vpap.org pages.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,28 @@
+I've written all 30 rows of batch 15 to `data/money/industry/describe/rater_1/batch_15.csv`. 23 funders are placed in a kind and industry, and 2 of those rest on the name alone. The other 5 are marked unclear.
+
+**Unclear, with no page that settled them:**
+- OED Systems Inc. (i0421): searches only found QED Systems, a Navy contractor in Virginia Beach. The name doesn't match, so I didn't assume a typo.
+- Zeros Atlantic LTD (i0422)
+- Old South Building Corporation (i0423)
+- Williams Media LLC (i0431)
+- Lenmar LLC (i0442): the only record is Virginia's own campaign-finance filing. The Lenmar that shows up online is a California battery maker, which looks like a different company.
+
+**Placed from the name alone (`source` = `name`, no description):**
+- Towing Enterprises LLC (i0438): towing business, Transportation and automotive.
+- Center for Health and Cancer Prevention PLC (i0443): medical practice, Health care.
+
+**Calls a second rater might make differently:**
+- **Upper Mattaponi Indian Tribe (i0434):** a tribe fits no industry entry. I put "other" and Multi-issue and other causes.
+- **University of Phoenix (i0440):** there is no education entry, so I used Business and professional groups.
+- **Leadership for Educational Equity (i0429):** education has no entry of its own, so I used Multi-issue and other causes.
+- **CGL Management Group (i0432):** I placed it in Defense and government contracting, because its main work is government jail, prison and court facilities. Construction and engineering would also be defensible.
+- **Coastal Precast Systems (i0430):** I called this precast concrete maker a construction supplier. Manufacturing and industry is the alternative.
+- **Meeks Recycling and Salvage (i0449):** a salvage yard selling used auto parts. I put it in Transportation and automotive.
+- **Virginia Credit Union Association PAC (i0435):** the only page I found names the committee "Virginia Credit Union PAC", run by the Virginia Credit Union League. I treated the two as the same committee but did not confirm it.
+
+**What I didn't check:**
+- I worked only from search results and never opened a page directly. The cited pages were not re-read, and none of the FEC registry pages were opened.
+- Several sources are business directories (BBB, Angi, Avvo, BuildZoom, a contractor directory) rather than the companies' own sites.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

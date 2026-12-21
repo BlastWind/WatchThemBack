@@ -1,0 +1,22 @@
+Rater 1's file for batch 20 is written: `data/money/industry/describe/rater_1/batch_20.csv`. It has all 30 funders, one row each, with every field quoted.
+
+**Results:**
+- **22 placed with a page as evidence.** For example: Waste Management (business, business-professional), the life insurers' PAC (association, finance-insurance), Virginia LifePoint Hospitals PAC (health), Fannon Petroleum (energy-utilities), Tapscott Bros. Logging (agriculture-food), and Ted Britt Ford (transport-automotive).
+- **5 placed on the name alone, with no description:** Cascade Pet Services, Performance Industrial Contractors, Dominion Custom Upholstery, Hampton Roads Republican Women's Club and Tate Law PC.
+- **7 marked unclear:** Tidewater Victory Committee, Invest in Virginias Future, Right Coast Foods, PXI Corp, RoppCorp, Singh PAC Federal and Sterne Consulting Group. Where I found the committee's record, its page is in `source`.
+
+**Weak points:**
+- **Identity rests on a name and state match from directory sites.** Light Tech, Ford Agency, CV International, USA Iron and Metal, Direct Wood Products and Starcity are each matched that way, with no check that the donor is the same firm.
+- **Some cited pages I only saw as search-result summaries, not opened in full.** The pages are linked, but those quotes were not read on the page itself.
+- **Tidewater Victory Committee:** the single $191.46 gift equals the one expenditure in the Tidewater Victory Fund's final report (PAC-24-00042). The names differ, though, and I found nothing saying who runs the fund, so I left it unclear.
+- **Virginia Beach Hospitality PAC:** I tagged it a business PAC of hotels, retail-hospitality, because its reported donors are hotels. No page shows that a hotel association runs it.
+- **Calls a second rater might make differently:**
+  - Waste Management went to business-professional because no entry covers waste.
+  - The scrap metal recycler went to manufacturing.
+  - Light Tech, a cabling contractor, went to technology-media rather than construction.
+  - Covius Nationwide Title Clearing went to real-estate as a title company.
+
+I didn't fetch anything from fec.gov or vpap.org.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,21 @@
+I've written `data/money/industry/describe/rater_1/batch_21.csv`. It has all 30 funders in batch 21, every field in quotes, and the rows are not in item order. I wrote no other file and opened only the industry list and the batch.
+
+**Weak points first:**
+- **No page opened directly.** Every source comes from web-search results, and I accepted the search tool's summary of each page instead of reading the page myself. That includes the FEC and ProPublica leads in the batch, and the DBCV `va_donors` row, which I didn't use.
+- **12 left `unclear`:** i0606 `[removed] LLC`, i0608 Coggins Family Trust, i0609 Vow PAC, i0610 Moyers Brothers, i0615 Interstate Business Solutions, i0616 Jeal Associates, i0619 K12 PAC, i0623 The Juno PAC, i0625 Arnold Technology. Searches found no page for any of them, or only differently named firms. Vow PAC's donors are a venture investor and a technology executive, which doesn't settle an industry. The Coggins row reads as a family trust from the name alone, but I didn't record even that.
+- **i0628 Victoria Land & Timber:** I placed it in `agriculture-food` with source `name` and no page. "Land & Timber" could also mean a land-holding company, which would be real estate.
+- **i0614 DPR Solutions:** I matched it to an IT consulting firm in Ashburn by exact name only. The batch has no address to confirm it's the same donor, and DPR Construction in Richmond is a different company.
+- **Two judgement calls on category:**
+  - i0627 ActBlue: I chose kind `other` with `party-candidate`. It is a fundraising platform for Democratic campaigns, not a party.
+  - i0629 League for Sportsmen, Law Enforcement and Defense: I chose `multi-issue` because it covers both hunters and police. `guns` would also be defensible.
+- **Weaker sources:**
+  - i0617 Arnold Henderson's description rests on Avvo and a state bar notice. I left the bar's disciplinary action out of the description.
+  - i0612 Southcliff Strategies rests on a single company-profile page.
+  - i0602 Hoffman Beverage relies on a supplier-profile page, not the company's own site.
+
+**Best-supported calls:** Huntington Ingalls (defense contracting), the Washington Gas/SEMCO employee PAC (energy and utilities), PhRMA and the Virginia Association of Health Plans (health), Counterspark (environment and energy policy; started by Advanced Energy United), the Democratic Black Caucus of Virginia and the Accomack County Republican unit (party and candidate groups), and the four law firms.
+
+**Pages read on vpap.org:** none. Three vpap.org pages are cited (i0605, i0613, i0624), but only from search results.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

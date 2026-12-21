@@ -1,0 +1,21 @@
+I've written `data/money/industry/describe/rater_1/batch_92.csv`, with one row for each of the 30 funders in the batch.
+
+- **Settled from a page (21):** kind, industry and a short description, each with the page it came from.
+- **Kind and industry from the name or record only, no description (4):**
+  - Premier Insurance Agency, Webbs Truck Leasing and Hotel PAC carry source `name`.
+  - The Va Alliance of Consumers & Bankruptcy Attorneys row links its VPAP committee page, which shows only that the committee exists.
+- **Marked unclear, nothing filled in (5):** Dominion Homes of America, PowerhouseVA Inc., Political Victory Fund, Arbor Strategies and Hotel PAC's backer. None of my searches found a page that settled them.
+
+Weak points, most important first:
+- **Search summaries, not pages:** almost every call rests on web-search result summaries. I did not open the pages I cite and read them myself. The one page I tried to open, Vision for Virginia PAC on VPAP, refused the request (403).
+- **Vision for Virginia PAC:** I tagged it energy-utilities, because the batch's record shows Dominion Energy's PAC gave $915,000 of its money. One search summary called it a Republican leadership committee, but I couldn't confirm whose committee it is.
+- **Possible wrong-company matches:** these rows rest on the closest name match, which may be a different company.
+  - "Davis Brothers Contruction" (misspelt in the record), "Specialty Beverage", "Flavor Hive Restaurant Group", Priority Lexus and Top Bead Welding.
+  - Novateur Education rests on one MapQuest listing.
+  - Prosperity Holdings rests on one campaign-finance report, where the business type reads "real estate".
+- **Hotel PAC:** this is probably the American Hotel & Lodging Association's PAC, but nothing tied the Virginia gift to it. I left `behind` empty.
+- **American Express:** its only entry is $1.25, which is probably not a real contribution. I tagged it as finance anyway.
+
+[stderr]
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

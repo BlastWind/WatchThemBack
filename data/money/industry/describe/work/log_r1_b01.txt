@@ -1,0 +1,22 @@
+I've written `data/money/industry/describe/rater_1/batch_01.csv` with one row for each of the 30 funders in the batch, every field in double quotes.
+
+- **Described from a cited page (20):** Micron, the Home Builders Association of Virginia PAC, the York County fire fighters' PAC (Local 2498), TC Energy's PAC, the Plasterers' and Cement Masons' PAC, PrizePicks, CloudHQ, the Human Rights Campaign PAC, IGT, Adam Schiff's leadership PAC, Humana's PAC, UAW Region 8, Virginia Eagle Distributing and others.
+- **Placed from the name alone, with `source` set to `name` and no description (5):**
+  - i0006 Family Eye Care Center and i0007 Auxilio Dental Group: health.
+  - i0015 SBJ Hospitality Group: retail and hospitality.
+  - i0018 Central Republican Women: party group. I couldn't tell which local club this is.
+- **Unclear (5):**
+  - i0001 Workers First PAC: an Arizona PAC, and nothing shows who is behind it.
+  - i0016 Nova Distro and i0017 Playlive Virginia: no page found.
+  - i0025 Equinox Investments: a state record shows it is a business in Bristow, Virginia, but not what it does, so its industry is unclear.
+  - i0030 Welford Corporation: no page found.
+
+**Weak points:**
+- I worked from search-result summaries and never opened the cited pages myself.
+- I didn't open any FEC page, so the 10-second delay that site asks for never came up.
+- Several sources are directory listings (MapQuest, Zillow, NAICS lists).
+- I matched three funders to records with the same name but didn't confirm they are the same organisation: SJ Strategic Investments (a family investment company in Bristol, Tennessee), Castlerock Partners and Gibbs and Story.
+- The Elliott B. Bender, PLLC description of the firm's practice areas comes from lawyer directories that list the person, not the firm.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

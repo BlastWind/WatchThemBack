@@ -1,0 +1,27 @@
+I've written all 30 rows (i0031 to i0060) to `data/money/industry/describe/rater_1/batch_02.csv`. Every field is quoted, and I opened no repository file other than the industry list and the batch.
+
+**What to check first:**
+- **I read no pages directly.** Every judgment rests on web-search result summaries; I did not open any page with a fetch. The cited addresses are the pages those summaries came from.
+- **i0050, Vision Management ($197,500, 77 gifts):** I tagged it Tobacco and cannabis, as a subsidiary of Green Thumb Industries. The donor address in Virginia's campaign reports matches the headquarters address in Green Thumb's annual filing to the SEC. The subsidiary link itself comes from one source, an employment agreement posted on Law Insider. It is the largest call in the batch and should be checked by hand.
+- **Tagged from the name alone, with no page found:**
+  - i0034, SHG Properties: Real estate.
+  - i0045, Huguenot Republican Women's Club: Party and candidate groups.
+- **i0043, Auto Haus:** several Virginia auto repair shops use this name and I couldn't tell which one gave. It is tagged Transportation and automotive, with no description.
+- **Marked unclear (no page settled them):**
+  - i0041, Property Improvements Inc
+  - i0042, Venco
+  - i0047, BRJCB
+  - i0049, Compubox
+  - i0052, DM Bertino LLC
+  - i0057, Colt Run Development Group
+  - i0060, CC Procurements ($38,000 in 28 gifts)
+- **Close calls between industries:**
+  - i0039, Bonney Bright Sand: I chose Manufacturing and industry, since sand and gravel mining is "mining other than coal". Construction would also fit, as a supplier to building trades.
+  - i0038, Annandale Millwork: I chose Construction and engineering, as a building-components supplier. Manufacturing would also fit.
+  - i0033, Democracy Engine: I chose Technology, telecom and media for a donation-processing software company.
+- **i0048:** I read one page on vpap.org for this funder, within the allowed few.
+
+I didn't do a second round of searches for any of the unclear funders beyond the two or three tries each already got.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

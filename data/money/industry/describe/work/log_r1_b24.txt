@@ -1,0 +1,23 @@
+I wrote `data/money/industry/describe/rater_1/batch_24.csv` with 30 rows, one for each funder in batch 24, in the column layout the prompt asked for.
+
+**How the batch came out**
+- **Placed with a cited page (20):** for example Amazon (technology), AES (energy), FirstEnergy PAC (energy), Virginia CU PAC (finance), the Tidewater Builders PAC (real estate), and the Prince William teachers' union (labour unions).
+- **Industry only (2):** "central care pharmacy" is marked business / health on the name alone, with `source` = `name` and no description, because I found no page for it. "Treatment and Recovery Allies" is health, from a 2025 Virginia lobbying record on recovery residences. Its kind (trade group or cause group) is unclear.
+- **Unclear (8):** MWM & SCM LLC, T. Frank Flippo & Sons, Omma Management, Wheatland, Veterans Business Alliance, JMGT, Car Pac and MARC Associates LLC. No page settled any of them.
+
+**Weak points**
+- **Search summaries only:** I wrote the rows from search-tool summaries of each page. I did not open the cited pages myself, so each description depends on the summary matching the page.
+- **Two lookalike names left unclear:**
+  - "Car Pac" could be the New Jersey dealers' CAR-PAC or Virginia's auto dealers' PAC. Both are auto-dealer groups, but I couldn't tell which one gave.
+  - The MARC Associates lobbying firm in Washington closed in 2008, so I didn't treat this LLC as that firm.
+- **Virginia Beach fire union (i0707):** the funder's name says "L2923", but every page I found is for IAFF Local 2924 in Virginia Beach. Kind and industry hold either way, but whoever checks this row should look at it.
+- **Judgement calls:**
+  - Service Corporation International, a funeral company, went under business-professional because no other entry fits.
+  - 314 Action went under multi-issue because it backs candidates with science backgrounds.
+  - End Citizens United went under elections-representation because its issue is campaign finance.
+- **Source quality:** JRB Corp, Moore Framing and Richmond Ford Lincoln rest on directory listings or a single Virginia campaign filing.
+
+I opened no repository files other than the industry list and the batch, and wrote only the output file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

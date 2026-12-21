@@ -1,0 +1,21 @@
+I've written all 30 funders in batch 88 to `data/money/industry/describe/rater_1/batch_88.csv`, one row per item and every field quoted.
+
+**Where the calls are weakest:**
+- **I didn't open any pages myself.** Every call rests on web-search results (titles, links and the search tool's summaries of them). No source page was loaded directly, and I didn't read vpap.org or fec.gov.
+- **Seven funders are marked `unclear`:** Edmonds Consulting, Getaway HCF, MTS Enterprises, John L. Danielson Jr. Inc., N&Z Inc and VaSA PAC had no matching record. The seventh is VaSA PAC ($7,500). The IRS lead for it is a Tennessee charity, so a different organisation. It may be the Virginia Society of Anesthesiologists' PAC, but nothing I found confirms that.
+- **Four rows are placed by name alone, with no description:** Virginia EyeCare Clinic (health), EB Cattle Company (agriculture and food), Flippo Land and Timber (agriculture and food) and Huguenot Republican Women's Club (party and candidate groups). EB Cattle gave $20,000 in a single gift and turned up nothing online.
+- **Some rows rest on directory sites that may have the wrong company:**
+  - Jawid Inc: listed as a restaurant in Herndon.
+  - MNM of Chantilly: listed as a building-services company in Sterling.
+  - Shanks Associates: a MapQuest page says it is an engineering and surveying firm in Danville.
+  - Porter's Automotive: I picked a repair shop in Roanoke, but nothing ties it to the gift.
+- **Some kinds and industries are my inference:**
+  - Tusk & Trunk: tagged as a Republican donors' club because its filings show gifts to the Virginia Beach Republican PAC and Republican candidates. No page says what the group is.
+  - Mountain View PAC of Educators: tagged as a teachers' union because its donors teach in counties served by the Virginia Education Association's Mountain View office. No page links the PAC to that office directly.
+  - SCI/PAC: matched to the funeral company Service Corporation International's PAC through its federal record and a 2018 Virginia filing, and put under business and professional groups because the list has no funeral entry.
+
+The rest are well settled: HosPAC is the Virginia Hospital & Healthcare Association's PAC, DLGA is the Democratic Lieutenant Governors Association, and CSX, Vantage Data Centers, UnitedHealthcare, the two county Democratic committees, Robyn Williams' campaign and the two law firms all match clearly.
+
+[stderr]
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
