@@ -5,11 +5,11 @@
                 same and that was not merged (read through merges);
               - every pair of topics sharing a subject that share at least two bills placed as main.
               Needs the app database (app/trackva.db) for subjects and bills.
-  apply       after scripts/raters.py final: add the agreed "narrower" rulings to the ledger, as long as the tree
+  apply       after raters/raters.py final: add the agreed "narrower" rulings to the ledger, as long as the tree
               stays a tree (one parent, no loop, at most three levels). Agreed pairs that would break it, and
               agreed "same", go to the user in tree/for_the_user.csv.
 
-Usage: python3 -I scripts/topic_tree.py candidates|apply <repo root>
+Usage: python3 -I raters/topic_tree.py candidates|apply <repo root>
 """
 import csv, sqlite3, sys
 from itertools import combinations

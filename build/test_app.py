@@ -1,9 +1,9 @@
-"""Checks for the first slice. Run after a build: python3 -I app/test_app.py"""
+"""Checks for the first slice. Run after a build: python3 -I build/test_app.py"""
 import csv, re, sqlite3, sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parents[1] / 'governments/us-va/normalize'), str(Path(__file__).resolve().parents[1] / 'raters')]
 import build_db, export_json as server  # noqa: E402
 
 # Merging topics: bills move to the kept topic, ends swap when flipped, chains resolve, a bill on both keeps one row.
@@ -113,7 +113,7 @@ assert match([row("Jane Doe", "Democratic", "Sheriff")]) == {}  # not a General 
 assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senate - 3rd District")])["H0001"][:2] == ("R", "")
 
 # The page: the two banned words (AGENTS.md, "Stay neutral") are nowhere in what a visitor is served.
-app = Path(__file__).resolve().parent
+app = Path(__file__).resolve().parents[1] / "app"
 # Checked in our own wording (the page and the topic wording), not in bill titles, which are LIS's text.
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
 PAGE = [app / "src" / n for n in ("v3.ts", "v3lib.ts", "v3web.ts", "v3stars.ts")]
@@ -125,7 +125,7 @@ for t in json.loads((server.OUT / "topics.json").read_text())["topics"]:
 assert not any("innerHTML" in f.read_text() for f in PAGE)
 
 # After a build.
-assert build_db.DB.exists(), "run app/build_db.py first"
+assert build_db.DB.exists(), "run governments/us-va/normalize/build_db.py first"
 con = sqlite3.connect(build_db.DB)
 one = lambda sql: con.execute(sql).fetchone()[0]
 assert one("SELECT COUNT(*) FROM assignment") > 0 and one("SELECT COUNT(*) FROM roll_call") > 0

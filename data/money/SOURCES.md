@@ -1,6 +1,6 @@
 # Sources for data/money/
 
-Retrieved 2026-12-17 (the date on the machine's clock when `scripts/money_fetch.py` ran, logged per file in
+Retrieved 2026-12-17 (the date on the machine's clock when `governments/us-va/fetch/money_fetch.py` ran, logged per file in
 `fetch_log.csv`; the task brief named 2026-12-18). Host contacted: apps.elections.virginia.gov only. One request at a
 time, at least one second apart, redirects refused, client name "research-client". The first six requests, sent with
 the client name "python-urllib (research)", were answered 403 and are in the log; nothing was saved from them.
@@ -38,9 +38,9 @@ The downloads are in `data/samples/01_contributions/raw/<YYYY_MM>/`, which git i
 addresses and filers' phone numbers and emails. Nothing in this folder or in the app's outputs carries an address, a
 ZIP code, a phone number or an email. The files are rewritten daily by the Department, so a later download will differ.
 
-The member list comes from `app/trackva.db` (table `member`, built by `app/build_db.py` from the LIS 2026 roster).
+The member list comes from `app/trackva.db` (table `member`, built by `governments/us-va/normalize/build_db.py` from the LIS 2026 roster).
 
-Files here, all written by `app/build_money.py` except `fetch_log.csv` (`scripts/money_fetch.py`) and the two `.md`
+Files here, all written by `governments/us-va/normalize/build_money.py` except `fetch_log.csv` (`governments/us-va/fetch/money_fetch.py`) and the two `.md`
 files: `committee_member.csv`, `member_party.csv`, `unmatched_members.csv`, `possible_same_funder.csv`,
 `handcheck_funders.csv`, `inspection_sample_50.csv`, `measurements.json`.
 
@@ -49,7 +49,7 @@ name "research-client", one a second) was answered 403 by the site's CDN (Akamai
 The same requests succeeded on 2026-12-17. Per the standing rule the agent stopped; nothing was saved and the
 refused requests were not added to fetch_log.csv.
 
-2026-12-18 rerun: the user ran `scripts/money_fetch.py 2024_01 2026_12` on their own computer (the site refused the
+2026-12-18 rerun: the user ran `governments/us-va/fetch/money_fetch.py 2024_01 2026_12` on their own computer (the site refused the
 cloud session, see above); all 68 requests answered 200 and are in `fetch_log.csv`. The build changed slightly from
 the 2026-12-17 run, as expected from a source refreshed daily: 54 more contributions ($33,240 more), 44 more report
 versions, 5,336 more Schedule A rows read, 11 fewer funder groups. Lines dropped as dated outside the period rose by

@@ -11,7 +11,7 @@ import csv, json, random, re, sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path[:0] = [str(Path(__file__).resolve().parent), *(str(Path(__file__).resolve().parents[1] / d) for d in ('raters', 'governments/us-va/normalize'))]  # moved there 2026-12-20
 from build_axes_energy import CROSS_REF  # noqa: E402
 from build_partB import load_session, norm  # noqa: E402
 

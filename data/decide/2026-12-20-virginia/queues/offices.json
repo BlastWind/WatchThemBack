@@ -1,7 +1,7 @@
 {
  "order": 1,
  "title": "Which offices make someone a Politician of Virginia's state government?",
- "about": "From scripts/offices_research.py: every candidate committee in the Elections filings, 2024 to 2026, sorted by the office it names (data/offices/us-va/). Nobody is loaded until you agree the list.",
+ "about": "From governments/us-va/normalize/offices_research.py: every candidate committee in the Elections filings, 2024 to 2026, sorted by the office it names (data/offices/us-va/). Nobody is loaded until you agree the list.",
  "items": [
   {
    "id": "offices_us-va",

@@ -1,8 +1,8 @@
 """Page data for the site (static/index.html); first written for the people-first page, since replaced. Adds no new judgment: every figure is a count over
-what app/export_json.py, app/build_money.py and app/build_lab.py already wrote.
+what build/export_json.py, governments/us-va/normalize/build_money.py and build/build_lab.py already wrote.
 Writes, under static/data/us-va/: v2.json (members, funders, directions), v2-bills.json (search index of bills)
 and v2/member/<id>.json (where each member voted against most of their own party, and their topics).
-Run: python3 -I app/build_v2.py   (after build_lab.py's inputs exist)"""
+Run: python3 -I build/build_v2.py   (after build_lab.py's inputs exist)"""
 import glob, json, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I leaves the script's folder off the path

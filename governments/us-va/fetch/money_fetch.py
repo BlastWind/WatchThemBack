@@ -1,19 +1,19 @@
 """Download Report.csv and ScheduleA.csv (or the files named) for a range of months from the Department of Elections
 bulk folder.
 
-Usage: python3 -I scripts/money_fetch.py 2024_01 2026_12 [ScheduleD.csv ...]
+Usage: python3 -I governments/us-va/fetch/money_fetch.py 2024_01 2026_12 [ScheduleD.csv ...]
 One request a second at most, one at a time, redirects refused, one host only. Files already on disk are
 not fetched again. 404 months are skipped. Appends one line per request to data/money/fetch_log.csv.
 """
 import csv, datetime, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
-W = Path(__file__).resolve().parent.parent
+W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
 RAW = W / "data/samples/01_contributions/raw"
 LOG = W / "data/money/fetch_log.csv"
 BASE = "https://apps.elections.virginia.gov/SBE_CSV/CF/"
 FILES = ("Report.csv", "ScheduleA.csv")
-EXTRA = {"2025_07": ("ScheduleG.csv",)}  # one month of report totals, for the self-check in app/build_money.py
+EXTRA = {"2025_07": ("ScheduleG.csv",)}  # one month of report totals, for the self-check in governments/us-va/normalize/build_money.py
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):

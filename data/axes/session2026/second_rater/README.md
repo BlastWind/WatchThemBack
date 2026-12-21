@@ -17,7 +17,7 @@ Of 1,605 rater-1 placements on bills rater 2 was shown, 1,552 agreed exactly (to
 - only_rater_2: 33 new placements (not used unless the user accepts them)
 Rater 2 placed 2 control bills (dropped).
 
-The build (`app/build_db.py`, `verdicts.csv`) marks agreed placements "agreed by two raters, not checked by a person";
+The build (`governments/us-va/normalize/build_db.py`, `verdicts.csv`) marks agreed placements "agreed by two raters, not checked by a person";
 the rest keep rater 1's call, marked "two raters differ (...), awaiting the user". `disagreements.csv` has an empty
 column for the user.
 User rulings go in `rulings.csv` (bill, topic, action keep/drop/add, end, centrality, who, date); the build applies

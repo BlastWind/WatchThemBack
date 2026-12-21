@@ -1,12 +1,12 @@
 """Write the JSON files the page reads, from app/trackva.db into app/static/data/us-va/ (one folder per government).
 
-Run by app/build_db.py. The TypeScript server only serves these files; which end a vote moved toward is
+Run by governments/us-va/normalize/build_db.py. The TypeScript server only serves these files; which end a vote moved toward is
 decided here, as part of the data build.
 """
 import json, re, shutil, sqlite3
 from pathlib import Path
 
-APP = Path(__file__).resolve().parent
+APP = Path(__file__).resolve().parent.parent / "app"
 DB = APP / "trackva.db"
 OUT = APP / "static" / "data" / "us-va"  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 BODIES = ("House", "Senate")

@@ -17,7 +17,7 @@ One row is one ruling about two ids:
 The latest row about a pair wins (earlier rows stay, for the record). Builds read only the ledger.
 
 Usage:
-  python3 -I scripts/ledger.py check <repo root>    load the ledger and run every consistency check
+  python3 -I raters/ledger.py check <repo root>    load the ledger and run every consistency check
 """
 import csv, datetime, re, sys
 from collections import defaultdict

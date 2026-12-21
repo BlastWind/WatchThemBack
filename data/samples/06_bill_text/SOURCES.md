@@ -51,4 +51,4 @@ Fetched for the Part B labelling test (one scorecard covers the 2024 and 2025 se
 | 2025_csv/Bills.csv | https://lis.blob.core.windows.net/lisfiles/20251/BILLS.CSV | Unmodified, 1.2 MB, saved as Bills.csv. 3,512 measures; titles in Bill_description |
 | 2025_csv/Summaries.csv | https://lis.blob.core.windows.net/lisfiles/20251/Summaries.csv | Unmodified, 3.2 MB. 4,567 rows; SUMMARY AS INTRODUCED 3,512 (one per measure) |
 
-Derived files for the test are under `data/partB/` (see `data/partB/NOTES.md`), built by `scripts/build_partB.py`.
+Derived files for the test are under `data/partB/` (see `data/partB/NOTES.md`), built by `governments/us-va/normalize/build_partB.py`.

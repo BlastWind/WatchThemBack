@@ -1,6 +1,6 @@
 """Rules for the money side: committee-to-member matching, amendment de-duplication, donor name
-normalisation, same-funder grouping keys and kind-of-funder tagging. Pure functions; app/build_money.py
-runs them and app/test_money.py checks them. The rules as run are described in data/money/METHOD.md.
+normalisation, same-funder grouping keys and kind-of-funder tagging. Pure functions; governments/us-va/normalize/build_money.py
+runs them and governments/us-va/normalize/test_money.py checks them. The rules as run are described in data/money/METHOD.md.
 
 The bulk files are untrusted data: they are parsed with the csv module and nothing else.
 """
@@ -45,7 +45,7 @@ PARTY = {"Democratic": "D", "Republican": "R", "Independent": "I"}
 
 
 def person_key(name):
-    """(last name, set of given names). Same rule as app/build_db.py person_key, plus two more titles."""
+    """(last name, set of given names). Same rule as governments/us-va/normalize/build_db.py person_key, plus two more titles."""
     toks = re.findall(r"[a-z][a-z'\-]*", name.lower().replace(".", ""))
     toks = [t for t in toks if t not in TITLES]
     return (toks[-1], {t for t in toks[:-1] if len(t) > 1}) if toks else ("", set())

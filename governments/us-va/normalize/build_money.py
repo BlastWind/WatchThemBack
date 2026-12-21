@@ -1,8 +1,8 @@
 """Add campaign money to app/trackva.db and write the money page data.
 
-Run after app/build_db.py (which recreates the database and empties app/static/data/us-va):
-    python3 -I app/build_money.py
-Reads data/samples/01_contributions/raw/<YYYY_MM>/Report.csv and ScheduleA.csv (scripts/money_fetch.py gets
+Run after governments/us-va/normalize/build_db.py (which recreates the database and empties app/static/data/us-va):
+    python3 -I governments/us-va/normalize/build_money.py
+Reads data/samples/01_contributions/raw/<YYYY_MM>/Report.csv and ScheduleA.csv (governments/us-va/fetch/money_fetch.py gets
 them) as data only. Drops and recreates its own tables (funder, campaign_committee, contribution) and its own
 rows in names (kind 'funder'); touches nothing else in the database. Also writes the review files in
 data/money/. Rules and measurements: data/money/METHOD.md.
@@ -11,9 +11,9 @@ import csv, datetime, difflib, json, random, re, shutil, sqlite3, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-W = Path(__file__).resolve().parent.parent
+W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(W / "scripts"))
+sys.path[:0] = [str(Path(__file__).resolve().parent), str(W / "raters")]  # -I leaves the script's folder off the path
 import money_load as L  # noqa: E402
 import ledger as LG  # noqa: E402
 
@@ -134,7 +134,7 @@ def load_contributions(folders, kept, m):
 
 def load_payments(folders, kept, m):
     """Schedule D lines (payments made) of the kept reports. A month without ScheduleD.csv on disk is counted, not
-    guessed (scripts/money_fetch.py 2024_01 2026_12 ScheduleD.csv fetches them)."""
+    guessed (governments/us-va/fetch/money_fetch.py 2024_01 2026_12 ScheduleD.csv fetches them)."""
     lines = []
     for fo in folders:
         if not (fo / "ScheduleD.csv").exists():
@@ -229,7 +229,7 @@ def assign_ids(groups):
 
 
 def rulings(review, ledger_path):
-    """The funder rulings in force, from the ledger (scripts/ledger.py): (same pairs, different pairs), each a list
+    """The funder rulings in force, from the ledger (raters/ledger.py): (same pairs, different pairs), each a list
     of (id, id, basis). Decisions the user wrote into the review file since the last build are added to the ledger
     first, so the review file stays the place to rule and the ledger the record the build reads."""
     if review.exists():
@@ -346,7 +346,7 @@ def near_matches(funders):
 
 
 def build():
-    assert DB.exists(), "run app/build_db.py first"
+    assert DB.exists(), "run governments/us-va/normalize/build_db.py first"
     OUT.mkdir(parents=True, exist_ok=True)
     m = Counter()  # measurements, written to data/money/measurements.json
     folders = sorted(p for p in RAW.iterdir() if MONTHS.match(p.name) and (p / "Report.csv").exists()
@@ -518,7 +518,7 @@ def build():
         for f in funders.values())
     con.execute("INSERT INTO funder VALUES (?,?,?,?,?)", (SMALL, "individual", "", "IsIndividual flag in Schedule A",
                                                          "aggregate of individuals whose gifts total under $100"))
-    con.execute("INSERT INTO names VALUES (?,?,?,?,NULL,?,?)", (SMALL, "funder", SMALL_NAME, PERIOD_FROM, JUR, "app/build_money.py"))
+    con.execute("INSERT INTO names VALUES (?,?,?,?,NULL,?,?)", (SMALL, "funder", SMALL_NAME, PERIOD_FROM, JUR, "governments/us-va/normalize/build_money.py"))
     for f in funders.values():
         fid = SMALL if f["small"] else f["id"]
         if not f["small"]:

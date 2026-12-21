@@ -1,5 +1,5 @@
 """Page data for the site (static/index.html). Adds no new judgment: it only reshapes the public record
-that app/build_db.py already loaded (app/trackva.db) and three LIS files (Bills.csv, History.csv, Summaries.csv).
+that governments/us-va/normalize/build_db.py already loaded (app/trackva.db) and three LIS files (Bills.csv, History.csv, Summaries.csv).
 Writes, under static/data/us-va/:
   v3-bills.json         one row per bill: number, title, outcome, chief patron, topics, final tallies
   v3/bill/<HB1>.json    one bill: summary, chief patron, every history line, every roll call with each member's vote
@@ -7,14 +7,14 @@ Writes, under static/data/us-va/:
   v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids]]})
   v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
 Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
-Run: python3 -I app/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
+Run: python3 -I build/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
 import csv, glob, html, json, os, re, sqlite3, sys
 from collections import defaultdict
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I leaves the script's folder off the path
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'governments', 'us-va', 'normalize'))  # build_db, Virginia's: step 2 of plan.md's order of work ends this
 import build_db  # noqa: E402
 
-D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
+D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'app', 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 
 
 def iso(d):

@@ -1,9 +1,9 @@
 """Districts and parties of current members, from the two chambers' official member lists.
 
-Usage: python3 -I scripts/roster_fetch.py fetch   download the two pages (git-ignored: they carry phone numbers and emails)
-       python3 -I scripts/roster_fetch.py parse   write data/samples/08_rosters/official_districts.csv (id, district, party)
-       python3 -I scripts/roster_fetch.py photos  download each member's official photo named on the two pages (git-ignored)
-       python3 -I scripts/roster_fetch.py check   self-check of the parsers on small made-up pages
+Usage: python3 -I governments/us-va/fetch/roster_fetch.py fetch   download the two pages (git-ignored: they carry phone numbers and emails)
+       python3 -I governments/us-va/fetch/roster_fetch.py parse   write data/samples/08_rosters/official_districts.csv (id, district, party)
+       python3 -I governments/us-va/fetch/roster_fetch.py photos  download each member's official photo named on the two pages (git-ignored)
+       python3 -I governments/us-va/fetch/roster_fetch.py check   self-check of the parsers on small made-up pages
 
 Why: LIS's Members.csv has no district, and campaign filings are a poor stand-in (a committee can keep its pre-2024
 district number, or leave the field blank). The official lists only hold members serving now, so a member who left
@@ -14,7 +14,7 @@ import csv, html, re, sys, time, urllib.request
 from datetime import date
 from pathlib import Path
 
-W = Path(__file__).resolve().parent.parent
+W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
 RAW = W / "data/samples/08_rosters/raw"
 OUT = W / "data/samples/08_rosters/official_districts.csv"
 PAGES = {

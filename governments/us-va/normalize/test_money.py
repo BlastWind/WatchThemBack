@@ -1,11 +1,10 @@
-"""Checks for the money side. Run after a build: python3 -I app/test_money.py"""
+"""Checks for the money side. Run after a build: python3 -I governments/us-va/normalize/test_money.py"""
 import json, re, sqlite3, sys
 from pathlib import Path
 
-W = Path(__file__).resolve().parent.parent
+W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(W / "scripts"))
-sys.path.insert(0, str(W / "app"))
+sys.path[:0] = [str(Path(__file__).resolve().parent), str(W / "raters")]  # -I leaves the script's folder off the path
 import money_load as L, build_money as B  # noqa: E402
 
 # Merging funders the user ruled the same: the group keeps the id with the most dollars; contradictions fail.
@@ -113,10 +112,10 @@ with tempfile.TemporaryDirectory() as d:
         [["1", "2", "different"], ["3", "4", ""], ["5", "6", ""], ["9", "9", "same"]]
 
 # After a build: the page data equals the database.
-assert B.DB.exists(), "run app/build_db.py and app/build_money.py first"
+assert B.DB.exists(), "run governments/us-va/normalize/build_db.py and governments/us-va/normalize/build_money.py first"
 con = sqlite3.connect(f"file:{B.DB}?mode=ro", uri=True)
 money = sorted((B.PAGE / "money").glob("*.json"))
-assert money, "run app/build_money.py first"
+assert money, "run governments/us-va/normalize/build_money.py first"
 members = {i for i, in con.execute("SELECT id FROM member")}
 kinds = dict(con.execute("SELECT id, kind FROM funder"))
 grand = 0
@@ -172,7 +171,7 @@ for name, in con.execute("SELECT name FROM names WHERE kind = 'funder' UNION SEL
     assert not EMAIL.search(name) and not PHONE.search(name), name
 cols = [c[1] for t in ("funder", "campaign_committee", "contribution", "payment") for c in con.execute(f"PRAGMA table_info({t})")]
 assert not [c for c in cols if re.search("zip|address|phone|email|city", c, re.I)], cols
-for p in (W / "scripts/money_load.py", W / "app/build_money.py"):
+for p in (W / "governments/us-va/normalize/money_load.py", W / "governments/us-va/normalize/build_money.py"):
     assert not BANNED.search(p.read_text()), p
 # Spending: each member file's spent total is the database's, no address column was read (SCHED_D_COLS), and a
 # payee flagged as a committee is never an individual.

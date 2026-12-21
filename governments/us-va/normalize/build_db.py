@@ -1,15 +1,15 @@
 """Build app/trackva.db and the page data in app/static/data/us-va/.
 
-Run: python3 -I app/build_db.py
+Run: python3 -I governments/us-va/normalize/build_db.py
 Reads the LIS 2026 bulk CSVs, the topic files in data/axes/energy/final/ and two months of campaign
 finance report headers, as data only. Everything it writes stays inside app/.
 """
 import csv, json, re, sqlite3, sys
 from pathlib import Path
 
-W = Path(__file__).resolve().parent.parent
+W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(W / "scripts"))
+sys.path[:0] = [str(Path(__file__).resolve().parent), str(W / "raters")]  # -I leaves the script's folder off the path
 from build_axes_energy import floor_votes  # noqa: E402  (floor and final passage logic lives there)
 from build_partB import clean, norm, read_csv  # noqa: E402
 import ledger as LG  # noqa: E402  (every merge and topic-tree ruling: data/ledger/rulings.csv)
@@ -26,7 +26,7 @@ DIRECTIONS = W / "data/axes/directions/directions.json"  # cross-subject directi
 DIRECTION_TAGS = W / "data/axes/directions/two_raters/tags.csv"  # optional: (topic, direction) tags two raters agreed on
 WORDING_APPROVED = W / "data/axes/directions/wording_approved.csv"  # directions whose name and sides the user approved
 VOTE_TEST = W / "data/axes/directions/two_raters/vote_test.csv"  # optional: whether votes along each direction hang together
-REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (scripts/topic_registry.py)
+REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (raters/topic_registry.py)
 OFFICIAL = W / "data/samples/08_rosters/official_districts.csv"  # district and party from the chambers' own member lists
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
 REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
@@ -457,7 +457,7 @@ def build():
             for r in csv.DictReader(f):
                 if r["party"]:
                     parties.setdefault(r["member_id"].split("-")[-1], (r["party"], r["district"], "data/money/member_party.csv"))
-    # District and party: the chamber's official member list first (scripts/roster_fetch.py); it holds only members
+    # District and party: the chamber's official member list first (governments/us-va/fetch/roster_fetch.py); it holds only members
     # serving now, so a member who left falls back to campaign filings, checked against the roster further down.
     official = {}
     if OFFICIAL.exists():
@@ -520,7 +520,7 @@ def build():
                     (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))
 
     # shortcut: of the floor votes, final passage only (the last "passed" or "defeated by" line in each chamber,
-    # as scripts/build_axes_energy.py finds it), add second reading and other floor votes when a view needs them.
+    # as governments/us-va/normalize/build_axes_energy.py finds it), add second reading and other floor votes when a view needs them.
     votes, _ = floor_votes({b: i for i, b in enumerate(numbers)}, LIS)
     calls, seen = {}, set()
     for v in votes:
@@ -614,7 +614,7 @@ def build():
 
 if __name__ == "__main__":
     build()
-    sys.path.insert(0, str(W / "app"))  # -I leaves the script's folder off the path
+    sys.path.insert(0, str(W / "build"))
     import export_json
     print("page data: %d topic and %d member files in %s" % (*export_json.export(), export_json.OUT))
-    print("campaign money is a separate step, run after this one: python3 -I app/build_money.py")
+    print("campaign money is a separate step, run after this one: python3 -I governments/us-va/normalize/build_money.py")

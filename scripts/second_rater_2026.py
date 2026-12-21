@@ -12,7 +12,7 @@ A placement is (bill, topic). Comparing the two raters, after rater 1's topics a
   only_rater_1      rater 1 placed it, rater 2 did not
   only_rater_2      rater 2 placed it, rater 1 did not (a new placement: not used unless the user accepts it)
   related           an only_rater_1 / only_rater_2 pair on topics one of which is narrower than the other, same bill
-This is a set-valued judgment (a bill may sit on several topics), which scripts/raters.py's one-answer-per-item
+This is a set-valued judgment (a bill may sit on several topics), which raters/raters.py's one-answer-per-item
 items do not fit; the run keeps that pipeline's parts: a spec with the results, blind raters, agreements applied,
 disagreements to the user, a hand-check sample.
 

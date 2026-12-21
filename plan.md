@@ -335,7 +335,7 @@ There was no way to say one topic is a narrower case of another. And every kind 
 merges, directions, hand-checks) had its own file and code.
 
 What changed. The rule that a topic is a neutral question with two named ends is unchanged.
-1. **The ledger** (`data/ledger/rulings.csv`, `scripts/ledger.py`): every identity and relationship ruling for every
+1. **The ledger** (`data/ledger/rulings.csv`, `raters/ledger.py`): every identity and relationship ruling for every
    kind of entity (funder, topic, person, committee) in one dated, append-only table. Relations: same, different,
    narrower, rename. Each row records who decided (the user, the user accepting one rater, two raters agreeing,
    the agent) and the decision as written. The latest row about a pair wins; earlier rows stay. Builds read only
@@ -351,15 +351,15 @@ What changed. The rule that a topic is a neutral question with two named ends is
    broader topic, at most three levels. A bill sits on the most specific topic that fits and counts toward the
    broader ones. The broader topic's page lists the narrower topics' bills, with "via", and its matrix counts them.
    Member pages still list bills under the topic they were placed on. First run: two raters on 124 candidate pairs
-   (`data/axes/session2026/review/tree/`); `scripts/topic_tree.py apply` adds the agreed ones to the ledger.
-4. **The registry** (`data/registry/topics.json`, `scripts/topic_registry.py`): one list of topics for every
+   (`data/axes/session2026/review/tree/`); `raters/topic_tree.py apply` adds the agreed ones to the ledger.
+4. **The registry** (`data/registry/topics.json`, `raters/topic_registry.py`): one list of topics for every
    jurisdiction and session, each with a permanent id, only ever added to. Folded topics stay with status
    "merged" and merged_into. The build reads topic definitions from it (and checks that it agrees with the
    ledger) and the session's bill placements from `data/axes/session2026/final/assignments.csv`. Before a new
    session or state gets new topic ids, `topic_registry.py nearest` lists the nearest existing topics for each
    proposal, and a rater run decides: same (bills go to the existing topic), narrower or broader (joins the tree),
    or new (gets an id).
-5. **One rater pipeline** (`scripts/raters.py`): a run is a spec (input, what a rater sees, fields and allowed
+5. **One rater pipeline** (`raters/raters.py`): a run is a spec (input, what a rater sees, fields and allowed
    values, how many raters, an optional blind test of items the user already decided) kept with its results.
    `prep` gives neutral item ids and one filled prompt per rater; `final` checks every file, writes agreed.csv,
    disagreements.csv (for the user), blind_test.csv, handcheck.csv (30 agreed items with an empty column for the
@@ -410,7 +410,7 @@ Scripts for fetching, processing, rating and building sit together in `scripts/`
 
 The holes are filled by rulings: two raters where a model can judge, the user where they differ or where the ruling
 moves many records. Rulings are kept apart from stage 2, so a snapshot from 2026 can be rebuilt with 2028's rulings.
-Stage 2 does not exist as a separate thing today: `app/build_db.py` reads raw files and rulings in one step.
+Stage 2 does not exist as a separate thing today: `governments/us-va/normalize/build_db.py` reads raw files and rulings in one step.
 
 ### Files
 
@@ -428,6 +428,18 @@ build/          shared: standard tables + rulings -> database and page data
 app/            the server and the page
 catalog.json    every published snapshot: government, date, address, checksum
 ```
+
+Done on 2026-12-20, behaviour unchanged (full rebuild and every test pass): Virginia's fetch scripts in
+`governments/us-va/fetch/`, its loaders (`build_db.py`, `build_money.py`, `money_load.py` and the two Phase 0 helpers
+they import) in `governments/us-va/normalize/`, the rater pipeline, ledger and decision questions in `raters/`, the
+page-data steps in `build/`; `goal/README.md`, `governments/us-va/record.md` and an empty `catalog.json`. What did
+not move, and why:
+- `data/` stays where it is for now, rulings included. The ledger's 2,876 rows and every rater run record the paths
+  they came from; moving the folders would rewrite that history. New rulings may start in `rulings/` once step 2
+  defines the snapshot.
+- Raw files stay in `data/samples/` (git-ignored): moving them in git would not move them on the user's computer.
+- `scripts/` keeps Phase 0's one-off scripts as the method behind FINDINGS.md.
+- `build/` still imports Virginia's `build_db.py` for paths; step 2 ends that.
 
 Rules that keep it sane:
 - A government's folder may only turn its sources into the standard tables. Anything after that is shared code.
@@ -550,7 +562,7 @@ Decided since (the user, 2026-12-20):
 - **The naming rule is the user's now** (2026-12-20: "I agree with that naming rule ... make sure that the merged
   identifier still maps back to the PAC"): a funder is shown under its organisation's name unless nearly all the
   money came under PAC spellings. Every PAC folded into a funder stays listed on it with its own name, kind and
-  dollars (`merged_from`, `funder_merge`; checked in `app/test_money.py`).
+  dollars (`merged_from`, `funder_merge`; checked in `governments/us-va/normalize/test_money.py`).
 - **Licences.** MIT for the code. CC BY 4.0 for what this project makes (labels, rulings, topic wording). Each
   government's own terms for its facts, recorded in `record.md`. No licence file has been added yet.
 - **The naming rule, final form** (the user on the decision page, 2026-12-20: "always the organization. Just make
@@ -570,7 +582,7 @@ Decided since (the user, 2026-12-20):
   now it holds the page data, and later the dated standard tables.
 - **Answers on the decision page, 2026-12-20** (`data/decide/2026-12-20-virginia/answers.json`):
   - Virginia's state government has five offices whose holders and candidates are Politicians: Governor, Lieutenant
-    Governor, Attorney General, Senator, Delegate (evidence: `scripts/offices_research.py`, `data/offices/us-va/`).
+    Governor, Attorney General, Senator, Delegate (evidence: `governments/us-va/normalize/offices_research.py`, `data/offices/us-va/`).
     Local offices belong to the local governments.
   - Two raters for each of the next runs: spending categories, industry list and PAC labels, re-checking the 240
     funder merges made from names alone, and shown names for the 828 individual donors.

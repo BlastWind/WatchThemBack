@@ -18,7 +18,7 @@ A run is described by a spec (JSON), kept with its results so the run can be rep
   out         the run's folder, relative to the repo root
 Items get neutral ids (i0001 ...) so a rater cannot tell a blind-test item; the key is out/work/key.csv.
 
-Usage: python3 -I scripts/raters.py prep|final <spec.json> <repo root>
+Usage: python3 -I raters/raters.py prep|final <spec.json> <repo root>
   prep   writes out/work/batch_NN.csv and one filled prompt per rater and batch (out/work/prompt_rN_bNN.md)
   final  checks every rater file (out/rater_N/batch_NN.csv), writes out/agreed.csv, out/disagreements.csv
          (empty column for the user), out/blind_test.csv, out/handcheck.csv (a sample of the agreed items with an

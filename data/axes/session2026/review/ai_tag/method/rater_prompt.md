@@ -2,7 +2,7 @@
 
 Date: 2026-12-19. Two raters, blind to each other, by the user's choice ("Nest both, add AI tag", after the agent
 proposed a two-rater run over every topic rather than a keyword match). Subjects are tags (plan.md,
-"Reorganisation, 2026-12-19"): a tagged topic keeps its other subjects. Run by scripts/raters.py with spec.json
+"Reorganisation, 2026-12-19"): a tagged topic keeps its other subjects. Run by raters/raters.py with spec.json
 beside this file. Topics both raters tag are tagged; disagreements go to the user.
 
 ---

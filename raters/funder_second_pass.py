@@ -1,10 +1,10 @@
 """Second pass over funder merges, and the name each merged funder is shown under (the user, 2026-12-20: "there are
 some that are obviously the same"; the shown name is chosen by two raters and the other names are kept).
 
-Why a second pass: the first search (app/build_money.py, near_matches) lists a pair only when the two spellings are
+Why a second pass: the first search (governments/us-va/normalize/build_money.py, near_matches) lists a pair only when the two spellings are
 at least 0.85 alike. "Virginia House Democratic Caucus" and "House Democratic Caucus" score 0.84, so nobody was ever
 asked. This pass compares committees and organisations on their distinctive words instead. It only lists pairs; the
-judging is done by raters through scripts/raters.py (data/money/merge_second_pass/).
+judging is done by raters through raters/raters.py (data/money/merge_second_pass/).
 
   find   <database> <repo root>   pairs.csv (to judge) and known.csv (pairs the user already ruled, for the blind test)
   apply  <repo root> [folder] [items to skip]   add the pairs both raters called the same or different to the ledger

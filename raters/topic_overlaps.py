@@ -8,7 +8,7 @@ Nothing is merged here. Output: data/axes/session2026/review/overlap_candidates.
 exist (review/overlap_suggestions.csv, see review/method/overlap_prompt.md), they are joined into
 review/overlap_review.csv with an empty column for the user's ruling.
 
-Usage: python3 -I scripts/topic_overlaps.py <repo root>
+Usage: python3 -I raters/topic_overlaps.py <repo root>
 """
 import csv, itertools, json, re, sys
 from collections import defaultdict

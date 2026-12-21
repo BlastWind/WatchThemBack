@@ -1,16 +1,16 @@
 """Which elected offices Virginia's campaign finance record names, as evidence for the list of offices whose holders
 and candidates are Politicians of Virginia's state government (plan.md, "Politicians, Office and Election").
 
-Reads the Department of Elections Report.csv files on disk (scripts/money_fetch.py), keeps candidate committees,
+Reads the Department of Elections Report.csv files on disk (governments/us-va/fetch/money_fetch.py), keeps candidate committees,
 and sorts each hand-typed OfficeSought spelling into an office. Writes data/offices/us-va/office_spellings.csv
 (spelling, office, candidate committees) and summary.json. The user agrees the list before anyone is loaded.
 
-Usage: python3 -I scripts/offices_research.py 2024_01 2026_12
+Usage: python3 -I governments/us-va/normalize/offices_research.py 2024_01 2026_12
 """
 import collections, csv, json, re, sys
 from pathlib import Path
 
-W = Path(__file__).resolve().parent.parent
+W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
 RAW = W / "data/samples/01_contributions/raw"
 OUT = W / "data/offices/us-va"
 STATE = ("Governor", "Lieutenant Governor", "Attorney General", "Senator", "Delegate")

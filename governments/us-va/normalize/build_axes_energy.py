@@ -1,7 +1,7 @@
 """Build the input for the axis-finding test on one subject: energy, 2026 regular session
 (plan.md, "How axes are found", step 2 input and step 4 check data).
 
-Run: python3 -I scripts/build_axes_energy.py <worktree root>
+Run: python3 -I governments/us-va/normalize/build_axes_energy.py <worktree root>
 Reads LIS CSVs, the roster and one scorecard CSV as data only. Writes
   data/axes/energy/blind/  energy_bills.csv, README.txt       (all that axis-proposing agents may see)
   data/axes/energy/keys/   energy_rows.csv, scorecard_rows.csv, companions.csv, members.csv

@@ -1,8 +1,8 @@
 # Rater prompt: is one topic a narrower case of the other?
 
 Date: 2026-12-19. Two raters, blind to each other, by the user's agreement to the reorganisation (plan.md,
-"Reorganisation, 2026-12-19"), which named "one two-rater run" for the topic tree. Run by scripts/raters.py with
-spec.json beside this file. Agreed "narrower" pairs go into the ledger (scripts/topic_tree.py apply);
+"Reorganisation, 2026-12-19"), which named "one two-rater run" for the topic tree. Run by raters/raters.py with
+spec.json beside this file. Agreed "narrower" pairs go into the ledger (raters/topic_tree.py apply);
 disagreements go to the user.
 
 ---

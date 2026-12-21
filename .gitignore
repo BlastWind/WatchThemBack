@@ -9,13 +9,13 @@ data/samples/**/raw/
 *.zip
 # Verbatim subset of an original LIS vote file.
 data/samples/03_committee_votes/2024_committee_and_subcommittee_roll_calls.csv
-# Member votes derived from original LIS vote files (scripts/build_axes_energy.py regenerates them).
+# Member votes derived from original LIS vote files (governments/us-va/normalize/build_axes_energy.py regenerates them).
 data/axes/**/20[0-9][0-9]_csv/
 # Working pieces from axis tests: batch copies of LIS summaries and made-up labels.
 data/axes/**/work/
-# Built by app/build_db.py from the LIS bulk files.
+# Built by governments/us-va/normalize/build_db.py from the LIS bulk files.
 app/trackva.db
-# Built by app/build_db.py (page data derived from the LIS files) and by npm (compiled TypeScript, packages).
+# Built by governments/us-va/normalize/build_db.py (page data derived from the LIS files) and by npm (compiled TypeScript, packages).
 app/static/data/
 app/static/app.js
 app/decide/decide_page.js

@@ -1,6 +1,6 @@
 # Campaign money: the rules as run, what was measured, what was not verified
 
-Run on 2026-12-17 by `app/build_money.py` with the rules in `scripts/money_load.py`. Inputs are in `SOURCES.md`.
+Run on 2026-12-17 by `governments/us-va/normalize/build_money.py` with the rules in `governments/us-va/normalize/money_load.py`. Inputs are in `SOURCES.md`.
 Numbers below are from `measurements.json`, which the build rewrites each time. No model judged any record here: every
 step is a fixed rule. Every match and every funder group carries the status "matched by rule, not checked by a person".
 
@@ -161,17 +161,17 @@ Congress / Virginia ...", "Friends of", "to elect": candidate; "PAC", a word end
 
 - `app/trackva.db`: tables `funder`, `campaign_committee`, `contribution`, and rows of kind 'funder' in `names` (one
   per spelling, dated from its first gift, source = the monthly file and report id of that gift). The build drops and
-  recreates only these. `app/build_db.py` deletes the whole database and `app/static/data/`, so run this after it.
+  recreates only these. `governments/us-va/normalize/build_db.py` deletes the whole database and `app/static/data/`, so run this after it.
 - `app/static/data/money/<member id>.json` (144 files) and `app/static/data/funder/<funder id>.json` (1,388 files,
-  every funder in some member's top 25). Written from the database, and `app/test_money.py` checks they agree.
+  every funder in some member's top 25). Written from the database, and `governments/us-va/normalize/test_money.py` checks they agree.
 - Review files in this folder, listed in `SOURCES.md`.
 
 ## Rebuild
 
-    python3 -I scripts/money_fetch.py 2024_01 2026_12   # only fetches files not on disk
-    python3 -I app/build_db.py
-    python3 -I app/build_money.py
-    python3 -I app/test_money.py
+    python3 -I governments/us-va/fetch/money_fetch.py 2024_01 2026_12   # only fetches files not on disk
+    python3 -I governments/us-va/normalize/build_db.py
+    python3 -I governments/us-va/normalize/build_money.py
+    python3 -I governments/us-va/normalize/test_money.py
 
 ## Merging funders the user ruled the same (added 2026-12-18)
 
@@ -180,7 +180,7 @@ Congress / Virginia ...", "Friends of", "to elect": candidate; "PAC", a word end
   and wine wholesalers, Land Title and Maritime associations, two people with different surnames, a Jr.). They
   are in `held_back_pairs_2026-12-18.csv` with the reason and an empty column; they stay undecided until the user
   answers. That reading was one model's judgment, not checked. The other 480 are marked "same (user, 2026-12-18)".
-- `app/build_money.py` reads the rulings (`rulings`, `merge_plan`). "Same" pairs are joined in groups (if A is
+- `governments/us-va/normalize/build_money.py` reads the rulings (`rulings`, `merge_plan`). "Same" pairs are joined in groups (if A is
   B and B is C, all three are one funder). The id kept is the one with the most dollars; its kind is kept. Every
   other id in the group is recorded in the `funder_merge` table (from, into, ruling), and its spellings become
   names of the kept funder. A pair ruled "different" that would end up inside one group stops the build.
@@ -209,7 +209,7 @@ started only from the 300 funders with the most dollars, so a merge that moved f
 pairs at every rebuild, and pairs of two smaller funders were never compared. `near_matches` now:
 - starts from every named funder (the under-$100 aggregate excepted), each pair listed once, the funder with more
   dollars as A, sorted by A's dollars and then B's, so the review can stop where the amounts stop mattering;
-- spells out common abbreviations before comparing (`ABBREV` in `app/build_money.py`: VA = Virginia, Assoc / Assn =
+- spells out common abbreviations before comparing (`ABBREV` in `governments/us-va/normalize/build_money.py`: VA = Virginia, Assoc / Assn =
   Association, Intl = International and a few more). This is for finding pairs only; it never groups anything. The
   spelling ratio is the higher of the names with and without abbreviations spelled out;
 - compares people word by word: the same number of words, and each word equal or close (difflib ratio at least 0.8
@@ -271,7 +271,7 @@ different rulings; 1,234 ids merge into 642 funders; no contradiction; nothing l
 
 The user asked for two raters on the same-name people kept apart by default ("The main thing being checking for
 uniqueness of name"). 146 pairs were still apart (the other 3 of the 149 had been joined by other rulings). Two
-blind raters (`scripts/raters.py`, `same_name_raters/method/`) saw only the two names and dollar totals, no ZIP
+blind raters (`raters/raters.py`, `same_name_raters/method/`) saw only the two names and dollar totals, no ZIP
 codes or ids, and judged how distinctive the name is (the user's rule of 2026-12-18). Both said same on 72, both
 different on 51, and they split on 23. The 72 are now "same" in `possible_same_funder.csv` and the ledger; the 51
 and the 23 splits stay apart (when in doubt, different). Weak points: a name's rarity was judged by a model from the
@@ -281,7 +281,7 @@ identical dollar totals. `same_name_raters/handcheck.csv` holds 30 agreed pairs 
 ## Committees and organisations, second pass (2026-12-20)
 
 The user: "there may be worth a different two-rater pass over the funder name merge, because right now there are
-some ones that are obviously the same." Files: `merge_second_pass/`; code: `scripts/funder_second_pass.py`.
+some ones that are obviously the same." Files: `merge_second_pass/`; code: `raters/funder_second_pass.py`.
 
 Why they were missed: the first search lists a pair only when the two spellings are at least 0.85 alike. "Virginia
 House Democratic Caucus" and "House Democratic Caucus" score 0.84, so the pair was never put to anyone. Nobody had
@@ -293,7 +293,7 @@ similar. Two funders are listed when any of their spellings have the same distin
 the other's (a single word counts only as the other's first word, five letters or more). 437 pairs, plus 33 already
 ruled and left out. This only lists pairs; it groups nothing.
 
-The raters: two, blind, through `scripts/raters.py` (`method/spec.json`, `method/rater_prompt.md`). They saw the two
+The raters: two, blind, through `raters/raters.py` (`method/spec.json`, `method/rater_prompt.md`). They saw the two
 names, each one's kind and dollars and why the pair was listed. Rater 1 ran on the session's model and rater 2 on a
 different model. 75 organisation pairs the user had ruled personally were mixed in unmarked.
 
@@ -321,7 +321,7 @@ Weak points:
   listed, and neither is a pair that shares no distinctive word (a company under an old name).
 - Agreement between two raters is not an accuracy rate. The blind test covers pairs the first search found, which
   are easier than these.
-- Not rebuilt: the database and the pages still show the old groups until `app/build_money.py` is run.
+- Not rebuilt: the database and the pages still show the old groups until `governments/us-va/normalize/build_money.py` is run.
 
 ### The name a funder is shown under
 
@@ -329,7 +329,7 @@ The user: "the name that you pick out to be the one to represent all of them, wh
 two-rater system again to decide on ... but you should remember what are the other ways that they're named."
 Until now the shown name was the most used spelling. `names` lists every funder that will have two or more
 spellings once the ledger's merges apply: 1,560, of which 732 are committees and organisations ($69.6M) and 828 are
-individuals ($4.7M). `app/build_money.py` (`shown_name`) now shows the spelling in `data/money/shown_names.csv` when
+individuals ($4.7M). `governments/us-va/normalize/build_money.py` (`shown_name`) now shows the spelling in `data/money/shown_names.csv` when
 there is one for the funder or for a funder merged into it, and otherwise the most used spelling as before. Every
 other spelling stays on the funder: the names table, and `spellings` and `merged_from` on its page.
 
@@ -354,7 +354,7 @@ Weak points:
 - A pick is stored against the funder's id and applies only while that spelling is still one of the funder's own, so
   a later merge cannot attach a name to the wrong funder; it then falls back to the most used spelling.
 - The shown-name rulings are in `shown_names.csv`, not in the ledger, which has no relation for them.
-- Not rebuilt: nothing on the site changes until `app/build_money.py` is run.
+- Not rebuilt: nothing on the site changes until `governments/us-va/normalize/build_money.py` is run.
 
 ### The unsettled pairs again, with web search (2026-12-20)
 
@@ -378,7 +378,7 @@ companies at one address (Emerson Companies and Emerson Ventures) rests on a sha
 ### What waits for the user, and where
 
 The decision page on the user's computer (`app/decide/README.md`; the questions are written by
-`scripts/decide.py` and kept as asked in `merge_second_pass/decide/queues/`, the answers in `decide/answers.json`). 146 questions:
+`raters/decide.py` and kept as asked in `merge_second_pass/decide/queues/`, the answers in `decide/answers.json`). 146 questions:
 1 rule (what share of the money counts as "nearly all" for showing a PAC's name), 51 pairs (20 splits, 25 both
 unsure, 6 held), 6 earlier "different" rulings that the 23 held-back pairs would overturn, and 88 name splits.
 Answers are saved as they are clicked. Writing them from `answers.json` into the ledger and `shown_names.csv` is
@@ -402,7 +402,7 @@ The user answered 8 questions on the decision page (all "same": the Comstock pai
 Electric PAC pairs, SEIU's Committee on Political Education twice, Ghazala Hashmi's two committees) and gave the
 naming rule in a note: "always the organization. Just make sure the children organizations are recorded. Also, if
 the PAC is in the name and is the parent organization, definitely still record it as such." The 8 went to the ledger
-as the user's (`scripts/decide.py apply`). Then: "For the rest, I would like you to use one more rater that is web
+as the user's (`raters/decide.py apply`). Then: "For the rest, I would like you to use one more rater that is web
 search enabled to make a single conclusion."
 
 One rater with web search (`merge_second_pass/final_rater/`), not blind: it saw what the earlier raters said and the
@@ -428,17 +428,17 @@ Weak points:
 - Names: some picks are an abbreviation or odd capitals because no better spelling was offered ("VPTA", "vhca",
   "VOTEVETS"); one Forestry PAC may sit in a wrong merge (the rater's note on item i0124 of `final_rater/names`).
 - `final_rater/pairs/handcheck.csv` and `final_rater/names/handcheck.csv` hold 30 rows each with an empty column.
-- Not rebuilt: the site shows none of this until `app/build_money.py` runs.
+- Not rebuilt: the site shows none of this until `governments/us-va/normalize/build_money.py` runs.
 
 ## Spending: what the members' campaign committees paid out (2026-12-20)
 
 Schedule D (payments made) for 2024_01 to 2026_12, fetched from the Department of Elections bulk folder
-(`python3 -I scripts/money_fetch.py 2024_01 2026_12 ScheduleD.csv`: 36 files, 88 MB, one request a second; logged
-in `fetch_log.csv`). `app/build_money.py` keeps the lines of the same reports as the gifts: the latest version of
+(`python3 -I governments/us-va/fetch/money_fetch.py 2024_01 2026_12 ScheduleD.csv`: 36 files, 88 MB, one request a second; logged
+in `fetch_log.csv`). `governments/us-va/normalize/build_money.py` keeps the lines of the same reports as the gifts: the latest version of
 each report of a member's matched candidate committee. Table `payment`; each member's `money/<id>.json` has `spent`.
 - 68,454 payments, $105,094,291.57; 130 source rows malformed and counted, not loaded.
 - Only names, dates, amounts and the stated purpose are read; the payee's address, city and ZIP are never read
-  (`money_load.SCHED_D_COLS`, checked in `app/test_money.py`).
+  (`money_load.SCHED_D_COLS`, checked in `governments/us-va/normalize/test_money.py`).
 - `payee_committee`: the payee's name, normalised as donor names are, equals a registered committee's name. 3,795
   payments, $20.5M. This undercounts: "Republican Commonwealth Leadership PAC" does not match its registered name.
   Matching payees to committees, and the payees to the funder ids, is still to do.

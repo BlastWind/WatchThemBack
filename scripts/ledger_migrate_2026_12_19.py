@@ -1,4 +1,4 @@
-"""One-off (2026-12-19): move every ruling made so far into the ledger (scripts/ledger.py).
+"""One-off (2026-12-19): move every ruling made so far into the ledger (raters/ledger.py).
 
 Funders: the decisions in data/money/possible_same_funder.csv. A decision that replaced an earlier one
 ("..., was different (...)") becomes two rows, the earlier first, so the change stays visible.
@@ -12,7 +12,7 @@ Run once on an empty ledger: python3 -I scripts/ledger_migrate_2026_12_19.py <re
 import csv, sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path[:0] = [str(Path(__file__).resolve().parent), *(str(Path(__file__).resolve().parents[1] / d) for d in ('raters', 'governments/us-va/normalize'))]  # moved there 2026-12-20
 import ledger  # noqa: E402
 
 

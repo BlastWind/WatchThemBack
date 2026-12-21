@@ -9,16 +9,16 @@ subjects of topics folded into it (from the ledger).
            ledger's merges. Refuses to overwrite an existing registry.
   nearest  the check before a new topic gets an id: for each proposed topic in a JSON file ({"topics": [{id,
            question, end_a, end_b}]}), list the registry topics nearest to it by shared words into a CSV, for a
-           rater run (scripts/raters.py) that decides same / narrower / broader / new. A proposal gets an id only
+           rater run (raters/raters.py) that decides same / narrower / broader / new. A proposal gets an id only
            as "new"; otherwise its bills go to the existing topic, or it joins the tree.
 
   tag      add a subject tag to topics, from a rater run's agreed.csv: every row whose field has the value gets the
            tag (and the subject is added to the registry's list if new). The reason is kept per topic in
            tag_basis. Only adds; a tag is never removed here.
 
-Usage: python3 -I scripts/topic_registry.py build <repo root>
-       python3 -I scripts/topic_registry.py tag <repo root> <slug> <name> <agreed.csv> <field> <value> <basis>
-       python3 -I scripts/topic_registry.py nearest <repo root> <proposals.json> <out.csv> [k]
+Usage: python3 -I raters/topic_registry.py build <repo root>
+       python3 -I raters/topic_registry.py tag <repo root> <slug> <name> <agreed.csv> <field> <value> <basis>
+       python3 -I raters/topic_registry.py nearest <repo root> <proposals.json> <out.csv> [k]
 """
 import csv, json, sys
 from pathlib import Path
