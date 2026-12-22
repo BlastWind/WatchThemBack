@@ -33,7 +33,7 @@ evidence search, 2026-12-21". The prompts and settings as run are in `us-va/fund
 | inputs | code, `governments/us-va/normalize/evidence_inputs.py` | each funder's gifts to every committee, its bills' votes and vetoes, gifts of $5,000 or more within 120 days after a vote; bills and issues several funders share; the first pass's notes, without its kind and industry |
 | ask | Haiku | the name the press uses; two or three starting searches, one blank each; two per shared fight, one for each side |
 | search | code, `raters/search.py` | Hound's search tool only, one at a time, 3 to 6 seconds apart |
-| pages | code, `raters/pages.py` | robots.txt first, as "research-client", one request a second; a refusal is final and the next result is opened instead |
+| pages | code, `raters/pages.py` | robots.txt first, as "research-client", one request a second to any one site, up to 8 sites at a time (since 2026-12-22; one page at a time before); a refusal is final and the next result is opened instead |
 | write | Haiku, files only | claims with an address and an exact quote; up to three follow-up searches |
 | finish | Haiku, files only | only where a follow-up brought a page or code could not find a quote |
 | check | Haiku, files only | blind to the writer's kind and industry and to the first pass; judges each claim, tries to disprove the main one, picks the industry |

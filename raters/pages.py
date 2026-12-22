@@ -2,7 +2,7 @@
 
 <hound python> is "$(uv tool dir)/hound-mcp/bin/python": its trafilatura and pypdfium2 read the text out of a page or a PDF.
 None of Hound's own fetching is used. Rules (AGENTS.md): we say we are "research-client", read robots.txt first, send
-one request a second (or what the site's Crawl-delay asks), and take a refusal, a 403 or a block page as final.
+one request a second to any one site (or what its Crawl-delay asks) with up to 8 sites open at a time, and take a refusal, a 403 or a block page as final.
 
 urls.csv needs a `url` column. <folder>/index.csv (committed) gets one row per address: url, final_url, date, status,
 file, title, outlet, published, chars. <folder>/text/ (git-ignored) holds the text. An address already in the index is
@@ -12,7 +12,8 @@ If every page fails with CERTIFICATE_VERIFY_FAILED, this computer's network adds
 Never turn checking off: name the certificates the computer trusts, for example
   export SSL_CERT_FILE="$(python3 -c 'import ssl; print(ssl.get_default_verify_paths().cafile)')"
 """
-import csv, datetime, hashlib, ipaddress, json, re, signal, socket, sys, time, urllib.error, urllib.request
+import collections, contextlib, csv, datetime, fcntl, hashlib, ipaddress, json, re, signal, socket, sys, tempfile, time, urllib.error, urllib.request
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
@@ -20,6 +21,7 @@ W = Path(__file__).resolve().parents[1]
 UA = "research-client"
 COLS = ["url", "final_url", "date", "status", "file", "title", "outlet", "published", "chars"]
 MAX_BYTES, MIN_CHARS, MAX_DELAY, MAX_SECONDS = 8_000_000, 400, 30, 90
+WORKERS = 8  # sites open at a time (the user, 2026-12-22)
 NEVER = {"vpap.org": "not loaded in bulk (AGENTS.md)", "vertexaisearch.cloud.google.com": "a search redirect, not a page"}
 # A site that refuses AI agents by name refuses us (the user, 2026-12-20, plan.md). The question "keep using VPM, WRIC
 # and Virginia Business, which name only training crawlers?" is on the decision page; until it says keep, they count too.
@@ -101,8 +103,29 @@ def public(url):
         all(ipaddress.ip_address(i[4][0].split("%")[0]).is_global for i in socket.getaddrinfo(u.hostname, None))
 
 
-def get(url):
-    """(status, headers, body). One request, then a second's pause."""
+def site(url):
+    """www.example.com and news.example.com count as one site."""
+    return ".".join((urlsplit(url).hostname or "").split(".")[-2:])
+
+
+@contextlib.contextmanager
+def alone(name):
+    """One holder at a time on this computer: two workers can meet at one site through a redirect."""
+    folder = Path(tempfile.gettempdir()) / "research-client-locks"
+    folder.mkdir(exist_ok=True)
+    with open(folder / hashlib.sha1(name.encode()).hexdigest(), "w") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)  # let go when the file closes
+        yield
+
+
+def get(url, wait=0):
+    """(status, headers, body). The site is ours alone for the wait, the one request and a second's pause."""
+    with alone(site(url)):
+        time.sleep(wait)
+        return request(url)
+
+
+def request(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/pdf,text/plain,*/*;q=0.5"})
     try:
         with OPENER.open(req, timeout=20) as r:
@@ -160,8 +183,7 @@ def fetch(url, cache, exempt):
             if no:
                 return row | {"status": f"refused: {no}"}, ""
             delay = min(group_for(groups, UA)["delay"], MAX_DELAY)
-            time.sleep(max(0, delay - 1))
-            status, head, body = get(here)
+            status, head, body = get(here, max(0, delay - 1))
             if status in (301, 302, 303, 307, 308) and head.get("Location"):
                 row["final_url"] = urljoin(here, head["Location"])
                 continue
@@ -196,26 +218,39 @@ def too_slow(*_):
     raise TimeoutError(f"no answer within {MAX_SECONDS} seconds")
 
 
-def main(urls_csv, folder):
+def open_site(urls, folder):
+    """One worker process, one site's addresses in turn; each row is written as soon as it is known."""
     signal.signal(signal.SIGALRM, too_slow)  # a site that sends a few bytes at a time never trips the socket's own limit
-    with open(urls_csv, encoding="utf-8", newline="") as f:
-        urls = list(dict.fromkeys(r["url"] for r in csv.DictReader(f)))
-    have = read_index(folder)
-    left = [u for u in urls if u not in have or have[u]["status"].startswith("failed")]
-    (folder / "text").mkdir(parents=True, exist_ok=True)
-    index, cache, exempt = folder / "index.csv", {}, exempt_hosts()
-    print(len(left), "pages to open", flush=True)
-    if not index.exists():
-        index.write_text(",".join(COLS) + "\n")
-    for n, url in enumerate(left, 1):
+    cache, exempt = {}, exempt_hosts()
+    for url in urls:
         signal.alarm(MAX_SECONDS)
         row, text = fetch(url, cache, exempt)
         signal.alarm(0)
         if text:
             (folder / "text" / row["file"]).write_text(text, encoding="utf-8")
-        with open(index, "a", encoding="utf-8", newline="") as f:
+        with alone(str(folder.resolve())), open(folder / "index.csv", "a", encoding="utf-8", newline="") as f:
             csv.DictWriter(f, COLS, lineterminator="\n").writerow(row)
-        print(f"{n}/{len(left)} {row['status'][:70]} {row['chars']} {url[:110]}", flush=True)
+        print(f"{row['status'][:70]} {row['chars']} {url[:110]}", flush=True)
+    return len(urls)
+
+
+def main(urls_csv, folder):
+    with open(urls_csv, encoding="utf-8", newline="") as f:
+        urls = list(dict.fromkeys(r["url"] for r in csv.DictReader(f)))
+    have = read_index(folder)
+    left = [u for u in urls if u not in have or have[u]["status"].startswith("failed")]
+    (folder / "text").mkdir(parents=True, exist_ok=True)
+    index, sites = folder / "index.csv", collections.defaultdict(list)
+    for u in left:
+        sites[site(u)].append(u)
+    print(len(left), "pages to open on", len(sites), "sites", flush=True)
+    if not index.exists():
+        index.write_text(",".join(COLS) + "\n")
+    done = 0
+    with ProcessPoolExecutor(WORKERS) as pool:  # the sites with most pages first, so none is left alone at the end
+        for job in as_completed([pool.submit(open_site, us, folder) for us in sorted(sites.values(), key=len, reverse=True)]):
+            done += job.result()
+            print(f"== {done}/{len(left)} opened", flush=True)
 
 
 if __name__ == "__main__":

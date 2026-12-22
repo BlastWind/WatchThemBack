@@ -1,5 +1,5 @@
 """Checks of the evidence pipeline that need no network: python3 -I raters/test_evidence.py"""
-import json, sys, tempfile
+import json, sys, tempfile, threading, time
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
@@ -10,6 +10,7 @@ import pages as P  # noqa: E402
 import run_claude as R  # noqa: E402
 import search as S  # noqa: E402
 import verify as Q  # noqa: E402
+REQUEST = P.request  # test_never_opened replaces it
 
 
 def test_quotes():
@@ -66,16 +67,16 @@ def test_robots():
 
 
 def test_never_opened():
-    P.get = lambda url: (_ for _ in ()).throw(AssertionError("a request was sent"))
+    P.request = lambda url: (_ for _ in ()).throw(AssertionError("a request was sent"))
     P.socket.getaddrinfo = lambda host, port: [(0, 0, 0, "", ("127.0.0.1" if host == "inside.example" else "93.184.216.34", 0))]
     assert P.fetch("https://www.vpap.org/donors/1", {}, ())[0]["status"].startswith("not opened: vpap.org")
     assert P.fetch("http://inside.example/", {}, ())[0]["status"] == "not opened: not a public web address"
     refusing = {"x.org": P.parse_robots("User-agent: *\nDisallow: /")}
     assert P.fetch("https://x.org/a", refusing, ())[0]["status"].startswith("refused: robots.txt")
     sent = []
-    P.get = lambda url: sent.append(url) or (403, {}, b"")
+    P.request = lambda url: sent.append(url) or (403, {}, b"")
     assert P.fetch("https://y.org/a", {"y.org": {}}, ())[0]["status"] == "refused: 403" and sent == ["https://y.org/a"]
-    P.get = lambda url: (302, {"Location": "https://x.org/b"}, b"")  # a redirect is no way round another site's robots.txt
+    P.request = lambda url: (302, {"Location": "https://x.org/b"}, b"")  # a redirect is no way round another site's robots.txt
     assert P.fetch("https://y.org/a", refusing | {"y.org": {}}, ())[0]["status"].startswith("refused: robots.txt")
 
 
@@ -151,6 +152,25 @@ def test_runner():
     assert R.out_of(Path("x/work/prompt_r1_b01.md"), "json") == Path("x/rater_1/batch_01.json")
     assert R.flags(None, Path("x")) == ["--allowedTools", R.TOOLS, "--disallowedTools", "Bash"]  # older specs run as before
     assert not {"WebSearch", "WebFetch", "Bash"} & set(",".join(R.flags("Read,Write", Path("/x/rater_1/b.json"))).split(","))
+
+
+def test_one_request_a_second_per_site():
+    begun, was = [], P.OPENER
+
+    class Fake:
+        def open(self, req, timeout):
+            begun.append((P.site(req.full_url), time.monotonic()))
+            raise P.urllib.error.HTTPError(req.full_url, 404, "", {}, None)
+    P.OPENER, P.request = Fake(), REQUEST
+    try:
+        jobs = [threading.Thread(target=P.get, args=(u,)) for u in ("https://www.a.test/1", "https://news.a.test/2", "https://b.test/1", "https://c.test/1")]
+        [j.start() for j in jobs]
+        [j.join() for j in jobs]
+    finally:
+        P.OPENER = was
+    first, second = sorted(t for s, t in begun if s == "a.test")
+    assert second - first >= 1, "two requests to one site within a second"
+    assert max(t for s, t in begun if s != "a.test") - min(t for _, t in begun) < 0.9, "different sites must not wait for each other"
 
 
 if __name__ == "__main__":

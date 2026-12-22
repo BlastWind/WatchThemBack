@@ -1,7 +1,7 @@
 # Sources of the evidence pages, Virginia
 
 - Web pages: `pages/index.csv` lists every address asked for, the date and the site's answer. Fetched as "research-client",
-  robots.txt read first, one request a second (`raters/pages.py`). The saved text is not published.
+  robots.txt read first, one request a second to any one site (`raters/pages.py`). The saved text is not published.
 - Web searches: `searches.jsonl`, with the date and the engines that answered (Startpage, Yandex, Yahoo and Google through
   Hound, `raters/search.py`).
 - Gifts: the Department of Elections' bulk files, already loaded (`data/samples/01_contributions/SOURCES.md`).
