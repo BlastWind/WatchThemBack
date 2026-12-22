@@ -122,7 +122,7 @@ export const icon = (name: string): SVGElement => s('svg', { class: 'ic', viewBo
 
 // ---- members ----
 export const title = (m: Member): string => (m.body === 'House' ? 'Del. ' : 'Sen. ') + m.name;
-const initials = (name: string): string => name.replace(/"[^"]*"/g, '').split(/[\s-]+/).filter(w => /^[A-Z]/.test(w) && w.length > 2).map(w => w[0]).slice(0, 2).join('');
+export const initials = (name: string): string => name.replace(/"[^"]*"/g, '').split(/[\s-]+/).filter(w => /^[A-Z]/.test(w) && w.length > 2).map(w => w[0]).slice(0, 2).join('');
 /** A member's face in a ring of their party's colour. The party letter is always in the text beside or under it. */
 export function face(m: Member, opts: { link?: boolean; note?: string } = {}): HTMLElement {
   const label = title(m) + ' (' + m.party + ')' + (opts.note ? ', ' + opts.note : '');

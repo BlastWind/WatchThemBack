@@ -3,6 +3,7 @@
 // Nothing here carries a donor's dollars through a committee, because money mixes there.
 import type { Net, NodeId, Dollars } from './v3graph.js';
 
+/** Whoever has a face on the page: a member's id, or the politician id of someone who ran for a statewide office. */
 export type MemberId = string;
 /** A box on the page: 'me' (the centre), '<column>:<name id>', 'm:<member id>' (a face) or 'g:<chamber>-<party>'. */
 export type Key = string;
@@ -36,7 +37,7 @@ export interface Centre { ids: NodeId[]; name: string; note: string; paidIn: Pay
 /** One name in the middle. A funder: who paid it, it, the committees it paid, the members. A politician: who paid the payers, the payers, them. */
 export function around(net: Net, c: Centre, members: Set<MemberId>, first: (col: string) => number): Scene {
   const nodes = net.graph.nodes, own = new Set(c.ids), at = (id: NodeId): number => net.byId.get(id) ?? -1;
-  const memberOf = (id: NodeId): MemberId => { const m = nodes[at(id)]?.member_id || ''; return members.has(m) ? m : ''; };
+  const memberOf = (id: NodeId): MemberId => { const n = nodes[at(id)], m = n?.member_id || n?.politician_id || ''; return members.has(m) ? m : ''; };
   const others = (ps: Payment[]): Payment[] => ps.filter(p => !own.has(p.id)); // between a politician's own committees: moved, not given
   const paidIn = others(c.paidIn), paidOut = others(c.paidOut), payers = top('in', paidIn, first('in'));
   const me: Row = { key: 'me', kind: 'name', id: c.ids[0], name: c.name, note: c.note, amount: Math.max(sum(paidIn.map(p => p.amount)), sum(paidOut.map(p => p.amount))) };

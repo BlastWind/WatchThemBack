@@ -46,6 +46,8 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   const people = new Set(['m1']), wide = () => 10;
   const giver = around(net, { ids: ['a'], name: 'A', note: '', paidIn: [], paidOut: [pay('d', 100), pay('b', 500)], politician: false }, people, wide);
   assert.deepEqual([[...giver.lit], [...giver.via]], [[['m1', 100]], [['m1', 300]]]); // paid directly, and by a committee it paid: two numbers, never added
+  const governor = indexGraph({ ...net.graph, nodes: net.graph.nodes.map(n => n.id === 'b' ? { ...n, politician_id: 'gov' } : n) });
+  assert.deepEqual([...around(governor, { ids: ['a'], name: 'A', note: '', paidIn: [], paidOut: [pay('d', 100), pay('b', 500)], politician: false }, new Set(['m1', 'gov']), wide).lit], [['m1', 100], ['gov', 500]]); // a statewide candidate has a face, not a row
   const taker = around(net, { ids: ['d', 'e'], name: 'M', note: '', paidIn: [pay('b', 300), pay('c', 400), pay('e', 5000)], paidOut: [], politician: true }, people, wide);
   assert.deepEqual(taker.cols.map(c => c.rows.map(r => [r.key, r.amount])), [[['before:b', 900], ['before:c', 800], ['before:a', 500]], [['in:c', 400], ['in:b', 300]], [['me', 700]]]);
   const { boxes, scale } = place(giver.cols, 600), drawn = bands(giver.links, new Map([...boxes, ['m:m1', { y: 10, h: 20 }]]), scale);

@@ -135,20 +135,48 @@ def politicians():
     return [[s[0], s[1], s[2], [[c, k, ps] for (c, k), ps in s[3].items()]] for s in sorted(seats.values(), key=order)]
 
 
+def statewide(raised):
+    """[id, name, party, dollars raised, [[office, cycle, result, votes, source], ...] latest held first, {governor's act: bills}] for everyone who
+    raised money and ran for Governor, Lieutenant Governor or Attorney General; winners first. The name is the ballot's where there was one."""
+    con = sqlite3.connect(build_db.DB)
+    if not con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'candidacy'").fetchone()[0]:
+        return []
+    acts, out = {}, {}
+    for pid, act, n in con.execute('SELECT politician_id, action, COUNT(DISTINCT bill_id) FROM governor_action GROUP BY 1, 2'):
+        acts.setdefault(pid, {})[act] = n
+    for pid, name, party, office, cyc, result, votes, src, ballot in con.execute("""
+            SELECT p.id, p.name, c.party, o.name, e.cycle, c.result, c.votes, c.result_source,
+                   (SELECT r.candidate FROM result r WHERE r.office_id = o.id AND r.source = c.result_source AND r.votes = c.votes)
+            FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
+            WHERE o.body = 'statewide' ORDER BY c.result = 'election not held yet', c.result = 'won' DESC, e.cycle DESC, c.votes IS NULL, o.name"""):
+        p = out.setdefault(pid, [pid, ballot or name, party, raised.get(pid) or 0, [], acts.get(pid, {})])
+        p[4].append([office, cyc, result, votes, src or ''])
+    return sorted((p for p in out.values() if p[3] > 0), key=lambda p: (p[4][0][2] != 'won', -p[3]))
+
+
 def gifts():
     """{members: [member id], gifts: {funder id: [[index into members, dollars], ...] largest first}, industries: {id: name},
-    industry: {funder id: industry id}} for members of this session."""
+    industry: {funder id: industry id}} for members of this session; statewide: statewide() and gave: the same as gifts for them;
+    extra: [[funder id, name, kind]] for donors who gave to them and to no member. A funder has a file only if it is among some politician's 25 largest."""
     members = [m['id'] for m in json.load(open(os.path.join(D, 'members.json'), encoding='utf-8'))]
     index, out, names, kind = {m: i for i, m in enumerate(members)}, {}, {}, {}
+    raised = dict(sqlite3.connect(build_db.DB).execute('SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY politician_id'))
+    wide = statewide(raised)
+    place, gave, extra = {p[0]: i for i, p in enumerate(wide)}, {}, []
     for path in glob.glob(os.path.join(D, 'funder', '*.json')):
         f = json.load(open(path, encoding='utf-8'))
         to = sorted(([index[g['member_id']], round(g['total'])] for g in f['gave_to'] if g['member_id'] in index), key=lambda e: -e[1])
+        state = sorted(([place[g['politician_id']], round(g['total'])] for g in f['gave_to'] if g['politician_id'] in place), key=lambda e: -e[1])
         if to:
             out[f['id']] = to
-            if f['industry']:
-                kind[f['id']] = f['industry']['id']
-                names[f['industry']['id']] = f['industry']['name']
-    return {'members': members, 'gifts': out, 'industries': names, 'industry': kind}
+        if state:
+            gave[f['id']] = state
+            if not to:
+                extra.append([f['id'], f['name'], f['kind']])
+        if (to or state) and f['industry']:
+            kind[f['id']] = f['industry']['id']
+            names[f['industry']['id']] = f['industry']['name']
+    return {'members': members, 'gifts': out, 'industries': names, 'industry': kind, 'statewide': wide, 'gave': gave, 'extra': sorted(extra)}
 
 
 if __name__ == '__main__':

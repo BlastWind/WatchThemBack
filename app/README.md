@@ -8,4 +8,4 @@ Deploying: the repository is connected to Cloudflare (Workers Builds), which bui
 
 Snapshots: `python3 -I build/snapshot.py make us-va <date>` writes Virginia's standard tables (the record's facts, rulings left out) to app/snapshots/; `python3 -I build/snapshot.py publish us-va <date>` uploads them as a dated GitHub release that is never overwritten and lists it in catalog.json.
 
-- `src/v3money.ts`, `src/v3flow.ts`: the New Money tab (`#/us-va/money`), a trial beside the money web and money paths: donors by kind, then one name in the centre, every member always shown, a profile beside it. `v3flow.ts` holds the layout, tested in `npm test`.
+- `src/v3money.ts`, `src/v3flow.ts`: the New Money tab (`#/us-va/money`), a trial beside the money web and money paths: donors by kind, then one name in the centre, every member and statewide candidate always shown, a profile beside it. `v3flow.ts` holds the layout, tested in `npm test`.

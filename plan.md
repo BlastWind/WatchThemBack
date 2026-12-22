@@ -648,6 +648,9 @@ Decided since (the user, 2026-12-20):
   - Virginia's state government has five offices whose holders and candidates are Politicians: Governor, Lieutenant
     Governor, Attorney General, Senator, Delegate (evidence: `governments/us-va/normalize/offices_research.py`, `data/offices/us-va/`).
     Local offices belong to the local governments.
+  - 2026-12-22, New Money (the user: "leaving out non members is fine, but govennor, AG, etc, should be tracked in the
+    new money"): it shows the sitting members and the candidates for Governor, Lieutenant Governor and Attorney General.
+    People who ran for the legislature and hold no seat, and local candidates, are left out of it.
   - Two raters for each of the next runs: spending categories, industry list and PAC labels, re-checking the 240
     funder merges made from names alone, and shown names for the 828 individual donors.
   - Sites approved: law.lis.virginia.gov and eight news sites (Virginia Mercury, Cardinal News, VPM, Richmond

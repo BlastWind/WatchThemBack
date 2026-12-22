@@ -382,7 +382,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .mband { fill: var(--p, var(--ink-3)); opacity: 0.22; transition: opacity 0.15s; }
 @media (prefers-color-scheme: dark) { .mband { opacity: 0.38; } }
 .pointing .mband { opacity: 0.05; } .pointing .mband.hot { opacity: 0.6; }
-.mcols { position: absolute; inset: 0 236px 0 0; display: flex; justify-content: space-between; }
+.mcols { position: absolute; inset: 0 286px 0 0; display: flex; justify-content: space-between; }
 .mcol { position: relative; width: 24%; min-width: 128px; } .mcol:only-child { width: 38%; }
 .mcol h2, .mwall h2 { font-size: 12px; line-height: 22px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
 .mcol li { position: absolute; left: 0; right: 0; }
@@ -390,7 +390,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .mcol button:hover { border-color: var(--accent); } .mcol button[aria-pressed=true] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 .mcol b { font-size: 12.5px; line-height: 16px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .mcol small { font-size: 11px; line-height: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mcol .rest [data-key] { border-style: dashed; background: var(--canvas); } .mcol .me [data-key] { border: 2px solid var(--ink); } .mcol .me b { white-space: normal; font-size: 14px; line-height: 18px; }
-.mwall { position: absolute; right: 0; top: 0; width: 196px; } .mwall section { padding-bottom: 12px; } .mwall section > div { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px 4px; }
+.mwall { position: absolute; right: 0; top: 0; width: 246px; } .mwall section { padding-bottom: 12px; } .mwall section > div { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px 4px; }
 .mface { position: relative; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: none; }
 .mface .face { width: 100%; opacity: 0.28; filter: grayscale(1); box-shadow: none; transition: opacity 0.2s; }
 .mface.lit .face, .mface.me .face { opacity: 1; filter: none; box-shadow: 0 0 0 2px var(--ring); } .mface.me .face { box-shadow: 0 0 0 2px var(--ring), 0 0 0 4px var(--ink); }
