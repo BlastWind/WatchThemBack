@@ -1,12 +1,13 @@
-// New Money: one page to follow money between groups and on to the politicians: every member, and the elected Governor, Lieutenant Governor and Attorney General. All are always on the page, lit when the
-// picture's money reaches them; groups come a few at a time. A click opens a profile beside the picture; "Follow the money" puts
-// that name in the centre. Where the boxes and bands go: v3flow.ts. Each band is one payment total, never a donor's dollars traced through a committee.
-import { h, s, flat, initials, db, get, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, here, evidence,
+// New Money: donors as bubbles on one side, every elected politician on the other. No lines: pointing at a donor puts the politicians in the order of
+// what it gave them and makes the bubbles it paid glow; pointing at a politician makes the bubbles that gave to them glow. A kind of donor opens into its donors.
+// Where bubbles and faces go: v3flow.ts. Each amount is one payment total, never a donor's dollars traced through a committee.
+import type * as MotionLib from 'motion';
+import { h, flat, initials, db, get, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, here, evidence, seg,
   govHref, memberHref, politicianHref, funderHref, sourceVotes, type FunderPage, type Kid, type Member, type View } from './v3lib.js';
 import { network, nameBox, kindOf, sourcePayments, NOTE, type NodePage, type Row as PaidRow } from './v3paths.js';
 import { evidenceView } from './v3web.js';
-import { resolveNodes, step, type Dollars, type GraphNode, type Net, type NodeId } from './v3graph.js';
-import { addUp, around, byName, bands, faceKey, heightFor, place, top, HEAD, type Box, type Key, type Link, type MemberId, type Payment, type Row, type Scene } from './v3flow.js';
+import { resolveNodes, type Dollars, type GraphNode, type Net, type NodeId } from './v3graph.js';
+import { addUp, byName, fitCell, nest, type Circle, type Key, type MemberId } from './v3flow.js';
 
 type IndustryId = string;
 export interface GiftsDTO { members: MemberId[]; gifts: Record<NodeId, [member: number, amount: Dollars][]>; industries?: Record<IndustryId, string>; industry?: Record<NodeId, IndustryId>;
@@ -20,18 +21,12 @@ export type Person = Member | Statewide;
 type Donor = [id: NodeId, name: string, kind: string];
 /** What a click opens. */
 export type Entity = { tag: 'member'; m: Member } | { tag: 'statewide'; p: Statewide } | { tag: 'name'; id: NodeId; name: string } | { tag: 'industry'; id: IndustryId; name: string };
-type Shown = (first: (col: string) => number) => Scene;
-interface Picture { name: string; lede: Kid; scene: Shown; open: Entity | null; politician?: boolean }
-
-const FIRST = 10, MORE = 15;
 export const INDUSTRY = 'industry-';
 export type { NodePage };
 const moneyHref = (id = ''): string => govHref('money' + (id ? '/' + encodeURIComponent(id) : ''));
-const go = (id: string): void => { location.hash = moneyHref(id); };
 const since = (): string => 'since ' + db.site.period.from.slice(0, 4);
-const groupKey = (m: Person): Key => 'g:' + m.body + '-' + m.party;
 
-// ---- the donors by industry, for the first two pictures ----
+// ---- the donors by industry ----
 const OTHER: Record<string, [IndustryId, string]> = { individual: ['people', 'People'], 'political committee': ['committees', 'Political committees'] };
 const NONE: [IndustryId, string] = ['none', 'Not labelled by us'];
 export const industryOf = (g: GiftsDTO, f: Donor): [IndustryId, string] => { const id = g.industry?.[f[0]]; return id && g.industries?.[id] ? [id, g.industries[id]] : OTHER[f[2]] || NONE; };
@@ -42,36 +37,9 @@ const total = (xs: [unknown, Dollars][]): Dollars => xs.reduce((a, [, x]) => a +
 
 export const donorsOf = (g: GiftsDTO, wide: Statewide[]): Donor[] => [...db.site.funders.map((f): Donor => [f[0], f[1], f[2]]), ...(g.extra || [])].filter(f => giftsOf(g, wide, f).length > 0);
 
-function everyone(g: GiftsDTO, wide: Statewide[]): Picture {
-  const known = donorsOf(g, wide).map(f => ({ of: industryOf(g, f), to: giftsOf(g, wide, f) })), named = addUp(known.flatMap(r => r.to.map(([m, x]): [MemberId, Dollars] => [m.id, x])));
-  // A donor has a file only when it is one of somebody's 25 largest. What everyone else gave is one row, so the picture adds up to what was raised.
-  const left = [...db.site.members, ...wide].map((m): [Person, Dollars] => [m, (m.raised || 0) - (named.get(m.id) || 0)]).filter(([, x]) => x >= 100); // less is rounding
-  const rows = [...known, { of: ['', 'All other donors'] as [IndustryId, string], to: left }], name = new Map(rows.map(r => r.of)), idOf = (of: IndustryId): string => of && INDUSTRY + of;
-  const donors = addUp(rows.map(r => [r.of[0], 1])), sums = addUp(rows.map(r => [r.of[0], total(r.to)]));
-  const payments = [...sums].map(([id, amount]): Payment => ({ id: idOf(id), name: name.get(id)!, note: id ? plural(donors.get(id)!, 'donor') : 'outside every top 25', amount }));
-  const lit = addUp(rows.flatMap(r => r.to.map(([m, x]): [MemberId, Dollars] => [m.id, x])));
-  return { name: '', open: null, lede: 'What kinds of donor gave to the ' + db.site.members.length + ' members and to the Governor, Lieutenant Governor and Attorney General, ' + since() + '. Pick one to see its donors.', scene: first => {
-    const kinds = top('kind', payments, first('kind')), keyOf = new Map(kinds.filter(r => r.kind === 'name').map(r => [r.id, r.key]));
-    const pairs = addUp(rows.flatMap(r => r.to.map(([m, x]): [string, Dollars] => [(keyOf.get(idOf(r.of[0])) || 'kind:rest') + '\n' + groupKey(m), x])));
-    return { cols: [{ id: 'kind', title: 'Kinds of donor', rows: kinds }], links: [...pairs].map(([k, amount]): Link => { const [from, to] = k.split('\n'); return { from, to, amount }; }), lit, via: new Map() };
-  } };
-}
 /** The committees whose gifts an older merge still counts under a funder's id (data/money/join_names/METHOD.md). */
 type Counted = Record<NodeId, { id: NodeId; name: string }[]>;
-function industry(g: GiftsDTO, wide: Statewide[], counted: Counted, net: Net, id: IndustryId): Picture | null {
-  const mine = donorsOf(g, wide).filter(f => industryOf(g, f)[0] === id), name = mine.length ? industryOf(g, mine[0])[1] : '';
-  if (!name) return null;
-  const to = new Map(mine.map(f => [f[0], giftsOf(g, wide, f)])), lit = addUp([...to.values()].flat().map(([m, x]): [MemberId, Dollars] => [m.id, x]));
-  const payments = mine.map((f): Payment => ({ id: f[0], name: f[1], note: (net.byId.has(f[0]) && counted[f[0]]?.length ? 'with its PAC · ' : '') + 'to ' + plural(to.get(f[0])!.length, 'politician'), amount: total(to.get(f[0])!) }));
-  return { name, open: { tag: 'industry', id, name }, lede: 'Its donors, and the politicians they paid directly. Pick a donor to read about it.', scene: first => {
-    const donors = top('donor', payments, first('donor'));
-    const shown = new Set(donors.map(r => r.id)), rest = addUp(mine.filter(f => !shown.has(f[0])).flatMap(f => to.get(f[0])!.map(([m, x]): [MemberId, Dollars] => [m.id, x])));
-    return { cols: [{ id: 'donor', title: 'Donors', rows: donors }], lit, via: new Map(), links: [
-      ...donors.filter(r => r.kind === 'name').flatMap(r => to.get(r.id)!.map(([m, amount]) => ({ from: r.key, to: faceKey(m.id), amount }))), ...[...rest].map(([m, amount]) => ({ from: 'donor:rest', to: faceKey(m), amount }))] };
-  } };
-}
-
-// ---- one name in the centre ----
+// ---- names and faces ----
 const RAN: Record<string, string> = { won: 'elected', 'election not held yet': 'running for', 'not on a ballot found by us': 'filed to run for' };
 /** 'Elected Governor, 2025': the latest race that was held, a win first. */
 export const ranFor = (p: Statewide): string => { const [office, cycle, result] = p.runs[0]; return cap(RAN[result] || 'ran for') + ' ' + office + ', ' + cycle.slice(0, 4); };
@@ -79,19 +47,6 @@ export const entityFor = (p: Person): Entity => p.body === 'Statewide' ? { tag: 
 export const idOf = (e: Entity): string => e.tag === 'member' ? e.m.id : e.tag === 'statewide' ? e.p.id : e.tag === 'industry' ? INDUSTRY + e.id : e.id;
 export const portrait = (p: Person): HTMLElement => p.body === 'Statewide' ? h('span', { class: 'face p' + p.party, role: 'img', 'aria-label': p.name }, h('span', { 'aria-hidden': 'true' }, initials(p.name))) : face(p, { link: false });
 export const pageOf = (id: NodeId): Promise<NodePage | null> => get<NodePage>('network/node/' + encodeURIComponent(id)).catch(() => null);
-const payments = (rows: PaidRow[]): Payment[] => rows.map(r => ({ id: r.id, name: r.name, note: plural(r.gifts, 'payment'), amount: r.total }));
-async function centred(net: Net, wide: Statewide[], arg: string): Promise<Picture | null> {
-  const found = resolveNodes(net, arg), who: Person | undefined = db.member.get(arg) || db.member.get(found[0]?.member_id || '') || wide.find(p => p.id === arg || p.id === found[0]?.politician_id);
-  const nodes = who ? resolveNodes(net, who.id) : found.slice(0, 1); // a politician may have several committees: all of them are the centre
-  const pages = (await Promise.all(nodes.map(n => pageOf(n.id)))).filter((p): p is NodePage => !!p);
-  if (!pages.length) return null;
-  const n = nodes[0], politician = !!who || !!n.politician_id || n.ctype === 'candidate', name = who ? who.name : n.name, small = pages.reduce((a, p) => a + p.in.individuals_small, 0);
-  const paidIn = [...payments(byName(pages.flatMap(p => p.in.rows))), ...(small > 0 ? [{ id: '', name: 'Smaller gifts from people', note: 'added together', amount: small }] : [])];
-  const centre = { ids: nodes.map(x => x.id), name, note: who ? partyWord(who.party) + ' · ' + (who.body === 'Statewide' ? ranFor(who) : who.body + ' ' + who.district) : kindOf(n), politician, paidIn, paidOut: payments(byName(pages.flatMap(p => p.out.rows))) };
-  return { name, politician, open: who ? entityFor(who) : { tag: 'name', id: n.id, name }, scene: first => around(net, centre, new Set([...db.member.keys(), ...wide.map(p => p.id)]), first),
-    lede: politician ? 'Who paid their campaign, and who paid those. Lit faces are politicians their campaign paid.' : 'Who paid it, whom it paid, and the politicians at the end. Faint faces with a dashed ring were paid by a committee it paid.' };
-}
-
 // ---- the profile beside the picture ----
 type Listed = { id: NodeId; name: string; total: Dollars; person?: Person };
 const list = (heading: string, rows: Listed[], open: (e: Entity) => void): Kid => rows.length ? [h('h3', null, heading), h('ol', { class: 'recips' }, rows.slice(0, 6).map(r => {
@@ -100,7 +55,7 @@ const list = (heading: string, rows: Listed[], open: (e: Entity) => void): Kid =
 }))] : null;
 export type PersonOf = (id: NodeId) => Person | undefined;
 export const nameOf = (p: Person): string => p.body === 'Statewide' ? p.name : title(p);
-const follow = (id: string, centre: string): Kid => id === centre ? null : h('button', { type: 'button', class: 'btn primary', onclick: () => go(id) }, 'Follow the money');
+const follow = (id: string, centre: string): Kid => id === centre ? null : h('a', { class: 'btn primary', href: govHref('who/' + encodeURIComponent(id)) }, 'Who pays whom, step by step');
 
 export const committeesOf = (): Promise<Counted> => get<Counted>('network/funded_by').catch(() => ({}));
 export async function memberProfile(m: Member, net: Net, centre: string, open: (e: Entity) => void): Promise<Kid> {
@@ -146,108 +101,246 @@ export async function nameProfile(id: NodeId, name: string, net: Net, centre: st
     fid && file ? evidenceView(file.funders?.[fid]) : null, h('h3', null, 'In the news'), newsList(said.slice(0, 5), name),
     fid ? h('p', null, link(funderHref(fid), 'See it in the old money web')) : null];
 }
-const industryProfile = (e: { id: IndustryId; name: string }, g: GiftsDTO, wide: Statewide[], centre: string): Kid => {
+const industryProfile = (e: { id: IndustryId; name: string }, g: GiftsDTO, wide: Statewide[]): Kid => {
   const mine = donorsOf(g, wide).filter(f => industryOf(g, f)[0] === e.id), given = mine.flatMap(f => giftsOf(g, wide, f)), byParty = [...addUp(given.map(([m, x]) => [m.party, x]))].sort((a, b) => b[1] - a[1]);
   return [h('header', { class: 'phead' }, mark(e.name), h('div', null, h('h2', null, e.name), h('p', null, plural(mine.length, 'donor')))), h('p', { class: 'big mono' }, usd(total(given))), h('p', { class: 'sub' }, 'given directly to members and statewide officials, ' + since() + '. Only donors among some politician\'s 25 largest are counted.'),
-    h('p', { class: 'acts' }, follow(INDUSTRY + e.id, centre)), h('ul', { class: 'recips' }, byParty.map(([p, x]) => h('li', null, h('span', { class: 'grow' }, h('span', { class: 'line' }, partyWord(p) + 's', h('span', { class: 'mono' }, usd(x))), bar(x, byParty[0][1], 'p' + p))))),
+    h('ul', { class: 'recips' }, byParty.map(([p, x]) => h('li', null, h('span', { class: 'grow' }, h('span', { class: 'line' }, partyWord(p) + 's', h('span', { class: 'mono' }, usd(x))), bar(x, byParty[0][1], 'p' + p))))),
     h('p', { class: 'sub' }, e.id === NONE[0] ? 'We found no page that says what these donors are.' : e.id in { people: 1, committees: 1 } ? 'Grouped by how the state files them.' : 'Labelled by what each group openly is, not by who funds it. Two AI raters agreed or the site\'s editor decided; most labels have not been checked by a person.')];
 };
-const welcome = (): Kid => [h('h2', null, 'Follow the money'), h('p', { class: 'sub' }, 'Pick a name or a face to read about it here. “Follow the money” then puts it in the centre, with who paid it on the left and whom it paid on the right.'),
-  h('p', { class: 'sub' }, NOTE + ' So every band shows one payment total, and none runs through a committee.')];
-
 // ---- the page ----
-let trail: { id: NodeId; name: string }[] = [];
-/** `fresh`: the reader came from another part of the site, so a new trail starts. */
-export async function money(arg: string, fresh: boolean): Promise<View> {
-  const gov = here.gov, [net, g, counted] = await Promise.all([network(), get<GiftsDTO>('v3-gifts'), committeesOf()]);
+/** A donor as the page needs it. `to`: what it gave each politician. `paid`: the other donors it paid. `beyond`: groups it paid that are no bubble here. */
+interface Giver { id: NodeId; name: string; kind: IndustryId; kindName: string; to: Map<MemberId, Dollars>; paid: Map<NodeId, Dollars>; beyond: { name: string; amount: Dollars }[] }
+interface Kind { id: IndustryId; name: string; amount: Dollars; to: Map<MemberId, Dollars>; givers: Giver[] }
+/** What pointing at something means: money to politicians, and money between it and other bubbles. */
+interface Focus { name: string; text: string; faces: Map<MemberId, Dollars> | null; bubbles: Map<Key, Dollars>; word: 'got' | 'gave'; entity: Entity | null }
+type Order = 'money' | 'name';
+
+const kindKey = (id: IndustryId): Key => 'k:' + id, giverKey = (id: NodeId): Key => 'd:' + id, faceKey = (id: MemberId): Key => 'p:' + id, moreKey = (kind = ''): Key => 'more:' + kind;
+const sums = (m: Map<unknown, Dollars>): Dollars => [...m.values()].reduce((a, b) => a + b, 0);
+const REST: IndustryId = ''; // everyone outside every politician's 25 largest donors: a bubble that cannot be opened
+const FIRST_KINDS = 12, FIRST = 12, MORE = 15, HOLD = 220; // HOLD: ms before the page returns to rest once nothing is pointed at
+
+/** The donors by kind, largest first, each with whom it paid. */
+function donorsByKind(g: GiftsDTO, wide: Statewide[], net: Net, counted: Counted): Kind[] {
+  const all = donorsOf(g, wide), ids = new Set(all.map(d => d[0])), parent = new Map(Object.entries(counted).flatMap(([id, cs]) => cs.map((c): [NodeId, NodeId] => [c.id, id])));
+  // Which bubble a committee's payments belong to: its own, or that of the group its gifts are counted with.
+  const owner = net.graph.nodes.map(n => [n.id, parent.get(n.id) || '', n.funder_id].find(id => ids.has(id)) || ''), nodesOf = new Map<NodeId, number[]>();
+  owner.forEach((id, i) => { if (id) nodesOf.set(id, [...(nodesOf.get(id) || []), i]); });
+  const seated = net.graph.nodes.map(n => db.member.has(n.member_id) || wide.some(p => p.id === n.politician_id)); // their own committees: that money already shows on their face
+  const givers = all.map((d): Giver => {
+    const [kind, kindName] = industryOf(g, d), edges = (nodesOf.get(d[0]) || []).flatMap(i => [...net.paid[i].values()]).filter(e => owner[e[1]] !== d[0] && !seated[e[1]]);
+    const beyond = addUp(edges.filter(e => !owner[e[1]]).map(e => [net.graph.nodes[e[1]].name, e[2]]));
+    return { id: d[0], name: d[1], kind, kindName, to: addUp(giftsOf(g, wide, d).filter(([, x]) => x > 0).map(([p, x]) => [p.id, x])), paid: addUp(edges.filter(e => owner[e[1]]).map(e => [owner[e[1]], e[2]])),
+      beyond: [...beyond].map(([name, amount]) => ({ name, amount })).sort((a, b) => b.amount - a.amount) };
+  });
+  const by = givers.reduce((m, d) => m.set(d.kind, [...(m.get(d.kind) || []), d]), new Map<IndustryId, Giver[]>());
+  const kinds = [...by].map(([id, ds]): Kind => { const to = addUp(ds.flatMap(d => [...d.to])); return { id, name: ds[0].kindName, to, amount: sums(to), givers: ds.sort((a, b) => sums(b.to) - sums(a.to)) }; }).sort((a, b) => b.amount - a.amount);
+  const named = addUp(kinds.flatMap(k => [...k.to])), left = new Map([...db.site.members, ...wide].map((p): [MemberId, Dollars] => [p.id, (p.raised || 0) - (named.get(p.id) || 0)]).filter(([, x]) => x >= 100)); // less is rounding
+  return [...kinds, { id: REST, name: 'All other donors', to: left, amount: sums(left), givers: [] }];
+}
+/** Motion (motion.dev), our copy of its one file. Without it everything still moves to its place, at once. */
+let motion: Promise<typeof MotionLib | null> | null = null;
+const loadMotion = (): Promise<typeof MotionLib | null> => motion ??= new Promise(done => {
+  const tag = h('script', { src: '/motion.js' }) as HTMLScriptElement;
+  tag.onload = () => done((globalThis as unknown as { Motion?: typeof MotionLib }).Motion || null); tag.onerror = () => { motion = null; done(null); };
+  document.head.append(tag);
+});
+/** Blue the more went to Democrats, red the more went to Republicans, grey for an even split. */
+export const tint = (toD: Dollars, all: Dollars): string => { const t = all ? 2 * toD / all - 1 : 0; return `color-mix(in oklab, var(${t > 0 ? '--D' : '--R'}) ${(48 * Math.abs(t)).toFixed(0)}%, var(--even))`; };
+export const surname = (p: Person): string => p.name.replace(/,.*$/, '').split(' ').at(-1)!;
+
+export async function money(arg: string): Promise<View> {
+  const [net, g, counted, lib] = await Promise.all([network(), get<GiftsDTO>('v3-gifts'), committeesOf(), loadMotion()]);
   if (!net) return { title: 'New Money', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'New Money'), h('p', { class: 'lede' }, 'The payments between committees have not been built for this government yet, or could not be loaded.')) };
-  const wide = statewideOf(g), people = [...wide, ...db.site.members];
+  const wide = statewideOf(g), people: Person[] = [...wide, ...db.site.members], person = new Map(people.map(p => [p.id, p])), kinds = donorsByKind(g, wide, net, counted), givers = new Map(kinds.flatMap(k => k.givers).map(d => [d.id, d]));
   const personOf: PersonOf = id => { const n = net.graph.nodes[net.byId.get(id) ?? -1]; return n && (db.member.get(n.member_id) || wide.find(p => p.id === n.politician_id)); };
-  const found = !arg ? everyone(g, wide) : arg.startsWith(INDUSTRY) ? industry(g, wide, counted, net, arg.slice(INDUSTRY.length)) : await centred(net, wide, arg), pic = found || everyone(g, wide);
-  trail = !arg || !found || here.gov !== gov ? [] : step(trail, { id: arg, name: pic.name }, fresh);
+  const named = kinds.filter(k => k.id !== REST), rest = kinds.find(k => k.id === REST)!, raised = new Map(people.map(p => [p.id, p.raised || 0])), still = matchMedia('(prefers-reduced-motion: reduce)');
+  let order: Order = 'money', pin: Key = '', hover: Key = '', shownKinds = FIRST_KINDS, timer = 0, quiet = 0;
+  const opened = new Map<IndustryId, number>(); // how many donors each opened kind shows
 
-  const extra = new Map<string, number>(), first = (col: string): number => FIRST + (extra.get(col) || 0);
-  const svg = s('svg', { class: 'mbands', 'aria-hidden': 'true' }), columns = h('div', { class: 'mcols' }), panel = h('aside', { class: 'panel', 'aria-label': 'Profile', tabindex: -1 }), status = h('p', { class: 'hide', role: 'status' });
-  const faces = new Map(people.map(m => [m.id, h('button', { type: 'button', class: 'mface p' + m.party, 'data-key': faceKey(m.id), onclick: () => open(entityFor(m)) }, portrait(m))]));
-  const parties = [...new Set(people.map(m => m.party))].sort(), byDistrict = (a: Person, b: Person): number => a.body === 'Statewide' || b.body === 'Statewide' ? 0 : Number(a.district) - Number(b.district); // statewide: as built, winners first
-  const wall = h('div', { class: 'mwall', 'aria-label': 'Politicians', role: 'group' }, (['Statewide', 'House', 'Senate'] as const).flatMap(body => parties.map(p => {
-    const those = people.filter(m => m.body === body && m.party === p).sort(byDistrict);
-    return those.length ? h('section', { class: 'p' + p, 'data-key': 'g:' + body + '-' + p }, h('h2', null, body + ' ' + partyWord(p) + 's'), h('div', null, those.map(m => faces.get(m.id)!))) : null;
-  })));
-  const faceParty = new Map(people.map(m => [faceKey(m.id), m.party]));
-  const canvas = h('div', { class: 'mcanvas' }, svg, columns, wall);
-  let scene = pic.scene(first), picked: Key = '', turn = 0;
+  // -- what is on the page --
+  const kindsShown = (): Kind[] => named.length <= shownKinds + 1 ? named : named.slice(0, shownKinds);
+  const giversShown = (k: Kind): Giver[] => { const n = opened.get(k.id) || 0; return k.givers.length <= n + 1 ? k.givers : k.givers.slice(0, n); };
+  /** The bubble a donor is seen in now: its own, or the one that holds it. */
+  const seenIn = (): ((d: Giver) => Key) => {
+    const on = new Set(kindsShown().map(k => k.id)), own = new Set(kindsShown().filter(k => opened.has(k.id)).flatMap(k => giversShown(k).map(d => d.id)));
+    return d => own.has(d.id) ? giverKey(d.id) : !on.has(d.kind) ? moreKey() : opened.has(d.kind) ? moreKey(d.kind) : kindKey(d.kind);
+  };
+  interface Bubble { key: Key; name: string; amount: Dollars; to: Map<MemberId, Dollars>; group: Giver[]; does: 'opens' | 'closes' | 'pins' | 'adds'; inside?: Bubble[] }
+  const more = (key: Key, group: Giver[], many: string): Bubble => { const to = addUp(group.flatMap(d => [...d.to])); return { key, name: many, amount: sums(to), to, group, does: 'adds' }; };
+  const bubbles = (): Bubble[] => {
+    const shown = kindsShown(), hidden = named.slice(shown.length);
+    return [...shown.map((k): Bubble => {
+      if (!opened.has(k.id)) return { key: kindKey(k.id), name: k.name, amount: k.amount, to: k.to, group: k.givers, does: 'opens' };
+      const on = giversShown(k), off = k.givers.slice(on.length);
+      return { key: kindKey(k.id), name: k.name, amount: k.amount, to: k.to, group: k.givers, does: 'closes', inside: [...on.map((d): Bubble => ({ key: giverKey(d.id), name: d.name, amount: sums(d.to), to: d.to, group: [d], does: 'pins' })), ...(off.length ? [more(moreKey(k.id), off, num(off.length) + ' more')] : [])] };
+    }), ...(hidden.length ? [more(moreKey(), hidden.flatMap(k => k.givers), num(hidden.length) + ' more kinds')] : []), { key: kindKey(REST), name: rest.name, amount: rest.amount, to: rest.to, group: [], does: 'pins' }];
+  };
 
-  const isPicked = (e: Entity, r: Row): boolean => e.tag === 'member' || e.tag === 'statewide' ? personOf(r.id)?.id === idOf(e) : r.id === idOf(e);
-  async function open(e: Entity, byReader = true): Promise<void> {
-    const mine = ++turn;
-    picked = e.tag === 'member' || e.tag === 'statewide' ? faceKey(idOf(e)) : scene.cols.flatMap(c => c.rows).find(r => isPicked(e, r))?.key || '';
-    paintPicked();
-    const view = e.tag === 'member' ? await memberProfile(e.m, net!, arg, open) : e.tag === 'statewide' ? await statewideProfile(e.p, net!, arg, open, personOf) : e.tag === 'name' ? await nameProfile(e.id, e.name, net!, arg, open, personOf) : industryProfile(e, g, wide, arg);
-    if (mine !== turn) return; // another name was picked while this one loaded
-    panel.replaceChildren(h('button', { type: 'button', class: 'x close', 'aria-label': 'Close the profile', onclick: close }, '×'), ...flat(view));
-    panel.scrollTop = 0;
-    panel.classList.toggle('up', byReader); // on a phone the panel is a sheet, raised only when asked for
-    if (byReader) panel.focus({ preventScroll: true });
-  }
-  const close = (): void => { panel.classList.remove('up'); canvas.querySelector<HTMLElement>(`button[data-key="${CSS.escape(picked)}"]`)?.focus({ preventScroll: true }); };
-  const paintPicked = (): void => canvas.querySelectorAll<HTMLElement>('button[data-key]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.key === picked)));
-  const entityOf = (r: Row): Entity | null => {
-    const p = personOf(r.id);
-    return r.key === 'me' ? pic.open : p ? entityFor(p) : r.id.startsWith(INDUSTRY) ? { tag: 'industry', id: r.id.slice(INDUSTRY.length), name: r.name } : r.id ? { tag: 'name', id: r.id, name: r.name } : null;
-  };
-  const grow = (col: string): void => { extra.set(col, (extra.get(col) || 0) + MORE); draw(); status.textContent = 'More names shown.'; columns.querySelector<HTMLElement>(`[data-col="${col}"] li:nth-child(${first(col) - MORE + 1}) button`)?.focus({ preventScroll: true }); };
-  const rowView = (col: string, r: Row): HTMLElement => {
-    const e = entityOf(r), inner = [h('b', null, r.name), h('small', null, h('span', { class: 'mono' }, r.key === 'me' ? '' : usdK(r.amount)), r.note ? (r.key === 'me' ? '' : ' · ') + r.note : '')];
-    return h('li', { class: r.key === 'me' ? 'me' : r.kind, 'data-row': r.key }, r.kind === 'rest' ? h('button', { type: 'button', 'data-key': r.key, onclick: () => grow(col) }, inner)
-      : e ? h('button', { type: 'button', 'data-key': r.key, title: r.name, onclick: () => open(e), ondblclick: () => go(idOf(e)) }, inner) : h('div', { 'data-key': r.key }, inner));
-  };
-  /** The words and faces; where they go is layout()'s. */
-  function draw(): void {
-    scene = pic.scene(first);
-    columns.replaceChildren(...scene.cols.map(c => h('section', { class: 'mcol', 'data-col': c.id }, h('h2', null, c.title), c.rows.length ? h('ol', null, c.rows.map(r => rowView(c.id, r))) : h('p', { class: 'sub' }, c.id === 'in' && !pic.politician ? 'We matched no Virginia filing of its own donors.' : 'None found by us.'))));
-    for (const m of people) {
-      const got = scene.lit.get(m.id), via = scene.via.get(m.id), el = faces.get(m.id)!, me = !!pic.open && idOf(pic.open) === m.id;
-      const said = nameOf(m) + ' (' + m.party + (m.body === 'Statewide' ? ', ' + ranFor(m) : '') + ')' + (me ? ', in the centre' : got ? ', ' + usdK(got) : via ? ', paid by a committee it paid' : ', no payment found');
-      el.className = 'mface p' + m.party + (me ? ' me' : got ? ' lit' : via ? ' via' : '');
-      el.setAttribute('aria-label', said); el.dataset.tip = said;
+  // -- the elements --
+  const field = h('div', { class: 'nfield' }), donors = h('section', { class: 'ndonors', 'aria-label': 'Donors' }, field);
+  const about = h('div', { class: 'nabout' }), status = h('p', { class: 'hide', role: 'status' }), panel = h('aside', { class: 'panel', 'aria-label': 'Profile', tabindex: -1, hidden: true });
+  const cells = new Map(people.map(p => [p.id, h('button', { type: 'button', class: 'nface p' + p.party, 'data-key': faceKey(p.id), 'aria-pressed': 'false', onclick: () => choose(faceKey(p.id)) }, portrait(p), h('small', null, ''))]));
+  const parties = [...new Set(people.map(p => p.party))].sort();
+  const groups = (['Statewide', 'House', 'Senate'] as const).flatMap(body => parties.map(party => ({ body, party, people: people.filter(p => p.body === body && p.party === party) }))).filter(x => x.people.length)
+    .map(x => ({ ...x, grid: h('div', { class: 'ngrid' }) }));
+  const wall = h('div', { class: 'nwall' }, groups.map(x => h('section', null, h('h2', null, x.body + ' ', h('span', null, x.body === 'Statewide' ? '' : partyWord(x.party) + 's')), x.grid)));
+  const sorter = seg<Order>('Sort politicians by', [['money', 'Money'], ['name', 'Name']], order, v => { order = v; [...sorter.children].forEach((b, i) => b.setAttribute('aria-pressed', String((i === 0) === (v === 'money')))); paint(); });
+  const elements = new Map<Key, HTMLElement>();
+  let drawn = new Map<Key, Bubble>(), circles = new Map<Key, Circle>();
+
+  // -- pointing --
+  const focusOf = (key: Key): Focus => {
+    const id = key.slice(key.indexOf(':') + 1), at = seenIn(), p = key.startsWith('p:') ? person.get(id) : undefined, b = drawn.get(key);
+    if (p) {
+      const from = [...givers.values()].filter(d => d.to.has(p.id)), gave = addUp([...from.map((d): [Key, Dollars] => [at(d), d.to.get(p.id)!]), ...(rest.to.has(p.id) ? [[kindKey(REST), rest.to.get(p.id)!] as [Key, Dollars]] : [])]);
+      const best = from.sort((x, y) => y.to.get(p.id)! - x.to.get(p.id)!)[0];
+      return { name: nameOf(p), text: `raised ${usdK(p.raised || 0)}. ` + (best ? `Largest donor: ${best.name}, ${usdK(best.to.get(p.id)!)}. The glowing bubbles gave to them.` : 'None of the named donors gave to them.'), faces: null, bubbles: gave, word: 'gave', entity: entityFor(p) };
     }
-    paintPicked(); layout();
-  }
-  /** Boxes and bands for the room there is. On a narrow screen the stylesheet stacks plain lists and there are no bands. */
-  function layout(): void {
-    const wide = getComputedStyle(svg).display !== 'none', rows = [...columns.querySelectorAll<HTMLElement>('[data-row]')];
-    canvas.style.height = '';
-    if (!wide) { rows.forEach(r => { r.style.cssText = ''; }); return; }
-    const height = heightFor(scene.cols, Math.max(canvas.clientHeight, wall.offsetHeight)), { boxes, scale } = place(scene.cols, height);
-    canvas.style.height = height + 'px';
-    rows.forEach(r => { const b = boxes.get(r.dataset.row!)!; r.style.cssText = `top:${b.y.toFixed(1)}px;height:${b.h.toFixed(1)}px`; });
-    const o = canvas.getBoundingClientRect(), rect = (el: Element): DOMRect => el.getBoundingClientRect();
-    const ends = [...wall.querySelectorAll<HTMLElement>('[data-key]')].map((el): [Key, Box, number] => { const r = rect(el); return [el.dataset.key!, { y: r.top - o.top, h: r.height }, r.left - o.left]; });
-    const all = new Map([...boxes, ...ends.map(([k, b]): [Key, Box] => [k, b])]), left = new Map(ends.map(([k, , x]) => [k, x])), right = new Map<Key, number>();
-    rows.forEach(r => { const b = rect(r); left.set(r.dataset.row!, b.left - o.left); right.set(r.dataset.row!, b.right - o.left); });
-    svg.setAttribute('viewBox', `0 0 ${o.width} ${height}`);
-    svg.replaceChildren(...bands(scene.links, all, scale).map(b => {
-      const x1 = right.get(b.from)! + 3, x2 = left.get(b.to)! - 3, mid = (x1 + x2) / 2, thick = (x: number): number => Math.max(1, x); // a small payment still shows as a hairline
-      const [h1, h2] = [thick(b.h1), thick(b.h2)], party = faceParty.get(b.to) || /^g:.*-(.+)$/.exec(b.to)?.[1];
-      return s('path', { class: 'mband' + (party ? ' p' + party : ''), 'data-from': b.from, 'data-to': b.to, d: `M${x1} ${b.y1}C${mid} ${b.y1} ${mid} ${b.y2} ${x2} ${b.y2}V${b.y2 + h2}C${mid} ${b.y2 + h2} ${mid} ${b.y1 + h1} ${x1} ${b.y1 + h1}Z` });
-    }));
-  }
-  /** Pointing at a name keeps its own bands and quiets the rest. */
-  const point = (e: Event): void => {
-    const key = (e.target as Element).closest<HTMLElement>('[data-key]')?.dataset.key || '', on = !!key && (e.type === 'pointerover' || e.type === 'focusin');
-    canvas.classList.toggle('pointing', on);
-    svg.querySelectorAll<SVGElement>('path').forEach(p => p.classList.toggle('hot', on && (p.dataset.from === key || p.dataset.to === key)));
+    if (!b) return { name: 'Everyone', text: `raised ${usdK(sums(raised))} ${since()}. Point at a donor to see who it paid.`, faces: null, bubbles: new Map(), word: 'got', entity: null };
+    const own = new Set(b.group.map(d => d.id)), paid = addUp(b.group.flatMap(d => [...d.paid]).filter(([to]) => !own.has(to)).map(([to, x]): [Key, Dollars] => [at(givers.get(to)!), x]));
+    paid.delete(key);
+    const one = b.group.length === 1 && key.startsWith('d:') ? b.group[0] : null, off = one?.beyond || [];
+    return { name: b.name, faces: b.to, bubbles: paid, word: 'got', entity: one ? { tag: 'name', id: one.id, name: one.name } : key.startsWith('k:') && id !== REST ? { tag: 'industry', id, name: b.name } : null,
+      text: `gave ${usdK(b.amount)} to ${plural(b.to.size, 'politician')}.` + (paid.size ? ` ${one ? 'It' : 'They'} also paid the glowing bubbles ${usdK(sums(paid))}.` : '') + (off.length ? ` ${paid.size ? 'And' : 'It also paid'} ${plural(off.length, 'name')} not shown here, most to ${off[0].name}, ${usdK(off[0].amount)}.` : '') };
   };
-  for (const kind of ['pointerover', 'pointerout', 'focusin', 'focusout']) canvas.addEventListener(kind, point);
-  let seen = 0;
-  new ResizeObserver(() => { if (canvas.clientWidth && canvas.clientWidth !== seen) { seen = canvas.clientWidth; layout(); } }).observe(canvas);
+  const byRank = (amounts: Map<MemberId, Dollars>) => (a: Person, b: Person): number => (order === 'money' ? (amounts.get(b.id) || 0) - (amounts.get(a.id) || 0) || (raised.get(b.id) || 0) - (raised.get(a.id) || 0) : 0) || surname(a).localeCompare(surname(b)) || a.name.localeCompare(b.name);
+  /** Everything that depends on what is pointed at: order, amounts and dimming of the faces, the glow, the words. */
+  function paint(): void {
+    const key = hover || pin, f = focusOf(key), amounts = f.faces || raised, me = key.startsWith('p:') ? key.slice(2) : '';
+    wall.classList.toggle('aimed', !!f.faces || !!me);
+    for (const [id, el] of cells) {
+      const p = person.get(id)!, x = amounts.get(id) || 0;
+      el.classList.toggle('lit', me ? id === me : x > 0); el.setAttribute('aria-pressed', String(pin === faceKey(id)));
+      const text = !f.faces && order === 'name' ? surname(p) : x ? usdK(x) : f.faces ? '–' : 'no total';
+      el.lastElementChild!.textContent = text; el.title = `${nameOf(p)} (${p.party}): ${f.faces ? (x ? usdK(x) + ' from ' + f.name : 'nothing found from ' + f.name) : x ? usdK(x) + ' raised' : 'no total'}`; el.setAttribute('aria-label', el.title);
+    }
+    const held = new Set(drawn.get(key)?.inside?.map(b => b.key));
+    field.classList.toggle('aimed', !!key);
+    const strongest = Math.max(0, ...f.bubbles.values());
+    for (const [k, el] of elements) {
+      const b = drawn.get(k), x = f.bubbles.get(k);
+      if (!b) continue; // on its way out
+      el.classList.toggle('glow', x != null); if (x != null) el.style.setProperty('--g', (15 + 85 * Math.sqrt(x / strongest)).toFixed(0) + '%'); el.classList.toggle('me', k === key); el.classList.toggle('held', held.has(k)); if (b.does === 'pins') el.setAttribute('aria-pressed', String(k === pin));
+      el.querySelector('small')!.textContent = x == null ? usdK(b.amount) : f.word + ' ' + usdK(x);
+    }
+    about.replaceChildren(h('p', null, h('b', null, f.name), ' ', f.text), h('div', { class: 'acts' }, f.entity && key === pin ? h('button', { type: 'button', class: 'btn primary', onclick: () => profile(f.entity!) }, 'Profile') : null, pin && key === pin ? h('button', { type: 'button', class: 'btn', onclick: () => choose('') }, 'Clear') : null));
+    arrange(amounts);
+  }
+  const spring = { type: 'spring', bounce: 0.12, duration: 0.55 } as const;
+  /** Faces in their new order, each sliding from where it is now to its new place. */
+  function arrange(amounts: Map<MemberId, Dollars>): void {
+    const next = groups.map(x => [...x.people].sort(byRank(amounts)).map(p => cells.get(p.id)!)), same = next.every((els, i) => els.length === groups[i].grid.children.length && els.every((el, j) => groups[i].grid.children[j] === el));
+    if (same) return;
+    const holds = document.activeElement as HTMLElement | null, moves = !!lib && !still.matches && wall.isConnected, from = moves ? new Map(next.flat().map(el => [el, el.getBoundingClientRect()])) : null;
+    next.forEach((els, i) => groups[i].grid.replaceChildren(...els));
+    if (holds && holds !== document.activeElement && wall.contains(holds)) { quiet = performance.now() + 50; holds.focus({ preventScroll: true }); }
+    if (!moves) return;
+    const o = wall.getBoundingClientRect();
+    const steps = next.flat().map(el => { const a = from!.get(el)!; return { el, dx: a.left - o.left - el.offsetLeft, dy: a.top - o.top - el.offsetTop }; });
+    for (const { el, dx, dy } of steps) if (Math.abs(dx) + Math.abs(dy) > 0.5) lib!.animate(el, { x: [dx, 0], y: [dy, 0] }, spring);
+  }
 
-  const crumbs = trail.length ? h('nav', { class: 'crumbs', 'aria-label': 'Steps taken' }, link(moneyHref(), 'All donors'), trail.map((t, i) => [h('span', { 'aria-hidden': 'true' }, '/'), i === trail.length - 1 ? h('b', { 'aria-current': 'page' }, t.name) : link(moneyHref(t.id), t.name)])) : null;
-  draw();
-  if (pic.open) open(pic.open, false); else panel.replaceChildren(...flat(welcome()));
-  return { title: (pic.name ? pic.name + ': ' : '') + 'New Money', wide: true, body: h('div', { class: 'money' }, h('section', { class: 'mstage', 'aria-label': 'Payments' },
-    h('header', { class: 'mhead' }, h('div', null, crumbs, h('h1', { tabindex: -1 }, pic.name || 'New Money'), h('p', { class: 'sub' }, found ? pic.lede : 'No payment to or from that name was found by us, so here is everyone.')),
-      nameBox('money-find', 'Find a group or a person', net, undefined, n => { if (n) go(personOf(n.id)?.id || n.id); })),
-    canvas, status, h('div', { class: 'mfoot' }, h('p', { class: 'sub' }, (scene.cols.some(c => c.ownScale) ? 'Thicker is more; the first column has its own scale, because it shows everything those payers received. ' : 'Thicker is more, on one scale within a picture. ') + NOTE + ' The wall holds only people who won their seat. ' + (arg && !arg.startsWith(INDUSTRY) ? ' Payments one step further out are counted only where two names total ' + usd(net.graph.floor) + ' or more.' : '')), h('p', { class: 'sub' }, link(govHref('politicians'), 'Candidates who did not win')), sourcePayments(net.graph))), panel) };
+  const aim = (key: Key): void => { clearTimeout(timer); if (key === hover) return; timer = window.setTimeout(() => { hover = key; paint(); }, key ? 60 : HOLD); }; // a short wait, so crossing the page does not shuffle it
+  /** A click: a donor or politician stays chosen until cleared, a kind opens or closes, "more" adds names. */
+  function choose(key: Key): void {
+    clearTimeout(timer); hover = '';
+    const b = drawn.get(key), kind = key.slice(key.indexOf(':') + 1);
+    if (b?.does === 'opens') { opened.set(kind, FIRST); pin = key; }
+    else if (b?.does === 'closes') { opened.delete(kind); if (pin === key || !seenPinned()) pin = ''; }
+    else if (b?.does === 'adds') { if (kind) opened.set(kind, opened.get(kind)! + MORE); else shownKinds += MORE; }
+    else pin = key === pin ? '' : key;
+    if (b && b.does !== 'pins') draw();
+    settle();
+    status.textContent = b?.does === 'adds' ? 'More names shown.' : b?.does === 'opens' ? b.name + ' opened.' : pin ? about.firstElementChild!.textContent! : '';
+  }
+  const seenPinned = (): boolean => !pin.startsWith('d:') || !!givers.get(pin.slice(2)) && seenIn()(givers.get(pin.slice(2))!) === pin;
+  const settle = (): void => { paint(); history.replaceState(null, '', moneyHref(pin.startsWith('k:') ? (pin.length > 2 ? INDUSTRY + pin.slice(2) : '') : pin.slice(2))); }; // the address follows what is chosen, without a new visit
+  /** Open what must be open for a name to be seen, and choose it. False when it has no place here. */
+  function reveal(id: string): boolean {
+    const p = person.get(id) || personOf(id), n = net!.graph.nodes[net!.byId.get(id) ?? -1], up = Object.entries(counted).find(([, cs]) => cs.some(c => c.id === id))?.[0], d = givers.get(id) || givers.get(up || '') || givers.get(n?.funder_id || '');
+    if (p) { hover = ''; pin = faceKey(p.id); settle(); return true; }
+    if (!d) return false;
+    const at = named.findIndex(k => k.id === d.kind);
+    shownKinds = Math.max(shownKinds, at + 1); opened.set(d.kind, Math.max(opened.get(d.kind) || FIRST, named[at].givers.indexOf(d) + 1));
+    hover = ''; pin = giverKey(d.id); draw(); settle();
+    elements.get(pin)?.scrollIntoView({ block: 'nearest' });
+    return true;
+  }
+
+  // -- the bubbles --
+  const label = (b: Bubble): string => `${b.name}: ${usdK(b.amount)} to ${plural(b.to.size, 'politician')}` + (b.does === 'opens' ? `, ${plural(b.group.length, 'donor')}` : '');
+  function draw(): void {
+    const now = bubbles(), flat_ = now.flatMap(b => [b, ...(b.inside || [])]), least = donors.clientWidth < 460 ? 25 : 30, space = { w: field.clientWidth, h: Math.max(donors.clientHeight - 32, 400) }; // 32: room for a glow at the edges
+    if (space.w <= 0) return;
+    const holder = new Map(now.flatMap(b => (b.inside || []).map((c): [Key, Key] => [c.key, b.key]))), before = circles, holds = (document.activeElement as HTMLElement | null)?.dataset.key;
+    const placed = nest(now, space, least);
+    circles = placed.circles; drawn = new Map(flat_.map(b => [b.key, b])); field.style.height = placed.height + 'px';
+    for (const [key, el] of [...elements]) if (!drawn.has(key)) { elements.delete(key); el.inert = true; if (lib && !still.matches) lib.animate(el, { opacity: 0, scale: 0.4 }, { duration: 0.18 }).then(() => el.remove()); else el.remove(); }
+    for (const b of flat_) {
+      const had = elements.get(b.key), el = had || h('button', { type: 'button', 'data-key': b.key, onclick: () => choose(b.key) }, h('span', null, h('b', null, ''), h('small', { class: 'mono' }, '')));
+      const c = circles.get(b.key)!, start = before.get(holder.get(b.key) || '') || c, to = { x: c.x - c.r, y: c.y - c.r, width: 2 * c.r, height: 2 * c.r };
+      elements.set(b.key, el);
+      el.className = 'nbubble ' + b.does + (b.key === kindKey(REST) ? ' rest' : '') + (c.r < 34 ? ' small' : '');
+      el.title = label(b); el.setAttribute('aria-label', label(b)); if (b.does === 'opens' || b.does === 'closes') el.setAttribute('aria-expanded', String(b.does === 'closes'));
+      el.querySelector('b')!.textContent = b.name;
+      el.style.background = b.does === 'closes' ? '' : tint(sums(new Map([...b.to].filter(([id]) => person.get(id)?.party === 'D'))), b.amount);
+      el.style.fontSize = Math.max(8, Math.min(20, Math.max(10, c.r / 4.6), 1.8 * c.r / (0.62 * Math.max(...b.name.split(/[\s-]+/).map(w => w.length))))).toFixed(1) + 'px';
+      if (!lib || still.matches || !before.size) Object.assign(el.style, { transform: `translate(${to.x}px, ${to.y}px)`, width: to.width + 'px', height: to.height + 'px' });
+      if (lib && before.size && !still.matches) lib.animate(el, had ? to : { x: [start.x - 6, to.x], y: [start.y - 6, to.y], width: [12, to.width], height: [12, to.height], opacity: [0, 1] }, spring);
+      else if (lib) lib.animate(el, to, { duration: 0 });
+    }
+    // An opened bubble comes before what it holds, so the page reads in order and the names lie on top.
+    field.replaceChildren(...flat_.map(b => elements.get(b.key)!), ...[...field.children].filter(el => (el as HTMLElement).inert));
+    quiet = performance.now() + 500; // bubbles sliding under a still pointer are not being pointed at
+    if (holds) elements.get(holds)?.focus({ preventScroll: true });
+  }
+  function size(): void {
+    const narrow = matchMedia('(max-width: 900px)').matches, room = { w: groups[0].grid.clientWidth, h: narrow ? Math.max(280, innerHeight * 0.44) : wall.clientHeight };
+    const cell = fitCell(groups.map(x => x.people.length), room, narrow ? 5 : 28, c => c >= 30 ? 14 : 0);
+    wall.style.setProperty('--cell', cell + 'px'); wall.classList.toggle('bare', cell < 30);
+  }
+
+  // -- the profile --
+  let turn = 0;
+  async function profile(e: Entity): Promise<void> {
+    const mine = ++turn;
+    panel.hidden = false;
+    panel.replaceChildren(closer(), h('p', { class: 'sub' }, 'Loading…'));
+    const open = (to: Entity): void => { reveal(idOf(to)); profile(to); };
+    const view = await (e.tag === 'member' ? memberProfile(e.m, net!, '', open) : e.tag === 'statewide' ? statewideProfile(e.p, net!, '', open, personOf) : e.tag === 'name' ? nameProfile(e.id, e.name, net!, '', open, personOf) : Promise.resolve(industryProfile(e, g, wide))).catch((): Kid => h('p', null, 'The profile could not be loaded. Close this and try again.'));
+    if (mine !== turn) return; // another name was picked while this one loaded
+    panel.replaceChildren(closer(), ...flat(view)); panel.scrollTop = 0; panel.focus({ preventScroll: true });
+  }
+  const closer = (): HTMLElement => h('button', { type: 'button', class: 'x close', 'aria-label': 'Close the profile', onclick: close }, '×');
+  const close = (): void => { turn++; panel.hidden = true; (elements.get(pin) || cells.get(pin.slice(2)))?.focus({ preventScroll: true }); };
+
+  const keyAt = (e: Event): Key => (e.target as Element).closest<HTMLElement>('[data-key]')?.dataset.key || '';
+  const body = h('div', { class: 'money' }, h('header', { class: 'nhead' }, h('div', null, h('h1', { tabindex: -1 }, 'New Money'), h('p', { class: 'sub' }, 'Donors, and everyone in office they gave to. Open a kind of donor to see who is in it.')),
+      nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (n && !reveal(n.id)) { choose(''); profile({ tag: 'name', id: n.id, name: n.name }); } })),
+    donors, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, about, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter)), wall), panel, status);
+  for (const pane of [field, wall]) {
+    pane.addEventListener('pointerover', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet) aim(keyAt(e)); });
+    pane.addEventListener('pointermove', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet && !hover) aim(keyAt(e)); });
+    pane.addEventListener('pointerleave', () => aim(''));
+    pane.addEventListener('focusin', e => { if (performance.now() > quiet && (e.target as Element).matches(':focus-visible')) aim(keyAt(e)); });
+    pane.addEventListener('focusout', () => aim(''));
+  }
+  body.addEventListener('keydown', e => { if (e.key !== 'Escape' || (e.target as Element).closest('.namebox')) return; if (!panel.hidden) close(); else if (pin) choose(''); });
+  let seen = '';
+  const watch = new ResizeObserver(() => {
+    const now = [donors.clientWidth, donors.clientHeight, wall.clientWidth, matchMedia('(max-width: 900px)').matches ? '' : wall.clientHeight].join();
+    if (!donors.clientWidth || now === seen) return;
+    const first = !seen;
+    seen = now; size();
+    if (!first) { draw(); paint(); return; }
+    draw();
+    const missing = arg && (arg.startsWith(INDUSTRY) ? !named.some(k => k.id === arg.slice(INDUSTRY.length)) : !reveal(arg)); // an address may name a kind, a donor or a politician
+    if (arg.startsWith(INDUSTRY) && !missing) { const id = arg.slice(INDUSTRY.length); shownKinds = Math.max(shownKinds, named.findIndex(k => k.id === id) + 1); draw(); choose(kindKey(id)); }
+    paint();
+    if (missing) about.prepend(h('p', null, 'That name has no place on this page, so here is everyone.'));
+  });
+  watch.observe(donors); watch.observe(wall); // not the page: a profile opening beside them changes only these
+  return { title: 'New Money', wide: true, body: h('div', null, body, h('div', { class: 'nfoot' }, h('p', { class: 'wkey' }, h('span', null, 'Money went to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats')), h('p', { class: 'wkey' }, h('i', { class: 'nglow', 'aria-hidden': 'true' }), h('span', null, 'Was paid by, or gave to, what you point at; brighter is more')),
+    h('p', { class: 'sub' }, 'A bubble’s area is its dollars; the smallest are drawn larger so they can be read and tapped. Named donors are those among some politician’s 25 largest. Some groups are counted together with their own PAC. Payments between bubbles are counted where two names total ' + usd(net.graph.floor) + ' or more. ' + NOTE + ' Kinds are what each group openly is, set by AI raters and mostly not checked by a person. Only people who won their seat are shown; ', link(govHref('politicians'), 'the others are here'), '.'), sourcePayments(net.graph))) };
 }

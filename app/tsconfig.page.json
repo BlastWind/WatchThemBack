@@ -1,4 +1,4 @@
 {
-  "compilerOptions": { "target": "ES2022", "lib": ["ES2022", "DOM", "DOM.Iterable"], "types": [], "strict": true, "outDir": "static", "rootDir": "src" },
+  "compilerOptions": { "target": "ES2022", "lib": ["ES2022", "DOM", "DOM.Iterable"], "types": [], "strict": true, "skipLibCheck": true, "outDir": "static", "rootDir": "src" },
   "files": ["src/v3.ts"]
 }

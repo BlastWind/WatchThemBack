@@ -5,7 +5,7 @@
 // The layout is in v3spot.ts. A line is one payment total between two names, never a donor's dollars traced through a committee.
 import { h, s, flat, db, get, usd, usdK, pct, num, plural, partyWord, kindsBar, seg, mark, link, pathsHref, here, govHref, type Kid, type View } from './v3lib.js';
 import { network, nameBox, kindOf, sourcePayments, NOTE } from './v3paths.js';
-import { statewideOf, donorsOf, giftsOf, industryOf, committeesOf, portrait, nameOf, ranFor, pageOf, memberProfile, statewideProfile, nameProfile, entityFor, idOf, INDUSTRY, type GiftsDTO, type Person, type PersonOf, type Statewide, type Entity, type NodePage } from './v3money.js';
+import { statewideOf, donorsOf, giftsOf, industryOf, committeesOf, portrait, nameOf, ranFor, pageOf, memberProfile, statewideProfile, nameProfile, entityFor, idOf, tint, surname, INDUSTRY, type GiftsDTO, type Person, type PersonOf, type Statewide, type Entity, type NodePage } from './v3money.js';
 import { resolveNodes, step, type Dollars, type Net, type NodeId } from './v3graph.js';
 import { addUp, byName } from './v3flow.js';
 import { treemap, grouped, stack, bend, closeness, spread, LINE, type Group, type Rect, type Spot } from './v3spot.js';
@@ -41,8 +41,7 @@ const chosen = { to: 'all' };
 interface Block { id: string; name: string; amount: Dollars; toD: Dollars; politicians: number; open: string }
 const blockOf = (d: Donor, to: Gift[]): Block => ({ id: d.id, name: d.name, amount: paid(to), toD: paid(to.filter(([p]) => p.party === 'D')), politicians: new Set(to.map(([p]) => p.id)).size, open: d.id });
 const merge = (bs: Block[], id: string, name: string, open: string): Block => ({ id, name, open, amount: bs.reduce((a, b) => a + b.amount, 0), toD: bs.reduce((a, b) => a + b.toD, 0), politicians: 0 });
-/** Blue the more went to Democrats, red the more went to Republicans, grey for an even split. */
-const lean = (b: Block): string => { const t = b.amount ? 2 * b.toD / b.amount - 1 : 0; return `color-mix(in oklab, var(${t > 0 ? '--D' : '--R'}) ${(48 * Math.abs(t)).toFixed(0)}%, var(--even))`; };
+const lean = (b: Block): string => tint(b.toD, b.amount);
 
 function blocks(w: World, only: string): View {
   const kindName = only && w.donors.find(d => d.industry === only)?.kind, title = kindName ? kindName + ': who are the donors?' : 'Who funds Virginia’s politicians?';
@@ -223,7 +222,7 @@ function map(w: World, picked: string): View {
   const at = new Map(w.people.map((p, i) => [p.id, i])), alike = closeness(w.donors.map(d => d.to.map(([p, x]): [number, Dollars] => [at.get(p.id)!, x])), w.people.length);
   const shared = (a: Person, b: Person): Shared[] => w.donors.flatMap(d => { const x = d.to.find(([p]) => p === a), y = d.to.find(([p]) => p === b); return x && y && x[1] > 0 && y[1] > 0 ? [{ donor: d, a: x[1], b: y[1] }] : []; }).sort((m, n) => Math.min(n.a, n.b) - Math.min(m.a, m.b));
   const nearest = (p: Person): Person[] => { const row = alike[at.get(p.id)!]; return w.people.filter(q => q !== p).sort((a, b) => row[at.get(b.id)!] - row[at.get(a.id)!]).slice(0, 8); };
-  const svg = s('svg', { class: 'wlines', 'aria-hidden': 'true' }), side = h('aside', { class: 'wside', 'aria-live': 'polite' }), last = (p: Person): string => p.name.replace(/,.*$/, '').split(' ').at(-1)!;
+  const svg = s('svg', { class: 'wlines', 'aria-hidden': 'true' }), side = h('aside', { class: 'wside', 'aria-live': 'polite' }), last = surname;
   const faces = w.people.map(p => h('button', { type: 'button', class: 'wface p' + p.party, 'aria-label': nameOf(p) + ', ' + role(p), 'aria-pressed': 'false', onclick: () => pick(p) }, portrait(p), h('span', { 'aria-hidden': 'true' }, last(p))));
   const canvas = h('div', { class: 'wmap' }, svg, faces);
   let one = w.people.find(p => p.id === picked) || null, two: Person | null = null, spots: { x: number; y: number }[] = [];

@@ -447,7 +447,7 @@ async function route(): Promise<void> {
       await load(gov.id);
       loaded = true;
       view = name === 'member' ? await member(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg) : name === 'funder' ? await web(arg) : name === 'politician' ? await politician(arg)
-        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === 'politicians' ? await politicians() : name === 'paths' ? await paths(arg, extra, !last.startsWith(g + '/paths/')) : name === 'who' ? await whoFundsWhom(arg, extra, !last.startsWith(g + '/who/')) : name === 'money' ? await newMoney(arg, !last.startsWith(g + '/money/')) : name === '' ? await web('') : (() => { throw new Error('no page'); })();
+        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === 'politicians' ? await politicians() : name === 'paths' ? await paths(arg, extra, !last.startsWith(g + '/paths/')) : name === 'who' ? await whoFundsWhom(arg, extra, !last.startsWith(g + '/who/')) : name === 'money' ? await newMoney(arg) : name === '' ? await web('') : (() => { throw new Error('no page'); })();
     }
   } catch {
     view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('#/', 'See every government'), '.'])

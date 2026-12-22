@@ -2,7 +2,7 @@
   "name": "trackva-app",
   "private": true,
   "scripts": {
-    "build": "tsc -p tsconfig.json && tsc -p tsconfig.page.json && tsc -p tsconfig.decide.json",
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.page.json && tsc -p tsconfig.decide.json && cp node_modules/motion/dist/motion.js static/motion.js && cp node_modules/motion/LICENSE.md static/motion-LICENSE.md",
     "test": "npm run build && node dist/test.js",
     "start": "npm run build && node dist/server.js",
     "decide": "npm run build && node dist/decide.js",
@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
+    "motion": "15.0.3",
     "typescript": "^7.1.2"
   }
 }

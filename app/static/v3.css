@@ -373,39 +373,35 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
   .route, .route > li, .route > li:first-child { display: block; max-width: none; } .hop { display: block; margin: 6px 0 6px 6px; padding: 2px 0 2px 14px; border-left: 2px solid var(--ink-2); text-align: left; } .hop i { display: none; } .stop { display: block; }
   .pair { grid-template-columns: 1fr; } .pair .btn { justify-self: start; }
 }
-/* ---- New Money: columns of names, bands of payments, every member on the wall ---- */
-.money { display: grid; grid-template-columns: minmax(0, 1fr) 340px; height: calc(100dvh - 56px); min-height: 640px; }
-.mstage { display: flex; flex-direction: column; min-width: 0; overflow: auto; }
-.mhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding: 14px 20px 10px; } .mhead > div:first-child { flex: 1 1 320px; min-width: 0; } .mhead h1 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; } .mhead .namebox { flex: 0 1 280px; }
-.mcanvas { position: relative; flex: 1 0 auto; margin: 0 20px; }
-.mbands { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.mband { fill: var(--p, var(--ink-3)); opacity: 0.22; transition: opacity 0.15s; }
-@media (prefers-color-scheme: dark) { .mband { opacity: 0.38; } }
-.pointing .mband { opacity: 0.05; } .pointing .mband.hot { opacity: 0.6; }
-.mcols { position: absolute; inset: 0 286px 0 0; display: flex; justify-content: space-between; }
-.mcol { position: relative; width: 24%; min-width: 128px; } .mcol:only-child { width: 38%; }
-.mcol h2, .mwall h2 { font-size: 12px; line-height: 22px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
-.mcol li { position: absolute; left: 0; right: 0; }
-.mcol [data-key] { display: flex; flex-direction: column; justify-content: center; width: 100%; height: 100%; min-height: 38px; padding: 0 10px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--panel); color: var(--ink); text-align: left; transition: border-color 0.12s; }
-.mcol button:hover { border-color: var(--accent); } .mcol button[aria-pressed=true] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-.mcol b { font-size: 12.5px; line-height: 16px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .mcol small { font-size: 11px; line-height: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.mcol .rest [data-key] { border-style: dashed; background: var(--canvas); } .mcol .me [data-key] { border: 2px solid var(--ink); } .mcol .me b { white-space: normal; font-size: 14px; line-height: 18px; }
-.mwall { position: absolute; right: 0; top: 0; width: 246px; } .mwall section { padding-bottom: 12px; } .mwall section > div { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px 4px; }
-.mface { position: relative; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: none; }
-.mface .face { width: 100%; opacity: 0.28; filter: grayscale(1); box-shadow: none; transition: opacity 0.2s; }
-.mface.lit .face, .mface.me .face { opacity: 1; filter: none; box-shadow: 0 0 0 2px var(--ring); } .mface.me .face { box-shadow: 0 0 0 2px var(--ring), 0 0 0 4px var(--ink); }
-.mface.via .face { opacity: 0.7; filter: none; outline: 1px dashed var(--ring); outline-offset: 1px; }
-.mface[aria-pressed=true] .face { opacity: 1; box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--accent); }
-.mface:hover, .mface:focus-visible { z-index: 5; } .mface:hover .face, .mface:focus-visible .face { opacity: 1; }
-.mface:hover::after, .mface:focus-visible::after { content: attr(data-tip); position: absolute; right: 0; bottom: calc(100% + 6px); padding: 3px 8px; border-radius: 6px; background: var(--ink); color: var(--panel); font: 500 12px/1.5 var(--sans); white-space: nowrap; pointer-events: none; }
-.mfoot { padding: 12px 20px 16px; } .money .panel { position: relative; overflow-wrap: anywhere; } .panel:focus { outline: none; } .money .close { display: none; }
+/* ---- New Money: bubbles of donors, every politician beside them ---- */
+.money, .nfoot { --even: #e4e7eb; --glow: #e8a200; }
+.money { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); height: calc(100dvh - 56px); min-height: 620px; } .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 340px; }
+.nhead { grid-column: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding: 14px 20px 10px; } .nhead > div:first-child { flex: 1 1 260px; min-width: 0; } .nhead h1 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; } .nhead .namebox { flex: 0 1 240px; }
+.ndonors { grid-area: 2 / 1; margin: 0; overflow: hidden auto; } .nfield { position: relative; margin: 16px; }
+.nbubble { position: absolute; left: 0; top: 0; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; color: var(--ink); line-height: 1.15; text-align: center; transition: opacity 0.2s, box-shadow 0.2s; }
+.nbubble > span { width: 84%; max-height: 82%; overflow: hidden; } .nbubble b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-weight: 600; } .nbubble small { display: block; font-size: 0.85em; white-space: nowrap; } .nbubble b { overflow-wrap: anywhere; } .nbubble.small > span { width: 92%; } .nbubble.small b { font-weight: 500; } .nbubble.small.glow b { -webkit-line-clamp: 2; } .nbubble.small:not(.glow) small { display: none; }
+.nbubble.closes { background: var(--panel); box-shadow: inset 0 0 0 1px var(--line-2); } .nbubble.closes > span { position: absolute; top: 7px; left: 50%; translate: -50% 0; width: 56%; max-height: none; font-size: 12px; line-height: 18px; } .nbubble.closes b { display: block; text-overflow: ellipsis; white-space: nowrap; } .nbubble.closes small { display: none; }
+.nbubble.adds, .nbubble.rest { box-shadow: inset 0 0 0 1px var(--ink-3); } .nbubble.adds b, .nbubble.rest b { font-weight: 500; }
+/* !important: the fade-in of a new bubble leaves its own opacity behind */ .nfield.aimed .nbubble:not(.closes, .me, .held, .glow) { opacity: 0.38 !important; } 
+.nbubble.me { box-shadow: 0 0 0 2px var(--canvas), 0 0 0 4px var(--ink); z-index: 1; } .nbubble.closes.me { z-index: 0; box-shadow: inset 0 0 0 2px var(--ink); } .nbubble.glow { box-shadow: 0 0 0 2px var(--glow), 0 0 20px 7px color-mix(in srgb, var(--glow) var(--g), transparent); z-index: 1; } .nbubble.closes.glow { z-index: 0; }
+.npeople { grid-area: 1 / 2 / 3 / 3; display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: 12px 20px 8px; border-left: 1px solid var(--line); background: var(--panel); }
+.nbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; } .nabout { flex: 1; min-width: 0; height: 98px; overflow: hidden; display: grid; align-content: start; gap: 6px; line-height: 1.4; color: var(--ink-2); } .nabout > p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; } .nabout b { color: var(--ink); } .nabout .btn { height: 28px; } .nsort { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); white-space: nowrap; }
+.nwall { position: relative; flex: 1; min-height: 0; overflow: hidden auto; } .nwall h2 { height: 28px; padding-top: 6px; font-size: 12px; line-height: 20px; font-weight: 600; color: var(--ink-2); } .ngrid { display: grid; grid-template-columns: repeat(auto-fill, var(--cell, 46px)); }
+.nface { display: grid; justify-items: center; align-content: start; width: var(--cell, 46px); height: calc(var(--cell, 46px) + 14px); padding: 2px 0 0; border: 0; background: none; color: var(--ink-2); } .nface .face { width: calc(var(--cell, 46px) - 8px); height: auto; aspect-ratio: 1; font-size: calc(var(--cell, 46px) / 4.4); box-shadow: 0 0 0 2px var(--ring); transition: opacity 0.2s, filter 0.2s; } .nface small { max-width: 100%; margin-top: 3px; overflow: hidden; font-size: 10px; line-height: 12px; text-overflow: ellipsis; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bare .nface { height: var(--cell); } .bare .nface .face { width: calc(var(--cell) - 5px); box-shadow: 0 0 0 1.5px var(--ring); } .bare .nface small { display: none; }
+.nwall.aimed .nface:not(.lit) .face { opacity: 0.22; filter: grayscale(1); } .nwall.aimed .nface:not(.lit) small { opacity: 0.45; } .nface:hover, .nface:focus-visible { z-index: 2; } .nface[aria-pressed=true] .face { box-shadow: 0 0 0 2px var(--ring), 0 0 0 5px var(--glow); }
+.nfoot { padding: 10px 20px 14px; border-top: 1px solid var(--line); display: grid; gap: 6px; } .nfoot .sub { max-width: 130ch; font-size: 12px; } .nfoot .wkey { white-space: normal; } .wkey .nglow { width: 12px; height: 12px; margin: 0 6px 0 4px; border-radius: 50%; background: var(--even); box-shadow: 0 0 0 1.5px var(--glow), 0 0 8px 2px var(--glow); }
+.money > .panel { grid-area: 1 / 3 / 3 / 4; position: relative; overflow-wrap: anywhere; } .money > .panel[hidden] { display: none; } .panel:focus { outline: none; } .money .close { position: sticky; top: 0; z-index: 2; display: block; width: 36px; height: 36px; margin: 0 0 0 auto; background: var(--panel); }
 .acts { display: flex; flex-wrap: wrap; gap: 8px; } .inout { display: flex; gap: 24px; color: var(--ink-2); } .inout b { font-size: 20px; color: var(--ink); }
+@media (prefers-color-scheme: dark) { .money, .nfoot { --even: #2b323b; --glow: #ffc53d; } }
+@media (max-width: 1240px) { .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .money > .panel { position: fixed; inset: 56px 0 0 auto; z-index: 25; width: 340px; box-shadow: var(--shadow); } }
 @media (max-width: 900px) {
-  .money { display: block; height: auto; } .mstage { overflow: visible; } .mbands { display: none; }
-  .mcols, .mwall { position: static; width: auto; } .mcols { display: block; } .mcol, .mcol:only-child { width: auto; margin-bottom: 20px; } .mcol li { position: static; margin-top: 6px; } .mcol [data-key] { min-height: 44px; }
-  .mwall section > div { grid-template-columns: repeat(auto-fill, 36px); gap: 10px; } .mface { width: 36px; height: 36px; } .mface:hover::after, .mface:focus-visible::after { display: none; }
-  .money .panel { position: fixed; inset: auto 0 0; z-index: 25; max-height: 75dvh; padding-top: 14px; border: 1px solid var(--line-2); border-radius: 14px 14px 0 0; box-shadow: var(--shadow); visibility: hidden; translate: 0 100%; transition: translate 0.25s var(--ease), visibility 0.25s; }
-  .money .panel.up { visibility: visible; translate: 0 0; } .money .close { display: block; position: sticky; top: 0; z-index: 2; margin-left: auto; width: 40px; height: 40px; background: var(--panel); }
+  /* The faces stay on screen while the donors scroll beneath them, so a tap on a donor shows its effect. */
+  body:has(.money) .top { position: static; } .money, .money:has(> .panel:not([hidden])) { display: flex; flex-direction: column; height: auto; min-height: 0; } .nhead { padding: 12px 16px 8px; } .nhead .sub { display: none; } .nhead .namebox { flex: 1 1 180px; }
+  .npeople { position: sticky; top: 0; z-index: 5; order: 1; padding: 8px 12px; border: 0; border-block: 1px solid var(--line); } .nbar { gap: 10px; } .nabout { height: 92px; font-size: 13px; } .nsort > span { display: none; } .nwall { flex: none; overflow: visible; }
+  .nwall section { display: grid; grid-template-columns: 62px minmax(0, 1fr); padding-bottom: 5px; } .nwall h2 { height: auto; padding: 2px 0 0; font-size: 10px; line-height: 12px; } .nwall h2 span { display: block; font-weight: 500; }
+  .ndonors { order: 2; overflow: visible; min-height: 420px; }
+  .money > .panel { inset: auto 0 0; width: auto; max-height: 75dvh; padding-top: 14px; border: 1px solid var(--line-2); border-radius: 14px 14px 0 0; }
 }
 /* ---- Who funds whom: blocks, arcs, map ---- */
 .wpage { --even: #e4e7eb; display: flex; flex-direction: column; min-height: max(660px, calc(100dvh - 56px)); }
