@@ -1,0 +1,28 @@
+{
+ "name": "face-value-labels-2026-12-22",
+ "items": 150,
+ "agreed": 139,
+ "disagreed": 11,
+ "agreed_by_value": {
+  "real-estate": 5,
+  "technology-media": 4,
+  "construction": 3,
+  "unclear": 60,
+  "party-candidate": 9,
+  "multi-issue": 24,
+  "business-professional": 2,
+  "elections-representation": 4,
+  "gambling": 6,
+  "health": 8,
+  "energy-utilities": 4,
+  "labour-unions": 2,
+  "alcohol": 2,
+  "public-safety-justice": 1,
+  "transport-automotive": 1,
+  "environment-energy-policy": 1,
+  "finance-insurance": 1,
+  "agriculture-food": 1,
+  "retail-hospitality": 1
+ },
+ "blind_test": {}
+}

@@ -1,0 +1,1785 @@
+{
+ "order": 5,
+ "title": "Face-value labels still open",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, could not tell, or had no page to show. These replace the section “Industries the two raters split on”. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-34d58f2718",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Wood Products 2/19 PAC of Virginia"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found that shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Agriculture and food",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "agriculture-food",
+     "label": "Agriculture and food"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-3464fc1b42",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Crow Family Branch Partnership"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page found says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-61e2246dd0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Commmunity-Owned Power PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page found says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Energy and utilities",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-180f04e28a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Truckerts PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page found says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Transportation and automotive",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-047984b0a6",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Common Sense PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Page is for Common Sense America PAC; link to this filer unshown"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name match unconfirmed; site describes a civic-engagement super PAC"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-2390b53151",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Clean Virginia Fund: Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this committee is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Earlier label",
+     "v": "Environment and energy policy",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "environment-energy-policy",
+     "label": "Environment and energy policy"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a7946ef6be",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "2023 PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this committee is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-99774c293e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "UpVote PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Opened pages describe UpVote Virginia, not a PAC by this name"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Elections and representation",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "elections-representation",
+     "label": "Elections and representation"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1e8256db0c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "VADPAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this committee is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Health care",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-b925d397a2",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "JBG Smith Builds Smith PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this committee is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-357cc05f3e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Community-Owned Power PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this committee is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Earlier label",
+     "v": "Energy and utilities",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a3e9d8a527",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "First Principles Action"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Nonprofit 501(c)(4) in Nashville; no stated issue found"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No public statement of what it is found in the pages opened"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Multi-issue and other causes",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-eabc766f30",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Veterinarians PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Registered PAC; no page opened describes this committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page describes this PAC; the name alone is not enough"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Health care",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-36ae7ee86f",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Strong Start PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Multi-issue and other causes",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-aaf16b00c3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia American Federation of Labor and Congress of Industrial Organizations"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Labour unions",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-15f34383d7",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Vision Management Services"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Tobacco and cannabis",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "tobacco-cannabis",
+     "label": "Tobacco and cannabis"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-26f923911e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Haulover Creek Developments Co., LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-69c6683ae3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Digital Infrastructure PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No source found for this committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found shows what this PAC is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Technology, telecom and media",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-540e3279b1",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "VA Radiology PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No source found for this committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page was opened; search previews only"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Health care",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-909d1336c1",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "FIBER Virginia, Inc"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No source found for this committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page was opened; search previews only"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Technology, telecom and media",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-8aa06d0fd3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Buidling A Remarkable Virginia PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name only; no page opened, so its purpose is not shown"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Only search previews found; no opened page states its purpose"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-d1c5cb4da3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Psychology Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name only; no page opened, so its purpose is not shown"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Only search previews found; no opened page states its purpose"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Health care",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6a3ae9df1d",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Murphy for Virginia LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name only; no page opened, so its purpose is not shown"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Only search previews found; no opened page states its purpose"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7d8feef476",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Operators for Skill"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name suggests skill games; no page ties this PAC to them"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Virginia PAC; no page found shows its stated purpose."
+    },
+    {
+     "k": "Earlier label",
+     "v": "Gambling and gaming",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "gambling",
+     "label": "Gambling and gaming"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-f2af197d48",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Trucker's Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Transportation and automotive",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-4c508be701",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Patria Pac"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-ca598d2512",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Thin Blue Line Virginia"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Public safety and criminal justice",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "public-safety-justice",
+     "label": "Public safety and criminal justice"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-5b239046e3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "VC Association PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Tobacco and cannabis",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "tobacco-cannabis",
+     "label": "Tobacco and cannabis"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1b75d15136",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Commerical Development PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what it is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page opened says what this PAC is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-91a7979b67",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "PyschMD PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name only; no page opened shows what this committee is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Health care",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-5056ae115a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Nova Build PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name only; no page shows what this committee is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-d75affb54d",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Commissioner of Revenue Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this committee is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Earlier label",
+     "v": "Business and professional groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-0ad9934422",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Workers Vote"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this organization is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Earlier label",
+     "v": "Labour unions",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a824857241",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Chapter Sierra Club"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Environment and energy policy",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "environment-energy-policy",
+     "label": "Environment and energy policy"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1c15f2e5cb",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "KIDSMD PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Health care",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6926e147f0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Future PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this PAC is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6bed3a67b7",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "State Legislative Leaders Foundation"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Nonprofit providing professional development for state legislative leaders"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Nonprofit that holds educational conferences for state legislative leaders"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Business and professional groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "The organization held seven conferences for State Legislative Leaders on educational programs focusing on public policy, emerging issues,legislative leadership, management and communications.",
+     "url": "https://www.causeiq.com/organizations/state-legislative-leaders-foundation,237148478/"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-28e24414dc",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Comstock Hospitality Holdings LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Developer and operator of mixed-use property in the Washington region"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found that shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "Founded in 1985, Comstock is a leading asset manager, developer, and operator of mixed-use and transit-oriented properties in the Washington, D.C. region.",
+     "url": "https://ir.comstock.com/news/news-details/2024/Comstock-Announces-Topping-Out-of-JW-Marriott-Hotel-and-Residences/default.aspx"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7e1eed6d49",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Winsome Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Multi-issue and other causes",
+     "num": "Leadership and training political action committee for civic engagement"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Party and candidate groups",
+     "num": "Leadership and training PAC featuring candidate Winsome Earle-Sears"
+    },
+    {
+     "k": "Page",
+     "v": "WinsomePAC is a leadership and training Political Action Committee dedicated to strengthening civic engagement across Virginia.",
+     "url": "https://www.winsomepac.com/"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-ad6b4f42f2",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "League of Conservation Voters"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Multi-issue and other causes",
+     "num": "Advocacy group on climate environmental justice and democracy; works to win elections"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Environment and energy policy",
+     "num": "Political advocacy group on climate and the environment"
+    },
+    {
+     "k": "Page",
+     "v": "We engage millions of people in the policy-making process to tackle the climate crisis, confront environmental injustices, and build an equitable democracy.",
+     "url": "https://www.lcv.org/"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "environment-energy-policy",
+     "label": "Environment and energy policy"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-78027c548e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "virginia skill game pac"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Gambling and gaming",
+     "num": "Political action committee named for skill games, registered with Virginia"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Registered Virginia political action committee under the name Virginia Skill Game PAC"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Gambling and gaming",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "Virginia Skill Game PAC (PAC-23-00079) Reporting Period: 01/01/2024 Through: 03/31/2024",
+     "url": "https://cfreports.elections.virginia.gov/Report/ReportPDF/431363"
+    }
+   ],
+   "options": [
+    {
+     "value": "gambling",
+     "label": "Gambling and gaming"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1ce7c10ead",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "The United Company"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Diversified company focused on energy, hospitality and leisure"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Energy and utilities",
+     "num": "Diversified company in energy, hospitality and leisure"
+    },
+    {
+     "k": "Page",
+     "v": "is now a diversified company focused on energy, hospitality and leisure",
+     "url": "https://cardinalnews.org/2025/08/07/coal-magnate-philanthropist-jim-mcglothlin-dies/"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-77cd3d4eed",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "CG Shared Services LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Maryland company; directory lists business services only"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Hanover, Maryland company classed as Business Services, nec."
+    },
+    {
+     "k": "Page",
+     "v": "This organization primarily operates in the Business Services, nec business / industry within the Business Services sector.",
+     "url": "https://www.buzzfile.com/business/Cg-Shared-Services,-LLC-443-445-2400"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-533d0b7442",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Republican Commonwealth Leadership PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Republican leadership PAC, formerly the Majority Leader PAC"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page opened says what this PAC is"
+    },
+    {
+     "k": "Page",
+     "v": "Republican Commonwealth Leadership PAC (Formerly Majority Leader PAC)",
+     "url": "https://news.ballotpedia.org/2022/04/04/these-pacs-are-the-best-fundraisers-in-virginia/"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-5f71ae5d93",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "University Education Services"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Technology, telecom and media",
+     "num": "Customer service platform provider for higher education clients"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Company providing customer service platforms to higher education clients"
+    },
+    {
+     "k": "Page",
+     "v": "According to its website, University Education Services provides customer service platforms to higher education clients",
+     "url": "https://cardinalnews.org/2024/07/02/lynchburg-school-board-member-just-appointed-for-3rd-term-has-given-thousands-to-city-council-campaigns/"
+    }
+   ],
+   "options": [
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-51057dda87",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "The Impact Center"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name matches several unrelated organizations; no page ties this filer to one"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Multi-issue and other causes",
+     "num": "Trains progressive candidates and campaigns across Virginia"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "The Impact Center was launched by Del. Sam Rasoul (D-Roanoke) in 2016 to empower progressive nominees and eliminate barriers to running for office.",
+     "url": "https://www.sam4va.com/impact-center"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-cd4707371b",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "AIBFF, INC."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "New York business corporation filing SEC insider reports for Warner Music shares"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "New York business corporation, registered 1986"
+    },
+    {
+     "k": "Page",
+     "v": "Also registered in New York in 1986, in the same legal form (Business corporation).",
+     "url": "https://b2bhint.com/en/company/us-ny/aibff-inc--1071189"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
+}

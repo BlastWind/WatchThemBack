@@ -125,22 +125,25 @@ def fate(r, found):
 
 def apply():
     index, names = E.read_index(W / SPEC["pages"]), {r["id"]: r for r in read(D / "items.csv")}
+    before = {r["funder_id"]: r["industry"] for r in read(W / "data/money/industry/described.csv") if r["decided_by"] and r["industry"] != "unclear"}
     rows = []
     for r in read(D / "rate/agreed.csv") + read(D / "rate/disagreements.csv"):
         found = proof(r, index)
         rows.append({"funder_id": r["id"], "name": names[r["id"]]["name"], "status": (s := fate(r, found)), "industry": r["r1_industry"] if s == "applied" else "",
                      "kind": r["r1_kind"] if r["r1_kind"] == r["r2_kind"] else "", "what": r["r1_what"], "source": found[0] if found else "", "quote": found[1] if found else "",
-                     "why_judged": names[r["id"]]["why"], "r1_industry": r["r1_industry"], "r2_industry": r["r2_industry"], "r2_what": r["r2_what"], "your_judgment": ""})
+                     "why_judged": names[r["id"]]["why"], "earlier_label": before.get(r["id"], ""), "r1_industry": r["r1_industry"], "r2_industry": r["r2_industry"], "r2_what": r["r2_what"], "your_judgment": ""})
     write(D / "labels.csv", list(rows[0]), rows)
     label = {i["id"]: i["name"] for i in json.loads(E.REGISTRY.read_text())["industries"]} | {"unclear": "Unclear"}
-    ask = [r for r in rows if r["status"] != "applied"]
+    choices = lambda r: [x for x in dict.fromkeys([r["r1_industry"], r["r2_industry"], r["earlier_label"]]) if x and x != "unclear"]
+    ask = [r for r in rows if r["status"] != "applied" and choices(r)]  # with nothing to choose from there is no question: labels.csv lists it
     QUEUE.write_text(json.dumps({"order": 5, "title": "Face-value labels still open", "stack": True, "about":
         "What each group openly is, not who funds it. Two raters split, could not tell, or had no page to show. These replace the section "
         "\u201cIndustries the two raters split on\u201d. Unanswered ones show no industry.", "items": [
             {"id": f"face_{r['funder_id']}", "lines": [
                 {"k": "Group", "v": r["name"]}, {"k": "Rater 1", "v": label[r["r1_industry"]], "num": r["what"]}, {"k": "Rater 2", "v": label[r["r2_industry"]], "num": r["r2_what"]},
+                *([{"k": "Earlier label", "v": label[r["earlier_label"]], "num": "given under the old rule; taken off the site until you say"}] if r["earlier_label"] else []),
                 {"k": "Page", "v": r["quote"] or "no page that settles it"} | ({"url": r["source"]} if r["source"] else {})],
-             "options": [{"value": x, "label": label[x]} for x in dict.fromkeys([r["r1_industry"], r["r2_industry"], "unclear"])]} for r in ask]}, indent=1, ensure_ascii=False))
+             "options": [{"value": x, "label": label[x]} for x in [*choices(r), "unclear"]]} for r in ask]}, indent=1, ensure_ascii=False))
     print(dict(Counter(r["status"] for r in rows)), "|", len(ask), "to the user")
 
 

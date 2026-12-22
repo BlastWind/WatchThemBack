@@ -98,7 +98,7 @@ def test_search_log():
 
 
 def test_no_contacts():
-    said = '{"preview": "Call (804) 698-1063 or a.b@house.virginia.gov, 9900 Clinton Road", "url": "https://x.org/804-698-10634/2025-11-04", "t": "2025 Virginia Supreme Court"}'
+    said = '{"preview": "Call 1-804-698-1063 or a.b@house.virginia.gov, 9900 Clinton Road", "url": "https://x.org/804-698-10634/2025-11-04", "t": "2025 Virginia Supreme Court"}'
     assert S.no_contacts(said) == '{"preview": "Call [contact removed] or [contact removed], [contact removed]", "url": "https://x.org/804-698-10634/2025-11-04", "t": "2025 Virginia Supreme Court"}'
 
 

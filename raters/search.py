@@ -27,7 +27,7 @@ PACE, JITTER, DRY, TIMEOUT = 3.0, 3.0, 4, 60
 OPTIONS = {"max_results": 10, "engines": ["startpage", "yandex", "yahoo", "google"]}
 
 
-CONTACT = re.compile(r"[\w.+-]+@[\w-]+(\.[a-z]{2,})+|(?<![\d/=_-])(\(\d{3}\) ?|\d{3}[-. ])\d{3}[-. ]\d{4}(?![\d-])"
+CONTACT = re.compile(r"[\w.+-]+@[\w-]+(\.[a-z]{2,})+|(?<![\d/=_-])(\+?1[-. ])?(\(\d{3}\) ?|\d{3}[-. ])\d{3}[-. ]\d{4}(?![\d-])"
                      r"|\b\d{2,5} (?!Virginia |Supreme |General |House |Senate )([A-Z][a-z]+ ){1,3}(Street|Road|Avenue|Drive|Lane|Court|Boulevard|Suite|St\.|Rd\.?|Ave\.?|Dr\.|Ln\.?|Blvd\.?)(?!\w)")
 
 
