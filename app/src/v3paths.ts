@@ -5,32 +5,32 @@ import { h, s, flat, db, get, usd, usdK, pct, num, plural, cap, bar, fold, funde
   type FundedPart, type Kid, type View } from './v3lib.js';
 import { indexGraph, findRoutes, findNames, resolveNodes, siblings, step, type Graph, type GraphNode, type Net, type NodeId, type Route, type Dollars } from './v3graph.js';
 
-interface Row { id: NodeId; name: string; kind: string; ends: string; total: Dollars; gifts: number; first: string; last: string; report: string }
+export interface Row { id: NodeId; name: string; kind: string; ends: string; total: Dollars; gifts: number; first: string; last: string; report: string }
 interface Side { total: Dollars; individuals_small: Dollars; rows: Row[] }
 interface Tie { type: string; id: NodeId; name: string; text: string; source: string }
-interface NodePage { id: NodeId; name: string; kind: string; ctype: string; code: string; spellings: string[]; in: Side; out: Side; reported_out: Dollars | null; funded_by?: FundedPart[]; links: Tie[]; ends_source: string }
+export interface NodePage { id: NodeId; name: string; kind: string; ctype: string; code: string; spellings: string[]; in: Side; out: Side; reported_out: Dollars | null; funded_by?: FundedPart[]; links: Tie[]; ends_source: string }
 type Way = 'in' | 'out';
 
 const FIRST = 10, NEXT = 100, MOST_ROUTES = 200;
 const nets = new WeakMap<Graph, Net>();
-async function network(): Promise<Net | null> {
+export async function network(): Promise<Net | null> {
   const graph = await get<Graph>('network/graph').catch(() => null);
   if (!graph) return null;
   if (!nets.has(graph)) nets.set(graph, indexGraph(graph));
   return nets.get(graph)!;
 }
-const kindOf = (n: { kind: string; ctype: string }): string => cap(n.ctype ? n.ctype + (/PAC|committee/i.test(n.ctype) ? '' : ' committee') : n.kind);
+export const kindOf = (n: { kind: string; ctype: string }): string => cap(n.ctype ? n.ctype + (/PAC|committee/i.test(n.ctype) ? '' : ' committee') : n.kind);
 const part = (amount: Dollars, whole: Dollars): string => { const x = whole > 0 ? amount / whole : 0; return x > 0 && x < 0.01 ? 'under 1%' : pct(x); };
 const END: Record<string, string> = { 'not-disclosed': 'Donors not disclosed', 'no-filing': 'We matched no Virginia filing of its own donors' };
 /** Where the state's record of the money stops. */
 const stub = (n: { kind: string; ends?: string } | undefined, source = ''): HTMLElement | null => n?.ends ? h('span', { class: 'stub' },
   n.kind === 'person' ? 'A person: the trail ends here' : END[n.ends], safeUrl(source) ? [' · ', out(source, 'Source')] : null) : null;
-const sourcePayments = (g: Graph | null): Kid => h('p', { class: 'source' }, 'Payments: what each committee reported receiving, in its filings with the ', out('https://cfreports.elections.virginia.gov/', 'Virginia Department of Elections'),
+export const sourcePayments = (g: Graph | null): Kid => h('p', { class: 'source' }, 'Payments: what each committee reported receiving, in its filings with the ', out('https://cfreports.elections.virginia.gov/', 'Virginia Department of Elections'),
   g ? ', ' + g.period.from + ' to ' + g.period.to : '', '. Names were matched by rule and have not been checked by a person.');
 
 // ---- choosing a name ----
 /** A text box that suggests names from the network. Arrow keys move, Enter takes one, Escape closes. */
-function nameBox(id: string, text: string, net: Net, start: GraphNode | undefined, pick: (n: GraphNode | undefined) => void): HTMLElement {
+export function nameBox(id: string, text: string, net: Net, start: GraphNode | undefined, pick: (n: GraphNode | undefined) => void): HTMLElement {
   let hits: GraphNode[] = [], at = -1;
   const list = h('ul', { id: id + '-list', role: 'listbox', 'aria-label': text, hidden: true });
   const input = h('input', { id, type: 'text', role: 'combobox', autocomplete: 'off', maxlength: 200, placeholder: 'Type a name', value: start?.name, 'aria-autocomplete': 'list', 'aria-expanded': 'false', 'aria-controls': id + '-list' }) as HTMLInputElement;
@@ -151,7 +151,7 @@ async function centre(arg: string, net: Net | null, fresh: boolean): Promise<Vie
     h('p', { class: 'sub' }, NOTE),
     net ? between(net, n) : null, sourcePayments(net?.graph || null)] };
 }
-const NOTE = 'Money mixes inside a committee, so a path does not show that one donor\'s dollars reached the end.';
+export const NOTE = 'Money mixes inside a committee, so a path does not show that one donor\'s dollars reached the end.';
 
 // ---- routes between two names ----
 function routes(net: Net, from: GraphNode, to: GraphNode): View {

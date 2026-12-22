@@ -136,15 +136,19 @@ def politicians():
 
 
 def gifts():
-    """{members: [member id], gifts: {funder id: [[index into members, dollars], ...] largest first}} for members of this session."""
+    """{members: [member id], gifts: {funder id: [[index into members, dollars], ...] largest first}, industries: {id: name},
+    industry: {funder id: industry id}} for members of this session."""
     members = [m['id'] for m in json.load(open(os.path.join(D, 'members.json'), encoding='utf-8'))]
-    index, out = {m: i for i, m in enumerate(members)}, {}
+    index, out, names, kind = {m: i for i, m in enumerate(members)}, {}, {}, {}
     for path in glob.glob(os.path.join(D, 'funder', '*.json')):
         f = json.load(open(path, encoding='utf-8'))
         to = sorted(([index[g['member_id']], round(g['total'])] for g in f['gave_to'] if g['member_id'] in index), key=lambda e: -e[1])
         if to:
             out[f['id']] = to
-    return {'members': members, 'gifts': out}
+            if f['industry']:
+                kind[f['id']] = f['industry']['id']
+                names[f['industry']['id']] = f['industry']['name']
+    return {'members': members, 'gifts': out, 'industries': names, 'industry': kind}
 
 
 if __name__ == '__main__':

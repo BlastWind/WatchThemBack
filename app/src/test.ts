@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { checkAddress, lisId, lookup, staticFile, Roster } from './server';
 import { checkAnswer, Item } from './decide';
 import { indexGraph, findRoutes, findNames, resolveNodes, step, Graph, GraphNode } from './v3graph';
+import { around, bands, byName, place, top, Payment } from './v3flow';
 import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
 
 const CAPITOL = '1000 Bank St, Richmond, VA 23219';
@@ -36,6 +37,20 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   assert.deepEqual([findNames(graph, 'E  name', 5).map(n => n.id), findNames(graph, ' ', 5), resolveNodes(net, 'm1').map(n => n.id), resolveNodes(net, '')], [['e', 'a', 'b', 'c', 'd'], [], ['e', 'd'], []]);
   const [x, y, z] = ['x', 'y', 'z'].map(id => ({ id }));
   assert.deepEqual([step([x, y, z], y, false), step([x], y, false), step([x, y], z, true)], [[x, y], [x, y], [z]]);
+
+  // New Money: nothing is lost in "more"; a politician's own committees are not donors; boxes fit; bands stay in their boxes.
+  const pay = (id: string, amount: number): Payment => ({ id, name: id, note: '', amount });
+  assert.deepEqual(top('x', [pay('p', 1), pay('q', 5), pay('r', 2), pay('s', 3)], 2).map(r => [r.key, r.amount]), [['x:q', 5], ['x:s', 3], ['x:rest', 3]]);
+  assert.deepEqual(byName([{ id: 'p', total: 5, gifts: 1 }, { id: 'q', total: 1, gifts: 1 }, { id: 'p', total: 2, gifts: 3 }]), [{ id: 'p', total: 7, gifts: 4 }, { id: 'q', total: 1, gifts: 1 }]); // one donor, two committees of one politician
+  assert.equal(top('x', [pay('p', 1), pay('q', 5), pay('r', 2)], 2).length, 3); // never a "1 more"
+  const people = new Set(['m1']), wide = () => 10;
+  const giver = around(net, { ids: ['a'], name: 'A', note: '', paidIn: [], paidOut: [pay('d', 100), pay('b', 500)], politician: false }, people, wide);
+  assert.deepEqual([[...giver.lit], [...giver.via]], [[['m1', 100]], [['m1', 300]]]); // paid directly, and by a committee it paid: two numbers, never added
+  const taker = around(net, { ids: ['d', 'e'], name: 'M', note: '', paidIn: [pay('b', 300), pay('c', 400), pay('e', 5000)], paidOut: [], politician: true }, people, wide);
+  assert.deepEqual(taker.cols.map(c => c.rows.map(r => [r.key, r.amount])), [[['before:b', 900], ['before:c', 800], ['before:a', 500]], [['in:c', 400], ['in:b', 300]], [['me', 700]]]);
+  const { boxes, scale } = place(giver.cols, 600), drawn = bands(giver.links, new Map([...boxes, ['m:m1', { y: 10, h: 20 }]]), scale);
+  assert.ok(drawn.length === 3 && [...boxes.values()].every(b => b.y >= 0 && b.y + b.h <= 600.01));
+  assert.ok(drawn.every(b => { const f = boxes.get(b.from)!, t = boxes.get(b.to) || { y: 10, h: 20 }; return b.y1 >= f.y - 0.01 && b.y1 + b.h1 <= f.y + f.h + 0.01 && b.y2 >= t.y - 0.01 && b.y2 + b.h2 <= t.y + t.h + 0.01; }));
 
   // Decision page: only a known question, one of its own answers or none, and a short note are stored.
   const qs = new Map<string, Item>([['pair_a_b', { id: 'pair_a_b', options: [{ value: 'same', label: 'Same' }] }]]);

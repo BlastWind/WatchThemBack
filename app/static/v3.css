@@ -373,4 +373,38 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
   .route, .route > li, .route > li:first-child { display: block; max-width: none; } .hop { display: block; margin: 6px 0 6px 6px; padding: 2px 0 2px 14px; border-left: 2px solid var(--ink-2); text-align: left; } .hop i { display: none; } .stop { display: block; }
   .pair { grid-template-columns: 1fr; } .pair .btn { justify-self: start; }
 }
+/* ---- New Money: columns of names, bands of payments, every member on the wall ---- */
+.money { display: grid; grid-template-columns: minmax(0, 1fr) 340px; height: calc(100dvh - 56px); min-height: 640px; }
+.mstage { display: flex; flex-direction: column; min-width: 0; overflow: auto; }
+.mhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding: 14px 20px 10px; } .mhead > div:first-child { flex: 1 1 320px; min-width: 0; } .mhead h1 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; } .mhead .namebox { flex: 0 1 280px; }
+.mcanvas { position: relative; flex: 1 0 auto; margin: 0 20px; }
+.mbands { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.mband { fill: var(--p, var(--ink-3)); opacity: 0.22; transition: opacity 0.15s; }
+@media (prefers-color-scheme: dark) { .mband { opacity: 0.38; } }
+.pointing .mband { opacity: 0.05; } .pointing .mband.hot { opacity: 0.6; }
+.mcols { position: absolute; inset: 0 236px 0 0; display: flex; justify-content: space-between; }
+.mcol { position: relative; width: 24%; min-width: 128px; } .mcol:only-child { width: 38%; }
+.mcol h2, .mwall h2 { font-size: 12px; line-height: 22px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
+.mcol li { position: absolute; left: 0; right: 0; }
+.mcol [data-key] { display: flex; flex-direction: column; justify-content: center; width: 100%; height: 100%; min-height: 38px; padding: 0 10px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--panel); color: var(--ink); text-align: left; transition: border-color 0.12s; }
+.mcol button:hover { border-color: var(--accent); } .mcol button[aria-pressed=true] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.mcol b { font-size: 12.5px; line-height: 16px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .mcol small { font-size: 11px; line-height: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mcol .rest [data-key] { border-style: dashed; background: var(--canvas); } .mcol .me [data-key] { border: 2px solid var(--ink); } .mcol .me b { white-space: normal; font-size: 14px; line-height: 18px; }
+.mwall { position: absolute; right: 0; top: 0; width: 196px; } .mwall section { padding-bottom: 12px; } .mwall section > div { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px 4px; }
+.mface { position: relative; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: none; }
+.mface .face { width: 100%; opacity: 0.28; filter: grayscale(1); box-shadow: none; transition: opacity 0.2s; }
+.mface.lit .face, .mface.me .face { opacity: 1; filter: none; box-shadow: 0 0 0 2px var(--ring); } .mface.me .face { box-shadow: 0 0 0 2px var(--ring), 0 0 0 4px var(--ink); }
+.mface.via .face { opacity: 0.7; filter: none; outline: 1px dashed var(--ring); outline-offset: 1px; }
+.mface[aria-pressed=true] .face { opacity: 1; box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--accent); }
+.mface:hover, .mface:focus-visible { z-index: 5; } .mface:hover .face, .mface:focus-visible .face { opacity: 1; }
+.mface:hover::after, .mface:focus-visible::after { content: attr(data-tip); position: absolute; right: 0; bottom: calc(100% + 6px); padding: 3px 8px; border-radius: 6px; background: var(--ink); color: var(--panel); font: 500 12px/1.5 var(--sans); white-space: nowrap; pointer-events: none; }
+.mfoot { padding: 12px 20px 16px; } .money .panel { position: relative; overflow-wrap: anywhere; } .panel:focus { outline: none; } .money .close { display: none; }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; } .inout { display: flex; gap: 24px; color: var(--ink-2); } .inout b { font-size: 20px; color: var(--ink); }
+@media (max-width: 900px) {
+  .money { display: block; height: auto; } .mstage { overflow: visible; } .mbands { display: none; }
+  .mcols, .mwall { position: static; width: auto; } .mcols { display: block; } .mcol, .mcol:only-child { width: auto; margin-bottom: 20px; } .mcol li { position: static; margin-top: 6px; } .mcol [data-key] { min-height: 44px; }
+  .mwall section > div { grid-template-columns: repeat(auto-fill, 36px); gap: 10px; } .mface { width: 36px; height: 36px; } .mface:hover::after, .mface:focus-visible::after { display: none; }
+  .money .panel { position: fixed; inset: auto 0 0; z-index: 25; max-height: 75dvh; padding-top: 14px; border: 1px solid var(--line-2); border-radius: 14px 14px 0 0; box-shadow: var(--shadow); visibility: hidden; translate: 0 100%; transition: translate 0.25s var(--ease), visibility 0.25s; }
+  .money .panel.up { visibility: visible; translate: 0 0; } .money .close { display: block; position: sticky; top: 0; z-index: 2; margin-left: auto; width: 40px; height: 40px; background: var(--panel); }
+}
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

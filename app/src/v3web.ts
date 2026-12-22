@@ -194,7 +194,7 @@ const SECTIONS: [keyof Omit<Evidence, 'checked_by' | 'date'>, string][] = [['who
   ['dispute', 'In dispute'], ['own_case', 'Its own case'], ['other_side', 'The other side']];
 const claim = (c: Claim): HTMLElement => h('li', null, c.text, h('small', null, out(c.url, c.outlet || 'Source'), c.date ? ' · ' + c.date : ''));
 /** What was researched about a funder, each claim with its source. Null: no evidence file yet; undefined: this one was not researched. */
-const evidenceView = (e: Evidence | null | undefined): Kid => e === null ? null : !e ? h('p', { class: 'sub' }, 'Who is behind it and what it wants: not researched by us yet.')
+export const evidenceView = (e: Evidence | null | undefined): Kid => e === null ? null : !e ? h('p', { class: 'sub' }, 'Who is behind it and what it wants: not researched by us yet.')
   : [SECTIONS.map(([key, heading]) => [h('h3', null, heading), e[key]?.length ? h('ul', { class: 'claims' }, e[key]!.map(claim)) : h('p', { class: 'sub' }, 'Not found by us.')]),
     h('p', { class: 'source' }, 'Researched with AI help' + (e.date ? ', ' + e.date : '') + '. Checked by: ' + (e.checked_by || 'nobody yet') + '.')];
 
