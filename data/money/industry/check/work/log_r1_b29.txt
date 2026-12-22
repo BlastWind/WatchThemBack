@@ -1,0 +1,23 @@
+I checked all 30 funders in batch 29 and wrote the results to `data/money/industry/check/rater_1/batch_29.csv`.
+
+| Supported | Rows |
+|---|---|
+| yes | 12 |
+| partly | 11 |
+| no | 0 |
+| no page | 7 |
+
+**Weak points**
+- **No industry found (6 rows):** First Baptist Church, Solar Development Grpup, Patel & Associates, Massanutten View Farm, HHD LLC and Dismal Swamp Mitigation Bank are marked `unclear`, along with The Farmers Daughters, which makes 7 `unclear` industries but only 6 `unclear` kinds. The church has kind `other`, because no list entry covers churches.
+- **Pages that would not open:** for Sunsations, Virginia Dental PAC, Zillow and Magic City, the main source returned 403, so those rows rest on the second page. Both Staunton pages failed, so I used a state filing instead.
+- **Details missing from the cited pages:** the Atmos page does not give the Virginia customer count or towns. The Delta Dental page does not give the not-for-profit status, the one-in-three share or the former name.
+
+**Judgment calls another rater might make differently**
+- Zillow is `technology-media`, not `real-estate`.
+- Virginia Equine PAC is `agriculture-food`, not `gambling`. One of the two groups behind it represents racehorse owners.
+- Midwest Values PAC and We Told You So PAC are `party-candidate`, because both say they work to elect Democrats.
+
+**How pages were read:** helper agents opened most pages and reported quotes back to me. I read only the AFSCME and sheriffs' PDFs directly. I did not run a separate check on the finished CSV.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

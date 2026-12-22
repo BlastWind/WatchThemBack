@@ -1,0 +1,19 @@
+I've written all 30 funders in batch 22 to `data/money/industry/describe/rater_1/batch_22.csv`. One departure from the prompt: it asked for each row to be written as soon as it was settled, but I wrote the whole file once at the end.
+
+**Weak points first:**
+- **Ainslie Group, Inc. ($4,000) and Franklin Group Companies ($23,500):** both are marked "business" with industry "unclear". Search results suggest Ainslie is a Hampton Roads homebuilder, but its chamber page refused us (403) and I couldn't open anything that confirms it. A Virginia Beach apartment firm called "the Franklin Group" exists, but no page I found ties it to the name "Franklin Group Companies". Both are probably real estate, but nothing I could open confirms it.
+- **WPL ($500):** marked unclear. The state's records show a Virginia Beach builder called "WPL Homes, Inc." giving money, but I couldn't tie the bare name "WPL" to it.
+- **Name only, no description (7 funders):** Shelton Homes (real estate), A National Limousine (transportation), A R Coffey & Sons General Contractors (construction), Parkway Grading (construction), Four Winds Farms (agriculture), and Olegna Business Solutions and DADMARZ & CO ("business", industry unclear). The directory pages for Coffey and Parkway refused us (403).
+- **Nothing found at all:** TAJBIZ LLC and JP Linden LLC are "business, unclear" from the name alone. ShreeTek is fully unclear.
+
+**Judgment calls the second rater may decide differently:**
+- **Airbnb:** I put it in retail and hospitality (it sells lodging), not technology.
+- **Future Democrats PAC:** I made it a cause group under multi-issue rather than a party group. It is a youth-run PAC that backs Democrats but is not part of the party.
+- **National Coalition of Associations (misspelled "Associatioons" in the batch):** I matched it to the 7-Eleven franchisees' coalition. The state's own filings list both names in Ceres, California. I tagged it retail, since its members run convenience stores.
+- **NSSF:** I put it under guns, as an association. The IRS lead in the batch was a different organisation (a California charity), so I ignored it.
+- **CASA in Action:** cause group, under multi-issue, because immigration has no industry entry of its own.
+
+Some descriptions rest on older pages: NCASEF's on a 2012 article and W.M. Jordan's on a 2018 one. Astellas and AmTrust are described from their Wikipedia pages, because the companies' own sites didn't load.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,18 @@
+I've written `data/money/industry/describe/rater_1/batch_05.csv`, with one row for each of the 30 funders (i0121–i0150).
+
+I did all the work through web search results. I didn't open any page myself, including the FEC pages, so every link in `source` is a page the search tool summarised.
+
+**Weak points, worst first:**
+- **Six funders are `unclear`:** Lawyers Row Woodstock LLC, Roadrunner, Sharon's Interiors LLC and East Coast Trackchairs LLC on both kind and industry, and Skycastle Management LLC on industry only. It is a Virginia LLC based in Hampton, but I found nothing on what it does. For Roadrunner, a towing firm called Roadrunner Wrecker Service shows up in old filings, but nothing ties it to this 2024–26 gift.
+- **Three are placed by name only (`source` = `name`):** Jim Patton Real Estate Appraiser, Michael J. Self Grain Farms and Vitos Pizza. Several Virginia restaurants are called Vito's, so I couldn't tell which one this is.
+- **i0121, Virginia National Gas PAC:** I read "National" as a misspelling of Virginia Natural Gas PAC (PAC-12-00005), the gas utility's committee.
+- **i0131, VamicPAC:** I matched it to the PAC of the Virginia Association of Mutual Insurance Companies from the name alone. The filing address (4001 Fitzhugh Ave, Richmond) wasn't confirmed as that association's.
+- **i0123, Richmond BUILD PAC:** filings list it under home building at the same address as the Home Builders Association of Richmond. That is how I tied it to that group; nothing names it as the association's PAC.
+- **i0146, Speak Up PAC:** I tagged it as a union PAC because about $3.0M of its $3.76M in 2024 came from SEIU's political committee. That rests on the FEC lead, which may be a different group with the same name. I didn't check that this is the PAC that gave in Virginia.
+- **Three where it's unclear which business this is:** Country Chevrolet, First Choice Masonry and Liz Moore Real Estate. More than one business could match each name. I kept the descriptions to what any of them would share.
+- **Two judgment calls:** Electing Women Bay Area is a cause group (`multi-issue`), because it backs women candidates without being a party body. Elect Democratic Women is `party-candidate`, because sitting House Democrats lead it.
+
+I read no other repo files and wrote no other files.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

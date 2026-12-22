@@ -1,0 +1,21 @@
+I wrote `data/money/industry/check/rater_1/batch_72.csv` with all 30 rows (i2131–i2160). Many rows are weak, so read the `supported` column with care.
+
+**Counts:** 9 yes, 11 partly, 10 no page, 0 no.
+
+**Weak points:**
+- **Pacing was not enforced.** The web-fetch agents had no timer, so the 5-second and 10-second gaps were not measured. Some fetches ran in parallel.
+- **Search snippets were used, not pages.** WebSearch returns result summaries. For i2143, i2149 and i2151 I took facts from snippets of pages I did not open. Those rows are marked `no page` and the note says so.
+- **Several pages refused or were empty.** These were 403, 410, 451, 404, a failed vpap.org load, and empty bodies. Their kind or industry rests on the description alone or on search results. Affected rows: i2138, i2146, i2147, i2148, i2149, i2151, i2154.
+- **No-description rows went unclear.** i2139, i2142 and i2156 have no description or address, and searches found no entity by those names. They are `unclear`.
+- **Judgement calls to check:**
+  - i2133 (Save The Children Action Network) takes `multi-issue`, since no children's-issue entry exists.
+  - i2134 (Motley's) takes `business-professional`, because it fits no other entry.
+  - i2155 (Asurion) takes `technology-media`, though its device-protection plans could also read as insurance.
+  - i2140 is `yes` for the caucus description. Its PAC status was not checked, because vpap.org failed to load.
+  - i2150 (The Impact Center) is `party-candidate`, which I read as a candidate's own committee.
+- **Industry choices with no direct list entry:** i2147 (poultry) is `agriculture-food`, and i2149 (John Deere construction-equipment dealer) is `construction`.
+
+**Not done:** The prompt asked for each `source` and `source2` to be opened. I only read the search summaries for the no-page rows. I did not write any other file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

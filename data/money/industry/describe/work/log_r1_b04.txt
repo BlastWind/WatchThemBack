@@ -1,0 +1,20 @@
+I wrote all 30 rows of batch 04 to `data/money/industry/describe/rater_1/batch_04.csv`.
+
+- **Placed with a cited page (19):** Each has a description. They include Morgan Stanley (finance-insurance), Textron's PAC (defense-contracting), Rush Street Interactive (gambling), Danville Distributing (alcohol), the Office of Bruce C. Bereano and Marks & Harrison (law-lobbying), and Gumenick Homebuilding and Marathon Development (real-estate). The Virginia Association for Marriage & Family Therapy is an association under health. One Commonwealth PAC is a party or candidate group: VPAP lists it as a Democratic leadership committee, and its largest donor is Mark Herring's attorney-general campaign.
+- **HCA for Good Government:** health. This rests on the Virginia filing, where HCA hospitals are its five largest givers, plus a Virginia Health Information page on HCA's hospital division.
+- **From the name alone (3), with no description:**
+  - JBC Spine: business, health.
+  - PA Laborers Jobs PAC: union, labour-unions.
+  - John R. Koza Trust: kind "other", industry unclear. The instructions say to write `name` in `source` only when the name settles both kind and industry, and here it settles only the kind, so this row bends that rule.
+- **Unclear (8):** No page was found for 23rd Street Corporation, Jones Family Services, Ring LLC, Envision Professional Group, L. Joseph Associates, JGW Endeavors or Resident Support Services. North Star PAC also stays unclear: the federal committees with that name could not be tied to this funder.
+
+Weak points:
+- Many sources are business directories (naicslist, BBB, Blue Book) rather than the companies' own sites.
+- I did not open the federal or IRS registry pages, so none is cited.
+- Textron could fairly go under manufacturing instead of defense-contracting.
+- I put MDM Septic under business-professional because no entry fits septic and waste services.
+- Two cases depend on judgment: whether this Rush Street Interactive is the Chicago gambling company, and whether the Broadwater Seafood listing is this funder.
+- I removed two Virginia filing links I had not confirmed belonged to the right committee.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

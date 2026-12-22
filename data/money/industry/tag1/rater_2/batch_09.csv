@@ -1,0 +1,41 @@
+item,kind,industry,behind,source
+i0321,business,retail-hospitality,"K-VA-T Food Stores, operator of Food City grocery stores",knowledge
+i0322,association,gambling,group of skill-game operators in Virginia,knowledge
+i0323,unclear,unclear,,name
+i0324,party or candidate group,party-candidate,"GOPAC, Republican group that trains and backs candidates",knowledge
+i0325,association,gambling,PAC of Virginia horse racing groups (Virginia Equine Alliance),knowledge
+i0326,business,energy-utilities,"Dimension Energy, community solar developer",knowledge
+i0327,business,defense-contracting,"QED Systems, ship repair and engineering contractor to the Navy",knowledge
+i0328,party or candidate group,party-candidate,"election fund of GOPAC, Republican group",knowledge
+i0329,association,health,shared-services arm of Virginia hospitals,name
+i0330,business,health,"Gilead Sciences, pharmaceutical company",knowledge
+i0331,business,energy-utilities,"US arm of TransCanada (TC Energy), pipeline company",knowledge
+i0332,business,law-lobbying,"Troutman Pepper, law firm",knowledge
+i0333,association,finance-insurance,PAC of Virginia credit unions,name
+i0334,business,finance-insurance,"Rocket Companies, mortgage lender",knowledge
+i0335,business,construction,"M.C. Dean, electrical engineering and construction contractor",knowledge
+i0336,unclear,unclear,,name
+i0337,business,energy-utilities,"employee PAC of Atmos Energy, gas utility",knowledge
+i0338,business,energy-utilities,"distributed-energy arm of AES, power company",knowledge
+i0339,association,transport-automotive,"PAC of the Virginia Maritime Association, port and shipping businesses",name
+i0340,business,agriculture-food,"support arm of Smithfield Foods, pork producer",knowledge
+i0341,unclear,unclear,,name
+i0342,unclear,unclear,,name
+i0343,business,energy-utilities,Northern Virginia Electric Cooperative (NOVEC),name
+i0344,union,labour-unions,"Workers Vote, political fund of the AFL-CIO",knowledge
+i0345,association,gambling,"American Gaming Association, casino trade association",name
+i0346,party or candidate group,party-candidate,fund of the Virginia Asian American and Pacific Islander legislative caucus,name
+i0347,unclear,unclear,,name
+i0348,party or candidate group,party-candidate,"campaign committee of Derek Kilmer, US representative from Washington",knowledge
+i0349,business,health,"PAC of UnitedHealth Group, health insurer",knowledge
+i0350,business,gambling,"Accel Entertainment, gaming terminal operator",knowledge
+i0351,business,alcohol,"Johnson Brothers, wine and spirits distributor",knowledge
+i0352,business,energy-utilities,"Appalachian Power, electric utility",knowledge
+i0353,unclear,unclear,,name
+i0354,union,labour-unions,"PAC of UFCW Local 400, food and commercial workers union",name
+i0355,other,unclear,"Upper Mattaponi Indian Tribe, a Virginia tribe",name
+i0356,unclear,unclear,,name
+i0357,cause group,elections-representation,group whose name points to voting,name
+i0358,business,manufacturing,"Cedar Mountain Stone, quarry",knowledge
+i0359,party or candidate group,party-candidate,Virginia Latino legislative caucus,name
+i0360,cause group,guns,PAC of the National Rifle Association,name

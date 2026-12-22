@@ -1,0 +1,19 @@
+I've written batch 36 to `data/money/industry/describe/rater_1/batch_36.csv`. It has all 30 funders, and every field is quoted.
+
+**Weak points:**
+- **Not opened:** the web searches returned summaries and I did not open the pages themselves. Every `source` is a page a search turned up, and I did not open it to confirm it says what I wrote.
+- **Unclear:** four funders are marked unclear because no page identified them: OM Devesh LLC, Skyline Enterprises, Care First Managment Co. and Mason Distributing Co. Casey Living Trust is kind `other`, but its industry is unclear.
+- **Placed by name only** (`source` is `name`, description empty):
+  - Ramirez Contracting: construction, which is a guess from the word "Contracting".
+  - Augusta County Professional Firefighters & Paramedics: union. I found no record of a union local under that name.
+- **Assumed links:**
+  - "Virginia Our Way PAC" is taken to be VaOurWay, a transparency group. I matched it on the name only.
+  - "Beach Suburban Republician Club" is taken to be the Beach Suburban Republican Women's Club.
+  - "VC Association PAC" is taken to be the Virginia Cannabis Association. Its largest donors in the Virginia record are the same hemp firms, which supports the match.
+- **Extended Service Corp:** marked finance-insurance only because VPAP tags it as payday or consumer lending. There is no description.
+- **Judgment calls on industry:**
+  - Framatome is under manufacturing, because nuclear equipment makers are excluded from energy. Energy-utilities would also be defensible.
+  - Prince William County and the Virginia Beach City Treasurer are under business-professional, kind `other`. The list has no entry for governments. Both gave $352.80, which is probably a refund rather than a contribution.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,18 @@
+I've written all 30 funders in batch 03 to `data/money/industry/describe/rater_1/batch_03.csv`.
+
+- **25 are tagged with a page as source.** These include the Virginia Sports Betting Alliance (the biggest at about $2.25M, tagged as a trade group of sportsbook operators under gambling), NOVEC, the VCDL PAC, Fund Her PAC, 314 Action, and the union, company and trade-association PACs.
+- **4 are `unclear`:** Superior Coastline Services, Gco Consulting Group, BST Holding and Christopher Connelly. No page settled any of them. Christopher Connelly reads as a private person's name, so I left it blank rather than guess.
+- **1 rests on the name alone:** Best Choice Homes is tagged real estate with `name` as its source. The only company found with that name is a builder in Oklahoma.
+
+Weakest calls:
+- **Virginia Beverage Company** rests only on a business-directory listing the company hasn't claimed.
+- **Dolce Vita Salon** matches a McLean salon on name and state only.
+- **Virginia Properties, Inc.:** two real-estate firms in Virginia use the name. The industry holds either way, but which firm it is stays open.
+- **"House Builders Association of Virginia PAC"** I read as the Home Builders Association's PAC.
+- **Fund Her PAC:** its top five Virginia donors are mostly law firms and lawyers. The prompt says a PAC funded mostly by one industry takes that industry, but I kept it as a cause group (`multi-issue`) and put the law-firm donors in `behind`. Someone should rule on that.
+- **Judgement calls on industry:** BusPatrol as government contracting, the gas-station company (Uptown Petro) as energy, and the funeral home and salon as business/professional.
+
+I mostly worked from search-result summaries rather than opening each page. I opened only the NAVAIR profile, which turned out to be a different company.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

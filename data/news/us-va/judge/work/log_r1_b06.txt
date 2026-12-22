@@ -1,0 +1,6 @@
+I judged all 146 rows (i0731–i0876) and wrote them to `data/news/us-va/judge/rater_1/batch_06.csv`. I used only the lines in the batch, with no searching.
+
+Not checked: I didn't re-read the file or count its rows. For PAC rows, I treated news about the parent company or group (General Motors, AdvanSix, the IBEW) as being about the funder, so change that if only the PAC itself should count.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

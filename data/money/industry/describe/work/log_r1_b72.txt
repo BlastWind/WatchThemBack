@@ -1,0 +1,15 @@
+I've written all 30 rows of batch 72 to `data/money/industry/describe/rater_1/batch_72.csv`. One rater, no hand check yet.
+
+**What I couldn't pin down**
+- **Nothing found (8 funders):** Ether Dome PLLC, The Algernon LLC, H S Management LLC, Barger Leasing, Wahoo 2 LLC and Restorative Getaways turned up no matching page, so they're `unclear`. City of Chesapeake is also `unclear` for industry, because the industry list has no entry for a local government. FamDocPAC is the eighth: I couldn't find a page for it at all, since vpap.org refused the fetch (403).
+- **Placed by name only, no page (4):** Kwik Stop and Grimsley's House of Tools as retail, and Marshall Farms LLC as agriculture. Kwik Stop and Marshall Farms each matched several unrelated Virginia businesses, so I left their descriptions empty. I also placed FamDocPAC (health association) on its top five givers in the state's records, who are family physicians. It's marked `name` because I had no page to cite.
+- **Weak judgment calls:**
+  - **Stone Ridge Foundation:** I used the Virginia charity record (a veterans' care charity in Altavista), but that is only a name-and-state match and could be a different organisation.
+  - **C & M Industries:** I put it under defense and government contracting because of its Navy and Coast Guard waste work. It could arguably go elsewhere.
+  - **Virginia Law Enforcement Sheriffs PAC:** I filed it as an association of officials (business and professional groups). It is a different group from the Virginia Sheriffs' Association.
+- **"Hunton Andrews Kuth":** I took this misspelling to be the law firm Hunton Andrews Kurth. It is the largest funder in the batch ($331,885 over 286 gifts), so the match is worth checking by hand.
+
+Most descriptions come from search-result summaries of the cited pages, not from my own reading of each page. I opened only the two state election-report pages and the one refused vpap.org page.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

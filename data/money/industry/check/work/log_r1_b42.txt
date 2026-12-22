@@ -1,0 +1,19 @@
+The batch is only partly done: 16 of 30 rows are settled, and 14 are blank because I could not fetch their pages. The file is at `data/money/industry/check/rater_1/batch_42.csv`, with one row per item.
+
+**Settled**
+- **Supported `yes`:** i1234 (Virginia Society of Anesthesiologists PAC, health) and i1238 (Tidewater federal workers' metal trades council, labour unions).
+- **Supported `partly`:** i1232 (Republican women's club, party-candidate), i1236 (Henrico County, other), i1237 (G.S. Proctor, law-lobbying), i1241 (Virginia Beach firefighters PAC, labour unions; the pages say Local 2924, the entry says L2923), i1242 (Tactical Deployment Systems, manufacturing).
+- **Supported `no page`:** i1231, i1233, i1235, i1239, i1240, i1246, i1251, i1254, i1256. Some had no address, some only the name. i1231's page refused with a 403, and I did not search for it. Name searches found nothing for the rest. Kind and industry are `unclear`.
+
+**Not checked (blank in the file):** i1243, i1244, i1245, i1247, i1248, i1249, i1250, i1252, i1253, i1255, i1257, i1258, i1259, i1260. Their fields are blank and their notes say they were not fetched. I did not fill them from memory.
+
+**What went wrong**
+- The first fetch agent hit its turn limit. Its partial report covered only the first batch of URLs. It also ran its fetches back to back, so the one-request-a-second and ten-second fec.gov pacing rules were not followed for those pages. Treat its results as needing a recheck.
+- I tried to hand the remaining pages to a second agent, with explicit sleeps between requests. The auto-mode classifier blocked that spawn. I did not route the same fetches around the block through another tool or agent. Those 14 rows need your decision: a new fetch pass that you approve, or a manual check.
+
+**Also to know**
+- The VPAP lookup for i1233 is a single search-result link, not fetched. The Thelma Drake lead (a lobbyist on towing-association registrations) is unverified.
+- No rows say `no`.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

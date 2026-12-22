@@ -1,0 +1,13 @@
+{
+ "name": "news mentions: is this article about this politician or funder (two raters, no web)",
+ "items": 3350,
+ "agreed": 3121,
+ "disagreed": 229,
+ "agreed_by_value": {
+  "other": 474,
+  "mentioned": 2141,
+  "subject": 411,
+  "unclear": 95
+ },
+ "blind_test": {}
+}

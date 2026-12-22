@@ -1,0 +1,6 @@
+I wrote judgments for all 146 rows (`i3067`–`i3212`) to `data/news/us-va/judge/rater_1/batch_22.csv`.
+
+I judged only from the lines shown and ran no row-count check. These are one rater's calls, unchecked, and weakest where a namesake is possible, such as `i3083` (Andrew Ferguson), `i3125` (Donna Littlepage) and `i3140` (Emily Scott, marked `unclear`).
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

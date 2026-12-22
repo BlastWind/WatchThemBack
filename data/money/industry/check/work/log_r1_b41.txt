@@ -1,0 +1,15 @@
+I wrote `data/money/industry/check/rater_1/batch_41.csv` with all 30 rows. It has a header plus one row per item, with every field quoted.
+
+**Result summary:** 14 rows are `yes`, 9 are `partly`, and 7 are `no page`.
+
+**Weak points:**
+- **Unclear, not placed:** 8 rows are `unclear` because I could not open a page that settles them: i1201, i1203, i1205, i1206, i1212, i1215, i1229, i1230. Where a search returned a directory listing that I did not open, I did not use it to place the funder. Some of these may be settled by someone who can open those pages.
+- **Pages that would not open:** naicslist.com refused (403), vpap.org refused (403), premieralts.com refused (403). The Virginia Governor's 2025 release returned 404. The yext and hustlerequipment links redirected and were not followed. Ballotpedia returned empty pages (202). The Virginia Energy PDF was binary and unreadable.
+- **Pacing not verified:** the page-fetching sub-agents had no way to pause, so the 3-second and 10-second gaps were not enforced. Nothing was fetched in parallel within one site, but the spacing rule was not met literally. I did not re-check the sites.
+- **Party groups:** I put the Republican women's clubs (i1204, i1227) and GOPAC (i1208) under `party-candidate`, following the industry list's party-aligned-association wording. That is my reading, and a person should confirm it.
+- **Sources mismatched to descriptions:** the Cardinal News article cited for i1221 is about a different PAC (Virginia Forward). I noted this and used the committee record instead.
+
+**Not yet done:** the work is not checked by a second rater or by a person. Nothing was written outside the output file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

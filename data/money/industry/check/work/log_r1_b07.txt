@@ -1,0 +1,24 @@
+I've checked batch 07 and written all 30 rows to `data/money/industry/check/rater_1/batch_07.csv`.
+
+| `supported` | Rows |
+|---|---|
+| `yes` | 15 |
+| `partly` | 4 (Avis Construction, Appalachian Power, Dulles Area Democrats, Jane Fonda Climate PAC) |
+| `no` | 0 |
+| `no page` | 11 |
+
+**Weak points**
+- **Judged from the name only:** Ikenberry's Landscaping, Jim Patton Real Estate Appraiser, Mullsteff Properties, Brock Construction and Rockhorse Farms have `name` in the `checked` column. No page I could open backs these labels, so under the project rules they need a source before publishing.
+- **Industry left `unclear`:** Eli Nes Co, Taydia LLC, and the Ballard and Plein trusts. A Scott Plein works in real estate, but nothing I found ties that person to the trust.
+- **Black Economic Alliance Fund:** Ballotpedia would not open and the FEC page doesn't describe the group, so it is `no page`. Its kind and industry rest on Wikipedia, which describes the Alliance but does not name the Fund.
+- **`no page` with no description:** 10 of the 11 `no page` rows had no description to check. That includes Taydia, whose page did open but lists no line of business.
+
+**Judgment calls to compare with rater 2**
+- **Obvio:** I put it under `defense-contracting` because its customers are local governments; `technology-media` is the other candidate.
+- **Mold Removal Worx:** I put it under `construction`.
+- **Dulles Area Democrats:** I put it under `party-candidate`, though its donation pages call it a "non-affiliated PAC".
+
+**How pages were read:** helper agents opened the web pages and reported back, and I read only the Carpenters' Virginia registration form myself. They had no timer, so the 10-second gap on fec.gov was not measured, and two ActBlue pages were fetched together. I did not run a CSV parser over the finished file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

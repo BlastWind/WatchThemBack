@@ -1,0 +1,21 @@
+I've written all 30 rows of batch 01 to `data/money/industry/describe/rater_1/batch_01.csv`, in the format the prompt asked for, and touched no other file.
+
+**Weak points first:**
+- **I didn't open any page myself.** Every judgment rests on web-search results, which return a summary and links. Each source I cite came up in those results with text supporting the call, but nobody has read the cited pages directly.
+- **4 funders are unclear on both kind and industry:**
+  - **i0001 Workers First PAC:** an Arizona PAC whose donors are mostly union PACs. I couldn't find who stands behind it.
+  - **i0016 Nova Distro, i0017 Playlive Virginia, i0030 Welford Corporation:** nothing found. Playlive's name looks like Cordish's "PlayLive!" online-casino brand, but nothing confirmed that, so I didn't place it.
+- **i0025 Equinox Investments:** a state campaign record names its principal, Scott C. Plein of Bristow, Virginia, so it is a business, but its industry is left unclear.
+- **3 rows rest on the name alone** (source `name`, no description): i0007 Auxilio Dental Group (health), i0015 SBJ Hospitality Group (retail and hospitality), i0018 Central Republican Women (party and candidate groups). I found no page for any of the three.
+- **Some matches could be a different business with the same name:**
+  - **i0006 Family Eye Care Center:** I cited a "Family Eye Care Centers PC" in Williamsburg, and several eye-care practices have similar names.
+  - **i0011 SJ Strategic Investments:** a Bristol, Tennessee family investment company. Nothing ties it to Virginia except Bristol being on the state line.
+  - **i0013 Castlerock Partners:** I assumed the McLean developer in the state campaign record is the same firm named in the Pulaski County data-centre deal.
+- **Two calls where the industry list doesn't decide cleanly:**
+  - Micron (i0002) is under manufacturing as a chip maker, not technology.
+  - CastleRock (i0013) is under real estate as a developer, though its project included a data centre, which would be technology.
+
+I went to fec.gov only through search results, never opened its pages directly, and made no direct visits to vpap.org.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

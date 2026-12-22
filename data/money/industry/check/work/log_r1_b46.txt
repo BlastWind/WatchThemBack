@@ -1,0 +1,20 @@
+The search-only items are checked. The page fetches are still running in the background, so I'll wait for that report before writing any rows.
+
+Two fetch agents are running on the remaining pages, and the search results for the refused sources are in. I'll finish the rows once the fetch reports arrive.
+
+The second fetch set is back: marinelog, the REPRO Rising article and state record, Brigit, and the two Her Bold Move pages. I'm still waiting on set A (the Mercedes, Edmunds and Cars.com pages, CP&O, Colonial Eye Care, Titan, UpVote and Virginians for Rob Bell / Jay Jones committee records) before I write the output file.
+
+I wrote `data/money/industry/check/rater_1/batch_46.csv` with all 30 rows (i1351–i1380), every field quoted.
+
+Tally: 13 supported `yes`, 6 `partly`, 11 `no page`, and no `no` rows. Of the 30 kinds and industries, 8 are `unclear`, because the description was missing and nothing I found settled the name.
+
+Weak points:
+- **Many sources refused.** Naicslist, Superpages, BuilderOnline, NewHomeSource, the Kubota dealer page, Edmunds, AgWeb, BusinessWire and the Anheuser-Busch brewery page all returned 403, and a Virginia fact-sheet PDF returned 404. For those rows I rested the kind and industry on search-result snippets, and I say so in the note. Those rows are marked `no page`.
+- **Some `checked` addresses were never opened by me.** Where the page refused, I put the URL the search returned. Those URLs are the directory listings and the Zillow profile.
+- **Search was thin for the unnamed funders.** HND Ventures, Bellflower Financial, Creative Nation, Panta Inc, Fishers Roadhouse Cafe and Hampton Roads Republican Women's Club returned no matching page. The Republican club row is a judgement from the name, with the closest club as its page.
+- **My own judgement calls:** Kubota of Lynchburg as retail-hospitality, Virginia Manufactured Association as real estate, Her Bold Move as multi-issue, and REPRO Rising as multi-issue, since reproductive rights has no entry of its own. These are not confirmed by a rater pair.
+- **Not verified:** the Ballotpedia page was empty; the CP&O PAC's own state record and UpVote Pac's largest giver were not checked; the vpap.org pages were not opened.
+- **Process:** this is one rater's hand-made output, not a run through `raters/raters.py`. The task asked for the output file only, so I did not add a spec or run record. No second rater has checked it.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

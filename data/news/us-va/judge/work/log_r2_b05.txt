@@ -1,0 +1,8 @@
+I wrote judgments for all 146 rows (i0585–i0730) to `data/news/us-va/judge/rater_2/batch_05.csv`. I judged only from the batch lines, with no searching.
+
+One call to check, because the instructions don't cover it: when a row names a company's PAC and the article is about the company, I counted it as the same group. For example, United Airlines news is marked `subject` for United's PAC. If coverage of a parent company shouldn't count for its PAC, those rows should be `other`.
+
+Not checked: I didn't run a script to compare item ids or values against the batch. Rows marked `unclear` are ones where the lines shown don't settle who is meant, often because the quote is empty.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

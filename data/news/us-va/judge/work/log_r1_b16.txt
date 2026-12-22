@@ -1,0 +1,6 @@
+I wrote ratings for all 146 rows (i2191–i2336) to `data/news/us-va/judge/rater_1/batch_16.csv`.
+
+I judged only from the lines shown, as instructed, so some namesake calls (a shared name with no other clue) may be wrong, and these are one rater's unchecked calls.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

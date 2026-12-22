@@ -1,0 +1,22 @@
+I've written `data/money/industry/describe/rater_1/batch_74.csv` with all 30 funders in the batch (i2191 to i2220), every field quoted. I opened no other repository files.
+
+All the research was done through web-search result summaries. I didn't open any page myself, so every `source` URL is a link I haven't read directly. A checker should confirm the citations.
+
+**Calls that may be wrong:**
+- **i2214 J. Roberts Inc.:** I matched it to a Washington, DC-area general contractor that lists a Virginia Department of Transportation certification. The name is common, so this may be a different company.
+- **i2209 Common Good Virginia:** a 2014 Washington Times article says Terry McAuliffe launched Common Good VA. But the committee code PAC-19-00762 points to a 2019 registration, so the 2014 PAC and this one are not confirmed to be the same.
+- **i2198 Let's Grow Virginia:** the only basis is that VPAP classes it as a Republican leadership committee. I didn't find which politician it belongs to.
+- **i2215 Gather Guard Insurance ($320):** I treated it as Intact's GatherGuard event-insurance programme. That is a likely match, not a confirmed one.
+- **i2191:** the batch spells it "KLeith"; I took it to mean Hunton Andrews Kurth.
+
+**Placed by name alone, with no description:**
+- i2193 Cobra Fire Protection: construction.
+- i2195 Tri-City Properties: real estate.
+- i2220 Elevation Excavating and Concrete: construction.
+- i2196 AMPAC: cause group, multi-issue. A federal super PAC with this name exists, but its addresses (Georgia, Wisconsin) don't match the Illinois address on the Virginia gift.
+- i2202 Dan River Blairs Civic League: kind "other", multi-issue. No page about it turned up.
+
+**Left unclear:** i2208 Anthony Capps Inc, i2216 Jinger Land LLC and i2218 VA Express LLC. Nothing I found settled what they are.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

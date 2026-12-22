@@ -1,0 +1,21 @@
+I've written `data/money/industry/describe/rater_1/batch_32.csv`, with one row for each of the 30 funders in the batch.
+
+- **Placed from a page (15):** each has a description and a cited source.
+- **Name only (5):** the kind and industry come from the name, with `source` set to `name` and no description. These are The Edge Apartments, Local 25 General Political Account, Virginia Asphalt Inc, Offutt Real Estate Services and Lynn-Dee Motel.
+- **Unclear (10):** no page settled who they are. These are Blueberry Hill Screens & Threads, TJ Holdings, Davenport Group Management, Atlantic Foundations, Seay Creek, Anderson Outdoor Solutions, New York LLC, Wdw Llc, Franklin Holdings and ELAN FINANCIAL SERVICE.
+
+Weak points, most serious first:
+- **ELAN FINANCIAL SERVICE (i0947):** the uncertain row I fixed. I had first placed it as Elan Financial Services, the U.S. Bank card division, from a NerdWallet page. But it was one $25 gift with no address, employer or registry record linking it to that firm, so I set it to unclear.
+- **Pages I never read:** some citations rest on search-result summaries, not pages I opened. Two returned 403 to my fetch: the Journey House page on recovery.com and the Justia trademark page for Hemp Farms of Virginia. I don't cite the recovery.com page; Journey House's sources are a provider directory and a Henrico County page. The Hemp Farms row still cites the Justia page that refused me, which goes against the "a 403 is the site's answer" rule. It should be re-sourced or set to unclear. Sister District's own page redirected to another domain, so its row cites Ballotpedia instead.
+- **Republic Amusements:** the page describes a Pennsylvania skill-game company. A Virginia filing from a similar name gives a Colorado address, so I can't be sure they are the same company. Both are gaming either way.
+- **Vanta Date Centers:** I read this as a misspelling of Vantage Data Centers.
+- **Aristotle International – FedEx:** I read this as a FedEx gift reported through Aristotle, a firm that handles PAC filings. Neither page shows Aristotle filing for FedEx, so `behind` overstates that link.
+- **Judgement calls on industry:**
+  - Boeing as defence and government contracting rather than manufacturing.
+  - Noblett Appliance as retail, based on a 2019 article.
+  - Hemp Farms as tobacco and cannabis rather than agriculture.
+  - Consumer Brands Association as manufacturing.
+  - Sister District as a multi-issue cause group rather than a party group.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

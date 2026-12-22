@@ -1,0 +1,29 @@
+I wrote `data/money/industry/describe/rater_1/batch_12.csv` with all 30 funders, each on its own item id.
+
+**Weak points:**
+- **The FEC spacing rule was broken once.** The helper reading pages loaded HELO PAC's FEC page and then its Form 1 PDF on docquery.fec.gov without waiting the required 10 seconds. That was two requests, made once and not retried.
+- **Nine funders are `unclear`** because nothing I found settled them:
+  - Innsbrook LLC ($33,000)
+  - College Corners
+  - Hawthorne Farms
+  - eXp US Services ($10,000)
+  - Prempay Development
+  - Eli Nes Co
+  - DEJ LLC
+  - Juntos Por Virginia and HELO PAC are not among these; both are settled below.
+
+  Two of the unclear ones have likely answers I couldn't confirm. eXp US Services is probably part of the eXp Realty brokerage, and an "Innsbrook LLC" did buy office buildings in Innsbrook in 2013. I left both `unclear` because no page linked them to these donors.
+- **Four are tagged from the name alone**, with `source` set to `name` and no description: Sugar Creek Realty, Compass Cove Development, D & J Real Estate and Don Weeks Homes, all as real estate.
+- **Some descriptions rest on directory listings, not the firm's own site:** Kenbridge Construction, True Recovery RVA, Crozet Eye Care, Sterling Oil and Eastern Shore Auto Body. Two different fuel companies are called Sterling Oil Co. I couldn't tell which one gave, but both sell fuel, so the industry holds either way.
+- **Three industry calls could reasonably go another way:**
+  - **Asurion**: I chose finance and insurance because it sells device protection plans, though it calls itself a "tech care" company.
+  - **Obvio**: I chose defense and government contracting because it sells only to local governments; technology is the other option.
+  - **Deloitte Consulting**: I chose law, lobbying and consulting rather than government contracting.
+
+**Settled from the record itself:**
+- **HELO PAC:** its FEC statement of organization names U.S. Rep. Jennifer Kiggans as the leadership-PAC sponsor.
+- **PAC for America's Future:** the States Project's own disclaimer page says the project is a joint initiative of this PAC and Future Now Action.
+- **Juntos Por Virginia:** its own fundraising page says it is dedicated to building Latino political power and representation, so I filed it as a cause group under multi-issue.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

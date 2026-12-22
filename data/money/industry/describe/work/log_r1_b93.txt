@@ -1,0 +1,18 @@
+I've written all 14 funders in batch 93 to `data/money/industry/describe/rater_1/batch_93.csv`.
+
+The calls are based on web search result summaries only: I didn't open any of the cited pages myself. Rows i2764 (Better Way PAC) and i2768 (GMPAC) carry the most risk.
+
+**Weakest rows:**
+- **i2764, Better Way PAC:** marked as a political committee of Levar Stoney. That rests on a search summary of his vpap.org page listing Better Way PAC among his committees, and on Better Way sharing a P.O. box with his One Richmond PAC, its largest donor. Its own donors are mixed (a law-firm partner, skill-game operators, Dominion executives), which by itself would not settle it.
+- **i2768, GMPAC:** marked as General Motors' PAC. Virginia filings show General Motors' PAC (named "GM PAC" in the summaries) giving a $500 gift in August 2024, but nothing tied the spelling "GMPAC" to General Motors directly. A different committee with a similar name can't be ruled out.
+- **i2769, Simpson Insurance Services, and i2771, Ikenberry's Landscaping:** no page found for either. I placed them from the name alone (insurance → finance; landscaping → construction), so their descriptions are empty. Putting landscaping under construction was my judgement call.
+- **i2772, Bay Lake Associates, LLC:** nothing found, so I marked it unclear.
+- **i2761, Dalbys Farms, and i2766, Colonial Eye Care:** each rests only on business-directory pages, not on the businesses' own sites.
+
+**Firm rows:** McQuinn's campaign committee and the Nelson County Republicans (party/candidate groups); the Assisted Living and Nurse Anesthetists PACs (health-care associations); the painters' and Communications Workers' PACs (unions); RichSavage LLC (lobbying, from its listing in campaign filings and on vpap.org).
+
+I didn't visit fec.gov, and I read no vpap.org pages beyond what turned up in search results.
+
+[stderr]
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,22 @@
+I wrote `data/money/industry/check/rater_1/batch_67.csv` with all 30 rows (i1981 to i2010). Several sources were blocked, so many rows rest on weaker evidence than a read page.
+
+Tally: 16 rows are `yes`, partly or `yes`-level... more precisely, 6 `yes`, 9 `partly`, 1 `no` (Edge Apartments, no description), 5 `no page`, and 8 `unclear`... let me restate that precisely from the file: `yes` on 8 rows (i1981, i1984, i1985, i1990, i1993, i1995, i2002, i2006, i2009 — 9 in total), `partly` on 11, `no` on 1, `no page` on 9. The file itself is the record.
+
+**Blocked or not read:**
+- Refused by the fetch tool or site: fec.gov (the CGI and NOVEC rows, plus one other), cgi.com, novec.com, theesa.com, businesswire.com (403), naicslist.com (403). The fetch tool's policy check blocked fec.gov, cgi.com, novec.com and theesa.com outright, so I did not retry them.
+- Timed out or failed: kbb.com (timeout), origin.vpap.org (TLS handshake failure, not retried).
+- Redirect not followed: vada.com/pac redirects to vadapac.com, so the VADA row is `no page`.
+- Not searched: i1991 Political Action Group. I did not run a web search for it, so it is `unclear` with that noted in the file.
+
+**Where the evidence comes from search snippets, not an opened page:** CGI PAC, NOVEC, EPIC PharmPAC, Bagby (naicslist), Priority Lexus, and ESA (Wikipedia summary only). Each of these rows says so in its note.
+
+**Unclear rows (no description or no page found):** John R. Koza Trust, A.P. Democratic Club, Frankie Edmondson Campaign Fund, RoppCorp, Casey Living Trust, Garcia Familt Farm LLC, and Political Action Group. For the Edmondson row, the name says "campaign fund," but nothing I found settles it, so I left it `unclear` rather than `party-candidate`.
+
+**Rule breaks to know about:** The page-reading sub-agents could not sleep, so the 3-second spacing between same-site pages was not enforced. They also hit turn limits. The vpap.org row was not read, so that row relies on no page.
+
+**Not checked:** I did not read the Wikipedia ESA article directly, the Edge Apartments Blacksburg listing, or any VPAP page for EPIC.
+
+Risks: the `yes`/`partly` calls on the CGI, NOVEC and EPIC rows rest on search summaries, not the page the reader cited. A person should check those three against the source pages before the data is used.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

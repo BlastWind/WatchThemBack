@@ -1,0 +1,25 @@
+Batch 13 is checked: all 30 rows are in `data/money/industry/check/rater_1/batch_13.csv`. I did not run a parser over the file.
+
+| `supported` | Rows |
+|---|---|
+| yes | 14 |
+| partly | 5 |
+| no | 0 |
+| no page | 11 |
+
+**Weak points**
+- **Industry left `unclear` (4):** CNA, Bonterra LLC, Brookfield LLC, and Gil Short and Associates LLC. A Gil Short near Williamsburg has a diner, a horse farm and past racetrack consulting work, but no page I could read names the LLC.
+- **Matches that rest on inference:**
+  - VHDC is matched on initials to the Virginia House Democratic Caucus.
+  - Best Choice Homes is matched to a Lynchburg company registered at a real estate brokerage's address.
+  - Webb's Lawn Service could be either of two firms, though both do lawn care.
+- **Judgment calls on industry:**
+  - The Shenandoah County Treasurer is a government office. No entry fits it exactly, so I used `business-professional`.
+  - Mental Health PAC is `multi-issue`, because the health entry covers providers and companies.
+  - Cooney Racing Stables is `agriculture-food`, for horse breeding.
+- **Second sources that failed:** NextEra's second page would not open, but its first page was enough for a `yes`.
+
+I read the pages through a fetch helper that reported what each one said, so I did not see the raw pages myself. "Not found on it" in a note means the helper did not find it. That matters most for Cooney Racing Stables, where a search summary did mention Boyce and keeping fillies for breeding.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

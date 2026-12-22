@@ -1,0 +1,21 @@
+The batch file is written, but it is incomplete: only 16 of the 30 funders were checked against their pages. The other 14 are marked "no page" and need another run.
+
+**Output:** `data/money/industry/check/rater_1/batch_36.csv`, with one row for each of the 30 items, all fields quoted.
+
+**What was checked:**
+- **Fetched and read (16 funders):** Paul's Fan, Murphy for Virginia, CGI, East Coast Amusements, Virginia Healthcare Assoc PAC, ITG Brands, March On PAC, Bizzack, Virginia Hospital Shared Services, Whitfield Russell, The Long Run PAC, Virginia Home Care & Hospice PAC, Curcio Law, Alexia Holdings. Burnett and Outdoor Country also had sources, but neither loaded (an empty page and a 403).
+- **Supported "yes" (6):** Paul's Fan, Murphy for Virginia, East Coast Amusements, March On PAC, Bizzack, Alexia Holdings.
+- **Supported "partly" (7):** CGI, Virginia Healthcare Assoc, ITG Brands, Virginia Hospital Shared Services, Whitfield Russell, Virginia Home Care & Hospice, Curcio Law. Each note says what did not appear on the page.
+- **Not fetched (7):** Total Construction, Doctors Company, Johnnys Auto, Joynes and Gaidies, Aristotle/FedEx, Nichols Zauzig, TAV PAC. The fetch proxy's rate limit stopped the fetches; I did not retry after that.
+- **No source or name only (7 rows, plus the 403 and empty pages):** Cherayil Family Trust, Political Victory Fund, Kevin Yun, AJILLOFALLTRADES, Elbow Road Farm, Victory Parking Management, Restorative Getaways. I did not run the web searches the instructions require for these.
+
+**Weak points:**
+- The "unclear" industry entries are placeholders, not findings. Most come from the unfetched or unsearched rows. The 7 unfetched rows were all marked "no page", and "no page" here means the fetch failed, not that the source was missing.
+- Where I chose an industry, some calls are judgment rather than page text: Whitfield Russell as construction (engineering consulting), March On as a cause group under multi-issue, and East Coast Amusements under business-professional.
+- The Whitfield page is a PDF whose text came back as OCR noise, so that row rests on a model summary.
+- The Long Run PAC was marked "unclear" because the FEC page does not name its tie to Mandela Barnes.
+
+**Still to do:** re-fetch the seven unfetched pages once the proxy limit clears, search the name-only and sourceless rows, and re-check the Burnett page. The fetch agent also used about 200k tokens across its two runs. A future run should pace the fetches or split them across sessions.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

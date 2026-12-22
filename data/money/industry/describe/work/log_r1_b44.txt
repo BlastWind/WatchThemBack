@@ -1,0 +1,16 @@
+I've written `data/money/industry/describe/rater_1/batch_44.csv` with one row for each of the 30 funders (i1291 to i1320).
+
+**Weak points first:**
+- **Most rows rest on search-result summaries, not pages I opened.** I only tried to open two pages directly, and both refused with a 403: vpap.org's page for Conservative Leadership PAC and a visa-filings page for Smithfield Support Services. I didn't retry either. Every other cited link is one the search returned, and its content came to me as a summary.
+- **Smithfield Support Services Corporation (i1316, the batch's largest funder by number of gifts):** I marked it as a business with industry `unclear`. Its filings give Smithfield, VA and Lisle, IL addresses, and Smithfield Foods has offices in both places, but I found no page linking the two. If someone confirms the link, it belongs under `agriculture-food`.
+- **Conservative Leadership PAC (i1306):** I marked it as a cause group under `multi-issue`, from records of its gifts to the Republican Party of Virginia and Republican candidates. I couldn't tell who stands behind it. It's also not certain that the state fund and the federal committee (C00010363) are the same group.
+- **Harwood Cavaliers Properties LLC (i1309):** placed as business / `real-estate` from the name alone (source `name`, no description).
+- **Thin evidence on three rows:** Clearwater Ventures (i1314) rests on a single business-directory listing. Dominion Physical Therapy (i1301) is ambiguous because several unrelated Virginia practices share the name. Rawlings Brothers Garage (i1318) is listed as a trucking company, not a repair garage.
+- **Ten funders are `unclear`** because I found no matching page: Fraley's Inc., Alliance Baseball, Sarab Inc, The Kairos Group, Lanco Aerial, Resource Builders Corporation, JTC Corporate and Mozart Investments are fully unclear. Sasan Ahmadiyar Trust is marked `other`, and Smithfield Support Services `business`. For Resource Builders, the only close match is "Resource Building Corporation", which is a different name, so I didn't rely on it.
+
+The other 17 rows are settled from the company's own site, a government page or a trade-press page: NextEra, Caesars, Bally's, the Teamsters, the NEA Fund, NOVEC, the Sheriffs' Association PAC, Carvana, Johnson Brothers and the smaller local businesses. Descriptions name no private person and carry no addresses.
+
+The rows aren't in item order, but each value sits next to its item id as the prompt requires.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

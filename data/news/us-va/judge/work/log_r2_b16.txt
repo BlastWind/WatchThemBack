@@ -1,0 +1,6 @@
+I wrote all 146 rows (i2191 to i2336) to `data/news/us-va/judge/rater_2/batch_16.csv`, judging only from the lines in the batch.
+
+Not verified: I didn't check namesakes or row counts by script, and i2233 (Gary Miller), i2257 (James Edmunds) and i2289 (Marlow Jones) are assumed to be the same person as the candidate, so hand-check those.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

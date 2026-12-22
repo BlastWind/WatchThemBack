@@ -1,0 +1,25 @@
+I wrote all 30 rows to `rater_1/batch_58.csv`. Twenty-four cite a page, three rest on the name alone, and three are `unclear`.
+
+**Unclear:**
+- **i1720 Old Dominion PAC:** a highway contractors' PAC has a similar name, but nothing ties the two together.
+- **i1732 CCRC**
+- **i1738 DBA Political Action Commitee**
+
+**Name only, no description:** American Healthcare Group (i1724), Meeks Construction and Design (i1727) and ACE Home Improvement (i1728).
+
+**Weakest matches, worth a hand check:**
+- **i1725 G & J Recovery:** matched to G&J Towing and Recovery in Roanoke. The towing link and a $500 gift both fit, but the name differs slightly.
+- **i1730 Smith Bros. Enterprises:** matched to a Newport News flooring business listed as Smith Brothers Enterprises.
+- **i1719 "Truckerts PAC":** read as a misspelling of the Truckers PAC of Virginia. I found no page confirming which association runs it, so "association" is my inference from its trucking-company donors.
+- **i1713 Blueline Solutions:** matched to Blue Line Solutions, the speed-camera company. I filed it under government contracting because police agencies are its customers.
+- **i1737 Lawrence Distributing:** state campaign records call it a beer distributor, and a brewery lists it as its distributor. The website that brewery links to sells sweet corn, so I went with the state records.
+- **i1726 3B Consulting Services:** filed under engineering, based on an expired federal contractor record.
+
+**How it was checked:**
+- Helper agents read the pages and reported back, so I did not see the full text myself.
+- They could not time their pauses, so the 10-second gap on fec.gov is not confirmed.
+- They tried two vpap.org pages; both refused and were not retried.
+- I did not run a CSV parser over the finished file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

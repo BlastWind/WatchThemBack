@@ -1,0 +1,21 @@
+I've written `data/money/industry/describe/rater_1/batch_47.csv`, with one row for each of the 30 funders in the batch. 26 are placed with a kind and an industry; 4 are unclear.
+
+**Weak points (these deserve the hand-check first):**
+- **I worked from search-result summaries and did not open the pages myself.** Every `source` URL appeared in a search result, but I didn't open any of them directly, so each description rests on the search tool's summary of the page.
+- **Unclear (kind, industry, behind and description left empty):** Great Seal LLC (i1383), Michael E. Barney, Inc. (i1395) and RA Managements Inc (i1396). Nothing I found settled what they are.
+- **Placed from the name alone, with no description:**
+  - Five-O-1 Sea Grill Inc. (i1392): put under retail and hospitality as a restaurant.
+  - First Baptist Church (i1404): kind `other`, industry `multi-issue`. There are several Virginia churches with that name and I couldn't tell which one gave. No industry entry fits a church, so `multi-issue` is a judgment call.
+- **The record found may not be the funder:**
+  - **Reid Goodwin (i1402):** placed as the Richmond law firm ReidGoodwin PLC. It could be a private person instead.
+  - **Dockside Development Inc. (i1405):** rests only on a Better Business Bureau listing for "Dockside Development Corporation".
+  - **Plumbing Innovators Industrial (i1381):** the page that names the LLC sits on an unofficial `pages.dev` address.
+  - **Southern Thermal Solutions (i1401):** I couldn't confirm the company is in Virginia.
+  - **Club 77 PAC (i1406):** I found no page for the PAC itself, only for IUOE Local 77, the union it's named after.
+- **Industry calls another rater could make differently:**
+  - Southern Crop Production Association (i1386): manufacturing (crop chemicals) rather than agriculture.
+  - The States Project (i1397): cause group under `multi-issue`, though it mainly backs Democratic state legislative candidates.
+  - Frazier Quarry (i1400): manufacturing, as mining other than coal.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

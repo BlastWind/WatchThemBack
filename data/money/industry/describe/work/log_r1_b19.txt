@@ -1,0 +1,27 @@
+I've finished batch 19: `data/money/industry/describe/rater_1/batch_19.csv` has all 30 funders, one row each. Most rows rest on search-result summaries rather than pages I opened myself, so the sources should be spot-checked before anything is published.
+
+**What I could not verify:**
+- **The sources are not page reads.** I took facts from web-search summaries of the cited pages. The only page I tried to open directly was vpap.org, and it refused (403), so I moved on. One cited link is that VPAP page; I took it from search results and never read it.
+- **i0545, Community Solar Action Fund PAC, is marked unclear.** The federal (FEC) committee number it gives now belongs to "American Distributed Power PAC", so it looks renamed, but I found nothing saying who stands behind it.
+- **i0562, "National Sports Shooting Federation", is a guess at a misspelling.** I matched it to the National Shooting Sports Foundation, the gun industry's trade group. That match is my judgment, and the row says so.
+- **i0564, Print and Graphic Communications Association:** two regional printing trade groups have nearly the same name. I put it under manufacturing but left the description empty because I couldn't tell which group it is.
+- **i0567, Virginia Project:** the "Republican-aligned" label comes from search summaries of VPAP and state filings, and I filed it as a cause group. It is not a party committee.
+- **Matched on name and a directory page only:**
+  - i0556 Carter Jones Companies, the parent of Carter Lumber;
+  - i0569 Senex Law;
+  - i0548 Turner Holden & Turner, matched to a Leesburg law firm through one state filing.
+- **Classed from the name alone** (written as "name" in the source column):
+  - i0544 Martin's Pharmacy (health care);
+  - i0546 Franklin GOP (party). Virginia has both a Franklin County and a Franklin City, and I didn't settle which.
+  - i0560 Stanford Electronics (manufacturing).
+- **Five funders are businesses of unknown industry:** i0551 Fit Life, i0552 Indiantown Road, i0553 Mayster and Chaimson, i0561 Historic Family Investments and i0568 Black Rock Inc. Nothing I found settled what any of them does.
+
+**Calls you might rule differently:**
+- Waymo is under transportation (ride-hailing), not technology.
+- The Coca-Cola bottler (i0563) is under alcohol and beverages, the entry that covers soft-drink bottlers.
+- The commissioners of the revenue PAC (i0555) is under business and professional groups, as the list says for associations of public officials.
+
+No private person is named in any description.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

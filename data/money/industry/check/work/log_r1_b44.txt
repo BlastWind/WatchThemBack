@@ -1,0 +1,21 @@
+I wrote the batch file: `data/money/industry/check/rater_1/batch_44.csv`, with all 30 rows (i1291–i1320).
+
+Results: 14 rows `yes`, 9 `partly`, 7 `no page`. The 7 `no page` rows are i1292, i1295, i1298, i1305, i1311, i1313, i1316 (no address or description, or the page refused), i1317, i1318, plus i1320 (the bank's about page came back empty). Note that i1292 is `no page` because nfib.com refused, and i1320 is also `no page`. Nothing in the batch is labelled `no`.
+
+Weak points to check:
+- **i1292 (NFIB VA PAC):** nfib.com returned 403. I left kind and industry as `unclear` rather than place NFIB from the search summary.
+- **i1296 (McLane):** I put it under `retail-hospitality`, since the list has no wholesale-distribution entry. A different reader might choose `business-professional`.
+- **i1297 (Asian American Action Fund - Virginia):** BlueVoterGuide does not confirm that the Virginia committee is the national fund's arm.
+- **i1303 (VCTA):** the pages name the Virginia Cable Telecommunications Association, not "Virginia Broadband Association". I kept the row as `partly`.
+- **i1307 (Cedar Mountain Stone):** the pages place the quarry near Culpeper, not Orange.
+- **i1309 (NCSL):** "bipartisan" and the Denver office are not on the page read.
+- **i1315 (Travelers PAC):** the page does not say "holding company".
+- **i1302 (USAA):** usaa.com timed out, so the San Antonio base is unconfirmed.
+- **i1319 (SWAY):** digital advertising and the Washington area are not on the page; the Idealist page places it in Bethesda, MD.
+
+Unopened or unsettled: i1292's NFIB details come from a search summary only. The i1295, i1298, i1305, i1311, i1313, i1316, i1317 and i1318 rows have no page that settles what the entity is. Under the rules, those stay `unclear` until a source is found.
+
+I worked from research reports that three sub-agents wrote after fetching the pages, so I did not open the pages myself. The sub-agents could not enforce the 5 s / 10 s spacing; they fetched one page at a time. Each row's `checked` address is the page the kind and industry rest on. Some of those were only search results, not pages anyone opened. Those rows are i1320 (wikiwand) and the rows where I used the URL from the description.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

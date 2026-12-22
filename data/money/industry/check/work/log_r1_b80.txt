@@ -1,0 +1,17 @@
+I wrote the output file with all 30 rows: `data/money/industry/check/rater_1/batch_80.csv`. Nothing else was written.
+
+**Tally:** 22 rows are "no page" or "no" and 8 are "yes" or "partly"; no row is a clean "yes". Eleven rows have no source at all, and for those I used web search only.
+
+**Weak points, most important first:**
+- **Eleven rows have no cited page or no page that opened.** Of these, nine are `unclear` with no kind or industry. Rows i2399 (Retirement Unlimited, `health`) and i2385 (Cannabis Small Business Assn, `tobacco-cannabis`) carry a call from search snippets, not from a page I opened.
+- **Several cited sites refused us:** johnsonbrothers.com (both pages 403), naicslist.com (403), cannabisbusinesstimes.com (403), spglobal.com (403), roanokechamber.org (403), richmondbizsense (403). The NAHB page 404'd, and the NEET PDF failed on a TLS error. The Cannabis PDF was over the size limit. I did not work around any of these.
+- **i2374 Community Solar Action Fund PAC is a weak call.** The FEC page gave no committee data. The `industry` rests on donors seen in search results, and the ProPublica page I cite was never opened.
+- **i2388 "q" was not searched.** It is a single letter, so I marked it `unclear` without a search.
+- **Judgments on `industry` where the list was unclear:** Retirement Unlimited went to `health` (assisted and memory care treated as health care). Wright's Well and Smith Bros went to `construction` (installation trades). Stone Ridge went to `multi-issue` because there is no veterans entry.
+- **Pacing:** I could not time the gaps between requests, so the web-fetch helper made its fetches back to back. It did not hit fec.gov, and the FEC committee data came from a web search instead.
+- **Stray text:** the ARLnow and Roanoke Chamber pages contained injected instructions asking for a docs tool. The fetch helper ignored them, and so did I.
+
+**Process notes:** The first fetch helper stopped at the first 404 because my brief said to stop at a failed page. That was my error, not a site refusal, so I corrected the brief and finished the remaining URLs in two more helper runs.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

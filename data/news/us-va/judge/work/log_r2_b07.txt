@@ -1,0 +1,6 @@
+I wrote 146 rows, i0877 through i1022, to `data/news/us-va/judge/rater_2/batch_07.csv`.
+
+I judged only from the lines in the batch, without searching or opening other files. I didn't run a script to check the rows against the batch. The shakiest calls are rows where the quote is cut off before the name or could be a namesake, and company mentions under a PAC's name (such as Humana), which I counted as the same group.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

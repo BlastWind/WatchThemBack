@@ -1,0 +1,15 @@
+I've written `data/money/industry/describe/rater_1/batch_38.csv` with a row for each of the 30 funders in batch 38. Twenty-two are settled from a page I could link, three from the name alone, and five are marked unclear.
+
+Six calls rest on weak or indirect evidence and should be checked first:
+- **i1130 Our States Matter PAC ($196,000, the largest giver in the batch):** the FEC records found call it a leadership PAC based in Providence, Rhode Island, but no page I read names the politician behind it. The FEC filing that might say came back as a PDF that couldn't be read. I placed it as a party or candidate group and left the sponsor blank.
+- **i1112 Rural PAC:** I tied it to the Democratic Party of Virginia's Rural Caucus by inference. Its state reports show payments for the "2025 Rural Retreat" at the same hotel as the caucus's retreat, and it got $5,000 from Spanberger for Governor. No page says outright that the caucus runs it.
+- **i1140 Virginia Retailers PAC:** "retail association" comes mostly from the name. Its state code (PAC-12-00409) differs from the Virginia Retail Federation PAC's (PAC-12-00373), and the filings I found show no activity after 2020.
+- **i1113 Galax Democratic Committee, i1115 Princess Anne Republican Women's Club, i1125 Tottinridge Commercial Properties:** these three are placed from the name alone, so their description is empty. I also filed i1128 Dogwood Express Market as a shop on its name, but with "name" as the source and no page, so it may be weaker than the others.
+- **i1117 Stoneridge Companies and i1118 Pembroke Enterprises:** both rest on directory pages, not the companies' own sites. The Pembroke figures date from 2004.
+
+These five are marked unclear because no page identified them: i1121 Brookshire Raceway ($15,000 in one gift), i1122 James W. Lam PC, i1123 Southside Virginia Conservatives Club, i1129 AquaBarrier Inc. and i1132 Sonic Partners LLC.
+
+I didn't open the FEC committee pages directly. Two of them are cited as second sources (PROG Holdings and United Airlines); in both cases the name and state match what the companies' own pages say.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

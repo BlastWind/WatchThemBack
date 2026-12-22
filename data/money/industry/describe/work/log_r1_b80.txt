@@ -1,0 +1,16 @@
+I've written all 30 funders in batch 80 to `data/money/industry/describe/rater_1/batch_80.csv`, one row per item (i2371–i2400). 23 are placed with a cited page; the other 7 are `unclear`.
+
+**Weak points first:**
+- **I didn't open any pages.** Every row rests on web search results and the page addresses they returned, so each `source` was cited without being read. A person should spot-check the cited pages before anything is published.
+- **Seven funders are `unclear`, with nothing else filled in:** HP Events LLC, Trilogy Advisors LLC, F Street Partners, Women For The American Constitution, All Point Services LLC, The Elective Group and DGO Corporation. For each, searches found either nothing or only firms with similar names. Women For The American Constitution shows up in state filings as a Charlottesville PAC, but nothing I found says what it stands for or who is behind it.
+- **Five calls are less certain:**
+  - i2383 (Salmons, Inc.) is placed as a Virginia Beach dredging contractor. That comes from a 2015 article that names "Salmons Inc." Directories list related Salmons businesses as a building contractor, farm-product warehousing and specialized hauling, so it could be one of those instead.
+  - i2388 (Virginia Cable Political Association) is described as the cable industry's political arm. The state record I found is named "Virginia Cable PAC", not this exact name. I put the link in `behind` as "appears to be".
+  - i2399 (All Action PAC) may be tied to the abortion-access group All* Above All. The search results didn't confirm that link, so I left it out. The description quotes only the PAC's own donation page.
+  - i2387 (Building A Remarkable Virginia) and i2393 (Virginia Future PAC) are placed in real estate because of their main donors in the Virginia filings: Comstock Companies (a Reston developer) and Seminole Trail Management (a Charlottesville property manager). Both PACs also give to candidates of both parties.
+- **I made two placements under `multi-issue`.** Her Bold Move Action and All Action PAC are groups whose issue is abortion, which has no entry of its own in the industry list. Her Bold Move also backs women candidates, which fits `multi-issue` anyway.
+
+I didn't use the FEC or ProPublica registry leads beyond citing them, and I opened nothing on vpap.org.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,21 @@
+I've written all 30 rows to `data/money/industry/describe/rater_1/batch_59.csv`. Two are `unclear`; the other 28 have a kind, an industry and a source. I haven't run any check on the file's format.
+
+**Left unclear**
+- **i1742 Chuck Worley LLC:** no page mentions this company. A Yorktown home-services founder has the same name, but nothing links the two.
+- **i1751 JTC Inc:** there is an IT company with this name in Manassas, but nothing ties it to the donation.
+
+**Weakest calls, worth a person's check**
+- **i1747 Philip J. Geib, PC:** two directory pages refused us. The call rests on the cited Avvo listing, which I saw only in search results.
+- **i1741 Ortho PAC:** the description comes from search-result text. The cited page showed no article when opened, and the second source only confirms the committee exists.
+- **i1760 PAC for Good:** its state registration calls it "For The Good Political Action Committee". I put it under law, lobbying and consulting only because its one listed donor is a consulting company. "Multi-issue" is the main alternative.
+- **i1753 Tidewater Investors:** it reports its business as agricultural machinery, and a John Deere dealer is listed at the same address. No industry fits an equipment dealer well, so I chose retail.
+- **i1755 Legacy Coin Operated Distributors:** I found amusement and vending machines but no gambling link, so I used the general business entry.
+- **i1744 Family Restoration Services and i1748 AAA Electric:** both are matched by name only, and other Virginia listings use the same names.
+- **i1765 Commercial Develpers PAC:** I matched this misspelled name to the Commercial Development PAC.
+- **i1749 Reagan Majority:** Ryan McDougle authorizes its spending in the 2023 report I read. No page calls it McDougle's leadership PAC.
+- **i1766 GOPAC Education Fund:** the only evidence I found linking it to GOPAC is a related-organization listing in search results. The two cited pages don't state the link.
+
+Most pages were read by helper agents that reported quotes back to me. I read four of the PDFs myself.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

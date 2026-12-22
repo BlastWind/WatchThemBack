@@ -1,0 +1,20 @@
+I've written all 30 rows of batch 16 to `data/money/industry/describe/rater_1/batch_16.csv`, each with its item id and every field quoted. The biggest caveat: I opened only a few pages directly (the state election reports for Bluegrass PAC and Bluegrass Virginia, and ProPublica's summary of the federal Bluegrass PAC). Most other rows cite a page that I saw only through search-result summaries, not one I loaded and read.
+
+Weak points to check first:
+- **i0472 Bluegrass PAC ($53,750):** I placed it as a party or candidate group because its federal filing from Blacksburg reportedly marks it as a leadership PAC. But that form ticks several PAC types, I didn't read it myself, and I couldn't find whose PAC it is, so `behind` is empty.
+  - A separate committee, Bluegrass Virginia, shares its federal filing's Blacksburg street address. It was funded by POM of Virginia, a skill-game company, and gave $65,000 to one candidate committee. I did not tag Bluegrass PAC as gambling, because I found no record linking the two.
+- **Matches I inferred from the name, not confirmed:**
+  - i0465 is the Heavy Construction Contractors Association's PAC.
+  - i0477 "VSHSP" is the Virginia Society of Health-System Pharmacists PAC.
+  - i0478 K12 Management is the Stride subsidiary.
+  - i0479 is Williams Mullen under an older name.
+- **Thin evidence from a single directory listing:**
+  - i0475 AG Events is listed as a brewery.
+  - i0474 Virginia Shelter Corp's only record is one old state finance entry listing it under rental and property management.
+- **i0458 Dadoo Foundation and i0478 K12 Management:** neither fits an industry cleanly. A charity went to "multi-issue" and an online-schooling company to "business-professional".
+- **Placed from the name alone, with no description:** i0453, i0459, i0463, i0466, i0467 and i0471.
+  - i0467 Virginia Aviation: the only Virginia firm by that name was sold in 2014, so its kind is unclear.
+- **Unclear:** i0456 DARRS was not found at all. i0469 Sugar Hollow Farms is marked unclear for industry because a Crozet bed and breakfast has nearly the same name.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

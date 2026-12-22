@@ -1,0 +1,19 @@
+I've written batch 25 to `data/money/industry/describe/rater_1/batch_25.csv`, one row for each of the 30 funders: 18 have a cited page, 5 were placed from the name alone, and 7 are unclear.
+
+**What to check first:**
+- **I read search-result summaries, not the pages themselves.** The cited pages came up in web searches, and I didn't open them on their own. So every row with a URL source was settled from the search engine's summary of that page, not from reading the page. Each one should be checked against its page before publishing.
+- **Five rows rest on the name alone.** JASA General Contractors, DWR Construction LLC and Modern Pools LLC are tagged as construction businesses, and Fishers Roadhouse Cafe as a restaurant. No web page was found for any of them, so their `source` is `name` and their description is empty. Modern Pools could be a pool shop or a pool-service company rather than a builder.
+- **Seven are unclear:** HND Ventures, Five Stars LLC, Sea Fin Holding, NexGen Utility Sales, Steve, Virginia Vision PAC and Helmer Sen VA. For Virginia Vision, state filings show a Roanoke committee, but I couldn't tell who stands behind it. Helmer Sen VA is tagged as a candidate committee, possibly Delegate Dan Helmer's, but I found no Senate committee under that name, so its description is empty.
+- **Inferred links:**
+  - **CUPAC:** I assumed it is the Virginia Credit Union League's PAC (VACUPAC). Its `behind` field says so.
+  - **Duane Morris Government Committee:** linked to the law firm by its name. The firm's own site wasn't checked.
+  - **Elect Dems Now PAC:** tagged as a party or candidate group because the races it funded that I saw were Democratic House races. It might belong under multi-issue instead.
+- **Judgement calls on industry:**
+  - **Botanaway:** tagged manufacturing. Its trademarks cover herbal supplements and kava drinks, so health or tobacco and cannabis are also arguable.
+  - **Virginia African American Cultural Center:** a cultural nonprofit with no matching industry entry, so I put it under multi-issue with kind `other`.
+  - **Richlands Funeral Co.:** funeral homes have no entry, so it's under business and professional groups.
+
+I made no fec.gov or vpap.org page fetches, and opened no repository files other than the industry list and the batch.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

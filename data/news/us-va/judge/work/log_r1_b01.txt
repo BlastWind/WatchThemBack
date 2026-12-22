@@ -1,0 +1,7 @@
+I wrote judgments for all 146 rows (i0001–i0146) to `data/news/us-va/judge/rater_1/batch_01.csv`. I judged only from the lines in the batch, with no searching.
+
+- **PACs:** where the text names only the parent company or association (Eli Lilly, Boeing, Jushi, the State Police Association, for example), I marked the PAC `other`. If coverage of a sponsor should count for its PAC, change those rows.
+- **Weak spots:** several quotes are cut off before the name appears, mostly lists of delegates-elect, and I marked those `mentioned` on trust. i0098, i0105 and i0121 are `unclear`. The `bill` column involved judgment calls on broad policy wording.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

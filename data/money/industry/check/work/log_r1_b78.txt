@@ -1,0 +1,18 @@
+I wrote `data/money/industry/check/rater_1/batch_78.csv` with all 30 rows (i2311–i2340), columns `item,supported,kind,industry,checked,note`, every field quoted.
+
+Results: 10 rows are `yes`, 7 are `partly`, and 13 are `no page`. No row came out `no` (no page said the description was wrong). Eleven funders are `unclear`, because the name matched nothing I could find.
+
+Things you should know before relying on it:
+
+- **Page reads were done by a web-fetch subagent.** Two of its runs hit their turn limit and I had to resume or split them. Its summaries are the basis for the `supported` calls, not my own reading of every page.
+- **Some `checked` addresses come from search snippets, not opened pages.** These are i2313 (JTC), i2326 (Home Associates), i2328 (Family Eye Care), i2318 (Sher & Cummings), i2314 (River City) and i2340 (Galax). Each note says so.
+- **`unclear` is a strict reading.** For i2319, i2321, i2327, i2333, i2335, i2337 and i2339, nothing settled the kind or industry. i2333 (Karlaron Coal) is the one I would most want you to look at: the name says coal, but I left it unclear because the rule asks for a settling page.
+- **i2336 (Falls Church GOP) could not be read.** The page is a Word document that the fetch tool did not extract. Its kind and industry come from the name only.
+- **Two PACs need a judgment call.** i2315 is labelled multi-issue, since its issue has no entry of its own. i2334 is labelled energy-utilities on the basis of its register name, whose spelling differs from the item name.
+- **Two domains were blocked.** oracle.com and vpap.org returned 403; lantern.llc returned 451; npiscan.com returned 403. I did not retry them.
+- **FTC PDF for i2311 was not read.** It exceeds the fetch size limit. The Wisconsin registration page confirmed the same company.
+
+I did not touch any other file. The search results are not stored anywhere outside this summary.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

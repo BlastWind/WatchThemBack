@@ -1,0 +1,89 @@
+{
+ "order": 1,
+ "title": "Industry tags, tier 1: what to show and what comes next",
+ "about": "data/money/industry/tag1/. A question you leave unanswered takes my suggestion, written in it.",
+ "stack": true,
+ "items": [
+  {
+   "id": "publish_evidenced",
+   "lines": [
+    {
+     "k": "Result",
+     "v": "Two raters tagged the 548 PACs and organisations that gave 95% of such dollars. They agree on 511 ($104.5M of $106.8M), 97 of those as Unclear ($10.3M). They split on 37 ($2.3M)."
+    },
+    {
+     "k": "Evidence",
+     "v": "Of the 414 agreed tags that are not Unclear, 244 carry their evidence: 190 rest on the name alone (\"Dominion Employee PAC\") and 54 cite a search result. The other 170 ($54.3M) rest on what the raters remember about the organisation, with no page to link. AGENTS.md says every claim about a named group links to its evidence."
+    },
+    {
+     "k": "Ask",
+     "v": "Show the 244 evidenced tags on the site now, marked \"two raters agreeing\", and hold the 170 until a source is found?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Yes."
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Yes, show the 244 and hold the 170"
+    },
+    {
+     "value": "wait",
+     "label": "Show nothing until all are sourced"
+    }
+   ]
+  },
+  {
+   "id": "evidence_pass",
+   "lines": [
+    {
+     "k": "Plan",
+     "v": "Next session, with a fresh search allowance (this session's 200 searches are used up): one rater with web search looks for a source for the 170 memory-based tags, the 97 Unclear and the 37 splits (304 funders), largest first, records the page that settled each, and its call goes to you only where it differs from both raters. About 200 searches a session, so likely two sessions."
+    },
+    {
+     "k": "My suggestion",
+     "v": "Go ahead."
+    }
+   ],
+   "options": [
+    {
+     "value": "go",
+     "label": "Go ahead"
+    },
+    {
+     "value": "two",
+     "label": "Two raters with search instead"
+    },
+    {
+     "value": "no",
+     "label": "Not now"
+    }
+   ]
+  },
+  {
+   "id": "tier2",
+   "lines": [
+    {
+     "k": "Tier 2",
+     "v": "The other 2,226 PACs and organisations give 5% of the dollars ($5.6M). Tagged from names alone, most would be Unclear or memory-based."
+    },
+    {
+     "k": "My suggestion",
+     "v": "Wait until the evidence pass shows how many searches a funder takes, then decide."
+    }
+   ],
+   "options": [
+    {
+     "value": "wait",
+     "label": "Wait"
+    },
+    {
+     "value": "now",
+     "label": "Tag them now from names, two raters"
+    }
+   ]
+  }
+ ]
+}

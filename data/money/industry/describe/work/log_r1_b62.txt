@@ -1,0 +1,27 @@
+I've written all 30 rows of batch 62 to `rater_1/batch_62.csv`: 23 rest on a page, 4 on the name alone, and 3 are `unclear`. I didn't run the file through a CSV check. I wrote it once at the end, not row by row as the prompt asked.
+
+**Weakest calls to check first**
+- **Unclear:**
+  - NMK Consulting (i1831) and R & J Petro (i1853): search summaries conflicted with what the names suggest, and vpap.org refused both donor pages (403).
+  - "Reynolds" (i1838): the name fits too many donors.
+- **Name only, no description:**
+  - Chesapeake Estates Civic League (i1835): `multi-issue` is a loose fit.
+  - BMST/Think Printing (i1841): I used `business-professional`, but `manufacturing` is arguable.
+  - John Edward's Senate Campaign (i1846): probably former state senator John Edwards, but I found nothing to confirm it.
+  - "Fantast" Sports Operator Coalition (i1849): may be the Coalition for Fantasy Sports, also not confirmed.
+- **Evidence seen only second-hand:**
+  - Dan Valley (i1832) and Three Rivers (i1851) Republican women's clubs: the national directory entries were read through a page summary.
+  - Country Quick Stop (i1852): I saw the cited MapQuest listing only in search results. The link to Adly also came only from search results.
+- **Matched on a close name:**
+  - Waterford Reservation (i1844): matched to Waterford Reservations.
+  - A. D. Whittaker (i1836): matched to the Ashland contractor of that name.
+  - Stafford Technologies (i1833): rests on a 2016 article.
+  - Southern Automotive (i1856): matched to the Glen Allen shop; South Boston has a similarly named one.
+- **Category judgment calls:**
+  - Democratic Victory PAC (i1847): filed under `party-candidate` because it is party-aligned, though it isn't a party committee.
+  - ModivCare (i1859): filed under `transport-automotive`, though `health` is arguable.
+
+Helper agents opened the pages and reported back, so I didn't read the page text directly.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,17 @@
+I couldn't finish batch 39, so `data/money/industry/check/rater_1/batch_39.csv` is not written. I stopped rather than write a partial file that looks complete.
+
+**What's stuck:** The fetch proxy rate-limited the web-fetch agent on the seventh URL (cbinsights.com). It said the limit is shared across the network and can stay exhausted for minutes. I sent one resume request. That agent then hit its 15-turn limit without reporting, so nothing came back from the second attempt.
+
+**What I have:** Only items i1141–i1143 are partly read, and none is judged yet.
+- **i1141 BGR Government Affairs, LLC:** The LegiStorm page describes a bipartisan lobbying firm. The BGR Group site describes government affairs and lobbying, with a Washington, D.C. address. The site doesn't name the LLC, so this is a likely match, not a confirmed one.
+- **i1142 Tell It Like It Is PAC:** The FEC and FactCheck pages confirm a super PAC backing Chris Christie in 2024. The PAC takes the kind and industry of whoever stands behind it, so the page doesn't settle the industry on its own (it would go to `party-candidate` only if it's a party or candidate group).
+- **i1143 Cables Plus:** The company's own page says it sells fiber optic and networking equipment to data centres, government contractors and installers. That points to `technology-media` or `defense-contracting`, which needs the source check on the second page.
+
+**What's unread:** i1143 (CB Insights) and i1144–i1170, which is 27 items. The sources are on the proxy's rate limit and not refused by the sites themselves.
+
+**What would settle it:** Once the proxy's limit clears, read the rest one page at a time, with pauses between sites and 10 seconds between fec.gov pages. Then judge the 30 items and write the file. Items with no source (i1147, i1152, i1155, i1158, i1162, i1163, i1165) need a web search for the exact name, which I haven't run.
+
+I'm not making more fetch attempts now, so as not to keep hitting a shared limit. Say when to resume and I'll start from i1143.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

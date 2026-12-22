@@ -1,0 +1,35 @@
+I've written all 30 funders in batch 69 to `data/money/industry/describe/rater_1/batch_69.csv`. 19 are placed with a description and a cited page, and 11 are left `unclear` in whole or in part.
+
+**Placed (19):**
+- **Banks:** Virginia BankPAC is the Virginia Bankers Association's PAC.
+- **Party or candidate:** Richmond Forward Together is Mayor Danny Avula's PAC. DMA PAC is a Democratic PAC founded by Amy McGrath.
+- **Unions:** the Virginia State Police Association PAC, the Mid-Atlantic Pipe Trades Association and IUOE Local 147.
+- **Law and lobbying:** BGR Government Affairs, Williams Mullen and WilliamsFord.
+- **Other industries:**
+  - PhRMA (health)
+  - AnswersNow (health; autism therapy by video)
+  - Pace-O-Matic (gambling; skill games)
+  - Premium Distributing (alcohol; beer distributor)
+  - LKQ (vehicle parts)
+  - Butler's Towing (transport)
+  - Acuity International (government contracting)
+  - Skyline Roofing (construction)
+  - Sunsations (retail)
+  - Francisco, Robinson (real estate)
+- **Cause group:** Americans4Hindus.
+
+**Left unclear (11):**
+- **No page found for:** LMJ Properties, Hope 5, Political Action Group, Ardent Development Group, RSP Vision, Virginia Freedom Life and Mena Investments. The registry leads for Hope 5 and Political Action Group pointed to differently named organisations in other states, so I didn't use them.
+- **Mental Health PAC:** a federal committee with this name exists, but I found nothing saying who is behind it.
+- **GNA Corporation:** marked as a business with industry unclear. The only page is a Virginia filing giving a Lynchburg post office box.
+- **Robert Ward:** a private person. I marked them `other`/`unclear` with `source` set to `name` and gave no description.
+
+**Things to check:**
+- **I didn't open the cited pages myself.** Every call rests on web-search summaries of those pages, and I didn't open vpap.org at all.
+- **Two placements involve a judgment call:**
+  - I put DMA PAC under party or candidate, because it is an independent Democratic PAC. It could instead go under multi-issue.
+  - The State Police Association is under unions because its IRS filing lists it as a labour organization (501(c)(5)). I found no page saying who its members are.
+- **Two firms may not be the right match.** At least four Virginia roofers use the Skyline Roofing name; I matched the "Skyline Roofing Inc" in Rockingham. For Sunsations, the Virginia Beach company and the beach-store chain aren't proven to be one business.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

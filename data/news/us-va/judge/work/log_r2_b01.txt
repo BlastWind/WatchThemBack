@@ -1,0 +1,8 @@
+I judged all 146 rows of batch 01 and wrote them to `data/news/us-va/judge/rater_2/batch_01.csv`. I used only the lines shown in the batch, with no searching.
+
+One rule to check, since the instructions don't cover it: where a row is for a PAC but the text is only about its parent company or a related group, I marked it `other`. Examples are Eli Lilly, Jushi, Boeing, the State Police Association and Clean Virginia. If those should count for the PAC, they would become `mentioned` or `subject`.
+
+I marked i0025 (Jack L. White), i0098 (Lora Brown) and i0105 (Karen Jenkins) `unclear`. Several other name matches, such as Luke Priddy and Alicia Atkins, are my inference that it's the same person, so they're worth a spot check. I didn't run a script to check the output's row count or values against the batch.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

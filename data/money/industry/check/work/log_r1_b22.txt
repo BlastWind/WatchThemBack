@@ -1,0 +1,25 @@
+I checked all 30 funders in batch 22 and wrote the results to `data/money/industry/check/rater_1/batch_22.csv`.
+
+| `supported` | Rows |
+|---|---|
+| yes | 10 |
+| partly | 9 |
+| no page | 11 |
+| no | 0 |
+
+**Left unclear:**
+- **Waldo MED LLC (i0645):** I found no page about this name.
+- **Zelle Business Payment (i0650):** this reads as a payment method, not a donor.
+
+**Weakest rows, worth a person's look:**
+- **OED Systems (i0655):** I assumed this is a misspelling of QED Systems, a Navy ship-repair contractor in Virginia Beach. I found no "OED Systems".
+- **HRCC (i0653):** I read this as the House Republican Campaign Committee. The initials did not appear in the part of the committee's page I could read.
+- **The Noonan Company (i0660):** I matched it by name to a Richmond building contractor, but did not confirm it is the donor.
+- **The Algernon, LLC (i0632) and HR Business Development Services (i0638):** both rest only on a vague business type in a state filing.
+- **Virginia African American Cultural Center (i0635):** no industry fits a cultural nonprofit well, so I used `multi-issue`.
+- **Real-estate LLCs (i0636, i0649, i0654, i0657):** these rest on the business type the campaigns reported, not on the companies' own pages.
+
+**How it was checked:** helper agents opened most of the web pages and reported back what they said. I read the PDFs behind the Lowe's, AIA Virginia, Emporia Republican and Metropolitan Washington PAC rows myself. The helpers did not always pause between pages on the state filings site, and once opened two pages at the same time. I did not run the finished CSV through a parser.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

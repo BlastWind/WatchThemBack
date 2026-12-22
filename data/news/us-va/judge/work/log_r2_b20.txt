@@ -1,0 +1,6 @@
+I wrote all 146 rows (i2775–i2920) to `data/news/us-va/judge/rater_2/batch_20.csv`, judged only from the lines shown.
+
+I did not run a script to check the rows against the batch. Treat `subject` versus `mentioned` as the weakest calls, because a headline and one sentence often can't show what an article is mainly about.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

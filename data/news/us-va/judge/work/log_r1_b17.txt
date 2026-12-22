@@ -1,0 +1,6 @@
+I judged all 146 rows (items i2337–i2482) and wrote them to `data/news/us-va/judge/rater_1/batch_17.csv`.
+
+I judged only from the headline and quote shown, so some rows are weak: several quotes are cut off before the name appears or are empty, and possible namesakes are marked `unclear` where the lines didn't settle it. I didn't run a row count or any other check on the file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

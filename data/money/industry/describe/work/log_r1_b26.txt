@@ -1,0 +1,20 @@
+Batch 26 is done: all 30 funders have a row in `data/money/industry/describe/rater_1/batch_26.csv`. Most calls rest on search-result summaries. I only opened one page directly, the FEC page for Blue Warriors, so the cited pages haven't been read in full.
+
+**Weakest calls, in order:**
+- **Left as `unclear` (7):** KELSDIL LLC, Ep Silon Sigma Foundation, Yasasii Solutions America LLC, Bunker Boulevard Land Trust, Rachel Levy, Blue Warriors and the treasurer typo row is fine but these 7 had no settling page. Rachel Levy is an individual, so no description was written. Blue Warriors has a description from its FEC page: a hybrid PAC set up in May 2025 and since terminated. Its backer is not shown.
+- **Decided from the name alone, no page (4):** The Collection At Cosner's Corner LLC, Atlantic Land and Development Company LLC and Princess Anne Properties are marked real estate. Estes Cattle Corporation is marked agriculture. None of the four turned up a registry or company page.
+- **Koch GA Inc:** One Virginia campaign report lists it at a Wichita box and calls it a conglomerate. I tied it to Koch, Inc. and chose manufacturing, but nothing confirms that "GA" is a Koch company, and I didn't find which report it was. The description is empty.
+- **Blue Line Solutions LLC:** I matched it to a Tennessee traffic-enforcement vendor that belongs to the Virginia Association of Counties. At least one other firm has the same name, so this match isn't confirmed.
+- **"AES Distribution Energy, Inc.":** I took this to be AES Distributed Energy, the AES Corporation's solar and storage business. The name in the record differs slightly.
+- **Disputed industry calls:**
+  - Kalshi is marked finance and insurance because it is regulated by the CFTC (the federal commodities regulator) as a futures exchange. Gambling would also be defensible, since several states treat it as sports betting.
+  - Military Produce Group and Blue Line Solutions are marked government contracting, because nearly all their business is government contracts.
+  - Noah Horn Well Drilling is marked energy and utilities because it drills for coal and methane gas operations.
+  - Portsmouth Trailer Supply is marked transportation and automotive (it sells trailer parts).
+
+**Smaller points:**
+- The batch spells the treasurers' group as "Treasures' Association of Virginia". I matched it to the Treasurers' Association of Virginia.
+- The Lake of the Woods Democratic Club source is on lowa.org, which also has member-login pages. I didn't confirm that the page I cited is public.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

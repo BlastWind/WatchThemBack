@@ -1,0 +1,17 @@
+I wrote `data/money/industry/check/rater_1/batch_57.csv` with one row for each of the 30 items (i1681–i1710).
+
+Results: 9 rows are `yes`, 10 are `partly`, and 11 are `no page`. Eight of the `no page` rows have no description or address, so they are `unclear`. The other `no page` rows are refused or dead sources where I classified from search snippets. The `unclear` items are i1686, i1693, i1695, i1696, i1703, i1707 and i1709. Choices where the list was not explicit:
+- **i1688 Lansdowne Woods Democratic Club:** `party-candidate`, from a community directory that lists it. No page for the club itself.
+- **i1696 Republican Women of Greater Augusta:** `unclear`. Search found no page under that name. A similar-sounding donor appears on VPAP, but I did not treat it as the same group.
+- **i1704 Aglow International:** `other`, with industry `multi-issue`, since it is a religious ministry with no industry entry.
+- **i1685 Tidewater Investors LLP:** `agriculture-food`, since it is a farm-equipment dealer.
+
+Limits to know before using this:
+- I did not open the pages myself, since I had no direct fetch tool. Web-fetch subagents read the URLs, and I judged from their reports. Several `checked` URLs (for example the 55places, naicslist, Wikipedia and exp.com entries) come from search snippets, not pages I read in full. The notes say so where it matters.
+- Pages refused with 403 or 404 were not retried, and I did not follow the Walgreens or Newsvirginian redirects to other hosts.
+- The SEC 10-K was only partly read, so the LKQ row is marked `partly`.
+- The Micron row is `partly` because the page names "Micron Technology", not "Micron Technologies, Inc".
+- The file is written by hand, not through `raters/`, so it has no spec or run record. Under the AGENTS.md rules this is a rater-1 check file, not a ledger entry.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

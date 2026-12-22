@@ -1,0 +1,21 @@
+I wrote `data/money/industry/describe/rater_1/batch_89.csv`. It has a row for each of the 30 funders in batch 89, and every field is double-quoted.
+
+**Weak points:**
+- **Unclear:** 12 funders could not be placed from any page, so their kind and industry are both `unclear`: Terra Dominion, Madira Estates, Caesars Enterprises, Ritchie-Built, RGW Support Services, Olive Branch LLC, ALD & Associates, Culco, Mar-Jac Investments, Invision, People First PAC, and Washington John Baptist Church (kind `other`, industry `unclear`).
+  - **Caesars Enterprises, Inc.:** I did not assume it is Caesars Entertainment. No page links the two names.
+  - **Mar-Jac Investments:** the only matches are the Georgia poultry company Mar-Jac Poultry, and nothing ties it to that company.
+  - **People First PAC:** its donors in the state record are mixed (an engineering firm, a builders' PAC, a campaign committee), so no single industry carries it.
+  - **Washington John Baptist Church:** no listing turned up. Its kind rests on the name alone, and no industry entry fits a church.
+- **Directory pages only:** Jeff Inc (a Virginia Beach home builder) and Skimino Enterprises (a Williamsburg towing company) rest on one NAICS directory page each. The Hudson-Blunt and Walter & Walter insurance agencies rest on Progressive agent listings.
+- **77 PAC Inc:** placed as the federal "77 PAC". Its FEC registration form names Matt Pinnell, Oklahoma's lieutenant governor, as its leadership PAC sponsor. That is a match on name and PAC status only, and the "Inc" in the reported name is unexplained.
+- **Judgment calls:**
+  - **CGI:** placed in `defense-contracting`, since it does government IT work such as Virginia's social services systems. Only about a third of CGI's revenue comes from government, so `technology-media` is arguable.
+  - **BlueWaveAmerica:** placed in `multi-issue`, not `party-candidate`. It is a super PAC backing Democrats but not a party committee.
+  - **Shenandoah County Treasurer:** kind `other`, industry `unclear`, because the list has no entry for a government office.
+- **Read through search results:** most descriptions come from the search tool's summaries of the cited pages. The only document I read myself was 77 PAC's FEC registration form. Fluor and Accel are matched to Virginia records through search snippets.
+
+I also read that registration form from a copy the fetch tool saved outside the repository. No file in the repository was opened apart from the industry list and the batch.
+
+[stderr]
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

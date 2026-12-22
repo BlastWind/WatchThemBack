@@ -1,0 +1,20 @@
+I wrote all 30 rows to `data/money/industry/describe/rater_1/batch_66.csv`. Of these, 26 have a kind and industry, and 4 are `unclear`: GPB LLC, The Rock Project LLC, Dawning Hills LLC and "Delaware Corporation".
+
+**Weak points to check first**
+- **Most pages were not opened in full.** I opened pages for about a dozen funders. For the rest, including CVS, IBEW, ADS, the CPA society, Workers Vote and the VEA Fund, I relied on search-result summaries of the cited pages.
+- **Some cited pages refused us (403).** These are VPAP for Ultra Petroleum and Commonwealth Connections, LoopNet for Emerson, and OwnerView for Eagle Point Farm. Commonwealth Connections matters most, because VPAP is its only source.
+- **Eagle Point Farm (i1960):** I matched it to the Ashland horse farm by name. No page confirms the donor is that farm.
+- **The Hurst Group (i1979):** the only evidence is the category on a state filing, "Professional, Scientific, and Technical Services". What the company actually does is unknown.
+- **Ultra Petroleum (i1958):** this also rests on the category in a state filing.
+- **Virginia Beer and Wine Wholesalers (i1968):** the name matches neither the beer nor the wine wholesalers' PAC exactly. The industry is alcohol either way.
+- **America Culture Project (i1956):** I read this as the American Culture Project, which gives to Virginia campaigns.
+
+**Judgment calls**
+- **YES PAC (i1978)** is under party and candidate groups because a county supervisor founded it. Some of its largest donors are in real estate, so a second rater might choose that.
+- **WinVA (i1976)** is in the same group as a party-aligned PAC, though its source does not call it an official arm of the party.
+- **American Culture Project, Tides and WinVA** rest mainly on InfluenceWatch, which has its own point of view. I kept its characterisations out of the descriptions, apart from WinVA's party alignment.
+
+I did not run a CSV parser over the file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,6 @@
+I wrote judgments for all 146 rows, items i1169 to i1314, to `data/news/us-va/judge/rater_2/batch_09.csv`. I judged only from the lines in the batch, and I searched nothing and opened no other files beyond the prompt and the batch.
+
+One call to check: where a PAC's row only names its parent company (Humana, Motorola, GM, Jushi, Appalachian Power), I marked it `other`, so change those to `mentioned` if the company should count for its PAC; I didn't run a separate check of the output's row count against the batch.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,8 @@
+I judged all 146 rows (i1753–i1898) and wrote them to `data/news/us-va/judge/rater_2/batch_13.csv`, using only the lines in the batch.
+
+One choice affects the results. Where a row names a PAC or its sponsor (United Airlines, Home Depot, Motorola, Pfizer, VCDL and others) and the article is about the parent organisation, I counted it as `subject` or `mentioned`, not `other`. If PAC rows should mean only the PAC itself, those need re-judging.
+
+Not checked: I did no row-count check by script and no web searches. Where the lines didn't settle a match, such as i1774, i1878 and i1895, I marked `unclear`.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

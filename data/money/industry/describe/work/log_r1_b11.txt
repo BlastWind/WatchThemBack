@@ -1,0 +1,19 @@
+I've written `data/money/industry/describe/rater_1/batch_11.csv` with all 30 funders in the batch. 20 rest on at least one public page, 3 are tagged from the name alone (which the prompt allows), and 7 are `unclear`.
+
+**Weakest calls, for whoever checks this:**
+- **Prince William Chamber PAC (i0313):** I tagged it `gambling`, not `business-professional`. The batch's Virginia donor list puts Churchill Downs at $166,000 out of about $199,000 from the top five givers. TransparencyUSA shows only $83,000 from Churchill Downs. I don't have the PAC's total receipts, so "funded mostly by one company" is likely but not proven. The chamber's own site confirms it's the chamber's PAC.
+- **Tagged from the name only, with no page found:** Aircraft Fabricators (i0301, `manufacturing`; could also be defense), HighRise ATM (i0306, `finance-insurance`) and Electra Properties (i0312, `real-estate`). Their descriptions are empty.
+- **Unclear:**
+  - Kevin Yun (i0304) looks like a private person's name, so I left it blank.
+  - Brandford Square LC, Kened LLC, Arrowhead International, Rodman Strategies and CBCC Opertations (i0309, i0311, i0316, i0324, i0325) had no matching page. CBCC might be a misspelling of Coca-Cola Consolidated's CCBCC Operations, but I didn't guess.
+  - Endeavor PAC (i0326): the federal election (FEC) record shows a PAC registered in 2023 with no sponsor named, and I found nothing saying who runs it. I kept the FEC and ProPublica links but left the description empty.
+- **Judgment calls:**
+  - Zillow is `real-estate`, not `technology-media`.
+  - Robocent and Raise More (campaign calling and fundraising software) are both `technology-media`, not political consulting.
+  - A Class Academy, a security and bail-bondsman training school, is `business-professional`.
+  - Two ATM-sounding leads were the wrong organisation and I didn't use them: the IRS record for i0320 is a different Texas group, and the High Rise ATM hit was a bank machine elsewhere.
+
+Most evidence comes from search-result summaries and directory sites (BBB, Avvo, hotel and lead-list sites). I opened only one page directly, the FEC one, and pages cited from summaries were not opened, so some sources may be out of date. Nothing else in the repository was read or written.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

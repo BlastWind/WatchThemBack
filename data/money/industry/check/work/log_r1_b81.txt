@@ -1,0 +1,57 @@
+I'm still waiting on the two background page-reading agents, so the batch file isn't written yet.
+
+I also launched a stray web-fetch agent with a placeholder "noop" prompt by mistake. It fetched nothing and reported that it had no task. It has no effect on the batch, so I'm ignoring it.
+
+Done so far:
+- Read the industry list and the 30-row batch (`batch_81.csv`).
+- Started one agent to open the 30 source pages cited in the batch.
+- Started a second agent to open the pages for the eight funders with no source, using the pages my web searches turned up. The searches only gave snippets, so these pages still need opening before I can decide `kind` and `industry`.
+
+Once both reports arrive, I'll decide `supported`, `kind`, `industry`, `checked` and `note` for each row and write `data/money/industry/check/rater_1/batch_81.csv`.
+
+The batch file isn't written yet. Several page reads are still running in the background, so I'm holding the decisions until they report.
+
+- **Read so far:** From the first agent, I have the cvillepedia and firm pages for MartinWren, the Farmville detention pages, the Beach Ford page, the VGW (igamingtoday) page, the Virginia Mercury and Rising Virginia committee pages, the Atlantic Dominion pages, and The States Project page. The Awin contributor appears in a campaign report, which supports the batch's "recycling" description.
+- **Refused (403, do not retry):** usacs.com, casino.org, the Fredericksburg Chamber and LoopNet pages for Aquia Realty, and inddist.com.
+- **Still running:** three new agents covering the remaining funders (Constructure, McDonough Toyota, Williams Mullen, Marks & Harrison, the Commissioner of Revenue committee, Chesapeake Climate, Plumbers & Steamfitters Local 10, The Diogenes PAC, UnitedHealth, Upper Mattaponi, Collective PAC and Emerson), plus the agent for the eight unsourced funders.
+- **Caveat:** the search snippets for the eight unsourced funders are not pages I opened, so those rows wait on the agent reading their pages.
+
+I'll write the CSV once all the reports are in.
+
+The last unsourced-funder report is in. I'm still waiting on the three group A/B/C page readers before writing the CSV.
+
+What the unsourced rows show so far:
+- **Old South Building Corporation (i2404):** a Petersburg stock corporation in good standing. The page gives no sector, so kind is `business` and industry `unclear`.
+- **Superior Coastline Services (i2411):** a Colonial Beach contractor doing dock, deck and shoreline work, which fits `construction`. A trucking carrier with the same name and address exists, and the two pages don't link to each other.
+- **Wightman Cattle & Grain (i2416):** the only page that matches is a truncated listing for "Wightman Grain and Cattle, LLC". Its details come from a summary, not text I read, so this is weak. Crop insurance is a different business.
+- **Central Care Pharmacy (i2421):** a New York pharmacy, not a Virginia one.
+- **Sun Tribe Trading (i2423):** RECmint's own page says it is a solar renewable-energy certificate aggregator run by Sun Tribe Trading LLC, Charlottesville. That goes under `energy-utilities`.
+- **HealthCare Associates (i2430):** a Alexandria revenue-cycle billing and debt-collection firm for health providers, founded 1994. I'm leaning `business-professional`, since no entry covers billing.
+- **Green Stream Farm (i2422) and Joshco LLC (i2425):** the campaign-report PDFs could not be read, so both go to `unclear`.
+
+One caveat on the agent that handled these: it fetched the two i2411 pages in parallel and did not keep the per-site pauses. They were different hosts, so the rate limit was not broken in a way that matters here, but I'll note it in the final report.
+
+I wrote `data/money/industry/check/rater_1/batch_81.csv` with all 30 rows. Every value is quoted and the header is as specified. I didn't check the file against a parser.
+
+**Results:** 13 rows are `yes` or `partly`-or-better, 15 are `no page`, and 2 are `partly` with a second check still open. The batch rows I'd check first:
+- **i2405, i2408, i2429** (US Acute Care Solutions PAC, Aquia Realty, Emerson Companies): the cited pages refused (403), so `supported` is `no page`. Their kind and industry come from search snippets, and I did not open those pages.
+- **i2416, i2422, i2425** (Wightman Cattle & Grain, Green Stream Farm, Joshco LLC): `unclear` or weakly supported. For Wightman, the only matching listing was only partly readable. Green Stream Farm and Joshco rest on campaign-report PDFs that would not read.
+- **i2404, i2411, i2421, i2423, i2430:** no description or source was given, so `supported` is `no page`. Kind and industry come from the pages found.
+- **i2420, i2427** (Local 10 PAC, Upper Mattaponi): the readable pages confirm the organisation but not the PAC or the recognition dates.
+
+**Judgement calls you may want to change:**
+- HealthCare Associates (i2430) is `business-professional`, because no industry entry covers billing services.
+- Awin Management (i2409) is `business-professional` (recycling has no entry of its own).
+- The States Project (i2412) and Collective PAC (i2428) are `cause group` / `multi-issue`. Neither page says it belongs to a party.
+- Reproductive-rights PAC (i2407) is `multi-issue`, since that issue has no entry.
+- Central Care Pharmacy (i2421) is `health`, though the only pharmacy found is in New York.
+
+**Process issues:**
+- Four page-reading agents ran. The first two stopped at their turn limit without reporting, so I re-launched the remaining URLs in smaller groups.
+- One stray agent (a placeholder I sent by mistake) fetched nothing and has no effect on the batch.
+- Several agents said they did not keep the 3-second and 10-second pauses between pages on the same site. That includes two i2411 URLs fetched in parallel and two Williams Mullen pages. I did not check the logs, so I'm reporting it as the agents described it.
+
+I did not write anything other than the output file, and I did not touch the rater pipeline or the ledger. This is one rater's output, so it needs a second rater or your check before it counts.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

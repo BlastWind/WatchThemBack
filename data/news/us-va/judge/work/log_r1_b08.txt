@@ -1,0 +1,7 @@
+I wrote judgments for all 146 rows (`i1023` to `i1168`) to `data/news/us-va/judge/rater_1/batch_08.csv`. These are one rater's calls, unchecked, made only from the lines shown.
+
+- **Company PACs:** where the article is about the parent company (Appalachian Power, Boeing, Pfizer), I counted it as being about the PAC. The instructions don't settle this, so check that it matches the other batches.
+- **Thin lines:** some rows have an empty quote or one that doesn't settle it; I marked those `unclear` or judged them from the headline. I didn't run a separate check on the output file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

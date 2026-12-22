@@ -30,12 +30,19 @@ TABLES = {
     "contribution": "SELECT donor_id, committee_id, member_id, politician_id, jurisdiction, body, date, amount, report_id, raw_donor_name, source FROM contribution",
     "committee_politician": "SELECT * FROM committee_politician",
     "payment": "SELECT * FROM payment",
-    "names": "SELECT * FROM names WHERE kind IN ('legislator', 'bill', 'committee')",
+    "names": "SELECT * FROM names WHERE kind IN ('legislator', 'bill', 'committee', 'law')",
     "office": "SELECT * FROM office",
     "election": "SELECT * FROM election",
     "politician": "SELECT * FROM politician",
     "candidacy": "SELECT * FROM candidacy",
     "result": "SELECT * FROM result",
+    "industry": "SELECT * FROM industry",
+    "funder_industry": "SELECT * FROM funder_industry",
+    "law": "SELECT * FROM law",
+    "law_change": "SELECT * FROM law_change",
+    "bill_law": "SELECT * FROM bill_law",
+    "news_article": "SELECT * FROM news_article",
+    "news_mention": "SELECT * FROM news_mention",
 }
 PRIVATE = re.compile(r"zip|address|phone|email|city|street", re.I)
 RAW = {  # the raw files the database was built from, by checksum only (never published)

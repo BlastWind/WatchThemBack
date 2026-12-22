@@ -1,0 +1,16 @@
+I've written `data/money/industry/describe/rater_1/batch_46.csv`. It has one row for each of the 30 funders (i1351 to i1380), with every field in double quotes.
+
+**Weak points:**
+- **I did not open the cited pages myself.** Every call rests on what the web search returned about each page. Nobody has checked those pages directly.
+- **Several sources are weak.** Some cited pages are business directories or old articles. For J.B. Denny Company the newest source is from 2003. Rural America Rising rests on a newsletter post, with its FEC page as the second source.
+- **Some calls depend on picking one business among several with the same name.** For "Reddick and Sons, INC" I chose the plumbing, heating and electrical firm in Bristow over a lawn-care business with a similar name. "Anytime Towing" and "WM" (taken as Waste Management) are matches by name only.
+- **Four funders are marked unclear because nothing settled them.** These are Eye Sciences Enterprise LLC, B2L Consulting Service LLC, Movement Joint Ventures LLC and Anderson and Associates. For the last one, two different Virginia law firms share the name.
+- **Free Americans for Opportunity PAC is unclear for kind and industry.** Its Virginia filing states its purpose, so I kept that as the description, but nothing shows who stands behind it.
+- **Three funders have no fitting industry:**
+  - **County of Henrico:** a local government. I put it under business and professional groups.
+  - **New Mt Olivet Baptist Church:** I couldn't tell which church it is, so its industry is unclear and its source is "name".
+  - **WM and Briggs Funeral Home:** both are under business and professional groups, the list's catch-all.
+- **A Safer Virginia PAC:** I called it Jason Miyares's leadership PAC from a single vpap.org page and a state filing. The IRS lead in the batch, a 501(c)(3) called "Safer Virginia", looks like a different organisation and I didn't use it.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

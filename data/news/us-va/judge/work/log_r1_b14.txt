@@ -1,0 +1,6 @@
+I wrote judgments for all 146 rows (i1899–i2044) to `data/news/us-va/judge/rater_1/batch_14.csv`.
+
+I judged only from the lines shown, as the prompt asked, so rows it couldn't settle are marked `unclear`. This is a single rater's pass and nothing was checked further.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

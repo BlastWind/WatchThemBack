@@ -1,0 +1,6 @@
+I judged all 146 rows of batch 18 (i2483–i2628) and wrote them to `data/news/us-va/judge/rater_2/batch_18.csv`.
+
+I used only the lines in the batch, with no searching. One convention to check: where a funder is a company's or association's PAC, an article about the parent organisation counts as that funder (for example Pfizer, Maximus or the Virginia Dental PAC). The Winsome PAC rows are marked `other`, because those articles are about Earle-Sears and don't name the PAC. I did not run a separate check of the file against the batch.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

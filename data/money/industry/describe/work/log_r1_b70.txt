@@ -1,0 +1,21 @@
+I've written `data/money/industry/describe/rater_1/batch_70.csv`, with one row for each of the 30 funders in batch 70 (i2071–i2100). Every field is in double quotes.
+
+**Weak points first:**
+- **I never opened a page.** Every cited source comes from web-search result summaries; I didn't fetch any page directly. The links are real search hits, but a person should open them before anything is published. That includes the FEC pages, so I didn't need the 10-second wait for fec.gov.
+- **One citation is a guess.** For i2099 (the AEP Virginia committee), the search summary described several state filings together. I cited one of them, `ReportPDF/428124`, without confirming that it is the filing listing Appalachian Power employees.
+- **One donor name looks garbled.** I read "LKQ Hunton Andrews Kurth LLP" (i2090) as the law firm Hunton Andrews Kurth, which was a registered Virginia lobbyist for LKQ Corp. That is my interpretation of the name, not something a record states.
+- **Four rows rest on the name alone** (source `name`, description empty), because no page was found:
+  - i2077 Gill Engineering Group: construction.
+  - i2080 Elizabeth Hartz Interior Design: business-professional.
+  - i2084 Wightman Cattle & Grain: agriculture-food.
+  - i2089 Virginia Charitable Gaming Association: gambling. I couldn't find this association anywhere, only the state regulator.
+- **Some identifications rest on one aggregator listing,** so the match to the donor isn't confirmed: CH Construction, Perpetual Title, Constructure, and Purologix (whose own pages say it is based in North Carolina). Tiger Lily Capital is described as asset management on the strength of state campaign-finance filings.
+- **Two judgement calls on industry:** Trash Fairies and Purologix went to business-professional because no other entry fits.
+- **i2094 "Rich Savage, LLC"** rests only on vpap pages saying the owner is a Virginia attorney and registered lobbyist. I left the description empty rather than name a private person.
+
+**Unclear (5):** I found nothing that settles i2073 Bhatt Brothers, i2078 Secor LLC, i2083 A-1 Associates, i2087 ND CH Development or i2095 JCH 102. For Secor, the IRS lead is a Colorado charity that probably shares only the name. For A-1 Associates, the only near match is a differently spelled towing company.
+
+Everything else has a description with a linked source. That covers the three PACs with FEC leads (AdvanSix, McGuireWoods, Enterprise), the Sierra Club and dental PACs, the party committee, and the tobacco and pipeline companies.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

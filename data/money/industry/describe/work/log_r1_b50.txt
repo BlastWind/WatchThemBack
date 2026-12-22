@@ -1,0 +1,25 @@
+I wrote all 30 rows to `data/money/industry/describe/rater_1/batch_50.csv`. Most calls are backed by a page I cite, but several are weaker than they look:
+
+- **Left `unclear`, because nothing I found settled them:**
+  - **Democracy on the Line:** an FEC hybrid PAC in DC. Its website came back empty and its "about" page doesn't exist.
+  - **Cox P.L.L.C.:** no firm by that exact name turned up.
+  - **Thelma Drake & Associates:** the former congresswoman is a registered Virginia lobbyist, but no page names this firm, and vpap.org refused the request (403).
+  - **Redfern Market LLC:** only unrelated markets in Sydney turned up.
+- **Decided from the name alone,** with no page and no description, as the prompt allows:
+  - Mountain Fuels: fuel dealer, energy-utilities.
+  - Sanko Auto Care: car repair, transport-automotive.
+  - Solar Development Grpup: solar developer, energy-utilities.
+- **Matches that rest on a near-name or a guess:**
+  - **Westmoreland Development:** matched to "Westmoreland Development Co., LLC", a developer that gave to a Virginia campaign in 2015.
+  - **Frank Edmondson Campaign Fund:** taken to be Portsmouth Commissioner of the Revenue Franklin "Frankie" Edmondson, from the name.
+  - **CGI:** taken to be CGI's federal IT arm in Fairfax, so filed under defense-contracting.
+  - **ULT PAC:** taken to be the Universal Leaf Tobacco PAC. The state PAC registration and a 2019 contribution under "ULT PAC" share an address.
+- **Judgment calls on the industry list:**
+  - **Veterinarians PAC:** filed under health. The industry list doesn't mention vets.
+  - **Spaulding Equipment:** a farm-equipment dealer, filed under agriculture-food.
+  - **Bluegrass Virginia:** filed under gambling. About $80k of the $130k from its three largest givers came from POM of Virginia (a skill-game company) and the company's president.
+- **How the evidence was read:** most descriptions come from search-result summaries of the cited pages, not from opening each page myself. law.com, for SevenHills, may be paywalled for some readers.
+- **Process:** I wrote the file in one go at the end rather than row by row as the prompt asked.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

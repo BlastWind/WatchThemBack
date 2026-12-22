@@ -1,0 +1,22 @@
+I've written `rater_1/batch_64.csv` with all 31 funders. 23 have a cited page and an industry, one rests on its name alone, and seven have no settled industry.
+
+**Unclear industry**
+- **AAJ Enterprises, Infrastructure, White Birch Holdings and Natural Resource Services:** `unclear` for both kind and industry.
+    - **AAJ:** search showed a Woodbridge company of that name at a 7-Eleven address, but the page refused access.
+    - **White Birch:** a search excerpt showed VPAP listing it under Realtors in Roanoke, but that page also refused access.
+- **White Bay Holdings and True North Enterprises:** both are businesses, and White Bay is listed as True North's manager. No page I read states White Bay's current line of business. The records on True North conflict: one says transport support, another consulting.
+
+That makes six; AeroStadt Aviation, the seventh to check, has an industry (transportation), but only from its name. Its own site would not load, so its description is empty.
+
+**Weaker evidence to check first**
+- **Reynolds Services:** marked as tobacco because one Virginia filing lists "Reynolds Services Company" that way. A search excerpt of another filing called it a steel company. The Winston-Salem address suggests Reynolds American, but I found no page confirming that, so the row doesn't say so.
+- **Haulover Creek and Johnston Family Properties:** real estate, based only on the business type in campaign filings.
+- **Mid-Atlantic Pipe "Traders":** treated as a misspelling of Pipe Trades.
+- **VAHP:** read as the Virginia Association of Health Plans, based on the initials.
+- **Aglow International:** filed under `multi-issue`, because the list has no entry for religious groups.
+- **Eldon James and Aglow's second source (Wikipedia):** I read these only as search excerpts, not full pages. The same goes for the FEC page cited for the anesthesiologists' PAC and for Fletcher's Texas seat, which the cited page may not state.
+
+**Process:** some page checks went out in quick batches, without the requested pause between pages from the same site. One failed page was also retried once, against the instructions. I did not run a parser over the finished CSV.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,25 @@
+I've written `data/money/industry/describe/rater_1/batch_08.csv`, with one row for each of the 30 funders (i0211–i0240). Every field is quoted.
+
+**Weak points:**
+- **Unclear (2 rows):**
+  - *National Security Services Inc.* (i0222): several security firms share the name, and none is clearly the funder.
+  - *Conservative Campaig Committee* (i0235): there is a federal committee of that name based in California, but nothing ties it to this $250 Virginia gift.
+- **Placed from the name alone:** *R. Larry Johnson Legacy Farm* (i0226) is set to agriculture with `source` = `name`. No page was found.
+- **Rows that rest on search-result text, because the page itself did not load (404, 403 or empty):**
+  - *VAMPAC* (i0213): the mortgage lenders' association page now returns 404. It could also be a different PAC with the same name.
+  - *Estes Law & Consulting* (i0233): its vpap page returned 403.
+  - *William Burnett for RVA Sheriff* (i0232): the Ballotpedia page came back empty.
+  - *Silicon Valley Bank* (i0223): the First Citizens news release was not opened.
+  - *Branford Square LC* (i0234): the builder's page returned 404. All I could find is a home-sale listing naming "Branford Square lc", so I left its description empty.
+- **Inferred links:**
+  - *Kelly's at Strawbridge, Inc* (i0212) is "appears to operate" the Kelly's Tavern at Strawbridge. No page names the company.
+  - *PsychMD PAC* (i0231) is marked kind `other`, because its givers are mostly psychiatrists but no page names an association behind it. It is a separate committee from the Psychiatric Society of Virginia's own PAC.
+- **Judgment calls a second rater may make differently:**
+  - *We Told You So PAC* (i0239) is under party-candidate, because it says it backs Democratic candidates. Multi-issue is the other possible reading.
+  - *Medallion Pools* (i0220) is under construction; it could be read as retail.
+- **Confirmed directly:** the Comcast contributions report lists "Comcast Financial Agency Corporation" as the source of its state-level contributions, so i0225 is a Comcast entity.
+
+I opened no other repository files.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,6 @@
+I wrote all 146 rows (i1461–i1606) to `data/news/us-va/judge/rater_2/batch_11.csv`, judging only from the lines shown.
+
+One call to check: where a row is a company's PAC (GM, Eli Lilly, Textron, IBEW and similar) and the article names only the parent organisation, I counted it as that funder, not as `other`. The instructions don't cover this case. I didn't run a row-count or format check on the file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

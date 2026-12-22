@@ -1,0 +1,17 @@
+I wrote `data/money/industry/check/rater_1/batch_51.csv` with one row for each of the 30 items (i1501–i1530).
+
+Results:
+- **yes (6):** i1504, i1507, i1510, i1515, i1519, i1526, i1528. That is 7 rows, counting i1528.
+- **partly (6):** i1513, i1514, i1516, i1517, i1520, i1523, i1529. That is 7 rows.
+- **no page (13):** the cited page refused, failed or had no address. For most of these I used a search result to settle the kind and industry. The search snippet is not a page I opened, so those rows are weaker than the others.
+- **unclear (10):** i1505, i1508, i1509, i1518, i1522, i1527, i1530 are unclear, plus i1518 and the other no-page rows where no search settled it. The searches found no matching entity or only a near-match.
+
+Weak points:
+- **Cited pages I could not read:** Mungo Homes, SMART, Nicole Cole, Miller & Rhoads, Seven Hills, Rush Street, Christopher Peace's firm site and the Virginia Hospital & Healthcare Association's about page (vhha.com). The Virginia PAC statement for For The Good was an unreadable PDF.
+- **Judgment calls:** i1513 (For The Good) I put under party-candidate, since its ActBlue page says it elects Democratic candidates. That is not a party committee, so it could go to multi-issue instead. i1511 (Breez-In) I put under energy-utilities as a fuel marketer; a convenience-store reading would be retail-hospitality.
+- **Not checked:** vpap.org was not used. I did not run the Virginia SCC entity search, which would settle several of the unclear rows.
+
+I did not write any other file and did not change the batch.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

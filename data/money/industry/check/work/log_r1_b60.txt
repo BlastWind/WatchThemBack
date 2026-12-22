@@ -1,0 +1,24 @@
+The evidence-gathering agent is running on the 30 funder pages. I'll write the CSV once its report arrives.
+
+I wrote `data/money/industry/check/rater_1/batch_60.csv` with all 30 rows (i1771–i1800), in the required columns, with every field quoted.
+
+The page checks were done by a subagent, not by me. I took its evidence and made the calls on kind, industry and supported from it. I did not open the pages myself. Its report has these gaps:
+
+- **Rate limit broke:** it did not wait 10 seconds between the three fec.gov pages (C00674093, C00219642, C00777771). It says it had no timed-wait tool. The rule requires that spacing, so those three fetches broke the rule.
+- **One mistaken URL:** it opened a typo'd Healthline link once (returned 410), then the correct one.
+- **Name-only matches:** several "same org" verdicts rest on a name match alone (Cavalry, X Corp Solutions, Permit Power, Joseph Jenkins Jr., Treatment Centers Holdco).
+- **Unopened snippets:** I marked kind and industry "unclear" where the only evidence was search snippets it did not open (Merrifield Homes, Best Bet Minit Mart, Broad Street Group).
+
+Summary of the 30 rows:
+- **Supported yes (7):** Dixon optometry, RAI Services, BRADY PAC, REALTORS PAC of Virginia, First Choice Masonry, Live! Casino & Hotel Virginia, and Holtzman Oil's core claims (marked partly, see below).
+- **Partly (9):** Cavalry, Holtzman Oil, Joseph Jenkins Jr., Greenwich Kitchen, Treatment Centers Holdco, Diageo North America, Enterprise PAC, Permit Power, Cynthia Southern DDS, and VPTA-PAC.
+- **No page or unclear (the rest):** JBR (listed pages refused), Marlon Goad, Virginia Vision, Merrifield, Rycourt, Best Bet, Broad Street Group, Resident Support, Madira Estates, Wood Property Management, Carlucci Trust, A-1 Associates, and Workers First PAC.
+
+Two judgment calls:
+- For the PACs, I took the kind and industry of the sponsor (Virginia REALTORS, Brady's cause, the Virginia Physical Therapy Association). Where the sponsor was not on any page, I left it unclear.
+- Where the description is blank, I marked `supported` "no page" and wrote a note saying there was no description.
+
+Nothing else in the repository was changed. Only the output file was written.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

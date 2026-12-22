@@ -1,0 +1,22 @@
+I've written all 30 funders in batch 31 to `data/money/industry/describe/rater_1/batch_31.csv`, one row per item (i0901–i0930), every field in double quotes.
+
+**Weak points first:**
+- **I didn't open any pages myself.** Every judgment rests on web-search result summaries of the pages I cited. I made no direct page fetches, and none on fec.gov or vpap.org.
+- **Seven are fully unclear** (kind and industry both `unclear`, or kind `other`):
+  - Acadia (i0911): the bare name fits several firms. Acadia Healthcare's federal PAC gave in Virginia in 2023, but nothing ties this gift to it.
+  - Tusk & Truck Club (i0917): no trace found.
+  - Friends Promoting A Healthy Chesapeake PAC (i0922): its top donors are mixed (health care, consultants, law) and nothing says what it does.
+  - The Karnos trust (i0926): a private family trust, recorded as `other` and `unclear`. The description is empty and names no person.
+  - Virginia Transportation Alliance (i0908): no group has that exact name. It may be the Virginia Transportation Construction Alliance, but I didn't place it on a guess.
+- **Two more are a business of unknown industry:** Healthcare Associates (i0910), because a directory classes the Alexandria firm as facilities support and collections, and Southern Amusements (i0921), which could be a skill-game operator but no page says so.
+- **Five are placed from the name alone**, with `source` = `name` and no description: a pizza LLC, two apartment properties and two farms. Falls at Mill Creek (i0907) only turned up in Nashville.
+- **Greater VA Carpenter PEC (i0928) is marked as a carpenters' union committee by inference.** It shares an Ashland address with the carpenters' union office, but no page says outright that the union runs it.
+- **Boy-Pamunkey Casino PAC (i0925)** is matched to the state record for the Boyd-Pamunkey Casino PAC; I took "Boy" to be a misspelling of "Boyd".
+- **Tactical Deployment Systems (i0906):** a Richmond fiber-optic maker (put under tech, as a data-centre supplier) and an Ohio police-K9 gear maker both use this name. I went with the Richmond firm because its federal contractor registration is in Richmond.
+- **Utility Professional Services (i0930) and CMG Leasing (i0924)** rest on business-directory listings, which are a weak source.
+- **Two judgment calls on the industry list:**
+  - Virginia's List (i0914) and the Asian American Action Fund (i0920) went to multi-issue, as groups backing one kind of candidate.
+  - The Republican women's club (i0915) went to party-candidate.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,33 @@
+The source-page agent is still fetching the batch's pages. I have the industry list, the 30 rows, and web-search results for the 10 rows with no source. I'll judge each funder once the page evidence comes back.
+
+Batch 38 is not finished. So far I have checked 1 of the 33 source pages, and I have not written `rater_1/batch_38.csv`.
+
+- **Source pages:** The fetch agent was stopped by a shared WebFetch rate limit. It opened only the Morgan Lumber page (a dated, roughly 2010 press release). The other three attempts were refused, and the remaining 29 were never tried. I'm not retrying in a loop against that limit.
+- **No-source rows:** I searched the 10 rows that had no page. None is settled by a source yet. Most searches found only similarly named entities, so those rows will be `unclear`. One is a possible match: "All in PAC" may be All In To Win Virginia (PAC-23-00002), but the record doesn't say what it is, so it is `unclear` for now.
+- **Next step:** I've scheduled a retry in about 20 minutes. It will fetch the remaining pages one at a time, then judge all 30 rows and write the CSV. If the limit is still active then, I'll report which pages are still unchecked rather than write rows I can't support.
+
+Batch 38 is not done yet. The fetch agent has started on the 32 source pages that weren't opened last time, and I'm waiting for its report. Once it arrives I'll judge the 30 rows and write `data/money/industry/check/rater_1/batch_38.csv`.
+
+The first retry only opened 1 of the 33 pages before a shared rate limit stopped it. If the limit is still active, this run will also be short. In that case I'll write only the rows the pages support and list the rest as unchecked, rather than mark them from memory.
+
+I finished batch 38 and wrote `data/money/industry/check/rater_1/batch_38.csv` with all 30 rows. Most rows are weak: 12 have no usable source, and several are "partly" because the cited page didn't say everything in the description.
+
+**Results**
+- **Supported "yes" (5):** Morgan Lumber (page dated about 2010), Virginia Beer Wholesalers Association, Anheuser-Busch, Virginia's List PAC, and Virginia Citizens Defense League (its own site, not the PAC's filings).
+- **"partly" (15):** The cited page confirms part of the description, and the rest is noted in the row.
+- **"no page" (10):** Eight rows have no source, or the cited page is a binary file I couldn't read. Two (Eagle Construction and METRO Virginia PAC) have pages that refused access or didn't open, so their kind and industry rest on search snippets, which I didn't open. The `note` column says so.
+- **Kind and industry set to "unclear" (11 rows):** These include all the no-source rows that searches couldn't settle. "All in PAC" may be All In To Win Virginia (PAC-23-00002), but the record doesn't confirm it, so it stays unclear.
+
+**Source problems**
+- The first fetch agent opened 1 of 33 pages before a shared rate limit stopped it. The retry opened 27 of 32.
+- The retry agent broke the pacing rules: it had no shell, so it couldn't sleep between requests, and it fetched two en.wikipedia.org pages in parallel. The rest were one at a time. Nothing was retried.
+- Four cited files are binary and couldn't be read (Tenaska PDF, Commonwealth Fiber PDF, two METRO Virginia files). Caterpillar's page timed out and wasn't retried. The Lynchburg, Builder Online and Richmond BizSense pages returned 403. The AFSCME page returned 404.
+
+**Name mismatches to look at**
+- "Virginia Cable Political Association" doesn't match the state committee, which is listed as "Virginia Cable PAC". The row is marked partly and not confirmed as the same entity.
+- The Norfolk Southern and Amheuser Busch names are misspelled in the campaign data. The industry labels still follow the descriptions.
+
+I haven't committed the file, and nothing was pushed or uploaded. The other two batches of this check, and any rater runs, are still unassigned.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

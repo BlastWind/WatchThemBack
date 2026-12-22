@@ -1,0 +1,60 @@
+{
+ "name": "industry tags, tier 1: the funders that gave 95% of PAC and organisation dollars",
+ "input": "data/money/industry/tag1/items.csv",
+ "id": "funder_id",
+ "show": [
+  "name",
+  "flag",
+  "dollars",
+  "gifts"
+ ],
+ "prompt": "data/money/industry/tag1/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 14,
+ "fields": {
+  "kind": [
+   "business",
+   "association",
+   "union",
+   "cause group",
+   "party or candidate group",
+   "other",
+   "unclear"
+  ],
+  "industry": [
+   "party-candidate",
+   "energy-utilities",
+   "environment-energy-policy",
+   "gambling",
+   "labour-unions",
+   "health",
+   "finance-insurance",
+   "real-estate",
+   "construction",
+   "law-lobbying",
+   "alcohol",
+   "tobacco-cannabis",
+   "technology-media",
+   "transport-automotive",
+   "defense-contracting",
+   "manufacturing",
+   "agriculture-food",
+   "retail-hospitality",
+   "business-professional",
+   "elections-representation",
+   "multi-issue",
+   "guns",
+   "public-safety-justice",
+   "unclear"
+  ]
+ },
+ "agree_on": [
+  "kind",
+  "industry"
+ ],
+ "free": [
+  "behind",
+  "source"
+ ],
+ "out": "data/money/industry/tag1"
+}

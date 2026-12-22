@@ -1,7 +1,7 @@
 // The site (static/index.html): a money web, bills laid out like pull requests, members like profiles.
 // Data: what build/build_v2.py and build/build_v3.py write, plus the topic, money and funder files of the first site.
 // Wording stays neutral: what was voted, what was given, never why.
-import { h, flat, db, get, load, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
+import { h, flat, db, get, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, funderHref, billHref, link, out, icon, title, face, who, partyChip, partyBar, tallyBar, bar, track, statePill, tone, label, billRow,
   tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
@@ -15,7 +15,7 @@ interface TopicPage { topic: TopicCard; subjects: { id: string; name: string }[]
   chambers: Record<Body, { bills: string[]; members: { id: string; cells: Cell[] }[] }> }
 interface Break { number: string; lis_url: string; roll_url: string; date: string; vote: 'Y' | 'N'; by_party: Split; yeas: number; nays: number; topic: string; reason: string }
 interface MemberVotes { breaks: Break[]; topics: [id: string, a: number, b: number][] }
-interface Money { total_raised: number; contributions: number; committees: { name: string }[]; by_kind: Record<'individuals' | 'businesses_and_organisations' | 'political_committees', { total: number }>; top_funders: { id: string; name: string; kind: string; total: number; gifts: number }[];
+interface Money { total_raised: number; contributions: number; committees: { name: string }[]; by_kind: Record<'individuals' | 'businesses_and_organisations' | 'political_committees', { total: number }>; top_funders: { id: string; name: string; kind: string; industry?: string; total: number; gifts: number }[];
   spent?: { total: number; payments: number; to_committees: number; by_category: { id: string; name: string; total: number; payments: number }[]; top_payees: { name: string; total: number; payments: number; committee: string; purposes: string[] }[] } }
 type Days = Record<string, [date: string, cast: number, missed: number][]>;
 interface Pin { delegate: { id: string; name: string }; senator: { id: string; name: string } }
@@ -67,6 +67,8 @@ async function bill(key: string, tab: string): Promise<View> {
     b.governor?.length ? h('section', null, h('h2', null, 'Governor'), h('ul', { class: 'plain' }, b.governor.map(([date, action, chapter, name]) =>
       h('li', null, cap(action) + (chapter ? ', Chapter ' + chapter : '') + ' · ' + day(date, true), h('p', { class: 'sub' }, name))))) : null,
     b.referred?.length ? h('section', null, h('h2', null, 'Referred to'), h('ul', { class: 'plain' }, b.referred.map(c => h('li', null, coms[c] ? coms[c][1] + ' ' + coms[c][0] : c)))) : null,
+    b.laws ? h('section', null, h('h2', null, 'Code sections changed'), b.laws.length ? h('ul', { class: 'plain' }, b.laws.map(([sec, heading, url]) => h('li', null, out(url, '§ ' + sec), h('small', null, ' ' + heading))))
+      : h('p', { class: 'sub' }, o?.outcome === 'became law' ? 'Not found by us yet: the Code of Virginia online does not yet cite this session\'s laws.' : 'None: the bill did not become law.')) : null,
     committees.length ? h('section', null, h('h2', null, 'Committees that voted'), h('ul', { class: 'plain' }, committees.map(c => h('li', null, c)))) : null,
     topics.length ? h('section', null, h('h2', null, 'Topics'), h('p', { class: 'labels' }, topics.map(t => label(t.t.question, topicHref(t.id))))) : null,
     patron?.top.length ? h('section', null, h('h2', null, 'Largest funders of the chief patron'),
@@ -185,9 +187,10 @@ async function member(id: string, tab: string): Promise<View> {
   };
   const patroned = (): Kid => introduced.length ? [h('p', { class: 'sub' }, plural(introduced.length, 'bill') + ' introduced as chief patron and placed on a topic; ' + introduced.filter(b => b[3] === 'became law').length + ' became law.'),
     h('div', { class: 'box flush' }, h('ul', { class: 'list' }, fold(introduced.map(billRow), 30, 'bills'))), sourceVotes()] : h('p', { class: 'blank' }, 'No bill placed on a topic names this member as chief patron.');
-  const body = tab === 'breaks' ? breaks() : tab === 'money' ? await money() : tab === 'bills' ? patroned() : await overview();
+  const said = (await news())[m.id] || [];
+  const body = tab === 'breaks' ? breaks() : tab === 'money' ? await money() : tab === 'bills' ? patroned() : tab === 'news' ? newsList(said, m.name) : await overview();
   return { title: m.name, body: [crumbs(['Members', govHref('members')], [m.name]),
-    h('div', { class: 'profile' }, col, h('div', { class: 'main' }, tabs(memberHref(m), tab, [['', 'Overview'], ['breaks', 'Broke with party', m.breaks], ['money', 'Money'], ['bills', 'Bills', introduced.length]]), body))] };
+    h('div', { class: 'profile' }, col, h('div', { class: 'main' }, tabs(memberHref(m), tab, [['', 'Overview'], ['breaks', 'Broke with party', m.breaks], ['money', 'Money'], ['bills', 'Bills', introduced.length], ['news', 'News', said.length]]), body))] };
 }
 
 /** One candidate's money: raised by kind of giver, the largest funders, and spending. Members and other politicians alike. */
@@ -197,7 +200,7 @@ function moneyView(f: Money): Kid {
       f.total_raised ? kindsBar([k.individuals.total, k.businesses_and_organisations.total, k.political_committees.total], f.total_raised) : null,
       h('p', { class: 'sub' }, 'Counted: money given to ' + f.committees.map(c => c.name).join(' and ') + '.')),
     box(h('b', null, 'Largest funders'), h('ol', { class: 'list tight' }, f.top_funders.map(x => h('li', null, h('span', { class: 'line' }, link(funderHref(x.id), x.name), h('span', { class: 'mono' }, usd(x.total))),
-      bar(x.total, max), h('small', null, x.kind + ' · ' + plural(x.gifts, 'gift')))))),
+      bar(x.total, max), h('small', null, x.kind + (x.industry ? ' · ' + x.industry : '') + ' · ' + plural(x.gifts, 'gift')))))),
     f.spent?.payments ? box(h('b', null, 'Spent ' + usd(f.spent.total) + ' in ' + plural(f.spent.payments, 'payment')),
       h('ol', { class: 'list tight' }, f.spent.by_category.map(c => h('li', null, h('span', { class: 'line' }, h('span', null, c.name), h('span', { class: 'mono' }, usd(c.total))),
         bar(c.total, f.spent!.by_category[0].total), h('small', null, plural(c.payments, 'payment'))))),
@@ -314,7 +317,8 @@ async function politician(id: string): Promise<View> {
     h('section', null, h('h2', null, 'Elections'), h('ul', { class: 'list' }, runs.map(r => h('li', null,
       h('span', { class: 'line' }, h('b', null, r.office + (r.district ? ', district ' + r.district : '')), h('span', null, (r.kind === 'special' ? 'special election, ' : '') + when(r.cycle))),
       h('small', null, r.p[6] ? link(r.p[6], r.p[4] + (r.p[5] != null ? ', ' + r.p[5].toLocaleString() + ' votes' : '')) : r.p[4]))))),
-    h('section', null, h('h2', null, 'Money'), money ? moneyView(money) : h('p', { class: 'blank' }, 'No campaign committee of this person filed itemised gifts in the period, or none was found by us.'))] };
+    h('section', null, h('h2', null, 'Money'), money ? moneyView(money) : h('p', { class: 'blank' }, 'No campaign committee of this person filed itemised gifts in the period, or none was found by us.')),
+    h('section', null, h('h2', null, 'News'), newsList((await news())[id] || [], p[1]))] };
 }
 
 function funders(): View {

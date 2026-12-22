@@ -1,0 +1,18 @@
+I wrote `data/money/industry/check/rater_1/batch_37.csv` with all 30 rows (i1081 to i1110), each with the columns the prompt asked for.
+
+The outcome across the batch:
+- **yes (5):** i1090 Melio, i1096 Roanoke Valley Harley-Davidson, i1101 Dement Development, i1104 New Dominion PAC.
+- **partly (16):** most of the rest. Typically the page confirms the organisation exists and its type, but not a detail the description adds, such as a location, a sponsor or an affiliation.
+- **no page (9):** no source given or the page refused. Searches settled a kind and industry for Beach Suburban Republican Women's Club, Clearwater Ventures and Dankos, Gordon & Tucker. Five rows are `unclear`: Gate City Investments, Multifamily Development, Moyers Brothers, Village Self Storage and Jbc Spine. Shdow LLC, Reliable Appliance Repair and Golden Leaf Farms went `unclear` as well (these three had a source page or search hit that didn't settle them).
+
+Weak points to check first:
+- **Refusals and rate limits.** caring.com, bluebook, vpap, naicslist, sosnc, bcgsearch and lawcrossing returned 403. nabtu.org failed with a socket error. Several fetches hit the proxy's rate limit, so the page reads were spread over several subagent passes.
+- **One row cites a page I did not open.** i1089's `checked` is the Clearwater company site, which I only saw in search results. The note says so, but the column itself overstates it.
+- **Several rows rest on search snippets, not pages.** i1084, i1089 and i1110 rest on search results. The note says so for each.
+- **The FedEx funding claim is unverified.** The FedEx policy PDF could not be read, so i1091 is `partly` on the FEC record alone.
+- **Judgment calls on industry.** Melio went to finance-insurance (payments). Vision insurance went to health. Clearwater Ventures went to business-professional, since environmental restoration fits no other entry. Each is a call a reviewer could reasonably reverse.
+
+I did not touch any other repository file. The harness saved one binary PDF from a fetch into its tool-results folder, outside the repository. Nothing was written to the repo from it.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

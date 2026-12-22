@@ -1,0 +1,6 @@
+I judged all 146 rows of batch 4 (`i0439`–`i0584`) and wrote them to `data/news/us-va/judge/rater_1/batch_04.csv`.
+
+I judged only from the lines shown. Some calls are borderline, especially `bill` for general policy disputes and "subject or mentioned" for short profiles. A few rows are `unclear` because the excerpt is empty or cut off, or the person could be a namesake. I didn't run a script to check the file against the batch, and these are one rater's unchecked calls.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,22 @@
+The batch is done. I wrote `data/money/industry/check/rater_1/batch_32.csv` with all 30 rows (i0931–i0960), each field quoted.
+
+Results: 4 rows `yes`, 13 `partly`, 2 `no`, 11 `no page`. Eight rows are `unclear` for industry because no page settled them. Since the wording in these rows is the only thing I read, the "partly" labels are mostly about dates, locations and donor details the pages did not show. Most of the kinds and industries came from the pages, but a few are judgement calls:
+
+- **Industry placed by the list's "fits no other entry" rule:** i0936 (waste services) and i0946 (vending and amusement machines) went to Business and professional groups. No list entry covers either.
+- **Industry placed by reading a trade into a list entry:** i0953 (printing) and i0948 (custom furniture) went to Manufacturing, and i0943 (a printing trade association) went there too.
+- **Industry from a page's stated function:** i0957 is a cause group on the page's energy and environment classification, so I used Environment and energy policy. i0954 is a home-builders' association, which I put under Real estate.
+- **Industry from a page's name or sector:** i0934 went to Law, lobbying and consulting because the page says it does political media work.
+
+Where I could not place a row, I used `unclear` and did not guess from the names:
+- **Pages refused:** i0942 and i0944, where the page refused us and the search did not confirm the entity.
+- **Search only:** i0932, i0937, i0941, i0945, i0947, i0951 and i0955 had no page and nothing from search settled them.
+
+Decisions for you:
+- **Who decided:** these are rater 1's calls from the pages, with no hand-check yet. Nothing here is the user's judgement.
+- **Weak points:** i0943 has no description, and its page may describe a different association with a similar name. i0939's state filing does not name the committee, so the link to Amazon is inferred. i0958 has no source, and its `checked` cell points to the state filing that shows only a PAC.
+- **Sources:** a few sites refused us (403 or 404) and I did not retry them or look for a workaround.
+- **Industry list gap:** waste services have no entry in the industry list, so i0936 is in the catch-all. If waste services should have their own entry, that is a scaffold change for you to decide.
+- **Rater count:** I did not ask how many raters you want for this run. This batch is one rater's work, so it is marked "one rater, unchecked" until someone checks it or a second rater runs.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

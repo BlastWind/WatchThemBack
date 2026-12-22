@@ -1,0 +1,7 @@
+I wrote judgments for all 146 rows (i1315–i1460) to `data/news/us-va/judge/rater_1/batch_10.csv`. I judged only from the lines in the batch.
+
+- **PAC rows:** where the text names only the organisation behind a PAC, such as NiSource, Motorola Solutions or the Medical Society of Virginia, I marked `mentioned`. A stricter reading would make these `other`, so check that rule.
+- **Outside knowledge:** a few calls rest partly on what I already knew. For example, I took the FTC chairman Andrew Ferguson (i1324) to be a different person from the Senate candidate. These are unverified.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

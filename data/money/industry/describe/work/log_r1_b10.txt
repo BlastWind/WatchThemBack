@@ -1,0 +1,17 @@
+I've written all 30 funders in batch 10 to `data/money/industry/describe/rater_1/batch_10.csv`, one row each from i0271 to i0300, every field quoted. Four are `unclear` and four rest on the name alone.
+
+**Weak points:**
+- **Most rows rest on search-result summaries.** I opened one page directly: the FEC page for Rally Virginia. The other sources are addresses that came back from searches, and I relied on the search tool's summaries of them.
+- **Four `unclear` rows** (Manders Companies, Rally Virginia, Spotted Tavern LLC, Techslate LLC): I found no page that settles any of them. Rally Virginia is a federal hybrid PAC with a mailing address in Alexandria, Virginia. Its FEC page names no sponsor or connected organisation, so I didn't call it a party or candidate group. I've cited that page but left `behind` and `description` empty.
+- **Four rows rest on the name alone** (`source` = `name`): Brookstone Homes, Rick Barker Properties and Kroll Residential are tagged business / real-estate. MRMG T/A Popeye's Louisiana Kitchen is tagged business / retail-hospitality.
+- **Judgement calls a second rater may not share:**
+  - **Virginia Asian American Store Owners Assoc PAC:** I tagged it retail-hospitality because it is a store owners' association. State filings show large gifts from skill-game operators, so `gambling` is a reasonable alternative.
+  - **Carbon Solution Group:** I tagged it energy-utilities because it trades renewable energy credits. Its records spell it "Carbon Solutions Group".
+  - **Adam Fried:** kind `other`, industry real-estate, because the campaign records list a home builder as the employer. The description leaves out the person's name.
+- **Misspelled names:** I placed "American Chemical Council" as the American Chemistry Council, and "Transburban (USA) Inc." as Transurban. Neither was confirmed against the original filing.
+- **Weak sources:** the Fairchild Trucking, Merrifield Homes and Denton Law rows rest on business-directory listings. Denton Law's status is uncertain: one listing marks it closed. Building America's Future's description relies on Wikipedia and news reports, not its own filings.
+
+I read only the industry list and the batch, and wrote only the output file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,17 @@
+I finished batch 29: `data/money/industry/describe/rater_1/batch_29.csv` has all 30 funders (i0841–i0870), with every field in double quotes.
+
+- **Settled from a cited page (19):** these have a kind, an industry, a description and a source.
+- **Settled from the name alone (5):** these have `source` = "name" and no description. Creasy Properties, Hovananian Property Management and High Gate Realty Advisors went to real estate because of "Properties", "Property Management" and "Realty Advisors". Lansdowne Woods Democratic Club went to party-candidate.
+- **Unclear (6):** North River Builders, Lanhan Complex, 32 South Loudoun, Rock View and FarmDoc PAC. I found no page for any of them, and "Builders" could mean a home builder (real estate) or a contractor (construction). Virginia Preservation PAC is also unclear on kind; see below.
+
+These calls rest on weaker evidence, so check them first:
+1. **Virginia Preservation PAC (i0845):** I set kind `unclear` and industry `finance-insurance`. Four of its five largest donors work at investment firms, and the prompt says a PAC funded mostly by one industry takes that industry. But the donors are individuals, not companies, and the PAC gives to both parties. Nothing I found says who runs it; vpap.org refused the page (403).
+2. **Virginians for Hendry (i0841):** I linked it to the 2025 House District 46 candidate Jamie Hendry. That rests on the Marion address in her home county and an "Virginians for Jaimie Hendry" entry in another campaign's report. Her official committee has a different name ("Hendry for Delegate - Jamie").
+3. **Metis Services (i0859):** I took its description from job postings for a company called "Metis" in Roanoke. Nothing confirms that is the same company as Metis Services Inc.
+4. **Franklin Asset Management (i0856):** the only evidence is one 2015 state campaign finance entry listing its business as real estate management.
+5. **Mpire Strikes PAC (i0849):** the FEC lists Jared Moskowitz as its sponsor and calls him a "Candidate for House" from Florida, and the description uses that wording.
+
+Several citations are directory or aggregator pages, not the organisation's own site (Hanley Family Dentistry, Clearwater, Valley Distributing, Gweedo Memorial Foundation). For DraftKings, Publix and the NRA fund, the cited Wikipedia and Publix pages came up in search results but I did not open them. On fec.gov, the 10-second wait between pages could not be timed exactly.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

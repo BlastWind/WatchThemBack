@@ -1,0 +1,17 @@
+I wrote all 30 batch-68 rows to `data/money/industry/describe/rater_1/batch_68.csv`. 24 have a kind, an industry and at least one cited page. The other 6 are marked unclear:
+
+- **No public page found:** ESG Enterprises, CNP Industries, Wellpet Clair Park LLC and CT Associates Inc. Each could be one of several similarly named firms, and nothing I found settled which.
+- **Americas Export Corporation:** a state filing snippet lists it as a West Palm Beach "shipping" donor, but I couldn't pin down which page that was, so it isn't cited.
+- **EXP PAC (i2013):** the FEC page shows a corporation PAC with no named sponsor. I set kind to `business` and industry to `unclear`. Nothing confirms a link to eXp Realty.
+
+The calls that rest on weaker ground:
+
+- **i2018, Old Dominion Highway PAC:** I filed it as an association of highway contractors. That is inferred from its paving-company donors and VPAP's page for the Old Dominion Highway Contractors Association; I never confirmed that the PAC belongs to the association.
+- **i2020, Building a Remarkable Virginia PAC, and i2022, Commercial Development PAC:** both are placed in real estate from the donors in their state reports. Neither names a formal sponsor.
+- **i2026, The Long Run PAC:** Axios returned 403. The row cites the FEC enforcement file (MUR 8230) and the FEC committee page instead.
+- **i2024, Allen & Rocks:** I didn't open the Bloomberg profile I cited; the description comes from the search summary and a third-party trademark listing. That profile also says "partnership" although the name says "Inc."
+- **Close industry calls:** a tree service (Metcalf), a wetland mitigation bank (Loudoun) and the morticians' association are in `business-professional` because no entry fits them better. Seaford Scallop sits in `agriculture-food`, backed only by a 1997 NOAA photo record. I couldn't confirm that company still operates.
+- **Not opened:** most other sources were only seen through search summaries. A spot-check of a few cited pages before relying on them is worthwhile.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

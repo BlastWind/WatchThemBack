@@ -1,0 +1,8 @@
+I wrote all 146 judgments (items i0585–i0730) to `data/news/us-va/judge/rater_1/batch_05.csv`. I judged only from the lines shown.
+
+Weak points to check:
+- **Company news matched to a PAC:** where a funder is a PAC but the article is ordinary company news (Maximus, United Airlines, GM, Humana), or only a photo credit (Virginia Credit Union Association), I marked `other`. VCDL and IBEW I marked `mentioned`, because the text concerns the organisation's advocacy or union role. This is a judgment call the instructions don't settle.
+- **Name not visible:** some quotes cut off before the name appears, such as i0607, i0634 and i0715. I mostly marked these `mentioned`; rows with an empty quote are `unclear`.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

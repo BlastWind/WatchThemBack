@@ -1,0 +1,14 @@
+I've written all 30 funders in batch 14 to `data/money/industry/describe/rater_1/batch_14.csv`, one row per item from i0391 to i0420.
+
+- **21 placed with a page:** 17 have a description from that page. The other four were placed on the name alone, with `name` as the source and an empty description: Trade Up wait — correction, those four are N and S Construction, Chain Bridge Realty, Cornstock Hospitality and Copa Wine.
+- **One placed with a caveat:** Athena Public Affairs PBC is marked a lobbying and consulting business on its name alone. I found no page for it at all, so this one rests on the words "Public Affairs".
+- **8 left unclear:** SD PAC c/o Blue Wave, Trade Up Consulting, Eyescience Enterprises, Harrison Family Enterprises, Ganesh 1959 June, Gate City Investments, Gil Short and Associates and Total Construction Services is not among them. No page I found settled these eight, so kind, industry, who's behind it and the description are empty.
+
+Weak points, most important first:
+- **I read search-result summaries, not the pages themselves.** Every source address in the file came from a search result; I opened none of them, including the FEC pages and the state's campaign finance pages. The `source` column should be spot-checked before anything is published.
+- **"Advanced Energy" (i0418)** is the weakest call. I linked it to Advanced Energy United, a national association of advanced energy businesses, because the FEC lead shares that group's address and treasurer. Nothing I saw says the $15,000 gift came from that group, so its `behind` field says "probably".
+- **Two rows rest on a match I can't confirm.** For Total Construction Services, listings give two different Virginia towns, though both are contractors, so the industry holds either way. For Car Time, I matched it to the only Virginia dealer by that name I found, in Newport News.
+- **Two judgment calls a second rater could make differently.** I put the Feminist Majority Equality PAC under multi-issue as a group that backs women candidates. I put the ready-mixed concrete association under construction as a building-trades supplier.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

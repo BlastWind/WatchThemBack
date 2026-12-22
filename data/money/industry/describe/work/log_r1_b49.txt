@@ -1,0 +1,19 @@
+I've written all 30 rows of batch 49 to `data/money/industry/describe/rater_1/batch_49.csv` (items i1441–i1470), with the columns the prompt asked for and every field quoted.
+
+The main weak point: I worked from web-search result summaries and never opened the cited pages, because I had no page-fetch tool. Each `source` is a page the search returned for that funder, but I didn't read any of them in full.
+
+**Results**
+- **Settled from a page (20):** these have a description and a source. They include Brown Distributing (alcohol), Reed Smith's PAC (law), the Virginia Professional Fire Fighters fund (union), Apex Clean Energy (energy), AGC Virginia's PAC (construction), Medical Facilities of America (health) and Sheetz (retail).
+- **Placed by name alone (6):** source is `name` and the description is empty. These are Rooted and Grounder Farm, Rockhorse Farms, 3 Star Produce, Rodger Hopkins Bail Bonds, Robey and Co Tax Professionals and Spence Properties.
+- **Unclear (4):** 290 Kellogg Mill LLC, MEB Inc., Enterprise and Morrill Family Investment.
+
+**Calls worth checking**
+- **MEB, Inc. (unclear):** the name fits both a large Chesapeake construction firm and a small Henrico pet-care business, and nothing showed which one gave.
+- **Wolf Wheeler, LLC (unclear):** the search returned nothing about it at all.
+- **Division of Battlefield Corporation:** I put it in transport-automotive with no description. A Manassas towing company and a Culpeper car-dealer group both use the name, and both fall in that industry.
+- **Free and Fair Democracy PAC:** I put it under elections-representation as a cause group. That rests only on its FEC record and a sign-up form asking people to "demand an end to Citizens United".
+- **Virginia State Police Association:** filed as a union, under the list's "employee associations" wording. The page that settles it is a VPAP lobbying page.
+- **Rodger Hopkins Bail Bonds and Robey and Co Tax Professionals:** both in finance-insurance. A bail bond is a kind of surety, and tax preparers sit with the accountants.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

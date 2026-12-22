@@ -1,0 +1,195 @@
+{
+ "order": 1,
+ "title": "Industry list: the entries and their names",
+ "about": "Two raters, each alone, read the 548 PACs and organisations that gave 95% of the $112.4M such funders gave to candidates for the five offices (data/money/industry/propose/), seeing only each name, its PAC flag, dollars and number of gifts. They proposed 23 and 21 entries and agree on where almost every dollar goes; they differ on how finely to split a few small entries. A question you leave unanswered takes my suggestion, written in it. Nothing is tagged or published until you approve the list in the first question.",
+ "stack": true,
+ "items": [
+  {
+   "id": "ind_list",
+   "lines": [
+    {
+     "k": "Both raters have",
+     "v": "Party, caucus and candidate groups (39% of dollars; also party-aligned groups such as governors' associations, which get no industry) \u00b7 Energy and utilities (10%) \u00b7 Gambling and gaming (6%) \u00b7 Environment and energy policy (6%) \u00b7 Labour unions, every union in one entry, police and firefighter associations included (6%) \u00b7 Health care (3%) \u00b7 Real estate (2.5%) \u00b7 Finance and insurance \u00b7 Construction and engineering \u00b7 Transportation and automotive \u00b7 Law and lobbying \u00b7 Technology \u00b7 Guns \u00b7 Public safety \u00b7 Elections groups \u00b7 Unclear (7%)"
+    },
+    {
+     "k": "Plus",
+     "v": "whatever your answers below add. Cause groups are named by issue, never by side. The list is shared by every government we add."
+    },
+    {
+     "k": "Ask",
+     "v": "Approve this list, with the names your answers below settle, for tagging every PAC and organisation and for the site?"
+    }
+   ],
+   "options": [
+    {
+     "value": "approve",
+     "label": "Approve"
+    },
+    {
+     "value": "change",
+     "label": "Change something",
+     "sub": "say what in the note"
+    }
+   ]
+  },
+  {
+   "id": "ind_vice",
+   "lines": [
+    {
+     "k": "Split",
+     "v": "Alcohol (1.5%) and tobacco and cannabis (1.4%): two entries (rater 1) or one, \"Alcohol, tobacco and cannabis\" (rater 2)?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Two: they are separate industries with separate laws in every state."
+    }
+   ],
+   "options": [
+    {
+     "value": "two",
+     "label": "Two entries"
+    },
+    {
+     "value": "one",
+     "label": "One entry"
+    }
+   ]
+  },
+  {
+   "id": "ind_defense",
+   "lines": [
+    {
+     "k": "Split",
+     "v": "Manufacturing and defense: one entry (rater 1) or two, \"Defense and government contracting\" and \"Manufacturing and industry\" (rater 2)?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Two: government contractors are a distinct and large group, in Virginia and at the federal level."
+    }
+   ],
+   "options": [
+    {
+     "value": "two",
+     "label": "Two entries"
+    },
+    {
+     "value": "one",
+     "label": "One entry"
+    }
+   ]
+  },
+  {
+   "id": "ind_retail",
+   "lines": [
+    {
+     "k": "Split",
+     "v": "Agriculture and food (0.4%) and retail and hospitality (0.3%): two entries (rater 1) or one, \"Agriculture, food and retail\" (rater 2)?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Two: farms and shops are different lines of business, and both are recognisable in any state."
+    }
+   ],
+   "options": [
+    {
+     "value": "two",
+     "label": "Two entries"
+    },
+    {
+     "value": "one",
+     "label": "One entry"
+    }
+   ]
+  },
+  {
+   "id": "ind_causes",
+   "lines": [
+    {
+     "k": "Split",
+     "v": "Groups about elections and representation (redistricting, voting) and other multi-issue groups (groups backing candidates of one background, such as veterans or women): two entries (rater 1) or one, \"Elections and civic groups\" (rater 2)?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "Two: \"Elections and representation\" and \"Multi-issue and other causes\", so the elections entry means one thing."
+    }
+   ],
+   "options": [
+    {
+     "value": "two",
+     "label": "Two entries"
+    },
+    {
+     "value": "one",
+     "label": "One entry"
+    }
+   ]
+  },
+  {
+   "id": "ind_officials",
+   "lines": [
+    {
+     "k": "Split",
+     "v": "Associations of elected officials (sheriffs, commissioners of the revenue): with Labour unions (rater 1) or with business and professional groups (rater 2)?"
+    },
+    {
+     "k": "My suggestion",
+     "v": "A line in the descriptions: \"associations of public officials\" go with business and professional groups, renamed \"Business and professional groups\"; they are not unions."
+    }
+   ],
+   "options": [
+    {
+     "value": "professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unions",
+     "label": "Labour unions"
+    }
+   ]
+  },
+  {
+   "id": "ind_names",
+   "lines": [
+    {
+     "k": "Names",
+     "v": "Where the raters named the same thing differently, I would use: \"Party and candidate groups\" \u00b7 \"Law, lobbying and consulting\" (r1: Lawyers and lobbyists) \u00b7 \"Technology, telecom and media\" (r1: Technology and telecoms) \u00b7 \"Public safety and criminal justice\" (r1: Public safety and justice; r2: Crime and public safety)."
+    }
+   ],
+   "options": [
+    {
+     "value": "agree",
+     "label": "Use these names"
+    },
+    {
+     "value": "change",
+     "label": "Other names",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "ind_next",
+   "lines": [
+    {
+     "k": "Next, for your information",
+     "v": "After approval, two raters tag every PAC (624) and every business or organisation (2,150), largest first: what it is, the organisation behind a PAC, and its industry. Per AGENTS.md they may search the web (vpap.org included) and record the page that settled each call; that should shrink Unclear, which is 7% of dollars when raters read names alone. Disagreements come to you here, by dollars."
+    },
+    {
+     "k": "Ask",
+     "v": "Go ahead with that run as described?"
+    }
+   ],
+   "options": [
+    {
+     "value": "go",
+     "label": "Go ahead"
+    },
+    {
+     "value": "change",
+     "label": "Change it",
+     "sub": "say how in the note"
+    }
+   ]
+  }
+ ]
+}

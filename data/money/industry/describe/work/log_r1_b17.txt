@@ -1,0 +1,21 @@
+I've written `data/money/industry/describe/rater_1/batch_17.csv` with all 30 funders (i0481–i0510), each with a kind, an industry, who stands behind it, a description and a source. None of it has been checked by a person yet.
+
+**Weak points**
+- **Mostly search-result summaries.** I didn't open the cited pages themselves, and I opened no FEC page, so the cited links back what the summaries said, not something I read on the page.
+- **Seven are `unclear`:** CORAE LLC, Ebetle Communications, Atlantic Development Company, Black Eagle Holdings, Robert H. Gawen & Sons, The Murphy Group, and Dems 2025's backer. Nothing I found settled them.
+- **Four rest on a single directory or profile page, and the match to the donor isn't certain:**
+  - Bowles and Associates: an insurance agency in Fork Union.
+  - Awin Management: an old Virginia campaign-finance filing that lists its business as "recycling".
+  - FOXXSTEM: a thin profile of a STEM-education company that might be a different firm.
+  - CAD Structural Detailing: a government-contractor directory.
+- **Judgement calls on the industry list:**
+  - National Shooting Sports Foundation went under `guns`, not `manufacturing`. It's the gun industry's trade association, and its stated mission is hunting and the shooting sports.
+  - Dynamic Aviation went under `defense-contracting`. It also works for civil and commercial customers.
+  - WinVirginia went under `party-candidate`. It's an independent PAC that backs Democratic candidates; I judged that closer to a party group than to the "backs a kind of candidate" cause groups.
+- **Dems 2025** is tagged a party group from its name alone. Its FEC record shows only a Washington, DC address, so the description is empty.
+- **Pop's Bingo World** is tagged a business. The sources say a charity has run it under a state bingo permit since the early 1980s.
+
+I opened no repository files other than the industry list and the batch, and opened no vpap.org pages.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

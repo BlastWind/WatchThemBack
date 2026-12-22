@@ -1,0 +1,28 @@
+The check of batch 30 is finished: all 30 funders have a row in `data/money/industry/check/rater_1/batch_30.csv`.
+
+| `supported` | Rows |
+|---|---|
+| yes | 11 |
+| partly | 8 |
+| no | 0 |
+| no page | 11 |
+
+**No page:** five of these rows had no source to open. The other six cited pages returned 403 or 404. For five of those six I found another open page to rest the kind and industry on.
+
+**Rated `unclear` (5):**
+- **Guardian Leadership PAC:** search results tie the name to a federal PAC linked to Allen West. No page that opened confirmed the name or a Virginia link.
+- **David Xavier Law, H S Management LLC and SCOBALL LLC:** searches found nothing on any of them.
+- **The Hemp Farms of Virginia LLC:** search listings show hemp and CBD trademarks under this name, but no page I could open settled the business.
+
+**Weakest ratings, worth a person's look:**
+- **Minit Mart:** rated as a convenience store from a chain of the same name. That chain lists no Virginia stores, so the funder may be a different shop.
+- **Plasterers & Cement Masons PAC:** rated a union because the union's own site uses the same trades wording. No page I read says the union funds it.
+- **Zinc Collective:** rated a party or candidate group, but it could also be read as a consultant.
+- **Environmental Consultants & Contractors:** placed under construction and engineering, as the closest fit.
+
+**How pages were read:** page-reading helpers opened the pages and reported quotes, so I didn't see most of them directly. The long Caesars filing was only partly read word for word. One helper retried a ProPublica page once after a 403, which your rules don't allow; it was refused again, and nothing in the file rests on it. The helpers also couldn't time their pauses between pages on the same site.
+
+I didn't run a CSV parser over the finished file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,1058 @@
+{
+ "order": 4,
+ "title": "News hand check: 30 mentions both raters agreed on",
+ "about": "A random sample (fixed seed) of the 3,121 agreed mentions. Choose what you think; the share you disagree with is the only measured error rate.",
+ "stack": true,
+ "items": [
+  {
+   "id": "hc_news-056edf89a6~va-politician-90de96fee8",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "David Lee Owen (ran for Delegate district 57, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Spanberger enters final stretch with more than triple the amount of money Earle-Sears has \u00b7 Cardinal News, 2025-10-17"
+    },
+    {
+     "k": "The sentence",
+     "v": "Here are the 10 Republican-held districts where Democrats have more money: HD 22 (Prince William) : Elizabeth Guzman $404,664, Ian Lovejoy $220,874 HD 41 (Montgomery, Roanoke County): Lily Franklin $213,373, Chris Obenshain $180,170 HD 57 (Henrico, Goochland): May Nivar $308,883, ..."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-1817a45a16~va-member-H0327",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Rodney T. Willett (ran for Delegate district 58, D)"
+    },
+    {
+     "k": "Article",
+     "v": "New House committee will examine health care access in rural Virginia \u00b7 Cardinal News, 2024-01-11"
+    },
+    {
+     "k": "The sentence",
+     "v": "Rodney Willett, D-Henrico County, and other members include Dels."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-f1d841d096~va-politician-a071094e18",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Blaine P. Dunn (ran for Senator district 1, Republican)"
+    },
+    {
+     "k": "Article",
+     "v": "Data centers stir debate in Frederick \u00b7 Virginia Business, 2025-09-29"
+    },
+    {
+     "k": "The sentence",
+     "v": "(none)"
+    },
+    {
+     "k": "Both raters",
+     "v": "Can't tell"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-8a3367c2d3~va-member-H0395",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "John Chilton McAuliff (ran for Delegate district 30, D)"
+    },
+    {
+     "k": "Article",
+     "v": "Where bills stand at the midpoint of the General Assembly \u00b7 Cardinal News, 2026-02-19"
+    },
+    {
+     "k": "The sentence",
+     "v": "John McAuliff, D-Loudoun County Under this bill, the Department of Environmental Quality would not approve any data center application from July 1 onward unless its generator emission limits are equal to or less than the emissions achieved by a tier ..."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-6f6b497e46~va-member-S0127",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Saddam Azlan Salim (ran for Senator district 37, D)"
+    },
+    {
+     "k": "Article",
+     "v": "From artificial intelligence to zoos, here\u2019s what happened to some of the key bills in Richmond \u00b7 Cardinal News, 2026-03-17"
+    },
+    {
+     "k": "The sentence",
+     "v": "Saddam Salim, D-Falls Church This legislation would require that health insurance companies show how they use artificial intelligence to manage claims and to submit all information enabling AI decisions to the State Corporation Commission, upon request."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-22dd69e9b5~va-member-H0238",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "M. Keith Hodges (ran for Delegate district 68, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Bipartisan legislative effort seeks to regulate data center construction in Virginia \u00b7 Cardinal News, 2025-01-15"
+    },
+    {
+     "k": "The sentence",
+     "v": "Keith Hodges, R-Middlesex County, sponsored HB 2377 , which focuses on data center water usage within localities\u2019 comprehensive plans."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-50f98baf37~funder-ee0ca2a15c",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "The Juno PAC (business or organisation)"
+    },
+    {
+     "k": "Article",
+     "v": "Sun rises over Normandy\u2019s beaches on D-Day\u2019s 80th anniversary \u00b7 WRIC, 2024-06-06"
+    },
+    {
+     "k": "The sentence",
+     "v": "The break of dawn almost eight decades exactly after Allied troops waded ashore under hails of gunfire on five code-named beaches \u2014 Utah, Omaha, Gold, Juno and Sword \u2014 kicked off a day of remembrance by Allied nations now standing ..."
+    },
+    {
+     "k": "Both raters",
+     "v": "Someone or something else"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-11ffba55b0~va-politician-c3c87d5feb",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Abigail Spanberger (ran for Governor, D)"
+    },
+    {
+     "k": "Article",
+     "v": "Photo essay: Amid historic election, Virginians long for change \u00b7 VPM, 2025-11-07"
+    },
+    {
+     "k": "The sentence",
+     "v": "As the sun rose over Whitcomb Court in Richmond\u2019s East End, a young African American woman planted \u201cAbigail Spanberger Governor\u201d signs outside a polling station next to ones already placed for her opponent, Republican Winsome Earle-Sears."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-7c0825456e~va-member-H0401",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Madison Whittle (ran for Delegate district 49, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Austin victorious over primary challenger; Cornett, Miller and Whittle move on to general election \u00b7 Cardinal News, 2025-06-17"
+    },
+    {
+     "k": "The sentence",
+     "v": "Updated with a statement from Madison Whittle ."
+    },
+    {
+     "k": "Both raters",
+     "v": "About them"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-3210e2c878~va-member-H0387",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Karen R. \"Kacey\" Carnegie (ran for Delegate district 89, D)"
+    },
+    {
+     "k": "Article",
+     "v": "How many House seats did Earle-Sears cost Republicans? At least 10, but maybe all 13. Here\u2019s the math. \u00b7 Cardinal News, 2025-11-13"
+    },
+    {
+     "k": "The sentence",
+     "v": "HD 89: Karen Carnegie (D) defeated Mike Lamonea (R) for a Republican-held open seat House District 89."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-5575832461~va-politician-77d907d32c",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Andrew Payton (ran for Delegate district 34, D)"
+    },
+    {
+     "k": "Article",
+     "v": "House Democrats silent on proposed amendment to allow congressional redistricting before midterms, but some Democratic challengers like the idea \u00b7 Cardinal News, 2025-10-27"
+    },
+    {
+     "k": "The sentence",
+     "v": "Democrat Andrew Payton Payton (D): \u201cWith less than two weeks left, I am very focused on the election right now!\u201d Wilt (R): \u201cJust a few years ago, both parties agreed to a transparent process that produced fair and reasonable maps ..."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-d12df26e3c~va-member-S0105",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Mark J. Peake (ran for Senator district 8, R)"
+    },
+    {
+     "k": "Article",
+     "v": "What\u2019s the buzz? A bumblebee bill takes flight in the General Assembly. \u00b7 Cardinal News, 2026-01-28"
+    },
+    {
+     "k": "The sentence",
+     "v": "Mark Peake, R-Lynchburg, that would designate the brown-belted bumblebee as the state\u2019s official native pollinator."
+    },
+    {
+     "k": "Both raters",
+     "v": "About them"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-982a372a2e~va-politician-0d93049533",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Tumay Deniz Harding (ran for Senator district 32, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Srinivasan, Harding to square off in state Senate special election \u00b7 VPM, 2024-11-19"
+    },
+    {
+     "k": "The sentence",
+     "v": "Srinivasan will face off against Republican Tumay Harding, a former teacher and self-described education activist who became involved in local education politics after alleged misconduct by one of her daughters\u2019 teachers."
+    },
+    {
+     "k": "Both raters",
+     "v": "About them"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-1f0e7c4e4c~funder-4f8dfdf0ab",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Rocket Companies, Inc. (business or organisation)"
+    },
+    {
+     "k": "Article",
+     "v": "S&P 500 notches record high close driven by Broadcom, other chipmakers \u00b7 Virginia Business, 2026-01-09"
+    },
+    {
+     "k": "The sentence",
+     "v": "LoanDepot, Rocket Companies and Opendoor Technologies rallied."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-2e2a67dcb0~funder-a7c4b8d8d4",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "American Gaming Association (business or organisation)"
+    },
+    {
+     "k": "Article",
+     "v": "Will this year\u2019s Super Bowl smash betting records? \u00b7 WRIC, 2024-02-06"
+    },
+    {
+     "k": "The sentence",
+     "v": "Figures released Tuesday by the American Gaming Association include bets placed with legal outlets, as well as with illegal bookies and online operations in other countries."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-cc10f4d126~va-politician-924dad19b3",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "David M Foster (ran for Delegate district 48, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Trump attends first Kennedy Center Honors held at different venue \u00b7 WRIC, 2026-12-08"
+    },
+    {
+     "k": "The sentence",
+     "v": "This year\u2019s honorees included country music singer Barbara Mandrell, actor Andy Garcia, singer Paul Anka, record producer and composer David Foster and playwright David Mamet."
+    },
+    {
+     "k": "Both raters",
+     "v": "Someone or something else"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-de5a048249~va-member-H0231",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Tony O. Wilt (ran for Delegate district 34, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Election Live: Spanberger leads Democratic sweep; party flips 13 House seats \u00b7 Cardinal News, 2025-11-04"
+    },
+    {
+     "k": "The sentence",
+     "v": "HD 22 (Prince William): Elizabeth Guzman (D) has defeated Ian Lovejoy (R) HD 30 (Loudoun, Fauquier): John McAuliff (D) has defeated Geary Higgins (R) HD 34 (Harrisonburg, Rockingham): Tony Wilt (R) has defeated Andrew Payton (D) HD 41 (Montgomery, Roanoke ..."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-0e7a6c5f04~va-politician-4c0ffdabb2",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Andrew F Schneider (ran for Delegate district 48, D)"
+    },
+    {
+     "k": "Article",
+     "v": "Texas Republicans will choose a candidate for general election Senate contest Tuesday \u00b7 VPM, 2026-05-26"
+    },
+    {
+     "k": "The sentence",
+     "v": "Houston Public Media\u2019s Andrew Schneider reports."
+    },
+    {
+     "k": "Both raters",
+     "v": "Someone or something else"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-f3d5685854~va-politician-2d047fb413",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Jessica J. Watts (ran for Senator district 6, D)"
+    },
+    {
+     "k": "Article",
+     "v": "Announcing the 2025 NPR College Podcast Challenge Honorable Mentions \u00b7 VPM, 2026-03-05"
+    },
+    {
+     "k": "The sentence",
+     "v": "The Story Behind Stickers by Jessica Watts Northwestern University, Evanston, Ill."
+    },
+    {
+     "k": "Both raters",
+     "v": "Someone or something else"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-768bb2108e~va-member-H0389",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Nicole Cole (ran for Delegate district 66, D)"
+    },
+    {
+     "k": "Article",
+     "v": "Spanberger leads near-total Democratic sweep in fundraising \u00b7 Cardinal News, 2025-09-17"
+    },
+    {
+     "k": "The sentence",
+     "v": "Those eight: HD 30 (Loudoun, Fauquier): John McAuliff has outraised Geary Higgins HD 34 (Harrisonburg, Rockingham) Andrew Payton has outraised Tony Wilt HD 57 (Henrico, Goochland) May Nivar has outraised David Owen HD 64 (Stafford County) Stacey Carroll has outraised ..."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-752e9da8a9~funder-484b1f3da5",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Stanley Martin Homes, LLC (business or organisation)"
+    },
+    {
+     "k": "Article",
+     "v": "Stanley Martin Homes to acquire United Homes for $221M \u00b7 Virginia Business, 2026-02-23"
+    },
+    {
+     "k": "The sentence",
+     "v": "SUMMARY: Stanley Martin will acquire United Homes for $221M in cash Closing is expected in the second quarter United Homes will become a private subsidiary Reston homebuilder Stanley Martin Homes has entered a definitive agreement to acquire South Carolina-based homebuilder ..."
+    },
+    {
+     "k": "Both raters",
+     "v": "About them"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-3a7e46900e~va-member-H0172",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Mark D. Sickles (ran for Delegate district 17, D)"
+    },
+    {
+     "k": "Article",
+     "v": "Spanberger riles up Democrats on Senate Finance Committee for reducing expected revenues \u00b7 Cardinal News, 2026-04-15"
+    },
+    {
+     "k": "The sentence",
+     "v": "Democratic members of the Senate Finance Committee meeting hammered Secretary of Finance Mark Sickles, a member of Spanberger\u2019s cabinet, Tuesday morning over the governor\u2019s veto of a bill that would have legalized skill games and an amendment to the cannabis ..."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-65c849c3fc~funder-089995c916",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Elevance Health, INC (business or organisation)"
+    },
+    {
+     "k": "Article",
+     "v": "Sentara sends Anthem contract termination notice, effective Jan. 1 \u00b7 Virginia Business, 2026-08-03"
+    },
+    {
+     "k": "The sentence",
+     "v": "Elevance Health, Anthem\u2019s parent company, reported approximately $197.6 billion in operating revenue, $5.7 billion in profit and about 45.2 million medical members nationwide in 2025."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-c0c3806aed~va-politician-00c457d88c",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Mark L. Earley Jr. (ran for Delegate district 73, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Tarun Mehta, husband of Del. Leslie Mehta, dies \u00b7 WRIC, 2026-06-02"
+    },
+    {
+     "k": "The sentence",
+     "v": "4, 2025, election, defeating Republican incumbent Mark Earley Jr."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-01f71cc193~funder-34457d5ee9",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Blue Line Solutions LLC (business or organisation)"
+    },
+    {
+     "k": "Article",
+     "v": "Damascus hires first-ever town manager \u00b7 Cardinal News, 2024-07-29"
+    },
+    {
+     "k": "The sentence",
+     "v": "The next phase relied on an additional $138,000 from the Wythe-Bland Foundation, $25,000 from the Wythe County Sheriff\u2019s Office, $5,000 from Blue Line Solutions, and donations from business owners, private citizens and children as young as three."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-af226c8bae~va-politician-67bef0ea7a",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Richard Stonage (ran for Delegate district 77, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Democrats Jones, Schmidt win Richmond-area General Assembly seats \u00b7 VPM, 2026-01-07"
+    },
+    {
+     "k": "The sentence",
+     "v": "He defeated former Richmond City Council President Michelle Mosby in an upset to win the Democratic nomination, and then beat out Richard Stonage, a Bon Air resident and engineer."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-b8a6550a7b~va-member-S0126",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Danica A. Roem (ran for Senator district 30, D)"
+    },
+    {
+     "k": "Article",
+     "v": "Data centers are changing the landscape. Here\u2019s how they may affect rural Virginia. \u00b7 Cardinal News, 2025-03-12"
+    },
+    {
+     "k": "The sentence",
+     "v": "Danica Roem, D-Prince William County."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-d07ca30ed4~va-member-H0305",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Kathy K.L. Tran (ran for Delegate district 18, D)"
+    },
+    {
+     "k": "Article",
+     "v": "Virginia lawmakers aim to join a nationwide push to limit or ban NDAs for data centers \u00b7 Cardinal News, 2026-12-18"
+    },
+    {
+     "k": "The sentence",
+     "v": "Kathy Tran, D-Fairfax County, during that press conference."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-ecddfb300d~va-politician-ddb4d36957",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "Kyle J Pasquarella (ran for Delegate district 96, R)"
+    },
+    {
+     "k": "Article",
+     "v": "Lily Franklin raises more money than all but one other House of Delegates candidate in the state (and that\u2019s the speaker) \u00b7 Cardinal News, 2025-04-17"
+    },
+    {
+     "k": "The sentence",
+     "v": "Next door in House District 96, Republican Kyle Pasquarella has $5,436 to just $551 for Del."
+    },
+    {
+     "k": "Both raters",
+     "v": "Names them in passing"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  },
+  {
+   "id": "hc_news-e7a9ca1a14~funder-9f03f2fc22",
+   "lines": [
+    {
+     "k": "Who",
+     "v": "General Motors Company Political Action Committee (GM-PAC) (political action committee)"
+    },
+    {
+     "k": "Article",
+     "v": "General Motors, OnStar faces class action lawsuit in data sharing case \u00b7 WRIC, 2024-06-15"
+    },
+    {
+     "k": "The sentence",
+     "v": "(WJET/WFXP) \u2014 General Motors is under fire for their alleged handling of data collection in a class-action lawsuit against General Motors; Onstar; and LexisNexis Risk Solutions."
+    },
+    {
+     "k": "Both raters",
+     "v": "About them"
+    }
+   ],
+   "options": [
+    {
+     "value": "subject",
+     "label": "About them"
+    },
+    {
+     "value": "mentioned",
+     "label": "Names them in passing"
+    },
+    {
+     "value": "other",
+     "label": "Someone or something else"
+    }
+   ]
+  }
+ ]
+}

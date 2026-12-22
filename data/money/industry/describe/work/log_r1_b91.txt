@@ -1,0 +1,26 @@
+I've written all 30 funders of batch 91 to `data/money/industry/describe/rater_1/batch_91.csv`, one row per item. The main weakness first: every call rests on web search summaries. I didn't open the cited pages myself, so a cited page may not say exactly what the description says.
+
+**Results:**
+- **24 placed with a cited page:**
+  - **Health (6):** Walgreens (two rows), Novartis, UnitedHealth, the nurse anesthetists' PAC (CRNA PAC) and James River Air Conditioning's neighbour rows aside, all are pharmacies, drug makers, an insurer or practitioners.
+  - **Construction (3):** M.C. Dean, Saund Builders and James River Air Conditioning.
+  - **Transportation and automotive (3):** Criswell Ford, Johnny's Auto and Truck, and Cintra (a toll-road operator).
+  - **Gambling (2):** the Boyd Gaming casino PAC, and the Virginia Equine PAC.
+  - **Alcohol (2):** Republic National Distributing and the beer and wine wholesalers.
+  - **Retail and hospitality (3):** Sina Hospitality, an Eggs Up Grill franchise, and the Asian American Business Owners PAC.
+  - **One each:** ATU COPE is labour-unions; UpVote PAC is elections-representation; the cable and broadband association (VCTA) and Meta are technology-media; the ULT PAC (Universal Leaf Tobacco) is tobacco-cannabis.
+- **2 placed from the name alone** (`source` = "name", no description): Shiva Hospitality LLC and County Line Mini Mall & Cafe. Both are retail-hospitality.
+- **5 left unclear:** Carpe Diem of USA, Miller Ventures, Hartwood Road LLC, MVP Enterprises and Gaylene LLC. Nothing I found reliably matched the name.
+
+**Calls a reviewer should check:**
+- **Virginia Equine PAC:** the PAC was formed by two groups, one for racehorse owners and trainers and one for breeders. I chose gambling (horse racing with wagering); agriculture (horse breeding) is also defensible.
+- **Walgreens (two rows):** I placed the pharmacy chain in health, not retail-hospitality.
+- **Cintra:** I put the toll-road operator in transport-automotive rather than construction.
+- **Johnny's Auto and Truck:** I matched it to a Carson, Virginia towing and repair shop, but only through directory listings. The identity isn't confirmed.
+- **Asian American Business Owners PAC:** I tagged it retail-hospitality because the state filing shows its donors are mostly convenience stores and gas stations.
+- **Virginia Beer & Wine Wholesalers Assoc.:** the description comes from the beer wholesalers' association site. A separate wine wholesalers' association exists, and the funder's name could mean either one.
+- **UpVote PAC:** the cited pages cover UpVote Virginia, not the PAC itself. The tie to the PAC and its Unite America funding come from the batch's own donor data.
+
+[stderr]
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

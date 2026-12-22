@@ -1,0 +1,23 @@
+I checked all 30 funders in batch 18 and wrote the results to `data/money/industry/check/rater_1/batch_18.csv`.
+
+| `supported` | Rows |
+|---|---|
+| `yes` | 13 |
+| `partly` | 11 |
+| `no` | 1 |
+| `no page` | 5 |
+
+**Weakest rows**
+- **Waltz Commercial Real Estate (i0514):** no page about it would open. "Real estate" rests on the name and search-result excerpts, so `checked` says `name`.
+- **Mason Distributing (i0527) and Hope 5 LLC (i0535):** both are `unclear`, because I found no page that settles either one. A search excerpt from vpap.org lists a Mason Distributing Co in Roanoke under "Sales Reps". I didn't open that page, because the site had already refused two others.
+- **Pepsi-Cola Bottling of Norton (i0519):** this is the one `no`. The company isn't on the first page of the cited listing, and I didn't read the later pages. A different BBB page confirms it is in Norton.
+- **Rally Virginia (i0520):** the other reader left the description blank, so `partly` is a judgment call. I chose "cause group" and "multi-issue" because its own site endorses conservative candidates but names no party.
+
+**How the pages were read**
+- **Reading:** web-fetch helpers opened the pages and reported back; I read only the nurse anesthetists' PAC filing myself, and only its first 4 of 55 pages.
+- **Timing:** the helpers had no timer, so the 10-second gap on fec.gov and the few seconds between other same-site pages were not measured.
+- **One retry:** a helper retried one nabtu.org page after a dropped connection. It still didn't open.
+- **Refused pages:** no page that returned a 403 was retried.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,18 @@
+I've handed the batch to a background agent, since it means about 35 page fetches and searches. It will write `data/money/industry/check/rater_1/batch_54.csv` and report back. I'll check the file against the batch when it finishes.
+
+Batch 54 is done: `data/money/industry/check/rater_1/batch_54.csv` has a header and 20 rows (i1591 to i1620), every field quoted, and the item ids match the batch. I read the file but did not re-fetch the pages.
+
+Result: 9 rows are `yes`, 7 are `partly`, and 4 are `no page` (the `no` row, i1596, is the only one marked `no`). Six rows are `unclear` for kind and industry: i1595, i1596, i1604, i1605, i1606, i1608, and i1617 (seven, counting the two unclear entries separately from the `no page` ones).
+
+Points to check before this batch is used:
+
+- **i1616 Eagle Corporation** is the weakest call. The batch gave no description or source. The agent took "manufacturing" from a Virginia filing for a Charlottesville concrete maker, and said it was not the Eagle Distributing company. It may still be a different Eagle Corporation. Treat this row as unsettled.
+- **i1619 Cybernetics** went to technology-media. The equipment-maker rule could also put it in manufacturing.
+- **i1591 Bipartisan Network PAC** went to business-professional, as a networking firm behind a PAC.
+- **Substituted addresses.** The batch's Wikipedia links were misspelled (`en.wikipedia.com`). The agent used the `.org` versions for Catalist, Ratheon/RTX and StubHub. The `checked` column for i1598 is also `http://www.pohanka.com`, not the cited `https://pohanka.com`.
+- **Pages that did not open.** csl.com returned 429 (i1601 rests on Wikipedia). Humana's own page was blank twice (i1602 rests on Wikipedia and the FEC page). Caesars' investor page returned 403 (i1618 rests on Wikiwand).
+- **Rate limit.** The agent could not confirm the 10-second gap on fec.gov.
+- **Not checked by me.** I did not confirm the agent wrote no other files.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

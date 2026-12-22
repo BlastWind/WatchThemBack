@@ -1,0 +1,14 @@
+I've written `data/money/industry/describe/rater_1/batch_67.csv` with all 30 funders in batch 67. Seven are marked `unclear` because nothing I found settled them: i1992 Clearview Development Corp, i1993 NCMFP Education Foundation, i1995 The Caylor Group, i1997 Richmond Rentals, i1999 Dr John C Dragon & Associates, i2009 Rivers Sports Games and i1991 Frankie Edmondson Campaign Fund. The campaign fund is the only one placed on its name alone: it's filed as a candidate committee with `source` "name" and no description.
+
+The remaining 22 were placed from pages, and these are the weak points:
+- **I never opened the pages I cite.** Every call rests on search-result summaries of those pages. The FEC and IRS leads in the batch were never opened either; I cited them on the strength of the search results.
+- **Name-only matches.** These five rest only on a directory listing with the same name: Horizon Building (i1984), Makco (i1985), United Community Solutions (i1996), LSN Partners (i1998, a Miami lobbying firm) and Johnson and Johnson Attorneys (i2000). Nothing ties the listing to the Virginia donor beyond the name. Mold Removal Worx (i2001) rests on an unverified Google business listing.
+- **Judgment calls on industry:**
+  - NARFE's Virginia federation (i1981): labour unions, because the list counts employee associations there.
+  - Elite Contracting Group (i1983, $175,000): construction. It describes itself as a security and resiliency integrator, so defense and government contracting was the other option.
+  - Koch Industries (i2010): manufacturing, though it also runs refining and energy businesses.
+  - Moms Fed Up (i2003) and Indian American Impact Fund (i1994): multi-issue, as groups that back a kind of candidate.
+- **Rivers Sports Games ($5,000) may be tied to Rivers Casino Portsmouth or its BetRivers sportsbook.** I found no page linking the two, so I left it unclear rather than call it gambling.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

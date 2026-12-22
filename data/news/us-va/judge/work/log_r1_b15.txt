@@ -1,0 +1,8 @@
+I wrote judgments for all 146 rows (i2045–i2190) to `data/news/us-va/judge/rater_1/batch_15.csv`. I opened only the prompt file and the batch.
+
+Weak points, not checked beyond the lines shown:
+- **Parent organisations:** where the funder is a PAC and the article names its company or association, I counted that as the funder (for example Home Depot, Deloitte, Motorola and the Home Builders chapter). If only the PAC itself should count, those rows should be `other`.
+- **Empty quotes:** i2048, i2054, i2120 and i2133 had none, so I marked them `mentioned` from the headline alone.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

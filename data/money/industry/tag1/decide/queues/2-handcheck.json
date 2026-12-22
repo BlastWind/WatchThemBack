@@ -1,0 +1,1058 @@
+{
+ "order": 2,
+ "title": "Hand check: 30 tags both raters agreed on",
+ "about": "A random sample of the 511 agreed tags (fixed seed). Mark each right or wrong; you may look the funder up. The share you mark wrong is the only measured error rate.",
+ "stack": true,
+ "items": [
+  {
+   "id": "hc_funder-db9e31512a",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Virginia CU PAC"
+    },
+    {
+     "k": "Gave",
+     "v": "$107,500 in 43 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "association \u00b7 Finance and insurance"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "PAC of Virginia credit unions"
+    },
+    {
+     "k": "Source",
+     "v": "name / knowledge"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-040b9588ab",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Virginia Bankpac"
+    },
+    {
+     "k": "Gave",
+     "v": "$78,000 in 27 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "association \u00b7 Finance and insurance"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "PAC of the Virginia Bankers Association"
+    },
+    {
+     "k": "Source",
+     "v": "name / knowledge"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-5158faf2c8",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Virginia Legislative Black Causus"
+    },
+    {
+     "k": "Gave",
+     "v": "$468,000 in 40 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "party or candidate group \u00b7 Party and candidate groups"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "Virginia Legislative Black Caucus"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-21933cd9b8",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Advanced Energy"
+    },
+    {
+     "k": "Gave",
+     "v": "$15,000 in 1 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-a8c53712c0",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Vow PAC"
+    },
+    {
+     "k": "Gave",
+     "v": "$25,000 in 27 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "unclear / name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-74709d43fd",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "G&B Amusements, LLC"
+    },
+    {
+     "k": "Gave",
+     "v": "$25,000 in 7 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-cdee3123c7",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Shelor Motor Mile, Inc."
+    },
+    {
+     "k": "Gave",
+     "v": "$101,000 in 10 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Transportation and automotive"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "car dealership group"
+    },
+    {
+     "k": "Source",
+     "v": "knowledge"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-6d184e8044",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "United Association of Journeymen and Apprentices of the Pipe Fitting Industry"
+    },
+    {
+     "k": "Gave",
+     "v": "$300,000 in 1 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "union \u00b7 Labour unions"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "United Association, plumbers and pipefitters union"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-b55e82da3c",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "American Federation of State, County and Municipal Employees Working Families Fund"
+    },
+    {
+     "k": "Gave",
+     "v": "$50,000 in 1 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "union \u00b7 Labour unions"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "political fund of AFSCME"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-277f0208bb",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Arrow International, INC"
+    },
+    {
+     "k": "Gave",
+     "v": "$82,250 in 88 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Gambling and gaming"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "maker of charitable gaming and electronic pull-tab products"
+    },
+    {
+     "k": "Source",
+     "v": "https://cdcgaming.com/ohio-clevelands-arrow-international-thrives-on-serving-charitable-gaming-community/ / https://equipment.arrowinternational.com/virginia"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-d7c920d86c",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Humana, Inc. Political Action Committee"
+    },
+    {
+     "k": "Gave",
+     "v": "$57,250 in 71 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Health care"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "employee PAC of health insurer Humana"
+    },
+    {
+     "k": "Source",
+     "v": "knowledge"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-9a45fd0bfe",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "UnitedHealth Group, Inc"
+    },
+    {
+     "k": "Gave",
+     "v": "$35,000 in 27 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Health care"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "UnitedHealth Group, health insurer"
+    },
+    {
+     "k": "Source",
+     "v": "knowledge"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-62fbe6457c",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "VA Trial Lawyers"
+    },
+    {
+     "k": "Gave",
+     "v": "$343,500 in 154 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "association \u00b7 Law, lobbying and consulting"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "PAC of the Virginia Trial Lawyers Association"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-655d70efbd",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Greater Than"
+    },
+    {
+     "k": "Gave",
+     "v": "$81,565 in 15 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "cause group \u00b7 Multi-issue and other causes"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "women-led PAC endorsing state and local candidates"
+    },
+    {
+     "k": "Source",
+     "v": "https://bluevoterguide.org/endorser-org/Greater_Than/VA/2149"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-0e3b1d09b5",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Altria Client Service LLC"
+    },
+    {
+     "k": "Gave",
+     "v": "$926,500 in 358 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Tobacco and cannabis"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "Altria, tobacco company"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-8ac70ce474",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Virginia Radiology Political Action Committee"
+    },
+    {
+     "k": "Gave",
+     "v": "$36,500 in 48 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "association \u00b7 Health care"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "PAC of radiologists in Virginia"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-560a9cb7c1",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Chesapeake Utilities Corp."
+    },
+    {
+     "k": "Gave",
+     "v": "$34,000 in 19 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Energy and utilities"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "Chesapeake Utilities, gas and electric utility"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-608eda99f5",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "CNX Gas Company"
+    },
+    {
+     "k": "Gave",
+     "v": "$61,000 in 18 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Energy and utilities"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "CNX, natural gas producer"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-36ae7ee86f",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Strong Start, PAC"
+    },
+    {
+     "k": "Gave",
+     "v": "$177,500 in 23 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-fd7d6304aa",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Virginia Society Of Anesthesiologists"
+    },
+    {
+     "k": "Gave",
+     "v": "$75,000 in 34 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "association \u00b7 Health care"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "anesthesiologists' professional society"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-ea1c55586d",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Copart General Disbursement"
+    },
+    {
+     "k": "Gave",
+     "v": "$16,000 in 19 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Transportation and automotive"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "Copart (vehicle auctions)"
+    },
+    {
+     "k": "Source",
+     "v": "knowledge"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-a9d6b1a8af",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Northern Virginia Electric Co-Op"
+    },
+    {
+     "k": "Gave",
+     "v": "$47,500 in 35 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Energy and utilities"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "NOVEC, electric cooperative"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-08e10f29b2",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Carbon Solution Group"
+    },
+    {
+     "k": "Gave",
+     "v": "$25,250 in 35 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "unclear / name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-bc45c7649f",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Live Casino Virginia"
+    },
+    {
+     "k": "Gave",
+     "v": "$36,000 in 3 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Gambling and gaming"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "Live! Casino in Virginia"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-90440e87ad",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "The Hurst Group LLC"
+    },
+    {
+     "k": "Gave",
+     "v": "$50,000 in 2 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "unclear / name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-0746561474",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Gate City Investments LLC"
+    },
+    {
+     "k": "Gave",
+     "v": "$15,000 in 3 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "unclear / name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-dbe181b19c",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Edgewater West, LLC"
+    },
+    {
+     "k": "Gave",
+     "v": "$57,000 in 4 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-05ece5fa23",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Mountain Valley Pipleline LLC"
+    },
+    {
+     "k": "Gave",
+     "v": "$40,500 in 33 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Energy and utilities"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "Mountain Valley Pipeline, natural gas pipeline company"
+    },
+    {
+     "k": "Source",
+     "v": "name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-1d5ff7623a",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Chemung Contracting Group"
+    },
+    {
+     "k": "Gave",
+     "v": "$18,500 in 47 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "unclear \u00b7 Unclear"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "(not given)"
+    },
+    {
+     "k": "Source",
+     "v": "unclear / name"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_funder-e8a56820bd",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Eli Lilly and Company PAC"
+    },
+    {
+     "k": "Gave",
+     "v": "$22,000 in 13 gifts"
+    },
+    {
+     "k": "Both raters",
+     "v": "business \u00b7 Health care"
+    },
+    {
+     "k": "Who, per the raters",
+     "v": "employee PAC of Eli Lilly (pharmaceutical company)"
+    },
+    {
+     "k": "Source",
+     "v": "knowledge"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  }
+ ]
+}

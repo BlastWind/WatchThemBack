@@ -1,0 +1,8 @@
+I wrote judgments for all 146 rows (`i0293`–`i0438`) to `data/news/us-va/judge/rater_1/batch_03.csv`. I judged only from the lines shown, and I didn't run a script to check the file against the batch.
+
+Weak points to check:
+- **Company names on PAC rows:** where a row is a company's PAC and the article is about the company (GM, AdvanSix, Eli Lilly, Pfizer and similar), I counted it as that funder, not `other`. If only the PAC itself should count, those rows need to change.
+- **Unsettled identities:** `i0318` (Crosby), `i0320` (Mays), `i0412` (McKenzie) and `i0424` (Thomas) are marked `unclear`.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,21 @@
+I've written all 30 funders in batch 23 to `data/money/industry/describe/rater_1/batch_23.csv`, one row per batch item.
+
+**What I couldn't settle, starting with the weakest:**
+- **Placed by name only, with no page found (7 funders):** Realty Associates, Southern Classic Homes, Thorpe Construction & Management, Nibbs Creek Properties, King William Industrial Park, Earley Insurance Agency and County of Fairfax. Their `source` is `name` and the description is empty. For Southern Classic Homes I found only a "Southern Classic, Inc." home builder in Charlottesville, which may or may not be the same firm.
+- **Unclear (2 funders):**
+  - **Political Action Committee of Tidewater** (PAC-26-00010): a new 2026 committee whose only listed donor is a $250 gift from a Library of Congress employee. Its name is close to the Tidewater Builders Association PAC, but that is a different committee.
+  - **Fourlas LLC:** nothing found.
+- **I77 Strategies** rests on one thin third-party business profile that lists it as a political organization. I tagged it law, lobbying and consulting.
+- **Psychmd PAC:** its donors are mostly psychiatrists, but no page ties it to a psychiatric society, so `behind` says only that.
+
+**Calls a second rater might make differently:**
+- **GEO Group** (private prisons) went to defense and government contracting, because it mainly works under government contracts.
+- **London Firearm's Exchange**, a gun shop, went to retail rather than Guns, because the Guns entry covers groups whose stated issue is firearms, not businesses that sell them.
+- **Conte Charitable Foundation**, a private grantmaker in Nevada, got industry `unclear`. No entry fits a foundation.
+- **County of Fairfax** went to business and professional groups as the nearest catch-all. No entry fits a local government.
+- **Clean Virginia Action Fund** went to environment and energy policy. Its committee is the Clean Virginia Fund (PAC-18-00239), which backs candidates who refuse Dominion Energy money.
+
+Most sources come from search-result snippets; I opened few of the pages myself. I didn't use fec.gov or vpap.org. The JPMorgan Chase and Atmos Energy rows cite the companies' own pages, not the PAC filings.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

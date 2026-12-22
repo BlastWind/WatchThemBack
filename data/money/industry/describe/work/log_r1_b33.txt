@@ -1,0 +1,17 @@
+Batch 33 is done: all 30 funders have a row in `data/money/industry/describe/rater_1/batch_33.csv`.
+
+**Calls you may want to review first:**
+- **Mostly from search summaries:** I opened only three pages directly: the two FEC committee pages and the Virginia filings for Commonwealth Sportsmen's Alliance. Every other row rests on what the search results said about the page I cited.
+- **FEC rate limit not confirmed:** the helper that fetched the two fec.gov pages did not confirm it waited 10 seconds between them, as that site's robots.txt asks.
+- **Seven left `unclear`** because no page identified them: Diverse Engagements LLC, Asgard Management, Everything Residential, Environmental Strategy, Southern Vector Inc. and Democracy Defense Fund (i0972). Jay Yogeshwar Inc. is the seventh: the directory page shows it is a business but not what it does, so kind is `business` and industry `unclear`. Democracy Defense Fund is a hybrid PAC registered with the FEC, but its page gives no purpose or party.
+- **Placed by name alone**, with no page and no description, as the instructions allow: Ivy Ridge Developers, VICO Construction Group, the Marlon A. Goad dental practice, the Mitchell Law Firm and the James River Republican Women's Club. For VICO, I found a similar company, VICO Construction Corporation in Chesapeake, but could not confirm it is the same one.
+- **Judgement calls someone could reasonably dispute:**
+  - **Blue26.org:** `other` / `party-candidate`. It is a website linking to fundraising pages for Democratic candidates, and its creator says it is not a PAC.
+  - **Onward Together:** `cause group` / `multi-issue`, not party.
+  - **Commonwealth Sportsmen's Alliance PAC:** `guns`, because its reported donors are hunt clubs and a foxhound association. No page states its purpose.
+  - **Fairfax City Self Storage:** `real-estate`, as a landlord.
+  - **River City Sportsplex:** `retail-hospitality`, as a sports-tourism venue.
+  - **Deck World Inc.:** two Virginia businesses share the name; I used the Warsaw contractor listing.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

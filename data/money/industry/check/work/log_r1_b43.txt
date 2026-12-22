@@ -1,0 +1,21 @@
+The batch 43 file is written: `data/money/industry/check/rater_1/batch_43.csv`, with all 30 rows (i1261 to i1290), every field quoted.
+
+**Results:** 6 rows are `yes`, 14 are `partly`, and 10 are `no page`.
+
+- **`no page` (10):** The source refused, timed out, or was missing or a name only, and nothing else settled it. Kind and industry are `unclear` for eight of them. Two are classified from search results only: i1287 (Valley Urgent Care, health) and i1288 (Tidewater Global, business-professional). The `note` column says so.
+- **`partly`:** Mostly details the page did not show, such as the 7-Eleven store brands, the Vantage three-campus claim, and the Skydive Suffolk training. Each row's `note` says what is unverified.
+- **Not found by search:** Zeep Pk inc, The Miles Agency, Jones Family Services LLC, Lynn-Dee Motel, and Carter Properties & Investments. The Miles Agency appears only as a donor's employer, so it stays `unclear`.
+
+**Weak points:**
+- **Pacing:** The fetch agents did not enforce the 5-second and 10-second gaps. They said so themselves. The fec.gov request was a single fetch, so the 10-second rule did not come into play there.
+- **Refusals:** localcandidates.org (429), vpap.org (403), sosnc.gov (403), naicslist.com (403 for the Tidewater page), and business.hrchamber.org (403). I did not retry any of them. The Vantage Ashburn page returned 404.
+- **Search-only support:** Two `checked` URLs (i1287, i1288) were never opened. Their rows say so.
+- **Not verified:** Neither i1262 nor i1267 was settled, so both are `unclear`.
+
+I made no changes to the repository, and wrote no file other than the output.
+
+Not checked: the 7-Eleven Speedway/Stripes claim, the Vantage three-campus claim, the Skydive Suffolk training, and the Skeleton Key menu.
+Risk: `unclear` labels on the Miles Agency, Zeep Pk and Jones Family rows rest only on the lack of any page. They should not be published as a finding.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

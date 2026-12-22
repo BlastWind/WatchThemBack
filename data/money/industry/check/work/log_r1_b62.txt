@@ -1,0 +1,15 @@
+I wrote `data/money/industry/check/rater_1/batch_62.csv` with all 30 rows (i1831–i1860) and a header, every field quoted.
+
+Results: 9 `yes`, 15 `partly`, 6 `no page`, and no `no` at all. Kinds and industries are set for 24 rows. The other 6 are `unclear`: the four with no address (i1832, i1845, i1856, i1859), i1846 (Tomorrow Today PAC, whose sponsor the page does not name), and nothing else.
+
+Weak points to check first:
+- **Pages read by a subagent.** I had no direct page-fetch tool, so a web-fetch agent read the pages and reported what they said. Its reports carried some model-written summaries; where they contradicted the quoted text (Genworth, one state page), I relied on the quoted text. I checked the agent's claims against nothing else.
+- **Pages not opened.** Four cited pages refused (403, or 404 for the governor's press release), and the Steamfitters PDF gave no readable text. For Creative Electrical, Steamfitters 602, Virginia Retailers PAC and Belmont Peanuts I used search-result snippets instead of opened pages. Those rows say so in the note, and the `checked` address for them is a page I did not open.
+- **Pacing.** I could not sleep between fec.gov requests, so the 10-second gap was not enforced. Requests were spread across other sites and several agent turns, but it was not a true 10-second wait. The three fec.gov pages (i1834, i1847, i1848) are the ones affected.
+- **Kind calls not on the page.** i1850 (Truckers PAC) is `association` / `transport-automotive` because its name and large givers point to truckers. The page names no sponsor. i1855 (Rappahannock Conservative Women's Coalition) is `cause group` / `multi-issue` because the name suggests a women's cause, but the page states no issue.
+- **Descriptions only partly backed.** Several descriptions had details the pages did not confirm (e.g. Genworth's insurance lines, Niagara's 2017 completion, Belmont's founding year). These are listed in the notes.
+
+I used search results for the four no-address rows and found no entity matching any of them (for Robbins, the closest hit is a different firm, Robbins Landscaping). The batch file is the only file I wrote.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

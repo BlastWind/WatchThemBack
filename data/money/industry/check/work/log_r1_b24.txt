@@ -1,0 +1,22 @@
+I checked all 30 funders and wrote them to `data/money/industry/check/rater_1/batch_24.csv`.
+
+| `supported` | Rows |
+|---|---|
+| yes | 7 |
+| partly | 9 |
+| no page | 14 |
+| no | 0 |
+
+**Not settled:** three funders are `unclear`: Frederick Business District LLC, Iconic Designer Fashions LLP and "Steve". I didn't search for "Steve", since a first name alone can't be matched.
+
+**Weakest calls, worth a hand check:**
+- **Care First Managment Co. LLC** (`i0691`): marked health care because the name is close to CareFirst Management, which a state filing lists as health insurance.
+- **HOS Pac** (`i0700`): matched to the Virginia Hospital & Healthcare Association's PAC, which a filing calls "HosPAC".
+- **Michael J. Self Grain Farms** (`i0710`): the page I cite lists Michael J Self as a farm subsidy recipient, not the LLC.
+- **Tate Law PC and Days Inn** (`i0707`, `i0708`): the kind and industry are sound, but I can't tell whether the firm and hotel I found are the ones that gave.
+- **Virginia Property Rights Alliance PAC** (`i0715`): marked multi-issue because the alliance's stated issue is hunting-dog trespass on private land, which has no entry of its own.
+
+**How pages were read:** I read the Briggs Funeral Home list myself. Helper agents fetched the other pages and reported what they said, so those rows rest on their reports. Several cited pages refused access or wouldn't open, including VPAP, Cannabis Business Times and both Virginia Produce sources. Where that happened, the row's note says so.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

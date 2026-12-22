@@ -1,0 +1,23 @@
+Batch 31 is checked and written: all 30 funders have a row in `data/money/industry/check/rater_1/batch_31.csv`.
+
+| Supported | Funders |
+|---|---|
+| yes | 13 |
+| partly | 9 |
+| no | 1 |
+| no page | 7 |
+
+**Weak points**
+- **No answer found:** Bunker Boulevard Land Trust, Franklin Holdings LLC and Ep Silon Sigma Foundation are `unclear` for both kind and industry. NMK Consulting LLC is a business with `unclear` industry, because the state report says only "consulting".
+- **Five-O-1 Sea Grill (i0903):** the retail and hospitality label rests on a search listing. The MapQuest page in `checked` came back empty, so by your rule about sources it needs a readable page before publishing.
+- **Cross Partisan PAC I (i0902):** I marked it `no` because there was no description to check. Its own site says it funds Democratic candidates but names no party body, so I chose cause group, `multi-issue`. A second rater could reasonably choose party group.
+- **Judgment calls on industry:**
+  - The Lynchburg Treasurer went to `business-professional`, the entry that covers public officials.
+  - The two quarry and sand companies went to `manufacturing`, which includes mining other than coal.
+  - Inseparable Action went to `multi-issue`, since mental health policy has no entry of its own.
+- **Matches made on name alone:** Ainslie Group (home builder) and Douglas H. Palmer & Associates (consulting) match on name, but no page ties them to the Virginia donation.
+
+**How pages were read:** web pages were read through a fetching helper that reported quotes, and I read the four PDFs myself. Six cited second pages or alternates were blocked, missing or empty. I did not retry them; where that left part of a description unconfirmed, the `note` says so.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

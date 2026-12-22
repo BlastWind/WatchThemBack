@@ -1,0 +1,18 @@
+The evidence-gathering agent is running in the background: it is fetching the 30-odd cited pages and searching for the 9 funders with no source. I'll write the batch file once its report arrives.
+
+I wrote `rater_1/batch_40.csv` with all 20 rows, but several judgments rest on search snippets rather than pages I opened myself.
+
+**What's solid:**
+- 11 rows are `yes` or `partly` and rest on a page the research agent read: Frazier Quarry, AmTrust, the Northern Virginia labor council, Pocketbook Strategies, Rutter Mills, Walter & Walter, Parkway Acquisition, Great American Restaurants, Virginia State Dairymen's, Leaders We Deserve, and the health association.
+- Partial matches are marked `partly` with the gap named: AmTrust (parent page only), Energy Right PAC (the article doesn't mention the PAC), Hunton Andrews Kurth (the LKQ client link wasn't seen), and WGL/SEMCO PAC (SEMCO's Michigan detail not seen).
+
+**Weaker:**
+- **Snippet-only sources.** Allen & Rocks, Five Star Car and Truck, Old Dominion Public Affairs, Dockside Development, and the Virginia Association of Health Plans PAC were judged from search-result snippets. Their pages refused or failed, so `supported` is `no page` for those, and the kind and industry rest on the snippet.
+- **Dockside** is `no`: the BBB page doesn't mention the company, and the entities found are in Bumpass and Mineral, not Rhoadesville. I still gave it business and real estate from the Bumpass directory entry, which is a judgment call.
+- **Unclear.** Nine rows are `unclear` with no source or nothing found by search, and Wytheville Eye Associates is `unclear` because the name match isn't confirmed. Defeat Republicans PAC is also `unclear`: its page is `yes`, but the name states a side and gives no issue.
+- **Not verified:** VHHA's advocacy/education/research wording (marked `partly`), and the LIUNA district-council count (page text was truncated).
+
+Two process points: I did not open any pages myself. The research agent fetched them and I judged from its summaries plus my search results. And the snippet-based rows should be checked before anyone relies on them.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,21 @@
+I wrote all 30 rows to `rater_1/batch_65.csv`. 27 have a description and a source page, 2 rest on the name alone, and 1 is `unclear`.
+
+**Rows to check first**
+- **i1936 Save Democracy PAC:** at least two federal PACs use this name. I described the Washington, DC one because its stated work fits the giving, but I could not confirm it is the donor. An Ohio super PAC (C00884973) is the other candidate.
+- **i1935 Leaders for an Equitable Tomorrow:** I coded it `party-candidate` because it is Del. Luke Torian's leadership PAC. Most of its large gifts came from Dominion Energy, so the "funded mostly by one company" rule could point to `energy-utilities` instead.
+- **i1929 A R Coffee and Sons:** I found no company with that spelling. I matched it to A. R. Coffey and Sons of Buchanan, Virginia.
+- **i1949 Skeens Development:** the link to Paul Davis Restoration rests on a shared street address and the Skeens surname. No page states it.
+- **i1940 Virginia Commonwealth Capital:** "real estate developer" comes only from the business type in one campaign finance report.
+- **i1923 Resource Environmental Solutions and i1930 The United Company:** neither fits one industry cleanly. I chose `construction` and `retail-hospitality`.
+
+**Not settled**
+- **i1948 HOS Pac:** I found nothing, so it is `unclear`.
+- **i1942 Minit Mart and i1946 Walker Real Estate:** these are classified from the name only.
+
+**How the evidence was read**
+- **Search results only:** I did not open the cited pages for i1932 (Dominion Floor Covering) and i1937 (Nelligan Insulation), or the second sources for i1921, i1922 and i1931.
+- **Refused pages:** vpap.org and several business directories refused access, so I used other sources.
+- **Request spacing:** the helper agents could not time their requests, and one batch sent three to naicslist.com at once. All three were refused.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

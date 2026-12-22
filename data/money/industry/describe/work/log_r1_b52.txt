@@ -1,0 +1,19 @@
+I've written `data/money/industry/describe/rater_1/batch_52.csv`, with one row for each of the 30 funders. 21 are placed and 9 are `unclear`. All the evidence came from web search results. I opened no pages directly, so each cited URL is where the search says the fact appears, and none of them has been checked by hand.
+
+**Weakest calls, so check these first:**
+- **i1547 Team CAG LLC ($90,000):** marked as a law firm only because a VPAP donor page files it under attorneys and law firms. That page shows its gifts to Surovell for Senate. I found nothing saying what the company is, so the description is empty.
+- **i1546 MJRW Inc., i1539 Buskill Sales, i1554 Town Center Urgent Care:** each rests on a business directory or listing, matched by name alone. Buskill went to `business-professional` because "wholesale of miscellaneous nondurable goods" fits no other industry.
+- **i1535 Abyon Real Estate, i1543 Carter Properties & Investments:** no page found. I placed both under real estate from the name alone, with `source` = `name` and no description.
+- **i1551 PMI US Corp Services:** the first source is a VPAP lobbying-client page, one single page read, which the rules allow.
+- **i1548 Compassionate Commonwealth:** this is the candidate's own committee, but I left Jason Melendez unnamed. The rule only allows naming a public official, and he is a candidate. Whether a candidate counts is your call.
+- **i1557 JPMorgan Chase Bank N.A.:** the source is the company's 2025 political engagement report. I only saw its title in a search result, not its contents.
+
+**Left `unclear`:**
+- Tungez, Oakley Market, The Gala 417, H.F. Partnership LLP and RVA Homes Shop: nothing found.
+- Douglas H. Palmer & Associates: possibly a firm of the former Trenton mayor, but no page connects him to it.
+- CAE Inc: the registry lead is CAE's US PAC, a defense training company. Two gifts totalling $160 make me doubt it is the same CAE.
+
+One search result (a cavac.at encyclopedia page) carried an embedded instruction aimed at the reader. I ignored it.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,27 @@
+I rated all 30 funders and wrote them to `data/money/industry/check/rater_1/batch_01.csv`.
+
+| Supported | Rows |
+|---|---|
+| yes | 9 |
+| partly | 4 |
+| no | 0 |
+| no page | 17 |
+
+Of the 17 "no page" rows, 13 came with no description or address. The other four had an address that wouldn't open: MHB Grill, Keens, Prince William Chamber PAC and Johnson Realty.
+
+**Weakest rows**
+- **Industry from the name, no page to back it:** `i0017` Leavells Road Properties, `i0018` Meads Liquors, `i0024` Ivy Ridge Developers and `i0026` Fentress Farms. I left `checked` empty and said so in the notes. I read the list's "unclear" entry as not covering names that state the trade. If you want a page for every label, change these four to `unclear`.
+- **Match to the organisation is not certain:**
+  - `i0011` N and S Construction: matched by name to a firm in Louisa, Virginia.
+  - `i0012` "Standford" Electronics: matched to Stanford Electronics in Brodnax, Virginia.
+  - `i0025` Princess Anne Republican Club: the page is about the Republican Women's Club.
+- **Thin evidence:** `i0029` R & J Petro is marked retail and hospitality because it bought a motel, though the name could suggest fuel sales.
+
+**Judgment calls**
+- **Kalshi (`i0013`):** I chose gambling because the cited Wikipedia page says it is used mainly for sports betting. Kalshi describes itself as a federally regulated exchange, so finance is arguable.
+- **Annandale Millwork (`i0004`) and Richmond Hill (`i0005`):** I put both under construction. Manufacturing and real estate, respectively, are the close alternatives.
+
+**How pages were read:** helper agents opened the pages and reported what they said, so I worked from their reports. A few times they retried a page that had timed out or errored, or opened two at once, which departs from the web rules. I haven't run a parser over the CSV.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

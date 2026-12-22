@@ -1,0 +1,9 @@
+I judged all 146 rows (i2045–i2190) from the lines shown, without searching, and wrote them to `data/news/us-va/judge/rater_2/batch_15.csv`.
+
+Calls worth checking by hand:
+- **PACs named after an organisation:** where the article is about the parent organisation (Home Depot, Appalachian Power, IBEW, the Medical Society), I counted it as being about the PAC. A stricter rule would make these `other`.
+- **Name not shown:** some rows have an empty or truncated quote. A few I marked `unclear`, and others I judged `mentioned` on the assumption that the name appears later in the article.
+- **Possible namesakes:** people such as i2099 (Michael Sweet) and i2172 (Emily Scott) are marked `other` on thin evidence.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

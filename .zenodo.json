@@ -1,0 +1,9 @@
+{
+  "title": "TrackVA: how legislators vote, who funds them, and how the two line up",
+  "upload_type": "dataset",
+  "description": "Dated snapshots of TrackVA's standard tables for each government (votes, bills, campaign money, committees, offices, elections, industry tags, laws and news mentions), with the method and rulings behind every AI-made label. Each GitHub release of this repository is archived here.",
+  "creators": [{"name": "TrackVA contributors"}],
+  "license": "cc-by-4.0",
+  "keywords": ["Virginia General Assembly", "roll call votes", "campaign finance", "open data", "civic technology"],
+  "notes": "Code: MIT. Project-made labels and rulings: CC BY 4.0. Government facts: each government's own terms (governments/<id>/record.md)."
+}

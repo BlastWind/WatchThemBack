@@ -1,0 +1,10 @@
+I wrote judgments for all 138 rows (i3213–i3350) to `data/news/us-va/judge/rater_2/batch_23.csv`.
+
+Two are marked `unclear`:
+- **i3228 (Mike A. Cherry):** the quote is only the name.
+- **i3331 (Andrew D. Ferguson):** the quote is empty, so the FTC headline alone doesn't show who is meant.
+
+These are judged from the headline and first quoted sentence only, with nothing else opened. For a PAC, I counted a mention of its parent organisation as `mentioned`; check that convention against the other rater's.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

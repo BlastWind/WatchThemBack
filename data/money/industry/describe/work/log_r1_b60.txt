@@ -1,0 +1,22 @@
+I've written `rater_1/batch_60.csv` with all 30 rows. Of those, 26 have a description with a source link. I haven't run a CSV parser over the file.
+
+**Rows with no description**
+- **Patel & Associates (i1794):** `unclear`. A 2019 filing mentions a Richmond law firm called "Patel and Associates", but nothing ties it to this gift.
+- **Wytheville Eye Associates (i1778) and Pittsylvania County Democrats (i1785):** placed by name alone. For the first, I only found a practice called "Wythe Eye Associates", which may be the same one. The second's website refused access.
+- **Coastal IP LLC (i1800):** placed in law only because a search excerpt of its VPAP page lists it under "miscellaneous legal". I never opened the page, so this is the weakest label.
+
+**Judgment calls to check**
+- **Patria PAC (i1771):** I chose `party-candidate`, because VPAP's category is Republican leadership. Its money comes mostly from Dominion Energy's PAC, so your rule on PACs funded by one company could make it `energy-utilities`. I couldn't find which official is behind it.
+- **Tech for Campaigns, GOTV PAC and Strategic Victory Fund (i1776, i1777, i1786):** marked `party-candidate` because they work for one party's candidates or causes, though none is a formal party body. The Strategic Victory Fund row relies on InfluenceWatch, a critical source.
+- **Airbnb's committee (i1780):** `retail-hospitality`, though technology is arguable.
+- **The United Company (i1791):** `retail-hospitality`, based on a 2023 article.
+- **Chickasaw Nation (i1795):** `gambling`, though it is a tribal government with many businesses.
+- **Hd Amusement (i1773):** industry left `unclear`. The filing says only "amusement and recreation services".
+
+**Evidence limits**
+- **Search excerpts only:** I saw the second sources for Patria (VPAP) and the Chickasaw Nation (American Gaming Association) only as excerpts, not as opened pages.
+- **Self-reported business types:** SWVA Partners, Edgewater West, Groux Investments, Coastline Chemical and Hd Amusement rest only on the business type given in campaign filings.
+- **Older sources:** the pages for Shickel (2013) and Fork Union Driving Academy (2018) are dated.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

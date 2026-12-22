@@ -1,0 +1,28 @@
+I checked all 30 funders in batch 06 and wrote the results to `data/money/industry/check/rater_1/batch_06.csv`.
+
+| `supported` | Funders |
+|---|---|
+| `yes` | 16 |
+| `partly` | 10 |
+| `no` | 0 |
+| `no page` | 4 |
+
+The four `no page` rows are the ones the other reader left without a source.
+
+**Left as `unclear`:**
+- **Political Action Committee of Tidewater (i0154):** I found only committees with similar names. One possible match, the Tidewater Builders Association's PAC, couldn't be checked because the page wouldn't load.
+- **Delaware Corporation (i0172):** the name is generic, and I found no such donor.
+- **Women For The American Constitution (i0173):** filings call it a women's organization and a political organization in Charlottesville. No page I could open states its issue or any party tie.
+
+**Weakest labels, worth a person's look:**
+- **Kellum Properties (i0166):** `construction` rests on one campaign filing's "type of business" entry.
+- **Agro-Industrial Management (i0170):** `agriculture-food` rests on a directory listing that shows Florida Crystals' description and website. No page I read states who owns it.
+- **Speak Up PAC (i0164):** I labelled it `party-candidate` because its site calls it Stacey Abrams' official federal PAC. The other reader's description doesn't mention that.
+- **RoboCent (i0169), Sage Media (i0162), National Media (i0153) and DoorDash (i0168):** each could fit a second industry. I chose `technology-media` for RoboCent and DoorDash, and `law-lobbying` for the two media buyers.
+
+**How the pages were read:** a fetch agent opened the web pages and quoted them to me, so most judgments rest on those quotes. I read only the Kellum filing directly. Five cited pages refused access (403), one came back empty, and one directory page didn't show the firm. The notes cover these where they affected a verdict.
+
+I didn't run a CSV parser on the file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,34 @@
+I checked all 30 funders in batch 16. The results are in `data/money/industry/check/rater_1/batch_16.csv`, and every row matches the required format.
+
+| Supported | Rows |
+|---|---|
+| yes | 9 |
+| partly | 9 |
+| no | 0 |
+| no page | 12 |
+
+Of the 12 "no page" rows, 6 had no address and 6 had pages that wouldn't open.
+
+**Weak points**
+- **Two labels rest on search excerpts only.** For Francisco, Robinson & Assoc. (i0451) and Farnsworth and Taylor Reporting (i0479), no page I could open named the firm. Both are flagged in `note`. Your rule is that a label needs a page, so confirm these before publishing.
+- **Five funders are `unclear`.** Web searches found nothing for:
+  - Property Improvements Inc (i0460)
+  - 601 Chestnut Realty (i0470)
+  - Saunders & Wells Investments (i0471)
+  - Daniel Bowdoin Construction (i0476)
+  - Pounding Mill Land & Cattle (i0480)
+
+  Where the name hints at an industry, I put that in the note and did not use it as the label.
+- **Some industries were judgment calls:**
+  - State Legislative Leaders Foundation (i0473) is under business and professional groups.
+  - The manufactured housing association's PAC (i0475) is under real estate, not manufacturing.
+  - Portsmouth Trailer Supply (i0465) is under transportation and automotive, not retail.
+
+**How the pages were read**
+- **Helper agents:** they opened the web pages and reported what each one said. I read the three campaign-finance PDFs myself.
+- **Repeat request:** one directory page (insuranceproviders.com) was tried twice after a timeout.
+- **fec.gov spacing:** other pages were fetched between the fec.gov ones, but the 10-second gap was not timed.
+- **vpap.org:** it refused the one page tried, so the second cited page there was not opened.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

@@ -1,0 +1,19 @@
+I wrote `data/money/industry/check/rater_1/batch_61.csv` with all 30 rows (i1801 to i1830), in the batch's order and with the required columns.
+
+Results: 8 `yes`, 13 `partly`, 3 `no`, and 6 `no page`. Most `unclear` kinds are PACs whose sponsor the pages don't name.
+
+Points to check:
+- **i1830 is marked `no`:** the VDOT PDF's text was cut off and "Central City Towing" wasn't in what I could read, so it may be a reading gap rather than a real mismatch.
+- **i1805 is marked `yes`:** the naicslist page refused (403), so the claim rests on the Tecta America press release.
+- **i1819 is `no page`:** both sources failed (DNS error, 404), and the item itself says two firms share the name.
+- **i1813 is `unclear`:** the description's Stoney link and the note about inactivity since 2025 aren't on any page I read.
+
+What I skipped or did not check:
+- **Search for the four no-address items:** I ran one search each for i1806, i1808 and i1814, and none found the entity. I did not search for i1828, which I marked `no page`.
+- **Other refused pages:** I didn't work around the 403s on i1825, i1826 and i1829. i1826 is marked `unclear` without a search, so it may be settleable.
+- **Subagent reads:** the page reads came from a web-fetch subagent, which ran out of turns once and needed two follow-ups. Its summaries sometimes contradicted the page text, so I relied on the verbatim text it quoted, not its summaries. I did not reopen the pages myself.
+
+Risk: the notes lean on the subagent's reading of pages, so a few `partly` calls may be too strict or too loose.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

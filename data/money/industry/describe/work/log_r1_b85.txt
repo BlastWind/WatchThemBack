@@ -1,0 +1,17 @@
+I've written all 30 rows of batch 85 to `data/money/industry/describe/rater_1/batch_85.csv`, one per item from i2521 to i2550, every field in double quotes.
+
+**Weak points first:**
+- **I didn't open any page directly.** Every call rests on the summaries the web search tool returned, and each source column holds the address the search cited for that fact.
+- **Eight are `unclear`, with nothing found:** Jadwyn LLC, Currin & Associates, DE Inc PAC, Alpha Training and Consulting, Innovation Development LLC, Standford Electronics, JPMO Strategies and BS PAC. DE Inc PAC may be Dominion Energy's PAC, but nothing confirmed it, so I didn't use that. Its IRS lead was a different, unrelated organisation.
+- **The Six PAC (i2525):** I matched it to an Arlington "Six-PAC" that VPAP lists as a Democratic leadership committee. I set aside both FEC leads, since one is in California and the other in Wisconsin. The match rests on the name and the small amounts given.
+- **State Amusement Company (i2539):** a directory lists it as an amusement arcade and coin-operated machine business. I filed it under Business and professional groups, not Gambling and gaming, because nothing I found tied it to skill games.
+- **Three calls rest on directory or registry pages only:** Outdoor Country (business directory), Drs Gilbert and Farley (NPI registry) and Deosi LLC (federal contracting directory).
+- **Jamestown Heritage Republican Women (i2540):** settled from the name alone (`source` = `name`), so its description is empty.
+
+**Choices you may want to check:**
+- **Aristotle International (i2527):** a political technology and consulting company, filed under Law, lobbying and consulting.
+- **Presidential Coalition (i2548):** a 527 group affiliated with Citizens United, filed as a cause group under Multi-issue and other causes, not party.
+- **Irish American Democrats (i2530) and Democratic Women of South Orange County (i2550):** party-aligned clubs, filed under party-candidate.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

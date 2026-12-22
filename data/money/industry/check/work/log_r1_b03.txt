@@ -1,0 +1,29 @@
+I checked all 30 funders in batch 03 and wrote one row for each to `data/money/industry/check/rater_1/batch_03.csv`.
+
+| `supported` | Rows |
+|---|---|
+| yes | 12 |
+| partly | 6 |
+| no | 0 |
+| no page | 12 |
+
+Ten of the "no page" rows had no address to open. The other two were cited pages that failed: Estes Law (403) and the Hunter Mill Republican women's club (404).
+
+**Left as `unclear`:** Enterprise (i0070), Techslate LLC (i0071) and J. Randolph Clements LLC (i0090).
+
+**Weakest calls, worth a hand check:**
+- **Southern Amusements (i0064), `gambling`:** this is inferred from its gift to the PAC "VA Operators for Skill". No page I found says it runs skill games.
+- **JASA General Contractors (i0066), `construction`:** this rests on the name alone. `checked` says `name` because I found no page.
+- **Secor LLC (i0077), `business-professional`:** I matched it to a reentry program in Southwest Virginia by name and region. If its income is mainly government contracts, `defense-contracting` could fit instead.
+- **Estes Law (i0072), `law-lobbying`:** the page I checked shows the lawyer but not the firm's name. That link came from search results.
+- **Prempay Development (i0085), `real-estate`:** the state filing says "development consulting".
+- **Koch (i0063), `manufacturing`:** it is a conglomerate that also has energy businesses.
+
+**How the pages were read:**
+- Subagents opened the web pages and reported quotes to me. I read the key PDFs myself.
+- Five donors rest on the business type that campaigns wrote in state filings: The Elective Group, Wilson Realty, Community Dev Holdings, Prempay and Sea Fin.
+- For the funeral company behind SCI/PAC (i0080), the "largest provider" wording comes from a machine summary of its annual report, not the text itself.
+- I didn't open the second cited page for Shanks Towing, because that site had already refused another page.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

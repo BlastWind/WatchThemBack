@@ -1,0 +1,26 @@
+I checked all 30 funders and wrote `data/money/industry/check/rater_1/batch_02.csv`, one row per item.
+
+| Supported | Rows |
+|---|---|
+| `yes` | 17 |
+| `partly` | 4 |
+| `no` | 1 |
+| `no page` | 8 |
+
+**Left `unclear`:** three rows, because nothing I found settled the exact name.
+- **Cascade Pet Services (i0037)**
+- **Virginia Transportation Alliance (i0038):** this may be the Virginia Transportation Construction Alliance, but no page ties the two together.
+- **Aircraft Fabricators (i0060):** this may be a misspelling of Artcraft Fabricators, a Portsmouth firm in a state filing, but nothing confirms it.
+
+**Weakest judgments, worth a person's look:**
+- **Invest in Virginia's Future (i0051):** I marked it a party or candidate group by inference, because former delegate Ken Plum's committee moved its surplus funds there. No page says whose PAC it is. The `no` means the other reader wrote no description.
+- **Sterling Management Group (i0047):** I chose finance and insurance because one page says it does tax accounting for nonprofits. A state filing describes its business differently.
+- **Textron (i0031):** I put it under manufacturing, but defense contracting is also arguable.
+- **Virginia Morticians, Accomack County Treasurer, UPS Store and Senate Presidents' Forum (i0033, i0042, i0048, i0049):** these went to business and professional groups because no other entry fits better.
+
+**Pages that would not open:** the cited pages for Brambleton Group, C.D. West, Counterspark and Grafton Station refused us or were missing. I marked them `no page` and rested the kind and industry on other pages, given in `checked`.
+
+I read the web pages through a page-reading helper, so most `supported` calls rest on its quotes and summaries, not my own view of the page. I did not run a script to validate the CSV.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

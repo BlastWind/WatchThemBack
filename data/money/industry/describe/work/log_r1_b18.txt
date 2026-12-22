@@ -1,0 +1,20 @@
+I wrote all 30 rows of batch 18 to `data/money/industry/describe/rater_1/batch_18.csv`, in item order with every field in double quotes. 22 rows cite a page, 4 rest on the name alone, and 4 are marked unclear.
+
+**Weak points first:**
+- **I didn't open any of the cited pages.** The prompt says to open pages, but every call here came from web search results and their summaries. Each cited address appeared in those results, but a person should open them before trusting the descriptions.
+- **Unclear (4):** PMB LLC (i0515), 309 WBS LLC (i0523, which gave $37,500 in 6 gifts), Church and Community in Action (i0535), and Murphy for Virginia LLC's link is settled but these three found no page at all.
+- **Name only, no description (4):** Multifamily Development LLC (real estate), AAP Construction of Virginia (construction), Days Inn (retail and hospitality), plus the source field reads `name` for each.
+- **Calls that could go the other way:**
+  - **Comstock Hospitality Holding** (i0513, the largest funder here at $1.46M): placed in real estate because VPAP lists it as a lobbying client on real estate development. Its link to the Reston developer Comstock Holding Companies is likely but no page confirms it.
+  - **Virginia Beach RWC** (i0540): I read "RWC" as Republican Women's Club and tagged it `party-candidate`. No page confirms that abbreviation.
+  - **Vote Save America** (i0516): tagged as a cause group, `multi-issue`, not `party-candidate`. It backs Democrats but is not a party committee or caucus.
+  - **Cooney Racing Stables** (i0525): tagged `agriculture-food` (horse breeding). It could be `gambling` (horse racing with wagering).
+  - **DoorDash** (i0538): tagged `technology-media`, not `retail-hospitality`.
+  - **Tremco** (i0518): tagged `construction` as a building-products supplier, not `manufacturing`.
+  - **LIUNA PAC** (i0531): the registry leads were Wisconsin and New York locals, which I treated as different organisations. The row cites LiUNA's Mid-Atlantic region page instead.
+  - **Genesis Properties Development** (i0533): matched to the Richmond developer Genesis Properties by name.
+
+I opened no repository files other than the industry list and the batch, and wrote nothing besides the output file.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

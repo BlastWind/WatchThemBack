@@ -1,0 +1,67 @@
+{
+ "name": "funder descriptions and industry with evidence, rater 2 (checker): every PAC and organisation that gave",
+ "input": "data/money/industry/check/items.csv",
+ "id": "funder_id",
+ "show": [
+  "name",
+  "flag",
+  "description",
+  "source",
+  "source2"
+ ],
+ "prompt": "data/money/industry/check/method/rater_prompt.md",
+ "raters": 1,
+ "batches": 93,
+ "fields": {
+  "supported": [
+   "yes",
+   "partly",
+   "no",
+   "no page"
+  ],
+  "kind": [
+   "business",
+   "association",
+   "union",
+   "cause group",
+   "party or candidate group",
+   "other",
+   "unclear"
+  ],
+  "industry": [
+   "party-candidate",
+   "energy-utilities",
+   "environment-energy-policy",
+   "gambling",
+   "labour-unions",
+   "health",
+   "finance-insurance",
+   "real-estate",
+   "construction",
+   "law-lobbying",
+   "alcohol",
+   "tobacco-cannabis",
+   "technology-media",
+   "transport-automotive",
+   "defense-contracting",
+   "manufacturing",
+   "agriculture-food",
+   "retail-hospitality",
+   "business-professional",
+   "elections-representation",
+   "multi-issue",
+   "guns",
+   "public-safety-justice",
+   "unclear"
+  ]
+ },
+ "agree_on": [
+  "kind",
+  "industry"
+ ],
+ "free": [
+  "checked",
+  "note"
+ ],
+ "out": "data/money/industry/check"
+}

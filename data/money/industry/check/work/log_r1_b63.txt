@@ -1,0 +1,8 @@
+The batch check is still running. Two background agents are fetching the funder pages, and one is checking the Spence Properties listing. I'll write `rater_1/batch_63.csv` once their reports come back. Six of the 30 funders have no usable address (`name` or empty), so I've already run web searches for them. Those searches turned up no settling page for any of the six.
+
+The Spence Properties listing could not be read. The estately.com robots.txt returned 403, so the agent skipped that host, and I'll treat that page as unavailable. The main page-fetch agent is still running, and I'll write the batch file when its report arrives.
+
+I've asked the page-fetch agent to resume from where it stopped. It hit its 15-turn limit before it delivered any report, so I still have no page results for the batch. Once it reports, I'll write `rater_1/batch_63.csv`. Six funders still have no usable address, and the Spence Properties listing is blocked (estately.com robots.txt returned 403).
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

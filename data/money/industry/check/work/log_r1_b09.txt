@@ -1,0 +1,19 @@
+I rated all 30 funders in batch 09 and wrote them to `data/money/industry/check/rater_1/batch_09.csv`. The descriptions came out as 14 `yes`, 6 `partly`, 0 `no` and 10 `no page`. Of those ten, five had no address to open, and five had a cited page that refused or came back empty.
+
+**Weakest ratings, worth a person's look:**
+- **i0269 CBCC Opertations:** I read this as a misspelling of CCBCC Operations, LLC, a Coca-Cola distributor. No page confirms that match.
+- **i0264 OM Devesh and i0265 Gaylene:** each rests on one state filing line, "Consulting" and "Management service".
+- **i0267 Diamond S Farms:** the match to the Union Hall farm rests partly on a search result, because VPAP refused the page.
+- **i0242 Winchester Republican women's club:** the Ballotpedia page came back empty, so its kind rests on its name plus a state filing that lists the club.
+- **i0252 M and D Pool Builders:** I found no page, so it is `unclear`, although the name suggests construction.
+
+**Industry calls another rater could make differently:**
+- The printers (i0249, i0259) and the valet trash company (i0245) went to `business-professional`, because no other entry fits them.
+- The concrete pipe maker (i0260) went to `manufacturing`, not `construction`.
+
+**How pages were read:** I had no direct page reader, so helper agents fetched the pages and quoted them to me. The one exception is the Bally's PDF, which I read myself. For the long press releases, some of what they reported was a summary and not exact text.
+
+I did not run a script to check the CSV's format.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

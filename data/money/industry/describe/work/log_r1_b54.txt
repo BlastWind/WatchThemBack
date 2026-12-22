@@ -1,0 +1,26 @@
+I've written descriptions for all 30 funders in batch 54 to `data/money/industry/describe/rater_1/batch_54.csv`. These need a person's check first:
+
+**Left unclear**
+- **Griffin Tanner Oasis LLC (i1593):** kind is business, industry unclear. A search excerpt says VPAP files it under attorneys/law firms, but VPAP refused the page, so I didn't use it.
+- **Osint Technologies (i1618):** kind is business, industry unclear. I found a website with that name, but nothing tying it to Virginia.
+- **Justice for All (i1619):** kind and industry are both unclear. It has given to a Fairfax prosecutor's campaign, but I found no reliable statement of its purpose.
+
+**Probable matches, because the reported name is misspelled or differs**
+- **"Thin Blue Lin PAC" (i1594):** treated as Thin Blue Line Virginia. The news page I cite for its purpose would not load, so that rests on search-result text.
+- **"Stata Solar" (i1617):** treated as Strata Solar.
+- **"Chemund Contracting Group" (i1608):** probably Chemung Contracting. I classed it as construction from the name alone and left the description empty.
+
+**Judgment calls**
+- **Defeat Republicans PAC (i1606):** classed as a multi-issue cause group, because no page ties it to a party.
+- **Small Business Richmond (i1599):** classed as a business association. Its only descriptions are in campaign filings, and I found no website.
+- **HCA (i1592):** I assumed this is HCA Healthcare. The page I cite doesn't mention Virginia.
+- **Vista Print (i1597):** printing has no entry of its own, so I used business and professional groups.
+
+The Gloucester and Tuckahoe Republican women's clubs (i1609, i1612) are also classed from the name alone.
+
+**Not checked or not followed**
+- **Sources only seen in search results:** I did not open the second sources for the truckers' PAC and Delta Star, or the Philips PAC's FEC page.
+- **Page timing:** helper agents opened the pages one at a time but could not enforce the waits you asked for, including the 10 seconds on fec.gov. One page was also retried once after a dropped connection.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

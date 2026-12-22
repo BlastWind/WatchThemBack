@@ -1,0 +1,8 @@
+I rated all 146 rows (i0877–i1022) from only the lines shown and wrote them to `data/news/us-va/judge/rater_1/batch_07.csv`.
+
+These are one rater's unchecked calls:
+- **PACs named after a company:** where the article names the parent company or organisation (Humana, IBEW, Eli Lilly), I counted it as that funder, not a namesake. If a PAC should be kept separate from its sponsor, those rows would change.
+- **Weak rows:** some quotes are blank or cut off before the name appears, and some names could belong to someone else. Most of these are marked `unclear`, though a few `mentioned` calls also rest on thin lines, such as Marlow Jones (i0903) and Paul Goldman (i0953).
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

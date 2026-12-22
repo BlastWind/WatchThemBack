@@ -1,0 +1,21 @@
+I've written `data/money/industry/describe/rater_1/batch_09.csv` with all 30 funders, one row each.
+
+- **Tagged from a page I could cite (19):** examples are Comcast, MacLean-Fogg, Duane Morris, Radley Chevrolet, the Virginia Natural Gas employee PAC, the Virginia Radiology PAC, VA NOW PAC, LPAC, and the committees of Nikki Haley, Gretchen Whitmer and Derek Kilmer.
+- **Tagged from the name alone, with no description (5):**
+  - 9th District committee: a party group, but the name doesn't say which party.
+  - Beach Suburban Republican Womens Club.
+  - County of Stafford: marked kind `other`, industry `unclear`, because the list has no entry for governments.
+  - Daniel Bowdoin Construction: construction.
+  - Terra Farms: agriculture.
+- **Unclear (7):** The Cheeks Agency, EUG at John Rolfe, Changemakers, Glaize Developments, Archer Consulting Services, JPM Strategies and Sapna Creations. None of my searches settled any of them.
+
+Weak points, most important first:
+- **Didn't open pages:** I worked only from search-result summaries. The web-fetch agent and fec.gov were not used.
+- **LPAC (i0245):** I matched it to the DC-based LPAC because a Virginia filing lists an "LPAC" with a DC address. That filing is a $1,000 gift from 2023, not this batch's $500 gift.
+- **Virginia Radiology PAC (i0248):** I called it an `association`. The record shows only radiology practices as donors and an association-management firm being paid a fee; no page names a society behind it.
+- **Westerre 1 and 2, LLC (i0251):** I tagged it real estate because the name matches two office buildings near Richmond. No page names this LLC, so its description is empty.
+- **ECPI University (i0258):** filed under `business-professional`, because the list has no education entry.
+- **Fight Like Hell PAC (i0254):** the description says it "gives to Democratic candidates". That rests on the recipients listed in ProPublica's FEC-based records, not on a page that says so.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

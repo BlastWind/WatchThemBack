@@ -1,0 +1,23 @@
+Batch 71 is finished. `data/money/industry/describe/rater_1/batch_71.csv` has a row for each of the 30 funders, in the columns the prompt asked for.
+
+Weak points first:
+
+- **Search snippets, not opened pages.** Every call rests on what web search returned about a page; I didn't open any page myself. Each cited page did appear in those results, but no description was checked against the full page text.
+- **Six rows are guesses, not settled facts:**
+  - i2103 "SidePrice, LLC": I took this as a one-letter misspelling of SidePrize LLC, the company behind the PrizePicks fantasy-sports app (filed under Gambling and gaming). A Virginia report lists a gift from "Sideprize LLC DBA Prizepicks", but I didn't confirm it is this same $1,500 gift.
+  - i2119 "Capitol One Services": I took this as Capital One Services, LLC, a Capital One company.
+  - i2130 Helping Hands Hospice: the IRS lead is a New Mexico group, so I used a hospice in Pounding Mill, Virginia, instead. It is likely the giver, but I didn't confirm it.
+  - i2122 Bonaventure: placed under Real estate as an Alexandria apartment firm, from news stories, plus the vpap page and Virginia filings that tie gifts to it.
+  - i2120 Common Sense PAC: filed under Party and candidate groups. It is Republican-aligned, but I couldn't tell who stands behind it beyond its largest donor, a local candidate's committee.
+  - i2115 AT&T Pioneers: a charity of AT&T workers and retirees, so I put "other" for kind and filed it under the telecom entry, its company's industry.
+- **Six rows rest on the name alone, with no page and no description:** Barnes Law Group (law), Reliable Appliance Repair, Integrity Real Estate Team, AED Distributed Energy, and Singh Family Trust. For the trust, the name settles that it is a trust (kind "other") but not its industry, so it doesn't strictly meet the prompt's rule for using the name alone.
+- **Four rows are left unclear:**
+  - External Affairs Inc.: no page found.
+  - G&B Amusements: a Pennsylvania company that a Virginia filing lists as an amusement arcade. Its $25,000 gift could tie it to the skill-game fight, but nothing confirms that.
+  - DLP PAC: a hybrid PAC in Washington, DC, whose backers I couldn't find.
+  - Matt Ingram Racing: no page found.
+
+The other 13 rows are standard cases backed by a cited source: the trade associations and their PACs, the two unions, 314 Action, Sierra Club, and the named companies.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

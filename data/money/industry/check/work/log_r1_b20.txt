@@ -1,0 +1,26 @@
+I've finished checking batch 20. All 30 rows are written to `data/money/industry/check/rater_1/batch_20.csv`.
+
+| Result | Rows |
+|---|---|
+| Description supported (`yes`) | 11 |
+| Partly supported | 4 |
+| No page given, or it would not open | 15 |
+| Contradicted (`no`) | 0 |
+
+Seven funders are `unclear`: Hartwood Road, Virginia Freedom Life, Skycastle Management, WILYAQ, Morrill Family Investment, PMB and Gusto Capital.
+
+**Weakest calls, worth a hand check:**
+- **Tusk & Truck Club (i0600):** I took this as a misspelling of the Tusk & Trunk Club in Virginia Beach. I saw its Republican label only in a search result for a VPAP page, which I did not open.
+- **Rachel Levy (i0591):** I assumed this is the House of Delegates candidate of that name. Only the headline of the article I cite was readable.
+- **CAE Inc (i0582):** I assumed this is the Virginia Beach company in state filings, which call it engineering in one place and consulting in another.
+- **Offutt Real Estate Services (i0580):** the label rests on the name alone.
+- **GOTV PAC (i0595):** I chose `multi-issue` because it isn't shown to belong to a party. It says it works to help Democratic candidates win, so `party-candidate` is arguable.
+- **Dynamic Aviation (i0576):** I chose `defense-contracting`, but `transport-automotive` is also arguable.
+
+**Not checked:**
+- VPAP refused the first page with a 403, so I did not try the other two cited there. Those three rows rest on other pages.
+- I read web pages through fetch helpers that reported quotes back, not directly.
+- I did not run a script to validate the CSV.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

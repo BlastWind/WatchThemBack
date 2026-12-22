@@ -488,3 +488,13 @@ and the code is governments/us-va/normalize/spending_categories.py.
    - the default stated on the page: 386.
 6. build_money.py joins it on the purpose text, and payment.category holds the result. A purpose added by a later
    refresh has no category until it is sorted, and test_money.py fails until it is.
+
+## Industry tags, tier 1 (2026-12-21)
+
+Weak points first:
+- Two raters tagged the 548 PACs and organisations that gave 95% of such dollars (`industry/tag1/`). The session's 200 web searches ran out during batches 1-4, so most tags rest on the name or on a rater's memory (`tag1/method/addendum_2026-12-21.md`).
+- Only 244 tags are published (`industry/assignments.csv`, `governments/us-va/normalize/funder_industries.py`): both raters agreed, it is not Unclear, and either both read it from the name alone (190) or one cited a page (54). 170 agreed tags resting on memory ($54.3M) are held until a source is found (AGENTS.md; the user left the question unanswered, so the default stated on the decision page applied). 97 funders are Unclear to both raters ($10.3M) and 37 are split ($2.3M).
+- The hand check of 30 agreed tags (`tag1/decide/queues/2-handcheck.json`) is not yet answered, so there is no measured error rate.
+- Name-alone tags trust the name: "X Employee PAC" is taken to be X's.
+
+Where shown: funder pages and the largest-funders list name the industry; the database has `industry` (the shared list) and `funder_industry` (each tag, who decided, its source). Next (the user, 2026-12-21: "go"): an evidence pass on the 304 untagged funders, official records first (a PAC's own Virginia reports, FEC committee records, IRS exempt-organisation lists), web search only for the rest. The other 2,226 funders (5% of dollars) wait.
