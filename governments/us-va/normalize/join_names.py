@@ -5,9 +5,10 @@
     python3 -I governments/us-va/normalize/join_names.py urls       the pages to open -> work/urls.csv (raters/pages.py)
     python3 -I governments/us-va/normalize/join_names.py items      what the raters read -> items.csv, blind.csv (raters/raters.py prep)
     python3 -I governments/us-va/normalize/join_names.py settle     rulings to the ledger, the rest to the decision page
+    python3 -I governments/us-va/normalize/join_names.py closed     committees that were closed or idle when the gifts were made -> closed.csv, and the open questions say so
 Reads the filings and app/trackva.db; writes no table. The method and its weak points: data/money/join_names/METHOD.md.
 """
-import csv, json, sqlite3, sys
+import csv, json, os, sqlite3, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -211,6 +212,58 @@ TODAY = "2026-12-22"
 RATERS = "two raters agreed (Haiku, blind to each other), 2026-12-22"
 
 
+def shut(first, last, reports):
+    """Why the committee cannot have made gifts dated first to last, or ''. reports: [(start, end, final, no activity)], the latest
+    version of each. It rules out "same" only: a closed committee may still be an earlier one of the same people."""
+    if not first or not reports:
+        return ""
+    end = max(r[1] for r in reports)
+    final = [r[1] for r in reports if r[2]]
+    if final and max(final) == end and first > end:
+        return f"This committee closed: its final report ends {end}, before the first of these gifts ({first})."
+    over = [r for r in reports if r[0] <= last and r[1] >= first]
+    if over and all(r[3] for r in over):
+        return f"This committee reported no activity in every report we have for the time of these gifts ({first} to {last}); the latest ends {end}."
+    return ""
+
+
+_q = [("2024-01-01", "2024-03-31", False, False), ("2024-04-01", "2024-05-25", True, True)]
+assert "closed" in shut("2024-06-13", "2026-08-20", _q) and not shut("2024-05-01", "2026-08-20", _q[:1]) and not shut("2024-03-01", "2024-06-30", _q)
+assert "no activity" in shut("2024-05-01", "2024-05-02", _q) and not shut("", "", _q) and not shut("2024-06-13", "2024-07-01", [])
+assert not shut("2024-06-13", "2024-07-01", _q + [("2024-06-01", "2024-09-30", False, False)])  # it filed again after a "final" report
+
+
+def closed():
+    """Every pair the check rules out as "same" -> closed.csv; settle never merges them, and the questions not yet answered show why."""
+    pairs, reports = read(OUT / "pairs.csv"), defaultdict(dict)
+    codes = {r["committee_code"] for r in pairs}
+    for f in sorted(B.RAW.glob("*/Report.csv")):
+        for r in L.read_cols(f, ("CommitteeCode", "FilingType", "StartDate", "EndDate", "AmendmentCount", "IsFinalReport", "NoActivity")):
+            if r and r["CommitteeCode"] in codes and r["FilingType"] == "Report":
+                key, n = (r["StartDate"][:10], r["EndDate"][:10]), int(r["AmendmentCount"] or 0)
+                if n >= reports[r["CommitteeCode"]].get(key, (-1,))[0]:
+                    reports[r["CommitteeCode"]][key] = (n, r["IsFinalReport"] == "True", r["NoActivity"] == "True")
+    con, rows = sqlite3.connect(f"file:{B.DB}?mode=ro", uri=True), []
+    for r in pairs:
+        first, last = con.execute("SELECT min(first_date), max(last_date) FROM network_flow WHERE from_id = ?", (r["donor_id"],)).fetchone()
+        why = shut(first, last, [(*k, v[1], v[2]) for k, v in reports[r["committee_code"]].items()])
+        if why:
+            rows.append([r["pair"], r["donor_id"], r["donor_name"], r["committee_code"], r["committee_name"], r["confirmed"], why, r["committee_url"]])
+    with open(OUT / "closed.csv", "w", encoding="utf-8", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerows([["pair", "donor_id", "donor_name", "committee_code", "committee_name", "confirmed", "why", "source"], *rows])
+    why, path = {f"join_{x[1]}_va-cf-{x[3]}": (x[6], x[7]) for x in rows}, DECIDE / "queues/1-names.json"
+    answered = json.loads((DECIDE / "answers.json").read_text()) if (DECIDE / "answers.json").exists() else {}
+    q, n = json.loads(path.read_text()), 0
+    for i in q["items"]:
+        if i["id"] in why and i["id"] not in answered and not any(x["k"] == "Rules out \u201csame\u201d" for x in i["lines"]):
+            i["lines"].insert(-1, {"k": "Rules out \u201csame\u201d", "v": why[i["id"]][0], "url": why[i["id"]][1]})
+            i["options"], n = [o for o in i["options"] if o["value"] != "same"], n + 1
+    path.with_suffix(".tmp").write_text(json.dumps(q, indent=1, ensure_ascii=False))
+    os.replace(path.with_suffix(".tmp"), path)
+    print(len(rows), "of", len(pairs), "pairs cannot be the same;", n, "open questions marked")
+    [print("  ", x[2], "|", x[4], "| gifts it reports itself:", x[5], "|", x[6]) for x in rows]
+
+
 def fate(call, cited, user, r):
     """(what to do, relation, who decided). call: what both raters said, or '' if they split. user: the answer given when only same and
     different were offered. r: the filings' counts. A merge needs the filings; a family or a "different" needs only a cited agreement."""
@@ -221,6 +274,8 @@ def fate(call, cited, user, r):
         return "ledger", "different", "user"
     if other and "same" in (user, call) or person and call == "related" and not other and clean:
         return "ask", call, ""  # two registrations are never one; one candidate's name written two ways is no second committee
+    if r.get("shut") and "same" in (user, call):
+        return "ask", call, ""  # closed or idle when the gifts were made
     if user == "same":
         return ("ledger", "same", "user") if call == "same" and sure and clean else ("ask", call, "")
     if not cited or call in ("", "unclear") or call == "same" and not (clean and sure >= gifts / 2):
@@ -234,6 +289,9 @@ assert fate("same", True, "same", _r(10, 1)) == ("ledger", "same", "user") and f
 assert fate("same", True, "same", _r(10, 9, 0, 500))[0] == "ask" == fate("same", True, "same", _r(10, 9, 500))[0]  # a payment either way: asked again
 assert fate("related", True, "", _r(10, 1, said="a candidate committee of the candidate A B."))[0] == "ask" == fate("same", True, "", _r(3, 3, said="is itself that of another registered committee: X"))[0]
 assert fate("related", False, "", _r(10, 0))[0] == "ask" == fate("", True, "", _r(1, 1))[0] and fate("same", True, "different", _r(9, 9))[1:] == ("different", "user")
+
+
+assert fate("same", True, "same", _r(10, 9) | {"shut": "closed"})[0] == "ask"
 
 
 def bridged(plan, group, code, apart, linked):
@@ -303,9 +361,10 @@ def settle():
     ask, kin, same_as = [], [], Counter()
     for p in pairs:  # one the abbreviation rule gave up after the raters had run
         said.setdefault(p, {"call": "", "cited": False, "source": "", "names": [], "why": "Not put to the raters: the rule stopped this merge because a name in the donor's group paid the committee."})
+    shut_out = {x["pair"]: x["why"] for x in read(OUT / "closed.csv")} if (OUT / "closed.csv").exists() else {}
     plans = {}
     for p, r in pairs.items():
-        s = said[p]
+        s, r["shut"] = said[p], shut_out.get(p, "")
         plans[p] = fate(s["call"], s["cited"], answers.get(f"committee_{r['donor_id']}_va-cf-{r['committee_code']}", ""), r)
         same_as[r["donor_id"]] += plans[p][:2] == ("ledger", "same")
     now = [(x["id_a"], x["id_b"]) for x in LG.current(LG.load(LG.path(W)) + [{"n": "", **x} for x in rows], "funder").values() if x["relation"] == "same"]
@@ -401,4 +460,4 @@ def questions(ask, answers):
 
 
 if __name__ == "__main__" and len(sys.argv) > 1:  # with no command, only the checks above run
-    {f.__name__: f for f in (evidence, queries, urls, items, settle)}[sys.argv[1]]()
+    {f.__name__: f for f in (evidence, queries, urls, items, closed, settle)}[sys.argv[1]]()
