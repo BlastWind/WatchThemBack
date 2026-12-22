@@ -1,0 +1,148 @@
+{
+ "committees": 4940,
+ "committees_by_type": {
+  "PAC": 687,
+  "candidate": 4068,
+  "inaugural": 4,
+  "out-of-state PAC": 19,
+  "party": 118,
+  "referendum": 44
+ },
+ "crosscheck": {
+  "by_reason": {
+   "agree": {
+    "gap": 0.13,
+    "pairs": 3879
+   },
+   "not explained: the payer lists more": {
+    "gap": -1836874.37,
+    "pairs": 591
+   },
+   "not explained: the receiver lists more": {
+    "gap": 2900842.36,
+    "pairs": 575
+   },
+   "the payer calls it in-kind, which the receiver would list on Schedule B (not loaded)": {
+    "gap": -348770.52,
+    "pairs": 22
+   },
+   "the payer does not call it a contribution (a fee, a ticket, a refund, a service)": {
+    "gap": -944175.35,
+    "pairs": 231
+   },
+   "the payer has no payment lines in these files": {
+    "gap": 157154.91,
+    "pairs": 93
+   },
+   "the payer is a platform forwarding other people's gifts, which the receiver would list under those people": {
+    "gap": -56303141.83,
+    "pairs": 644
+   },
+   "the payer lists payments of the same amount and time to another payee name": {
+    "gap": 20543368.41,
+    "pairs": 2890
+   },
+   "the payer's latest report ends before the last gift": {
+    "gap": 2356910.78,
+    "pairs": 284
+   },
+   "the receiver has no gift lines in these files": {
+    "gap": -36460.01,
+    "pairs": 47
+   },
+   "the receiver lists gifts of the same amount and time under another donor name": {
+    "gap": -15278289.65,
+    "pairs": 3496
+   },
+   "the receiver's latest report ends before the last payment": {
+    "gap": -6451748.29,
+    "pairs": 610
+   }
+  },
+  "dollars_found_gift_by_gift_on_both_sides": 115084630.71,
+  "pairs": 13362,
+  "pairs_both_sides_report": 5317,
+  "payer_reports": 198841338.24,
+  "receiver_reports": 143600154.81
+ },
+ "dollars_from_a_donor_named_like_the_committee_kept_apart": 339423.12,
+ "flow_dollars": 704570997.97,
+ "flows": 121654,
+ "funder_merges_that_differ_from_build_money": 0,
+ "graph": {
+  "all_node_files_bytes": 26628687,
+  "bytes": 1408530,
+  "dollars": 541822036.03,
+  "edges": 10000,
+  "floor": 5001,
+  "largest_node_file_bytes": 2720676,
+  "nodes": 6050,
+  "nodes_by_kind": {
+   "committee": 1265,
+   "organisation": 1339,
+   "person": 3446
+  }
+ },
+ "individuals_given_a_new_id": 8794,
+ "merges_from_ledger": 1553,
+ "names_flagged_individual_that_read_as_a_committee": {
+  "dollars": 527208.9,
+  "spellings": 264
+ },
+ "new_ids_saved_in_register": false,
+ "nodes": 47649,
+ "paid": {
+  "dollars_in_kept_reports": 861580104.16,
+  "dollars_loaded": 697197833.01,
+  "large_report_lines": 3283,
+  "large_report_lines_dropped_and_found_in_regular_report": 2410,
+  "large_report_lines_dropped_as_covered": 2707,
+  "large_report_lines_kept_not_yet_covered": 576,
+  "lines_in_kept_reports": 327145,
+  "lines_loaded": 280145
+ },
+ "people_giving": 305430,
+ "people_named": 33732,
+ "possible_donor_dollars": 19154281.35,
+ "possible_donors": 736,
+ "possible_pairs": 772,
+ "possible_pairs_by_reason": {
+  "one name has one word more than the other": 402,
+  "same name apart from the word PAC": 98,
+  "same name once abbreviations are spelled out": 32,
+  "same name once abbreviations are spelled out; the state's file flags the donor as an individual": 1,
+  "same name; the state's file flags the donor as an individual": 76,
+  "same words apart from Virginia, PAC, committee and the like": 152,
+  "same words apart from Virginia, PAC, committee and the like; the state's file flags the donor as an individual": 9,
+  "two committees hold this name": 2
+ },
+ "received": {
+  "dollars_in_kept_reports": 1134807197.24,
+  "dollars_loaded": 704570997.97,
+  "large_report_lines": 12245,
+  "large_report_lines_dropped_and_found_in_regular_report": 10663,
+  "large_report_lines_dropped_as_covered": 11485,
+  "large_report_lines_kept_not_yet_covered": 760,
+  "lines_in_kept_reports": 1383626,
+  "lines_loaded": 1265350
+ },
+ "report_rows_unparseable": 14,
+ "report_versions": 61906,
+ "reports_kept_latest_version": 52958,
+ "schedule_a_rows_read": 1685654,
+ "schedule_d_rows_unparseable": 130,
+ "schedule_g_check_reports": 2398,
+ "schedule_g_check_reports_equal": 2398,
+ "schedule_g_check_reports_same_line_count": 2337,
+ "test_filer_reports_left_out": 29,
+ "tied_by_exact_name": {
+  "dollars": 106504029.77,
+  "donor_names": 1065,
+  "gifts": 12398
+ },
+ "tied_by_ruling_in_the_ledger": {
+  "dollars": 37096125.04,
+  "donor_names": 382,
+  "gifts": 2920
+ }
+}

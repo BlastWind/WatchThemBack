@@ -1,0 +1,2172 @@
+{
+ "order": 1,
+ "title": "Is this donor that committee?",
+ "stack": false,
+ "about": "The state's files give donors no id, so a donor is joined to a registered committee only when the names are identical or you say so. Two rules first, then pairs, largest dollars first. Left unanswered, a donor and the committee stay two separate entries in the network.",
+ "items": [
+  {
+   "id": "rule_committee_abbreviations",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "When a donor and a registered committee have the same name once abbreviations are spelled out (VA and Virginia, Assn and Association), and only that committee fits, are they the same?",
+     "num": "32 pairs, $1,020,713"
+    },
+    {
+     "k": "Largest",
+     "v": "Virginia Operators for Skill = VA Operators for Skill ($379,500); Organizing for VA Seniors = Organizing for Virginia Seniors ($228,000); Kim Taylor for VA = Kim Taylor for Virginia ($158,500); Henson for Virginia = Henson For VA ($43,051); Win VA = WinVirginia ($39,000); Luther Cifers for VA = Luther Cifers for Virginia ($35,000)"
+    },
+    {
+     "k": "Unanswered",
+     "v": "They stay separate."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Yes, join them"
+    },
+    {
+     "value": "separate",
+     "label": "No, ask one by one"
+    }
+   ]
+  },
+  {
+   "id": "rule_committee_flagged_individual",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "The state's file flags some donors as individuals although the name reads as a committee. Treat such a name as a committee, not a person?",
+     "num": "264 spellings, $527,209"
+    },
+    {
+     "k": "Largest",
+     "v": "HCA for Good Government ($30,000); Building A Remarkable Virginia PAC ($25,000); CONNOLLY FOR CONGRESS ($25,000); Friends Of Mountain States ($20,000); Friends of Ballad Health PAC ($19,223); Dominion Energy Dominion Energy PAC ($15,000); FRIENDS OF MONTY MASON ($12,500); LOUDOUN CAREER FIREFIGHTERS PAC ($11,500)"
+    },
+    {
+     "k": "Unanswered",
+     "v": "They stay people, as filed."
+    }
+   ],
+   "options": [
+    {
+     "value": "committee",
+     "label": "Yes, treat as a committee"
+    },
+    {
+     "value": "person",
+     "label": "No, keep as filed"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-c9c9b0cb1e_va-cf-RC-26-00003",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginians for Fair Maps",
+     "num": "$3,157,000 in 5 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginians for Fair Maps RC",
+     "num": "RC-26-00003"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 5 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-af132f4efa_va-cf-PAC-12-00399",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Dominion Energy",
+     "num": "$2,485,643 in 56 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Dominion Energy Inc. Political Action Committee - Virginia",
+     "num": "PAC-12-00399"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 38 of these 56 gifts ($1,717,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-84a4c4f4f8_va-cf-PAC-18-00239",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Clean Virginia",
+     "num": "$1,507,882 in 157 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Clean Virginia Fund",
+     "num": "PAC-18-00239"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 125 of these 157 gifts ($1,257,750): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-dcee259820_va-cf-PAC-12-00732",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "New Virginia Majority",
+     "num": "$771,378 in 23 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "New VA Majority PAC",
+     "num": "PAC-12-00732"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 23 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-73a39285d6_va-cf-PAC-23-00072",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Women Speak Out PAC",
+     "num": "$643,000 in 5 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Women Speak Out Virginia-2023",
+     "num": "PAC-23-00072"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 5 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-f0003093ba_va-cf-PAC-12-00255",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Planned Parenthood Action Fund, Inc.",
+     "num": "$525,000 in 2 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Planned Parenthood Virginia PAC",
+     "num": "PAC-12-00255"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 2 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-131a785c4e_va-cf-PAC-22-00034",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Operators for Skill",
+     "num": "$379,500 in 63 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "VA Operators for Skill",
+     "num": "PAC-22-00034"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name once abbreviations are spelled out."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 29 of these 63 gifts ($180,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-342bbd72af_va-cf-PAC-21-00062",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Freedom Virginia",
+     "num": "$328,500 in 61 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Freedom",
+     "num": "PAC-21-00062"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 61 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-342bbd72af_va-cf-PAC-24-00039",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Freedom Virginia",
+     "num": "$328,500 in 61 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Freedom Pac",
+     "num": "PAC-24-00039"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 61 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-ad6b4f42f2_va-cf-PAC-12-00361",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "League of Conservation Voters",
+     "num": "$325,000 in 2 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia League of Conservation Voters-PAC",
+     "num": "PAC-12-00361"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 2 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-24f728a73e_va-cf-PAC-12-00191",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Beer Wholesalers Association",
+     "num": "$274,817 in 97 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Beer Wholesalers Association Political Action Committee",
+     "num": "PAC-12-00191"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 5 of these 97 gifts ($30,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-d5cababed6_va-cf-PAC-26-00016",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Justice for Democracy PAC",
+     "num": "$271,000 in 5 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Justice for Democracy",
+     "num": "PAC-26-00016"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 5 of these 5 gifts ($271,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-e79ad554ec_va-cf-PAC-12-00383",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Home Builders Association of Virginia",
+     "num": "$267,987 in 59 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Home Builders Association of Richmond, Builders PAC",
+     "num": "PAC-12-00383"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 59 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-59e625a7bf_va-cf-CC-25-00066",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Virgil Thornton",
+     "num": "$248,000 in 14 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Virgil Thornton, Sr.",
+     "num": "CC-25-00066"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 14 of these 14 gifts ($248,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-c46aacec87_va-cf-PAC-25-00079",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Organizing for VA Seniors",
+     "num": "$228,000 in 39 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Organizing for Virginia Seniors",
+     "num": "PAC-25-00079"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name once abbreviations are spelled out."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 30 of these 39 gifts ($182,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-ca473e9760_va-cf-PAC-12-00152",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Hospital and Healthcare Association",
+     "num": "$227,750 in 38 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Hospital & Healthcare Association PAC",
+     "num": "PAC-12-00152"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 17 of these 38 gifts ($40,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-4a26c4ca4b_va-cf-PAC-24-00050",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Leaders for An Equitable Tomorrow",
+     "num": "$212,500 in 4 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Leaders for an Equitable Tomorrow PAC",
+     "num": "PAC-24-00050"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 4 of these 4 gifts ($212,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-657a78657a_va-cf-PAC-12-00255",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia League for Planned Parenthood",
+     "num": "$207,000 in 3 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Planned Parenthood Virginia PAC",
+     "num": "PAC-12-00255"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 3 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-829c1e17ba_va-cf-PAC-12-00199",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Wine Wholesalers",
+     "num": "$179,701 in 87 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Wine Wholesalers Association Political Action Committee",
+     "num": "PAC-12-00199"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 87 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-4e5d2567fb_va-cf-PAC-17-00135",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "UFCW Local 400",
+     "num": "$165,867 in 27 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "UFCW Local 400 ABC PAC",
+     "num": "PAC-17-00135"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 1 of these 27 gifts ($200): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-fed6266196_va-cf-CC-21-00057",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Kim Taylor for VA",
+     "num": "$158,500 in 6 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Kim Taylor for Virginia",
+     "num": "CC-21-00057"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name once abbreviations are spelled out."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 6 of these 6 gifts ($158,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-fed6266196_va-cf-PAC-25-00048",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Kim Taylor for VA",
+     "num": "$158,500 in 6 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Kim Taylor Victory PAC",
+     "num": "PAC-25-00048"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 6 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-49dda2c377_va-cf-PAC-17-00651",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "NATIONAL REDISTRICTING ACTION FUND",
+     "num": "$150,000 in 1 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "National Democratic Redistricting Committee - VA",
+     "num": "PAC-17-00651"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 1 of these 1 gifts ($150,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-5b43c1552d_va-cf-CC-13-00163",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Terry L. Austin for House of Delegates",
+     "num": "$148,900 in 18 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Terry Austin for House of Delegates",
+     "num": "CC-13-00163"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 11 of these 18 gifts ($101,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-77a30801bf_va-cf-OSPC-12-01115",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "American Federation of State County and Municipal Employees (AFSCME)",
+     "num": "$147,000 in 12 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "American Federation of State, County and Municipal Employees Working Families Fund (AFSCME WFF)",
+     "num": "OSPC-12-01115"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 7 of these 12 gifts ($19,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-e19d644b44_va-cf-PAC-12-00294",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Reed Smith LLP",
+     "num": "$138,738 in 89 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Reed Smith Political Action Committee",
+     "num": "PAC-12-00294"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 4 of these 89 gifts ($1,250): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-050280f299_va-cf-CC-23-00761",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "L. Louise Lucas Campaign Fund",
+     "num": "$122,090 in 12 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "L. Louise Lucas Campaign",
+     "num": "CC-23-00761"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 6 of these 12 gifts ($38,044): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-90950160ab_va-cf-PAC-12-00004",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Society For Human Life",
+     "num": "$121,000 in 6 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Society for Human Life Political Action Committee",
+     "num": "PAC-12-00004"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 6 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-ad9dce54a7_va-cf-CC-21-00057",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Kim Taylor for Delegate",
+     "num": "$111,022 in 11 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Kim Taylor for Virginia",
+     "num": "CC-21-00057"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 1 of these 11 gifts ($20,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-9f5a1ea658_va-cf-PAC-12-00080",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Health Care Association",
+     "num": "$107,000 in 45 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Health Care Association - PAC",
+     "num": "PAC-12-00080"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 45 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-5eba1b855d_va-cf-PAC-24-00059",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Forward Together PAC",
+     "num": "$105,000 in 2 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Richmond Forward Together",
+     "num": "PAC-24-00059"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 2 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-a6247b8ac1_va-cf-PAC-25-00079",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Organizing for Virginia's Seniors",
+     "num": "$105,000 in 2 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Organizing for Virginia Seniors",
+     "num": "PAC-25-00079"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 2 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-498f9b411c_va-cf-PAC-22-00091",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Maritime Association",
+     "num": "$102,950 in 66 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Maritime Association Political Action Committee",
+     "num": "PAC-22-00091"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 38 of these 66 gifts ($40,700): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-9745003e2b_va-cf-PAC-23-00032",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Moving Mountains",
+     "num": "$100,250 in 5 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Moving Mountains PAC",
+     "num": "PAC-23-00032"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 4 of these 5 gifts ($90,250): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-58244d7795_va-cf-PAC-19-01046",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Greater PA Carpenters PEC",
+     "num": "$100,000 in 1 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Greater VA Carpenters PEC",
+     "num": "PAC-19-01046"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 1 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-d7b13d15f3_va-cf-PAC-12-00399",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Dominion Energy Inc. Political Actioin Committee",
+     "num": "$100,000 in 2 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Dominion Energy Inc. Political Action Committee - Virginia",
+     "num": "PAC-12-00399"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 2 of these 2 gifts ($100,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-2b440e63f2_va-cf-CC-22-00177",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Rae Cousins",
+     "num": "$98,500 in 8 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Rae C. Cousins",
+     "num": "CC-22-00177"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 6 of these 8 gifts ($95,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-a9733c9f7f_va-cf-PAC-12-00543",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "American Electric Power Virginia Committee for Responsible Government",
+     "num": "$96,000 in 10 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "The American Electric Power Company - Virginia - Committee for Responsible Government",
+     "num": "PAC-12-00543"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 6 of these 10 gifts ($51,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-74aa6427f3-1_va-cf-CC-21-00059",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Elect Elizabeth Bennett-Parker",
+     "num": "$95,970 in 3 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Elect Elizabeth Bennett-Parker",
+     "num": "CC-21-00059"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name; the state's file flags the donor as an individual."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 2 of these 3 gifts ($35,350): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-c1a30126ee_va-cf-PAC-12-00069",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Professional Fire Fighters COPE Fund",
+     "num": "$82,750 in 13 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Professional Fire Fighters",
+     "num": "PAC-12-00069"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 10 of these 13 gifts ($78,250): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-78927a8b6e_va-cf-PAC-12-00145",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Medical Society of Virginia",
+     "num": "$79,500 in 20 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Medical Society of Virginia PAC",
+     "num": "PAC-12-00145"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 8 of these 20 gifts ($22,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-b0f5ee854b_va-cf-PAC-12-00245",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Lifepoint Hospitals PAC",
+     "num": "$78,000 in 48 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "LifePoint Virginia PAC",
+     "num": "PAC-12-00245"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 31 of these 48 gifts ($56,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-6d95292df4_va-cf-PAC-12-00260",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Transportation Construction Alliance",
+     "num": "$76,500 in 30 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Transportation Construction Alliance Political Action Committee",
+     "num": "PAC-12-00260"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 30 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-3c89709006_va-cf-PAC-12-00399",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Dominion",
+     "num": "$75,000 in 3 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Dominion Energy Inc. Political Action Committee - Virginia",
+     "num": "PAC-12-00399"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 3 of these 3 gifts ($75,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-62fbe6457c_va-cf-PAC-12-00222",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Trial Lawyers",
+     "num": "$71,500 in 28 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Trial Lawyers Political Action Committee",
+     "num": "PAC-12-00222"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 1 of these 28 gifts ($5,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-e40fcedef8_va-cf-PAC-12-00065",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Optometric Association",
+     "num": "$70,750 in 92 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Optometric Association Political Action Committee",
+     "num": "PAC-12-00065"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 26 of these 92 gifts ($27,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-cbe1c7bace_va-cf-PAC-18-00239",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Clean VA",
+     "num": "$67,500 in 11 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Clean Virginia Fund",
+     "num": "PAC-18-00239"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 8 of these 11 gifts ($52,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-958e77c83d_va-cf-PAC-12-00361",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia League of Conservation Voters",
+     "num": "$66,178 in 5 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia League of Conservation Voters-PAC",
+     "num": "PAC-12-00361"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 2 of these 5 gifts ($5,250): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-b074991e38_va-cf-PAC-12-00543",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "American Electric Power Committee for Responsible Government",
+     "num": "$64,500 in 19 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "The American Electric Power Company - Virginia - Committee for Responsible Government",
+     "num": "PAC-12-00543"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 3 of these 19 gifts ($12,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-5bfbe7e9ab_va-cf-PAC-25-00031",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Bluegrass PAC",
+     "num": "$60,106 in 22 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Bluegrass Virginia",
+     "num": "PAC-25-00031"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 22 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-91929ccd21_va-cf-CC-12-00170",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Terry Kilgore for Delegate",
+     "num": "$60,000 in 2 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Kilgore for Delegate",
+     "num": "CC-12-00170"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 2 of these 2 gifts ($60,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-f6b36222db_va-cf-PAC-12-00527",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Truist",
+     "num": "$58,949 in 14 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Truist Virginia PAC",
+     "num": "PAC-12-00527"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 2 of these 14 gifts ($1,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-ba9959cb5c_va-cf-CC-21-00255",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Anne Tata",
+     "num": "$58,550 in 6 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Anne Ferrell Tata",
+     "num": "CC-21-00255"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 4 of these 6 gifts ($57,600): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-0d594b2efa_va-cf-OSPC-12-01115",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "AFSCME (American Federation of State, County & Municipal Employees)",
+     "num": "$58,000 in 6 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "American Federation of State, County and Municipal Employees Working Families Fund (AFSCME WFF)",
+     "num": "OSPC-12-01115"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 6 of these 6 gifts ($58,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-63e6e5e56f_va-cf-PAC-19-01046",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Greater VA Carpenters",
+     "num": "$57,000 in 9 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Greater VA Carpenters PEC",
+     "num": "PAC-19-01046"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 5 of these 9 gifts ($39,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-709d639b16_va-cf-PAC-12-00005",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Natural Gas",
+     "num": "$56,532 in 39 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Natural Gas PAC",
+     "num": "PAC-12-00005"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 34 of these 39 gifts ($52,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-7415552631_va-cf-PAC-19-01031",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Prince William Chamber PAC",
+     "num": "$56,000 in 11 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Prince William Chamber PAC (Non-Federal)",
+     "num": "PAC-19-01031"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 5 of these 11 gifts ($37,500): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-28863feb15_va-cf-CC-23-00059",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Paul Milde",
+     "num": "$54,200 in 17 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Paul Milde (Delegate)",
+     "num": "CC-23-00059"
+    },
+    {
+     "k": "Why asked",
+     "v": "One name has one word more than the other."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 8 of these 17 gifts ($39,400): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-d753741297_va-cf-PAC-12-00207",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "VA Beverage Association",
+     "num": "$52,250 in 49 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Beverage Association Political Action Committee",
+     "num": "PAC-12-00207"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 0 of these 49 gifts ($0): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-edd95830e9_va-cf-PAC-12-00056",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Sheriffs' Association",
+     "num": "$51,200 in 108 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Sheriffs' Association Political Action Committee",
+     "num": "PAC-12-00056"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name apart from the word PAC."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 69 of these 108 gifts ($32,750): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-6b6aae6e90-1_va-cf-PAC-12-00399",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Dominion Energy Dominion Energy PAC",
+     "num": "$15,000 in 2 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Dominion Energy Inc. Political Action Committee - Virginia",
+     "num": "PAC-12-00399"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same words apart from Virginia, PAC, committee and the like; the state's file flags the donor as an individual."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 2 of these 2 gifts ($15,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  },
+  {
+   "id": "committee_funder-364e31f250_va-cf-PAC-22-00068",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "VA Future Generations PAC",
+     "num": "$10,000 in 2 gifts to other committees"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Future Generations PAC",
+     "num": "PAC-22-00068"
+    },
+    {
+     "k": "Why asked",
+     "v": "Same name once abbreviations are spelled out."
+    },
+    {
+     "k": "Check",
+     "v": "The committee itself reports paying 2 of these 2 gifts ($10,000): same recipient, same amount, within 45 days."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same: the donor is this committee"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "for example the company or group behind it"
+    }
+   ]
+  }
+ ]
+}

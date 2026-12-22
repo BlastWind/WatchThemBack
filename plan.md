@@ -689,7 +689,7 @@ the user, 2026-12-21). The site page is the agent's design, for the user to revi
   normalised name or a ruling in the ledger. Uncertain pairs go to the user, largest dollars first.
 - **"Run by" and "affiliated with"** are researched links with a source. They are drawn dashed and never added to money.
 - **The trail ends** where the state's record does. A donor is labelled "donors not disclosed" only with a source;
-  otherwise it says "no Virginia filing of its own donors".
+  otherwise it says "we matched no Virginia filing of its own donors" (a name may resemble a committee we have not tied).
 - Money mixes inside a committee. A path shows each step's own amount and share. Never state or compute that one
   donor's dollars reached a later recipient.
 
@@ -697,7 +697,7 @@ Page data, `app/static/data/us-va/network/` (the contract between `build_network
 - `graph.json`: `{period:{from,to}, source, floor, nodes:[{id,name,kind,ctype,code,funder_id,politician_id,member_id,in,out,ends}], edges:[[from,to,total,gifts]]}`.
   `kind`: committee, organisation or person. `from`/`to` are indexes into nodes. Edges below `floor` dollars are left out
   and the page says so. `ends`: '' for a committee that files here, else 'no-filing' or 'not-disclosed'.
-- `node/<id>.json`: `{id,name,kind,ctype,code,spellings,in:{total,individuals_small,rows:[{id,name,total,gifts,first,last,share,report}]},out:{...same},reported_out,links:[{type,id,name,text,source}],ends_source}`.
+- `node/<id>.json`: `{id,name,kind,ctype,code,spellings,in:{total,individuals_small,rows:[{id,name,kind,ends,total,gifts,first,last,share,report}]},out:{...same},reported_out,links:[{type,id,name,text,source}],ends_source}`.
   `report` is a link to a filing on cfreports.elections.virginia.gov; `reported_out` is what the committee itself says it spent.
 
 ### The search procedure (any funder, any government)

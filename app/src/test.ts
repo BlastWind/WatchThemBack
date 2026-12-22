@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { checkAddress, lisId, lookup, staticFile, Roster } from './server';
 import { checkAnswer, Item } from './decide';
+import { indexGraph, findRoutes, findNames, resolveNodes, step, Graph, GraphNode } from './v3graph';
 import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
 
 const CAPITOL = '1000 Bank St, Richmond, VA 23219';
@@ -22,6 +23,19 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   assert.deepEqual(toggleStar(one, 'us-va'), { stars: [], lists: [{ name: 'Watch', ids: [] }] }); // unstarring empties it from every list
   assert.deepEqual(dropList(one, 'WATCH'), { stars: ['us-va'], lists: [] });
   assert.equal(toggleInList(one, 'nope', 'us-va'), one);
+
+  // Money paths: routes of one to three payments, direct first, then by smallest step; no name twice; nothing under the floor.
+  const nodes = ['a', 'b', 'c', 'd', 'e', 'f'].map((id): GraphNode => ({ id, name: 'Name ' + id, kind: 'committee', ctype: '', code: '', funder_id: '', politician_id: '', member_id: id === 'd' || id === 'e' ? 'm1' : '', in: 0, out: id === 'e' ? 9 : 0, ends: '' }));
+  const graph: Graph = { period: { from: '', to: '' }, source: '', floor: 100, nodes, edges: [
+    [0, 3, 100, 1], [0, 1, 500, 1], [1, 3, 300, 1], [1, 2, 900, 1], [2, 3, 400, 1], [2, 1, 800, 1], [1, 0, 700, 1], [3, 0, 700, 1], [0, 0, 999, 1], [0, 4, 99, 1], [4, 3, 5000, 1]] };
+  const net = indexGraph(graph), names = (from: string, to: string) => findRoutes(net, from, to).map(r => nodes[r[0][0]].id + r.map(e => nodes[e[1]].id).join(''));
+  assert.deepEqual(names('a', 'd'), ['ad', 'abcd', 'abd']); // direct first though smallest; then 400 before 300; a-e is under the floor
+  assert.deepEqual(names('b', 'a'), ['ba', 'bcda', 'bda']); // two and three steps, around the b-c cycle
+  assert.deepEqual([names('a', 'f'), names('a', 'a'), names('a', 'zz'), names('a', 'e')], [[], [], [], []]);
+  assert.deepEqual(findRoutes(net, 'a', 'd')[2].map(e => e[2]), [500, 300]); // each step keeps its own amount
+  assert.deepEqual([findNames(graph, 'E  name', 5).map(n => n.id), findNames(graph, ' ', 5), resolveNodes(net, 'm1').map(n => n.id), resolveNodes(net, '')], [['e', 'a', 'b', 'c', 'd'], [], ['e', 'd'], []]);
+  const [x, y, z] = ['x', 'y', 'z'].map(id => ({ id }));
+  assert.deepEqual([step([x, y, z], y, false), step([x], y, false), step([x, y], z, true)], [[x, y], [x, y], [z]]);
 
   // Decision page: only a known question, one of its own answers or none, and a short note are stored.
   const qs = new Map<string, Item>([['pair_a_b', { id: 'pair_a_b', options: [{ value: 'same', label: 'Same' }] }]]);

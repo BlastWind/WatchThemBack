@@ -100,7 +100,11 @@ export const politicianHref = (id: string): string => govHref('politician/' + en
 export const funderHref = (id: string): string => govHref('funder/' + encodeURIComponent(id));
 export const billHref = (key: string): string => govHref('bill/' + encodeURIComponent(key.replace(/\s/g, '')));
 export const link = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href }, kids);
-export const out = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href, class: 'out', rel: 'noopener' }, kids);
+/** Money paths around one name, or between two. Takes a network node's id, or a funder's, member's or politician's. */
+export const pathsHref = (from: string, to = ''): string => govHref('paths/' + encodeURIComponent(from) + (to ? '/' + encodeURIComponent(to) : ''));
+export const safeUrl = (href: unknown): href is string => typeof href === 'string' && /^https?:\/\//i.test(href);
+/** A link off the site. Addresses come from data, so anything but http or https stays plain text. */
+export const out = (href: string, ...kids: Kid[]): HTMLElement => safeUrl(href) ? h('a', { href, class: 'out', rel: 'noopener' }, kids) : h('span', null, kids);
 
 // ---- icons: one colour, drawn here ----
 const ICONS: Record<string, string> = {
@@ -207,10 +211,23 @@ export const sourceVotes = (): HTMLElement => h('p', { class: 'source' }, 'Votes
 export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out('https://apps.elections.virginia.gov/SBE_CSV/CF/', 'Virginia Department of Elections'),
   ', ' + db.site.period.from + ' to ' + db.site.period.to + '. Donor names were matched by rule and have not been checked by a person.');
 /** One news item: date, outlet, headline, address, about (subject or mentioned), the sentence that names the entity, who judged it. */
-export type NewsItem = [date: string, outlet: string, headline: string, url: string, about: string, quote: string, who: string];
-export const news = (): Promise<Record<string, NewsItem[]>> => get<Record<string, NewsItem[]>>('news').catch(() => ({}));
-export const newsList = (items: NewsItem[], name: string): Kid => items.length ? [h('ul', { class: 'list' }, items.map(([date, outlet, headline, url, about, quote]) =>
-    h('li', null, h('span', { class: 'line' }, out(url, headline), h('small', null, outlet + ' · ' + date)), h('small', null, (about === 'subject' ? 'About ' + name + '. ' : 'Names ' + name + '. ') + (quote ? '“' + quote + '”' : ''))))),
-  sourceNews()] : [h('p', { class: 'blank' }, 'No article found by us in the outlets we read.'), sourceNews()];
+export type NewsItem = [date: string, outlet: string, headline: string, url: string, about: string, quote: string, who: string, summary?: string];
+export interface Claim { text: string; url: string; outlet: string; date: string }
+export interface Evidence extends Partial<Record<'who' | 'stake' | 'did' | 'dispute' | 'own_case' | 'other_side', Claim[]>> { checked_by?: string; date?: string }
+interface EvidenceFile { funders?: Record<string, Evidence>; members?: Record<string, { date: string; outlet: string; headline: string; url: string; about: string; summary: string }[]> }
+/** Researched evidence (evidence.json), or null when none has been built. */
+export const evidence = (): Promise<EvidenceFile | null> => get<EvidenceFile>('evidence').catch(() => null);
+/** The news file, with the articles the evidence search found for members added, each address once, newest first. */
+export async function news(): Promise<Record<string, NewsItem[]>> {
+  const [file, found] = await Promise.all([get<Record<string, NewsItem[]>>('news').catch((): Record<string, NewsItem[]> => ({})), evidence()]);
+  const added = Object.entries(found?.members || {}).map(([id, items]): [string, NewsItem[]] => {
+    const all = [...(file[id] || []), ...items.map((x): NewsItem => [x.date, x.outlet, x.headline, x.url, x.about, '', '', x.summary || ''])];
+    return [id, [...new Map([...all].reverse().map(x => [x[3].replace(/\/$/, ''), x])).values()].sort((a, b) => b[0].localeCompare(a[0]))]; // reversed: the news file's own entry wins
+  });
+  return { ...file, ...Object.fromEntries(added) };
+}
+export const newsList = (items: NewsItem[], name: string): Kid => items.length ? [h('ul', { class: 'list' }, items.map(([date, outlet, headline, url, about, quote, , summary]) =>
+    h('li', null, h('span', { class: 'line' }, out(url, headline), h('small', null, outlet + ' · ' + date)), h('small', null, (about === 'subject' ? 'About ' + name + '. ' : 'Names ' + name + '. ') + (quote ? '“' + quote + '”' : ''), summary != null ? 'Wider search. ' + (summary && 'Our summary: ' + summary) : '')))),
+  items.some(x => x[7] != null) ? h('p', { class: 'source' }, 'Articles marked “Wider search” were found by a separate web search over more outlets. The note below is about the others.') : null, sourceNews()] : [h('p', { class: 'blank' }, 'No article found by us in the outlets we read.'), sourceNews()];
 export const sourceNews = (): HTMLElement => h('p', { class: 'source' }, 'News: articles since 2024 from Cardinal News, VPM, WRIC and Virginia Business that name this person or group, found through each site\'s own search. Two AI raters agreed that each is about this one and not a namesake; nobody has checked them yet. Other outlets were not searched, so this is not all the coverage.');
 export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters and have not been checked by a person.');

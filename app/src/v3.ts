@@ -3,9 +3,10 @@
 // Wording stays neutral: what was voted, what was given, never why.
 import { h, flat, db, get, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, funderHref, billHref, link, out, icon, title, face, who, partyChip, partyBar, tallyBar, bar, track, statePill, tone, label, billRow,
-  tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
+  tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref, pathsHref,
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
 import { web } from './v3web.js';
+import { paths } from './v3paths.js';
 import { readStars, toggleStar, addList, toggleInList, dropList, listName, type Stars } from './v3stars.js';
 
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | '';
@@ -149,7 +150,8 @@ async function member(id: string, tab: string): Promise<View> {
       h('li', null, c[0], subsOf(id).length ? h('small', null, ' · subcommittees: ' + subsOf(id).join(', ')) : null))),
       h('p', { class: 'sub' }, 'Seats as LIS lists them; roles such as chair are not in its files.'))
       : h('section', null, h('h2', null, 'Committees'), h('p', { class: 'sub' }, 'No seat found by us. LIS lists the seats of members serving now, so a member who has left has none.')),
-    m.top.length ? h('section', null, h('h2', null, 'Largest funders'), h('ol', { class: 'plain' }, m.top.map(([fid, name, total]) => h('li', { class: 'line' }, link(funderHref(fid), name), h('span', { class: 'mono' }, usdK(total)))))) : null);
+    m.top.length ? h('section', null, h('h2', null, 'Largest funders'), h('ol', { class: 'plain' }, m.top.map(([fid, name, total]) => h('li', { class: 'line' }, link(funderHref(fid), name), h('span', { class: 'mono' }, usdK(total)))))) : null,
+    h('p', null, link(pathsHref(m.id), 'Follow the money in and out')));
 
   const overview = async (): Promise<Kid> => {
     const days = (await get<Days>('v3-days'))[m.id] || [];
@@ -183,7 +185,7 @@ async function member(id: string, tab: string): Promise<View> {
   };
   const money = async (): Promise<Kid> => {
     if (m.raised == null) return h('p', { class: 'blank' }, 'We could not match a campaign committee to this member, so there is no money to show. That is a gap in our matching, not a finding.');
-    return moneyView(await get<Money>('money/' + m.id));
+    return [followMoney(m.id), moneyView(await get<Money>('money/' + m.id))];
   };
   const patroned = (): Kid => introduced.length ? [h('p', { class: 'sub' }, plural(introduced.length, 'bill') + ' introduced as chief patron and placed on a topic; ' + introduced.filter(b => b[3] === 'became law').length + ' became law.'),
     h('div', { class: 'box flush' }, h('ul', { class: 'list' }, fold(introduced.map(billRow), 30, 'bills'))), sourceVotes()] : h('p', { class: 'blank' }, 'No bill placed on a topic names this member as chief patron.');
@@ -193,6 +195,7 @@ async function member(id: string, tab: string): Promise<View> {
     h('div', { class: 'profile' }, col, h('div', { class: 'main' }, tabs(memberHref(m), tab, [['', 'Overview'], ['breaks', 'Broke with party', m.breaks], ['money', 'Money'], ['bills', 'Bills', introduced.length], ['news', 'News', said.length]]), body))] };
 }
 
+const followMoney = (id: string): Kid => h('p', null, link(pathsHref(id), 'Follow this money through committees'));
 /** One candidate's money: raised by kind of giver, the largest funders, and spending. Members and other politicians alike. */
 function moneyView(f: Money): Kid {
   const max = f.top_funders[0]?.total || 1, k = f.by_kind;
@@ -317,7 +320,7 @@ async function politician(id: string): Promise<View> {
     h('section', null, h('h2', null, 'Elections'), h('ul', { class: 'list' }, runs.map(r => h('li', null,
       h('span', { class: 'line' }, h('b', null, r.office + (r.district ? ', district ' + r.district : '')), h('span', null, (r.kind === 'special' ? 'special election, ' : '') + when(r.cycle))),
       h('small', null, r.p[6] ? link(r.p[6], r.p[4] + (r.p[5] != null ? ', ' + r.p[5].toLocaleString() + ' votes' : '')) : r.p[4]))))),
-    h('section', null, h('h2', null, 'Money'), money ? moneyView(money) : h('p', { class: 'blank' }, 'No campaign committee of this person filed itemised gifts in the period, or none was found by us.')),
+    h('section', null, h('h2', null, 'Money'), money ? [followMoney(id), moneyView(money)] : h('p', { class: 'blank' }, 'No campaign committee of this person filed itemised gifts in the period, or none was found by us.')),
     h('section', null, h('h2', null, 'News'), newsList((await news())[id] || [], p[1]))] };
 }
 
@@ -421,7 +424,7 @@ document.addEventListener('keydown', e => { // "/" jumps to the search box, as o
 // ---- shell ----
 // Addresses: #/ lists the governments; #/<government>/<page>/<id>/<tab> is a page of one government.
 const app = document.getElementById('app')!, nav = document.getElementById('nav')!, search = document.getElementById('search')!, where = document.getElementById('where')!;
-const HOME: Record<string, string> = { '': '', funder: '', funders: 'funders', bill: 'bills', bills: 'bills', member: 'members', members: 'members', topic: 'topics', topics: 'topics', politicians: 'politicians', politician: 'politicians' };
+const HOME: Record<string, string> = { '': '', funder: '', funders: 'funders', bill: 'bills', bills: 'bills', member: 'members', members: 'members', topic: 'topics', topics: 'topics', politicians: 'politicians', politician: 'politicians', paths: 'paths' };
 let govs: Gov[] = [], turn = 0, last = '';
 const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, lede)) });
 /** The top bar: a government's views and search inside one, nothing but the brand on the list of governments. */
@@ -442,7 +445,7 @@ async function route(): Promise<void> {
       await load(gov.id);
       loaded = true;
       view = name === 'member' ? await member(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg) : name === 'funder' ? await web(arg) : name === 'politician' ? await politician(arg)
-        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === 'politicians' ? await politicians() : name === '' ? await web('') : (() => { throw new Error('no page'); })();
+        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === 'politicians' ? await politicians() : name === 'paths' ? await paths(arg, extra, !last.startsWith(g + '/paths/')) : name === '' ? await web('') : (() => { throw new Error('no page'); })();
     }
   } catch {
     view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('#/', 'See every government'), '.'])
@@ -450,8 +453,9 @@ async function route(): Promise<void> {
   }
   if (mine !== turn) return; // a newer page was asked for while this one loaded
   topBar(gov, name);
-  const same = last === g + '/' + name + '/' + arg; // a tab or a filter of the same page: stay where the reader is
-  last = g + '/' + name + '/' + arg;
+  const page = g + '/' + name + '/' + arg + (name === 'paths' ? '/' + extra : ''); // for paths the last part is a second name, not a tab
+  const same = last === page; // a tab or a filter of the same page: stay where the reader is
+  last = page;
   const swap = (): void => {
     results.hidden = true;
     app.classList.toggle('wide', !!view.wide);
