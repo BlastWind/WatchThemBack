@@ -1,0 +1,393 @@
+{
+ "order": 6,
+ "title": "More claims, from the trial that read more of each page",
+ "about": "Three plain facts and the claims that may allege something improper, about funders with gaps. Each passed the quote check and the blind checker. Anything left unanswered stays unpublished.",
+ "stack": true,
+ "items": [
+  {
+   "id": "ev_funder-0c33b2b62e_6a8b8249",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Huntington Ingalls Industries Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Huntington Ingalls' Virginia shipbuilding division settled a federal race-bias probe for $3.5 million in October 2020, resolving claims it discriminated against Black applicants in hiring.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "has reached a $3.5 million deal with the federal government's contract watchdog to resolve claims that it discriminated against Black applicants in hiring for numerous craftwork jobs",
+     "num": "Law360 2020-10-19",
+     "url": "https://www.law360.com/articles/1320770/shipbuilder-settles-ofccp-race-bias-probe-for-3-5m"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-5fd2c76f0f_fbfca923",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Airbnb Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Airbnb reached a compromise with local Commissioners of the Revenue, reflected in HB 2383 and SB 1402, which passed their originating chambers.",
+     "num": "stake"
+    },
+    {
+     "k": "The quote",
+     "v": "HB 2383 (Mundon King) and SB 1402 (Surovell), which reflect a compromise between Airbnb and Commissioners of the Revenue, have passed their respective originating chambers.",
+     "num": "Virginia Association of Counties 2025-02-04",
+     "url": "https://www.vaco.org/capitol-contact/two-short-term-rental-bills-advance-and-two-fail-to-move-forward/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-5fd2c76f0f_d1820115",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Airbnb Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Airbnb agreed to comply with current law requiring monthly reporting of property addresses and gross receipts for each locality.",
+     "num": "stake"
+    },
+    {
+     "k": "The quote",
+     "v": "Airbnb has agreed to comply with current law requiring monthly reporting of property addresses and gross receipts for all accommodations facilitated by in each locality.",
+     "num": "Virginia Association of Counties 2025-02-04",
+     "url": "https://www.vaco.org/capitol-contact/two-short-term-rental-bills-advance-and-two-fail-to-move-forward/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-f08f5bceec_8d942ae0",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Awin Management Inc (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "A federal court had earlier ruled in April 2025 that Republic Services violated the Clean Water Act 419 times from July 2019 through April 2023.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "its earlier April 2025 ruling that Republic Services violated the federal Clean Water Act 419 times from July 2019 through April 2023.",
+     "num": "Public Justice 2026-07-27",
+     "url": "https://www.publicjustice.net/republic-services-civil-penalty-clean-water-act-violations-modern-landfill/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-87d4b05df2_8218f1ca",
+   "lines": [
+    {
+     "k": "About",
+     "v": "AT & T (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "AT&T agreed to settle allegations that it failed to protect its customers' personal information from two major data breaches.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "(AT&T) to settle allegations that AT&T failed to protect its customers’ personal information from two major data breaches.",
+     "num": "theiowagazette.com 2026-12-17",
+     "url": "https://theiowagazette.com/article/963260737-attorney-general-james-secures-59-million-from-at-t-for-failing-to-protect-customers-from-two-major-data-breaches"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-342bbd72af_9cbb7060",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Freedom Virginia Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In May 2026 Freedom Virginia, a left-leaning lobbying group, said Gov. Abigail Spanberger had sold out to Big Pharma and abandoned hard working Virginians.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Freedom Virginia, a left-leaning lobbying group, said in a statement Tuesday that Spanberger “sold out to ‘Big Pharma’ and abandoned hard working Virginians.”",
+     "num": "Cardinal News 2026-05-19",
+     "url": "https://cardinalnews.org/2026/05/19/governor-vetoes-legislation-to-create-prescription-drug-board/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-e2697554e0_59419e0c",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Micron Technologies, Inc (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Manassas City Council voted to extend a tax incentive for Micron Technology Inc. through 2035.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "The Manassas City Council has voted to extend a lucrative tax incentive for Micron Technology Inc. through 2035",
+     "num": "Potomac Local News 2025-02-10",
+     "url": "https://www.potomaclocal.com/2025/02/10/manassas-city-council-extends-tax-incentive-for-micron-amid-questions-of-mayors-relationship-with-company-executive/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-4cb267304a_2a15917c",
+   "lines": [
+    {
+     "k": "About",
+     "v": "McGuirewoods LLP (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Government Accountability Project claimed McGuireWoods billed the U.S. Agency for Global Media $1.625 million after a no-bid contract to investigate the Open Technology Fund and Voice of America employees.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "The Government Accountability Project, citing records obtained via the Freedom of Information Act, claimed McGuireWoods had billed USAGM $1.625 million at an average rate of $320 an hour after receiving a no-bid contract to investigate OTF as well as Voice of America employees.",
+     "num": "Wikimedia Foundation, Inc. 2007-07-26",
+     "url": "https://en.wikipedia.org/wiki/McGuireWoods"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-1ba31fc015_d865e353",
+   "lines": [
+    {
+     "k": "About",
+     "v": "VEA Fund 4/72 (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Freedom Foundation said the Virginia Education Association falsely argued that card-check union recognition does not exist in Virginia.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "It is rather telling that the VEA did not even attempt to defend card-check on its merits and was instead reduced to arguing, falsely, that the practice simply does not exist in the Commonwealth.",
+     "num": "Freedom Foundation 2025-05-27",
+     "url": "https://www.freedomfoundation.com/labor/youngkin-administration-moves-to-protect-public-employees-and-taxpayers-from-union-excesses/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-ec764b4403_711e436b",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Bloom Energy Coproration (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Investors alleged Bloom Energy misrepresented key aspects of its business in its July 2018 IPO, in a securities class action.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "faced a securities fraud class action lawsuit after investors alleged the company misrepresented key aspects of its business in its July 2018 initial public offering.",
+     "num": "LegalClarity 2026-06-26",
+     "url": "https://legalclarity.org/bloom-energy-lawsuit-securities-fraud-settlement-rulings/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-ec764b4403_ac7e306f",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Bloom Energy Coproration (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The IPO investor class action, Hunt v. Bloom Energy Corp., settled for $3 million in 2024.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "The case, formally known as Hunt v. Bloom Energy Corp., settled for $3 million in 2024, concluding years of litigation",
+     "num": "LegalClarity 2026-06-26",
+     "url": "https://legalclarity.org/bloom-energy-lawsuit-securities-fraud-settlement-rulings/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  }
+ ]
+}

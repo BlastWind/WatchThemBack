@@ -55,14 +55,16 @@ async function save(file: string, data: unknown): Promise<void> {
 }
 
 async function main(folder: string, port: number): Promise<void> {
-  const names = (await readdir(join(folder, 'queues'))).filter((n) => n.endsWith('.json')).sort();
+  // retired.json lists sections that later ones replaced: kept on disk with their answers, no longer asked.
+  const retired: string[] = JSON.parse(await readFile(join(folder, 'retired.json'), 'utf8').catch(() => '[]'));
+  const names = (await readdir(join(folder, 'queues'))).filter((n) => n.endsWith('.json') && !retired.includes(n)).sort();
   const queues: Queue[] = [];
   for (const n of names) queues.push(JSON.parse(await readFile(join(folder, 'queues', n), 'utf8')));
   queues.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   const items = new Map(queues.flatMap((q) => q.items.map((i) => [i.id, i] as [string, Item])));
   const answers = new Map<string, Answer>(Object.entries(
     JSON.parse(await readFile(join(folder, 'answers.json'), 'utf8').catch(() => '{}')) as Record<string, Answer>));
-  const answered = () => [...answers.values()].filter((a) => a.value).length;
+  const answered = () => [...answers].filter(([id, a]) => a.value && items.has(id)).length;
   let writing = Promise.resolve(); // one write to the file at a time
 
   const server = createServer((req, res) => {

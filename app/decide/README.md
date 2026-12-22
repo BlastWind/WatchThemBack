@@ -48,3 +48,5 @@ user did not touch is absent, and stays undecided.
 - Sort each section so the items that matter most (the most dollars, the most records) come first.
 - Say in `about` what happens to anything left unanswered, so the user can stop early.
 - Never put a street address, phone number or email in a question.
+
+A section that a later one replaces is listed by file name in `<folder>/retired.json`: it and its answers stay on disk, and the page no longer asks it.
