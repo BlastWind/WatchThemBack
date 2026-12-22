@@ -1,0 +1,383 @@
+{
+ "about": "Families of organisations that are tied but separate (AGENTS.md, 2026-12-22), shared by every government. A family is a label with a permanent id, never an entity: its members' money is never added up as one group's. Membership: data/ledger/rulings.csv, relation related.",
+ "families": [
+  {
+   "id": "fam-3496e28ba7",
+   "name": "National Democratic Redistricting groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-861eaeecb1",
+   "name": "American Federation of State, County and Municipal Employees groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-f2ced88f43",
+   "name": "Reed Smith groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-886aa425aa",
+   "name": "Virginia Society for Human Life groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-04427e19d0",
+   "name": "Virginia Health Care Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-b731a7da3a",
+   "name": "Virginia Maritime Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-72091edc06",
+   "name": "Carpenters PEC groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-0d8c76d7d0",
+   "name": "Medical Society of Virginia groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-c808b6501a",
+   "name": "Virginia Transportation Construction Alliance groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-d456467ad8",
+   "name": "Virginia Trial Lawyers groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-2a0486865f",
+   "name": "Virginia Optometric Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-601bb2e97f",
+   "name": "Virginia League of Conservation Voters groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-f3389b770f",
+   "name": "American Electric Power groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-b68810956f",
+   "name": "Truist groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-4d0faf2677",
+   "name": "Virginia Beverage Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-6456b52740",
+   "name": "Virginia Sheriffs' Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-a88d5ff390",
+   "name": "UFCW Local 400 groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-4ba52a7f51",
+   "name": "Virginia Realtors groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-ff21fb2e93",
+   "name": "Debra Gardner committees",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-e48c608b1b",
+   "name": "Home Builders Association of Virginia groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-cf69f1f846",
+   "name": "Virginia Beer Wholesalers Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-66d96d2087",
+   "name": "Hampton Roads Business Roundtable groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-eb4f08c2b2",
+   "name": "Metallurgical Coal Producers Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-dbf55c3959",
+   "name": "Virginia Oil and Gas Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-487232cd67",
+   "name": "Virginia Automobile Dealers groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-dfc22b1f7f",
+   "name": "Energized for Change groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-537a543233",
+   "name": "Virginia Asphalt Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-dbc506df1f",
+   "name": "Associated Builders and Contractors groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-ca775583c4",
+   "name": "American Property Casualty Insurance Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-6969d0bd8a",
+   "name": "Fund for Children and Public Education groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-c884de31f1",
+   "name": "Northern Virginia Association of Realtors groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-a368a3c1d7",
+   "name": "American Council of Life Insurers groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-625b676472",
+   "name": "CP&O groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-6dcbb719be",
+   "name": "Richmond Association of REALTORS groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-2441fd3986",
+   "name": "Virginia Society of Anesthesiologists groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-f5c16f8324",
+   "name": "Virginia State Police Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-02516007c1",
+   "name": "Catalist groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-2abe023208",
+   "name": "Virginia Citizens Defense League groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-f196556aa4",
+   "name": "Associated General Contractors of Virginia groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-e452e246e6",
+   "name": "Virginia Manufactured and Modular Housing Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-dc4eb2a641",
+   "name": "Virginia Wine Wholesalers Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-bc0946595d",
+   "name": "Virginia Apartment Management Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-2306b03b67",
+   "name": "Virginia Land Title Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-98b74faa9e",
+   "name": "Virginia Credit Union groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-cffb4f5299",
+   "name": "Planned Parenthood groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-242ba79b3d",
+   "name": "Virginia Retail Federation groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-1f0f0278a5",
+   "name": "Virginia Hospital & Healthcare Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-3fd9c816d8",
+   "name": "Engineering Companies of Virginia groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-aa3d0b8461",
+   "name": "Community Owned Power groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-ac94fc00fc",
+   "name": "Heavy Construction Contractors Association groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-6757ff210e",
+   "name": "Virginia Association of Mutual Insurance Companies groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-6d1d73986a",
+   "name": "National Federation of Independent Business groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-e23c18f580",
+   "name": "Virginia Council of Nurse Practitioners groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  },
+  {
+   "id": "fam-9289c26b8c",
+   "name": "Richmond Area Municipal Contractors groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "a rater's wording",
+   "source": "data/money/join_names/agreed.csv"
+  }
+ ]
+}

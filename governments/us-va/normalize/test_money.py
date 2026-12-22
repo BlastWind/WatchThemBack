@@ -42,6 +42,8 @@ from collections import Counter  # noqa: E402
 assert B.by_count(Counter({"b": 2, "a": 2, "c": 5})) == [("c", 5), ("a", 2), ("b", 2)]  # ties never follow file order
 # the shown name: the raters' pick for the funder or one merged into it, only while it is still a spelling of it
 assert B.shown_name(Counter({"Dominion PAC": 9, "Dominion Energy PAC": 2}), ["f1", "f2"], {"f2": "Dominion Energy PAC"}) == "Dominion Energy PAC"
+assert B.shown_name(Counter({"VA Beer Assn": 9, "VIRGINIA BEER ASSOCIATION": 3, "Virginia Beer Association": 2}), ["f1"], {}) == "Virginia Beer Association"
+assert B.shown_name(Counter({"VA Beer Assn": 9, "Virginia Beer Association PAC": 2, "Virginia Wine Association": 5}), ["f1"], {}) == "VA Beer Assn"  # the PAC and another name are no spelling of it
 assert B.shown_name(Counter({"Dominion PAC": 9}), ["f1"], {"f1": "Gone Name", "f9": "Dominion PAC"}) == "Dominion PAC"
 
 # Name normalisation.
@@ -59,6 +61,8 @@ line = lambda first, last, z, ind="True": dict(FirstName=first, MiddleName="", L
                                                ZipCode=z, IsIndividual=ind)
 assert L.funder_key(line("Ann", "Lee", "23220-1234"), "CC-1") == L.funder_key(line("ann", "LEE", "23220"), "CC-2")
 assert L.funder_key(line("Ann", "Lee", "23220"), "CC-1") != L.funder_key(line("Ann", "Lee", "23221"), "CC-1")  # ZIP differs
+assert L.funder_key(line("", "HELMER FOR VIRGINIA", "23220"), "CC-1") == L.funder_key(line("", "Helmer for Virginia", "", "False"), "CC-1")  # a committee flagged as a person
+assert L.funder_key(line("WAYNE", "KOPAC", "23220"), "CC-1")[0] == L.funder_key(line("FELISA", "MACASPAC", "23220"), "CC-1")[0] == "i"
 assert L.funder_key(line("Ann", "Lee", ""), "CC-1") != L.funder_key(line("Ann", "Lee", ""), "CC-2")  # no ZIP: no cross-committee merge
 assert L.funder_key(line("", "Acme Inc", "23220", "False"), "CC-1") == L.funder_key(line("", "ACME", "90210", "False"), "CC-2")
 

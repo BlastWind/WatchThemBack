@@ -24,6 +24,7 @@ PAGE = B.PAGE / "network"
 QUEUE = W / "data/decide/2026-12-22/queues/1-committee-donors.json"
 NAMED = 1000.0  # a person is named when their gifts across the network reach this; the site's own floor is B.FLOOR ($100)
 FLOOR = 5001  # dollars: a graph.json edge below this is left out. Exactly $5,000 is the commonest gift: counting it takes the file past 1.5 MB
+FAMILIES = W / "data/registry/families.json"
 ASK = 60  # questions put to the user, largest dollars first
 ALSO = {"funder-364e31f250", "funder-6b6aae6e90-1"}  # asked besides: pairs the page's builder came across
 REPORT = "https://cfreports.elections.virginia.gov/Report/Index/"
@@ -432,6 +433,18 @@ def write(con, nodes, flows, spell, reported, last_day, m):
                   "all_node_files_bytes": sum(p.stat().st_size for p in (PAGE / "node").iterdir())}
 
 
+def write_families(in_kin, nodes, kept, m):
+    """families.json: who belongs together, by name only. No total is ever given for a family."""
+    names, of, out = {f["id"]: f["name"] for f in json.loads(FAMILIES.read_text())["families"]} if FAMILIES.exists() else {}, {}, {}
+    for f, xs in sorted(in_kin.items()):
+        ids = sorted({kept.get(x, x) for x in xs} & set(nodes), key=lambda i: (nodes[i]["name"], i))
+        if len(ids) > 1:
+            out[f] = {"name": names[f], "members": [{"id": i, "name": nodes[i]["name"], "page": (PAGE / "node" / f"{i}.json").exists()} for i in ids]}
+            of |= dict.fromkeys(ids, f)
+    (PAGE / "families.json").write_text(json.dumps({"families": out, "of": of}, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
+    m["families"], m["family_members"] = len(out), len(of)
+
+
 def build(register=False):
     m = Counter()  # measurements, written to data/money/network/measurements.json
     con = sqlite3.connect(B.DB)
@@ -449,6 +462,11 @@ def build(register=False):
     shown = funder_ids(gifts, con, m, register)
     held = {(r["id_a"], r["id_b"]) if r["id_a"].startswith("funder-") else (r["id_b"], r["id_a"]): r["relation"]
             for r in LG.current(LG.load(LG.path(W)), "committee").values()}
+    kin = LG.families(LG.load(LG.path(W)))  # tied groups that stay separate: not asked about again
+    in_kin = defaultdict(list)
+    for x, f in kin.items():
+        in_kin[f].append(x)
+    held |= {(d, c): "related" for xs in in_kin.values() for d in xs for c in xs if d.startswith("funder-") and c.startswith("va-cf-")}
     tie_all(gifts, names, {d: c.removeprefix("va-cf-") for (d, c), rel in held.items() if rel == "same"}, m)
     also = defaultdict(set)  # a payee is tied as a donor is: by exact name, or a spelling the rulings tie
     for a in gifts:
@@ -488,7 +506,7 @@ def build(register=False):
     for c in latest:
         i = "va-cf-" + c
         fid = B.by_count(Counter({x: v for x, v in funder_of[i].items() if x in shown}))
-        nodes[i] = {"id": i, "name": name_of[c], "kind": "committee", "ctype": CTYPE[latest[c]["CommitteeType"].lower()], "code": c,
+        nodes[i] = {"id": i, "name": B.in_full(name_of[c], spell.get(i, {})), "kind": "committee", "ctype": CTYPE[latest[c]["CommitteeType"].lower()], "code": c,
                     "funder_id": fid[0][0] if fid else "", "politician_id": who.get(c, ("", ""))[0], "member_id": who.get(c, ("", ""))[1]}
     for i, s in spell.items():
         if i not in nodes:
@@ -499,6 +517,8 @@ def build(register=False):
     for i, n in nodes.items():  # no source yet says anyone's donors are undisclosed, so 'not-disclosed' is never written
         n.update({"in": round(total_in[i], 2), "out": round(total_out[i], 2), "ends": "" if n["code"] else "no-filing"})
     write(con, nodes, flows, spell, reported, last_day, m)
+    kept = {a["donor"]: a["fid"] for a in gifts if a["donor"]}
+    write_families(in_kin, nodes, kept, m)
     con.close()
 
     OUT.mkdir(parents=True, exist_ok=True)

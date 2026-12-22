@@ -1,0 +1,4313 @@
+{
+ "order": 1,
+ "title": "Same, related or different?",
+ "stack": false,
+ "about": "Names the filings and two raters could not settle, or where they disagree with an answer you gave. Rules first, then pairs, largest dollars first. Unanswered pairs stay two separate entries with no family.",
+ "items": [
+  {
+   "id": "rule_family_names",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "Use these 54 family names? Each covers groups that are tied but stay separate. The wording came from a rater.",
+     "num": "54 names"
+    },
+    {
+     "k": "Names",
+     "v": "American Council of Life Insurers groups; American Electric Power groups; American Federation of State, County and Municipal Employees groups; American Property Casualty Insurance Association groups; Associated Builders and Contractors groups; Associated General Contractors of Virginia groups; CP&O groups; Carpenters PEC groups; Catalist groups; Community Owned Power groups; Debra Gardner committees; Energized for Change groups; Engineering Companies of Virginia groups; Fund for Children and Public Education groups; Hampton Roads Business Roundtable groups; Heavy Construction Contractors Association groups; Home Builders Association of Virginia groups; Medical Society of Virginia groups; Metallurgical Coal Producers Association groups; National Democratic Redistricting groups; National Federation of Independent Business groups; Northern Virginia Association of Realtors groups; Planned Parenthood groups; Reed Smith groups; Richmond Area Municipal Contractors groups; Richmond Association of REALTORS groups; Truist groups; UFCW Local 400 groups; Virginia Apartment Management Association groups; Virginia Asphalt Association groups; Virginia Association of Mutual Insurance Companies groups; Virginia Automobile Dealers groups; Virginia Beer Wholesalers Association groups; Virginia Beverage Association groups; Virginia Citizens Defense League groups; Virginia Council of Nurse Practitioners groups; Virginia Credit Union groups; Virginia Health Care Association groups; Virginia Hospital & Healthcare Association groups; Virginia Land Title Association groups; Virginia League of Conservation Voters groups; Virginia Manufactured and Modular Housing Association groups; Virginia Maritime Association groups; Virginia Oil and Gas Association groups; Virginia Optometric Association groups; Virginia Realtors groups; Virginia Retail Federation groups; Virginia Sheriffs' Association groups; Virginia Society for Human Life groups; Virginia Society of Anesthesiologists groups; Virginia State Police Association groups; Virginia Transportation Construction Alliance groups; Virginia Trial Lawyers groups; Virginia Wine Wholesalers Association groups"
+    },
+    {
+     "k": "Unanswered",
+     "v": "They are used, marked as not yet seen by you."
+    }
+   ],
+   "options": [
+    {
+     "value": "use",
+     "label": "Use them"
+    },
+    {
+     "value": "change",
+     "label": "Some need changing",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "rule_group_and_its_pac",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "A company, union or association and its own registered PAC are related: two groups in one family, each with its own money. Apply this to the pairs named here?",
+     "num": "11 pairs below, $851,342"
+    },
+    {
+     "k": "Pairs",
+     "v": "Virginia Beer Wholesalers Association ($274,817); Virginia Hospital and Healthcare Association ($227,750); Leaders for An Equitable Tomorrow ($212,500); Underground to Uplift ($50,000); Virginia Bankers Association ($31,500); Virginia Manufacturers Association ($14,850); Virginia Hospitality and Travel Association Inc. ($11,500); CP&O Virginia ($10,000); Energized for Change ($7,550); Commonwealth Sportsmen's Alliance ($5,500); Commissioner of Revenue ($5,375)"
+    },
+    {
+     "k": "Unanswered",
+     "v": "Each pair is asked below and stays apart until answered."
+    }
+   ],
+   "options": [
+    {
+     "value": "related",
+     "label": "Yes, related"
+    },
+    {
+     "value": "separate",
+     "label": "No, ask one by one"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-e6c0c1a94a_funder-a4ca04e735",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "ACLU Virginia",
+     "num": "$300,393 in 6 gifts"
+    },
+    {
+     "k": "Donor",
+     "v": "ACLU of Virginia",
+     "num": "$200,000 in 2 gifts",
+     "url": "https://www.acluva.org/about-us/"
+    },
+    {
+     "k": "The filings",
+     "v": "The names differ only by “of”, which is no abbreviation, so the rule does not merge them. They gave to two different referendum committees, and neither paid the other."
+    },
+    {
+     "k": "Also",
+     "v": "They carry different industry labels: public safety and justice for the first, multi-issue for the second. If they are the same, one label has to go."
+    },
+    {
+     "k": "Suggested",
+     "v": "same. No rater has judged this pair."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “ACLU groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c9c9b0cb1e_va-cf-RC-26-00003",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginians for Fair Maps",
+     "num": "$3,157,000 in 5 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginians for Fair Maps RC",
+     "num": "RC-26-00003",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510909"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 5 gifts as payments it made ($0 of $3,157,000). This donor name gave the committee itself $23,982,050 in 13 gifts. The committee reports paying this name $138,454. The committee is a referendum committee. Its largest givers: Virginians For Fair Maps $23,982,050; (people, together) $493,697; American Potential $250,000; National Shooting Sports Association $50,000. The donor name's other spellings: Virginians for Fair Maps. The donor name's gifts run 2026-02-20 to 2026-07-02.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/484998"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Donor name gave this committee $23,982,050 in 13 gifts; two separate groups sharing a name are more likely / related: Donor name gave this committee $23,982,050 in 13 gifts; the page says a PAC of the same name supplies most of its money.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510909"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginians for Fair Maps groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-af132f4efa_va-cf-PAC-12-00399",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Dominion Energy",
+     "num": "$2,485,643 in 56 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Dominion Energy Inc. Political Action Committee - Virginia",
+     "num": "PAC-12-00399",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515475"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 38 of these 56 gifts as payments it made ($1,717,500 of $2,485,643). This donor name gave the committee itself $35,965,000 in 39 gifts. The committee is a PAC committee. Its largest givers: Dominion Energy Inc $35,965,000. The donor name's other spellings: Dominion Energy Inc; Dominion Energy Inc.; Dominion Energy, Inc.. The donor name's gifts run 2024-01-02 to 2026-12-16.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/475817"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Dominion Energy Inc. gave the PAC $35,965,000 in 39 gifts directly; the PAC's reports list 38 of 56 gifts, below four in five. / related: Company gave its PAC $35,965,000 in its own name; committee's reports list 38 of 56 gifts, under four in five.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/475817"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Dominion Energy groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-84a4c4f4f8_va-cf-PAC-18-00239",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Clean Virginia",
+     "num": "$1,507,882 in 157 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Clean Virginia Fund",
+     "num": "PAC-18-00239",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513688"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 125 of these 157 gifts as payments it made ($1,257,750 of $1,507,882). This donor name gave the committee itself $20,250 in 3 gifts. The committee reports paying this name $820,408. The committee is a PAC committee. Its largest givers: (people, together) $9,760,000; Clean Virginia $20,250. The donor name's gifts run 2024-05-10 to 2026-12-10.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/506283"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Fund's reports list 125 of 157 gifts, just under four in five, and it paid this name $820,408 while the name gave it $20,250. / related: Clean Virginia gave the fund $20,250 and the fund paid it $820,408; the fund lists 125 of 157 gifts, under four in five.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513688"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Clean Virginia groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-dcee259820_va-cf-PAC-12-00732",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "New Virginia Majority",
+     "num": "$771,378 in 23 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "New VA Majority PAC",
+     "num": "PAC-12-00732",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509107"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 23 gifts as payments it made ($0 of $771,378). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's gifts run 2024-05-13 to 2026-10-28.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/514911"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Names differ only by VA and PAC; the organisation and its PAC share an Alexandria address; committee's own reports list none of 23 gifts. / unclear: Name and Alexandria address match the nonprofit, but the committee lists none of 23 gifts and no non-preview page ties the PAC to it.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509107"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “New Virginia Majority groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-73a39285d6_va-cf-PAC-23-00072",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Women Speak Out PAC",
+     "num": "$643,000 in 5 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Women Speak Out Virginia-2023",
+     "num": "PAC-23-00072",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/391113"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 5 gifts as payments it made ($0 of $643,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's gifts run 2025-05-30 to 2026-05-06.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/480238"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Press release calls the 2023 Virginia committee's campaign the Women Speak Out PAC Virginia campaign; committee's reports list none of 5 gifts. / related: Press release names the Women Speak Out PAC Virginia 2023 campaign; committee lists none of the 5 gifts under the donor name.",
+     "url": "https://sbaprolife.org/newsroom/press-releases/women-speak-out-virginia-makes-historic-1-5-million-investment-in-legislative-races"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Women Speak Out groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f0003093ba_va-cf-PAC-12-00255",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Planned Parenthood Action Fund, Inc.",
+     "num": "$525,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Planned Parenthood Virginia PAC",
+     "num": "PAC-12-00255",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508284"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $525,000). This donor name gave the committee itself $675,000 in 3 gifts. The committee is a PAC committee. Its largest givers: Planned Parenthood Action Fund, Inc. $500,000; Virginia Plus PAC $400,000; (people, together) $329,689; Planned Parenthood Action Fund Inc. $150,000. The donor name's other spellings: Planned Parenthood Action Fund; Planned Parenthood Action Fund Inc.. The donor name's gifts run 2024-12-18 to 2026-10-06.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/451706"
+    },
+    {
+     "k": "The raters",
+     "v": "related: The national fund gave the state PAC $675,000 in 3 gifts directly; the PAC's reports list none of the 2 gifts under the donor name. / related: Virginia PAC is an affiliate of Planned Parenthood; the Action Fund gave the committee $675,000; committee lists 0 of 2 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/451706"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Planned Parenthood groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-342bbd72af_va-cf-PAC-21-00062",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Freedom Virginia",
+     "num": "$328,500 in 61 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Freedom",
+     "num": "PAC-21-00062",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/401794"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 61 gifts as payments it made ($0 of $328,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's other spellings: Freedom Virginia, Inc.; Freedom Virginia, Inc; Freedom Virginia Inc; Freedom Virginia Inc.. The donor name's gifts run 2024-06-13 to 2026-08-20.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461222"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Word-reversed name, but the committee lists none of the 61 gifts and no fetched page ties this PAC to Freedom Virginia. / unclear: Words reversed, but no page ties this PAC to the group, and the committee lists none of the 61 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/401794"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Freedom Virginia groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-342bbd72af_va-cf-PAC-24-00039",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Freedom Virginia",
+     "num": "$328,500 in 61 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Freedom Pac",
+     "num": "PAC-24-00039",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/489152"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 61 gifts as payments it made ($0 of $328,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's other spellings: Freedom Virginia, Inc.; Freedom Virginia, Inc; Freedom Virginia Inc; Freedom Virginia Inc.. The donor name's gifts run 2024-06-13 to 2026-08-20.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461222"
+    },
+    {
+     "k": "The raters",
+     "v": "different: Names share only the word Freedom; the PAC's site is conservative while Freedom Virginia is left-of-center per InfluenceWatch; no page ties them. / different: Freedom Virginia is a left-of-center advocacy group per InfluenceWatch; this PAC's site runs conservative ballot campaigns; the names share only common words.",
+     "url": "https://www.influencewatch.org/non-profit/freedom-virginia/"
+    },
+    {
+     "k": "Suggested",
+     "v": "different"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Freedom Virginia groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-ad6b4f42f2_va-cf-PAC-12-00361",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "League of Conservation Voters",
+     "num": "$325,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia League of Conservation Voters-PAC",
+     "num": "PAC-12-00361",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515343"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $325,000). This donor name gave the committee itself $2,858,000 in 6 gifts. The committee is a PAC committee. Its largest givers: League of Conservation Voters $2,858,000; (people, together) $135,364; Blue Haven Initiative $50,000; Bill.com $5,000. The donor name's other spellings: League of Conservation Voters Inc. The donor name's gifts run 2025-06-25 to 2026-09-07.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461145"
+    },
+    {
+     "k": "The raters",
+     "v": "related: National League gave the state PAC $2,858,000 in its own name; committee lists none of the gifts, and the state group is its affiliate. / related: The national League gave the Virginia PAC $2,858,000 in six gifts; the Virginia group is the national LCV's state affiliate, and the PAC lists 0 of 2 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461145"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “League of Conservation Voters groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-24f728a73e_va-cf-PAC-12-00191",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Beer Wholesalers Association",
+     "num": "$274,817 in 97 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Beer Wholesalers Association Political Action Committee",
+     "num": "PAC-12-00191",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510849"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 5 of these 97 gifts as payments it made ($30,000 of $274,817). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Premium Distributors of Va., LLC $475,685; Virginia Eagle Dist. Co. $183,241; Blue Ridge Beverage Co., Inc. $131,807; Brown Distributing Co., Inc. $76,297. The donor name's other spellings: VIRGINIA BEER WHOLESALERS ASSOCIATION. The donor name's gifts run 2024-03-19 to 2026-10-23.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483312"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Association's PAC reports list only 5 of 97 gifts, far under four in five, so the association also gives in its own name. / related: The committee lists only 5 of its 97 gifts, so the association also gives in its own name.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510849"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Beer Wholesalers Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-59e625a7bf_va-cf-CC-25-00066",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Virgil Thornton",
+     "num": "$248,000 in 14 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Virgil Thornton, Sr.",
+     "num": "CC-25-00066",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497449"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 14 gifts as payments it made ($0 of $248,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Virgil Gene Thornton Sr.. Its largest givers: Virginia House Democratic Caucus $1,755,000; (people, together) $159,590; Clean Virginia $80,000; Virginia Legislative Black Caucus $35,000. The donor name's gifts run 2025-04-04 to 2026-04-20.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461749"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Same candidate, with a Sr. suffix on the committee name; committee's reports list none of 14 gifts, so two separate committees. / related: Candidate committee of Virgil Gene Thornton Sr. lists none of the 14 gifts under the donor name; a second committee of the same candidate.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461749"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virgil Thornton committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-ca473e9760_va-cf-PAC-12-00152",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Hospital and Healthcare Association",
+     "num": "$227,750 in 38 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Hospital & Healthcare Association PAC",
+     "num": "PAC-12-00152",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/512706"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 16 of these 38 gifts as payments it made ($37,500 of $227,750). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $634,497; HCA for Good Government $30,000; Friends of Ballad Health PAC $19,223; Friends of Mountain States $8,922. The donor name's other spellings: Virginia Hospital & Healthcare Association. The donor name's gifts run 2024-01-08 to 2026-10-20.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483312"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Site calls this committee its PAC; it lists 16 of 38 gifts, under four in five, so the association also gives in its own name. / related: The association's site says this PAC is its political action committee; the committee lists only 16 of 38 gifts.",
+     "url": "https://www.vhha.com/advocacy-general-assembly/"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Hospital and Healthcare Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-4a26c4ca4b_va-cf-PAC-24-00050",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Leaders for An Equitable Tomorrow",
+     "num": "$212,500 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Leaders for an Equitable Tomorrow PAC",
+     "num": "PAC-24-00050",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515573"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 4 gifts as payments it made ($12,500 of $212,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Dominion Energy Inc. Political Action Committee - Virginia $630,000; Intralot Inc. $50,000; (people, together) $34,305; The Cedrus Group LLC $30,000. The donor name's other spellings: Leaders for an Equitable Tomorrow. The donor name's gifts run 2025-04-07 to 2025-10-22.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/480529"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Same base name with PAC added, but committee lists only 2 of 4 gifts and no source shows the donor name's tie to the PAC / unclear: Name matches the PAC apart from the word PAC, but the committee lists only 2 of 4 gifts and nothing shows the donor name is a separate group.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515573"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Leaders for An Equitable Tomorrow groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-657a78657a_va-cf-PAC-12-00255",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia League for Planned Parenthood",
+     "num": "$207,000 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Planned Parenthood Virginia PAC",
+     "num": "PAC-12-00255",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508284"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $207,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Planned Parenthood Action Fund, Inc. $500,000; Virginia Plus PAC $400,000; (people, together) $329,689; Planned Parenthood Action Fund Inc. $150,000. The donor name's gifts run 2026-06-29 to 2026-10-29.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/507825"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name shares Planned Parenthood, but no fetched page ties this PAC to the League; committee lists none of its 3 gifts. / unclear: No opened page ties this organisation to this PAC, and the committee lists 0 of its 3 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508284"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia League for Planned Parenthood groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-829c1e17ba_va-cf-PAC-12-00199",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Wine Wholesalers",
+     "num": "$179,701 in 87 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Wine Wholesalers Association Political Action Committee",
+     "num": "PAC-12-00199",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508911"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 87 gifts as payments it made ($0 of $179,701). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Republic National Distributing Company of Va. $226,176; BreakThru Beverage $144,414; Johnson Brothers Service Distributing Company $96,789; Virginia Imports $73,280. The donor name's other spellings: VIRGINIA WINE WHOLESALERS. The donor name's gifts run 2024-01-09 to 2026-09-01.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/458688"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's reports list none of 87 gifts, so the association also gives in its own name; the committee is its PAC. / related: Association's PAC lists none of 87 gifts as its payments, so the association gives in its own name; separate groups.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/458688"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Wine Wholesalers Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-4e5d2567fb_va-cf-PAC-17-00135",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "UFCW Local 400",
+     "num": "$165,867 in 27 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "UFCW Local 400 ABC PAC",
+     "num": "PAC-17-00135",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/416537"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 27 gifts as payments it made ($200 of $165,867). This donor name gave nothing to the committee itself. The committee reports paying this name $1,411. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's other spellings: UFCW - Local 400; UFCW LOCAL 400. The donor name's gifts run 2024-03-15 to 2026-08-21.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/488621"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Local's PAC reports list 1 of 27 gifts, far under four in five, so the local also gives in its own name. / related: The committee lists 1 of its 27 gifts, and it paid this name $1,411, so the local also gives in its own name.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/416537"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “United Food and Commercial Workers Local 400 groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-fed6266196_va-cf-PAC-25-00048",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Kim Taylor for VA",
+     "num": "$158,500 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Kim Taylor Victory PAC",
+     "num": "PAC-25-00048",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/478768"
+    },
+    {
+     "k": "You said",
+     "v": "same, when only same and different were offered. The evidence below does not bear that out, so it was not applied."
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 6 gifts as payments it made ($0 of $158,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Kim Taylor for Delegate $63,022. The donor name's gifts run 2025-09-19 to 2025-10-27.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479007"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Two committees of the same candidate; the PAC's largest giver is Kim Taylor for Delegate, and its reports list none of the donor name's 6 gifts. / related: Committee's largest giver is Kim Taylor for Delegate, the same candidate's campaign; the donor name gave nothing to the PAC",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/478768"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Kim Taylor committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-050280f299_va-cf-CC-23-00761",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "L. Louise Lucas Campaign Fund",
+     "num": "$122,090 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "L. Louise Lucas Campaign",
+     "num": "CC-23-00761",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496910"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 6 of these 12 gifts as payments it made ($38,044 of $122,090). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Lillie Louise Lucas. Its largest givers: Dominion Energy Inc. Political Action Committee $455,459; Comstock Hospitality Holdings LLC $100,000; (people, together) $94,519; Sports Betting Alliance $65,000. The donor name's other spellings: L Louise Lucas Campaign Fund. The donor name's gifts run 2024-01-05 to 2025-12-29.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/427993"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Both names carry the same candidate's name, but the committee's own reports list only 6 of 12 gifts, so they are likely separate committees. / related: Same candidate's name in both; the committee's reports list 6 of 12 gifts (50%), so the donor name is more likely a second committee.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496910"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Lillie Louise Lucas committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-ad9dce54a7_va-cf-CC-21-00057",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Kim Taylor for Delegate",
+     "num": "$111,022 in 11 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Kim Taylor for Virginia",
+     "num": "CC-21-00057",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/494102"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 11 gifts as payments it made ($20,000 of $111,022). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Ms. Kimberly Ann Taylor. Its largest givers: Moving Mountains PAC $243,000; (people, together) $237,050; RSLC PAC $200,000; Terry Austin For House of Delegates $95,000. The donor name's gifts run 2025-09-01 to 2025-11-04.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/475702"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Both names are candidate committees for Kim Taylor; committee lists only 1 of 11 gifts, so they are separate committees of one candidate. / related: Both are campaign committees for Kim Taylor; the committee lists only 1 of 11 gifts as its own payments, so they are separate committees.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/475702"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Kim Taylor committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a6247b8ac1_va-cf-PAC-25-00079",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Organizing for Virginia's Seniors",
+     "num": "$105,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Organizing for Virginia Seniors",
+     "num": "PAC-25-00079",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/512672"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $105,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: SNF Services LLC $144,000; MLMD Holdings LLC $100,000; Alexandria SNF Operations LLC $67,767; Advocating for Seniors $56,000. The donor name's other spellings: Organizing for Virginia’s Seniors. The donor name's gifts run 2025-11-21 to 2026-01-13.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479856"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Names differ only by an apostrophe, but the committee's reports list none of the donor name's 2 gifts ($105,000), so it is not settled. / unclear: Spelling nearly matches, but the committee lists none of the $105,000 under this name and no page settles whether they are one group",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479856"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Organizing for Virginia's Seniors groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-2b440e63f2_va-cf-CC-22-00177",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Rae Cousins",
+     "num": "$99,640 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Rae C. Cousins",
+     "num": "CC-22-00177",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497035"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 12 gifts as payments it made ($12,500 of $99,640). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Rae Catrice Cousins. Its largest givers: (people, together) $67,581; Clean Virginia $20,000; Clean VA $15,000; Comstock Hospitality Holdings $10,000. The donor name's other spellings: FRIENDS OF RAE COUSINS. The donor name's gifts run 2024-10-02 to 2026-04-23.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461749"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee lists only 3 of 12 gifts ($12,500 of $99,640) and paid the donor name $12,500, so two separate committees of the same candidate / related: Committee's reports list only 3 of 12 gifts, so the donor name is a separate filer for the same candidate, not this committee",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497035"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Rae Cousins committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a9733c9f7f_va-cf-PAC-12-00543",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "American Electric Power Virginia Committee for Responsible Government",
+     "num": "$96,000 in 10 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "The American Electric Power Company - Virginia - Committee for Responsible Government",
+     "num": "PAC-12-00543",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508286"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 6 of these 10 gifts as payments it made ($51,000 of $96,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: American Electric Power $725,000; (people, together) $7,580. The donor name's gifts run 2024-01-05 to 2026-06-02.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/478529"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Company and its PAC: committee lists 6 of 10 gifts, under the four-in-five line, so the company also gives in its own name / same: Donor name is this committee's own name with the company prefix; the committee's own reports list 6 of 10 gifts, most of them.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508286"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “American Electric Power groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c1a30126ee_va-cf-PAC-12-00069",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Professional Fire Fighters COPE Fund",
+     "num": "$82,750 in 13 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Professional Fire Fighters",
+     "num": "PAC-12-00069",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508114"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 10 of these 13 gifts as payments it made ($78,250 of $82,750). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's other spellings: Virginia Professional Fire Fighters Cope Fund; VIrginia Professional Fire Fighters Cope Fund; Virginia Professional Fire Fighters / Cope Fund; Virginia Professional Fire Fighters COPE FUND. The donor name's gifts run 2024-04-05 to 2026-04-13.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461229"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Donor name is the same PAC under its COPE Fund label; committee's own reports list 10 of 13 gifts written under it, most of them. / related: Fund and its organisation; the committee's reports list 10 of 13 gifts (77%), under the 80% line, so the organisation also gives in its own name.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508114"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Professional Fire Fighters groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-b0f5ee854b_va-cf-PAC-12-00245",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Lifepoint Hospitals PAC",
+     "num": "$78,000 in 48 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "LifePoint Virginia PAC",
+     "num": "PAC-12-00245",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509155"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 31 of these 48 gifts as payments it made ($56,500 of $78,000). This donor name gave the committee itself $100,000 in 2 gifts. The committee is a PAC committee. Its largest givers: Virginia Lifepoint Hospitals PAC $100,000. The donor name's other spellings: Virginia LifePoint Hospitals PAC; Virginia Lifepoint Hospitals Pac. The donor name's gifts run 2024-01-08 to 2025-12-19.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/417246"
+    },
+    {
+     "k": "The raters",
+     "v": "related: The donor name gave the committee $100,000 in 2 gifts; both PACs carry the LifePoint Hospitals name, and the committee lists 31 of 48 gifts. / unclear: Committee lists 31 of 48 gifts, which points to one name, but the donor name also gave the PAC $100,000, which points to two.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509155"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “LifePoint Hospitals groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-3c89709006_va-cf-PAC-12-00399",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Dominion",
+     "num": "$75,000 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Dominion Energy Inc. Political Action Committee - Virginia",
+     "num": "PAC-12-00399",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515475"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 3 gifts as payments it made ($75,000 of $75,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Dominion Energy Inc $35,965,000. The donor name's gifts run 2024-04-25 to 2025-03-11.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/407738"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Company's short name for its own PAC; the committee's own reports list all 3 of the donor name's gifts ($75,000 of $75,000). / same: Committee's reports list all 3 gifts as its own payments, so the donor name was only short for the PAC",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515475"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Dominion groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-cbe1c7bace_va-cf-PAC-18-00239",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Clean VA",
+     "num": "$67,500 in 11 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Clean Virginia Fund",
+     "num": "PAC-18-00239",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513688"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 8 of these 11 gifts as payments it made ($52,500 of $67,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $9,760,000; Clean Virginia $20,250. The donor name's other spellings: CLEAN VA. The donor name's gifts run 2024-05-10 to 2025-10-10.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/426110"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Clean VA may abbreviate Clean Virginia Fund; committee lists 8 of 11 gifts; other filings list both names as separate givers / related: PAC's reports list 8 of 11 gifts, under four in five; Clean Virginia itself gave the fund $20,250 under its own name",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513688"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Clean Virginia groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-5bfbe7e9ab_va-cf-PAC-25-00031",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Bluegrass PAC",
+     "num": "$60,606 in 23 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Bluegrass Virginia",
+     "num": "PAC-25-00031",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/449826"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 23 gifts as payments it made ($0 of $60,606). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $40,000; POM of Virginia $25,000. The donor name's other spellings: BLUEGRASS PAC. The donor name's gifts run 2024-06-30 to 2025-06-06.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/442125"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Names match apart from Virginia; the committee's reports list none of 23 gifts, and no page ties Bluegrass Virginia to Bluegrass PAC. / unclear: Shared name, but committee lists none of 23 gifts; pages show a Bluegrass PAC but nothing links it to Bluegrass Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/449826"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Bluegrass PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-7415552631_va-cf-PAC-19-01031",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Prince William Chamber PAC",
+     "num": "$56,000 in 11 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Prince William Chamber PAC (Non-Federal)",
+     "num": "PAC-19-01031",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508935"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 5 of these 11 gifts as payments it made ($37,500 of $56,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Churchill Downs $83,000; Metro Virginia PAC $5,000; East Coast Collective $5,000; (people, together) $5,000. The donor name's gifts run 2024-12-19 to 2026-01-13.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/434879"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name matches apart from (Non-Federal), but reports list only 5 of 11 gifts, not most, so it may be a separate account. / related: Same PAC name, but the committee is marked Non-Federal and its reports list 5 of 11 gifts, so the donor likely gave through a separate account",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508935"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Prince William Chamber PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-28863feb15_va-cf-CC-23-00059",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Paul Milde",
+     "num": "$54,200 in 17 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Paul Milde (Delegate)",
+     "num": "CC-23-00059",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496949"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 8 of these 17 gifts as payments it made ($39,400 of $54,200). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Honorable Paul Vincent Milde III. Its largest givers: (people, together) $105,705; JBR Inc $25,000; Kilgore for Delegate $25,000; Terry Austin for House of Delegates $20,000. The donor name's gifts run 2024-03-20 to 2026-02-02.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/460681"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Donor name is this candidate committee's name without the added '(Delegate)'; committee's own reports list 8 of 17 gifts. / related: Same candidate's campaign and a second committee; the committee's reports list only 8 of 17 gifts and the donor gave it nothing.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496949"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Paul Milde committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-9a5fab1cea_va-cf-PAC-25-00075",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Underground to Uplift",
+     "num": "$50,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "UNDERGROUND TO UPLIFT PAC",
+     "num": "PAC-25-00075",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515234"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 2 gifts as payments it made ($15,000 of $50,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Dominion Energy $1,250,000; Locke for Senate $155,600; (people, together) $86,054; Comstock Hospitality Holdings $50,000. The donor name's gifts run 2026-08-31 to 2026-10-15.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/511996"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name matches apart from PAC, but reports list only 1 of 2 gifts ($15,000 of $50,000), not most, so it may be separate. / unclear: Identical name apart from PAC, but committee lists only $15,000 of the donor name's $50,000, so a separate giver is possible",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515234"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Underground to Uplift groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-d8985f4643_va-cf-PAC-12-00516",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Hampton Roads Business Roundtable",
+     "num": "$42,500 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Hampton Roads Business Political Action Committee",
+     "num": "PAC-12-00516",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508444"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 4 gifts as payments it made ($0 of $42,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's gifts run 2025-06-05 to 2025-10-16.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461492"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Only the shared Hampton Roads Business words link them; the donor is a public charity, and no fetched page ties this PAC to it. / unclear: Roundtable is a charity; no fetched page ties it to this PAC, and the committee lists none of the 4 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508444"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Hampton Roads Business Roundtable groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-47847d43bb_va-cf-PAC-12-00199",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Va Wine Wholesalers",
+     "num": "$41,000 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Wine Wholesalers Association Political Action Committee",
+     "num": "PAC-12-00199",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508911"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $41,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Republic National Distributing Company of Va. $226,176; BreakThru Beverage $144,414; Johnson Brothers Service Distributing Company $96,789; Virginia Imports $73,280. The donor name's other spellings: VA Wine Wholesalers. The donor name's gifts run 2024-06-27 to 2025-12-05.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/448459"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's reports list none of the 3 gifts; the only trade-association page is a search preview, so the tie is unsettled. / unclear: Name abbreviates the committee's name, but nothing opened ties it to the association, and committee lists none of 3 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508911"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Va Wine Wholesalers groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-bd4e3e33bc_va-cf-CC-12-00548",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Barry Knight",
+     "num": "$37,620 in 8 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Barry D. Knight",
+     "num": "CC-12-00548",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483343"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 4 of these 8 gifts as payments it made ($17,000 of $37,620). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Barry Dean Knight. Its largest givers: (people, together) $139,480; Dominion Political Action Committee $110,000; Rivers Portsmouth Gaming LLC $25,000; Boyd-Pamunkey Casino PAC $22,500. The donor name's gifts run 2024-04-23 to 2025-10-20.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/463374"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee paid this name $17,000 in 4 of 8 gifts, which is not most; both are committees for Barry Knight / unclear: Middle initial suggests the same committee, but the committee lists only 4 of 8 gifts, half and not most, so it is a guess",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483343"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Barry Knight committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-fbd536de82_va-cf-PAC-13-00140",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Conservative Leadership Pac",
+     "num": "$36,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Conservative Leadership Political Action Committee - State Fund",
+     "num": "PAC-13-00140",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508857"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $36,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's other spellings: Conservative Leadership Political Action Committee. The donor name's gifts run 2025-07-30 to 2025-10-14.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/472549"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee is a State Fund name; the donor name's 2 gifts are not in its reports, and no opened page ties the donor name to it. / related: Committee is named as the State Fund of Conservative Leadership PAC, and it lists none of the 2 gifts, so two groups.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508857"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Conservative Leadership PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-d0a9d10561_va-cf-CC-23-00195",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Geary Higgins",
+     "num": "$32,700 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Geary Higgins II",
+     "num": "CC-23-00195",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496193"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 6 gifts as payments it made ($24,000 of $32,700). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Geary Michael Higgins. Its largest givers: (people, together) $302,221; RSLC PAC $160,000; Dominion Energy Inc. Political Action Committee - Virginia $115,000; Michael Webert for Delegate $85,000. The donor name's gifts run 2024-04-26 to 2025-10-29.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479007"
+    },
+    {
+     "k": "The raters",
+     "v": "related: 'II' committee of the same candidate, Geary Michael Higgins; committee's own reports list only 3 of 6 gifts, so separate committees. / related: Same candidate; the 'II' committee lists 3 of 6 gifts (50%) and the donor gave it nothing, so a second committee is more likely.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496193"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Geary Higgins committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-3de6b3a36e_va-cf-PAC-12-00747",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Bankers Association",
+     "num": "$31,500 in 18 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Bankers Association PAC",
+     "num": "PAC-12-00747",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/511978"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 16 of these 18 gifts as payments it made ($26,500 of $31,500). This donor name gave nothing to the committee itself. The committee reports paying this name $1,316. The committee is a PAC committee. Its largest givers: Atlantic Union Bank $115,000; TowneBank $100,000; (people, together) $90,820; Virginia National Bank $30,000. The donor name's gifts run 2024-06-24 to 2026-11-06.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479538"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's reports list 16 of 18 gifts (89%), at least four in five, so the donor name was only short for the PAC. / same: Committee's reports list 16 of 18 gifts under this donor name as its own payments, $26,500 of $31,500, over four in five.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479538"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Bankers Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-b8c3f2cadd_va-cf-PAC-12-00637",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Hospitality & Travel",
+     "num": "$26,325 in 27 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Restaurant, Lodging & Travel Association, Inc.",
+     "num": "PAC-12-00637",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509113"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 16 of these 27 gifts as payments it made ($19,575 of $26,325). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $7,806; Bloomin Brands $5,000; Clyde's Restaurant $2,650; Silver Diner Development, LLC $1,650. The donor name's other spellings: Virginia Hospitality and Travel. The donor name's gifts run 2024-01-09 to 2026-11-30.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/409950"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Trade names overlap, but nothing shows the donor name is the association itself; committee lists 16 of 27 gifts, so this would be a guess. / related: Committee's own reports list 16 of 27 gifts (59%) under this name, below four in five, so the association also gives in its own name.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/409950"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Restaurant, Lodging & Travel Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f74f52c089_va-cf-PAC-12-00482",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Northern Virginia Chamber of Commerce PAC",
+     "num": "$23,500 in 14 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Northern Virginia Chamber Political Action Committee",
+     "num": "PAC-12-00482",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508817"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 7 of these 14 gifts as payments it made ($12,000 of $23,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Spirit of Virginia $5,000; Saul Ewing LLP $5,000; Miles & Stockbridge $2,550; Misener Innovation LLC $2,500. The donor name's other spellings: Northern Virginia Chamber of Commerce Political Action Committee; Northern Virginia Chamber Of Commerce PAC; Northern Virginia Chamber Of Commerce Pac; Northern Virginia Chamber of Commerce. The donor name's gifts run 2025-05-21 to 2026-06-01.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483312"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Donor name mixes the chamber's plain name with the PAC name; committee lists only 7 of 14 gifts, so unclear whether the chamber gives directly. / related: Chamber's PAC; its reports list 7 of 14 gifts (50%), well under the 80% line, so the chamber also gives in its own name.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508817"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Northern Virginia Chamber of Commerce groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-8ebd978bcc_va-cf-PAC-12-00152",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Hospital & Healthcare Association HosPAC",
+     "num": "$20,000 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Hospital & Healthcare Association PAC",
+     "num": "PAC-12-00152",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/512706"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 4 gifts as payments it made ($15,000 of $20,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $634,497; HCA for Good Government $30,000; Friends of Ballad Health PAC $19,223; Friends of Mountain States $8,922. The donor name's gifts run 2025-12-31 to 2026-09-28.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/478699"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Donor name is the same association PAC under its HosPAC label; committee's own reports list 3 of 4 gifts written under it, most of them. / related: Association's PAC; its reports list 3 of 4 gifts (75%), under the 80% line, so the association also gives in its own name.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/512706"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Hospital and Healthcare Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-25b404ca0f_va-cf-CC-23-00140",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Emily Brewer",
+     "num": "$18,500 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Emily Jordan",
+     "num": "CC-23-00140",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496782"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 2 gifts as payments it made ($1,500 of $18,500). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Emily Jordan. Its largest givers: Sports Betting Alliance $111,000; Dominion Energy Inc Political Action Committee - Virginia $100,000; (people, together) $25,962; VA Operators for Skill $11,750. The donor name's gifts run 2024-01-05 to 2025-01-07.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436414"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Same first name but different surnames, Brewer and Jordan; nothing checked shows they are one candidate, and committee lists 1 of 2 gifts. / unclear: Different candidate surnames (Brewer, Jordan); nothing checked shows they are one person, so the question cannot be settled.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436414"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Friends of Emily Brewer groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f025e990f2_va-cf-CC-22-00150",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Earley for Delegate",
+     "num": "$18,500 in 10 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Earley for Delegate II",
+     "num": "CC-22-00150",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/476268"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 10 gifts as payments it made ($2,000 of $18,500). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mark L. Earley Jr.. Its largest givers: (people, together) $178,955; Dominion Energy Inc. PAC Virginia $122,500; Moving Mountains PAC $107,000; Kilgore for Delegate $75,000. The donor name's other spellings: EARLEY FOR DELEGATE. The donor name's gifts run 2024-03-27 to 2025-09-04.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/417899"
+    },
+    {
+     "k": "The raters",
+     "v": "related: 'II' committee of the same candidate, Mark L. Earley Jr.; committee's own reports list only 2 of 10 gifts, so separate committees. / related: Same candidate; the 'II' committee lists only 2 of 10 gifts and the donor gave it nothing, so a second committee is more likely.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/476268"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Mark Earley committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-cd41c09607_va-cf-PAC-12-00152",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Healthcare Association",
+     "num": "$17,500 in 5 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Hospital & Healthcare Association PAC",
+     "num": "PAC-12-00152",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/512706"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 5 gifts as payments it made ($2,500 of $17,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $634,497; HCA for Good Government $30,000; Friends of Ballad Health PAC $19,223; Friends of Mountain States $8,922. The donor name's gifts run 2024-11-22 to 2026-04-14.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496872"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Short form of the association's name; committee lists 1 of 5 gifts, below four in five, so the association also gives in its own name. / related: Committee's reports list 1 of 5 gifts, under four in five, so the association gives in its own name too.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496872"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Hospital & Healthcare Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-cb30e75998_va-cf-CC-16-00223",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Addison for Council",
+     "num": "$16,500 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Addison for City Council",
+     "num": "CC-16-00223",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/395924"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $16,500). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mr Andreas D Addison. Its largest givers: (people, together) $1,450; Richmond Realtors Political Action Committee $1,000. The donor name's gifts run 2024-02-16 to 2024-02-16.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/398156"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name matches candidate Addison only by surname; committee lists none of the donor name's one gift and nothing ties that name to this candidate / unclear: Shares the name Addison, but the committee lists none of its 1 gift and the donor name's candidate is not shown",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/395924"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Addison for Council groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-8643a60041_va-cf-CC-23-00138",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Baxter Ennis",
+     "num": "$16,000 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Baxter Ennis II",
+     "num": "CC-23-00138",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/437993"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 4 of these 4 gifts as payments it made ($16,000 of $16,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Ned Baxter Ennis. Its largest givers: Dominion Energy Inc. Political Action Committee $2,500; Betting on VA Jobs PAC $2,500; VA Society of Anesthesiologists PAC $1,500; McGuireWoods $1,000. The donor name's other spellings: Friends Of Baxter Ennis. The donor name's gifts run 2025-02-19 to 2025-03-06.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436419"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's reports list all 4 gifts under this name, but the II suffix suggests a second candidate committee; no page settles it. / same: Committee's reports list all four gifts under this donor name as its own payments, $16,000 of $16,000.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436419"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Friends of Baxter Ennis groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-085300c48c_va-cf-PAC-12-00545",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "ActBlue",
+     "num": "$15,466 in 23 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "ActBlue Virginia",
+     "num": "PAC-12-00545",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515610"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 23 gifts as payments it made ($0 of $15,466). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $63,335,354; CONNOLLY FOR CONGRESS $25,000; FRIENDS OF MONTY MASON $12,500; LOUDOUN CAREER FIREFIGHTERS PAC $11,500. The donor name's other spellings: ActBlue LLC. The donor name's gifts run 2024-12-01 to 2026-09-23.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/427993"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Near-identical names, but committee lists none of 23 gifts and no opened page ties ActBlue Virginia to the national ActBlue. / unclear: ActBlue is a national PAC and platform, but no page says ActBlue Virginia is its state arm; committee lists 0 of 23 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/427993"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “ActBlue groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-fb405f6501_va-cf-PAC-22-00064",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Charitable Gaming Association",
+     "num": "$15,000 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Charitable Gaming PAC",
+     "num": "PAC-22-00064",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508322"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 6 gifts as payments it made ($0 of $15,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $6,100. The donor name's gifts run 2025-06-04 to 2026-01-12.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/468756"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Shared Charitable Gaming words only; the association is a lobbying client, but no page ties this PAC to it, and the committee lists none of the 6 gifts. / unclear: Gaming association may exist, but no page or filing ties its name to this PAC; committee lists none of the 6 gifts",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508322"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Charitable Gaming Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-811294564b_va-cf-PAC-12-00252",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Manufacturers Association",
+     "num": "$14,850 in 23 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Manufacturers Association Political Action Committee",
+     "num": "PAC-12-00252",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513021"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 19 of these 23 gifts as payments it made ($11,100 of $14,850). This donor name gave nothing to the committee itself. The committee reports paying this name $16,768. The committee is a PAC committee. Its largest givers: (people, together) $57,175; Stihl $7,500; FS Sustainability Solutions $5,000; Advansix inc Political Action Committee $5,000. The donor name's gifts run 2024-01-05 to 2025-12-18.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/478180"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's own reports list 19 of 23 gifts under the donor name, four in five or more, so the donor name was only short for the PAC. / same: Committee's reports list 19 of 23 gifts under the donor name, four in five or more, so the PAC is the association's own name.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/478180"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Manufacturers Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-be052c7b44_va-cf-CC-22-00099",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Nick Hagen for Roanoke",
+     "num": "$14,270 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Nick for Roanoke",
+     "num": "CC-22-00099",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/396787"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 4 gifts as payments it made ($0 of $14,270). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Nicolas Shawn Hagen. It lists no givers in 2024 to 2026. The donor name's gifts run 2024-09-16 to 2024-10-28.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/431231"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Candidate's campaign and another committee of the same candidate; the committee's reports list none of the donor name's 4 gifts. / related: Candidate committees of the same candidate; committee lists none of the 4 gifts, so separate committees are more likely than one name",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/396787"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Nicolas Shawn Hagen committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-23684d2c2d_va-cf-PAC-12-00887",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Tusk & Trunk Club",
+     "num": "$13,000 in 10 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Tusk and Trunk",
+     "num": "PAC-12-00887",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508620"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 10 gifts as payments it made ($500 of $13,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $63,184; ESG Enterprises, Inc. $1,625; RKAuto.com $1,000; Schoenfeld Realty $875. The donor name's other spellings: Tusk and Trunk Club. The donor name's gifts run 2024-12-20 to 2026-03-13.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/446461"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee lists 1 of 10 gifts; the club's site never mentions a PAC, and a separate Tusk and Trunk newsletter also appears. / unclear: Club name matches, but committee lists only 1 of 10 gifts, and the club page shows no link to this committee.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508620"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Tusk & Trunk Club groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c2272b2a0b_va-cf-CC-12-00286",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Wright for Delegate",
+     "num": "$12,250 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Tommy Wright for Delegate",
+     "num": "CC-12-00286",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/491633"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 4 gifts as payments it made ($12,000 of $12,250). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mr. Thomas Cole Wright Jr. Its largest givers: (people, together) $8,450; Morgan Lumber Company $2,000; Kenbridge Construction Company, Inc. $2,000; The Williams Companies, Inc. $2,000. The donor name's other spellings: Wright For Delegate. The donor name's gifts run 2024-04-10 to 2026-04-07.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/460681"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's own reports list 3 of 4 gifts under the donor name, which is the same candidate's name without the first name. / related: Both are committees for Thomas Cole Wright Jr.; the committee's reports show 3 of 4 payments to the donor name, so they are separate.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/460681"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Thomas Cole Wright Jr. committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-79273ee6aa_va-cf-PAC-22-00034",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "VA Operators of Skill",
+     "num": "$12,000 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "VA Operators for Skill",
+     "num": "PAC-22-00034",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509474"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 4 gifts as payments it made ($6,000 of $12,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: POM of Virginia, LLC $1,099,000; (people, together) $232,100; East Coast Amusements LLC $67,500; Queen of Virginia Skill $62,500. The donor name's gifts run 2024-05-07 to 2026-04-27.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/407940"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name differs by one word (of/for); committee's own reports list only 2 of 4 gifts, so a typo and a separate group cannot be told apart. / unclear: Only 'of' and 'for' differ, but the committee's reports list 2 of 4 gifts, not most, so the link is a guess.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/407940"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “VA Operators of Skill groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f2f4f6af0f_va-cf-CC-22-00192",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Turpin for Senate 22",
+     "num": "$11,746 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Cheryl Turpin for VA Senate 22",
+     "num": "CC-22-00192",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/400538"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $11,746). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Honorable Cheryl B Turpin. It lists no givers in 2024 to 2026. The donor name's gifts run 2024-05-07 to 2024-05-07.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/404240"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Names match in form, but the committee lists none of its one gift, and nothing ties 'Turpin for Senate 22' to this candidate. / related: Both are Senate 22 committees for Cheryl B. Turpin; the committee's reports list none of the donor name's one gift, so they are separate.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/404240"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Cheryl B. Turpin committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-3501592fc4_va-cf-PAC-12-00637",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Hospitality and Travel Association Inc.",
+     "num": "$11,500 in 5 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Restaurant, Lodging & Travel Association, Inc.",
+     "num": "PAC-12-00637",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509113"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 4 of these 5 gifts as payments it made ($11,000 of $11,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $7,806; Bloomin Brands $5,000; Clyde's Restaurant $2,650; Silver Diner Development, LLC $1,650. The donor name's other spellings: Virginia Hospitality & Travel Association Inc.; Virginia Hospitality & Travel Association, Inc. The donor name's gifts run 2024-06-20 to 2026-06-05.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/409223"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Names differ beyond PAC (Restaurant Lodging versus Hospitality); committee lists 4 of 5 gifts but no filing or page ties the two / same: Committee's own reports list 4 of these 5 gifts (80%), so the association's name was short for its PAC",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509113"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Hospitality and Travel Association Inc. groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-3c8a0897fb_va-cf-PAC-12-00056",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Sheriffs Assn",
+     "num": "$11,500 in 5 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Sheriffs' Association Political Action Committee",
+     "num": "PAC-12-00056",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508129"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 5 of these 5 gifts as payments it made ($11,500 of $11,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Virginia Sheriffs' Association, Inc. $316,000. The donor name's gifts run 2024-04-08 to 2025-03-28.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/433445"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's own reports list all 5 of 5 gifts under the donor name; the name differs only by 'Political Action Committee'. / same: The committee's reports list all 5 of the 5 gifts under this name ($11,500), so the donor name is short for the PAC.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508129"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Sheriffs Assn groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-65eb928f8b_va-cf-PAC-23-00027",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Roanoke Valley Democratic Women",
+     "num": "$11,250 in 14 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Roanoke Valley Democratic Women (RVDW)",
+     "num": "PAC-23-00027",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510108"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 5 of these 14 gifts as payments it made ($3,750 of $11,250). This donor name gave nothing to the committee itself. The committee reports paying this name $100. The committee is a PAC committee. Its largest givers: (people, together) $27,182; Friends of Sam Rasoul $500; LaFountain for Roanoke $250. The donor name's other spellings: ROANOKE VALLEY DEMOCRATIC WOMEN. The donor name's gifts run 2024-09-18 to 2026-09-23.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/464995"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name is the PAC's full name per its website, but committee lists only 5 of 14 gifts and paid this name $100 / unclear: Name is the PAC's name plus an acronym, but the committee lists only 5 of 14 gifts and paid the name $100; not settled.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510108"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Roanoke Valley Democratic Women groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-6597a11afe_va-cf-CC-21-00184",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Jason Ballard for Delegate",
+     "num": "$11,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Ballard for Delegate",
+     "num": "CC-21-00184",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/495134"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 1 gifts as payments it made ($11,000 of $11,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Jason S. Ballard. Its largest givers: Dominion Energy Inc. Political Action Committee $180,000; (people, together) $21,575; Shelor Motor Mile, Inc. $15,000; Virginia Trial Lawyers PAC $13,500. The donor name's gifts run 2025-09-30 to 2025-09-30.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/460681"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Donor name is the candidate's name plus 'for Delegate'; committee's own reports list its only gift ($11,000 of $11,000) under it. / related: Both are campaign committees for Jason S. Ballard; the committee's reports show it paid the donor-name entity $11,000, so they are separate.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/460681"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Jason S. Ballard committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-b08a7c9096_va-cf-PAC-12-00063",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Universal Leaf Tobacco Company PAC (State)",
+     "num": "$10,511 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Universal Leaf Tobacco Company Incorporated Political Action Committee (State)",
+     "num": "PAC-12-00063",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508236"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $10,511). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Universal Leaf Tobacco Co. Inc $90,000. The donor name's gifts run 2024-04-30 to 2025-04-29.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/401293"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Both names read as the same state PAC, but the committee's reports list none of the donor name's 3 gifts, and that count does not settle it. / unclear: Same PAC name with Incorporated spelled out, yet the committee lists none of the donor's 3 gifts; one or two registrations cannot be told apart",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508236"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Universal Leaf Tobacco Company PAC (State) groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c9231eeb67_va-cf-CC-23-00416",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Lamont Bagby",
+     "num": "$10,500 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Lamont",
+     "num": "CC-23-00416",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496694"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 4 gifts as payments it made ($2,500 of $10,500). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Lamont Bagby. Its largest givers: Dominion Energy PAC $100,000; (people, together) $34,803; Comstock Hospitality Holdings $30,000; Sports Betting Alliance $25,000. The donor name's gifts run 2024-06-24 to 2025-09-18.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/414648"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Donor name is the same candidate's committee name without the surname; committee's own reports list only 1 of 4 gifts, so separate committees. / unclear: 'Friends of Lamont' gives only a first name, so it may be another committee or person; the committee lists 1 of 4 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496694"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Lamont Bagby committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-2f78ba33e6_va-cf-PAC-22-00023",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "CP&O Virginia",
+     "num": "$10,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "CP&O Virginia Political Action Committee",
+     "num": "PAC-22-00023",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509182"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 2 gifts as payments it made ($10,000 of $10,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: CP&O LLC $95,000. The donor name's gifts run 2024-10-18 to 2025-09-29.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436984"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's reports list both gifts ($10,000 of $10,000), so the donor name is short for the PAC. / same: Committee's reports list all 2 of 2 gifts, 100 percent, so the donor name is short for the PAC.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509182"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “CP&O Virginia groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-6ad2c3837e_va-cf-OSPC-19-00001",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "End Citizens United",
+     "num": "$10,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "End Citizens United Non-Federal",
+     "num": "OSPC-19-00001",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/454710"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 2 gifts as payments it made ($5,000 of $10,000). This donor name gave nothing to the committee itself. The committee is a out-of-state PAC committee. Its largest givers: (people, together) $148,545. The donor name's gifts run 2025-07-29 to 2025-08-13.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/454586"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee is the Non-Federal arm of the same name; it lists 1 of 2 gifts, so the donor name also gives in its own name / unclear: Committee name is the donor name plus Non-Federal, but the committee lists only 1 of 2 gifts and nothing here shows how the two groups connect.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/454710"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “End Citizens United groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a111aa7108_va-cf-PAC-12-00383",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Home Builders Association of VA",
+     "num": "$10,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Home Builders Association of Richmond, Builders PAC",
+     "num": "PAC-12-00383",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/515245"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $10,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Home Building Association of Richmond $51,138; (people, together) $18,020; Stylecraft Homes $14,000; Schell Brothers $12,500. The donor name's gifts run 2025-02-25 to 2025-11-21.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/448119"
+    },
+    {
+     "k": "The raters",
+     "v": "related: State association has 14 local associations in its federation; committee lists none of its 2 gifts under the state name. / related: State association's page lists 14 local HBAs; the Richmond committee's reports list none of the donor name's 2 gifts, so they are separate but tied.",
+     "url": "https://hbav.com/about/"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Home Builders Association of Virginia groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-cbe88db47c_va-cf-PP-12-00587",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Loudoun County Democratic Committee State Election",
+     "num": "$10,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Loudoun County Democratic Committee",
+     "num": "PP-12-00587",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/507605"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 1 gifts as payments it made ($10,000 of $10,000). This donor name gave nothing to the committee itself. The committee is a party committee. Its largest givers: (people, together) $102,107; Friends of Russet Perry $6,500; Energized for Change PAC $5,000; Run Everywhere $5,000. The donor name's gifts run 2025-10-07 to 2025-10-07.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/476292"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's own reports list its only gift ($10,000 of $10,000) under the donor name; the donor name adds only 'State Election'. / related: Committee's reports show it paid this State Election account $10,000; the name ties it to the same county party.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/476292"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Loudoun County Democratic Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-d6938f8644_va-cf-PP-12-00088",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Republican Committee Virginia House",
+     "num": "$10,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "House Republican Campaign Committee",
+     "num": "PP-12-00088",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513115"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $10,000). This donor name gave nothing to the committee itself. The committee is a party committee. Its largest givers: GOPAC Election Fund $200,000; Community-Owned Power PAC $85,000; Michael Webert for Delegate $78,000; Dominion Energy Inc. Political Action Committee VA $75,000. The donor name's gifts run 2025-07-14 to 2025-07-14.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/452650"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Words are scrambled; the committee lists none of the 1 gift under this name, and no page ties it to the House Republican Campaign Committee. / unclear: Scrambled name, but no page ties it to this committee, and the committee lists none of the donor's one gift.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513115"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Republican Committee Virginia House groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-ba22fa3b10_va-cf-PP-12-00505",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "VA 6th District Republican Committee",
+     "num": "$9,000 in 5 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "6Th Congressional District Republican Committee",
+     "num": "PP-12-00505",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508504"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 5 gifts as payments it made ($250 of $9,000). This donor name gave nothing to the committee itself. The committee is a party committee. Its largest givers: LHM Revocable Trust UAD $51,250; (people, together) $21,134; Botetourt County Republican Committee $3,532; Rockingham County Republican Committee $1,700. The donor name's other spellings: Va 6th District Republican Committee. The donor name's gifts run 2024-10-05 to 2025-08-08.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/454037"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name variants fit one district party body, but the committee's reports list only 1 of the 5 donor-name gifts, so the filings do not settle it. / same: Press release is by the 6th Congressional District Republican Committee of Virginia, the same body under the donor name's spelling",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508504"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “VA 6th District Republican Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-d38fb9eacb_va-cf-PP-12-00458",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "10th Congressional District Republican Committee",
+     "num": "$8,988 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "10th District Republican Congressional Committee",
+     "num": "PP-12-00458",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509217"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $8,988). This donor name gave nothing to the committee itself. The committee is a party committee. Its largest givers: (people, together) $62,440; Citizens for Virginia Fund $7,500; Friends of Geary Higgins $1,200; Belmont Republicans Club $703. The donor name's gifts run 2026-04-24 to 2026-04-24.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/493388"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Same district and party with words reordered; committee's reports list none of the one gift and no page ties the two registered names / unclear: Names nearly match, but the committee lists none of the 1 gift and nothing ties the donor name to this committee's filings",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509217"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “10th Congressional District Republican Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-34dddbc8ff_va-cf-PAC-12-00152",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Hospital & Healthcare Assoc HOSPAC",
+     "num": "$8,500 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Hospital & Healthcare Association PAC",
+     "num": "PAC-12-00152",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/512706"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 2 gifts as payments it made ($3,500 of $8,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $634,497; HCA for Good Government $30,000; Friends of Ballad Health PAC $19,223; Friends of Mountain States $8,922. The donor name's gifts run 2024-01-09 to 2025-07-14.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479792"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's reports list 1 of 2 gifts, under four-fifths; the association gives in its own name, so it is the parent of the PAC. / unclear: HOSPAC reads as the association's PAC, but the committee lists only 1 of 2 gifts, so which group made the other gift is not settled.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479792"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Hospital & Healthcare Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-ff59857591_va-cf-PAC-12-00560",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Northern Virginia Realtors Political Act",
+     "num": "$8,500 in 7 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Northern Virginia Realtors Political Action Committee",
+     "num": "PAC-12-00560",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510115"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 7 gifts as payments it made ($2,000 of $8,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $256,032; NORTHERN VIRGINIA ASSOCIATION OF REALTORS $22,500; Interstate Moving Relocation L $3,100; KVS Title, LLC $2,000. The donor name's other spellings: Northern Virginia Realtors Political ACT. The donor name's gifts run 2024-05-07 to 2026-10-14.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/404293"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Typing mistake: Political Act for Political Action, with the rest of the committee's name matching exactly. / related: NVRPAC is the political arm of the Northern Virginia Realtors association; committee's reports list 2 of 7 gifts, under four in five",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510115"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Northern Virginia Realtors groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-e509907758_va-cf-CC-25-00373",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Catell for Falmouth",
+     "num": "$8,250 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Catell for Falmouth Supervisor",
+     "num": "CC-25-00373",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/494141"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 2 gifts as payments it made ($3,750 of $8,250). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Michael Anthony Catell. Its largest givers: (people, together) $14,755; Friends of Paul Milde $1,000; Friends of Tara Durant $500; Bohmke for Supervisor $485. The donor name's gifts run 2025-09-15 to 2025-10-22.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/460681"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's reports list 1 of 2 gifts, not most; the office suffix suggests one campaign, but no page or fuller filing settles it. / same: Same candidate's campaign name with one word added; the committee's reports list one of the two gifts as its own payment.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/460681"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Catell for Falmouth groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-91ba56b1eb_va-cf-PAC-19-00328",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Energized for Change",
+     "num": "$7,550 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Energized for Change PAC",
+     "num": "PAC-19-00328",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/482928"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 12 gifts as payments it made ($0 of $7,550). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Eileen Filler-Corn for Delegate $80,000. The donor name's other spellings: Energized For Change; Energized for change. The donor name's gifts run 2024-01-08 to 2026-12-08.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436668"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Names match apart from PAC, but the committee's reports list none of the 12 gifts and no page ties the two. / unclear: Name differs only by PAC, but committee's reports list none of the 12 gifts, so a separate group is possible.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/482928"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Energized for Change groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-91ba56b1eb_va-cf-PAC-25-00056",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Energized for Change",
+     "num": "$7,550 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Energized for Change VA",
+     "num": "PAC-25-00056",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/473436"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 12 gifts as payments it made ($0 of $7,550). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Energized for Change PAC $100,000; Eileen Filler-Corn for Delegate $100,000. The donor name's other spellings: Energized For Change; Energized for change. The donor name's gifts run 2024-01-08 to 2026-12-08.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436668"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Names match, but the committee lists none of 12 gifts and a same-named PAC gave it $100,000; the filings do not settle whether one group or two. / related: Energized for Change PAC gave this committee $100,000, a money tie between two groups; the committee lists none of the 12 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436668"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Energized for Change groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c54647e8d3_va-cf-PP-23-00004",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Gloucester County Republican Committee",
+     "num": "$7,533 in 9 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Gloucester County Republican Party",
+     "num": "PP-23-00004",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508519"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 4 of these 9 gifts as payments it made ($3,675 of $7,533). This donor name gave nothing to the committee itself. The committee is a party committee. Its largest givers: (people, together) $41,202; McDougle for Virginia $1,750; Trustbuilders Law Group $1,000; Trustbuilders Planning Group $1,000. The donor name's gifts run 2024-02-14 to 2025-11-11.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/451355"
+    },
+    {
+     "k": "The raters",
+     "v": "same: The 2018 official call uses both names for one local body: 'Gloucester County Republican Committee' and 'Gloucester County Republican Party'. / same: The county party's official call uses both names for the same Gloucester County committee of the Republican Party of Virginia.",
+     "url": "https://www.va01republicans.org/wp-content/uploads/2018/01/GLOUCESTER-OFFICIAL-CALL_PARTY-CANVASS-2018_FINAL.pdf"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Gloucester County Republican Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-df8b8322da_va-cf-PAC-12-00543",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "American Electric Power Company - VA Committee for Responsible Government",
+     "num": "$7,500 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "The American Electric Power Company - Virginia - Committee for Responsible Government",
+     "num": "PAC-12-00543",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508286"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 4 gifts as payments it made ($5,500 of $7,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: American Electric Power $725,000; (people, together) $7,580. The donor name's other spellings: The American Electric Power Company - VA Committee for Responsible Government. The donor name's gifts run 2024-09-25 to 2026-10-29.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/437011"
+    },
+    {
+     "k": "The raters",
+     "v": "Not put to the raters: the rule stopped this merge because a name in the donor's group paid the committee."
+    },
+    {
+     "k": "Suggested",
+     "v": "related: one name in the donor's group paid the committee"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “American Electric Power Company - VA Committee for Responsible Government groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-3738269a9b_va-cf-PAC-12-00093",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Credit Union Association",
+     "num": "$7,250 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Credit Union Political Action Committee",
+     "num": "PAC-12-00093",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/512408"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 5 of these 6 gifts as payments it made ($4,750 of $7,250). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $159,638; Affiliates Consolidated Services $100,000; UVA Community Credit Union $10,000; HOMEBASE CU $8,170. The donor name's gifts run 2024-05-20 to 2025-11-09.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/464359"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's own reports list 5 of the 6 gifts under the donor name, four in five or more, so the PAC name was only short. / same: The committee lists 5 of the 6 gifts (83%), four in five or more, so the donor name was only short for the PAC.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/512408"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Credit Union Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-ac0d686f72_va-cf-CC-23-00831",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "for Senate Christie New Craig",
+     "num": "$7,035 in 10 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Christie New Craig for Senate",
+     "num": "CC-23-00831",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497533"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 5 of these 10 gifts as payments it made ($4,150 of $7,035). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Christie New Craig. Its largest givers: Dominion Energy $147,500; Sports Betting Alliance $111,000; (people, together) $57,208; VA Operators For Skill $29,000. The donor name's gifts run 2024-01-17 to 2026-06-12.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/429259"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Same candidate's name in reverse order; the committee lists 5 of 10 gifts, half, which does not settle same campaign or another committee. / unclear: Same candidate name in reverse order, but committee lists just 5 of 10 gifts, so one campaign or two is not settled.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497533"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “for Senate Christie New Craig groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-7237615f4c_va-cf-CC-23-02436",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Abigail Spanberger for Governor",
+     "num": "$6,526 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Spanberger for Governor",
+     "num": "CC-23-02436",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479103"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 2 gifts as payments it made ($4,026 of $6,526). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Abigail Spanberger. Its largest givers: (people, together) $31,825,766; DGA Action $10,700,000; Clean Virginia Fund $1,185,000; VoteVets Federal PAC $512,500. The donor name's gifts run 2025-03-13 to 2025-11-26.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479837"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Same 'for Governor' campaign name with the candidate's first name added; committee lists 1 of 2 gifts, a weaker count. / related: Second committee under the candidate's full name; the committee lists only 1 of the donor name's 2 gifts.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/479103"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Abigail Spanberger committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-e6b3e27a4b_va-cf-PAC-12-00543",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "American Electric Power Company of Virginia Committee for Responsible Government",
+     "num": "$6,500 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "The American Electric Power Company - Virginia - Committee for Responsible Government",
+     "num": "PAC-12-00543",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508286"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $6,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: American Electric Power $725,000; (people, together) $7,580. The donor name's gifts run 2024-12-30 to 2026-01-12.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/495300"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's reports list 0 of the 2 gifts under this name; the name matches but nothing settles that it is the committee. / unclear: Name variant of the committee, but the committee lists 0 of 2 of these gifts and no page settles the tie.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/495300"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “American Electric Power Company of Virginia Committee for Responsible Government groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-8062d118fe_va-cf-CC-20-00242",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "WHITAKER FOR CITY COUNCIL",
+     "num": "$6,428 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "MARK M. WHITAKER FOR CITY COUNCIL",
+     "num": "CC-20-00242",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513735"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $6,428). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate MARK MICAIAH WHITAKER. Its largest givers: DON SCOTT FOR VIRGINIA $15,000; VIRGINIA FUTURE GENERATIONS PAC $10,000; (people, together) $4,150; INTERNATIONAL LONGSHOREMAN'S ASSOCIATION LOCAL 1248 $1,920. The donor name's gifts run 2026-11-20 to 2026-11-20.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513736"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Donor name lacks the candidate's middle name; no page opened and committee lists none of the 1 gift, so the same-candidate link is unproven. / unclear: Same surname and office with a middle name, but the committee's reports list none of the single $6,428 gift, so the tie is a guess.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513735"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “WHITAKER FOR CITY COUNCIL groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-cf1139d6e5_va-cf-PAC-20-00017",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Way to Lead PAC",
+     "num": "$6,000 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Way to Lead Virginia",
+     "num": "PAC-20-00017",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/413046"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $6,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's gifts run 2025-05-22 to 2025-08-26.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/454880"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Same brand, but pages show only a national hybrid PAC with that name; no page ties Way to Lead Virginia to it. / unclear: Shared words; committee lists none of the 3 gifts and no page ties Way to Lead Virginia to the national Way to Lead PAC",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/413046"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Way to Lead PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-4580f23937_va-cf-CC-13-00560",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "FRIENDS OF SAM RASOUL",
+     "num": "$5,553 in 10 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Sam Rasoul for Delegate",
+     "num": "CC-13-00560",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/494717"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 10 gifts as payments it made ($1,000 of $5,553). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mr Sam Rasoul. Its largest givers: (people, together) $426,632; Virginia Legislative Black Caucus $12,000; Mid-Atlantic Laborers Political Education Fund $2,500; Roanoke Valley Democratic Women $500. The donor name's other spellings: Friends of Sam Rasoul. The donor name's gifts run 2025-06-11 to 2026-09-01.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/448950"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Candidate's campaign and another committee for the same candidate; the committee's reports list only 1 of the donor name's 10 gifts. / related: Same candidate's campaign names; committee's reports list 1 of 10 gifts, so separate committees are more likely than one name",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/494717"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Sam Rasoul committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-1ec03d6da1_va-cf-PAC-15-00878",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Commonwealth Sportsmen's Alliance",
+     "num": "$5,500 in 10 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Commonwealth Sportsmen's Alliance PAC, Inc.",
+     "num": "PAC-15-00878",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513198"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 5 of these 10 gifts as payments it made ($2,500 of $5,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $23,707; HomeTurf Landscape Inc. $10,000; Tidewater Fox Hunter Association $8,163; Whitetail Rivers Hunt Club $7,190. The donor name's gifts run 2024-01-05 to 2025-10-01.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/431185"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Page calls Commonwealth Sportsmen's Alliance, Inc. a Virginia PAC, so the name is the committee's own; committee lists half the gifts. / unclear: A page calls the Alliance a political action committee, but the committee lists only 5 of its 10 gifts, under four in five.",
+     "url": "https://vahda.net/about-us/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Commonwealth Sportsmen's Alliance groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-cee81db4d1_va-cf-PAC-12-00071",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Commissioner of Revenue",
+     "num": "$5,375 in 18 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Commissioner of Revenue Political Action Committee",
+     "num": "PAC-12-00071",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508255"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 18 gifts as payments it made ($0 of $5,375). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $42,202; Truist Bank $222; Idea Stage $125. The donor name's gifts run 2024-01-09 to 2026-04-16.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/448955"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Generic office title, not a named group; committee lists none of its 18 gifts, so no tie to a specific office is settled. / unclear: Donor is an office title, not a group; the committee lists none of its 18 gifts, and no page ties them.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508255"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Commissioner of Revenue groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-283914f22b_va-cf-CC-19-00211",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Morrissey for Senate",
+     "num": "$5,345 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Morrissey for State Senate 16 Committee",
+     "num": "CC-19-00211",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/489653"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 4 gifts as payments it made ($350 of $5,345). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mr. Joseph D Morrissey. Its largest givers: (people, together) $1,000. The donor name's other spellings: Morrissey For Senate. The donor name's gifts run 2024-09-18 to 2026-06-26.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/495301"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Both are Morrissey Senate campaign names; committee names candidate Joseph D Morrissey and lists 1 of 4 gifts under the donor name. / related: Same surname and Senate race; the committee of Joseph D. Morrissey lists 1 of 4 gifts under the donor name, so two groups are more likely.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/489653"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Joseph D. Morrissey committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-1b0a466a27_va-cf-PAC-12-00929",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Ed-U-Serv Political Action Committee",
+     "num": "$5,060 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Ed-U-Serv Politicl Action Committee",
+     "num": "PAC-12-00929",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/440131"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $5,060). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's gifts run 2025-02-05 to 2025-02-05.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/440153"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Only a typo apart, but the committee's reports list none of the single gift, and the preview page is for a different committee. / unclear: Typo Politicl suggests one committee, but committee's reports list none of the 1 gift, which points to two groups.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/440131"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Ed-U-Serv Political Action Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-10aae45c39_va-cf-PAC-12-01483",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Main Street Homes",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Main Street Virginia Political Action Committee",
+     "num": "PAC-12-01483",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508304"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $5,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $5,000; Dunlap Bennett and Ludwig PLLC $5,000; IDI Project Management, LC $500. The donor name's gifts run 2025-05-28 to 2025-05-28.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/452271"
+    },
+    {
+     "k": "The raters",
+     "v": "different: Only the common words Main Street are shared; no filing or page ties the homebuilder to this PAC; committee lists none of the donor's gift / unclear: Shares only 'Main Street'; the committee lists none of its 1 gift and no filing or page ties this PAC to the homebuilder",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508304"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Main Street Homes groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-272823007a_va-cf-PAC-22-00091",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "VA Maritime Association",
+     "num": "$5,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Virginia Maritime Association Political Action Committee",
+     "num": "PAC-22-00091",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513189"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 2 gifts as payments it made ($5,000 of $5,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Hampton Roads Shipping Association $278,350; via VMA Merchant Account $47,891; Virginia Maritime Association $30,270; CP&O LLC $16,505. The donor name's gifts run 2024-09-20 to 2025-07-24.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/429954"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Abbreviated association name for its own PAC; the committee's reports list both of the donor name's gifts ($5,000 of $5,000). / same: Committee's reports list both of the 2 gifts as its own payments (100%), so the donor name was only short for the PAC",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/513189"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “VA Maritime Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-6adff2667e_va-cf-CC-18-00537",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Ghazala Hashmi for Virginia",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Ghazala Hashmi",
+     "num": "CC-18-00537",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/493668"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $5,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Ghazala Firdous Hashmi. Its largest givers: (people, together) $115,752; Clean Virginia Fund $45,000; Virginia Hospital Shared Services Corporation $22,500; Virginia Hospital & Healthcare Association $17,500. The donor name's gifts run 2025-07-01 to 2025-07-01.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/454384"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee is Ghazala Firdous Hashmi's candidate committee; the donor name is another campaign name, and the committee lists none of its gift. / related: Committee lists none of the 1 gift and both names carry Ghazala Hashmi, so the candidate's other committee is likely.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/493668"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Ghazala Hashmi committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-d3c3ee01c0_va-cf-PAC-12-00255",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Planned Parenthood Of Florida",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Planned Parenthood Virginia PAC",
+     "num": "PAC-12-00255",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/508284"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $5,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Planned Parenthood Action Fund, Inc. $500,000; Virginia Plus PAC $400,000; (people, together) $329,689; Planned Parenthood Action Fund Inc. $150,000. The donor name's gifts run 2026-06-05 to 2026-06-05.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/507825"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Virginia PAC is a Planned Parenthood affiliate; the Florida name is the same national name in another state; donor gave the committee nothing. / unclear: Page calls the Virginia PAC a Planned Parenthood affiliate but never mentions Florida; committee lists none of the one gift.",
+     "url": "https://join.mobilize.us/case-studies/planned-parenthood-va-pac/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Planned Parenthood groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-dc7717796c_va-cf-PAC-23-00023",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "COMPETITIVE ADVANTAGE PAC",
+     "num": "$5,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Competitive Advantage",
+     "num": "PAC-23-00023",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/413108"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $5,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in 2024 to 2026. The donor name's other spellings: Competitive Advantage PAC. The donor name's gifts run 2024-12-31 to 2024-12-31.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/427963"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name matches apart from PAC, but committee lists none of its 2 gifts and no givers, so a tie would be a guess / unclear: Names match apart from PAC, but the committee lists none of the donor name's 2 gifts and nothing else was looked up.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/413108"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “COMPETITIVE ADVANTAGE PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  }
+ ]
+}

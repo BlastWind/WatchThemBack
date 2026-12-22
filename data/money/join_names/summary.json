@@ -1,0 +1,13 @@
+{
+ "name": "join-names-us-va-2026-12-22",
+ "items": 221,
+ "agreed": 192,
+ "disagreed": 29,
+ "agreed_by_value": {
+  "related": 95,
+  "same": 60,
+  "different": 10,
+  "unclear": 27
+ },
+ "blind_test": {}
+}

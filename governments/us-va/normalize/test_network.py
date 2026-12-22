@@ -109,6 +109,9 @@ for n in g["nodes"]:
 for fid, cs in json.loads((N.PAGE / "funded_by.json").read_text(encoding="utf-8")).items():
     for c in cs:
         assert nodes[c["id"]][5] == fid and near(sum(p["total"] for p in c["parts"]), nodes[c["id"]][8], 0.05), c["id"]
+kin = json.loads((N.PAGE / "families.json").read_text(encoding="utf-8"))
+assert set(kin["of"].values()) == set(kin["families"]) and all(set(f) == {"name", "members"} and len(f["members"]) > 1 for f in kin["families"].values())  # a label: no money
+assert all(m["name"] == nodes[m["id"]][1] and m["page"] == (m["id"] in files) and kin["of"][m["id"]] == k for k, f in kin["families"].items() for m in f["members"])
 seen = set()
 for a, b, total, n in g["edges"]:
     assert 0 <= a < len(ids) and 0 <= b < len(ids) and a != b and total >= g["floor"] and (a, b) not in seen

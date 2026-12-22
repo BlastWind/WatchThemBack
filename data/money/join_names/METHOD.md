@@ -1,0 +1,27 @@
+# Joining names of organisations, Virginia, 2026-12-22
+
+The rules are the user's (AGENTS.md, "how two names of organisations are joined"). The program is
+`governments/us-va/normalize/join_names.py`; every ruling is in `data/ledger/rulings.csv` with the page or filing behind it.
+
+1. **`evidence`** reads the filings. `rule_merges.csv`: names identical once abbreviations are spelled out (88 merged, 2 stopped).
+   The rule never merges people, two registered committees, a name whose group paid the other, or a redacted name.
+   `pairs.csv`: the other candidate pairs of donor and committee worth $5,000 or more, with counts from the committees' own reports.
+2. **`queries`, `urls`** (`run_pages.sh`): one search for each of the 73 pairs the filings did not settle, then at most two pages each.
+   A refusal was final. `searches.jsonl` holds the searches; the pages are in `data/evidence/us-va/pages/index.csv`.
+3. **`items`**, then two Haiku raters, blind to each other and to the user's earlier answers (`method/prompt.md`, `method/spec.json`):
+   221 pairs, 192 agreed. Rater 2 left one item out of batch 9; that whole batch was run again and the short file was not used.
+4. **`settle`** writes the ledger, the families (`data/registry/families.json`) and the questions (`data/decide/2026-12-22-names/`).
+   - "Same" needs both raters, a cited source, at least half the gifts in the committee's own reports, and no payment either way.
+   - "Related" and "different" need both raters and a cited source. Two spellings of one candidate's name are not a family
+     unless the other name is registered too or one paid the other.
+   - A tie that would chain two families is asked about, not applied.
+   - An answer of "same" the user gave when only same and different were offered is applied only where filings and raters agree.
+     The others are asked again with the evidence; the first answers file is unchanged.
+
+Weak points. Two raters agreeing is not an accuracy rate: `handcheck.csv` holds 30 agreed pairs with an empty column for a person.
+Family names are a rater's wording. Most "related" rulings rest on the filings alone (the names plus the counts), with no page opened.
+Donor-to-donor pairs that differ by more than an abbreviation, and pairs under $5,000, were not judged. The first evidence step
+runs against the database as it was before the merges; run later, it lists fewer pairs.
+
+Not yet consistent: for 41 family members (a group and its PAC), a merge ruled before families existed still counts both under one
+funder. Their funder page says so; Money paths keeps the two apart. Undoing those merges is the user's ruling.

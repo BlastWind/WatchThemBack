@@ -1,7 +1,7 @@
 // Money paths: one name in the centre with the money in on its left and the money out on its right, and the routes
 // between any two names. Data: static/data/<government>/network/ (plan.md, "Money network and evidence search").
 // Each payment is shown with its own amount and share. No total for a whole route is ever worked out or shown.
-import { h, s, flat, db, get, usd, usdK, pct, num, plural, cap, bar, fold, fundedBy, box, link, out, safeUrl, day, mark, label, govHref, pathsHref, memberHref, politicianHref, funderHref,
+import { h, s, flat, db, get, usd, usdK, pct, num, plural, cap, bar, fold, fundedBy, familyLine, related, box, link, out, safeUrl, day, mark, label, govHref, pathsHref, memberHref, politicianHref, funderHref,
   type FundedPart, type Kid, type View } from './v3lib.js';
 import { indexGraph, findRoutes, findNames, resolveNodes, siblings, step, type Graph, type GraphNode, type Net, type NodeId, type Route, type Dollars } from './v3graph.js';
 
@@ -126,7 +126,7 @@ async function centre(arg: string, net: Net | null, fresh: boolean): Promise<Vie
   if (!d) return { title: 'Money paths', body: [h('header', { class: 'head' }, steps(n?.name || 'Not found'), h('h1', { tabindex: -1 }, n ? n.name : 'Not found by us in the money network'),
     h('p', { class: 'lede' }, n ? 'The payments of this name have not been built yet.' : 'No payment to or from this name was found by us in the committees\' filings, or its page has not been built. That is a gap in our matching or data, not a finding.')), net ? [recentre(net), between(net, n)] : null] };
   trail = step(trail, { id: d.id, name: d.name }, fresh);
-  const member = db.member.get(n?.member_id || ''), others = net && n ? siblings(net, n) : [];
+  const member = db.member.get(n?.member_id || ''), kin = await familyLine(d.id), tied = await related(d.id), others = net && n ? siblings(net, n).filter(o => !tied(o.id)) : [];
   const pages = [member ? link(memberHref(member), 'Votes and record') : n?.politician_id ? link(politicianHref(n.politician_id), 'Politician page') : null,
     n?.funder_id && db.site.funders.some(f => f[0] === n.funder_id) ? link(funderHref(n.funder_id), 'Funder page') : null].filter(Boolean);
   const card = h('div', { class: 'fcard' }, mark(d.name), h('b', null, d.name), h('small', null, kindOf(d) + (d.code ? ' · ' + d.code : '')),
@@ -140,7 +140,7 @@ async function centre(arg: string, net: Net | null, fresh: boolean): Promise<Vie
   return { title: d.name + ': money paths', body: [
     h('header', { class: 'head' }, steps(), h('h1', { tabindex: -1 }, d.name),
       h('p', { class: 'lede' }, 'Who paid it, and whom it paid. Pick a name to put it in the centre.'),
-      others.length ? h('p', { class: 'sub' }, 'The same person or group also appears as ', others.map((o, i) => [i ? ', ' : '', link(pathsHref(o.id), o.name)]), '.') : null),
+      others.length ? h('p', { class: 'sub' }, 'The same person or group also appears as ', others.map((o, i) => [i ? ', ' : '', link(pathsHref(o.id), o.name)]), '.') : null, kin),
     net ? recentre(net) : null,
     h('ul', { class: 'fkey' }, h('li', null, h('i', { class: 'solid' }), 'Solid line: a reported payment; thicker is more'), h('li', null, h('i', { class: 'dashed' }), 'Dashed line: a researched link, not money'),
       h('li', null, h('i', { class: 'grey' }), 'Grey: we can follow the money no further')),

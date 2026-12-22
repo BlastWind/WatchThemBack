@@ -2,10 +2,10 @@
 // Senate inside), and a line for each gift from the donors in view. Lines follow the list as it scrolls.
 // A match of money and seats, never a cause.
 import { h, s, flat, db, get, usd, usdK, pct, plural, cap, num, share, shares, face, mark, partyBar, partyChip, bar, track, fold, link, memberHref, funderHref, politicianHref,
-  title, sourceMoney, sourceVotes, kindsBar, ROLE, govHref, here, out, news, newsList, evidence, pathsHref, fundedBy, type Claim, type Evidence, type FundedPart, type NewsItem, type Kid, type Member, type FunderRow, type FunderPage, type View, type Dir } from './v3lib.js';
+  title, sourceMoney, sourceVotes, kindsBar, ROLE, govHref, here, out, news, newsList, evidence, pathsHref, fundedBy, familyLine, type Claim, type Evidence, type FundedPart, type NewsItem, type Kid, type Member, type FunderRow, type FunderPage, type View, type Dir } from './v3lib.js';
 
 interface Gift { m: Member; total: number; gifts: number; first: string; last: string }
-interface FNode { id: string; name: string; kind: string; funded: Funded[] | null; about: FunderPage['about']; said: NewsItem[]; found: Evidence | null | undefined; spellings: number; total: number; toD: number; to: Gift[]; others: { id: string; name: string; total: number }[] }
+interface FNode { id: string; name: string; kind: string; funded: Funded[] | null; kin: Kid; about: FunderPage['about']; said: NewsItem[]; found: Evidence | null | undefined; spellings: number; total: number; toD: number; to: Gift[]; others: { id: string; name: string; total: number }[] }
 interface Gifts { members: string[]; gifts: Record<string, [number, number][]> }
 interface Pair { f: FunderRow; m: Member; amt: number }
 const ROW = 40, HEAD = 48; // heights of a donor row and of the list's search bar, as the stylesheet sets them
@@ -24,7 +24,8 @@ async function node(id: string): Promise<FNode> {
     .filter((g): g is Gift => !!g.m).sort((a, b) => b.total - a.total);
   const others = f.gave_to.filter(g => !g.member_id && g.politician_id).map(g => ({ id: g.politician_id!, name: g.name, total: g.total })); // candidates who are not members
   const said = (await news())[f.id] || [], file = await evidence(), found = file && file.funders?.[f.id];
-  return { id: f.id, name: f.name, about: f.about, said, found, funded: await funded(f), kind: f.kind + (f.industry ? ' · ' + f.industry.name : ''), spellings: f.spellings.length, to, others, total: to.reduce((a, g) => a + g.total, 0), toD: to.filter(g => g.m.party === 'D').reduce((a, g) => a + g.total, 0) };
+  const paid = await funded(f);
+  return { id: f.id, name: f.name, about: f.about, said, found, funded: paid, kin: await familyLine(f.id, paid?.map(c => c.id)), kind: f.kind + (f.industry ? ' · ' + f.industry.name : ''), spellings: f.spellings.length, to, others, total: to.reduce((a, g) => a + g.total, 0), toD: to.filter(g => g.m.party === 'D').reduce((a, g) => a + g.total, 0) };
 }
 /** n points evenly spaced along an ellipse of half-axes a and b, from the top and down the left side first. */
 function ring(n: number, a: number, b: number): [number, number][] {
@@ -211,7 +212,7 @@ function funderPanel(f: FNode): Kid {
     f.about ? h('p', null, f.about.text, ' ', out(f.about.source, 'Source'), h('small', null, ' · written by an AI rater from that page and checked against it by a second one')) : null,
     h('p', { class: 'big mono' }, usd(f.total)),
     h('p', { class: 'sub' }, 'given to ' + plural(f.to.length, 'member') + ' of the ' + db.meta.session + ', since ' + db.site.period.from.slice(0, 4)),
-    h('p', null, h('a', { class: 'btn', href: pathsHref(f.id) }, 'Follow its money through committees')),
+    f.kin, h('p', null, h('a', { class: 'btn', href: pathsHref(f.id) }, 'Follow its money through committees')),
     f.total ? [partyBar(f.toD, f.total), h('p', { class: 'split' }, h('span', null, pct(d) + ' to Democrats'), h('span', null, pct(1 - d) + ' to Republicans'))] : null,
     f.to.length ? [h('h3', null, 'Recipients ', h('span', { class: 'count' }, f.to.length)), h('ol', { class: 'recips' }, fold(rows, 8, 'recipients'))] : h('p', { class: 'sub' }, 'No gifts to members of this session.'),
     f.funded ? [h('h3', null, 'Funded by'), f.funded.length ? f.funded.map(c => [h('p', { class: 'sub' }, link(pathsHref(c.id), c.name)), fundedBy(c.parts, c.total)]) : fundedBy([], 0)] : null,

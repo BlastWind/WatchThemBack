@@ -4,7 +4,7 @@ runs them and governments/us-va/normalize/test_money.py checks them. The rules a
 
 The bulk files are untrusted data: they are parsed with the csv module and nothing else.
 """
-import csv, hashlib, re
+import csv, functools, hashlib, re
 from collections import Counter, defaultdict
 
 REPORT_COLS = ("ReportId", "CommitteeCode", "CommitteeName", "CommitteeType", "CandidateName", "Party", "ReportYear",
@@ -215,8 +215,9 @@ def zip5(z):
 
 def funder_key(row, committee_code):
     """Grouping key of one Schedule A line. Organisations: normalised name. Individuals: normalised name and
-    5-digit ZIP code; an individual with no ZIP code is grouped only within the receiving committee."""
-    if row["IsIndividual"] == "True":
+    5-digit ZIP code; an individual with no ZIP code is grouped only within the receiving committee. A name flagged as an
+    individual that reads as a committee is a committee (the user, 2026-12-22)."""
+    if row["IsIndividual"] == "True" and not reads_as_committee(raw_name(row)):
         n = norm_person(row["FirstName"], row["LastOrCompanyName"], row["Suffix"])
         z = zip5(row["ZipCode"])
         return ("i", n, z if z else "committee " + committee_code)
@@ -241,6 +242,12 @@ COMMITTEE_TYPE = {"Candidate Campaign Committee": "candidate", "Political Action
                   "Political Party Committee": "party", "Out of State Political Committee": "PAC",
                   "Out Of State Political Committee": "PAC", "Referendum Committee": "PAC",
                   "Inaugural Committee": "PAC"}
+
+
+@functools.cache
+def reads_as_committee(name):
+    """In title case, so that a surname in capitals (KOPAC, MACASPAC) does not read as '...PAC'."""
+    return kind_of(False, [name.title()], {})[0] == "political committee"
 
 
 def kind_of(is_individual, spellings, registered):

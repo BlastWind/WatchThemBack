@@ -83,9 +83,19 @@ def by_count(counter):
 def shown_name(spellings, part_ids, shown):
     """The name a funder is shown under: the spelling two raters picked for it, or for a funder merged into it
     (data/money/shown_names.csv), while that is still one of its spellings; otherwise the most used. Every other
-    spelling stays on the funder."""
+    spelling stays on the funder. If that name was also filed with its abbreviations spelled out, the spelled-out one
+    is shown (the user, 2026-12-22)."""
     picks = [shown[i] for i in part_ids if shown.get(i) in spellings]
-    return picks[0] if picks else by_count(spellings)[0][0]
+    return in_full(picks[0] if picks else by_count(spellings)[0][0], spellings)
+
+
+def in_full(name, spellings):
+    """The most used filed spelling of the same name with fewer abbreviations, else the name itself: none is made up."""
+    words = L._words
+    short = lambda s: sum(w in ABBREV for w in words(s))
+    better = Counter({s: n for s, n in spellings.items() if short(s) < short(name) and spelled_out(L.norm_org(s)) == spelled_out(L.norm_org(name))
+                      and ("pac" in words(s)) == ("pac" in words(name))})
+    return min(better, key=lambda s: (short(s), s.isupper(), -better[s], s)) if better else name
 
 
 def iso(mdy):

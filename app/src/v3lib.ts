@@ -166,6 +166,20 @@ export function fundedBy(parts: FundedPart[], total: number): Kid {
   return [h('ol', { class: 'funded' }, fold(known.map(row), 6, 'kinds of donor')), known.length < some.length ? h('ul', { class: 'funded' }, some.filter(p => p.id === 'unlabelled').map(row)) : null, // the gap is never folded away
     h('p', { class: 'sub' }, 'Direct donors only, one step back, from its own filings. A committee that gave to it is counted as what that committee is, not as who paid it.')];
 }
+interface Families { families: Record<string, { name: string; members: { id: string; name: string; page: boolean }[] }>; of: Record<string, string> }
+const families = (): Promise<Families | null> => get<Families>('network/families').catch(() => null);
+/** Whether two ids are in one family: tied, but never "the same group". */
+export async function related(a: string): Promise<(b: string) => boolean> {
+  const all = await families();
+  return b => !!all?.of[a] && all.of[a] === all.of[b];
+}
+/** "Part of: X groups" with the other members, for an id in a family. A family is a label: nothing is added up for it.
+ *  counted: committees whose gifts an earlier merge already counts under this id; the line says so. */
+export async function familyLine(id: string, counted: string[] = []): Promise<Kid> {
+  const all = await families(), f = all?.families[all.of[id] || ''], others = f?.members.filter(m => m.id !== id) || [], mixed = others.filter(m => counted.includes(m.id));
+  return f && others.length ? h('p', { class: 'sub family' }, 'Part of: ', h('b', null, f.name), mixed.length ? '. Tied but separate groups: ' : '. Separate groups, each with its own money: ',
+    others.map((m, i) => [i ? ', ' : '', m.page ? link(pathsHref(m.id), m.name) : m.name]), '.', mixed.length ? ' The totals on this page still count gifts filed under the name of ' + mixed.map(m => m.name).join(' and ') + '.' : null) : null;
+}
 /** A direction as a track: side 2 on the left, side 1 on the right, with marks placed on it. */
 export function track(label: string, marks: [cls: string, at: number][], d: Dir): Kid {
   return [h('span', { class: 'track', role: 'img', 'aria-label': label }, marks.map(([cls, at]) => h('i', { class: cls, style: 'left:' + (100 * at).toFixed(1) + '%' }))),

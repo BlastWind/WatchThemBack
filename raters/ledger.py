@@ -8,6 +8,8 @@ One row is one ruling about two ids:
             different  a and b are two entities; no chain of "same" may join them.
             narrower   a is a narrower case of b (a's parent is b). Topics only.
             rename     b is a's new name or wording, same meaning. Not merged; recorded for the names table.
+            related    a is a member of the family b (data/registry/families.json): tied groups that stay separate, each
+                       with its own money. Funders and committees only. "different" on the same pair takes a out again.
   detail    topics, same or narrower: "aligned" (a's end A is toward b's end A) or "flipped"
   decided_by  who decided: user; user accepted one rater; user took the agent's suggestion; two raters agreed;
             one rater with web search (the user's choice)
@@ -19,13 +21,13 @@ The latest row about a pair wins (earlier rows stay, for the record). Builds rea
 Usage:
   python3 -I raters/ledger.py check <repo root>    load the ledger and run every consistency check
 """
-import csv, datetime, re, sys
+import csv, datetime, json, re, sys
 from collections import defaultdict
 from pathlib import Path
 
 COLS = ["n", "date", "entity", "relation", "id_a", "id_b", "detail", "decided_by", "basis", "source"]
 ENTITIES = {"funder", "topic", "person", "committee"}
-RELATIONS = {"same", "different", "narrower", "rename"}
+RELATIONS = {"same", "different", "narrower", "rename", "related"}
 MAX_DEPTH = 3  # topic tree: at most three levels (the user agreed, 2026-12-19)
 
 
@@ -44,6 +46,8 @@ def load(p):
         if r["entity"] == "topic" and r["relation"] in ("same", "narrower"):
             assert r["detail"] in ("aligned", "flipped"), r
         assert r["relation"] != "narrower" or r["entity"] == "topic", r
+        assert r["relation"] != "related" or r["entity"] in ("funder", "committee") and r["id_b"].startswith("fam-"), r
+        assert r["relation"] != "same" or not (r["id_a"].startswith("fam-") or r["id_b"].startswith("fam-")), r  # a family is never an entity
     return rows
 
 
@@ -144,6 +148,17 @@ def groups(rows, entity):
     return {x: find(x) for x in {i for pair in now for i in pair}}
 
 
+def families(rows):
+    """{member id: family id} in force. A member has one family, so its name never says two things."""
+    out = {}
+    for e in ("funder", "committee"):
+        for (a, b), r in current(rows, e).items():
+            if r["relation"] == "related":
+                assert out.get(a, b) == b, f"{a} is in two families: {out[a]} and {b}"
+                out[a] = b
+    return out
+
+
 def topic_folds(rows):
     """Topic "same" rulings in force as {from: (into, flipped)}, resolved through chains to the final kept topic.
     Each topic may be folded only once."""
@@ -201,6 +216,14 @@ def _self_check():
     except AssertionError:
         pass
     assert groups(rows + [R("funder", "different", "z", "x"), R("funder", "same", "x", "z")], "funder")  # latest wins
+    kin = [R("funder", "related", "x", "fam-1"), R("committee", "related", "va-cf-1", "fam-1")]
+    assert families(rows + kin) == {"x": "fam-1", "va-cf-1": "fam-1"} and groups(rows + kin, "funder")["x"] == g["x"] != "fam-1"
+    assert families(kin + [R("funder", "different", "x", "fam-1")]) == {"va-cf-1": "fam-1"}
+    try:
+        families(kin + [R("funder", "related", "x", "fam-2")])
+        raise SystemExit("a member of two families must fail")
+    except AssertionError:
+        pass
     t = [R("topic", "same", "m", "k", "flipped"), R("topic", "same", "n", "m", "aligned"),
          R("topic", "narrower", "c", "n", "aligned"), R("topic", "narrower", "g", "c", "flipped")]
     assert topic_folds(t) == {"m": ("k", True), "n": ("k", True)}
@@ -242,5 +265,8 @@ if __name__ == "__main__":
     for e in sorted({r["entity"] for r in rows}):
         groups(rows, e)
     folds = topic_folds(rows)
+    known = Path(sys.argv[2]) / "data/registry/families.json"
+    known = {f["id"] for f in json.loads(known.read_text())["families"]} if known.exists() else set()
+    assert set(families(rows).values()) <= known, f"families without a name: {set(families(rows).values()) - known}"
     print(dict(sorted(by.items())))
     print(f"checks pass: {len(rows)} rows; topics folded {len(folds)}")
