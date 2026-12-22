@@ -1,14 +1,14 @@
 // Money paths: one name in the centre with the money in on its left and the money out on its right, and the routes
 // between any two names. Data: static/data/<government>/network/ (plan.md, "Money network and evidence search").
 // Each payment is shown with its own amount and share. No total for a whole route is ever worked out or shown.
-import { h, s, flat, db, get, usd, usdK, pct, num, plural, cap, bar, fold, box, link, out, safeUrl, day, mark, label, govHref, pathsHref, memberHref, politicianHref, funderHref,
-  type Kid, type View } from './v3lib.js';
+import { h, s, flat, db, get, usd, usdK, pct, num, plural, cap, bar, fold, fundedBy, box, link, out, safeUrl, day, mark, label, govHref, pathsHref, memberHref, politicianHref, funderHref,
+  type FundedPart, type Kid, type View } from './v3lib.js';
 import { indexGraph, findRoutes, findNames, resolveNodes, siblings, step, type Graph, type GraphNode, type Net, type NodeId, type Route, type Dollars } from './v3graph.js';
 
 interface Row { id: NodeId; name: string; kind: string; ends: string; total: Dollars; gifts: number; first: string; last: string; report: string }
 interface Side { total: Dollars; individuals_small: Dollars; rows: Row[] }
 interface Tie { type: string; id: NodeId; name: string; text: string; source: string }
-interface NodePage { id: NodeId; name: string; kind: string; ctype: string; code: string; spellings: string[]; in: Side; out: Side; reported_out: Dollars | null; links: Tie[]; ends_source: string }
+interface NodePage { id: NodeId; name: string; kind: string; ctype: string; code: string; spellings: string[]; in: Side; out: Side; reported_out: Dollars | null; funded_by?: FundedPart[]; links: Tie[]; ends_source: string }
 type Way = 'in' | 'out';
 
 const FIRST = 10, NEXT = 100, MOST_ROUTES = 200;
@@ -144,6 +144,7 @@ async function centre(arg: string, net: Net | null, fresh: boolean): Promise<Vie
     net ? recentre(net) : null,
     h('ul', { class: 'fkey' }, h('li', null, h('i', { class: 'solid' }), 'Solid line: a reported payment; thicker is more'), h('li', null, h('i', { class: 'dashed' }), 'Dashed line: a researched link, not money'),
       h('li', null, h('i', { class: 'grey' }), 'Grey: we can follow the money no further')),
+    d.kind === 'committee' && d.funded_by ? box(h('b', null, 'Funded by'), fundedBy(d.funded_by, d.in.total)) : null,
     flow,
     d.reported_out ? h('p', { class: 'sub' }, 'Its own filings say it spent ' + usd(d.reported_out) + ' in all. That includes costs such as advertising and staff, so it is not added to the money out shown here.') : null,
     d.spellings.length > 1 ? h('details', { class: 'sub' }, h('summary', null, 'Filed under ' + d.spellings.length + ' spellings'), d.spellings.join(' · ')) : null,

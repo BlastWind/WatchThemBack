@@ -6,7 +6,9 @@ are held until a source is found (the user, decision page 2026-12-21, tag1/decid
 Then, in order of precedence (later wins):
   1. those tier-1 tags, unless the description raters contradict them (data/money/industry/described.csv, conflict);
   2. the description raters' tags: both named the same industry and one cited a page (funder_descriptions.py apply);
-  3. the user's rulings on the decision page of 2026-12-21 (ids ind_<funder_id>).
+  3. the user's rulings on the decision page of 2026-12-21 (ids ind_<funder_id>);
+  4. the face-value labels (the user, 2026-12-22: what a group openly is, not who funds it; face_labels.py). A group judged
+     again and not agreed on, or without a page that shows it, loses the label it had.
 """
 import csv, json
 from pathlib import Path
@@ -22,6 +24,14 @@ def evidence(r):
     if r["r1_source"].strip() == r["r2_source"].strip() == "name":
         return "name"
     return None  # memory only: held
+
+
+def face_value(tags, rows):
+    """The tags with every group judged at face value replaced, or taken away where no label was settled."""
+    judged = {r["funder_id"] for r in rows}
+    return {k: t for k, t in tags.items() if k not in judged} | {
+        r["funder_id"]: {"funder_id": r["funder_id"], "industry": r["industry"], "kind": r["kind"], "behind": r["what"], "decided_by": "two raters agreeing",
+                         "basis": "data/money/industry/face_2026-12-22/labels.csv", "source": r["source"]} for r in rows if r["status"] == "applied"}
 
 
 def main():
@@ -48,6 +58,9 @@ def main():
                              "decided_by": "the user", "basis": "data/decide/2026-12-21/answers.json", "source": desc.get(fid, {}).get("r1_source", "")}
             elif k.startswith("ind_") and v.get("value") == "unclear":
                 tags.pop(k[4:], None)
+        if (D / "face_2026-12-22/labels.csv").exists():
+            with open(D / "face_2026-12-22/labels.csv", newline="", encoding="utf-8") as f:
+                tags = face_value(tags, list(csv.DictReader(f)))
         out = list(tags.values())
     with open(D / "assignments.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]), lineterminator="\n")
@@ -58,6 +71,8 @@ def main():
 assert evidence({"r1_source": "name", "r2_source": "knowledge"}) is None
 assert evidence({"r1_source": "name", "r2_source": "https://example.org/x"}) == "https://example.org/x"
 assert evidence({"r1_source": "name", "r2_source": "name"}) == "name"
+_row = {"funder_id": "a", "industry": "guns", "kind": "", "what": "", "source": "u", "status": "applied"}
+assert {k: t["industry"] for k, t in face_value({"a": {"industry": "health"}, "b": {"industry": "health"}, "c": {"industry": "health"}}, [_row, _row | {"funder_id": "b", "status": "split"}]).items()} == {"c": "health", "a": "guns"}
 
 if __name__ == "__main__":
     main()

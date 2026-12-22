@@ -690,6 +690,14 @@ the user, 2026-12-21). The site page is the agent's design, for the user to revi
 - **"Run by" and "affiliated with"** are researched links with a source. They are drawn dashed and never added to money.
 - **The trail ends** where the state's record does. A donor is labelled "donors not disclosed" only with a source;
   otherwise it says "we matched no Virginia filing of its own donors" (a name may resemble a committee we have not tied).
+- **"Funded by"** (the user, 2026-12-22) groups a committee's receipts by what each direct donor is: its industry,
+  individuals, party and candidate groups, other registered committees, not labelled yet. It is arithmetic on filings,
+  one step back only, and the parts add up to all the money in. It says nothing about who controls a committee. Where we
+  found no donor filing it says "donors not found by us", never $0.
+- **Labels are at face value** (the user, 2026-12-22): what a group openly is, by its own site, its registration or plain
+  press description. A company's, union's or association's own PAC keeps the parent's industry, since that link is open.
+  This replaces the rule used until then, that a non-candidate front PAC takes the industry of whoever pays for it; the
+  older prompts keep that wording. Run: `data/money/industry/face_2026-12-22/`.
 - Money mixes inside a committee. A path shows each step's own amount and share. Never state or compute that one
   donor's dollars reached a later recipient.
 
@@ -697,7 +705,8 @@ Page data, `app/static/data/us-va/network/` (the contract between `build_network
 - `graph.json`: `{period:{from,to}, source, floor, nodes:[{id,name,kind,ctype,code,funder_id,politician_id,member_id,in,out,ends}], edges:[[from,to,total,gifts]]}`.
   `kind`: committee, organisation or person. `from`/`to` are indexes into nodes. Edges below `floor` dollars are left out
   and the page says so. `ends`: '' for a committee that files here, else 'no-filing' or 'not-disclosed'.
-- `node/<id>.json`: `{id,name,kind,ctype,code,spellings,in:{total,individuals_small,rows:[{id,name,kind,ends,total,gifts,first,last,share,report}]},out:{...same},reported_out,links:[{type,id,name,text,source}],ends_source}`.
+- `node/<id>.json`: `{id,name,kind,ctype,code,spellings,in:{total,individuals_small,rows:[{id,name,kind,ends,total,gifts,first,last,share,report}]},out:{...same},reported_out,funded_by:[{id,name,total}],links:[{type,id,name,text,source}],ends_source}`.
+  `funded_by.json`: `{funder_id:[{id,name,total,parts:[same as funded_by]}]}`, a funder's registered committees, for its own page.
   `report` is a link to a filing on cfreports.elections.virginia.gov; `reported_out` is what the committee itself says it spent.
 
 ### The search procedure (any funder, any government)

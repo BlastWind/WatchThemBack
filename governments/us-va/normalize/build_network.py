@@ -44,6 +44,8 @@ CREATE TABLE network_flow (from_id TEXT, to_id TEXT, total REAL, gifts INTEGER, 
                            report_ids TEXT, basis TEXT, PRIMARY KEY (from_id, to_id));
 """
 SMALL = "funder-individuals-small"
+PARTY = ("party-candidate", "Party and candidate groups")  # the industry list's own entry
+INDIVIDUALS, OTHER, UNLABELLED = ("individuals", "Individuals"), ("committees", "Other registered committees"), ("unlabelled", "Not labelled yet")
 BY_NAME, BY_RULING = "exact name", "ruling in the ledger"
 
 
@@ -355,6 +357,18 @@ def questions(rows, flagged):
             "items": rules + [item(r) for r in ask]}
 
 
+def funded_by(rows, nodes, tag):
+    """What a committee's direct givers are, in dollars: one step back, never who paid those givers. rows: [(giver id, dollars)];
+    tag: {funder id: (industry id, name)}. The parts add up to all it received; the largest first, the unlabelled last."""
+    out = Counter()
+    for i, dollars in rows:
+        n = nodes.get(i, {"kind": "person"})  # SMALL has no node
+        said = tag.get(n.get("funder_id")) or tag.get(i)
+        out[INDIVIDUALS if n["kind"] == "person" else said if said else
+            PARTY if n["code"] and n["ctype"] in ("candidate", "party", "inaugural") else OTHER if n["code"] else UNLABELLED] += dollars
+    return [{"id": k, "name": name, "total": round(x, 2)} for (k, name), x in sorted(out.items(), key=lambda t: (t[0] == UNLABELLED, -t[1], t[0]))]
+
+
 def write(con, nodes, flows, spell, reported, last_day, m):
     """The two tables, then the page data from the same numbers."""
     flow = {}
@@ -394,13 +408,23 @@ def write(con, nodes, flows, spell, reported, last_day, m):
                 "rows": [{**{k: nodes[i][k] for k in ("id", "name", "kind", "ends")}, **{k: x[k] for k in ("total", "gifts", "first", "last")},
                           "share": round(x["total"] / total, 4) if total else 0, "report": x["report"]} for i, x in named]}
 
+    tag = {f: (k, name) for f, k, name in con.execute("SELECT funder_id, industry_id, name FROM funder_industry JOIN industry ON industry.id = industry_id")}
+    parts = {i: funded_by([(f, x["total"]) for f, x in into[i]], nodes, tag) for i, n in nodes.items() if n["code"]}
+    paid = defaultdict(list)  # for a funder's own page: its registered committees, each with who funds it
+    for i, n in nodes.items():
+        if n["code"] and n["funder_id"]:
+            paid[n["funder_id"]].append({"id": i, "name": n["name"], "total": n["in"], "parts": parts[i]})
+    compact(PAGE / "funded_by.json", paid)
+    m["funded_by_dollars"] = {name: round(sum(p["total"] for i, ps in parts.items() if nodes[i]["ctype"] not in ("candidate", "inaugural")
+                                  for p in ps if p["name"] == name)) for name in sorted({p["name"] for ps in parts.values() for p in ps})}
+
     for i in order:
         assert B.SAFE_ID.fullmatch(i), i
         n = nodes[i]
         compact(PAGE / "node" / f"{i}.json", {
             **{k: n[k] for k in ("id", "name", "kind", "ctype", "code")}, "spellings": [s for s, _ in B.by_count(spell.get(i, Counter()))],
             "in": side(into[i], n["in"]), "out": side(out_of[i], n["out"]), "reported_out": round(reported.get(i, 0), 2),
-            "links": [], "ends_source": ""})  # links wait for research with a source (the evidence search)
+            "funded_by": parts.get(i, []), "links": [], "ends_source": ""})  # links wait for research with a source (the evidence search)
     m["nodes"], m["flows"], m["flow_dollars"] = len(nodes), len(flow), round(sum(x["total"] for x in flow.values()), 2)
     m["graph"] = {"floor": FLOOR, "nodes": len(order), "edges": len(big), "dollars": round(sum(x["total"] for x in big.values()), 2),
                   "bytes": (PAGE / "graph.json").stat().st_size, "nodes_by_kind": dict(Counter(nodes[i]["kind"] for i in order)),

@@ -1,0 +1,151 @@
+"""Face-value industry labels (the user, 2026-12-22; plan.md): what a group openly is, never who funds it.
+
+  python3 -I governments/us-va/normalize/face_labels.py items      -> items.csv, leads.json, searches to run
+  sh, between them: raters/search.py, then `urls` and raters/pages.py, up to four rounds (method/README.md)
+  python3 -I governments/us-va/normalize/face_labels.py urls       -> work/urls.csv, the pages to open
+  python3 -I governments/us-va/normalize/face_labels.py evidence   -> evidence/<id>.txt (git-ignored), rate/input.csv
+  (raters/raters.py prep, raters/run_claude.py, raters/raters.py final on method/spec.json)
+  python3 -I governments/us-va/normalize/face_labels.py apply      -> labels.csv, the queue of splits
+
+Judged again: labels that may have come from the payer (the rule until 2026-12-22), and the unlabelled organisations that
+give the most to committees other than candidates'. A label is applied when two raters who did not see each other or
+the old label agree, and one of them quotes a page we opened. Otherwise the group has no label.
+funder_industries.py reads labels.csv.
+"""
+import csv, json, re, sqlite3, sys
+from collections import Counter
+from pathlib import Path
+
+W = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(W / "raters"))
+import evidence as E  # noqa: E402
+from raters import read, write  # noqa: E402
+from verify import page_text, quote_found  # noqa: E402
+
+D = W / "data/money/industry/face_2026-12-22"
+SPEC = {"kind": "funders", "out": str(D.relative_to(W)), "searches": f"{D.relative_to(W)}/searches.jsonl", "pages": "data/evidence/us-va/pages",
+        "lead_pages": 3, "pages_per_search": 2, "skip": ["lis.virginia.gov", "policypalvirginia.com", "fairfaxgop.org"]}
+QUEUE = W / "data/decide/2026-12-22/queues/5-face-labels.json"
+ISSUES = {"multi-issue", "environment-energy-policy", "guns", "elections-representation", "public-safety-justice", "party-candidate"}
+PAYER = re.compile(r"\b(fund(ed|s)|paid for|bankroll\w*|financ(ed|ing) by|givers|donors are)\b", re.I)
+OPEN_PAYER = re.compile(r"\bemployee-funded\b", re.I)  # a company's own PAC, openly
+LEAST = 200_000  # dollars an unlabelled donor gave to committees other than candidates'; 82% of such dollars
+NOT_A_GROUP = {"funder-4d87e9d334"}  # "Unitemized Receipts": a line of a form
+WORDS = re.compile(r"\b(inc|llc|lp|corp|corporation|incorporated|pac|political action committee|the)\b\.?|[,.]", re.I)
+
+
+def gap(con):
+    """{node id: dollars to committees other than candidates'} for organisations with no label that do not file here."""
+    lab = {r[0] for r in con.execute("SELECT funder_id FROM funder_industry")}
+    return Counter({i: x for i, f, x in con.execute(
+        "SELECT a.id, a.funder_id, sum(total) FROM network_flow JOIN network_node a ON a.id = from_id JOIN network_node b ON b.id = to_id "
+        "WHERE a.code = '' AND a.kind != 'person' AND b.code != '' AND b.ctype NOT IN ('candidate', 'inaugural') GROUP BY 1, 2") if i not in lab and f not in lab})
+
+
+def items():
+    con = sqlite3.connect(f"file:{W}/app/trackva.db?mode=ro", uri=True)
+    names = {r["funder_id"]: r["name"] for r in read(W / "data/money/industry/funders.csv")}
+    names |= {i: n for i, n in con.execute("SELECT id, name FROM network_node WHERE id LIKE 'funder-%'")}
+    tags = {r["funder_id"]: r for r in read(W / "data/money/industry/assignments.csv")}
+    pub = json.loads((W / "data/evidence/us-va/funders/published.json").read_text())
+    known = {r["id"]: r for r in read(W / "data/evidence/us-va/funders/items.csv")}
+    main = E.Run(json.loads((W / "data/evidence/us-va/funders/method/spec.json").read_text()), None)
+    why = {}
+    for q in json.loads((W / "data/decide/2026-12-22/queues/4-evidence-industry.json").read_text())["items"]:
+        why[q["id"].removeprefix("evind_")] = "the two raters split under the old rule"
+    for k, t in tags.items():
+        if PAYER.search(t["behind"]) and not OPEN_PAYER.search(t["behind"]):
+            why.setdefault(k, "the label's note speaks of who pays")
+    for k, v in pub.items():
+        if v["industry"] and v["industry"] != "unclear" and v["industry"] != tags.get(k, {}).get("industry"):
+            why.setdefault(k, "the evidence run named another industry, or the first one")
+    for k, e in E.outputs(main.out / "check").items():
+        if e.get("kind") == "cause group" and tags.get(k, {}).get("industry", "multi-issue") not in ISSUES:
+            why.setdefault(k, "an issue group with a business label")
+    for k, x in gap(con).most_common():
+        if x >= LEAST and k not in NOT_A_GROUP:
+            why.setdefault(k, "unlabelled, among the largest givers to committees")
+    rows, leads, asked = [], {}, []
+    for k, w in why.items():
+        name = names[k]
+        plain = " ".join(WORDS.sub(" ", name).split())
+        terms = main.terms(k) if k in known else [plain]
+        rows.append({"id": k, "name": name, "what": "gave to campaigns in Virginia, 2024 to 2026", "terms": "|".join(dict.fromkeys(terms)), "why": w})
+        leads[k] = {"urls": E.picks_for(main, k, main.leads.get(k, {}).get("urls", [])) if k in known else []}
+        if k not in known:
+            asked += [{"entity": k, "blank": "who", "query": q, "terms": "|".join(terms)} for q in (f"{name} about", f"{plain} Virginia political donor")]
+    write(D / "items.csv", ["id", "name", "what", "terms", "why"], rows)
+    write(D / "work/queries.csv", E.QUERY_COLS, asked)
+    (D / "leads.json").write_text(json.dumps(leads, indent=1))
+    print(len(rows), "groups:", dict(Counter(r["why"] for r in rows)), "|", len(asked), "searches")
+
+
+def pages(run, k):
+    return E.picks_for(run, k, run.leads[k]["urls"])
+
+
+def urls():
+    run = E.Run(SPEC, None)
+    todo = [{"entity": k, "url": u} for k in run.items for u in pages(run, k) if u not in run.index]
+    write(D / "work/urls.csv", ["entity", "url"], todo)
+    print(len(todo), "not tried")
+
+
+def evidence():
+    run, rows = E.Run(SPEC, None), []
+    for k, i in run.items.items():
+        ok = [u for u in pages(run, k) if run.index.get(u, {}).get("status") == "ok"]
+        mine = [u for u in ok if E.names_it({"title": page_text(u, run.index, W / SPEC["pages"]), "snippet": "", "url": u}, "|".join(run.terms(k)))][:5]
+        seen = {r["url"]: r for x in run.by_entity[k] for r in x["results"] if r["url"] not in mine}
+        text = "\n".join([f"NAME IN THE STATE'S FILINGS: {i['name']}", "", "### PAGES WE OPENED", *[E.show_page(run, u, run.terms(k), 5000) for u in mine], "",
+                          "### SEARCH PREVIEWS ONLY: leads, never a source", *[f"- {r['title']} | {r['url']} | {r['snippet'][:240]}" for r in list(seen.values())[:10]]])
+        p = D / f"rate/evidence/{k}.txt"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text + "\n", encoding="utf-8")
+        rows.append({"id": k, "name": i["name"], "evidence": str(p), "pages": len(mine)})
+    write(D / "rate/input.csv", ["id", "name", "evidence"], rows)
+    print(len(rows), "groups;", sum(not r["pages"] for r in rows), "with no page we could open")
+
+
+def proof(r, index):
+    """(address, quote) of the first rater whose quote is in a page we opened, else None."""
+    for n in "12":
+        u, q = r[f"r{n}_source"].strip(), r[f"r{n}_quote"]
+        text = page_text(u, index, W / SPEC["pages"])
+        if text and not quote_found(q, text):
+            return u, q
+    return None
+
+
+def fate(r, found):
+    if r["r1_industry"] != r["r2_industry"]:
+        return "split"
+    return "unclear" if r["r1_industry"] == "unclear" else "applied" if found else "no page"
+
+
+def apply():
+    index, names = E.read_index(W / SPEC["pages"]), {r["id"]: r for r in read(D / "items.csv")}
+    rows = []
+    for r in read(D / "rate/agreed.csv") + read(D / "rate/disagreements.csv"):
+        found = proof(r, index)
+        rows.append({"funder_id": r["id"], "name": names[r["id"]]["name"], "status": (s := fate(r, found)), "industry": r["r1_industry"] if s == "applied" else "",
+                     "kind": r["r1_kind"] if r["r1_kind"] == r["r2_kind"] else "", "what": r["r1_what"], "source": found[0] if found else "", "quote": found[1] if found else "",
+                     "why_judged": names[r["id"]]["why"], "r1_industry": r["r1_industry"], "r2_industry": r["r2_industry"], "r2_what": r["r2_what"], "your_judgment": ""})
+    write(D / "labels.csv", list(rows[0]), rows)
+    label = {i["id"]: i["name"] for i in json.loads(E.REGISTRY.read_text())["industries"]} | {"unclear": "Unclear"}
+    ask = [r for r in rows if r["status"] != "applied"]
+    QUEUE.write_text(json.dumps({"order": 5, "title": "Face-value labels still open", "stack": True, "about":
+        "What each group openly is, not who funds it. Two raters split, could not tell, or had no page to show. These replace the section "
+        "\u201cIndustries the two raters split on\u201d. Unanswered ones show no industry.", "items": [
+            {"id": f"face_{r['funder_id']}", "lines": [
+                {"k": "Group", "v": r["name"]}, {"k": "Rater 1", "v": label[r["r1_industry"]], "num": r["what"]}, {"k": "Rater 2", "v": label[r["r2_industry"]], "num": r["r2_what"]},
+                {"k": "Page", "v": r["quote"] or "no page that settles it"} | ({"url": r["source"]} if r["source"] else {})],
+             "options": [{"value": x, "label": label[x]} for x in dict.fromkeys([r["r1_industry"], r["r2_industry"], "unclear"])]} for r in ask]}, indent=1, ensure_ascii=False))
+    print(dict(Counter(r["status"] for r in rows)), "|", len(ask), "to the user")
+
+
+assert fate({"r1_industry": "guns", "r2_industry": "guns"}, None) == "no page" and fate({"r1_industry": "guns", "r2_industry": "health"}, ("u", "q")) == "split"
+assert fate({"r1_industry": "unclear", "r2_industry": "unclear"}, None) == "unclear" and fate({"r1_industry": "guns", "r2_industry": "guns"}, ("u", "q")) == "applied"
+
+if __name__ == "__main__":
+    {"items": items, "urls": urls, "evidence": evidence, "apply": apply}[sys.argv[1]]()

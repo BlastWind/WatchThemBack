@@ -156,6 +156,16 @@ export function kindsBar(kinds: number[], total: number): Kid {
   return [h('span', { class: 'kbar', role: 'img', 'aria-label': kinds.map((k, i) => pct(k / total) + ' from ' + KIND_WORDS[i]).join(', ') }, kinds.map((k, i) => h('i', { class: 'k' + i, style: 'flex:' + Math.max(k, total * 0.005) }))),
     h('ul', { class: 'klegend' }, kinds.map((k, i) => h('li', null, h('i', { class: 'key k' + i }), KIND_WORDS[i] + ' ', h('b', { class: 'mono' }, pct(k / total)))))];
 }
+export interface FundedPart { id: string; name: string; total: number }
+/** What a committee's direct givers are, by dollars. It says nothing about who paid those givers or who runs the committee. */
+export function fundedBy(parts: FundedPart[], total: number): Kid {
+  if (total <= 0) return h('p', { class: 'blank' }, 'Donors not found by us.');
+  const row = (p: FundedPart): HTMLElement => h('li', { class: p.id === 'unlabelled' ? 'none' : '' }, h('span', { class: 'line' }, h('span', null, p.name), h('span', { class: 'mono' }, p.total / total < 0.01 ? 'under 1%' : pct(p.total / total))),
+    bar(p.total, total), h('small', null, usd(p.total)));
+  const some = parts.filter(p => p.total > 0), known = some.filter(p => p.id !== 'unlabelled');
+  return [h('ol', { class: 'funded' }, fold(known.map(row), 6, 'kinds of donor')), known.length < some.length ? h('ul', { class: 'funded' }, some.filter(p => p.id === 'unlabelled').map(row)) : null, // the gap is never folded away
+    h('p', { class: 'sub' }, 'Direct donors only, one step back, from its own filings. A committee that gave to it is counted as what that committee is, not as who paid it.')];
+}
 /** A direction as a track: side 2 on the left, side 1 on the right, with marks placed on it. */
 export function track(label: string, marks: [cls: string, at: number][], d: Dir): Kid {
   return [h('span', { class: 'track', role: 'img', 'aria-label': label }, marks.map(([cls, at]) => h('i', { class: cls, style: 'left:' + (100 * at).toFixed(1) + '%' }))),

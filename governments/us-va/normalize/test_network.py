@@ -43,6 +43,13 @@ gift = lambda amount, date: {"amount": amount, "date": date}
 assert len(N.pair_up([gift(5.0, "2025-01-01")] * 2, [gift(5.0, "2025-01-20")])) == 1  # a payment is used once
 assert not N.pair_up([gift(5.0, "2025-01-01")], [gift(5.0, "2025-06-01")])
 
+# Who funds a committee, one step back: a person stays a person, a label comes before the committee's own type.
+some = {"p": {"kind": "person", "ctype": "", "code": "", "funder_id": "p"}, "co": {"kind": "organisation", "ctype": "", "code": "", "funder_id": ""},
+        "pac": {"kind": "committee", "ctype": "PAC", "code": "C1", "funder_id": "f1"}, "pac2": {"kind": "committee", "ctype": "PAC", "code": "C2", "funder_id": ""},
+        "cand": {"kind": "committee", "ctype": "candidate", "code": "C3", "funder_id": ""}, "odd": {"kind": "committee", "ctype": "candidate", "code": "", "funder_id": ""}}
+got = N.funded_by([("p", 5), ("co", 90), ("pac", 20), ("pac2", 7), ("cand", 3), ("odd", 1), (N.SMALL, 1)], some, {"f1": ("guns", "Guns"), "p": ("health", "Health")})
+assert [(x["id"], x["total"]) for x in got] == [("guns", 20), ("committees", 7), ("individuals", 6), ("party-candidate", 3), ("unlabelled", 91)], got
+
 con = sqlite3.connect(f"file:{B.DB}?mode=ro", uri=True)
 nodes = {r[0]: r for r in con.execute("SELECT * FROM network_node")}
 flows = {(f, t): r for f, t, *r in con.execute("SELECT * FROM network_flow")}
@@ -91,13 +98,17 @@ rows = {way: {i: {r["id"]: r for r in f[way]["rows"]} for i, f in files.items()}
 for n in g["nodes"]:
     f = files[n["id"]]
     assert set(n) == {"id", "name", "kind", "ctype", "code", "funder_id", "politician_id", "member_id", "in", "out", "ends"}
-    assert set(f) == {"id", "name", "kind", "ctype", "code", "spellings", "in", "out", "reported_out", "links", "ends_source"}
+    assert set(f) == {"id", "name", "kind", "ctype", "code", "spellings", "in", "out", "reported_out", "funded_by", "links", "ends_source"}
+    assert near(sum(p["total"] for p in f["funded_by"]), n["in"] if n["code"] else 0, 0.05), ("funded by", n["id"])
     assert n["ends"] == ("" if n["code"] else "no-filing") and near(n["in"], f["in"]["total"]) and near(n["out"], f["out"]["total"])
     for side in (f["in"], f["out"]):
         assert near(sum(r["total"] for r in side["rows"]) + side["individuals_small"], side["total"], 0.05), n["id"]
         for r in side["rows"]:
             assert set(r) == {"id", "name", "kind", "ends", "total", "gifts", "first", "last", "share", "report"}
             assert r["report"].startswith(N.REPORT) and (r["kind"], r["ends"]) == (nodes[r["id"]][2], "" if nodes[r["id"]][4] else "no-filing")
+for fid, cs in json.loads((N.PAGE / "funded_by.json").read_text(encoding="utf-8")).items():
+    for c in cs:
+        assert nodes[c["id"]][5] == fid and near(sum(p["total"] for p in c["parts"]), nodes[c["id"]][8], 0.05), c["id"]
 seen = set()
 for a, b, total, n in g["edges"]:
     assert 0 <= a < len(ids) and 0 <= b < len(ids) and a != b and total >= g["floor"] and (a, b) not in seen

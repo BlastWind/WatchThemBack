@@ -344,6 +344,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .hop { flex: 184 1 0; padding: 0 10px; text-align: center; } .hop b { font-weight: 600; } .hop i { position: relative; display: block; margin: 3px 0; border-top: 2px solid var(--ink-2); } .hop i::after { content: ""; position: absolute; right: 0; top: -6px; width: 8px; height: 8px; border: solid var(--ink-2); border-width: 2px 2px 0 0; rotate: 45deg; }
 .hop small { font-size: 11px; }
 .claims li { padding-left: 10px; border-left: 2px solid var(--line); overflow-wrap: anywhere; } .claims li + li { margin-top: 10px; }
+.funded li { padding: 7px 0; } .funded small { margin-top: 3px; } .funded .none .bar i { background: var(--line-2, var(--line)); } .funded .none { color: var(--ink-3); }
 
 @keyframes fade { from { opacity: 0; } }
 @keyframes pop { from { opacity: 0; scale: 0.7; } }
