@@ -1,4 +1,4 @@
-// New Money: one page to follow money between groups and on to the politicians: every member, and candidates for Governor, Lieutenant Governor and Attorney General. All are always on the page, lit when the
+// New Money: one page to follow money between groups and on to the politicians: every member, and the elected Governor, Lieutenant Governor and Attorney General. All are always on the page, lit when the
 // picture's money reaches them; groups come a few at a time. A click opens a profile beside the picture; "Follow the money" puts
 // that name in the centre. Where the boxes and bands go: v3flow.ts. Each band is one payment total, never a donor's dollars traced through a committee.
 import { h, s, flat, initials, db, get, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, here, evidence,
@@ -13,7 +13,7 @@ interface GiftsDTO { members: MemberId[]; gifts: Record<NodeId, [member: number,
   statewide?: StatewideDTO[]; gave?: Record<NodeId, [statewide: number, amount: Dollars][]>; extra?: [NodeId, string, string][] }
 type Run = [office: string, cycle: string, result: string, votes: number | null, source: string];
 type StatewideDTO = [id: string, name: string, party: string, raised: Dollars, runs: Run[], acts: Record<string, number>];
-/** Someone who ran for Governor, Lieutenant Governor or Attorney General. */
+/** Who was elected Governor, Lieutenant Governor or Attorney General. Those who lost are on the Politicians page (the user, 2026-12-22). */
 interface Statewide { id: string; name: string; party: string; body: 'Statewide'; raised: Dollars; runs: Run[]; acts: Record<string, number> }
 /** Whoever has a face on the wall. */
 type Person = Member | Statewide;
@@ -33,22 +33,22 @@ const groupKey = (m: Person): Key => 'g:' + m.body + '-' + m.party;
 const OTHER: Record<string, [IndustryId, string]> = { individual: ['people', 'People'], 'political committee': ['committees', 'Political committees'] };
 const NONE: [IndustryId, string] = ['none', 'Not labelled by us'];
 const industryOf = (g: GiftsDTO, f: Donor): [IndustryId, string] => { const id = g.industry?.[f[0]]; return id && g.industries?.[id] ? [id, g.industries[id]] : OTHER[f[2]] || NONE; };
-const statewideOf = (g: GiftsDTO): Statewide[] => (g.statewide || []).map(([id, name, party, raised, runs, acts]) => ({ id, name, party: party === 'D' || party === 'R' ? party : 'I', body: 'Statewide', raised, runs, acts }));
-const donorsOf = (g: GiftsDTO): Donor[] => [...db.site.funders.map((f): Donor => [f[0], f[1], f[2]]), ...(g.extra || [])];
+const statewideOf = (g: GiftsDTO): Statewide[] => (g.statewide || []).filter(([, , , , runs]) => runs.some(x => x[2] === 'won')).map(([id, name, party, raised, runs, acts]) => ({ id, name, party: party === 'D' || party === 'R' ? party : 'I', body: 'Statewide', raised, runs, acts }));
 const giftsOf = (g: GiftsDTO, wide: Statewide[], f: Donor): [Person, Dollars][] => [
-  ...(g.gifts[f[0]] || []).flatMap(([i, x]): [Person, Dollars][] => { const m = db.member.get(g.members[i]); return m ? [[m, x]] : []; }), ...(g.gave?.[f[0]] || []).map(([i, x]): [Person, Dollars] => [wide[i], x])];
+  ...(g.gifts[f[0]] || []).flatMap(([i, x]): [Person, Dollars][] => { const m = db.member.get(g.members[i]); return m ? [[m, x]] : []; }), ...(g.gave?.[f[0]] || []).flatMap(([i, x]): [Person, Dollars][] => { const p = wide.find(w => w.id === g.statewide![i][0]); return p ? [[p, x]] : []; })];
 const total = (xs: [unknown, Dollars][]): Dollars => xs.reduce((a, [, x]) => a + x, 0);
 
-/** `drawn`: the politicians with a payment large enough to be in the network; the others have no face, so no band. */
-function everyone(g: GiftsDTO, wide: Statewide[], drawn: Set<string>): Picture {
-  const known = donorsOf(g).map(f => ({ of: industryOf(g, f), to: giftsOf(g, wide, f).filter(([m]) => m.body !== 'Statewide' || drawn.has(m.id)) })), named = addUp(known.flatMap(r => r.to.map(([m, x]): [MemberId, Dollars] => [m.id, x])));
+const donorsOf = (g: GiftsDTO, wide: Statewide[]): Donor[] => [...db.site.funders.map((f): Donor => [f[0], f[1], f[2]]), ...(g.extra || [])].filter(f => giftsOf(g, wide, f).length > 0);
+
+function everyone(g: GiftsDTO, wide: Statewide[]): Picture {
+  const known = donorsOf(g, wide).map(f => ({ of: industryOf(g, f), to: giftsOf(g, wide, f) })), named = addUp(known.flatMap(r => r.to.map(([m, x]): [MemberId, Dollars] => [m.id, x])));
   // A donor has a file only when it is one of somebody's 25 largest. What everyone else gave is one row, so the picture adds up to what was raised.
-  const left = [...db.site.members, ...wide.filter(p => drawn.has(p.id))].map((m): [Person, Dollars] => [m, (m.raised || 0) - (named.get(m.id) || 0)]).filter(([, x]) => x >= 100); // less is rounding
+  const left = [...db.site.members, ...wide].map((m): [Person, Dollars] => [m, (m.raised || 0) - (named.get(m.id) || 0)]).filter(([, x]) => x >= 100); // less is rounding
   const rows = [...known, { of: ['', 'All other donors'] as [IndustryId, string], to: left }], name = new Map(rows.map(r => r.of)), idOf = (of: IndustryId): string => of && INDUSTRY + of;
   const donors = addUp(rows.map(r => [r.of[0], 1])), sums = addUp(rows.map(r => [r.of[0], total(r.to)]));
   const payments = [...sums].map(([id, amount]): Payment => ({ id: idOf(id), name: name.get(id)!, note: id ? plural(donors.get(id)!, 'donor') : 'outside every top 25', amount }));
   const lit = addUp(rows.flatMap(r => r.to.map(([m, x]): [MemberId, Dollars] => [m.id, x])));
-  return { name: '', open: null, lede: 'What kinds of donor gave to the ' + db.site.members.length + ' members and to candidates for Governor, Lieutenant Governor and Attorney General, ' + since() + '. Pick one to see its donors.', scene: first => {
+  return { name: '', open: null, lede: 'What kinds of donor gave to the ' + db.site.members.length + ' members and to the Governor, Lieutenant Governor and Attorney General, ' + since() + '. Pick one to see its donors.', scene: first => {
     const kinds = top('kind', payments, first('kind')), keyOf = new Map(kinds.filter(r => r.kind === 'name').map(r => [r.id, r.key]));
     const pairs = addUp(rows.flatMap(r => r.to.map(([m, x]): [string, Dollars] => [(keyOf.get(idOf(r.of[0])) || 'kind:rest') + '\n' + groupKey(m), x])));
     return { cols: [{ id: 'kind', title: 'Kinds of donor', rows: kinds }], links: [...pairs].map(([k, amount]): Link => { const [from, to] = k.split('\n'); return { from, to, amount }; }), lit, via: new Map() };
@@ -57,7 +57,7 @@ function everyone(g: GiftsDTO, wide: Statewide[], drawn: Set<string>): Picture {
 /** The committees whose gifts an older merge still counts under a funder's id (data/money/join_names/METHOD.md). */
 type Counted = Record<NodeId, { id: NodeId; name: string }[]>;
 function industry(g: GiftsDTO, wide: Statewide[], counted: Counted, net: Net, id: IndustryId): Picture | null {
-  const mine = donorsOf(g).filter(f => industryOf(g, f)[0] === id), name = mine.length ? industryOf(g, mine[0])[1] : '';
+  const mine = donorsOf(g, wide).filter(f => industryOf(g, f)[0] === id), name = mine.length ? industryOf(g, mine[0])[1] : '';
   if (!name) return null;
   const to = new Map(mine.map(f => [f[0], giftsOf(g, wide, f)])), lit = addUp([...to.values()].flat().map(([m, x]): [MemberId, Dollars] => [m.id, x]));
   const payments = mine.map((f): Payment => ({ id: f[0], name: f[1], note: (net.byId.has(f[0]) && counted[f[0]]?.length ? 'with its PAC · ' : '') + 'to ' + plural(to.get(f[0])!.length, 'politician'), amount: total(to.get(f[0])!) }));
@@ -145,8 +145,8 @@ async function nameProfile(id: NodeId, name: string, net: Net, centre: string, o
     fid ? h('p', null, link(funderHref(fid), 'See it in the old money web')) : null];
 }
 const industryProfile = (e: { id: IndustryId; name: string }, g: GiftsDTO, wide: Statewide[], centre: string): Kid => {
-  const mine = donorsOf(g).filter(f => industryOf(g, f)[0] === e.id), given = mine.flatMap(f => giftsOf(g, wide, f)), byParty = [...addUp(given.map(([m, x]) => [m.party, x]))].sort((a, b) => b[1] - a[1]);
-  return [h('header', { class: 'phead' }, mark(e.name), h('div', null, h('h2', null, e.name), h('p', null, plural(mine.length, 'donor')))), h('p', { class: 'big mono' }, usd(total(given))), h('p', { class: 'sub' }, 'given directly to members and statewide candidates, ' + since() + '. Only donors among some politician\'s 25 largest are counted.'),
+  const mine = donorsOf(g, wide).filter(f => industryOf(g, f)[0] === e.id), given = mine.flatMap(f => giftsOf(g, wide, f)), byParty = [...addUp(given.map(([m, x]) => [m.party, x]))].sort((a, b) => b[1] - a[1]);
+  return [h('header', { class: 'phead' }, mark(e.name), h('div', null, h('h2', null, e.name), h('p', null, plural(mine.length, 'donor')))), h('p', { class: 'big mono' }, usd(total(given))), h('p', { class: 'sub' }, 'given directly to members and statewide officials, ' + since() + '. Only donors among some politician\'s 25 largest are counted.'),
     h('p', { class: 'acts' }, follow(INDUSTRY + e.id, centre)), h('ul', { class: 'recips' }, byParty.map(([p, x]) => h('li', null, h('span', { class: 'grow' }, h('span', { class: 'line' }, partyWord(p) + 's', h('span', { class: 'mono' }, usd(x))), bar(x, byParty[0][1], 'p' + p))))),
     h('p', { class: 'sub' }, e.id === NONE[0] ? 'We found no page that says what these donors are.' : e.id in { people: 1, committees: 1 } ? 'Grouped by how the state files them.' : 'Labelled by what each group openly is, not by who funds it. Two AI raters agreed or the site\'s editor decided; most labels have not been checked by a person.')];
 };
@@ -159,10 +159,9 @@ let trail: { id: NodeId; name: string }[] = [];
 export async function money(arg: string, fresh: boolean): Promise<View> {
   const gov = here.gov, [net, g, counted] = await Promise.all([network(), get<GiftsDTO>('v3-gifts'), committeesOf()]);
   if (!net) return { title: 'New Money', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'New Money'), h('p', { class: 'lede' }, 'The payments between committees have not been built for this government yet, or could not be loaded.')) };
-  const wide = statewideOf(g), drawn = new Set(net.graph.nodes.map(n => n.politician_id)), people = [...wide.filter(p => drawn.has(p.id)), ...db.site.members];
-  const drawnWide = people.length - db.site.members.length;
+  const wide = statewideOf(g), people = [...wide, ...db.site.members];
   const personOf: PersonOf = id => { const n = net.graph.nodes[net.byId.get(id) ?? -1]; return n && (db.member.get(n.member_id) || wide.find(p => p.id === n.politician_id)); };
-  const found = !arg ? everyone(g, wide, drawn) : arg.startsWith(INDUSTRY) ? industry(g, wide, counted, net, arg.slice(INDUSTRY.length)) : await centred(net, wide, arg), pic = found || everyone(g, wide, drawn);
+  const found = !arg ? everyone(g, wide) : arg.startsWith(INDUSTRY) ? industry(g, wide, counted, net, arg.slice(INDUSTRY.length)) : await centred(net, wide, arg), pic = found || everyone(g, wide);
   trail = !arg || !found || here.gov !== gov ? [] : step(trail, { id: arg, name: pic.name }, fresh);
 
   const extra = new Map<string, number>(), first = (col: string): number => FIRST + (extra.get(col) || 0);
@@ -248,5 +247,5 @@ export async function money(arg: string, fresh: boolean): Promise<View> {
   return { title: (pic.name ? pic.name + ': ' : '') + 'New Money', wide: true, body: h('div', { class: 'money' }, h('section', { class: 'mstage', 'aria-label': 'Payments' },
     h('header', { class: 'mhead' }, h('div', null, crumbs, h('h1', { tabindex: -1 }, pic.name || 'New Money'), h('p', { class: 'sub' }, found ? pic.lede : 'No payment to or from that name was found by us, so here is everyone.')),
       nameBox('money-find', 'Find a group or a person', net, undefined, n => { if (n) go(personOf(n.id)?.id || n.id); })),
-    canvas, status, h('div', { class: 'mfoot' }, h('p', { class: 'sub' }, (scene.cols.some(c => c.ownScale) ? 'Thicker is more; the first column has its own scale, because it shows everything those payers received. ' : 'Thicker is more, on one scale within a picture. ') + NOTE + (wide.length > drawnWide ? ' ' + plural(wide.length - drawnWide, 'more person', 'more people') + ' filed for a statewide office with no payment pair of ' + usd(net.graph.floor) + ' or more, and are only on the Politicians page.' : '') + (arg && !arg.startsWith(INDUSTRY) ? ' Payments one step further out are counted only where two names total ' + usd(net.graph.floor) + ' or more.' : '')), sourcePayments(net.graph))), panel) };
+    canvas, status, h('div', { class: 'mfoot' }, h('p', { class: 'sub' }, (scene.cols.some(c => c.ownScale) ? 'Thicker is more; the first column has its own scale, because it shows everything those payers received. ' : 'Thicker is more, on one scale within a picture. ') + NOTE + ' The wall holds only people who won their seat. ' + (arg && !arg.startsWith(INDUSTRY) ? ' Payments one step further out are counted only where two names total ' + usd(net.graph.floor) + ' or more.' : '')), h('p', { class: 'sub' }, link(govHref('politicians'), 'Candidates who did not win')), sourcePayments(net.graph))), panel) };
 }
