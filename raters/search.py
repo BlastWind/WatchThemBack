@@ -17,6 +17,9 @@ import asyncio, csv, datetime, json, random, re, sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pages import alone  # noqa: E402
+
 W = Path(__file__).resolve().parents[1]
 PACE, JITTER, DRY, TIMEOUT = 3.0, 3.0, 4, 60
 # Measured 2026-12-21 over 35 searches: Brave's addresses are its own redirects (useless here), and DuckDuckGo, Qwant and
@@ -88,20 +91,21 @@ async def main(queries_csv, log_path):
     async with stdio_client(StdioServerParameters(command=hound["command"], args=hound["args"])) as (r, w), ClientSession(r, w) as s:
         await s.initialize()
         for n, q in enumerate(left, 1):
-            try:
-                res = await asyncio.wait_for(s.call_tool("mcp_smart_search", {"query": q["query"], "options": OPTIONS}), TIMEOUT)
-                reply = json.loads(res.content[0].text)
-            except Exception as e:  # logged as a failed search and tried again on the next run
-                reply = {"error": repr(e)[:200]}
-            line = entry(q, reply, datetime.date.today().isoformat())
-            with open(log_path, "a", encoding="utf-8") as f:
-                f.write(no_contacts(json.dumps(line, ensure_ascii=False)) + "\n")
-            print(f"{n}/{len(left)} {q['entity']} [{q['blank']}] {len(line['results'])} kept, {len(line['dropped'])} dropped {line['error']}", flush=True)
-            dry = 0 if line["results"] or line["dropped"] else dry + 1
-            if dry == DRY:
-                print(f"STOPPED: {DRY} searches in a row found nothing. The engines are probably refusing us. Wait an hour, then run the same command.")
-                return 2
-            await asyncio.sleep(PACE + random.random() * JITTER)
+            with alone("hound-search"):  # one search at a time on this computer, whichever run it belongs to
+                try:
+                    res = await asyncio.wait_for(s.call_tool("mcp_smart_search", {"query": q["query"], "options": OPTIONS}), TIMEOUT)
+                    reply = json.loads(res.content[0].text)
+                except Exception as e:  # logged as a failed search and tried again on the next run
+                    reply = {"error": repr(e)[:200]}
+                line = entry(q, reply, datetime.date.today().isoformat())
+                with open(log_path, "a", encoding="utf-8") as f:
+                    f.write(no_contacts(json.dumps(line, ensure_ascii=False)) + "\n")
+                print(f"{n}/{len(left)} {q['entity']} [{q['blank']}] {len(line['results'])} kept, {len(line['dropped'])} dropped {line['error']}", flush=True)
+                dry = 0 if line["results"] or line["dropped"] else dry + 1
+                if dry == DRY:
+                    print(f"STOPPED: {DRY} searches in a row found nothing. The engines are probably refusing us. Wait an hour, then run the same command.")
+                    return 2
+                await asyncio.sleep(PACE + random.random() * JITTER)
     return 0
 
 
