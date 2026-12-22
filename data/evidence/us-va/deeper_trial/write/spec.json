@@ -1,0 +1,6 @@
+{
+ "name": "evidence-us-va-deeper-trial-write",
+ "out": "data/evidence/us-va/deeper_trial/write",
+ "tools": "Read,Write",
+ "ext": "json"
+}

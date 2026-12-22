@@ -7,3 +7,5 @@
 - Gifts: the Department of Elections' bulk files, already loaded (`data/samples/01_contributions/SOURCES.md`).
 - Bills, votes and vetoes: LIS, from `app/trackva.db`.
 - Leads: `data/money/industry/deep_top10/` (an unchecked first pass by another model) and articles in `data/news/us-va/`.
+- The deeper-browsing trial, 2026-12-22: the addresses, dates and answers are in `deeper_trial/pages/index.csv` (new pages) and
+  `deeper_trial/pages_links/index.csv` (pages opened a second time for their links), under the same rules.

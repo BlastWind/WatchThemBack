@@ -1,4 +1,5 @@
-"""Open web pages and keep their text: <hound python> -I raters/pages.py <urls.csv> <folder>
+"""Open web pages and keep their text: <hound python> -I raters/pages.py <urls.csv> <folder> [links]
+"links" keeps the links inside the article, for raters/deeper.py.
 
 <hound python> is "$(uv tool dir)/hound-mcp/bin/python": its trafilatura and pypdfium2 read the text out of a page or a PDF.
 None of Hound's own fetching is used. Rules (AGENTS.md): we say we are "research-client", read robots.txt first, send
@@ -152,8 +153,8 @@ def robots_for(host, scheme, cache):
     return cache[host]
 
 
-def text_of(body, ctype, url):
-    """(text, title, outlet, published). Boilerplate is left out."""
+def text_of(body, ctype, url, links=False):
+    """(text, title, outlet, published). Boilerplate is left out. links: keep the article's own links, as [words](address)."""
     if body[:5] == b"%PDF-":
         import pypdfium2
         pdf = pypdfium2.PdfDocument(body)
@@ -161,12 +162,12 @@ def text_of(body, ctype, url):
     if "html" not in ctype and not body.lstrip()[:1] == b"<":
         return (body.decode("utf-8", "replace"), "", "", "") if ctype.startswith("text/plain") else ("", "", "", "")
     import trafilatura
-    text = trafilatura.extract(body, url=url, favor_recall=True, include_comments=False) or ""
+    text = trafilatura.extract(body, url=url, favor_recall=True, include_comments=False, include_links=links) or ""
     m = trafilatura.extract_metadata(body, default_url=url, extensive=False)  # only a date the page states, never a guess
     return text, *((m.title or "", m.sitename or "", "" if (m.date or "").endswith("-01-01") or not urlsplit(url).path.strip("/") else m.date or "") if m else ("", "", ""))
 
 
-def fetch(url, cache, exempt):
+def fetch(url, cache, exempt, links=False):
     """One index row and the page's text ('' unless its status is ok)."""
     row = dict.fromkeys(COLS, "") | {"url": url, "final_url": url, "date": datetime.date.today().isoformat(), "chars": 0}
     try:
@@ -194,7 +195,7 @@ def fetch(url, cache, exempt):
             return row | {"status": f"refused: {status}" if status in (401, 402, 403, 429, 451) else f"no page: {status}"}, ""
         if len(body) > MAX_BYTES:
             return row | {"status": "no page: too large"}, ""
-        text, title, outlet, published = text_of(body, (head.get("Content-Type") or "").lower(), row["final_url"])
+        text, title, outlet, published = text_of(body, (head.get("Content-Type") or "").lower(), row["final_url"], links)
         row |= {"title": title, "outlet": outlet or on(host, [host.removeprefix("www.")]), "published": published, "chars": len(text)}
         if len(text) < 3000 and BLOCK_PAGE.search(title + " " + text):
             return row | {"status": "refused: a block page"}, ""
@@ -218,13 +219,13 @@ def too_slow(*_):
     raise TimeoutError(f"no answer within {MAX_SECONDS} seconds")
 
 
-def open_site(urls, folder):
+def open_site(urls, folder, links=False):
     """One worker process, one site's addresses in turn; each row is written as soon as it is known."""
     signal.signal(signal.SIGALRM, too_slow)  # a site that sends a few bytes at a time never trips the socket's own limit
     cache, exempt = {}, exempt_hosts()
     for url in urls:
         signal.alarm(MAX_SECONDS)
-        row, text = fetch(url, cache, exempt)
+        row, text = fetch(url, cache, exempt, links)
         signal.alarm(0)
         if text:
             (folder / "text" / row["file"]).write_text(text, encoding="utf-8")
@@ -234,7 +235,7 @@ def open_site(urls, folder):
     return len(urls)
 
 
-def main(urls_csv, folder):
+def main(urls_csv, folder, links=False):
     with open(urls_csv, encoding="utf-8", newline="") as f:
         urls = list(dict.fromkeys(r["url"] for r in csv.DictReader(f)))
     have = read_index(folder)
@@ -248,10 +249,10 @@ def main(urls_csv, folder):
         index.write_text(",".join(COLS) + "\n")
     done = 0
     with ProcessPoolExecutor(WORKERS) as pool:  # the sites with most pages first, so none is left alone at the end
-        for job in as_completed([pool.submit(open_site, us, folder) for us in sorted(sites.values(), key=len, reverse=True)]):
+        for job in as_completed([pool.submit(open_site, us, folder, links) for us in sorted(sites.values(), key=len, reverse=True)]):
             done += job.result()
             print(f"== {done}/{len(left)} opened", flush=True)
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]), Path(sys.argv[2]))
+    main(Path(sys.argv[1]), Path(sys.argv[2]), "links" in sys.argv[3:])

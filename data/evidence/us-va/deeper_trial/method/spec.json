@@ -1,0 +1,17 @@
+{
+ "name": "evidence-us-va-deeper-trial",
+ "date": "2026-12-22",
+ "place": "Virginia",
+ "base": "data/evidence/us-va/funders/method/spec.json",
+ "out": "data/evidence/us-va/deeper_trial",
+ "method": "data/evidence/us-va/deeper_trial/method",
+ "pages": "data/evidence/us-va/deeper_trial/pages",
+ "pages_links": "data/evidence/us-va/deeper_trial/pages_links",
+ "dollars": "data/money/industry/funders.csv",
+ "must_be_empty": ["stake", "dispute"],
+ "entities": 10,
+ "results": 4,
+ "links": 5,
+ "batch": {"write": 3, "check": 4},
+ "raters": "one writer and one blind checker, both Haiku"
+}

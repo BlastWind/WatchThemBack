@@ -4,6 +4,7 @@ from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(W / "raters"), str(W / "governments/us-va/normalize")]
+import deeper as D  # noqa: E402
 import evidence as E  # noqa: E402
 import evidence_inputs as V  # noqa: E402
 import pages as P  # noqa: E402
@@ -179,6 +180,16 @@ def test_one_request_a_second_per_site():
     first, second = sorted(t for s, t in begun if s == "a.test")
     assert second - first >= 1, "two requests to one site within a second"
     assert max(t for s, t in begun if s != "a.test") - min(t for _, t in begun) < 0.9, "different sites must not wait for each other"
+
+
+def test_deeper():
+    text = "Acme was [sued by the state](/news/acme-lawsuit#top) in May.\nSee [our menu](https://a.org/menu) or [mail](mailto:x@a.org)."
+    found = D.links_in(text, "https://a.org/story")
+    assert [u for u, _, _ in found] == ["https://a.org/news/acme-lawsuit", "https://a.org/menu"]
+    assert D.score(*found[0], ["dispute"], ["acme"]) > 3 and D.score(*found[1], ["dispute"], ["acme"]) == 0
+    assert D.score("https://a.org/", "lawsuit", "lawsuit", ["dispute"], []) == 0  # a site's front page is never the document
+    rows = [{"id": str(n), "dollars": 10 - n, "industry": i} for n, i in enumerate(["x", "x", "x", "y"])]
+    assert [r["id"] for r in D.choose(rows, 2)] == ["0", "3"]
 
 
 if __name__ == "__main__":
