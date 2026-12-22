@@ -381,14 +381,13 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .nbubble { position: absolute; left: 0; top: 0; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; color: var(--ink); line-height: 1.15; text-align: center; transition: opacity 0.2s, box-shadow 0.2s; }
 .nbubble > span { width: 84%; max-height: 82%; overflow: hidden; } .nbubble b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-weight: 600; } .nbubble small { display: block; font-size: 0.85em; white-space: nowrap; } .nbubble b { overflow-wrap: anywhere; } .nbubble.small > span { width: 92%; } .nbubble.small b { font-weight: 500; } .nbubble.small.glow b { -webkit-line-clamp: 2; } .nbubble.small:not(.glow) small { display: none; }
 .nbubble.closes { background: var(--panel); box-shadow: inset 0 0 0 1px var(--line-2); } .nbubble.closes > span { position: absolute; top: 7px; left: 50%; translate: -50% 0; width: 56%; max-height: none; font-size: 12px; line-height: 18px; } .nbubble.closes b { display: block; text-overflow: ellipsis; white-space: nowrap; } .nbubble.closes small { display: none; }
-/* Which way the money goes: amber is out, teal is in, on tags, rings, glows and the moving dots. */
-.ntag { padding: 1px 7px; border-radius: 9px; background: var(--in); color: #fff; font: 600 11px/16px var(--sans); white-space: nowrap; } .ntags { z-index: 4; } .ntags .ntag { position: absolute; margin: 0; translate: -50% 0; box-shadow: 0 0 0 1.5px var(--canvas); }
+/* Which way the money goes: amber is out, teal is in, on tags, rings, and glows. */
+.ntag { padding: 1px 7px; border-radius: 9px; background: var(--in); color: #fff; font: 600 11px/16px var(--sans); white-space: nowrap; } .ntags .ntag { position: absolute; margin: 0; translate: -50% 0; box-shadow: 0 0 0 1.5px var(--canvas); }
 .ntag.out { background: var(--out); color: #1f2328; } .nbubble.glow small { display: none; } .wkey .ntag:not(.out) { margin-left: 12px; }
-.nflow { position: absolute; inset: 0; z-index: 3; pointer-events: none; } .nflow i { position: absolute; left: 0; top: 0; border-radius: 50%; background: var(--out); box-shadow: 0 0 0 1.5px var(--canvas); }
+.ntags { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
 @media (prefers-color-scheme: dark) { .ntag { color: #0d1117; } }
 /* A kind of donor has a second ring inside its edge and a plus; one donor is a plain disc; "more" is dashed. */
 .nbubble small { color: inherit; } .nbubble.opens.small > span { width: 82%; }
-.nbubble i { display: block; font-size: 0.78em; font-style: normal; white-space: nowrap; } .nbubble i:empty { display: none; }
 .nbubble.opens::before { content: ''; position: absolute; inset: 4px; border: 2px solid var(--panel); border-radius: 50%; pointer-events: none; }
 .nbubble:is(.opens, .closes)::after { content: '+' / ''; position: absolute; bottom: -4px; left: 50%; translate: -50% 0; width: 18px; height: 18px; border-radius: 50%; background: var(--ink); color: var(--panel); font: 600 14px/17px var(--sans); } .nbubble.closes::after { content: '−' / ''; }
 .nbubble.adds { outline: 1.5px dashed var(--ink-2); outline-offset: -3px; background: none !important; }

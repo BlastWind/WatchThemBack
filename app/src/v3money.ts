@@ -122,7 +122,7 @@ const industryProfile = (e: { id: IndustryId; name: string }, g: GiftsDTO, wide:
 // ---- the page ----
 /** A donor as the page needs it. `to`: what it gave each politician. `paid`: the other donors it paid. `beyond`: groups it paid that are no bubble here. */
 interface Giver { id: NodeId; name: string; kind: IndustryId; kindName: string; to: Map<MemberId, Dollars>; paid: Map<NodeId, Dollars>; beyond: { name: string; amount: Dollars }[] }
-interface Kind { id: IndustryId; name: string; amount: Dollars; to: Map<MemberId, Dollars>; givers: Giver[]; small?: Map<MemberId, Dollars>; donors: number }
+interface Kind { id: IndustryId; name: string; amount: Dollars; to: Map<MemberId, Dollars>; givers: Giver[]; small?: Map<MemberId, Dollars> }
 /** What pointing at something means: money to politicians, and money between it and other bubbles. */
 interface Focus { name: string; text: string; faces: Map<MemberId, Dollars> | null; bubbles: Map<Key, Dollars>; word: 'Received' | 'Gave'; entity: Entity | null }
 type Order = 'money' | 'name';
@@ -146,7 +146,7 @@ function donorsByKind(g: GiftsDTO, wide: Statewide[], net: Net, counted: Counted
       beyond: [...beyond].map(([name, amount]) => ({ name, amount })).sort((a, b) => b.amount - a.amount) };
   });
   const by = givers.reduce((m, d) => m.set(d.kind, [...(m.get(d.kind) || []), d]), new Map<IndustryId, Giver[]>());
-  const kinds = [...by].map(([id, ds]): Kind => { const small = id === PEOPLE && g.small ? addUp(smallOf(g, wide).to.map(([p, x]): [MemberId, Dollars] => [p.id, x])) : undefined, to = addUp([...ds.flatMap(d => [...d.to]), ...(small || [])]); return { id, name: ds[0].kindName, to, amount: sums(to), donors: ds.length + (small ? g.small!.people : 0), small, givers: ds.sort((a, b) => sums(b.to) - sums(a.to)) }; });
+  const kinds = [...by].map(([id, ds]): Kind => { const small = id === PEOPLE && g.small ? addUp(smallOf(g, wide).to.map(([p, x]): [MemberId, Dollars] => [p.id, x])) : undefined, to = addUp([...ds.flatMap(d => [...d.to]), ...(small || [])]); return { id, name: ds[0].kindName, to, amount: sums(to), small, givers: ds.sort((a, b) => sums(b.to) - sums(a.to)) }; });
   return kinds.sort((a, b) => b.amount - a.amount);
 }
 /** Motion (motion.dev), our copy of its one file. Without it everything still moves to its place, at once. */
@@ -189,7 +189,7 @@ export async function money(arg: string): Promise<View> {
   };
 
   // -- the elements --
-  const flow = h('div', { class: 'nflow', 'aria-hidden': 'true' }), tags = h('div', { class: 'nflow ntags', 'aria-hidden': 'true' }), // both lie over every bubble
+  const tags = h('div', { class: 'ntags', 'aria-hidden': 'true' }), // over every bubble
      field = h('div', { class: 'nfield' }), donors = h('section', { class: 'ndonors', 'aria-label': 'Donors' }, field);
   const about = h('div', { class: 'nabout' }), status = h('p', { class: 'hide', role: 'status' }), panel = h('aside', { class: 'panel', 'aria-label': 'Profile', tabindex: -1, hidden: true });
   const cells = new Map(people.map(p => [p.id, h('button', { type: 'button', class: 'nface p' + p.party, 'data-key': faceKey(p.id), 'aria-pressed': 'false', onclick: () => choose(faceKey(p.id)) }, portrait(p), h('small', null, ''))]));
@@ -241,26 +241,7 @@ export async function money(arg: string): Promise<View> {
       const x = f.bubbles.get(k), c = circles.get(k)!;
       return k !== key && x == null ? [] : [h('b', { class: 'ntag' + (k === key || f.word === 'Gave' ? ' out' : ''), style: `left:${Math.min(field.clientWidth - 40, Math.max(40, c.x))}px;top:${c.y - c.r - (b.does === 'closes' ? 14 : 9)}px` }, k === key ? 'Giving' : f.word + ' ' + usdK(x!))];
     }));
-    arrange(amounts); stream(f.word === 'Received' ? key : '', f.bubbles);
-  }
-  let streaming: { key: Key; at: Map<Key, Circle> } = { key: '', at: circles }, stops: { stop(): void }[] = [];
-  /** Dots moving from the giver into each bubble it paid, so the direction is seen and not only read. Largest payments only; none when the reader prefers less motion. */
-  function stream(key: Key, paid: Map<Key, Dollars>): void {
-    if (streaming.key === key && streaming.at === circles) return;
-    streaming = { key, at: circles };
-    stops.forEach(s => s.stop()); stops = []; flow.replaceChildren();
-    const a = circles.get(key), most = Math.max(0, ...paid.values());
-    if (!a || !lib || still.matches) return;
-    for (const [to, x] of [...paid].sort((p, q) => q[1] - p[1]).slice(0, 12)) {
-      const b = circles.get(to), far = b ? Math.hypot(b.x - a.x, b.y - a.y) : 0;
-      if (!b || !far) continue;
-      const [ux, uy] = [(b.x - a.x) / far, (b.y - a.y) / far], wide = 5 + 5 * Math.sqrt(x / most), start = Math.min(a.r * 0.6, far), end = Math.max(start, far - b.r * 0.35), at = (d: number, o: number, u: number): number => o + u * d - wide / 2;
-      for (let i = 0; i < 3; i++) {
-        const dot = h('i', { style: `width:${wide.toFixed(1)}px;height:${wide.toFixed(1)}px;opacity:0` });
-        flow.append(dot);
-        stops.push(lib.animate(dot, { x: [at(start, a.x, ux), at(end, b.x - ux * far, ux)], y: [at(start, a.y, uy), at(end, b.y - uy * far, uy)], opacity: [0, 1, 1, 0] }, { duration: 1.5, delay: i * 0.5, repeat: Infinity, ease: 'easeInOut' }));
-      }
-    }
+    arrange(amounts);
   }
   const spring = { type: 'spring', bounce: 0.12, duration: 0.55 } as const;
   /** Faces in their new order, each sliding from where it is now to its new place. */
@@ -306,7 +287,7 @@ export async function money(arg: string): Promise<View> {
   }
 
   // -- the bubbles --
-  const label = (b: Bubble): string => `${b.name}: ${usdK(b.amount)} to ${plural(b.to.size, 'politician')}` + (b.does === 'opens' ? `, ${plural(kinds.find(k => kindKey(k.id) === b.key)!.donors, 'donor')}` : '');
+  const label = (b: Bubble): string => `${b.name}: ${usdK(b.amount)} to ${plural(b.to.size, 'politician')}`;
   function draw(): void {
     const now = bubbles(), flat_ = now.flatMap(b => [b, ...(b.inside || [])]), least = donors.clientWidth < 460 ? 25 : 30, space = { w: field.clientWidth, h: Math.max(donors.clientHeight - 32, 400) }; // 32: room for a glow at the edges
     if (space.w <= 0) return;
@@ -315,12 +296,12 @@ export async function money(arg: string): Promise<View> {
     circles = placed.circles; drawn = new Map(flat_.map(b => [b.key, b])); field.style.height = placed.height + 'px';
     for (const [key, el] of [...elements]) if (!drawn.has(key)) { elements.delete(key); el.inert = true; if (lib && !still.matches) lib.animate(el, { opacity: 0, scale: 0.4 }, { duration: 0.18 }).then(() => el.remove()); else el.remove(); }
     for (const b of flat_) {
-      const had = elements.get(b.key), el = had || h('button', { type: 'button', 'data-key': b.key, onclick: () => choose(b.key) }, h('span', null, h('b', null, ''), h('small', { class: 'mono' }, ''), h('i', null, '')));
+      const had = elements.get(b.key), el = had || h('button', { type: 'button', 'data-key': b.key, onclick: () => choose(b.key) }, h('span', null, h('b', null, ''), h('small', { class: 'mono' }, '')));
       const c = circles.get(b.key)!, start = before.get(holder.get(b.key) || '') || c, to = { x: c.x - c.r, y: c.y - c.r, width: 2 * c.r, height: 2 * c.r };
       elements.set(b.key, el);
       el.className = 'nbubble ' + b.does + (b.key === SMALL_KEY ? ' rest' : '') + (c.r < 34 ? ' small' : '');
       el.title = label(b); el.setAttribute('aria-label', label(b)); if (b.does === 'opens' || b.does === 'closes') el.setAttribute('aria-expanded', String(b.does === 'closes'));
-      el.querySelector('b')!.textContent = b.name; el.querySelector('i')!.textContent = b.does === 'opens' && c.r >= 40 ? plural(kinds.find(k => kindKey(k.id) === b.key)!.donors, 'donor') : '';
+      el.querySelector('b')!.textContent = b.name;
       el.style.background = b.does === 'closes' ? '' : tint(sums(new Map([...b.to].filter(([id]) => person.get(id)?.party === 'D'))), b.amount);
       el.style.fontSize = Math.max(b.does === 'opens' ? 7.5 : 8, Math.min(20, Math.max(10, c.r / 4.6), 1.8 * (c.r - (b.does === 'opens' ? 6 : 0)) / (0.62 * Math.max(...b.name.split(/[\s-]+/).map(w => w.length))))).toFixed(1) + 'px';
       if (!lib || still.matches || !before.size) Object.assign(el.style, { transform: `translate(${to.x}px, ${to.y}px)`, width: to.width + 'px', height: to.height + 'px' });
@@ -328,7 +309,7 @@ export async function money(arg: string): Promise<View> {
       else if (lib) lib.animate(el, to, { duration: 0 });
     }
     // An opened bubble comes before what it holds, so the page reads in order and the names lie on top.
-    field.replaceChildren(...flat_.map(b => elements.get(b.key)!), ...[...field.children].filter(el => (el as HTMLElement).inert), flow, tags);
+    field.replaceChildren(...flat_.map(b => elements.get(b.key)!), ...[...field.children].filter(el => (el as HTMLElement).inert), tags);
     quiet = performance.now() + 500; // bubbles sliding under a still pointer are not being pointed at
     if (holds) elements.get(holds)?.focus({ preventScroll: true });
   }
@@ -369,7 +350,6 @@ export async function money(arg: string): Promise<View> {
   let seen = '';
   const watch = new ResizeObserver(() => {
     const now = [donors.clientWidth, donors.clientHeight, wall.clientWidth, matchMedia('(max-width: 900px)').matches ? '' : wall.clientHeight].join();
-    if (!donors.clientWidth) stream('', new Map()); // the page was left: nothing keeps moving
     if (!donors.clientWidth || now === seen) return;
     const first = !seen;
     seen = now; size();
