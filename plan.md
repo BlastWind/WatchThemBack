@@ -651,6 +651,7 @@ Decided since (the user, 2026-12-20):
   - 2026-12-22, New Money (the user: "leaving out non members is fine, but govennor, AG, etc, should be tracked in the
     new money"): it shows the sitting members and whoever was elected Governor, Lieutenant Governor or Attorney General.
     Candidates who lost go in a different view (the user, later that day); today that is the Politicians page. People who ran for the legislature and hold no seat, and local candidates, are left out of it.
+  - 2026-12-22, Who funds whom (the user: "I would like you to try these, new tab please"): New Money was found clunky, so a second trial tab opens on blocks sized by dollars, shows one name at a time on two arcs, and maps politicians by shared donors. The older money tabs stay until the user picks.
   - Two raters for each of the next runs: spending categories, industry list and PAC labels, re-checking the 240
     funder merges made from names alone, and shown names for the 828 individual donors.
   - Sites approved: law.lis.virginia.gov and eight news sites (Virginia Mercury, Cardinal News, VPM, Richmond

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { checkAddress, lisId, lookup, staticFile, Roster } from './server';
 import { checkAnswer, Item } from './decide';
 import { indexGraph, findRoutes, findNames, resolveNodes, step, Graph, GraphNode } from './v3graph';
+import { treemap, grouped, stack, closeness, spread, Spot } from './v3spot';
 import { around, bands, byName, place, top, Payment } from './v3flow';
 import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
 
@@ -53,6 +54,21 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   const { boxes, scale } = place(giver.cols, 600), drawn = bands(giver.links, new Map([...boxes, ['m:m1', { y: 10, h: 20 }]]), scale);
   assert.ok(drawn.length === 3 && [...boxes.values()].every(b => b.y >= 0 && b.y + b.h <= 600.01));
   assert.ok(drawn.every(b => { const f = boxes.get(b.from)!, t = boxes.get(b.to) || { y: 10, h: 20 }; return b.y1 >= f.y - 0.01 && b.y1 + b.h1 <= f.y + f.h + 0.01 && b.y2 >= t.y - 0.01 && b.y2 + b.h2 <= t.y + t.h + 0.01; }));
+
+  // Who funds whom: areas match dollars and fill the box; nothing is lost in "more"; shared donors put people near each other; faces do not overlap.
+  const tiles = treemap([6, 6, 4, 3, 2, 2, 1].map(size => ({ item: size, size })), { x: 10, y: 20, w: 600, h: 400 });
+  assert.ok(tiles.every(t => Math.abs(t.w * t.h - t.item * 10000) < 1e-6 && t.x >= 10 - 1e-6 && t.y >= 20 - 1e-6 && t.x + t.w <= 610.001 && t.y + t.h <= 420.001));
+  assert.ok(tiles.every((a, i) => tiles.slice(i + 1).every(b => a.x + a.w <= b.x + 1e-6 || b.x + b.w <= a.x + 1e-6 || a.y + a.h <= b.y + 1e-6 || b.y + b.h <= a.y + 1e-6)));
+  assert.deepEqual(treemap([{ item: 'x', size: 0 }], { x: 0, y: 0, w: 10, h: 10 }), []);
+  const spot = (id: string, amount: number, group: string): Spot => ({ id, name: id, amount, group });
+  const kinds = grouped([spot('a', 9, 'K'), spot('b', 5, 'L'), spot('c', 4, 'K'), spot('d', 1, 'K'), spot('e', 2, 'M'), spot('f', 2, 'N')], 3);
+  assert.deepEqual(kinds.map(g => [g.name, g.total, g.shown.map(x => x.id), g.more, g.moreAmount]), [['K', 14, ['a', 'c'], 1, 1], ['L', 5, ['b'], 0, 0], ['Other kinds', 4, [], 2, 4]]);
+  const rows = stack(kinds, 500, 30);
+  assert.ok(rows.height === 500 && rows.rows.flat().every((y, i, all) => y >= 30 && y <= 475 && (!i || y > all[i - 1]))); assert.ok(stack(kinds, 50, 30).height > 50);
+  const like = closeness([[[0, 100], [1, 100]], [[0, 50], [1, 80]], [[2, 100], [3, 100]], [[0, 10], [1, 10], [2, 10], [3, 10]]], 4);
+  assert.ok(like[0][1] > 0.9 && like[0][2] === 0 && like[2][3] > 0.9); // the donor who gave to all four says nothing
+  const at = spread(like, { w: 400, h: 300 }, { x: 50, y: 40 }), far = (i: number, j: number) => Math.hypot(at[i].x - at[j].x, at[i].y - at[j].y);
+  assert.ok(far(0, 1) < far(0, 2) && far(2, 3) < far(1, 3) && at.every((a, i) => at.slice(i + 1).every(b => Math.abs(a.x - b.x) >= 49 || Math.abs(a.y - b.y) >= 39)));
 
   // Decision page: only a known question, one of its own answers or none, and a short note are stored.
   const qs = new Map<string, Item>([['pair_a_b', { id: 'pair_a_b', options: [{ value: 'same', label: 'Same' }] }]]);

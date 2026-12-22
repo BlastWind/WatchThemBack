@@ -8,6 +8,7 @@ import { h, flat, db, get, load, news, newsList, usd, usdK, pct, num, times, plu
 import { web } from './v3web.js';
 import { paths } from './v3paths.js';
 import { money as newMoney } from './v3money.js';
+import { who as whoFundsWhom } from './v3who.js';
 import { readStars, toggleStar, addList, toggleInList, dropList, listName, type Stars } from './v3stars.js';
 
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | '';
@@ -425,7 +426,7 @@ document.addEventListener('keydown', e => { // "/" jumps to the search box, as o
 // ---- shell ----
 // Addresses: #/ lists the governments; #/<government>/<page>/<id>/<tab> is a page of one government.
 const app = document.getElementById('app')!, nav = document.getElementById('nav')!, search = document.getElementById('search')!, where = document.getElementById('where')!;
-const HOME: Record<string, string> = { '': '', funder: '', funders: 'funders', bill: 'bills', bills: 'bills', member: 'members', members: 'members', topic: 'topics', topics: 'topics', politicians: 'politicians', politician: 'politicians', paths: 'paths', money: 'money' };
+const HOME: Record<string, string> = { '': '', funder: '', funders: 'funders', bill: 'bills', bills: 'bills', member: 'members', members: 'members', topic: 'topics', topics: 'topics', politicians: 'politicians', politician: 'politicians', paths: 'paths', money: 'money', who: 'who' };
 let govs: Gov[] = [], turn = 0, last = '';
 const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, lede)) });
 /** The top bar: a government's views and search inside one, nothing but the brand on the list of governments. */
@@ -446,7 +447,7 @@ async function route(): Promise<void> {
       await load(gov.id);
       loaded = true;
       view = name === 'member' ? await member(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg) : name === 'funder' ? await web(arg) : name === 'politician' ? await politician(arg)
-        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === 'politicians' ? await politicians() : name === 'paths' ? await paths(arg, extra, !last.startsWith(g + '/paths/')) : name === 'money' ? await newMoney(arg, !last.startsWith(g + '/money/')) : name === '' ? await web('') : (() => { throw new Error('no page'); })();
+        : name === 'topics' ? topics() : name === 'members' ? members() : name === 'bills' ? bills() : name === 'funders' ? funders() : name === 'politicians' ? await politicians() : name === 'paths' ? await paths(arg, extra, !last.startsWith(g + '/paths/')) : name === 'who' ? await whoFundsWhom(arg, extra, !last.startsWith(g + '/who/')) : name === 'money' ? await newMoney(arg, !last.startsWith(g + '/money/')) : name === '' ? await web('') : (() => { throw new Error('no page'); })();
     }
   } catch {
     view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('#/', 'See every government'), '.'])

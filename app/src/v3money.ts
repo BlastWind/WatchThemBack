@@ -9,21 +9,23 @@ import { resolveNodes, step, type Dollars, type GraphNode, type Net, type NodeId
 import { addUp, around, byName, bands, faceKey, heightFor, place, top, HEAD, type Box, type Key, type Link, type MemberId, type Payment, type Row, type Scene } from './v3flow.js';
 
 type IndustryId = string;
-interface GiftsDTO { members: MemberId[]; gifts: Record<NodeId, [member: number, amount: Dollars][]>; industries?: Record<IndustryId, string>; industry?: Record<NodeId, IndustryId>;
+export interface GiftsDTO { members: MemberId[]; gifts: Record<NodeId, [member: number, amount: Dollars][]>; industries?: Record<IndustryId, string>; industry?: Record<NodeId, IndustryId>;
   statewide?: StatewideDTO[]; gave?: Record<NodeId, [statewide: number, amount: Dollars][]>; extra?: [NodeId, string, string][] }
 type Run = [office: string, cycle: string, result: string, votes: number | null, source: string];
 type StatewideDTO = [id: string, name: string, party: string, raised: Dollars, runs: Run[], acts: Record<string, number>];
 /** Who was elected Governor, Lieutenant Governor or Attorney General. Those who lost are on the Politicians page (the user, 2026-12-22). */
-interface Statewide { id: string; name: string; party: string; body: 'Statewide'; raised: Dollars; runs: Run[]; acts: Record<string, number> }
+export interface Statewide { id: string; name: string; party: string; body: 'Statewide'; raised: Dollars; runs: Run[]; acts: Record<string, number> }
 /** Whoever has a face on the wall. */
-type Person = Member | Statewide;
+export type Person = Member | Statewide;
 type Donor = [id: NodeId, name: string, kind: string];
 /** What a click opens. */
-type Entity = { tag: 'member'; m: Member } | { tag: 'statewide'; p: Statewide } | { tag: 'name'; id: NodeId; name: string } | { tag: 'industry'; id: IndustryId; name: string };
+export type Entity = { tag: 'member'; m: Member } | { tag: 'statewide'; p: Statewide } | { tag: 'name'; id: NodeId; name: string } | { tag: 'industry'; id: IndustryId; name: string };
 type Shown = (first: (col: string) => number) => Scene;
 interface Picture { name: string; lede: Kid; scene: Shown; open: Entity | null; politician?: boolean }
 
-const FIRST = 10, MORE = 15, INDUSTRY = 'industry-';
+const FIRST = 10, MORE = 15;
+export const INDUSTRY = 'industry-';
+export type { NodePage };
 const moneyHref = (id = ''): string => govHref('money' + (id ? '/' + encodeURIComponent(id) : ''));
 const go = (id: string): void => { location.hash = moneyHref(id); };
 const since = (): string => 'since ' + db.site.period.from.slice(0, 4);
@@ -32,13 +34,13 @@ const groupKey = (m: Person): Key => 'g:' + m.body + '-' + m.party;
 // ---- the donors by industry, for the first two pictures ----
 const OTHER: Record<string, [IndustryId, string]> = { individual: ['people', 'People'], 'political committee': ['committees', 'Political committees'] };
 const NONE: [IndustryId, string] = ['none', 'Not labelled by us'];
-const industryOf = (g: GiftsDTO, f: Donor): [IndustryId, string] => { const id = g.industry?.[f[0]]; return id && g.industries?.[id] ? [id, g.industries[id]] : OTHER[f[2]] || NONE; };
-const statewideOf = (g: GiftsDTO): Statewide[] => (g.statewide || []).filter(([, , , , runs]) => runs.some(x => x[2] === 'won')).map(([id, name, party, raised, runs, acts]) => ({ id, name, party: party === 'D' || party === 'R' ? party : 'I', body: 'Statewide', raised, runs, acts }));
-const giftsOf = (g: GiftsDTO, wide: Statewide[], f: Donor): [Person, Dollars][] => [
+export const industryOf = (g: GiftsDTO, f: Donor): [IndustryId, string] => { const id = g.industry?.[f[0]]; return id && g.industries?.[id] ? [id, g.industries[id]] : OTHER[f[2]] || NONE; };
+export const statewideOf = (g: GiftsDTO): Statewide[] => (g.statewide || []).filter(([, , , , runs]) => runs.some(x => x[2] === 'won')).map(([id, name, party, raised, runs, acts]) => ({ id, name, party: party === 'D' || party === 'R' ? party : 'I', body: 'Statewide', raised, runs, acts }));
+export const giftsOf = (g: GiftsDTO, wide: Statewide[], f: Donor): [Person, Dollars][] => [
   ...(g.gifts[f[0]] || []).flatMap(([i, x]): [Person, Dollars][] => { const m = db.member.get(g.members[i]); return m ? [[m, x]] : []; }), ...(g.gave?.[f[0]] || []).flatMap(([i, x]): [Person, Dollars][] => { const p = wide.find(w => w.id === g.statewide![i][0]); return p ? [[p, x]] : []; })];
 const total = (xs: [unknown, Dollars][]): Dollars => xs.reduce((a, [, x]) => a + x, 0);
 
-const donorsOf = (g: GiftsDTO, wide: Statewide[]): Donor[] => [...db.site.funders.map((f): Donor => [f[0], f[1], f[2]]), ...(g.extra || [])].filter(f => giftsOf(g, wide, f).length > 0);
+export const donorsOf = (g: GiftsDTO, wide: Statewide[]): Donor[] => [...db.site.funders.map((f): Donor => [f[0], f[1], f[2]]), ...(g.extra || [])].filter(f => giftsOf(g, wide, f).length > 0);
 
 function everyone(g: GiftsDTO, wide: Statewide[]): Picture {
   const known = donorsOf(g, wide).map(f => ({ of: industryOf(g, f), to: giftsOf(g, wide, f) })), named = addUp(known.flatMap(r => r.to.map(([m, x]): [MemberId, Dollars] => [m.id, x])));
@@ -72,11 +74,11 @@ function industry(g: GiftsDTO, wide: Statewide[], counted: Counted, net: Net, id
 // ---- one name in the centre ----
 const RAN: Record<string, string> = { won: 'elected', 'election not held yet': 'running for', 'not on a ballot found by us': 'filed to run for' };
 /** 'Elected Governor, 2025': the latest race that was held, a win first. */
-const ranFor = (p: Statewide): string => { const [office, cycle, result] = p.runs[0]; return cap(RAN[result] || 'ran for') + ' ' + office + ', ' + cycle.slice(0, 4); };
-const entityFor = (p: Person): Entity => p.body === 'Statewide' ? { tag: 'statewide', p } : { tag: 'member', m: p };
-const idOf = (e: Entity): string => e.tag === 'member' ? e.m.id : e.tag === 'statewide' ? e.p.id : e.tag === 'industry' ? INDUSTRY + e.id : e.id;
-const portrait = (p: Person): HTMLElement => p.body === 'Statewide' ? h('span', { class: 'face p' + p.party, role: 'img', 'aria-label': p.name }, h('span', { 'aria-hidden': 'true' }, initials(p.name))) : face(p, { link: false });
-const pageOf = (id: NodeId): Promise<NodePage | null> => get<NodePage>('network/node/' + encodeURIComponent(id)).catch(() => null);
+export const ranFor = (p: Statewide): string => { const [office, cycle, result] = p.runs[0]; return cap(RAN[result] || 'ran for') + ' ' + office + ', ' + cycle.slice(0, 4); };
+export const entityFor = (p: Person): Entity => p.body === 'Statewide' ? { tag: 'statewide', p } : { tag: 'member', m: p };
+export const idOf = (e: Entity): string => e.tag === 'member' ? e.m.id : e.tag === 'statewide' ? e.p.id : e.tag === 'industry' ? INDUSTRY + e.id : e.id;
+export const portrait = (p: Person): HTMLElement => p.body === 'Statewide' ? h('span', { class: 'face p' + p.party, role: 'img', 'aria-label': p.name }, h('span', { 'aria-hidden': 'true' }, initials(p.name))) : face(p, { link: false });
+export const pageOf = (id: NodeId): Promise<NodePage | null> => get<NodePage>('network/node/' + encodeURIComponent(id)).catch(() => null);
 const payments = (rows: PaidRow[]): Payment[] => rows.map(r => ({ id: r.id, name: r.name, note: plural(r.gifts, 'payment'), amount: r.total }));
 async function centred(net: Net, wide: Statewide[], arg: string): Promise<Picture | null> {
   const found = resolveNodes(net, arg), who: Person | undefined = db.member.get(arg) || db.member.get(found[0]?.member_id || '') || wide.find(p => p.id === arg || p.id === found[0]?.politician_id);
@@ -96,12 +98,12 @@ const list = (heading: string, rows: Listed[], open: (e: Entity) => void): Kid =
   const m = r.person;
   return h('li', null, m ? portrait(m) : mark(r.name), h('span', { class: 'grow' }, h('span', { class: 'line' }, h('button', { type: 'button', class: 'as-link', onclick: () => open(m ? entityFor(m) : { tag: 'name', id: r.id, name: r.name }) }, r.name), h('span', { class: 'mono' }, usd(r.total))), bar(r.total, rows[0].total)));
 }))] : null;
-type PersonOf = (id: NodeId) => Person | undefined;
-const nameOf = (p: Person): string => p.body === 'Statewide' ? p.name : title(p);
+export type PersonOf = (id: NodeId) => Person | undefined;
+export const nameOf = (p: Person): string => p.body === 'Statewide' ? p.name : title(p);
 const follow = (id: string, centre: string): Kid => id === centre ? null : h('button', { type: 'button', class: 'btn primary', onclick: () => go(id) }, 'Follow the money');
 
-const committeesOf = (): Promise<Counted> => get<Counted>('network/funded_by').catch(() => ({}));
-async function memberProfile(m: Member, net: Net, centre: string, open: (e: Entity) => void): Promise<Kid> {
+export const committeesOf = (): Promise<Counted> => get<Counted>('network/funded_by').catch(() => ({}));
+export async function memberProfile(m: Member, net: Net, centre: string, open: (e: Entity) => void): Promise<Kid> {
   const said = (await news())[m.id] || [], mine = resolveNodes(net, m.id);
   // Where the votes sit furthest from the average member: the topics that say most about this one.
   const lean = db.site.directions.flatMap((d, i) => { const v = db.usable[i] ? share(m, i) : null, all = shares(i, () => true); return v == null ? [] : [{ d, v, base: all.reduce((a, b) => a + b, 0) / all.length }]; })
@@ -114,7 +116,7 @@ async function memberProfile(m: Member, net: Net, centre: string, open: (e: Enti
       h('ul', { class: 'leanings' }, lean.map(o => h('li', null, h('b', null, o.d.name), track(m.name + ' ' + pct(o.v) + ' toward ' + o.d.side_1 + ', all members ' + pct(o.base), [['ring', o.base], ['at', o.v]], o.d)))), sourceVotes()] : null,
     h('h3', null, 'In the news'), newsList(said.slice(0, 5), m.name), said.length > 5 ? h('p', null, link(memberHref(m) + '/news', 'All ' + said.length + ' articles')) : null];
 }
-async function statewideProfile(p: Statewide, net: Net, centre: string, open: (e: Entity) => void, personOf: PersonOf): Promise<Kid> {
+export async function statewideProfile(p: Statewide, net: Net, centre: string, open: (e: Entity) => void, personOf: PersonOf): Promise<Kid> {
   const nodes = resolveNodes(net, p.id), own = new Set(nodes.map(n => n.id)), pages = (await Promise.all(nodes.map(n => pageOf(n.id)))).filter((d): d is NodePage => !!d), said = (await news())[p.id] || [];
   const side = (rows: PaidRow[]): Listed[] => byName(rows.filter(r => !own.has(r.id))).sort((a, b) => b.total - a.total).map(r => ({ id: r.id, name: r.name, total: r.total, person: personOf(r.id) })).map(r => r.person ? { ...r, name: nameOf(r.person) } : r);
   const words = (s: string): string[] => s.toLowerCase().split(/\s+/), [a, z] = [words(p.name)[0], words(p.name).at(-1)], twin = db.site.members.find(m => words(m.name)[0] === a && words(m.name).at(-1) === z);
@@ -130,7 +132,7 @@ async function statewideProfile(p: Statewide, net: Net, centre: string, open: (e
       : h('p', { class: 'sub' }, 'No voting record is shown: this page has votes for legislators and bill actions for the governor only.'),
     h('h3', null, 'In the news'), newsList(said.slice(0, 5), p.name)];
 }
-async function nameProfile(id: NodeId, name: string, net: Net, centre: string, open: (e: Entity) => void, personOf: PersonOf): Promise<Kid> {
+export async function nameProfile(id: NodeId, name: string, net: Net, centre: string, open: (e: Entity) => void, personOf: PersonOf): Promise<Kid> {
   const n: GraphNode | undefined = resolveNodes(net, id)[0], d = await pageOf(n?.id || id), fid = [id, n?.funder_id || ''].find(x => db.site.funders.some(f => f[0] === x)) || '';
   const [f, file, all, counted] = await Promise.all([fid ? get<FunderPage>('funder/' + fid).catch(() => null) : null, evidence(), news(), committeesOf()]), kin = await familyLine(n?.id || id), said = all[fid] || all[n?.politician_id || ''] || [];
   const asPerson = (rows: PaidRow[]): Listed[] => rows.map(r => { const p = personOf(r.id); return { id: r.id, name: p ? nameOf(p) : r.name, total: r.total, person: p }; });

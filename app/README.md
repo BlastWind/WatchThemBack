@@ -8,4 +8,5 @@ Deploying: the repository is connected to Cloudflare (Workers Builds), which bui
 
 Snapshots: `python3 -I build/snapshot.py make us-va <date>` writes Virginia's standard tables (the record's facts, rulings left out) to app/snapshots/; `python3 -I build/snapshot.py publish us-va <date>` uploads them as a dated GitHub release that is never overwritten and lists it in catalog.json.
 
+- `src/v3who.ts`, `src/v3spot.ts`: the Who funds whom tab (`#/us-va/who`), a trial beside the other money tabs. Three views: every donor as a block sized by dollars; one name with its payments on two arcs, lines only for the name pointed at; a map of politicians placed by shared donors (`who/map`). `v3spot.ts` is the layout arithmetic; the data and profiles come from `v3money.ts`.
 - `src/v3money.ts`, `src/v3flow.ts`: the New Money tab (`#/us-va/money`), a trial beside the money web and money paths: donors by kind, then one name in the centre, every member and statewide official always shown, a profile beside it. `v3flow.ts` holds the layout, tested in `npm test`.
