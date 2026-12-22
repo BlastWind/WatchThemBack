@@ -7,6 +7,7 @@ Writes, under static/data/us-va/:
   v3-politicians.json   every candidate for the five offices, by seat and election (build_politicians.py)
   v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids]]})
   v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
+  v3-flows.json         what New Money adds to it: people who ran and lost, and each donor's payments to groups, other campaigns and ballot measures
 Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
 Run: python3 -I build/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
 import csv, glob, html, json, os, re, sqlite3, sys
@@ -158,22 +159,27 @@ def statewide(raised):
 NAMED_FROM = 25000  # dollars: a person outside every top 25 is named only from here up; the rest are one unnamed total
 
 
-def outside(names, members, place):
-    """Donors outside every politician's 25 largest, so that each is counted in its own kind. more: [[funder id, name, kind, [[index into members, dollars], ...],
-    [[index into statewide, dollars], ...]], ...] for every group, and for people who gave NAMED_FROM or more; small: everyone else, added together.
-    names: {funder id: the name its own file shows}, to check that the names here are chosen the same way."""
-    con = sqlite3.connect(build_db.DB)
-    kind, to, spelled, parts = dict(con.execute('SELECT id, kind FROM funder')), defaultdict(lambda: defaultdict(float)), defaultdict(dict), defaultdict(list)
-    for f, m, p, x in con.execute('SELECT funder_id, member_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2, 3'):
-        who = ('m', members[m]) if m in members else ('s', place[p]) if p in place else None
-        if who:
-            to[f][who] += x
+def namer(con):
+    """funder id -> the name shown for it, chosen as build_money.py chooses it."""
+    spelled, parts = defaultdict(dict), defaultdict(list)
     for f, raw, n in con.execute('SELECT funder_id, raw_donor_name, COUNT(*) FROM contribution GROUP BY 1, 2'):
         spelled[f][raw] = n
     for old, new in con.execute('SELECT from_id, into_id FROM funder_merge'):
         parts[new].append(old)
     shown = {r['funder_id']: r['shown_name'] for r in csv.DictReader(open(build_money.OUT / 'shown_names.csv', encoding='utf-8', newline=''))}
-    name = lambda f: build_money.shown_name(spelled[f], [f, *parts[f]], shown)
+    return lambda f: build_money.shown_name(spelled[f], [f, *parts[f]], shown)
+
+
+def outside(names, members, place):
+    """Donors outside every politician's 25 largest, so that each is counted in its own kind. more: [[funder id, name, kind, [[index into members, dollars], ...],
+    [[index into statewide, dollars], ...]], ...] for every group, and for people who gave NAMED_FROM or more; small: everyone else, added together.
+    names: {funder id: the name its own file shows}, to check that the names here are chosen the same way."""
+    con = sqlite3.connect(build_db.DB)
+    kind, to, name = dict(con.execute('SELECT id, kind FROM funder')), defaultdict(lambda: defaultdict(float)), namer(con)
+    for f, m, p, x in con.execute('SELECT funder_id, member_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2, 3'):
+        who = ('m', members[m]) if m in members else ('s', place[p]) if p in place else None
+        if who:
+            to[f][who] += x
     assert all(name(f) == n for f, n in names.items()), [(n, name(f)) for f, n in names.items() if name(f) != n][:5]
     split = lambda t: [sorted(([i, round(x)] for (w, i), x in t.items() if w == side and round(x) > 0), key=lambda e: -e[1]) for side in 'ms']
     more, small, people = [], defaultdict(float), 0
@@ -204,7 +210,7 @@ def gifts():
         f = json.load(open(path, encoding='utf-8'))
         filed[f['id']] = f['name']
         to = sorted(([index[g['member_id']], round(g['total'])] for g in f['gave_to'] if g['member_id'] in index), key=lambda e: -e[1])
-        state = sorted(([place[g['politician_id']], round(g['total'])] for g in f['gave_to'] if g['politician_id'] in place), key=lambda e: -e[1])
+        state = sorted(([place[g['politician_id']], round(g['total'])] for g in f['gave_to'] if g['politician_id'] in place and g['politician_id'] not in index), key=lambda e: -e[1])  # a member who also ran statewide is one person, counted as a member
         if to:
             out[f['id']] = to
         if state:
@@ -227,6 +233,121 @@ def gifts():
     return {'more': more, 'small': small, 'members': members, 'gifts': out, 'industries': names, 'industry': kind, 'statewide': wide, 'gave': gave, 'extra': sorted(extra)}
 
 
+SINCE, GROUPS = '2024', ('PAC', 'party', 'out-of-state PAC')  # the first cycle whose losers are shown; the committees that count as groups
+PROCESSORS = {'PAC-12-00545'}  # ActBlue Virginia: it passes gifts on ($63.6M in, $63.5M out) and the campaigns report the original donor, so a gift to it is counted where it went
+NAMED_GROUP = 5001  # dollars in and out: a group outside v3-gifts.json is named only from here up, as in the network
+
+
+def candidates(con, seated):
+    """[id, name, party, dollars raised, runs, {}, where] for everyone with money, neither a member nor `seated`, who lost a race held since
+    SINCE (where: 'Lost') or won one ('House' or 'Senate'); largest first. runs: as in statewide(), races already held first."""
+    raised, out = dict(con.execute('SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY 1')), {}
+    for pid, name, mid, party, office, body, district, cyc, result, votes, src in con.execute("""
+            SELECT p.id, p.name, p.member_id, c.party, o.name, o.body, o.district, e.cycle, c.result, c.votes, c.result_source
+            FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
+            ORDER BY NOT (c.result LIKE 'won%' OR c.result LIKE 'lost%'), e.cycle DESC, c.votes IS NULL, o.name"""):
+        if not mid and pid not in seated and raised.get(pid, 0) > 0:
+            p = out.setdefault(pid, [pid, name, party, raised[pid], [], {}, ''])
+            p[4].append([office + (', district ' + district if district else ''), cyc, result, votes, src or ''])
+            if cyc >= SINCE and result.startswith(('won', 'lost')) and p[6] in ('', 'Lost'):
+                p[6] = body if result.startswith('won') else 'Lost'
+    return sorted((p for p in out.values() if p[6]), key=lambda p: -p[3])
+
+
+def flows(web):
+    """What New Money needs beyond v3-gifts.json (web), from every itemised payment to a Virginia committee (network_flow):
+      ran       candidates()
+      donors    [[id, name, kind, to members, to statewide, to ran], ...] for each donor not named in web; the lists as in `more`
+      ran_to    {donor id named in web: [[index into ran, dollars], ...]}
+      flow      {donor id: [to groups, to other campaigns, to ballot measures, received]}. Its own payments only, one step. Not counted: payments
+                to a payment processor (PROCESSORS), to itself (a company and its PAC are one donor where their gifts are counted together) or to a member of its own family of groups.
+                received: -1 for a group that does not report to Virginia, null where it does not apply
+      small     {industry id: [donors, to members, to statewide, to ran, flow]}: those too small to be named, one total for each kind
+      within    {industry id: dollars paid from one group of that kind to another}, which a kind's own totals leave out
+      owner     {network node id: donor id} where the two differ; industry, industries: as in web, for the donors added here"""
+    con = sqlite3.connect(build_db.DB)
+    con.row_factory = sqlite3.Row
+    members, name = {m: i for i, m in enumerate(web['members'])}, namer(con)
+    won = {p[0]: i for i, p in enumerate(web['statewide']) if any(r[2] == 'won' for r in p[4])}
+    ran = candidates(con, won)
+    faces = {**{p[0]: ('r', i) for i, p in enumerate(ran)}, **{p: ('s', i) for p, i in won.items()}, **{m: ('m', i) for m, i in members.items()}}
+    known = {f for f, to in web['gifts'].items() if to} | {f[0] for f in web['more']} | {f for f, to in web['gave'].items() if any(i in won.values() for i, _ in to)}
+    filed = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(D, 'funder', '*.json'))}
+    load = lambda name: json.load(open(os.path.join(D, 'network', name), encoding='utf-8'))
+    parent = {c['id']: f for f, cs in load('funded_by.json').items() for c in cs}
+    family = load('families.json')['of']
+    nodes = {n['id']: n for n in con.execute('SELECT * FROM network_node')}
+    kinds = dict(con.execute('SELECT id, kind FROM funder'))
+    label = dict(con.execute('SELECT funder_id, industry_id FROM funder_industry'))
+    industries = dict(con.execute('SELECT id, name FROM industry'))
+
+    def bubble(n):
+        ids = [i for i in (n['id'], parent.get(n['id']), n['funder_id']) if i]
+        return next((i for i in ids if i in known), None) or parent.get(n['id']) or n['funder_id'] or n['id']
+    owner = {i: bubble(n) for i, n in nodes.items()}
+    held = defaultdict(list)
+    for i, d in owner.items():
+        held[d].append(nodes[i])
+    KIND = {'person': 'individual', 'committee': 'political committee', 'organisation': 'business or organisation'}
+    kind = lambda d: kinds.get(d) or KIND[held[d][0]['kind']]
+    tag = {d: web['industry'].get(d) or next((label[i] for n in [{'id': d, 'funder_id': d}, *held[d]] for i in (n['id'], n['funder_id']) if i in label), None) for d in {*held, *kinds}}
+    bucket = lambda d: tag.get(d) or {'individual': 'people', 'political committee': 'committees'}.get(kind(d), 'none')
+    of_family = lambda d: {family[i] for i in (d, *(n['id'] for n in held[d])) if i in family}
+
+    SMALL = 'small'  # people the filings or the network list only as one total
+    gave, flow, got, within = defaultdict(lambda: defaultdict(float)), defaultdict(lambda: [0.0] * 3), defaultdict(float), defaultdict(float)
+    for f, p, x in con.execute('SELECT funder_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2'):
+        if p in faces:
+            gave[SMALL if f == build_money.SMALL else f][faces[p]] += x
+    for r in con.execute('SELECT from_id, to_id, total FROM network_flow'):
+        a, b, x = nodes.get(r['from_id']), nodes[r['to_id']], r['total']
+        d, e = owner[a['id']] if a else SMALL, owner[b['id']]
+        if d == e or b['code'] in PROCESSORS or a and a['politician_id'] and a['politician_id'] == b['politician_id'] or a and of_family(d) & of_family(e):
+            continue
+        if b['ctype'] == 'referendum':
+            flow[d][2] += x
+        elif b['ctype'] in GROUPS:
+            flow[d][0] += x
+            got[e] += x
+            if (bucket(d) if a else 'people') == bucket(e):
+                within[bucket(e)] += x
+        elif b['politician_id'] not in faces:  # a candidate with no face here, or an inauguration
+            flow[d][1] += x
+
+    def received(d):
+        if kind(d) == 'individual' or any(n['ctype'] in ('candidate', 'referendum') for n in held[d]):
+            return None
+        return round(got[d]) if any(n['ctype'] in GROUPS and n['code'] for n in held[d]) else -1
+    side = lambda t, w: sorted(([i, round(x)] for (v, i), x in t.items() if v == w and round(x) > 0), key=lambda e: -e[1])
+    shown_as = lambda d: name(d) if d in kinds else next((n['name'] for n in held[d] if n['code']), held[d][0]['name'])
+    donors, ran_to, out, small, count = [], {}, {}, defaultdict(lambda: [defaultdict(float), [0.0] * 4]), defaultdict(int)
+    for d in sorted({*gave, *flow, *got}):
+        t, w = gave[d], flow[d]
+        total = sum(t.values()) + sum(w) + got[d]
+        if d != SMALL and (d in known or d in filed or total >= (NAMED_FROM if kind(d) == 'individual' else NAMED_GROUP)):
+            out[d] = [*(round(x) for x in w), received(d)]
+            if d not in known:
+                donors.append([d, shown_as(d), kind(d), side(t, 'm'), side(t, 's'), side(t, 'r')])
+            elif side(t, 'r'):
+                ran_to[d] = side(t, 'r')
+            continue
+        k = 'people' if d == SMALL else bucket(d)
+        count[k] += d != SMALL
+        for who, x in t.items():
+            small[k][0][who] += x
+        small[k][1] = [a + b for a, b in zip(small[k][1], (*w, got[d]))]
+    # Every dollar given to someone with a face, and every dollar to groups, is in exactly one place.
+    pairs = [*(x for es in web['gifts'].values() for _, x in es), *(x for es in web['gave'].values() for i, x in es if i in won.values()), *(x for f in web['more'] for es in f[3:] for _, x in es),
+             *(x for es in ran_to.values() for _, x in es), *(x for f in donors for es in f[3:] for _, x in es), *(x for t, _ in small.values() for x in t.values())]
+    due = sum(x for p, x in con.execute('SELECT politician_id, SUM(amount) FROM contribution GROUP BY 1') if p in faces)
+    assert abs(sum(pairs) - due) < 5000, (sum(pairs), due)
+    assert abs(sum(f[0] for f in out.values()) + sum(w[0] for _, w in small.values()) - sum(got.values())) < 5000
+    added = {d[0]: tag[d[0]] for d in donors if tag.get(d[0])}
+    return {'ran': ran, 'donors': donors, 'ran_to': ran_to, 'flow': out, 'within': {k: round(x) for k, x in within.items()}, 'owner': {i: d for i, d in owner.items() if i != d and d in out},
+            'small': {k: [count[k], side(t, 'm'), side(t, 's'), side(t, 'r'), [round(x) for x in w]] for k, (t, w) in small.items()},
+            'industry': added, 'industries': {i: industries[i] for i in {*added.values(), *(k for k in small if k in industries)}}}
+
+
 if __name__ == '__main__':
     assert iso('2/3/2026') == '2026-02-03' and iso('') == '' and key('HB0019') == key('HB 19') == 'HB19'
     assert plain("<p class=sumtext><b>Minimum&nbsp;wage.</b>  Raises it.</p>") == 'Minimum wage. Raises it.'
@@ -239,9 +360,10 @@ if __name__ == '__main__':
     for k, b in bills.items():
         json.dump({f: v for f, v in b.items() if f != 'id'}, open(os.path.join(D, 'v3', 'bill', k + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
     web, coms, pols = gifts(), committees(), politicians()
+    more = flows(web)
     assert all(c in coms for b in bills.values() for c in b['referred'])
     assert all(t > 0 for to in web['gifts'].values() for _, t in to[:1])
-    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-committees.json', coms), ('v3-politicians.json', pols)):
+    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols)):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     print(len(bills), 'bills;', sum(1 for b in bills.values() if b['patron'] and b['patron']['id']), 'with a chief patron matched;',

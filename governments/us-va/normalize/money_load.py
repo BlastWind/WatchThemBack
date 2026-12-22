@@ -65,7 +65,10 @@ def chamber(office, committee_name=""):
 
 def district_no(text):
     m = re.search(r"(\d+)", text)
-    return str(int(m.group(1))) if m else ""
+    return str(int(m.group(1)) or "") if m else ""  # a statewide committee may file "0", which is no district
+
+
+assert district_no("State Senate - 22nd District") == "22" and district_no("0") == district_no("") == ""
 
 
 def name_rule(member_name, candidate_name):

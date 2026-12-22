@@ -101,7 +101,7 @@
  "funder_merges_that_differ_from_build_money": 0,
  "graph": {
   "all_node_files_bytes": 27247390,
-  "bytes": 1396829,
+  "bytes": 1396841,
   "dollars": 541852836.03,
   "edges": 9994,
   "floor": 5001,
@@ -119,7 +119,7 @@
   "dollars": 10056.05,
   "spellings": 9
  },
- "new_ids_saved_in_register": true,
+ "new_ids_saved_in_register": false,
  "nodes": 47488,
  "paid": {
   "dollars_in_kept_reports": 861580104.16,

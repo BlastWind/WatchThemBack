@@ -13,6 +13,8 @@ from collections import defaultdict
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(W / "raters"))  # -I leaves it off the path
+import ledger as LG  # noqa: E402
 N = W / "data/news/us-va"
 J = N / "judge"
 DB = W / "app/trackva.db"
@@ -71,12 +73,15 @@ def build():
         for k, v in json.loads(ans.read_text()).items():
             if k.startswith("m_") and v.get("value"):
                 rul[k[2:]] = (v["value"], rul.get(k[2:], ("", "", ""))[1] or "unclear", "the user")
+    joined = {a: b for (a, b), r in LG.current(LG.load(LG.path(W)), "person").items() if r["relation"] == "same"}  # judged under an id since joined to another
     arts = {}
-    mentions = []
+    mentions = {}
     for mid, (about, bill, who) in rul.items():
         c = cand[mid]
         arts[c["article_id"]] = (c["article_id"], c["outlet"], c["date"], c["url"], c["headline"])
-        mentions.append((c["article_id"], c["entity_kind"], c["entity_id"], about, bill, c["quote"], who))
+        eid = joined.get(c["entity_id"], c["entity_id"])
+        mentions.setdefault((c["article_id"], eid), (c["article_id"], c["entity_kind"], eid, about, bill, c["quote"], who))  # one article, one person: once
+    mentions = list(mentions.values())
     con.executemany("INSERT INTO news_article VALUES (?,?,?,?,?)", sorted(arts.values()))
     con.executemany("INSERT INTO news_mention VALUES (?,?,?,?,?,?,?)", mentions)
     con.commit()

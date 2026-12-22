@@ -244,6 +244,23 @@ _files = {f.stem for f in (server.OUT / "funder").glob("*.json")}
 assert _g["small"]["people"] <= _people <= _g["small"]["people"] + len({i for i, in _named} & (_files | set(_more))), (_g["small"]["people"], _people)
 print(f"donors: {len(_g['gifts'])} in some top 25, {len(_more)} more, {_g['small']['people']} people as one total")
 
+# New Money (build_v3.py, flows()): one place for each donor, own payments only, ballot measures apart, people who lost named as such.
+_w = json.loads((server.OUT / "v3-flows.json").read_text())
+_new = {d[0]: d for d in _w["donors"]}
+assert len(_new) == len(_w["donors"]) and not set(_new) & (set(_g["gifts"]) | set(_more)) and set(_new) <= set(_w["flow"]), "a donor counted twice"
+assert all(x >= -1 for f in _w["flow"].values() for x in f if x is not None)
+_lost = [p for p in _w["ran"] if p[6] == "Lost"]
+assert len(_lost) > 100 and not {p[0] for p in _w["ran"]} & set(_g["members"]) and all(any(r[1] >= "2024" and r[2].startswith("lost") for r in p[4]) for p in _lost)
+assert {r for r in con.execute("SELECT DISTINCT politician_id FROM committee_politician WHERE code IN ('CC-24-00253', 'CC-24-00242')")} == {("va-member-S0108",), ("va-member-S0113",)}  # one person each (the user, 2026-12-22)
+_by = lambda n: next(f for i, f in _w["flow"].items() if i == n)
+_hmf = con.execute("SELECT id FROM network_node WHERE name = 'House Majority Forward'").fetchone()[0]
+assert _by(_hmf)[0] == 0 and _by(_hmf)[2] > 39e6  # all of it to a ballot measure
+_dom = one("SELECT SUM(f.total) FROM network_flow f JOIN network_node b ON b.id = f.to_id WHERE f.from_id = 'funder-af132f4efa' AND b.name LIKE 'Dominion Energy%'")
+assert _dom > 30e6 > _by("funder-af132f4efa")[0], "a company paying its own PAC was counted"
+_act = [i for i, in con.execute("SELECT id FROM network_node WHERE code = 'PAC-12-00545'")]
+assert not any(i in _w["flow"] for i in _act) or all(_w["flow"][i][3] == 0 for i in _act if i in _w["flow"]), "gifts through the payment processor counted twice"
+print(f"new money: {len(_w['flow'])} donors ({len(_new)} who gave nothing to anyone in office or were too small there), {len(_lost)} people who lost")
+
 # Politicians (governments/us-va/normalize/build_politicians.py): the five agreed offices are 143 seats; members are
 # linked through their own committees; every candidacy names an election of a known office.
 if one("SELECT COUNT(*) FROM sqlite_master WHERE name = 'politician'"):
@@ -251,7 +268,7 @@ if one("SELECT COUNT(*) FROM sqlite_master WHERE name = 'politician'"):
     # results: the 2025 statewide winners as the Department certified them
     assert {r for r in con.execute("""SELECT p.name FROM candidacy c JOIN politician p ON p.id = c.politician_id JOIN election e ON e.id = c.election_id
             WHERE e.cycle = '2025-11' AND e.office_id IN ('us-va-office-governor', 'us-va-office-lieutenant-governor', 'us-va-office-attorney-general') AND c.result = 'won'""")} \
-        == {("Abigail Spanberger",), ("Ghazala Firdous Hashmi",), ("Jerrauld Charles Corey Jones",)}
+        == {("Abigail Spanberger",), ("Ghazala F. Hashmi",), ("Jerrauld Charles Corey Jones",)}
     assert one("SELECT COUNT(*) FROM result WHERE winner IS NULL AND official = 1") == 0
     # the governor's actions: every approval matches a bill that became law; all acts are Governor Spanberger's (2026 session)
     assert one("SELECT COUNT(*) FROM governor_action g WHERE g.action = 'approved' AND g.bill_id NOT IN (SELECT bill_id FROM outcome WHERE outcome = 'became law')") == 0

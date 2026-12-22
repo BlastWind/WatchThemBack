@@ -5,7 +5,7 @@
 // The layout is in v3spot.ts. A line is one payment total between two names, never a donor's dollars traced through a committee.
 import { h, s, flat, db, get, usd, usdK, pct, num, plural, partyWord, kindsBar, seg, mark, link, pathsHref, here, govHref, type Kid, type View } from './v3lib.js';
 import { network, nameBox, kindOf, sourcePayments, NOTE } from './v3paths.js';
-import { loadGifts, smallOf, smallNote, statewideOf, donorsOf, giftsOf, industryOf, committeesOf, portrait, nameOf, ranFor, pageOf, memberProfile, statewideProfile, nameProfile, entityFor, idOf, tint, surname, INDUSTRY, type GiftsDTO, type Person, type PersonOf, type Statewide, type Entity, type NodePage } from './v3money.js';
+import { loadGifts, everyone, smallOf, smallNote, statewideOf, donorsOf, giftsOf, industryOf, committeesOf, portrait, nameOf, ranFor, pageOf, memberProfile, statewideProfile, nameProfile, entityFor, idOf, tint, surname, INDUSTRY, type GiftsDTO, type Person, type PersonOf, type Statewide, type Entity, type NodePage } from './v3money.js';
 import { resolveNodes, step, type Dollars, type Net, type NodeId } from './v3graph.js';
 import { addUp, byName } from './v3flow.js';
 import { treemap, grouped, stack, bend, closeness, spread, LINE, type Group, type Rect, type Spot } from './v3spot.js';
@@ -26,8 +26,8 @@ async function world(): Promise<World | null> {
   const [net, g, counted] = await Promise.all([network(), loadGifts(), committeesOf()]);
   if (!net) return null;
   const wide = statewideOf(g), donors = donorsOf(g, wide).map((f): Donor => { const [industry, kind] = industryOf(g, f); return { id: f[0], name: f[1], industry, kind, to: giftsOf(g, wide, f) }; });
-  const personOf: PersonOf = id => { const n = net.graph.nodes[net.byId.get(id) ?? -1]; return n && (db.member.get(n.member_id) || wide.find(p => p.id === n.politician_id)); };
-  return { net, g, wide, people: [...wide, ...db.site.members], donors, counted, personOf };
+  const personOf: PersonOf = id => { const n = net.graph.nodes[net.byId.get(id) ?? -1]; return n && (wide.find(p => p.id === n.politician_id) || db.member.get(n.member_id)); };
+  return { net, g, wide, people: everyone(wide), donors, counted, personOf };
 }
 /** The heading every view shares: where the reader is, the question, and its answer. */
 const heading = (w: World, trail: Kid, question: string, answer: Kid, tools: Kid): HTMLElement => h('header', { class: 'wtop' }, h('div', null, trail, h('h1', { tabindex: -1 }, question), h('p', { class: 'answer' }, answer)),
