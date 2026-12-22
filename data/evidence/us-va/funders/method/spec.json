@@ -1,0 +1,20 @@
+{
+ "name": "evidence-us-va-funders",
+ "date": "2026-12-21",
+ "kind": "funders",
+ "place": "Virginia",
+ "out": "data/evidence/us-va/funders",
+ "method": "data/evidence/us-va/funders/method",
+ "searches": "data/evidence/us-va/searches.jsonl",
+ "pages": "data/evidence/us-va/pages",
+ "fights": "data/evidence/us-va/fights.json",
+ "blanks": ["who", "money", "stake", "did", "dispute", "other_side", "own_case"],
+ "starts": 3,
+ "followups": 1,
+ "lead_pages": 4,
+ "pages_per_search": 2,
+ "skip": ["lis.virginia.gov", "fairfaxgop.org", "policypalvirginia.com"],
+ "batch": {"ask": 25, "write": 3, "finish": 3, "check": 3},
+ "raters": "one writer and one blind checker, both Haiku (\"Option A\", the user, 2026-12-21)",
+ "checked_by": "one writer and one blind checker (Haiku); every quote found by code in the saved page"
+}

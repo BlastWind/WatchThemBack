@@ -1,0 +1,1148 @@
+{
+ "order": 3,
+ "title": "Hand check: 30 published claims",
+ "about": "A random sample (fixed seed) of the claims that passed. Open the page and say whether it supports the claim. The share you call wrong is the only measured error rate; nothing is changed if you leave these unanswered.",
+ "stack": true,
+ "items": [
+  {
+   "id": "hc_ev_va-member-S0019_51b395eb",
+   "lines": [
+    {
+     "k": "About",
+     "v": "L. Louise Lucas (member of the Virginia Senate, D, district 18)"
+    },
+    {
+     "k": "The claim",
+     "v": "WVTF describes Lucas as chairwoman of the powerful Senate Finance Committee in a report on the stalled state budget.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Ask former Governor Glenn Youngkin what happens when you find yourself on the wrong side of Senator Louise Lucas, chairwoman of the powerful Senate Finance Committee.",
+     "num": "WVTF 2026-04-20",
+     "url": "https://www.wvtf.org/news/2026-04-20/virginia-democrats-are-still-far-apart-on-the-budget-and-a-near-term-solution-doesnt-seem-likely"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-ea1b5d6bcb_d6a5d78e",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Land Title Associaton (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The association gave $66,100 in 71 gifts to 39 committees, 2024 to 2026, according to state campaign finance records.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "Gave $66,100 in 71 gifts to 39 committees, 2024 to 2026, every committee type.",
+     "num": "The state's record ",
+     "url": "https://cfreports.elections.virginia.gov/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-S0019_a8f67de9",
+   "lines": [
+    {
+     "k": "About",
+     "v": "L. Louise Lucas (member of the Virginia Senate, D, district 18)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Tennessee Star reports that Lucas indicated Democrats could end their cooperation with Governor Youngkin if he vetoed her minimum wage bill.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Virginia State Senator L. Louise Lucas (D-Portsmouth) indicated on Friday that Governor Glenn Youngkin (R) could see Democrats, who narrowly control the Virginia General Assembly, end their cooperation",
+     "num": "The Tennessee Star 2024-01-30",
+     "url": "https://tennesseestar.com/news/virginia-state-senator-louise-lucas-suggests-democrats-will-stop-cooperating-with-youngkin-if-he-vetoes-15-minimum-wage-bill/tpappert/2024/01/30/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-H0342_2132acf6",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Phillip A. Scott (member of the Virginia House of Delegates, R, district 63)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Scott and opponent Miller did not return answers to the outlet's questionnaire for District 63 candidates.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Charlottesville Tomorrow designed a questionnaire for Scott and Miller based on more than 160 responses we received to a voter survey. Neither candidate returned answers.",
+     "num": "Charlottesville Tomorrow 2025-09-19",
+     "url": "https://www.cvilletomorrow.org/qa-with-the-two-candidates-vying-to-represent-district-63-in-the-house-of-delegates/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-H0342_3d3c989c",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Phillip A. Scott (member of the Virginia House of Delegates, R, district 63)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Phil Scott was reelected in House District 63, covering parts of Spotsylvania and Orange counties.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Phil Scott was reelected in HD District 63. He represents parts of Spotsylvania and Orange Counties.",
+     "num": "The Spotsylvania Gazette 2025-11-10",
+     "url": "https://spotsylvaniagazette.town.news/g/spotsylvania-courthouse-va/n/348930/delegate-phil-scott-reelected-hd-district-63"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-ea1b5d6bcb_02a88f5b",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Land Title Associaton (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Virginia Land Title Association, formed in 1974, says it has worked to protect the state's land title industry.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "Formed in 1974, the Virginia Land Title Association has worked to protect the land title industry in Virginia.",
+     "num": "vlta.org ",
+     "url": "https://www.vlta.org/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-H0390_79509aba",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Mitchell Cornett (member of the Virginia House of Delegates, R, district 46)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Cornett's proposal would have the State Corporation Commission oversee credits on residential electric bills.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Under Cornett’s proposal, the State Corporation Commission would oversee credits applied directly to residential bills.",
+     "num": "Cardinal News 2026-12-01",
+     "url": "https://cardinalnews.org/2026/12/01/cornett-says-hell-introduce-a-bill-to-pass-proceeds-of-the-states-data-center-consumption-tax-onto-ratepayers/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-79cde24b4e_5b1de0e8",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sports Betting Alliance (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "SB 118, the online casino bill, died in conference on March 14, 2026.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "SB118 (2026): how it ended: died in conference, 2026-03-14",
+     "num": "The state's record ",
+     "url": "https://lis.virginia.gov/bill-details/20261/SB118"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-79cde24b4e_8d2c1c19",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sports Betting Alliance (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Five Republican senators who broke with their caucus to vote for SB 118 received $100,000 checks from the group about four months later, Legal Sports Report reported.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "about four months after the Senators broke with their caucus to vote for SB 118",
+     "num": "Legal Sports Report 2026-08-24",
+     "url": "https://www.legalsportsreport.com/273749/industry-group-against-online-casino-calls-out-va-political-contributions/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-79cde24b4e_3566f02c",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sports Betting Alliance (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Its opponent, the National Association Against iGaming, says no political contribution is worth the harm of 24-7 casino access in Virginians' pockets.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "No political contributions, no matter how eye-popping, are worth the harm that will be inflicted on Virginians by having 24-7 access to a casino in their pocket",
+     "num": "Legal Sports Report 2026-08-24",
+     "url": "https://www.legalsportsreport.com/273749/industry-group-against-online-casino-calls-out-va-political-contributions/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-ea1b5d6bcb_edb4bba4",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Land Title Associaton (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The group's PAC says giving to officials who support the title industry lets VLTA get to know them and build working relationships.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "Supporting candidates and elected officials who support the title industry financially gives VLTA an opportunity to get to know them and develop working relationships.",
+     "num": "vlta.org ",
+     "url": "https://www.vlta.org/vlta-pac"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-28e24414dc_6873eab4",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Comstock Hospitality Holding, LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The state's record shows the group gave $1,901,051 in 219 gifts to 126 committees from 2024 to 2026.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "Gave $1,901,051 in 219 gifts to 126 committees, 2024 to 2026, every committee type.",
+     "num": "The state's record ",
+     "url": "https://cfreports.elections.virginia.gov/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-bd3d3e9bb2_36d349d7",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Clean Virginia Fund Political Action Committee (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Clean Virginia urges lawmakers to modernize utility regulation and invest in fuel-free power to cut bills in southwestern Virginia, its November 2025 release says.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "Clean Virginia urges lawmakers to modernize utility regulation and invest in fuel-free power to cut bills across southwestern Virginia",
+     "num": "Clean Virginia 2025-11-13",
+     "url": "https://www.cleanvirginia.org/2025/11/13/news-appalachian-power-bills-have-surged-more-than-three-times-faster-than-inflation-a-new-report-finds-due-to-outdated-utility-rules-and-volatile-fossil-fuel-costs/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-28e24414dc_068cd33d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Comstock Hospitality Holding, LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Annandale Today reported that limiting the casino to Tysons would benefit Comstock, which planned an entertainment complex by the Silver Line.",
+     "num": "stake"
+    },
+    {
+     "k": "The quote",
+     "v": "Limiting the casino to Tysons would benefit the Comstock Cos., which last year announced plans to pursue development of an entertainment complex next to the Silver Line.",
+     "num": "Annandale Today 2026-03-17",
+     "url": "https://annandaletoday.com/general-assembly-sends-casino-bill-to-the-governor/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-H0285_ad37862e",
+   "lines": [
+    {
+     "k": "About",
+     "v": "C.E. Cliff Hayes, Jr. (member of the Virginia House of Delegates, D, district 91)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Hayes, a Chesapeake Democrat, says a bill on unconscious bias training lets the Board of Medicine set the training length.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Delegate Cliff Hayes is a Democrat from Chesapeake who says the version of the bill now on his desk allows the Board of Medicine to determine how long the training should be.",
+     "num": "WVTF 2025-04-24",
+     "url": "https://www.wvtf.org/news/2025-04-24/advocates-say-youngkin-can-put-his-money-where-his-mouth-is-by-signing-bias-training-bill"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-28e24414dc_42d13a8a",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Comstock Hospitality Holding, LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The No Fairfax Casino coalition says Comstock and Clemente Development, large county developers, are actively campaigning for a Tysons casino.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "Comstock Companies and Clemente Development, large County real estate developers, are actively campaigning to bring a casino to Tysons",
+     "num": "No Fairfax Casino ",
+     "url": "https://nofairfaxcasino.org/fact-sheets-%26-faqs"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-28e24414dc_86e7a59a",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Comstock Hospitality Holding, LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Comstock said in May 2026 that it has never pursued casino approvals on the Silver Line outside Tysons.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "Comstock has never pursued the approvals necessary for a casino development anywhere on the Silver Line outside of Tysons.",
+     "num": "Perfect Choice Real Estate 2026-05-08",
+     "url": "https://www.pcrehomes.com/blog/comstock-no-casino-reston-herndon-tysons-explained-2026/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-bd3d3e9bb2_a8df4040",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Clean Virginia Fund Political Action Committee (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The state's record shows Clean Virginia Fund gave $6,247,982 in 442 gifts to 119 committees from 2024 to 2026.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "Gave $6,247,982 in 442 gifts to 119 committees, 2024 to 2026, every committee type.",
+     "num": "The state's record ",
+     "url": "https://cfreports.elections.virginia.gov/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-H0390_66085cbe",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Mitchell Cornett (member of the Virginia House of Delegates, R, district 46)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Cornett, the incoming delegate for the 46th District, discussed rising energy and health care costs in an interview.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Delegate-elect Mitchell Cornett will represent the 46th House District in southwest Virginia. In an interview with reporter Billy Shields, he spoke about the district’s struggle with rising energy and health care costs.",
+     "num": "pbs.org 2026-01-06",
+     "url": "https://www.pbs.org/video/delegate-elect-mitchell-cornett-on-rising-energy-costs-and-the-cost-of-living-q3mymz/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-28e24414dc_5a055942",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Comstock Hospitality Holding, LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Gov. Abigail Spanberger vetoed SB 756, the Fairfax County casino bill, in April 2026.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Gov. Abigail Spanberger announced her first veto on legislation that would have started the process to establish a casino in Fairfax County.",
+     "num": "Virginia Scope 2026-04-09",
+     "url": "https://www.virginiascope.com/spanberger-vetoes-fairfax-casino-legislation-citing-local-opposition/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-H0056_4a32191f",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Terry G. Kilgore (member of the Virginia House of Delegates, R, district 45)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Kilgore, a former majority leader, won the House Republican leadership election.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Former Majority Leader Terry Kilgore won the leadership election.",
+     "num": "State Navigate 2025-06-01",
+     "url": "https://statenavigate.org/va/terry-kilgore-becomes-virginia-house-minority-leader/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-79cde24b4e_42d4f28d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sports Betting Alliance (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Its opponents, the National Association Against iGaming, have members such as the Cordish Companies and Churchill Downs.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "Membership includes land-based gaming interests such as The Cordish Companies, Churchill Downs, Monarch Casino Resort and JACK Entertainment",
+     "num": "Legal Sports Report 2026-08-24",
+     "url": "https://www.legalsportsreport.com/273749/industry-group-against-online-casino-calls-out-va-political-contributions/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-79cde24b4e_949a29e5",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sports Betting Alliance (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Sports Betting Alliance's Virginia page says legalizing online casinos would bring $300 million a year in new revenue for schools.",
+     "num": "stake"
+    },
+    {
+     "k": "The quote",
+     "v": "Legalizing online casinos would deliver $300 million in new annual revenue to support Virginia education.",
+     "num": "Sports Betting Alliance 2026-03-02",
+     "url": "https://sportsbettingalliance.org/va/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-79cde24b4e_1277898b",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sports Betting Alliance (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Poole Report describes the Sports Betting Alliance as a coalition of five gaming companies.",
+     "num": "money"
+    },
+    {
+     "k": "The quote",
+     "v": "a spokesman for the Sports Betting Alliance, a coalition of five gaming companies, issued a written statement.",
+     "num": "Poole Report 2026-08-15",
+     "url": "https://davidmpoole.substack.com/p/senators-get-100000-thank-yous"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-fd87d0b8ec_52d5d0b3",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Quantum Leap Research (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The company says it brings together expertise, private capital and innovation across its operating companies to deliver solutions.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "Quantum Leap synchronizes the full spectrum of capabilities across its operating companies, bringing together decades of expertise, private capital, and transformative innovation to deliver end-to-end solutions that enable strategic advantage.",
+     "num": "Quantum Leap ",
+     "url": "https://www.quantumleap.com/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-79cde24b4e_e4145231",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sports Betting Alliance (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The state's record shows the group gave $4,309,940 in 117 gifts to 68 committees from 2024 to 2026.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "Gave $4,309,940 in 117 gifts to 68 committees, 2024 to 2026, every committee type.",
+     "num": "The state's record ",
+     "url": "https://cfreports.elections.virginia.gov/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-S0134_b892ed5f",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Michael J. Jones (member of the Virginia Senate, D, district 15)"
+    },
+    {
+     "k": "The claim",
+     "v": "Dogwood reports that Jones, a Democratic state senator, filed a bill for a one-year moratorium on data centers in Virginia.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "State Sen. Michael Jones (D-Richmond) filed legislation that would enact a one-year moratorium on data centers in Virginia.",
+     "num": "Dogwood 2026-12-02",
+     "url": "https://vadogwood.com/local/local-news/virginia-data-center-moratorium-bill/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_va-member-S0134_f13549bd",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Michael J. Jones (member of the Virginia Senate, D, district 15)"
+    },
+    {
+     "k": "The claim",
+     "v": "CBS 6 WTVR reports that Jones won the Democratic nomination for Senate District 15 and advanced to a January special election.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Jones advances to the special general election against candidates from other parties on Tuesday, January 6, 2026.",
+     "num": "CBS 6 News Richmond WTVR 2025-12-08",
+     "url": "https://www.wtvr.com/news/local-news/mike-jones-wins-democratic-primary-dec-8-2025"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-bd3d3e9bb2_2b7cdb7a",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Clean Virginia Fund Political Action Committee (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Canary Media reported in 2023 that most of founder Michael Bills's donations went straight to the Clean Virginia Fund, which then gave to candidates and groups.",
+     "num": "money"
+    },
+    {
+     "k": "The quote",
+     "v": "the vast majority of his donations went directly to the Clean Virginia Fund, which then doled out contributions to candidates and groups.",
+     "num": "Canary Media 2023-07-11",
+     "url": "https://www.canarymedia.com/articles/enn/dominion-energy-and-its-opponent-funneled-millions-into-virginia-primaries"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-ea1b5d6bcb_bcea637f",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Land Title Associaton (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Its own site says its mission is to advance the efficient and secure transfer of ownership of real property.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "The mission of VLTA is to advance the efficient and secure transfer of ownership of real property by proactively serving its members, the consumer, and affiliated associations.",
+     "num": "vlta.org ",
+     "url": "https://www.vlta.org/vlta-pac"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  }
+ ]
+}

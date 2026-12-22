@@ -1,0 +1,47 @@
+{"entities": [
+{"id": "funder-bd3d3e9bb2", "names": ["Clean Virginia", "Clean Virginia Fund"], "queries": [
+{"blank": "stake", "query": "Clean Virginia Fair Share Energy Act SB 339"},
+{"blank": "dispute", "query": "Clean Virginia critics Thomas Jefferson Institute utilities"}
+]},
+{"id": "funder-79cde24b4e", "names": ["Sports Betting Alliance", "Virginia Sports Betting Alliance"], "queries": [
+{"blank": "stake", "query": "Sports Betting Alliance Virginia online casino bill 2026"},
+{"blank": "dispute", "query": "Sports Betting Alliance Virginia senators campaign donations"}
+]},
+{"id": "funder-28e24414dc", "names": ["Comstock Holding", "Tysons casino"], "queries": [
+{"blank": "stake", "query": "Comstock Tysons casino Fairfax Virginia SB 756"},
+{"blank": "dispute", "query": "Comstock Tysons casino veto Spanberger Virginia opposition"}
+]},
+{"id": "funder-ea1b5d6bcb", "names": ["Virginia Land Title Association", "VLTA"], "queries": [
+{"blank": "stake", "query": "Virginia Land Title Association deed fraud bills 2026"},
+{"blank": "dispute", "query": "Virginia Land Title Association lawsuit investigation"}
+]},
+{"id": "funder-24d6612a5c", "names": ["Guru Holdings", "Pace-O-Matic", "Queen of Virginia"], "queries": [
+{"blank": "stake", "query": "Pace-O-Matic Virginia skill games legalize tax bill"},
+{"blank": "dispute", "query": "Pace-O-Matic Virginia skill games veto lawsuit"},
+{"blank": "who", "query": "Guru Holdings Hartwell Georgia owner Virginia"}
+]},
+{"id": "funder-fd87d0b8ec", "names": ["Quantum Leap Research"], "queries": [
+{"blank": "stake", "query": "Quantum Leap Research Virginia Tech Board of Visitors"},
+{"blank": "dispute", "query": "Quantum Leap Research Virginia lawsuit investigation contract"}
+]},
+{"id": "fight-data-centers", "names": [], "queries": [
+{"blank": "own_case", "query": "Virginia data center tax exemption economic development"},
+{"blank": "other_side", "query": "Virginia data center tax break electricity bills opposition"}
+]},
+{"id": "fight-hb161-sb118", "names": [], "queries": [
+{"blank": "own_case", "query": "Virginia online casino bill 2026 HB 161"},
+{"blank": "other_side", "query": "Virginia online casino bill opposed land-based casinos 2026"}
+]},
+{"id": "fight-sb661", "names": [], "queries": [
+{"blank": "own_case", "query": "Virginia skill games bill 2026 convenience stores"},
+{"blank": "other_side", "query": "Virginia skill games opponents gambling 2026 veto"}
+]},
+{"id": "fight-sb756", "names": [], "queries": [
+{"blank": "own_case", "query": "Virginia Tysons casino bill 2026 Fairfax"},
+{"blank": "other_side", "query": "Fairfax casino opposition Virginia 2026 Spanberger veto"}
+]},
+{"id": "fight-utility-giving", "names": [], "queries": [
+{"blank": "own_case", "query": "Virginia utilities campaign donations ban bill"},
+{"blank": "other_side", "query": "Virginia utility campaign donations ban opposition"}
+]}
+]}

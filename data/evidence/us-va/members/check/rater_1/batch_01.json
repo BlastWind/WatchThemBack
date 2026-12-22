@@ -1,0 +1,25 @@
+{"entities": [
+{"id": "va-member-H0056", "claims": [
+{"n": 1, "supported": "partly", "why": "Page says Kilgore championed a 2007 bill; the sentence says it became a law, which the page does not show.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Page supports championing the bill but not enactment; the sentence's 'law' goes beyond it."}, "missing": ["2007 enactment record of the commercial space liability bill", "mainstream coverage of the 2025 House Republican leadership election", "coverage of Kilgore's 2019 NASA resolution from another outlet"]},
+{"id": "va-member-H0285", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches the sentence; page shows Delegate, Democrat, Chesapeake. Bill's final outcome is not on the page."}, "missing": ["the governor's decision on the unconscious bias training bill", "Hayes's role on the bill as its sponsor", "coverage of his Communications, Technology and Innovation committee work"]},
+{"id": "va-member-H0342", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Election-results report in a local outlet; quote states the reelection and district, which the page's results table supports."}, "missing": ["coverage of his HB 1229 seclusion and restraint bill", "Valley Link transmission line coverage from other sides", "outcomes of his 2026 bills"]},
+{"id": "va-member-H0390", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "VPM video transcript dated Jan 6, 2026 calls him delegate-elect, so 'incoming' fits that date; quote supports the topics."}, "missing": ["whether the ratepayer credit bill was filed and its 2027 outcome", "a fiscal estimate of the proposed credits", "outcomes of his 2026 bills"]},
+{"id": "va-member-S0019", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": true},
+{"n": 2, "supported": "yes", "why": "", "allegation": true},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 4, "stands": "yes", "why": "Tennessee Star is partisan and the story is from 2024, but the quote and the veto condition on the same page match the sentence."}, "missing": ["court proceedings after the indictment, such as plea, trial date or dismissal", "Senate Democrats' response to the federal charges", "any state ethics review of the charges"]}
+]}

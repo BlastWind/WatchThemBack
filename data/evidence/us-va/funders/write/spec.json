@@ -1,0 +1,6 @@
+{
+ "name": "evidence-us-va-funders-write",
+ "out": "data/evidence/us-va/funders/write",
+ "tools": "Read,Write",
+ "ext": "json"
+}

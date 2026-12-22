@@ -1,0 +1,6 @@
+{
+ "name": "evidence-us-va-members-check",
+ "out": "data/evidence/us-va/members/check",
+ "tools": "Read,Write",
+ "ext": "json"
+}

@@ -1,0 +1,13 @@
+{"about": "Virginia issues that several funders care about, besides single bills. An issue found in the notes of `least` or more funders is searched once, both sides, and shared by all of them. Named by subject, never by side.",
+ "least": 3,
+ "issues": [
+  {"id": "skill-games", "label": "skill game machines regulation and tax", "match": "skill[- ]games?"},
+  {"id": "data-centers", "label": "data center tax exemption and electricity costs", "match": "data[- ]cent(er|re)s?"},
+  {"id": "cannabis-retail", "label": "retail cannabis sales licensing", "match": "(cannabis|marijuana) (retail|market|sales|licens)|adult-use|recreational (cannabis|marijuana)"},
+  {"id": "utility-giving", "label": "ban on campaign contributions from regulated electric utilities", "match": "(ban|prohibit|bar)[a-z]* [^.]{0,60}(utility|utilities|Dominion)[^.]{0,40}(contribution|donation|giving)|(contribution|donation)s? from [^.]{0,30}(utility|utilities|monopol)"},
+  {"id": "copn", "label": "certificate of public need for hospitals (COPN)", "match": "COPN|certificate of public need"},
+  {"id": "minimum-wage", "label": "minimum wage increase to $15", "match": "minimum wage"},
+  {"id": "redistricting", "label": "redistricting constitutional amendment", "match": "redistricting"},
+  {"id": "right-to-work", "label": "right-to-work law repeal", "match": "right[- ]to[- ]work"},
+  {"id": "drug-prices", "label": "Prescription Drug Affordability Board", "match": "Prescription Drug Affordability|pharmacy benefit manager"}
+ ]}

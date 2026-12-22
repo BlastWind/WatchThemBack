@@ -1,0 +1,113 @@
+{
+ "order": 2,
+ "title": "Claims that may allege a crime or misconduct",
+ "about": "Each passed the quote check and the blind checker, but it may say that a named person or group did something criminal or improper. Anything left unanswered stays unpublished.",
+ "stack": true,
+ "items": [
+  {
+   "id": "ev_funder-bd3d3e9bb2_b81e7b0b",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Clean Virginia Fund Political Action Committee (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Its critic, the Thomas Jefferson Institute for Public Policy, says some of its proposals are industry rent-seeking.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "Some ideas, however, are industry rent-seeking",
+     "num": "Thomas Jefferson Institute 2025-10-19",
+     "url": "https://www.thomasjeffersoninst.org/behind-the-rallies-slogans-and-rhetoric-clean-virginia-pushes-its-energy-agenda-with-voters/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-S0019_aa3ae31d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "L. Louise Lucas (member of the Virginia Senate, D, district 18)"
+    },
+    {
+     "k": "The claim",
+     "v": "CBS News reports that Lucas surrendered to law enforcement and faces five of the eight charges in a federal indictment.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Lucas, 82, surrendered to law enforcement on Thursday morning. She faces five of the eight charges included in the indictment and is set to make her initial appearance before a federal magistrate judge Thursday afternoon.",
+     "num": "CBS News 2026-10-22",
+     "url": "https://www.cbsnews.com/news/l-louise-lucas-charged-indictment-arrested-virginia/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-S0019_35e3f334",
+   "lines": [
+    {
+     "k": "About",
+     "v": "L. Louise Lucas (member of the Virginia Senate, D, district 18)"
+    },
+    {
+     "k": "The claim",
+     "v": "CBS 6 WTVR reports that Lucas said she has no plans to resign after being federally charged, speaking publicly for the first time since her indictment.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Virginia Sen. Louise Lucas said Monday she has no plans to resign as she publicly addressed the federal charges against her for the first time on camera since being indicted last week.",
+     "num": "CBS 6 News Richmond WTVR 2026-10-26",
+     "url": "https://www.wtvr.com/news/local-news/louise-lucas-vows-not-to-resign-oct-26-2026"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  }
+ ]
+}

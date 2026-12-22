@@ -3,7 +3,9 @@
 Each batch prompt (written by `raters.py prep`) runs as its own non-interactive Claude Code session, so each has its own
 web-search allowance (the interactive session's 200 are shared by every subagent). A batch whose output file exists
 is skipped, so the script can be re-run after a stop. Each run may read, write and use the web, nothing else (no
-shell). Its reply is kept in work/log_rN_bNN.txt beside the prompt. Runs go `parallel` at a time (default 4).
+shell). A spec may name fewer tools ("tools": "Read,Write") and the output's extension ("ext": "json"): such a run
+gets exactly those tools, no user settings or plugins, may read only this repository and write only its own output
+folder, and its log is the JSON reply with its tokens and time. Its reply is kept in work/log_rN_bNN.txt beside the prompt. Runs go `parallel` at a time (default 4).
 """
 import json, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -13,23 +15,31 @@ W = Path(__file__).resolve().parents[1]
 TOOLS = "Read,Write,WebSearch,WebFetch"
 
 
-def out_of(prompt):
+def out_of(prompt, ext="csv"):
     """work/prompt_r1_b03.md -> rater_1/batch_03.csv"""
     r, b = prompt.stem.split("_")[1:]
-    return prompt.parent.parent / f"rater_{r[1:]}" / f"batch_{b[1:]}.csv"
+    return prompt.parent.parent / f"rater_{r[1:]}" / f"batch_{b[1:]}.{ext}"
+
+
+def flags(tools, out):
+    """The permission flags of one run. No tools named: the web run used so far."""
+    if not tools:
+        return ["--allowedTools", TOOLS, "--disallowedTools", "Bash"]
+    return ["--tools", tools, "--allowedTools", f"Read(/{W}/**),Edit(/{out.parent}/**)", "--setting-sources", "",
+            "--strict-mcp-config", "--output-format", "json"]
 
 
 assert out_of(Path("x/work/prompt_r2_b07.md")) == Path("x/rater_2/batch_07.csv")
 
 
-def run(prompt, model):
-    out = out_of(prompt)
+def run(prompt, model, tools=None, ext="csv"):
+    out = out_of(prompt, ext)
     if out.exists():
         return f"skip {out.name}"
     out.parent.mkdir(parents=True, exist_ok=True)
     ask = f"Your whole task is in this file; follow it exactly: {prompt}"
     try:
-        p = subprocess.run(["claude", "-p", ask, "--allowedTools", TOOLS, "--disallowedTools", "Bash", "--model", model],
+        p = subprocess.run(["claude", "-p", ask, *flags(tools, out), "--model", model],
                            cwd=W, capture_output=True, text=True, timeout=3600, stdin=subprocess.DEVNULL)
         log = p.stdout + ("\n[stderr]\n" + p.stderr if p.stderr else "")
     except subprocess.TimeoutExpired:
@@ -44,7 +54,7 @@ def main():
     model = sys.argv[3] if len(sys.argv) > 3 else "opus"
     prompts = sorted((W / spec["out"] / "work").glob("prompt_r*_b*.md"), reverse="reverse" in sys.argv[4:])  # a second runner can start from the end
     with ThreadPoolExecutor(par) as ex:
-        for msg in ex.map(lambda p: run(p, model), prompts):
+        for msg in ex.map(lambda p: run(p, model, spec.get("tools"), spec.get("ext", "csv")), prompts):
             print(msg, flush=True)
 
 

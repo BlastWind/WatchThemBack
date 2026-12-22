@@ -32,3 +32,6 @@ app/data.tar.gz
 app/snapshots/
 # individual donors' id register: names with ZIP codes (build_money.py assign_ids)
 data/money/private/
+# Evidence runs (raters/pages.py, raters/evidence.py): saved page text is other people's writing; the evidence files repeat it. The index of pages is kept.
+data/evidence/*/pages/text/
+data/evidence/*/*/*/evidence/

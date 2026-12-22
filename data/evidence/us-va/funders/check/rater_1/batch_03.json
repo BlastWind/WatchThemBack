@@ -1,0 +1,59 @@
+{"entities": [
+{"id": "funder-bd3d3e9bb2",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "partly", "why": "Quote says 'some of the decisions' NextEra made in Florida; the sentence drops 'some of', widening it to all its lobbying and rate increases.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "partly", "why": "The post, dated Feb. 2024, calls the bill 'this year's', so the 2023 date is not supported.", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "partly", "why": "The post, dated Feb. 2024, calls the bill 'this year's', so the 2023 date is not supported.", "allegation": false},
+  {"n": 10, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "Searched the opened pages for SB 502 and utility-contribution bans. The 2026 priorities page gives this description, the 2025 TJI piece says the list opens with such a ban, and no page contradicts it."},
+ "kind": "cause group",
+ "industry": "environment-energy-policy",
+ "industry_why": "Clean Virginia's stated issue is clean energy and how utilities are regulated. Its funder, Michael Bills, has no business shown in the record.",
+ "missing": ["Dominion's view: its giving backs bipartisan candidates on energy goals (Canary Media, 2023)", "Its lobbying and SCC interventions, which the TJI piece reports", "Sonjia Smith's separate giving, about $2M in the 2023 cycle"]
+},
+{"id": "funder-79cde24b4e",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "partly", "why": "Quote gives the bills' terms but not that this group pushed them; also says 'tax on revenue', dropping 'adjusted gross'.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false},
+  {"n": 10, "supported": "partly", "why": "Quote says no enforceable age-verification standards, not no age checks; the sentence widens that to no age checks at all.", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "weakened", "why": "Opened pages do not confirm the $300M figure. The Deadspin summary of the 15% bill sends the tax to the general fund and two named funds, not schools, and no opened page ties any of it to schools."},
+ "kind": "association",
+ "industry": "gambling",
+ "industry_why": "A coalition of five gaming companies (Poole Report) whose members include bet365, BetMGM, DraftKings, Fanatics and FanDuel; it backs sports betting and iGaming.",
+ "missing": ["Sen. Jordan's reply to Poole: no donor would affect her vote", "The group's statement that it gives to candidates on both sides of the aisle", "Its Democratic giving, over $2M by Aug. 2025 (Rockbridge Report)"]
+},
+{"id": "funder-28e24414dc",
+ "claims": [
+  {"n": 1, "supported": "partly", "why": "Patch's name, 'Comstock Hospitality LLC', is not on this funder's filing-name list, so the match is assumed.", "allegation": false},
+  {"n": 2, "supported": "no", "why": "Patch's list covers Comstock Holdings' PAC and donors' gifts to it, not this LLC's giving; no page ties this LLC to them.", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false},
+  {"n": 10, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "weakened", "why": "Patch's $1.4M+ total covers all gifts and lobbying by Comstock, its staff and allies since 2022, not only casino work (same article). No opened page splits out casino spending."},
+ "kind": "business",
+ "industry": "real-estate",
+ "industry_why": "Comstock is a Reston developer, asset manager and property manager. Its casino lobbying does not change that business.",
+ "missing": ["Comstock's case: $400-500M a year in tax revenue and union jobs (Clemente), and its May 2026 denial of Reston and Herndon casinos", "Sen. Surovell, SB 756's sponsor, received $200,000 from this LLC", "Which Comstock entity made each gift, including CEO Clemente's personal gifts"]
+}
+]}
