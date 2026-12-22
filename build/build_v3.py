@@ -14,6 +14,7 @@ from collections import defaultdict
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'governments', 'us-va', 'normalize'))  # build_db, Virginia's: step 2 of plan.md's order of work ends this
 import build_db  # noqa: E402
+import build_money  # noqa: E402
 
 D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'app', 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 
@@ -154,17 +155,54 @@ def statewide(raised):
     return sorted((p for p in out.values() if p[3] > 0), key=lambda p: (p[4][0][2] != 'won', -p[3]))
 
 
+NAMED_FROM = 25000  # dollars: a person outside every top 25 is named only from here up; the rest are one unnamed total
+
+
+def outside(names, members, place):
+    """Donors outside every politician's 25 largest, so that each is counted in its own kind. more: [[funder id, name, kind, [[index into members, dollars], ...],
+    [[index into statewide, dollars], ...]], ...] for every group, and for people who gave NAMED_FROM or more; small: everyone else, added together.
+    names: {funder id: the name its own file shows}, to check that the names here are chosen the same way."""
+    con = sqlite3.connect(build_db.DB)
+    kind, to, spelled, parts = dict(con.execute('SELECT id, kind FROM funder')), defaultdict(lambda: defaultdict(float)), defaultdict(dict), defaultdict(list)
+    for f, m, p, x in con.execute('SELECT funder_id, member_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2, 3'):
+        who = ('m', members[m]) if m in members else ('s', place[p]) if p in place else None
+        if who:
+            to[f][who] += x
+    for f, raw, n in con.execute('SELECT funder_id, raw_donor_name, COUNT(*) FROM contribution GROUP BY 1, 2'):
+        spelled[f][raw] = n
+    for old, new in con.execute('SELECT from_id, into_id FROM funder_merge'):
+        parts[new].append(old)
+    shown = {r['funder_id']: r['shown_name'] for r in csv.DictReader(open(build_money.OUT / 'shown_names.csv', encoding='utf-8', newline=''))}
+    name = lambda f: build_money.shown_name(spelled[f], [f, *parts[f]], shown)
+    assert all(name(f) == n for f, n in names.items()), [(n, name(f)) for f, n in names.items() if name(f) != n][:5]
+    split = lambda t: [sorted(([i, round(x)] for (w, i), x in t.items() if w == side and round(x) > 0), key=lambda e: -e[1]) for side in 'ms']
+    more, small, people = [], defaultdict(float), 0
+    for f, t in to.items():
+        if f in names:
+            continue
+        if kind[f] != 'individual' or (sum(t.values()) >= NAMED_FROM and f != build_money.SMALL):
+            if any(split(t)):
+                more.append([f, name(f), kind[f], *split(t)])
+        else:
+            people += f != build_money.SMALL
+            for w, x in t.items():
+                small[w] += x
+    return sorted(more), {'people': people, 'under': NAMED_FROM, 'gifts': split(small)[0], 'gave': split(small)[1]}
+
+
 def gifts():
     """{members: [member id], gifts: {funder id: [[index into members, dollars], ...] largest first}, industries: {id: name},
     industry: {funder id: industry id}} for members of this session; statewide: statewide() and gave: the same as gifts for them;
-    extra: [[funder id, name, kind]] for donors who gave to them and to no member. A funder has a file only if it is among some politician's 25 largest."""
+    extra: [[funder id, name, kind]] for donors who gave to them and to no member. A funder has a file only if it is among some politician's 25 largest;
+    more and small are the rest: outside()."""
     members = [m['id'] for m in json.load(open(os.path.join(D, 'members.json'), encoding='utf-8'))]
-    index, out, names, kind = {m: i for i, m in enumerate(members)}, {}, {}, {}
+    index, out, names, kind, filed = {m: i for i, m in enumerate(members)}, {}, {}, {}, {}
     raised = dict(sqlite3.connect(build_db.DB).execute('SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY politician_id'))
     wide = statewide(raised)
     place, gave, extra = {p[0]: i for i, p in enumerate(wide)}, {}, []
     for path in glob.glob(os.path.join(D, 'funder', '*.json')):
         f = json.load(open(path, encoding='utf-8'))
+        filed[f['id']] = f['name']
         to = sorted(([index[g['member_id']], round(g['total'])] for g in f['gave_to'] if g['member_id'] in index), key=lambda e: -e[1])
         state = sorted(([place[g['politician_id']], round(g['total'])] for g in f['gave_to'] if g['politician_id'] in place), key=lambda e: -e[1])
         if to:
@@ -176,7 +214,17 @@ def gifts():
         if (to or state) and f['industry']:
             kind[f['id']] = f['industry']['id']
             names[f['industry']['id']] = f['industry']['name']
-    return {'members': members, 'gifts': out, 'industries': names, 'industry': kind, 'statewide': wide, 'gave': gave, 'extra': sorted(extra)}
+    seated = {p[0]: place[p[0]] for p in wide if any(r[2] == 'won' for r in p[4])}  # the page shows no one who lost, so nor their donors
+    more, small = outside(filed, index, seated)
+    label = {f: (i, n) for f, i, n in sqlite3.connect(build_db.DB).execute('SELECT funder_id, industry_id, name FROM funder_industry JOIN industry ON industry.id = industry_id')}
+    for f in more:
+        if f[0] in label:
+            kind[f[0]], names[label[f[0]][0]] = label[f[0]]
+    # Every dollar raised by the people shown is in exactly one place.
+    placed = sum(x for es in (*out.values(), *(f[3] for f in more), small['gifts']) for _, x in es) + sum(x for es in (*gave.values(), *(f[4] for f in more), small['gave']) for i, x in es if i in seated.values())
+    due = sum(raised.get(p) or 0 for p in {*members, *seated})
+    assert abs(placed - due) < 5000, (placed, due)  # gifts are rounded to the dollar, one donor and politician at a time
+    return {'more': more, 'small': small, 'members': members, 'gifts': out, 'industries': names, 'industry': kind, 'statewide': wide, 'gave': gave, 'extra': sorted(extra)}
 
 
 if __name__ == '__main__':

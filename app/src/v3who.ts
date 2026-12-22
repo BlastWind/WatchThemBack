@@ -5,7 +5,7 @@
 // The layout is in v3spot.ts. A line is one payment total between two names, never a donor's dollars traced through a committee.
 import { h, s, flat, db, get, usd, usdK, pct, num, plural, partyWord, kindsBar, seg, mark, link, pathsHref, here, govHref, type Kid, type View } from './v3lib.js';
 import { network, nameBox, kindOf, sourcePayments, NOTE } from './v3paths.js';
-import { statewideOf, donorsOf, giftsOf, industryOf, committeesOf, portrait, nameOf, ranFor, pageOf, memberProfile, statewideProfile, nameProfile, entityFor, idOf, tint, surname, INDUSTRY, type GiftsDTO, type Person, type PersonOf, type Statewide, type Entity, type NodePage } from './v3money.js';
+import { loadGifts, smallOf, smallNote, statewideOf, donorsOf, giftsOf, industryOf, committeesOf, portrait, nameOf, ranFor, pageOf, memberProfile, statewideProfile, nameProfile, entityFor, idOf, tint, surname, INDUSTRY, type GiftsDTO, type Person, type PersonOf, type Statewide, type Entity, type NodePage } from './v3money.js';
 import { resolveNodes, step, type Dollars, type Net, type NodeId } from './v3graph.js';
 import { addUp, byName } from './v3flow.js';
 import { treemap, grouped, stack, bend, closeness, spread, LINE, type Group, type Rect, type Spot } from './v3spot.js';
@@ -23,7 +23,7 @@ const role = (p: Person): string => partyWord(p.party) + ' · ' + (p.body === 'S
 const blocOf = (p: Person): string => p.body === 'Statewide' ? 'Statewide officials' : p.body + ' ' + partyWord(p.party) + 's';
 
 async function world(): Promise<World | null> {
-  const [net, g, counted] = await Promise.all([network(), get<GiftsDTO>('v3-gifts'), committeesOf()]);
+  const [net, g, counted] = await Promise.all([network(), loadGifts(), committeesOf()]);
   if (!net) return null;
   const wide = statewideOf(g), donors = donorsOf(g, wide).map((f): Donor => { const [industry, kind] = industryOf(g, f); return { id: f[0], name: f[1], industry, kind, to: giftsOf(g, wide, f) }; });
   const personOf: PersonOf = id => { const n = net.graph.nodes[net.byId.get(id) ?? -1]; return n && (db.member.get(n.member_id) || wide.find(p => p.id === n.politician_id)); };
@@ -39,24 +39,22 @@ const TO: [string, string, (p: Person) => boolean][] = [['all', 'Everyone', () =
   ['House', 'House', p => p.body === 'House'], ['Senate', 'Senate', p => p.body === 'Senate'], ['Statewide', 'Statewide', p => p.body === 'Statewide']];
 const chosen = { to: 'all' };
 interface Block { id: string; name: string; amount: Dollars; toD: Dollars; politicians: number; open: string }
-const blockOf = (d: Donor, to: Gift[]): Block => ({ id: d.id, name: d.name, amount: paid(to), toD: paid(to.filter(([p]) => p.party === 'D')), politicians: new Set(to.map(([p]) => p.id)).size, open: d.id });
+const blockOf = (d: Donor, to: Gift[]): Block => ({ id: d.id, name: d.name, amount: paid(to), toD: paid(to.filter(([p]) => p.party === 'D')), politicians: new Set(to.map(([p]) => p.id)).size, open: d.id === 'small' ? '' : d.id }); // the smaller donors are only a total, so there is nothing to open
 const merge = (bs: Block[], id: string, name: string, open: string): Block => ({ id, name, open, amount: bs.reduce((a, b) => a + b.amount, 0), toD: bs.reduce((a, b) => a + b.toD, 0), politicians: 0 });
 const lean = (b: Block): string => tint(b.toD, b.amount);
 
 function blocks(w: World, only: string): View {
   const kindName = only && w.donors.find(d => d.industry === only)?.kind, title = kindName ? kindName + ': who are the donors?' : 'Who funds Virginia’s politicians?';
   const canvas = h('div', { class: 'wblocks' }), answer = h('p', { class: 'answer' }), tip = h('p', { class: 'wtip', 'aria-hidden': 'true' });
-  let kinds: { kind: Block; donors: Block[] }[] = [], other: Block | null = null, size = '';
+  let kinds: { kind: Block; donors: Block[] }[] = [], size = '';
   function count(): void {
-    const keep = TO.find(t => t[0] === chosen.to)![2], known = w.donors.filter(d => !only || d.industry === only).map(d => ({ d, to: d.to.filter(([p]) => keep(p)) })).filter(x => x.to.length);
+    const keep = TO.find(t => t[0] === chosen.to)![2], small = smallOf(w.g, w.wide), known = [...w.donors, { id: 'small', name: small.name, industry: 'people', kind: 'People', to: small.to }].filter(d => !only || d.industry === only).map(d => ({ d, to: d.to.filter(([p]) => keep(p)) })).filter(x => x.to.length);
     const by = known.reduce((m, x) => m.set(x.d.industry, [...(m.get(x.d.industry) || []), blockOf(x.d, x.to)]), new Map<string, Block[]>());
     kinds = [...by].map(([id, bs]) => ({ kind: merge(bs, id, w.donors.find(d => d.industry === id)!.kind, INDUSTRY + id), donors: bs.sort((a, b) => b.amount - a.amount) })).sort((a, b) => b.kind.amount - a.kind.amount);
-    const got = addUp(known.flatMap(x => x.to.map(([p, x2]): [string, Dollars] => [p.id, x2]))), left = w.people.filter(keep).map((p): Gift => [p, Math.max(0, (p.raised || 0) - (got.get(p.id) || 0))]);
-    other = only ? null : { id: '', name: 'Everyone else', open: '', amount: paid(left), toD: paid(left.filter(([p]) => p.party === 'D')), politicians: 0 };
-    const first = kinds.flatMap(k => k.donors).sort((a, b) => b.amount - a.amount)[0], sum = kinds.reduce((a, k) => a + k.kind.amount, 0);
-    const largest = first ? ['The largest is ', link(whoHref(first.open), first.name), `: ${usdK(first.amount)} to ${plural(first.politicians, 'politician')}${chosen.to === 'D' || chosen.to === 'R' ? '' : ', ' + pct(first.toD / first.amount) + ' of it to Democrats'}.`] : null;
-    answer.replaceChildren(...flat(only ? [`${plural(kinds[0]?.donors.length || 0, 'donor')} gave ${usdK(sum)} ${since()}. `, largest]
-      : [`${usdK(sum + other!.amount)} ${since()}. `, kinds[0] ? `${kinds[0].kind.name} gave the most of any kind we can name, ${usdK(kinds[0].kind.amount)}. ` : '', largest]));
+    const first = kinds.flatMap(k => k.donors).filter(b => b.open).sort((a, b) => b.amount - a.amount)[0], sum = kinds.reduce((a, k) => a + k.kind.amount, 0);
+    const largest = first ? ['The largest single donor is ', link(whoHref(first.open), first.name), `: ${usdK(first.amount)} to ${plural(first.politicians, 'politician')}${chosen.to === 'D' || chosen.to === 'R' ? '' : ', ' + pct(first.toD / first.amount) + ' of it to Democrats'}.`] : null;
+    answer.replaceChildren(...flat(only ? [`${plural((kinds[0]?.donors.length || 0) + (only === 'people' && chosen.to === 'all' && w.g.small ? w.g.small.people - 1 : 0), 'donor')} gave ${usdK(sum)} ${since()}. `, largest]
+      : [`${usdK(sum)} ${since()}. `, kinds[0] ? `${kinds[0].kind.name} gave the most of any kind of donor, ${usdK(kinds[0].kind.amount)}. ` : '', largest]));
   }
   const tell = (b: Block): string => b.name + ': ' + usd(b.amount) + (b.politicians ? ' to ' + plural(b.politicians, 'politician') : '') + ', ' + pct(b.toD / (b.amount || 1)) + ' to Democrats';
   const place = (t: Rect): string => `left:${t.x.toFixed(1)}px;top:${t.y.toFixed(1)}px;width:${Math.max(0, t.w - 2).toFixed(1)}px;height:${Math.max(0, t.h - 2).toFixed(1)}px;`; // 2px of surface between blocks
@@ -73,10 +71,8 @@ function blocks(w: World, only: string): View {
       return treemap(all.map(item => ({ item, size: item.amount })), t).map(x => tile(x.item, x, x.item.id === 'rest' ? 'rest' : ''));
     };
     if (only) { canvas.replaceChildren(...(kinds[0] ? inside(kinds[0], box, 90) : [])); return; }
-    const sum = kinds.reduce((a, k) => a + k.kind.amount, 0), part = sum / ((sum + other!.amount) || 1), tall = box.h > box.w, named = tall ? { ...box, h: box.h * part } : { ...box, w: box.w * part }; // those we cannot name stand together at the right, or below on a phone
-    const outer = [...treemap(kinds.map(k => ({ item: k, size: k.kind.amount })), named), { item: { kind: other!, donors: [] as Block[] }, x: tall ? 0 : named.w, y: tall ? named.h : 0, w: tall ? box.w : box.w - named.w, h: tall ? box.h - named.h : box.h }];
+    const outer = treemap(kinds.map(k => ({ item: k, size: k.kind.amount })), box);
     canvas.replaceChildren(...outer.flatMap(t => {
-      if (!t.item.kind.open) return [tile(t.item.kind, t, 'rest')];
       const head = t.h > 60 && t.w > 60, room = { x: t.x, y: t.y + (head ? bar : 0), w: t.w, h: t.h - (head ? bar : 0) };
       return [...(head ? [h('a', { class: 'wkind', href: whoHref(t.item.kind.open), 'data-tip': tell(t.item.kind), style: `left:${t.x}px;top:${t.y}px;width:${t.w - 2}px;height:${bar}px` }, h('b', null, t.item.kind.name), ' ' + usdK(t.item.kind.amount))] : []),
         ...inside(t.item, room, Math.max(3, Math.round(t.w * t.h / 3500)))];
@@ -92,7 +88,7 @@ function blocks(w: World, only: string): View {
   const head = heading(w, trail, title, '', pick);
   head.querySelector('.answer')!.replaceWith(answer);
   return { title, wide: true, body: h('div', { class: 'wpage' }, head, canvas, h('div', { class: 'wfoot' }, h('p', { class: 'wkey' }, h('span', null, 'Went to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats')), tip),
-    h('div', { class: 'wnote' }, h('p', { class: 'sub' }, 'A block’s area is its dollars. Named donors are those among some politician’s 25 largest; “Everyone else” is all other giving. Some groups are counted together with their own PAC here. Kinds are what each group openly is, set by AI raters and mostly not checked by a person. Money to people who won their seat only: the members, Governor, Lieutenant Governor and Attorney General.'), sourcePayments(w.net.graph))) };
+    h('div', { class: 'wnote' }, h('p', { class: 'sub' }, 'A block’s area is its dollars. ' + smallNote(w.g) + ' Some groups are counted together with their own PAC here. Kinds are what each group openly is, set by AI raters and mostly not checked by a person. Money to people who won their seat only: the members, Governor, Lieutenant Governor and Attorney General.'), sourcePayments(w.net.graph))) };
 }
 
 // ---- one name ----
@@ -261,7 +257,7 @@ function map(w: World, picked: string): View {
   paint();
   const answer: Kid = pairs ? ['Faces sit near others with similar donors. Across party lines, the closest pair is ', h('button', { type: 'button', class: 'as-link', onclick: () => { one = pairs.a; two = pairs.b; paint(); } }, nameOf(pairs.a) + ' and ' + nameOf(pairs.b)), ', with ' + plural(shared(pairs.a, pairs.b).length, 'donor') + ' in common.'] : 'Faces sit near others with similar donors.';
   return { title: 'Who shares the same donors?', wide: true, body: h('div', { class: 'wpage' }, heading(w, views('map'), 'Who shares the same donors?', answer, null), h('div', { class: 'wmapstage' }, canvas, side),
-    h('div', { class: 'wnote' }, h('p', { class: 'sub' }, 'Near means similar donors, not similar votes, and sharing a donor does not mean working together. Left, right, up and down mean nothing by themselves, and faces are nudged apart so none overlap. Only donors among some politician’s 25 largest are compared, and donors who give to nearly everyone count for less.'), sourcePayments(w.net.graph))) };
+    h('div', { class: 'wnote' }, h('p', { class: 'sub' }, 'Near means similar donors, not similar votes, and sharing a donor does not mean working together. Left, right, up and down mean nothing by themselves, and faces are nudged apart so none overlap. Donors who are only a total are left out, and donors who give to nearly everyone count for less.'), sourcePayments(w.net.graph))) };
 }
 
 /** `fresh`: the reader came from another part of the site, so a new trail starts. */

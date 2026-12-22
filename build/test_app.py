@@ -230,6 +230,20 @@ _voted = con.execute("""
 assert _voted[0] > 500 and _voted[1] >= 0.95 * _voted[0], _voted
 print(f"committees: {_voted[1]} of {_voted[0]} bill-committee votes have a referral line to that committee")
 
+# Donors (build/build_v3.py): each is in one place, as a file, in `more`, or inside the one total; no person under the naming line is named.
+_g = json.loads((server.OUT / "v3-gifts.json").read_text())
+_more = {d[0]: d for d in _g["more"]}
+assert len(_more) == len(_g["more"]) > 1000 and not set(_more) & (set(_g["gifts"]) | set(_g["gave"])), "a donor counted twice"
+assert all(sum(x for es in d[3:] for _, x in es) >= _g["small"]["under"] - 5 for d in _more.values() if d[2] == "individual")
+_won = [i for i, p in enumerate(_g["statewide"]) if any(r[2] == "won" for r in p[4])]
+_marks, _ids = lambda xs: ",".join("?" * len(xs)), [_g["statewide"][i][0] for i in _won]
+_people = con.execute(f"SELECT COUNT(DISTINCT x.funder_id) FROM contribution x JOIN funder f ON f.id = x.funder_id WHERE f.kind = 'individual' AND x.funder_id != 'funder-individuals-under-100' "
+              f"AND (x.member_id IN ({_marks(_g['members'])}) OR x.politician_id IN ({_marks(_ids)}))", (*_g["members"], *_ids)).fetchone()[0]
+_named = con.execute("SELECT id FROM funder WHERE kind = 'individual'").fetchall()
+_files = {f.stem for f in (server.OUT / "funder").glob("*.json")}
+assert _g["small"]["people"] <= _people <= _g["small"]["people"] + len({i for i, in _named} & (_files | set(_more))), (_g["small"]["people"], _people)
+print(f"donors: {len(_g['gifts'])} in some top 25, {len(_more)} more, {_g['small']['people']} people as one total")
+
 # Politicians (governments/us-va/normalize/build_politicians.py): the five agreed offices are 143 seats; members are
 # linked through their own committees; every candidacy names an election of a known office.
 if one("SELECT COUNT(*) FROM sqlite_master WHERE name = 'politician'"):
