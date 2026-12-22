@@ -179,7 +179,7 @@ function start(net: Net): View {
   return { title: 'Money paths', body: [
     h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'Money paths'), h('p', { class: 'lede' }, 'Donors often give to a committee, which gives to another, which gives to a candidate. Follow the reported payments one step at a time.')),
     recentre(net), between(net),
-    box(h('b', null, 'Committees that moved the most money'), h('ol', { class: 'list tight' }, top.map(n => h('li', null, h('span', { class: 'line' }, link(pathsHref(n.id), n.name), h('span', { class: 'mono' }, usd(n.in) + ' in')),
+    box(h('b', null, 'Committees that moved the most money'), h('ol', { class: 'list tight' }, top.map(n => h('li', null, h('span', { class: 'line' }, link(pathsHref(n.id), n.name), n.ends ? h('span', { class: 'sub' }, 'donors not found by us') : h('span', { class: 'mono' }, usd(n.in) + ' in')),
       bar(n.in, max), h('small', null, kindOf(n) + ' · ' + usd(n.out) + ' out to other committees'))))),
     h('p', { class: 'sub' }, NOTE), sourcePayments(net.graph)] };
 }
