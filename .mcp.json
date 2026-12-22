@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hound": {
+      "command": "uvx",
+      "args": ["--python", "3.12", "--exclude-newer", "2026-07-25", "--from", "hound-mcp[all]==12.4.1", "hound"]
+    }
+  }
+}

@@ -8,3 +8,5 @@ See how Virginia's legislators vote, who funds them, and how the two line up. Ev
 - `FINDINGS.md`: what Virginia's public data can and cannot support.
 - `app/README.md`: how to build the data, run the site locally and deploy it.
 - `AGENTS.md`: notes for AI agents working in this repository.
+
+Web search for AI agents runs on Hound, pinned in `.mcp.json`. It needs [uv](https://docs.astral.sh/uv/); before the first session run `uvx --python 3.12 --exclude-newer 2026-07-25 --from 'hound-mcp[all]==12.4.1' hound -v` once, because the first download can outlast Claude Code's connection timeout. Claude Code asks once whether to trust the server.
