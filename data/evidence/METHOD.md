@@ -101,7 +101,7 @@ The prompts were changed four times during the pilot, so these are the last run'
   group), and one that speaks of our own search ("in the pages opened") is not published. Claude read every published
   dispute, every claim with an accusing word and 50 others at random beside their quotes; that is a reading, not the
   accuracy figure, which still waits for the user's hand check.
-- Seen in that reading and left in: weak or old facts (a 2012 court case, a company's headquarters), and a dispute that
+- Seen in that reading and left in: weak or old facts (a 2020 zoning meeting, a company's headquarters), and a dispute that
   concerns a parent or a partner more than the funder itself.
 - Emails, phone numbers and street addresses are removed from the search log (`raters/search.py`, `no_contacts`). Two
   quotes in the claims still carry a business's office address, because the check needs the quote word for word.
