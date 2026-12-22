@@ -126,6 +126,7 @@ a.label:hover { border-color: var(--accent); color: var(--accent); text-decorati
 .pchip { display: inline-block; padding: 0 7px; border-radius: 999px; font: 500 11px/18px var(--mono); white-space: nowrap; background: var(--wash); color: var(--ink-2); vertical-align: middle; }
 .pchip.pD { background: var(--D-bg); color: var(--D-ink); } .pchip.pR { background: var(--R-bg); color: var(--R-ink); }
 .face { --ring: var(--ink-3); display: inline-grid; place-items: center; flex: none; width: 32px; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: var(--wash); box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--ring); color: var(--ink-2); font-size: 11px; font-weight: 600; transition: transform 0.15s var(--ease); }
+.mark img { width: 100%; height: 100%; object-fit: cover; } .mark { overflow: hidden; } .credit { display: block; color: var(--ink-3); font-size: 11px; }
 .face.pD { --ring: var(--D); } .face.pR { --ring: var(--R); }
 .face img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
 a.face:hover { transform: scale(1.12); text-decoration: none; }

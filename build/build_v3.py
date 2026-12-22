@@ -10,7 +10,7 @@ Writes, under static/data/us-va/:
   v3-flows.json         what New Money adds to it: people who ran and lost, and each donor's payments to groups, other campaigns and ballot measures
 Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
 Run: python3 -I build/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
-import csv, glob, html, json, os, re, sqlite3, sys
+import csv, glob, html, json, os, re, shutil, sqlite3, sys
 from collections import defaultdict
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'governments', 'us-va', 'normalize'))  # build_db, Virginia's: step 2 of plan.md's order of work ends this
@@ -234,6 +234,25 @@ def gifts():
 
 
 SINCE, GROUPS = '2024', ('PAC', 'party', 'out-of-state PAC')  # the first cycle whose losers are shown; the committees that count as groups
+def pictures():
+    """{politician or funder id: [file, page it is from, credit, licence, licence address]}: portraits and logos beyond the
+    legislature's own photos (governments/us-va/fetch/pictures.py). The files are copied to static/data/us-va/pictures/."""
+    src, out = os.path.join(D, '..', '..', '..', '..', 'data', 'pictures', 'us-va'), os.path.join(D, 'pictures')
+    shutil.rmtree(out, ignore_errors=True)  # a picture taken off the list leaves the site
+    os.makedirs(out)
+    found = {}
+    for name in ('people.csv', 'logos.csv'):
+        if not os.path.exists(os.path.join(src, name)):
+            continue
+        for r in csv.DictReader(open(os.path.join(src, name), encoding='utf-8')):
+            path = os.path.join(src, 'files', r['file'])
+            if r['status'] != 'ok' or r['your_judgment'].strip().lower() == 'wrong' or not os.path.exists(path):
+                continue
+            shutil.copyfile(path, os.path.join(out, r['file']))
+            found[r['id']] = [r['file'], r.get('source') or r['page'], r.get('credit', ''), r.get('licence', ''), r.get('licence_url', '')]
+    return found
+
+
 PROCESSORS = {'PAC-12-00545'}  # ActBlue Virginia: it passes gifts on ($63.6M in, $63.5M out) and the campaigns report the original donor, so a gift to it is counted where it went
 NAMED_GROUP = 5001  # dollars in and out: a group outside v3-gifts.json is named only from here up, as in the network
 
@@ -361,9 +380,10 @@ if __name__ == '__main__':
         json.dump({f: v for f, v in b.items() if f != 'id'}, open(os.path.join(D, 'v3', 'bill', k + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
     web, coms, pols = gifts(), committees(), politicians()
     more = flows(web)
+    pics = pictures()
     assert all(c in coms for b in bills.values() for c in b['referred'])
     assert all(t > 0 for to in web['gifts'].values() for _, t in to[:1])
-    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols)):
+    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-pictures.json', pics)):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     print(len(bills), 'bills;', sum(1 for b in bills.values() if b['patron'] and b['patron']['id']), 'with a chief patron matched;',

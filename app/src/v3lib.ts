@@ -44,7 +44,10 @@ export type View = { title: string; body: Kid; wide?: boolean };
 /** One government the site has data for (static/governments.json). */
 export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; lookup: boolean; download: string }
 
-export const db = { site: null as unknown as Site, topics: null as unknown as Topics, meta: null as unknown as Meta, bills: [] as BillRow[],
+/** A picture that does not come from the legislature's member list (v3-pictures.json): a politician's portrait or an organisation's own logo.
+ *  `credit` and `licence` are blank for a logo. */
+export type PictureDTO = [file: string, source: string, credit: string, licence: string, licenceUrl: string];
+export const db = { pictures: {} as Record<string, PictureDTO>, site: null as unknown as Site, topics: null as unknown as Topics, meta: null as unknown as Meta, bills: [] as BillRow[],
   member: new Map<string, Member>(), topic: new Map<string, TopicCard>(), bill: new Map<string, BillRow>(), usable: [] as boolean[] };
 /** The government being looked at. Every data file, link and photo below is under its id, so one government's data
  *  is only downloaded when that government is opened. */
@@ -61,9 +64,9 @@ let loading = { gov: '', done: Promise.resolve() };
 export function load(gov: string): Promise<void> {
   if (loading.gov === gov) return loading.done;
   here.gov = gov;
-  const done = Promise.all([get<Site>('v2'), get<Topics>('topics'), get<Meta>('meta'), get<BillRow[]>('v3-bills')]).then(([site, topics, meta, bills]) => {
+  const done = Promise.all([get<Site>('v2'), get<Topics>('topics'), get<Meta>('meta'), get<BillRow[]>('v3-bills'), get<Record<string, PictureDTO>>('v3-pictures').catch(() => ({}))]).then(([site, topics, meta, bills, pictures]) => {
     if (here.gov !== gov) return; // another government was opened while this one loaded
-    Object.assign(db, { site, topics, meta, bills });
+    Object.assign(db, { site, topics, meta, bills, pictures });
     db.member = new Map(site.members.map(m => [m.id, m])); db.topic = new Map(topics.topics.map(t => [t.id, t])); db.bill = new Map(bills.map(b => [b[0], b]));
     db.usable = site.directions.map((_, d) => median(site.members.map(m => m.dirs[d][0] + m.dirs[d][1])) >= ENOUGH);
   });
@@ -123,18 +126,30 @@ export const icon = (name: string): SVGElement => s('svg', { class: 'ic', viewBo
 // ---- members ----
 export const title = (m: Member): string => (m.body === 'House' ? 'Del. ' : 'Sen. ') + m.name;
 export const initials = (name: string): string => name.replace(/"[^"]*"/g, '').split(/[\s-]+/).filter(w => /^[A-Z]/.test(w) && w.length > 2).map(w => w[0]).slice(0, 2).join('');
+const photo = (src: string): HTMLElement => h('img', { src: '/data/' + here.gov + '/' + src, alt: '', loading: 'lazy' });
+/** What fills a politician's ring: their picture, or their initials when we hold none. */
+export const likeness = (p: { id: string; name: string; photo?: string | null }): HTMLElement =>
+  p.photo ? photo('photos/' + p.photo) : db.pictures[p.id] ? photo('pictures/' + db.pictures[p.id][0]) : h('span', { 'aria-hidden': 'true' }, initials(p.name));
+/** Who took a politician's picture and under what licence, for the profile. Nothing for the legislature's own photos. */
+export function photoCredit(p: { id: string; photo?: string | null }): Kid {
+  const x = p.photo ? undefined : db.pictures[p.id];
+  return x ? h('small', { class: 'credit' }, 'Photo: ', out(x[1], x[2] || 'Wikimedia Commons'), x[3] ? [', ', safeUrl(x[4]) ? out(x[4], x[3]) : x[3]] : null) : null;
+}
 /** A member's face in a ring of their party's colour. The party letter is always in the text beside or under it. */
 export function face(m: Member, opts: { link?: boolean; note?: string } = {}): HTMLElement {
   const label = title(m) + ' (' + m.party + ')' + (opts.note ? ', ' + opts.note : '');
-  const inner = m.photo ? h('img', { src: '/data/' + here.gov + '/photos/' + m.photo, alt: '', loading: 'lazy' }) : h('span', { 'aria-hidden': 'true' }, initials(m.name));
+  const inner = likeness(m);
   return opts.link === false ? h('span', { class: 'face p' + m.party, role: 'img', 'aria-label': label }, inner)
     : h('a', { class: 'face p' + m.party, href: memberHref(m), title: label, 'aria-label': label }, inner);
 }
 export const partyChip = (m: Member): HTMLElement => h('span', { class: 'pchip p' + m.party, title: partyWord(m.party) }, m.party + ' · ' + (m.body === 'House' ? 'HD ' : 'SD ') + m.district);
 export const who = (m: Member): HTMLElement => h('a', { class: 'who', href: memberHref(m) }, face(m, { link: false }),
   h('span', null, h('b', null, m.name), h('small', null, partyWord(m.party) + ' · ' + m.body + ' ' + m.district)));
-/** A funder's mark: its initials in a square. Never a party colour. */
-export const mark = (name: string): HTMLElement => h('span', { class: 'mark', 'aria-hidden': 'true' }, initials(name) || name.slice(0, 1).toUpperCase());
+/** A funder's mark: its initials in a square, or its own logo when the caller gives the ids it may be filed under. Never a party colour. */
+export const mark = (name: string, ...ids: (string | null | undefined)[]): HTMLElement => {
+  const logo = ids.map(i => i && db.pictures[i]).find(Boolean);
+  return h('span', { class: 'mark', 'aria-hidden': 'true' }, logo ? photo('pictures/' + logo[0]) : initials(name) || name.slice(0, 1).toUpperCase());
+};
 
 // ---- bars ----
 /** Money split by party as one bar: Democrats from the left, Republicans from the right. */

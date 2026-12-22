@@ -1,7 +1,7 @@
 // The site (static/index.html): a money web, bills laid out like pull requests, members like profiles.
 // Data: what build/build_v2.py and build/build_v3.py write, plus the topic, money and funder files of the first site.
 // Wording stays neutral: what was voted, what was given, never why.
-import { h, flat, db, get, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
+import { h, flat, likeness, photoCredit, db, get, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, funderHref, billHref, link, out, icon, title, face, who, partyChip, partyBar, tallyBar, bar, track, statePill, tone, label, billRow,
   tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref, pathsHref,
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
@@ -143,7 +143,7 @@ async function member(id: string, tab: string): Promise<View> {
   const [d, coms] = await Promise.all([get<MemberVotes>('v2/member/' + m.id), get<Committees>('v3-committees')]), introduced = db.bills.filter(b => b[4] === m.id);
   const seats = Object.entries(coms).filter(([, c]) => c[3].includes(m.id)), subsOf = (id: string): string[] => seats.filter(([, c]) => c[2] === id).map(([, c]) => c[0]);
   const col = h('aside', { class: 'pcol' }, face(m, { link: false }),
-    h('h1', { tabindex: -1 }, m.name), h('p', { class: 'lede' }, ROLE[m.body] + ' for district ' + m.district), h('p', null, partyChip(m), mine ? label('Your ' + ROLE[m.body].toLowerCase()) : null),
+    photoCredit(m), h('h1', { tabindex: -1 }, m.name), h('p', { class: 'lede' }, ROLE[m.body] + ' for district ' + m.district), h('p', null, partyChip(m), mine ? label('Your ' + ROLE[m.body].toLowerCase()) : null),
     h('dl', { class: 'facts' },
       h('div', null, h('dt', null, 'Raised since ' + db.site.period.from.slice(0, 4)), h('dd', { class: 'mono' }, m.raised == null ? 'Not found' : usd(m.raised))),
       h('div', null, h('dt', null, 'Voted with most ' + own), h('dd', { class: 'mono' }, m.compared ? pct(1 - m.breaks / m.compared) : 'No votes')),
@@ -318,7 +318,7 @@ async function politician(id: string): Promise<View> {
   const money = await get<Money>('money/' + id).catch(() => null);
   const when = (c: string): string => new Date(c + '-15T12:00:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
   return { title: p[1], body: [crumbs(['Politicians', govHref('politicians')], [p[1]]),
-    h('header', { class: 'phead' }, h('div', null, h('h1', null, p[1]), h('p', null, (p[2] || 'No party given') + (m ? ' · ' : ''), m ? link(memberHref(m), 'member of the ' + m.body) : null))),
+    h('header', { class: 'phead' }, h('span', { class: 'face p' + (p[2] || '').slice(0, 1), role: 'img', 'aria-label': p[1] }, likeness(m || { id, name: p[1] })), h('div', null, h('h1', null, p[1]), photoCredit(m || { id }), h('p', null, (p[2] || 'No party given') + (m ? ' · ' : ''), m ? link(memberHref(m), 'member of the ' + m.body) : null))),
     h('section', null, h('h2', null, 'Elections'), h('ul', { class: 'list' }, runs.map(r => h('li', null,
       h('span', { class: 'line' }, h('b', null, r.office + (r.district ? ', district ' + r.district : '')), h('span', null, (r.kind === 'special' ? 'special election, ' : '') + when(r.cycle))),
       h('small', null, r.p[6] ? link(r.p[6], r.p[4] + (r.p[5] != null ? ', ' + r.p[5].toLocaleString() + ' votes' : '')) : r.p[4]))))),

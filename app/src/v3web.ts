@@ -208,7 +208,7 @@ function funderPanel(f: FNode): Kid {
     return { x, base: all.reduce((a, b) => a + b, 0) / (all.length || 1), v: got.length < 3 || !db.usable[i] ? null : got.reduce((a, [sh, v]) => a + sh * v, 0) / got.reduce((a, e) => a + e[1], 0) };
   }).filter((o): o is { x: Dir; base: number; v: number } => o.v != null).sort((a, b) => Math.abs(b.v - b.base) - Math.abs(a.v - a.base)).slice(0, 4);
   return [
-    h('header', { class: 'phead' }, mark(f.name), h('div', null, h('h2', null, f.name), h('p', null, cap(f.kind) + (f.spellings > 1 ? ' · filed under ' + f.spellings + ' spellings' : '')))),
+    h('header', { class: 'phead' }, mark(f.name, f.id), h('div', null, h('h2', null, f.name), h('p', null, cap(f.kind) + (f.spellings > 1 ? ' · filed under ' + f.spellings + ' spellings' : '')))),
     f.about ? h('p', null, f.about.text, ' ', out(f.about.source, 'Source'), h('small', null, ' · written by an AI rater from that page and checked against it by a second one')) : null,
     h('p', { class: 'big mono' }, usd(f.total)),
     h('p', { class: 'sub' }, 'given to ' + plural(f.to.length, 'member') + ' of the ' + db.meta.session + ', since ' + db.site.period.from.slice(0, 4)),

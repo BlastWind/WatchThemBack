@@ -129,7 +129,7 @@ async function centre(arg: string, net: Net | null, fresh: boolean): Promise<Vie
   const member = db.member.get(n?.member_id || ''), kin = await familyLine(d.id), tied = await related(d.id), others = net && n ? siblings(net, n).filter(o => !tied(o.id)) : [];
   const pages = [member ? link(memberHref(member), 'Votes and record') : n?.politician_id ? link(politicianHref(n.politician_id), 'Politician page') : null,
     n?.funder_id && db.site.funders.some(f => f[0] === n.funder_id) ? link(funderHref(n.funder_id), 'Funder page') : null].filter(Boolean);
-  const card = h('div', { class: 'fcard' }, mark(d.name), h('b', null, d.name), h('small', null, kindOf(d) + (d.code ? ' · ' + d.code : '')),
+  const card = h('div', { class: 'fcard' }, mark(d.name, d.id, n?.funder_id), h('b', null, d.name), h('small', null, kindOf(d) + (d.code ? ' · ' + d.code : '')),
     h('p', { class: 'mono' }, (n?.ends && !d.in.total ? '' : usdK(d.in.total) + ' in → ') + usdK(d.out.total) + ' out'), pages.length ? h('p', { class: 'fpages' }, pages) : null);
   const ties = d.links.map(t => h('li', null, label(cap(t.type.replace(/[_-]/g, ' '))), ' ', t.id && net?.byId.has(t.id) ? link(pathsHref(t.id), t.name) : h('b', null, t.name),
     t.text ? h('small', null, t.text) : null, h('small', null, safeUrl(t.source) ? out(t.source, 'Source', h('span', { class: 'hide' }, ' for the link to ' + t.name)) : 'No source found by us')));

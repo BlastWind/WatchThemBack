@@ -244,6 +244,14 @@ _files = {f.stem for f in (server.OUT / "funder").glob("*.json")}
 assert _g["small"]["people"] <= _people <= _g["small"]["people"] + len({i for i, in _named} & (_files | set(_more))), (_g["small"]["people"], _people)
 print(f"donors: {len(_g['gifts'])} in some top 25, {len(_more)} more, {_g['small']['people']} people as one total")
 
+# Pictures (build_v3.py, pictures()): each file is there, each portrait has its credit, no private person has one.
+_pics = json.loads((server.OUT / "v3-pictures.json").read_text())
+_private = {i for i, in con.execute("SELECT id FROM funder WHERE kind = 'individual'")}
+for _i, (_file, _page, _credit, _licence, _) in _pics.items():
+    assert (server.OUT / "pictures" / _file).stat().st_size > 200 and re.fullmatch(r"[\w-]+\.(png|jpg)", _file) and _page.startswith("http"), (_i, _file)
+    assert _i not in _private and (_i.startswith("funder-") or _credit or _licence), (_i, "a portrait without its credit")
+print(f"pictures: {sum(i.startswith('va-') for i in _pics)} portraits, {sum(i.startswith('funder-') for i in _pics)} logos")
+
 # New Money (build_v3.py, flows()): one place for each donor, own payments only, ballot measures apart, people who lost named as such.
 _w = json.loads((server.OUT / "v3-flows.json").read_text())
 _new = {d[0]: d for d in _w["donors"]}

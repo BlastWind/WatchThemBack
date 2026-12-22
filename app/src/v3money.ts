@@ -2,7 +2,7 @@
 // what it gave them and makes the bubbles it paid glow; pointing at a politician makes the bubbles that gave to them glow. A kind of donor opens into its donors.
 // A bubble is sized by its own payments, one step only: never by a donor's dollars traced through a committee. Where bubbles and faces go: v3flow.ts.
 import type * as MotionLib from 'motion';
-import { h, flat, initials, db, get, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, here, evidence, seg,
+import { h, flat, likeness, photoCredit, db, get, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, here, evidence, seg,
   govHref, memberHref, politicianHref, funderHref, sourceVotes, type FunderPage, type Kid, type Member, type View } from './v3lib.js';
 import { network, nameBox, kindOf, sourcePayments, NOTE, type NodePage, type Row as PaidRow } from './v3paths.js';
 import { evidenceView } from './v3web.js';
@@ -66,7 +66,7 @@ const RAN: Record<string, string> = { won: 'elected', 'election not held yet': '
 export const ranFor = (p: Statewide): string => { const [office, cycle, result] = p.runs[0]; return cap(RAN[result] || 'ran for') + ' ' + office + ', ' + cycle.slice(0, 4); };
 export const entityFor = (p: Person): Entity => p.body === 'Statewide' ? { tag: 'statewide', p } : { tag: 'member', m: p };
 export const idOf = (e: Entity): string => e.tag === 'member' ? e.m.id : e.tag === 'statewide' ? e.p.id : e.tag === 'industry' ? INDUSTRY + e.id : e.id;
-export const portrait = (p: Person): HTMLElement => p.body === 'Statewide' && db.member.has(p.id) ? face(db.member.get(p.id)!, { link: false }) : p.body === 'Statewide' ? h('span', { class: 'face p' + p.party, role: 'img', 'aria-label': p.name }, h('span', { 'aria-hidden': 'true' }, initials(p.name))) : face(p, { link: false });
+export const portrait = (p: Person): HTMLElement => p.body === 'Statewide' && db.member.has(p.id) ? face(db.member.get(p.id)!, { link: false }) : p.body === 'Statewide' ? h('span', { class: 'face p' + p.party, role: 'img', 'aria-label': p.name }, likeness(p)) : face(p, { link: false });
 export const pageOf = (id: NodeId): Promise<NodePage | null> => get<NodePage>('network/node/' + encodeURIComponent(id)).catch(() => null);
 // ---- the profile beside the picture ----
 type Listed = { id: NodeId; name: string; total: Dollars; person?: Person };
@@ -84,7 +84,7 @@ export async function memberProfile(m: Member, net: Net, centre: string, open: (
   // Where the votes sit furthest from the average member: the topics that say most about this one.
   const lean = db.site.directions.flatMap((d, i) => { const v = db.usable[i] ? share(m, i) : null, all = shares(i, () => true); return v == null ? [] : [{ d, v, base: all.reduce((a, b) => a + b, 0) / all.length }]; })
     .sort((a, b) => Math.abs(b.v - b.base) - Math.abs(a.v - a.base)).slice(0, 5);
-  return [h('header', { class: 'phead' }, face(m, { link: false }), h('div', null, h('h2', null, title(m)), h('p', null, partyChip(m)))),
+  return [h('header', { class: 'phead' }, face(m, { link: false }), h('div', null, h('h2', null, title(m)), h('p', null, partyChip(m)), photoCredit(m))),
     h('p', { class: 'big mono' }, m.raised == null ? 'No total' : usd(m.raised)), h('p', { class: 'sub' }, m.raised == null ? 'We matched no campaign committee to this member. That is a gap in our matching.' : 'raised ' + since()),
     h('p', { class: 'acts' }, mine.length ? follow(m.id, centre) : null, h('a', { class: 'btn', href: memberHref(m) }, 'Full record')),
     m.kinds && m.raised ? kindsBar(m.kinds, m.raised) : null, list('Largest donors', m.top.map(([id, name, x]) => ({ id, name, total: x })), open),
@@ -97,7 +97,7 @@ export async function statewideProfile(p: Statewide, net: Net, centre: string, o
   const side = (rows: PaidRow[]): Listed[] => byName(rows.filter(r => !own.has(r.id))).sort((a, b) => b.total - a.total).map(r => ({ id: r.id, name: r.name, total: r.total, person: personOf(r.id) })).map(r => r.person ? { ...r, name: nameOf(r.person) } : r);
   const words = (s: string): string[] => s.toLowerCase().split(/\s+/), [a, z] = [words(p.name)[0], words(p.name).at(-1)], twin = db.site.members.find(m => m.id !== p.id && words(m.name)[0] === a && words(m.name).at(-1) === z);
   const acts = Object.entries(p.acts).sort((x, y) => y[1] - x[1]);
-  return [h('header', { class: 'phead' }, portrait(p), h('div', null, h('h2', null, p.name), h('p', null, h('span', { class: 'pchip p' + p.party }, partyWord(p.party)), ' ' + ranFor(p)))),
+  return [h('header', { class: 'phead' }, portrait(p), h('div', null, h('h2', null, p.name), h('p', null, h('span', { class: 'pchip p' + p.party }, partyWord(p.party)), ' ' + ranFor(p)), photoCredit(db.member.get(p.id) || p))),
     h('p', { class: 'big mono' }, usd(p.raised)), h('p', { class: 'sub' }, 'raised ' + since() + ' by their campaigns'),
     h('p', { class: 'acts' }, nodes.length ? follow(p.id, centre) : null, h('a', { class: 'btn', href: politicianHref(p.id) }, 'Full record')),
     nodes.length ? null : h('p', { class: 'sub' }, 'No payment pair of ' + usd(net.graph.floor) + ' or more, so there is no picture of their own.'),
@@ -112,7 +112,7 @@ export async function nameProfile(id: NodeId, name: string, net: Net, centre: st
   const n: GraphNode | undefined = resolveNodes(net, id)[0], d = await pageOf(n?.id || id), fid = [id, n?.funder_id || ''].find(x => db.site.funders.some(f => f[0] === x)) || '';
   const [f, file, all, counted] = await Promise.all([fid ? get<FunderPage>('funder/' + fid).catch(() => null) : null, evidence(), news(), committeesOf()]), kin = await familyLine(n?.id || id), said = all[fid] || all[n?.politician_id || ''] || [];
   const asPerson = (rows: PaidRow[]): Listed[] => rows.map(r => { const p = personOf(r.id); return { id: r.id, name: p ? nameOf(p) : r.name, total: r.total, person: p }; });
-  return [h('header', { class: 'phead' }, mark(name), h('div', null, h('h2', null, name), h('p', null, (n ? kindOf(n) : cap(f?.kind || 'donor')) + (f?.industry ? ' · ' + f.industry.name : '')))),
+  return [h('header', { class: 'phead' }, mark(name, id, n?.funder_id, fid), h('div', null, h('h2', null, name), h('p', null, (n ? kindOf(n) : cap(f?.kind || 'donor')) + (f?.industry ? ' · ' + f.industry.name : '')))),
     d ? h('p', { class: 'inout' }, h('span', null, h('b', { class: 'mono' }, n?.ends && !d.in.total ? 'Donors' : usdK(d.in.total)), n?.ends && !d.in.total ? ' not found by us' : ' in'), h('span', null, h('b', { class: 'mono' }, usdK(d.out.total)), ' out')) : null,
     n && d ? h('p', { class: 'acts' }, follow(n.id, centre)) : h('p', { class: 'sub' }, 'No payment pair of ' + usd(net.graph.floor) + ' or more, so it has no picture of its own.'),
     f && d && d.kind !== 'committee' && counted[fid]?.length ? h('p', { class: 'sub' }, 'The amounts here are its own payments. In the pictures by kind of donor, its total also counts gifts from ' + counted[fid].map(c => c.name).join(' and ') + ', which we have not separated there yet.') : null,

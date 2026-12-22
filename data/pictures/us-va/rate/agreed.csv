@@ -1,0 +1,328 @@
+id,item,site_is,pick,r1_site_is,r1_pick,r1_why
+funder-f0aa5846a2,i0001,its parent's,0,its parent's,0,"Site is AHLA's; item is openly HotelPAC, PAC of AHLA"
+funder-3de8c2fce9,i0002,its own,1,its own,1,Monogram on blue square; site is Marks & Harrison law firm
+funder-5e68302b6f,i0003,its own,1,its own,1,IAFF Local 2800 site; logo shows the local's name
+funder-f163a29432,i0004,its own,1,its own,1,Cables Plus USA site; CablesPlus logo matches the name
+funder-824edc5332,i0005,its own,2,its own,2,"MVP abbreviates Mosaic Venture Properties; real estate site, MVP logo"
+funder-a5997ab5e0,i0006,its own,2,its own,2,Hilton newsroom on Hilton's domain; plain Hilton wordmark
+funder-81f1fc2b4e,i0007,its own,3,its own,3,Brigit site; large Brigit wordmark on white
+funder-dc85ac86e7,i0008,its own,2,its own,2,Williams Mullen site; dark square with company name
+funder-8d12b56585,i0009,its own,1,its own,1,RES abbreviates the name; site describes restoration; res mark fills square
+funder-55ffcf22da,i0010,its own,1,its own,1,University of Phoenix site; bird emblem alone is a simple mark
+funder-91455ef284,i0011,its own,2,its own,2,Vote Save America site; wordmark on site matches the name
+funder-6698d99aec,i0012,another's,0,another's,0,"Site and logo name Virginia Seafood, not Edwards Seafood."
+funder-7415552631,i0013,its parent's,2,its parent's,2,PAC of the Chamber; site and logo 2 are the Chamber's.
+funder-3124f94002,i0014,another's,0,another's,0,"Site is Poultry Times, a news publication, not the federation."
+funder-37d487390e,i0015,its own,1,its own,1,"Site and wordmark both say CallTime.AI, political fundraising software."
+funder-0efdbead91,i0016,its parent's,1,its parent's,1,Tenaska-affiliated partnership; Tenaska site and maroon T mark.
+funder-93fa247ee2,i0017,its own,2,its own,2,Site and logo 2 say Capitol Counsel; logo 1 is a generic dome.
+funder-759ff3caac,i0018,its own,1,its own,1,Store site; logo 1 is the store name with holiday artwork.
+funder-f1068c5db5,i0019,its own,1,its own,1,Site and blue square logo say American Express.
+funder-db4fc63e73,i0020,its own,1,its own,1,"Site titled Ryan Tax Firm; logo reads Ryan, tax.com tagline."
+funder-8a4d420ccc,i0021,its parent's,1,its parent's,1,Employee PAC of Amgen; amgen.com and Amgen wordmark.
+funder-82556b5d00,i0022,its own,2,its own,2,Swedish Match brand site; logo 2 is its wordmark with stars.
+funder-d33737af84,i0023,its own,3,its own,3,Site and logo show Children's Equity Fund name; sheet 3 is its wordmark.
+funder-52858515a3,i0024,its own,1,its own,1,Substack publication of The Next 50; wordmark on dark square.
+funder-69d1cf6cec,i0025,its parent's,0,its parent's,0,"Site is Virginia Realtors, parent association; sheet blank."
+funder-2bef691584,i0026,its own,1,its own,1,Site is American Clean Power; picture 1 is its wordmark.
+funder-491ca026cc,i0027,its own,1,its own,1,Site is Neurocrine Biosciences; picture 1 is its symbol mark.
+funder-a94771ae65,i0028,its parent's,0,its parent's,0,"Site is the international union; picture is its seal, not Local 147's."
+funder-182d26c2cf,i0029,its own,1,its own,1,Site title is Eldon James & Associates; picture 1 is its wordmark.
+funder-c14c63b7ce,i0030,its parent's,0,its parent's,0,"Site is Humane World Action Fund, the fund this PAC belongs to; logo is the fund's."
+funder-e049e45c94,i0031,its own,3,its own,3,Site is Correll Law Firm; picture 3 shows its CLF logo with firm name.
+funder-8cb0b3f516,i0032,its parent's,0,its parent's,0,"Site is the League of Conservation Voters, the PAC's parent; logo is the League's."
+funder-89d4d6d20e,i0033,its own,1,its own,1,Investor relations site of Tyson Foods; picture 1 is its wordmark.
+funder-c1ca60013e,i0034,its parent's,1,its parent's,1,Health plan of Sentara Health; sentara.com is the parent's site; logo shows Sentara Health Plans
+funder-14b9553c41,i0035,another's,0,another's,0,"Site is Eastwood Homes, a different builder; Napolitano Homes not named on site"
+funder-3a5d773c84,i0036,another's,0,another's,0,nissanusa.com is the national manufacturer's site; a Lynchburg dealership is not shown
+funder-dada8d7485,i0037,its own,1,its own,1,"Site title and logo read Care Advantage, Inc.; in-home care services"
+funder-0c33b2b62e,i0038,its own,1,its own,1,HII is the short form of Huntington Ingalls Industries; shipbuilder; mark fills square
+funder-70d40591c2,i0039,its own,1,its own,1,Title IAFF; site describes fire fighters' union; emblem reads IAFF organized 1918
+funder-55c66346fb,i0040,its parent's,1,its parent's,1,State PAC of End Citizens United; site is ECU's; ECU logo shown
+funder-9a45fd0bfe,i0041,its own,1,its own,1,Title and site are UnitedHealth Group; wordmark matches; picture 2 is an unrelated summit
+funder-59941f3378,i0042,its own,1,its own,1,Site title 32BJ SEIU; logo reads 32BJ SEIU; site text empty
+funder-f2091b5d4b,i0043,its own,1,its own,1,"Title New Leaf Energy, renewable energy developer; logo matches name"
+funder-cd664a3f90,i0044,its parent's,1,its parent's,1,Local 666 of IBEW; ibew.org is the parent union's site; seal shows International Brotherhood of Electrical Workers
+funder-1663dfc969,i0045,its own,1,its own,1,Site title names American Institute of Architects; AIA mark in picture 1.
+funder-78074f0f31,i0046,another's,0,another's,0,"Site is Vending Market Watch, a trade news publication, not the company."
+funder-70beadaf1a,i0047,its parent's,1,its parent's,1,"Site is VoteVets, the group this PAC belongs to; VV mark in picture 1."
+funder-6dbf91c362,i0048,its own,1,its own,1,Site title NOVEC Home Page; NOVEC wordmark with lightning mark in picture 1.
+funder-743eacc9e9,i0049,its parent's,1,its parent's,1,"Site is ABC Virginia, the chapter this PAC belongs to; ABC Virginia logo in picture 1."
+funder-45865ba018,i0050,its parent's,1,its parent's,1,Site is Deloitte US; Deloitte Consulting is openly its consulting arm; wordmark in picture 1.
+funder-342bbd72af,i0051,its own,1,its own,1,Site title Freedom Virginia; same Freedom Virginia map logo in all pictures.
+funder-ec764b4403,i0052,its own,2,its own,2,Site title Bloom Energy; Bloom energy wordmark on dark square in picture 2.
+funder-c7f477d18a,i0053,its own,3,its own,3,Site title names Holtzman Vogel; HV Holtzman Vogel logo in picture 3.
+funder-42dcd062e2,i0054,its parent's,1,its parent's,1,"Site is The Doctors Company, the parent of this PAC; red chevron mark in picture 1."
+funder-9ee62e71f2,i0055,its own,1,its own,1,Site title Coca-Cola Consolidated; picture 1 shows the Coca-Cola Consolidated logo.
+funder-08f1f4413c,i0056,its own,1,its own,1,Site is Amazon's corporate news site; logo is Amazon smile mark.
+funder-6d74500802,i0057,its parent's,2,its parent's,2,"Action fund of Everytown for Gun Safety, whose site this is; logo shown."
+funder-ba92df0b95,i0058,its parent's,1,its parent's,1,"Described as part of Holtzman Corp, whose site this is; small red oval mark."
+funder-8c1547ad19,i0059,its own,3,its own,3,UFCW name and title on site; white UFCW logo on dark square.
+funder-44ff2cd6b3,i0060,its own,1,its own,1,Site title is Duane Morris LLP; blue D mark fills its square.
+funder-05194f371b,i0061,its own,1,its own,1,Site title Save Democracy 2026 is shortened form of PAC name; logo shown.
+funder-7c00a4bd96,i0062,its own,1,its own,1,Site title is Visa; white VISA wordmark on dark square.
+funder-986a05765f,i0063,its own,1,its own,1,Site title is Alkermes; white Alkermes wordmark on dark square.
+funder-2019dcded5,i0064,its own,0,its own,0,Site title and text name Vogel Group; picture is blank white square.
+funder-aeba01b711,i0065,its parent's,1,its parent's,1,"PAC of The Home Depot, whose corporate site this is; Home Depot logo shown."
+funder-53842adb8b,i0066,its own,1,its own,1,Site title names Gursey | Schneider LLP; GS monogram mark.
+funder-4ace164612,i0067,its parent's,1,its parent's,1,Site McGuireWoods; item is its subsidiary; square blue mark is its emblem
+funder-02bf7452cf,i0068,its parent's,1,its parent's,1,Site is FedEx.com; item is FedEx's employee PAC; square FedEx logo
+funder-2b4b9ad0ba,i0069,its parent's,1,its parent's,1,Site aflcio.org titled AFL-CIO; item is its fund; square AFL CIO mark
+funder-31b0f3c646,i0070,unclear,0,unclear,0,"Site is AES; item is Applied Energy Services, not stated as its subsidiary"
+funder-31531902cd,i0071,its parent's,2,its parent's,2,Site is Virginia Bankers Association; item is its PAC; wordmark matches site
+funder-c873f8486b,i0072,its parent's,0,its parent's,0,"Site is AAHOA's; item is its PAC; no picture is its logo, only regional images"
+funder-50d514eaa6,i0073,unclear,0,unclear,0,Site is Fresenius Kidney Care; item is Fresenius Medical Care North America; link not stated
+funder-9255626e74,i0074,its parent's,1,its parent's,1,Site is Appalachian Power; item is its employee PAC; logo on site
+funder-294f0fe3db,i0075,its parent's,1,its parent's,1,Site is FirstEnergy; item is its employee PAC; wordmark on site
+funder-c71c7f5b74,i0076,its parent's,1,its parent's,1,Site is Merck; item is its subsidiary; teal mark is Merck's logo
+funder-e8a56820bd,i0077,its parent's,1,its parent's,1,Site is Lilly; item is its employee PAC; red script L is Lilly's mark
+funder-512cc74191,i0078,its own,3,its own,3,Site is Vantage Data Centers; filing name misspelled; short Vantage mark on dark square
+funder-69135b13fe,i0079,its parent's,1,its parent's,1,PAC of Humane World Action Fund; site is that fund; clean logo without small words
+funder-c46595aad0,i0080,its own,1,its own,1,Site is Motleys auction company; mark alone on white square
+funder-7a3d9c8537,i0081,unclear,0,unclear,0,Site is Caesars Entertainment investor page; filing entity named differently; no subsidiary link shown
+funder-839ec06577,i0082,another's,0,another's,0,"Site is a quarry directory listing many quarries, not Cedar Mountain Stone"
+funder-c56c3ebc01,i0083,its own,1,its own,1,Site is NextEra Energy; full logo on white square
+funder-23dfd1abd9,i0084,its own,1,its own,1,Site is Prime Therapeutics; mark matches site portal branding
+funder-9830f32133,i0085,another's,0,another's,0,"Site is a gambling industry news publication, not the LLC"
+funder-22e9441f30,i0086,its parent's,1,its parent's,1,Political fund of the union; site is the union; union logo
+funder-53c0f80a20,i0087,its own,2,its own,2,Site is the Eastern Atlantic States council; council wordmark with seal on dark square
+funder-d8ae45577a,i0088,its parent's,1,its parent's,1,Employee PAC of Jazz Pharmaceuticals; site is the company; Jazz logo
+funder-b2c1f2ec13,i0089,its parent's,2,its parent's,2,Site is Virginia Health Care Association's; item is its PAC; logo 2 is VHCA-VCAL
+funder-0fe006e451,i0090,its own,1,its own,1,Site and title name Piedmont Station Studio; logo 1 shows the same name and Delaplane
+funder-a7da7329ce,i0091,its own,2,its own,2,Astellas site and title; logo 2 is Astellas bird mark and wordmark on a filled square
+funder-ee4c432560,i0092,its own,1,its own,1,Pivot Energy site and title; logo 1 is the Pivot Energy mark
+funder-a914e371cd,i0093,its own,1,its own,1,Luck Stone site and title; logo 1 is the LUCK STONE wordmark; logo 2 is a different product
+funder-2cdf4ec607,i0094,its own,2,its own,2,First Bank & Trust Company site and title; logo 2 shows that name
+funder-af132f4efa,i0095,its own,2,its own,2,Dominion Energy site and title; logo 2 is its wordmark; logo 1 is a generic accessibility icon
+funder-f509550207,i0096,its own,1,its own,1,MFA site and title name Medical Facilities of America; logo 1 is the MFA mark
+funder-3ada51c40b,i0097,its parent's,1,its parent's,1,UWUA COPE is the union's political fund; site is the union's; logo 1 is the union seal
+funder-49cd18f85d,i0098,its own,1,its own,1,Auto-Owners site and title; logo 1 is the blue A mark; logo 2 is its wordmark
+funder-810cab30fa,i0099,its own,1,its own,1,Amgen site and title; logo 1 is the Amgen wordmark
+funder-1fcd61c7a6,i0100,its own,1,its own,1,Newsroom titled Caesars Entertainment; logo matches name
+funder-c08cb1b1f8,i0101,its own,1,its own,1,Site titled Norfolk Southern; NS logo matches freight railroad
+funder-33477b31ae,i0102,its own,1,its own,1,Official Chickasaw Nation site; tribal seal fills square
+funder-89c5bbfd2e,i0103,its own,2,its own,2,Site titled Transurban; Transurban wordmark matches toll-road operator
+funder-f3114b1d6e,i0104,its own,2,its own,2,Site titled Highland Electric School Bus Fleet; Highland wordmark
+funder-a7358fed8e,i0105,its parent's,1,its parent's,1,PAC of SMART union's Transportation Division; site is SMART union; SMART logo
+funder-307651c66f,i0106,its own,2,its own,2,Brady PAC site; BRADYPAC wordmark
+funder-230d812d5a,i0107,its own,1,its own,1,KETTLER site; KETTLER wordmark matches developer
+funder-f95d65e596,i0108,its parent's,1,its parent's,1,Subsidiary of NextEra Energy; NextEra Energy newsroom; parent logo
+funder-c99cc0dd18,i0109,its own,1,its own,1,Virginia Eyecare Clinic site; glasses mark without small words
+funder-af072a192c,i0110,its own,1,its own,1,NRDC Action Fund site; blue N mark
+funder-f74f52c089,i0111,its parent's,1,its parent's,1,NVC site; PAC named for the chamber; simple letters mark
+funder-faeb9c6972,i0112,unclear,0,unclear,0,Site is EPIC Pharmacies; no PAC link or ownership stated
+funder-eb483614ae,i0113,another's,0,another's,0,Independent project tracker; no AES Corporation link on site
+funder-a77fa92eb3,i0114,its own,1,its own,1,Vistaprint site; V mark fills square without words
+funder-ca473e9760,i0115,its parent's,1,its parent's,1,VHHA site; PAC named for the association; VHHA letters
+funder-0bf3a84edf,i0116,its own,1,its own,1,Troutman Pepper Locke site; older firm name; T mark
+funder-4512007542,i0117,its own,1,its own,1,Reworld site matches company name; blue wordmark
+funder-a106064d5e,i0118,its own,1,its own,1,HighGate Realty site; H monogram on site
+funder-b0115ecba9,i0119,its parent's,1,its parent's,1,Fluor site; subsidiary named in filing; FLUOR wordmark
+funder-17e7beaeff,i0120,its own,1,its own,1,Fairness Project site; F mark matches wordmark
+funder-fbc3d1cc64,i0121,another's,0,another's,0,State party site; county committee not named on it
+funder-d7c920d86c,i0122,its parent's,1,its parent's,1,Humana logo on green; site is Humana's; item is its employee PAC
+funder-124ac9e95e,i0123,its own,1,its own,1,"Caesars Entertainment wordmark on dark square; newsroom of Caesars Entertainment, Inc."
+funder-ab3951b315,i0124,its own,1,its own,1,Coalition for Fantasy Sports title and shield logo match item name
+funder-baaea0ed15,i0125,its parent's,1,its parent's,1,Arm of The Next 50; Substack site of The Next 50; logo matches
+funder-a3e80fb9a2,i0126,its own,0,its own,0,"Site title matches item; sheet shows only unnamed star marks, no confirmed logo"
+funder-f071a05e43,i0127,its own,1,its own,1,ProSoDel is short form of Professional Solutions Delivered; globe logo fills square
+funder-7174bd4bd0,i0128,its parent's,1,its parent's,1,"Political arm of Indian American Impact; site is theirs; blue i mark, name not shown"
+funder-e74000243a,i0129,its own,1,its own,1,Saul Ewing LLP title matches; SE mark on navy square
+funder-213e256781,i0130,its own,1,its own,1,Item name misspells Sentara; site title and wordmark match
+funder-a4e6614a23,i0131,its own,1,its own,1,GOPAC Elect is short form of GOPAC Election Fund; logo matches
+funder-5fd2c76f0f,i0132,its own,1,its own,1,Airbnb Newsroom on news.airbnb.com; Airbnb icon logo
+funder-81bd5f8a60,i0133,its own,1,its own,1,Site names Allan Myers; hexagon mark is the logo
+funder-fb405f6501,i0134,its own,2,its own,2,"Logo reads Virginia Charitable Gaming Association; site title says Bingo, minor variant"
+funder-f747d2021f,i0135,its own,1,its own,1,"Site is IAFF Local 2141; badge reads Alexandria Firefighters, Inc. Local 2141"
+funder-76ecf81336,i0136,unclear,0,unclear,0,Site is Westfield Insurance; filing name Ohio Farmer's Insurance not shown on site
+funder-c60a3302f8,i0137,its own,0,its own,0,Site names the firm; only picture is a Best Lawyers badge for one attorney
+funder-d9ffef7557,i0138,its own,2,its own,2,Wordmark reads March On PAC; site says women-led PAC
+funder-0fca8913a2,i0139,its parent's,1,its parent's,1,"SMART wordmark; filing is former UTU PAC, now SMART Transportation Division"
+funder-8bcf6fe7b5,i0140,its own,1,its own,1,TruGreen wordmark on site matches company name
+funder-6fa2d3bc00,i0141,another's,0,another's,0,"Site is Lynchburg Living magazine, not a hearing care provider"
+funder-3b4d0fae58,i0142,its parent's,1,its parent's,1,Red RS mark on site; PAC of law firm Reed Smith LLP
+funder-f65da89dd6,i0143,its parent's,1,its parent's,1,Boeing wordmark on site; employee PAC of The Boeing Company
+funder-c408385404,i0144,its own,0,its own,0,Site is MichieHamlett PLLC law firm; picture is a green arch mark with no name
+funder-1af4b920eb,i0145,its own,1,its own,1,Site title is Chap Petersen & Associates; CP monogram fills the square
+funder-9f5a1ea658,i0146,its own,2,its own,2,Site title VHCA-VCAL matches the VHCAVCAL wordmark
+funder-bd614c9a5a,i0147,its own,1,its own,1,Site title Paynes Enterprise matches the name logo
+funder-b5eb803d27,i0148,another's,0,another's,0,"AbeBooks is a book marketplace, not Shadetree Rare Books"
+funder-b891386c1f,i0149,another's,0,another's,0,"Site is the Visit Roanoke tourism site, not a motorcycle dealer"
+funder-b7de4d1685,i0150,its parent's,0,its parent's,0,"PAL of the SMART union; the SMART logo is the parent's, not the PAL's"
+funder-3e6b46141a,i0151,its own,1,its own,1,Site title Kilmarnock Inn matches the Kilmarnock Inn logo
+funder-8036c1d293,i0152,its own,1,its own,1,Site title is NRDC; picture is a navy N mark
+funder-23684d2c2d,i0153,its own,1,its own,1,Site title Tusk and Trunk Club matches the circular emblem
+funder-fcf93c1255,i0154,its own,1,its own,1,Name differs by one word (National/Natural); same NRDC site
+funder-93b8866421,i0155,its parent's,0,its parent's,0,DashPass product mark only; not the DoorDash company logo.
+funder-c1137206c8,i0156,its own,1,its own,1,32BJ SEIU site; its logo on a dark square.
+funder-498f9b411c,i0157,unclear,0,unclear,0,Staff sign-in page; no organisation name or logo shown.
+funder-30a3fa6e91,i0158,its own,1,its own,1,Pyramid Healthcare site; its logo with wordmark.
+funder-aa637f0013,i0159,its own,1,its own,1,Delta news hub; red Delta triangle logo.
+funder-000ca1b7d1,i0160,its own,0,its own,0,Local committee site; only logo is the Virginia Democrats state party.
+funder-32529ce523,i0161,unclear,0,unclear,0,Holland America site; does not mention Westmark.
+funder-66a9e7b47a,i0162,its own,1,its own,1,Cozen O'Connor site; red-brown mark fills its square.
+funder-e51a9bb996,i0163,another's,0,another's,0,Virginia Seafood industry site; no mention of Broadwater.
+funder-bef96d952b,i0164,its own,2,its own,2,Invenergy site; wordmark with green e on white.
+funder-fbe1098bba,i0165,another's,0,another's,0,Nationwide agent-locator page; no mention of Gantt.
+funder-d9278c6a39,i0166,its parent's,1,its parent's,1,NASW logo on socialworkers.org; item is the NASW PAC
+funder-166f8b50d6,i0167,its parent's,1,its parent's,1,RELX logo and RELX title on relx.com; item is RELX's PAC
+funder-ce49d09f1f,i0168,its own,1,its own,1,VHHA letters logo; site title HomePage - VHHA matches the abbreviation
+funder-2df026af00,i0169,another's,0,another's,0,"newhomesource.com is a homes listing directory, not HHHunt's site"
+funder-e59166e4ec,i0170,unclear,0,unclear,0,"Tremco commercial site; the PAC is of Tremco CPG Inc., a different entity"
+funder-2b7672b294,i0171,its own,1,its own,1,Eastwood Homes logo and name on eastwoodhomes.com
+funder-8e0a9a37c1,i0172,its own,2,its own,2,Paychex wordmark on paychex.com; site title Paychex
+funder-d3531ddb6b,i0173,its own,2,its own,2,Williams Mullen wordmark on dark square; williamsmullen.com title
+funder-7cb716a936,i0174,its own,0,its own,0,BayPort title on site; picture shows only a green icon and equal housing and NCUA signs
+funder-780ab607b8,i0175,its own,1,its own,1,Red mark matches Capital One brand; capitalone.com title
+funder-f8bbb19902,i0176,its parent's,1,its parent's,1,32BJ SEIU logo on seiu32bj.org; item is the fund of 32BJ SEIU
+funder-424dbab257,i0177,its own,2,its own,2,Firm site titled Ballard Spahr; stacked wordmark fills its square better
+funder-77ed517457,i0178,its own,1,its own,1,Site titled GOPAC; picture is the GOPAC mark with name
+funder-631f75e196,i0179,its own,1,its own,1,Site titled B. Williams Resources; banner logo with the name
+funder-4fd8f41a3e,i0180,its own,1,its own,1,Site titled USAA; picture is the USAA eagle mark with letters
+funder-089995c916,i0181,its own,1,its own,1,"Site is Elevance Health, formerly Anthem; picture is the Elevance Health logo"
+funder-0620a87516,i0182,its parent's,0,its parent's,0,"Carnival Corporation brand site; picture is only the Carnival funnel, no Princess logo"
+funder-c3c835b267,i0183,its own,1,its own,1,Site titled Vico Construction; picture is the Vico Construction Corp. logo
+funder-e78dd83269,i0184,its own,1,its own,1,Site titled Central Care Pharmacy; picture is its logo
+funder-bb948e4f4e,i0185,its own,1,its own,1,Site titled Corpay; picture is the Corpay wordmark
+funder-3c71b8dfc1,i0186,another's,0,another's,0,"Regional council site (EASRCC); item is a local union, not the council"
+funder-44b66994ff,i0187,its parent's,1,its parent's,1,PAC of McGuireWoods; site is McGuireWoods; symbol mark fills its square
+funder-3f48919a98,i0188,its own,1,its own,1,Logo reads Vision for Virginia; site title matches the PAC's name
+funder-f3ebd22628,i0189,its own,2,its own,2,Site title Mason District Democrats; logo reads Mason Democrats; BlueView is another's
+funder-9c28b78144,i0190,its own,1,its own,1,Site title Gravity Diagnostics; black dot mark matches the dot motif of the wordmark
+funder-5dc89c1c3e,i0191,its parent's,0,its parent's,0,Events page for the association on Glue Up; generic blue icon with no name
+funder-1cf3f462e6,i0192,its own,1,its own,1,Site title and text say Beach Ford dealership; logo reads Beach Ford
+funder-bd3d3e9bb2,i0193,its own,1,its own,1,"Site title Clean Virginia; wordmark reads Clean Virginia, the fund's name"
+funder-1b4cc1330e,i0194,its own,1,its own,1,"Site names Evergreen Lawn, Inc.; logo reads Evergreen landscaping"
+funder-dc6a91ebae,i0195,its own,1,its own,1,Site title GOA; circular seal reads Gun Owners of America
+funder-fd7d6304aa,i0196,its parent's,2,its parent's,2,PAC of the association; vsahq.org is its site; VSA circles are its logo
+funder-90e82fae28,i0197,its own,1,its own,1,"Site title gives full name AMPAC; logo reads AMPAC, American Muslim Public Affairs Committee"
+funder-9549ce970f,i0198,its parent's,2,its parent's,2,PAC of the union; natca.org is its site; simple NATCA ring logo on white
+funder-bc868574ca,i0199,its own,1,its own,1,Wordmark EASTMAN on site titled Eastman; matches filing name
+funder-6bd8e7888d,i0200,its own,1,its own,1,Site and mark read WinVirginia; group electing Democrats matches description
+funder-febb44e51f,i0201,its own,2,its own,2,Site titled ESI Total Fuel Management; wordmark with Ashburn Virginia location
+funder-e0c7c07319,i0202,its parent's,1,its parent's,1,Employee PAC of International Paper; site is International Paper's; IP logo
+funder-a7348dc785,i0203,its own,1,its own,1,Site titled Aglow International; orange A mark matches wordmark colour and letter
+funder-ee7303f04d,i0204,its own,1,its own,1,Site titled CloudHQ; cloud mark on dark square
+funder-2f6cc0b17e,i0205,its own,1,its own,1,Site is PCMA's own; PCMA wordmark matches site title
+funder-df89e4baec,i0206,its own,1,its own,1,"Site title HII, shortened form of Huntington Ingalls; HII mark"
+funder-d034f1b4cb,i0207,unclear,0,unclear,0,Site is Safelite's; filing entity Safelite Fulfillment not named on site
+funder-751faefee2,i0208,another's,0,another's,0,"Nationwide page listing independent agents near you; a directory, not the agency's site"
+funder-1081fbb35e,i0209,its own,1,its own,1,Site titled T-Mobile; magenta T mark matches
+funder-1aaa639c0c,i0210,its parent's,1,its parent's,1,"Employee PAC of FirstEnergy; site is FirstEnergy's, logo shows FirstEnergy wordmark"
+funder-b50d80c623,i0211,its own,2,its own,2,Site names Restoration of America; ROA mark with flag matches the name
+funder-dda31cb8b8,i0212,its own,1,its own,1,STIHL site; orange STIHL logo bar is the company mark
+funder-711bcb8ff8,i0213,its own,1,its own,1,Waymo site; Waymo W mark matches the name
+funder-cc5ccc55b3,i0214,its own,1,its own,1,Virginia FREE site and self-description; wordmark matches the name
+funder-81d3b7c78e,i0215,its own,1,its own,1,Robey & Co tax site; logo matches the name
+funder-edeb6b97ba,i0216,unclear,0,unclear,0,"Site is Hampton Roads Alliance, not the named Shipping Association; no self-description"
+funder-b59540f4fe,i0217,its own,2,its own,2,PAC site; wordmark with PAC name; dome symbol is the parent's logo
+funder-e594703aaf,i0218,its parent's,1,its parent's,1,PAC of Virginia Asphalt Association; site is the association's; VAA mark
+funder-69bcbed63b,i0219,its parent's,1,its parent's,1,HOS-PAC of VHHA; site is VHHA's; VHHA mark
+funder-cd4ceb9bd1,i0220,its own,1,its own,1,"Site title is Virginia Loggers Association; logo is its wordmark, though small"
+funder-1fd5e9ccb6,i0221,its own,3,its own,3,Site is Save the Children Action Network; sheet 3 shows its full logo.
+funder-277f0208bb,i0222,its own,1,its own,1,Site title and text are Arrow International; sheet 1 is the Arrow logo.
+funder-dc0a324422,i0223,its parent's,1,its parent's,1,PAC of Reed Smith; site is the law firm's; RS mark is the firm's logo.
+funder-28a5e01366,i0224,its own,1,its own,1,Site is Neurocrine Biosciences; sheet 1 is its swirl symbol.
+funder-73d830e150,i0225,its own,1,its own,1,Site title is Medical Facilities of America; blue MFA mark fills square.
+funder-655d70efbd,i0226,its own,1,its own,1,Site is Greater Than PAC; sheet 1 shows its Greater Than wordmark.
+funder-a832230df4,i0227,its own,1,its own,1,Site is Communications Workers of America; sheet 1 is the CWA logo.
+funder-5def1d07b6,i0228,its parent's,1,its parent's,1,Giffords committee site; G mark is Giffords' logo; sheet 2 has words.
+funder-0e1a45b987,i0229,its own,3,its own,3,Aristotle site; sheet 3 wordmark on dark square; sheet 1 is a letter A.
+funder-5a72e43ca2,i0230,its own,1,its own,1,Estes site; yellow E mark on sheet 1 is the Estes logo.
+funder-b7dce490c5,i0231,its own,1,its own,1,Site title names Bonney Bright Sand; round B logo matches the name.
+funder-9976b2693f,i0232,its own,1,its own,1,Site geico.com and title name GEICO; wordmark with gecko matches site.
+funder-4ec1888c11,i0233,its own,1,its own,1,Site usaa.com and title name USAA; logo is the USAA eagle mark.
+funder-6c6d9934ad,i0234,its parent's,2,its parent's,2,Hampton Roads location of U.S. Lawns; site and title are U.S. Lawns; wordmark logo.
+funder-d6aa4fae40,i0235,its parent's,1,its parent's,1,Lowe's employee PAC; site is corporate.lowes.com; Lowe's wordmark logo.
+funder-a7c4b8d8d4,i0236,its own,1,its own,1,Site americangaming.org and title name American Gaming Association; red AGA mark.
+funder-e8146820ba,i0237,its own,1,its own,1,Site and title name Charter Communications; wordmark logo on sheet.
+funder-1204562c65,i0238,another's,0,another's,0,Item is Association of Gaming Equipment Manufacturers; site belongs to American Gaming Association.
+funder-e19d644b44,i0239,its parent's,1,its parent's,1,PAC of Reed Smith LLP; site and title are Reed Smith LLP; red RS mark.
+funder-8957655708,i0240,unclear,0,unclear,0,"Site is Food City; no site text names K-VA-T Food Stores, Inc."
+funder-e6c0c1a94a,i0241,its parent's,1,its parent's,1,ACLU Virginia is a state affiliate; site is national ACLU; red ACLU circle mark.
+funder-13a3274cfe,i0242,its own,1,its own,1,Site and title name Consumer Brands Association; mark without words fills square.
+funder-a06cdf449e,i0243,its own,1,its own,1,Site title and header read Delta Dental of Virginia; logo matches the site's green wordmark.
+funder-29f8188d4b,i0244,its parent's,1,its parent's,1,Item is the PAC of the IBEW; site is ibew.org and the seal is the IBEW's emblem.
+funder-63a7889355,i0245,its own,1,its own,1,Site is nelsonmullins.com; square firm mark matches the name with shortened form.
+funder-d21a8f24e0,i0246,its own,1,its own,1,Site title is Sixteen Thirty Fund; circular stf mark is its logo.
+funder-7728874e5e,i0247,its own,1,its own,1,Site is lizmoore.com titled Liz Moore and Associates; navy M logo matches.
+funder-72a81339e9,i0248,its own,1,its own,1,Site is ourstatesmatter.org with the Our States Matter name; blue square mark matches.
+funder-6e4f335b6b,i0249,its own,1,its own,1,Site is waterfordreservations.com; pineapple mark appears with the Waterford wordmark on the site.
+funder-73bf7423b9,i0250,its parent's,1,its parent's,1,Item is the U.S. arm of Maersk; maersk.com is the parent's site with the Maersk logo.
+funder-fd98f95b2f,i0251,its parent's,2,its parent's,2,Item is the employee PAC of JPMorgan Chase; jpmorganchase.com shows the JPMorganChase wordmark.
+funder-53fbfd7247,i0252,its own,1,its own,1,Site is votevets.org titled VoteVets; the VV mark matches the group's name.
+funder-919a937c96,i0253,another's,0,another's,0,"Site is a directory comparing 7,000+ towing companies, not the Dominion Wreaker Service."
+funder-f03908703b,i0254,its own,2,its own,2,Site names Mondelez International; wordmark logo on dark square; globe is a generic icon
+funder-91c7604113,i0255,its own,0,its own,0,"Site names EDF; sheet shows only a photo of a person, no logo"
+funder-78927a8b6e,i0256,its parent's,1,its parent's,1,PAC of the Medical Society of Virginia; site is MSV's; MSV emblem fills square
+funder-93b641345d,i0257,its own,1,its own,1,Site title is Hopewell Fund; wordmark logo on dark square
+funder-401f34154c,i0258,its own,1,its own,1,Site is 7-Eleven corporate; 7-Eleven logo on white square
+funder-8ce6eb072d,i0259,its own,1,its own,1,Site names Indian American Impact; blue i mark on purple square
+funder-12520f9685,i0260,its parent's,1,its parent's,1,PAC of the VHHA association; site is VHHA's; VHHA letters fill square
+funder-b5d2661fed,i0261,its parent's,1,its parent's,1,Comcast subsidiary; site is Comcast's; peacock logo on white
+funder-7e120b09be,i0262,its parent's,1,its parent's,1,Committee of Virginia Natural Gas; site is its; triangle mark fills square
+funder-11533bad0e,i0263,its own,1,its own,1,Site brand Aqua matches name; AQUA wordmark on dark square
+funder-ae8ccc2335,i0264,its own,1,its own,1,Site title is Eagle Point Farm; horse logo on white square
+funder-ab958af639,i0265,its own,2,its own,2,Site and picture show the Williams Mullen wordmark; plain version chosen.
+funder-b68ac719c3,i0266,its own,1,its own,1,Site and picture show the Smurfit Westrock wordmark.
+funder-ddc7315035,i0267,unclear,0,unclear,0,"Candidate's campaign site; picture is a photo, not a logo."
+funder-83116f35cf,i0268,its parent's,1,its parent's,1,Local of SMART; site is SMART's; picture 1 is the SMART logo.
+funder-6049247961,i0269,its own,1,its own,1,Site titled Stop Project 2025; picture 1 is the matching red banner.
+funder-91d99fb120,i0270,its own,3,its own,3,Site is Vantage Data Centers; picture 3 is the Vantage mark.
+funder-059d05a931,i0271,its parent's,1,its parent's,1,Local of SEIU; site is SEIU's; picture 1 is the SEIU mark.
+funder-b7b64ad639,i0272,its parent's,2,its parent's,2,Employee PAC of Acadia Healthcare; site is Acadia's; picture 2 is its logo.
+funder-9ddc2248a5,i0273,another's,0,another's,0,"Insurance Business news site, not the association's; logo is the magazine's."
+funder-756132b925,i0274,its own,2,its own,2,Site titled Building Remarkable Virginia; picture 2 shows that name.
+funder-869d670af8,i0275,its parent's,1,its parent's,1,PAC of RSLC; site is RSLC's; picture 1 is the RSLC mark.
+funder-402c2d7923,i0276,its own,1,its own,1,JPMorganChase site; JPMC monogram tile fills square
+funder-6d95292df4,i0277,its own,1,its own,1,VTCA site and title; VTCA mark on square tile
+funder-d17e4c1526,i0278,its own,2,its own,2,Monticello Pest Solutions site; MPS mark on colour tile
+funder-4490db96c4,i0279,its own,0,its own,0,East Coast Amusements site; picture is a generic house icon
+funder-4f4834a5f6,i0280,its own,1,its own,1,Democracy Engine site; its wordmark logo
+funder-94400d2553,i0281,its own,1,its own,1,Carvana site; blue car-circle mark fills square
+funder-aca221b7b8,i0282,another's,0,another's,0,"Local 3 site, not the IBEW PAC's; PAC belongs to international union"
+funder-4307655ab2,i0283,its own,1,its own,1,Sentry site; blue S mark fills square
+funder-2ef7c7d213,i0284,its own,1,its own,1,Maxim Healthcare site; maxim healthcare mark on dark square
+funder-7a7962bc5d,i0285,another's,0,another's,0,"Republican Standard newspaper site, not the chapter's"
+funder-2c01e7df44,i0286,its parent's,1,its parent's,1,HRC site; openly HRC's PAC; equality logo
+funder-14a17fa9c4,i0287,unclear,0,unclear,0,Site is the Hershey's Ice Cream brand; Hershey Creamery not named; ownership not shown
+funder-fc13eea3f5,i0288,its own,1,its own,1,Site title and wordmark name Ocean Horizon Properties; builder subdomain
+funder-08e10f29b2,i0289,its own,2,its own,2,Help centre of Carbon Solutions Group; near-identical name; navy mark on white
+funder-2035762271,i0290,its own,2,its own,2,Site title and wordmark read Virginia Automobile Dealers Association
+funder-ac2a977e68,i0291,its own,2,its own,2,Site title and seal read Commonwealth Sleep Center; sleep practice
+funder-16c3db4e5c,i0292,its own,1,its own,1,Site title is Sovos tax compliance; S mark fills its square
+funder-ed916340b0,i0293,its own,3,its own,3,Site title The States Project; wordmark matches name
+funder-bf91d2282b,i0294,its own,1,its own,1,Site title and seal read International Brotherhood of Electrical Workers
+funder-676e91be5e,i0295,its parent's,1,its parent's,1,PAC of VHHA; site is vhha.com; VHHA wordmark
+funder-6fd9378ba4,i0296,another's,0,another's,0,"Site is Hydropool Hot Tubs, a different company; name does not match"
+funder-21933cd9b8,i0297,unclear,0,unclear,0,"Short form of Advanced Energy United, but item says probably; identity uncertain"
+funder-8b331dfad8,i0298,its own,1,its own,1,Red 84 circle mark; site title and text match the company name
+funder-7366e0ef09,i0299,its own,1,its own,1,Site title and text match the name; wordmark logo; picture 2 is the same mark
+funder-c02163e04d,i0300,its parent's,1,its parent's,1,Political fund of SEIU Local 32BJ; site is 32BJ SEIU; picture 1 is its logo
+funder-992d7109eb,i0301,its parent's,1,its parent's,1,PAC of the Virginia Dental Association; site is VDA; picture 1 is VDA logo
+funder-20230de229,i0302,its own,1,its own,1,Site title says Williamsburg Realty of Virginia; crown mark fills its square
+funder-3db4326b27,i0303,its own,1,its own,1,Site is jpmorganchase.com; JPMC monogram is the firm's short mark
+funder-d5b8b7dd1f,i0304,its parent's,1,its parent's,1,Employee PAC of McKesson Corporation; site is McKesson; picture 1 is its MC mark
+funder-50612f1f95,i0305,its own,3,its own,3,DaVita site and title; plain DaVita wordmark without extra words
+funder-76d3247718,i0306,its own,2,its own,2,Site title Minit Mart; reversed wordmark filling a dark square
+funder-bd61c72aad,i0307,its own,1,its own,1,Site title BusPatrol matches; bus-camera mark fills its square
+funder-c6abf6ed79,i0308,its own,1,its own,1,Churchill Downs site; gold double-spire mark is the company logo
+funder-6be14aec69,i0309,its parent's,1,its parent's,1,Site is APWU; COPA is its PAC; blue square APWU mark fills tile
+funder-8ea707a9da,i0310,its parent's,1,its parent's,1,Site is AGC of Virginia; this is its PAC; AGC Virginia mark fills tile
+funder-18d913a710,i0311,another's,0,another's,0,"Site is The Racing Biz, a trade publication; the stable is not it"
+funder-e01fcb352e,i0312,its own,2,its own,2,Everytown site; stacked-lines mark with wordmark fills square
+funder-3441175a17,i0313,its own,1,its own,1,"Morgan Stanley site; wordmark only, no other organisation shown"
+funder-73a39285d6,i0314,its own,0,its own,0,"PAC site; only picture is an unnamed stripe mark, not tied to it"
+funder-7fbb8add41,i0315,its own,1,its own,1,Specialty Beverage VA site; lighthouse mark is part of its logo
+funder-b9f1eecfbf,i0316,its own,1,its own,1,AFC site; blue A-and-star circle is a simple mark that fills square
+funder-38ef2e8a56,i0317,its parent's,2,its parent's,2,"Site is CAI, whose PAC this is; CAI wordmark logo"
+funder-58d6da83b5,i0318,its own,1,its own,1,Delta Star site; round Delta Star Inc. badge is a simple mark
+funder-a4ca04e735,i0319,its own,2,its own,2,"ACLU of Virginia site; Virginia wordmark logo, not national ACLU"
+funder-11d01c5cc5,i0320,its own,0,its own,0,"Only mark on sheet is DashPass, a DoorDash membership brand, not the company logo"
+funder-d3080b3881,i0321,its own,1,its own,1,"Red ADW mark on white square; site names A.D. Whittaker Construction, Inc."
+funder-24bcd42724,i0322,its parent's,2,its parent's,2,Site is Amalgamated Transit Union's; ATU wordmark logo; PAC of that union
+funder-4ae1655e85,i0323,another's,0,another's,0,"Site is The Roanoke Star newspaper, not a women's club"
+funder-12e3625e30,i0324,its own,0,its own,0,Site titled LPAC; sheet shows only a bare star with no name
+funder-7d7305bb03,i0325,unclear,0,unclear,0,"Boyd Gaming newsroom; casino is a joint project, not clearly its subsidiary"
+funder-ab5dfaaccb,i0326,its own,1,its own,1,"Site titled Advantus Strategies; only mark on sheet, on its own site"
+funder-40d5b2ec1d,i0327,its own,1,its own,1,"Site titled American Opportunity Action; AOA mark fills square, simpler than small version"

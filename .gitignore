@@ -40,3 +40,7 @@ data/evidence/*/*/pages*/text/
 # Joining names (governments/us-va/normalize/join_names.py): the raters' inputs repeat passages of web pages; `items` and raters.py prep make them again.
 data/money/join_names/items.csv
 data/money/join_names/work/
+
+# Pictures found on the web (governments/us-va/fetch/pictures.py): they belong to others. The lists of what and from where are kept.
+data/pictures/*/files/
+data/pictures/*/rate/evidence/
