@@ -1,0 +1,244 @@
+{
+  "batch": 45,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 90575,
+    "output_tokens": 28965,
+    "cache_read_tokens": 345163,
+    "total_tokens": 464703
+  },
+  "funders": [
+    {
+      "behind": "Legislative caucus PAC (PAC-23-00006) of Hispanic and Latino members of the Virginia General Assembly, founded in 2018 by Del. Alfonso Lopez; top reported Virginia donors to the PAC are Clean Virginia Fund ($100,000), Dario Marquez of MVM Inc. ($20,000), SEIU Virginia State Council ($10,000), Lopez for Delegate ($10,000), and Friends of Michelle Maldonado ($10,000).",
+      "funder_id": "funder-39d8760368",
+      "gaps_or_uncertainty": "Founded in 2018 as a bipartisan legislative caucus (early members included Jason Miyares), the caucus and its PAC operate predominantly as a Democratic-aligned caucus committee in recent cycles, with Clean Virginia Fund ($100,000) providing its largest reported contribution. No dedicated Reddit threads or formal watchdog audits targeting the caucus PAC were found.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Virginia Latino Caucus",
+      "news": [
+        {
+          "date": "2025-01",
+          "headline": "Virginia Latino caucus members respond as Trump deportations ramp up",
+          "outlet": "WHRO / WVTF",
+          "summary": "Members of the Virginia Latino Caucus pushed back against expanded federal immigration enforcement and raised concerns over potential state-level cooperation and data sharing with federal authorities.",
+          "url": "https://www.whro.org/virginia-government/2025-01-29/virginia-latino-caucus-members-respond-as-trump-deportations-ramp-up"
+        }
+      ],
+      "own_case": "The Virginia Latino Caucus states that it works to advance education access, healthcare equity, worker protections, and civil rights for Virginia's Latino and immigrant communities while opposing regressive tax proposals and state cooperation with mass deportations.",
+      "own_case_url": "https://www.valatinocaucus.org/meet-the-members",
+      "profile": "The Virginia Latino Caucus is a legislative caucus within the Virginia General Assembly and a registered state PAC (PAC-23-00006) focused on policies affecting Virginia's Latino, immigrant, and \"New American\" residents. It endorses and funds aligned candidates running for state and local office in Virginia.",
+      "profile_sources": [
+        "https://www.valatinocaucus.org/",
+        "https://www.vpap.org/committees/454012/virginia-latino-caucus/",
+        "https://www.whro.org/virginia-government/2025-01-29/virginia-latino-caucus-members-respond-as-trump-deportations-ramp-up"
+      ],
+      "public_debate": [
+        {
+          "point": "In Virginia state budget debates, caucus lawmakers criticized Republican tax-cut and sales-tax proposals as disproportionately burdening working-class and low-income minority households while noting the caucus remains small relative to Virginia's Latino population.",
+          "source_name": "WVTF",
+          "source_type": "news-analysis",
+          "url": "https://www.wvtf.org/news/2024-02-20/virginias-latino-caucus-enters-the-budget-fray"
+        },
+        {
+          "point": "Advocates rallying alongside caucus members during the 2025 legislative session urged lawmakers under the banner \"Silencio es traición\" to resist state data-sharing with federal immigration enforcement.",
+          "source_name": "WHRO",
+          "source_type": "news-analysis",
+          "url": "https://www.whro.org/virginia-government/2025-01-29/virginia-latino-caucus-members-respond-as-trump-deportations-ramp-up"
+        }
+      ],
+      "va_stakes": "Caucus legislators advocate before the Virginia General Assembly and executive branch on in-state tuition and financial aid for Dreamers/DACA students, farmworker minimum-wage and labor protections, healthcare and language access, tenant rights, state budget equity, and limiting state cooperation with federal immigration enforcement. Its PAC funding links it heavily to utility-reform group Clean Virginia Fund ($100,000) alongside SEIU Virginia State Council ($10,000) and member campaign committees."
+    },
+    {
+      "behind": "Regional organizing, marketing, and political umbrella council of the United Association (UA) of Plumbers, Fitters, Welders, and HVACR Technicians, formed in January 2019 by merging the Virginia Pipe Trades Association, Maryland Pipe Trades Association, and Multi-State Pipe Trades Council; represents over 8,500 union tradespeople and 400+ union contractors, including Virginia UA Locals 10, 110, 5, 602, and 669.",
+      "funder_id": "funder-4a8ac4587e",
+      "gaps_or_uncertainty": "The reported funder name \"Mid-Atlantic Pipe Traders Association\" appears to be a minor spelling variant of the official \"Mid-Atlantic Pipe Trades Association.\" No standalone 2024–2026 Virginia news article headlines specifically profiling the association were returned by search, and itemized 527/PAC donor lists were not retrieved.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Mid-Atlantic Pipe Traders Association",
+      "news": [],
+      "own_case": "The Mid-Atlantic Pipe Traders Association states that it supports candidates across party lines who back union piping and HVACR trades, prevailing wages, apprenticeship pipelines, workplace safety, and energy and infrastructure construction jobs.",
+      "own_case_url": "https://www.midatlanticpipetrades.org/political-legislative.aspx",
+      "profile": "The Mid-Atlantic Pipe Traders Association is a regional building-trades union council affiliated with the United Association (UA) covering Virginia, Maryland, Washington, D.C., and Delaware. It coordinates labor organizing, registered lobbying in Richmond, and candidate endorsements and campaign contributions.",
+      "profile_sources": [
+        "https://www.midatlanticpipetrades.org/about",
+        "https://www.vpap.org/lobbying/client/327193-mid-atlantic-pipe-trades-assn/",
+        "https://www.bluegreenalliance.org/resources/8791/"
+      ],
+      "public_debate": [
+        {
+          "point": "Coverage of Virginia data-center legislation highlights friction between critics advocating project moratoriums over electric-grid strain and building-trades unions that support embedded prevailing-wage clauses while opposing outright construction halts.",
+          "source_name": "VA Dogwood",
+          "source_type": "news-analysis",
+          "url": "https://vadogwood.com/local/local-news/virginia-data-center-moratorium-bill/"
+        }
+      ],
+      "va_stakes": "Registered as a lobbying client in Virginia, the association advocates before the General Assembly on public-works prevailing wage and procurement rules, worker misclassification and wage-theft enforcement, workplace heat-illness prevention standards (HB 1092 and SB 288, enacted in April 2026), offshore wind workforce bills (such as HB 1616), and data-center policy—backing prevailing-wage standards while opposing blanket data-center moratoriums that would halt mechanical and pipefitting projects."
+    },
+    {
+      "behind": "Federal hybrid PAC (FEC ID C00716423, registered August 2019) operating alongside 501(c)(4) Next 50 Action and The Next 50 Network LLC (led as executive director from January 2024 to April 2025 by Iowa State Sen. Zach Wahls); funded by individual and institutional donors across its limited contribution account and unlimited non-contribution (super PAC) account.",
+      "funder_id": "funder-52858515a3",
+      "gaps_or_uncertainty": "Registry lead FEC C00716423 verified as The Next 50 PAC. Specific top donors to its non-contribution account were not itemized in search summaries, and no Virginia-specific journalism or public-debate threads about its Virginia spending were found (former executive director Zach Wahls faced a 2026 Iowa ethics complaint over his network role that the Iowa Senate Ethics Committee dismissed).",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "The Next 50",
+      "news": [],
+      "own_case": "The Next 50 states that it provides early funding and endorsement support to a \"next generation of leaders\" running for local, state, and federal office who lack access to established fundraising networks.",
+      "own_case_url": "https://thenext50.us/",
+      "profile": "The Next 50 PAC is a national center-left/progressive federal hybrid political action committee that recruits, endorses, and funds emerging younger Democratic candidates in federal, state, and local races. In Virginia, it has backed Abigail Spanberger, Jay Jones, and General Assembly members Michael Feggans, Lily Franklin, and Kimberly Pope Adams.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00716423/",
+        "https://thenext50.us/candidates/",
+        "https://www.bleedingheartland.com/static/media/2026/05/Wahls-Ethics-Complaint.pdf"
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific business, regulatory, or single-bill stake before the Virginia General Assembly or state regulators is documented in public sources; its Virginia activity centers on electing younger Democratic candidates in competitive General Assembly and statewide races."
+    },
+    {
+      "behind": "Unverified; Virginia State Board of Elections disclosures list Small Business Richmond at 23521 Overland Dr., Ste 120, Sterling, VA 20166, and an FEC registry record exists for SMALL BUSINESS RICHMOND PAC (C00874727, tagged as a trade association), but no underlying donors, officers, parent entity, or public website were identified in public search results.",
+      "funder_id": "funder-8dd8b77552",
+      "gaps_or_uncertainty": "Major transparency gap: neither the donors funding Small Business Richmond nor its officers or sponsoring businesses were surfaced by search; its Loudoun County (Sterling, VA) commercial-building address conflicts with \"Richmond\" in its name; and the FEC C00874727 \"trade association, VA\" tag could not be independently verified against itemized donors or a live website.",
+      "industry": "unclear",
+      "kind": "unclear",
+      "name": "Small Business Richmond",
+      "news": [],
+      "own_case": "No public website, policy platform, or public statement by Small Business Richmond was found in public search results.",
+      "own_case_url": "",
+      "profile": "Small Business Richmond is a Virginia-registered political contributor/PAC whose 2024–2025 campaign finance disclosures show $45,000 in contributions to two Northern Virginia Democrats: $35,000 to Babur Lateef's lieutenant governor campaign and $10,000 to Del. Irene Shin. Despite its name, its state filing lists an address in Sterling (Loudoun County), Virginia.",
+      "profile_sources": [
+        "https://cfreports.elections.virginia.gov/Report/ReportPDF/409902",
+        "https://www.vpap.org/committees/489310/donor/489759/",
+        "https://www.vpap.org/candidates/334629/top_donors/"
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific Virginia legislative, regulatory, or business stake is documented for Small Business Richmond in public news or lobbying records."
+    },
+    {
+      "behind": "National Coalition of Associations of 7-Eleven Franchisees (NCASEF), the national trade association representing independent 7-Eleven convenience store franchise owners across the United States (recorded in Virginia campaign finance data with the typo \"National Coalition of Associatioons\").",
+      "funder_id": "funder-c5940bc8cc",
+      "gaps_or_uncertainty": "The Virginia campaign finance record misspells the name as \"National Coalition of Associatioons\" and omits the \"of 7-Eleven Franchisees\" suffix. While NCASEF leadership testified directly before the Virginia Senate Gaming Subcommittee, broader 2024 store protests and 2026 SB 661 coverage also involved parallel convenience-store coalitions such as the Virginia Merchants and Amusement Coalition (VA MAC).",
+      "industry": "retail-hospitality",
+      "kind": "association",
+      "name": "National Coalition of Associatioons",
+      "news": [
+        {
+          "date": "2024-04",
+          "headline": "Virginia Convenience Stores Halt Lottery Sales Over Skill Games Ban",
+          "outlet": "CSP Daily News",
+          "summary": "Virginia convenience store operators protested Gov. Glenn Youngkin's proposed amendments to skill-game legalization legislation by halting Virginia Lottery ticket sales.",
+          "url": "https://www.cspdailynews.com/technologyservices/virginia-convenience-stores-halt-lottery-sales-over-skill-games-ban"
+        },
+        {
+          "date": "2024-05",
+          "headline": "Virginia convenience stores close Tuesday to protest proposed skill game legislation amendments",
+          "outlet": "13NewsNow",
+          "summary": "Hundreds of Virginia convenience stores staged brief closures to oppose a proposed 45% tax rate and 35-mile casino buffer on electronic skill games.",
+          "url": "https://www.13newsnow.com/article/news/local/mycity/norfolk/virginia-convenience-stores-close-to-protest-proposed-skill-game-legislation-amendments/291-1224c555-1eaa-4980-98aa-b282d090adaa"
+        },
+        {
+          "date": "2024-04",
+          "headline": "Virginia convenience stores protest Gov. Youngkin's skill games amendments",
+          "outlet": "WVTF",
+          "summary": "Convenience store owners argued that gubernatorial restrictions on skill games would severely damage independent retailers' revenues across Virginia.",
+          "url": "https://www.wvtf.org/news/2024-04-15/virginia-convenience-stores-protest-gov-youngkins-skill-games-amendments"
+        }
+      ],
+      "own_case": "NCASEF leadership testified before the Virginia Senate Gaming Subcommittee that regulated electronic skill games provide lawful supplemental revenue needed to help independent, often immigrant-owned convenience stores absorb inflation, labor costs, and retail theft.",
+      "own_case_url": "https://issuu.com/avantimag/docs/avanti_issue_6_2025",
+      "profile": "The National Coalition of Associations of 7-Eleven Franchisees (NCASEF) is a national trade association advocating for independent 7-Eleven convenience store owners on retail regulation, taxes, labor, and franchise terms. In Virginia, it has contributed to General Assembly leaders and legislators across both parties, including Sen. Louise Lucas, Del. Terry Kilgore, Sen. Bryce Reeves, and Sen. Aaron Rouse.",
+      "profile_sources": [
+        "https://www.localcandidates.org/donors/org-national-coalition-of-associations-of-7-eleven-franchisees",
+        "https://issuu.com/avantimag/docs/avanti_issue_6_2025",
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/april-releases/name-1116243-en.html"
+      ],
+      "public_debate": [
+        {
+          "point": "In vetoing SB 661 in 2026, Gov. Abigail Spanberger cited the absence of a single independent gaming regulator and data showing skill machines concentrated disproportionately in low-income and minority communities.",
+          "source_name": "Office of the Governor of Virginia (SB 661 Veto)",
+          "source_type": "public-comment",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/april-releases/name-1116243-en.html"
+        },
+        {
+          "point": "Anti-gambling coalition Virginians Against Neighborhood Slot Machines opposed skill-game legalization, arguing convenience-store terminals act as unregulated neighborhood slot machines near schools and residential areas.",
+          "source_name": "Virginians Against Neighborhood Slot Machines",
+          "source_type": "watchdog",
+          "url": "https://stopneighborhoodslots.com/our-members/"
+        },
+        {
+          "point": "An r/Virginia thread on skill games in convenience stores such as 7-Eleven drew sharp criticism comparing the terminals to predatory neighborhood gambling, alongside arguments from defenders that stores rely on the machines for revenue.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1fiycp4/some_lawmakers_say_virginia_is_back_to_a_gray/"
+        }
+      ],
+      "va_stakes": "NCASEF's central documented Virginia legislative stake has been legalizing, taxing, and regulating electronic \"skill games\" in convenience stores (such as 2024's SB 212 and 2026's SB 661), including direct testimony by NCASEF National Chairman Sukhi Sandhu before the Virginia Senate Gaming Subcommittee. Both the 2024 and 2026 regulatory proposals stalled after gubernatorial amendments or vetoes (most recently Gov. Abigail Spanberger's 2026 veto of SB 661), leaving convenience-store skill machines contested."
+    },
+    {
+      "behind": "Pharmaceutical Research and Manufacturers of America (PhRMA), the Washington, D.C.–based national trade association representing and funded by major research-based biopharmaceutical companies (including members such as Pfizer and Eli Lilly).",
+      "funder_id": "funder-59d38a0095",
+      "gaps_or_uncertainty": "Lobbying expenditure figures reported in Richmond Times-Dispatch and Freedom Virginia summaries aggregate pharmaceutical companies and trade groups (including PhRMA member firms) rather than isolating PhRMA's standalone Virginia lobbying outlay.",
+      "industry": "health",
+      "kind": "association",
+      "name": "PHRMA",
+      "news": [
+        {
+          "date": "2025-02-19",
+          "headline": "Drugmakers fighting hard in Virginia to keep control of medicine prices",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Pharmaceutical companies and trade groups including PhRMA doubled Virginia lobbying spending to over $400,000 in 2024 while opposing legislation to create a Prescription Drug Affordability Board.",
+          "url": "https://richmond.com/news/local/business/health-care/article_59bc2c72-e574-11ef-a333-2f386ab5a5e1.html"
+        },
+        {
+          "date": "2026-05-19",
+          "headline": "Governor vetoes legislation to create prescription drug board",
+          "outlet": "Cardinal News",
+          "summary": "The governor vetoed General Assembly legislation to establish a Virginia Prescription Drug Affordability Board empowered to review drug costs and set upper payment limits.",
+          "url": "https://cardinalnews.org/2026/05/19/governor-vetoes-legislation-to-create-prescription-drug-board/"
+        },
+        {
+          "date": "2026-02-10",
+          "headline": "The Pulse: General Assembly takes up bills focused on medication affordability, pricing transparency",
+          "outlet": "Cardinal News",
+          "summary": "Coverage of 2026 Virginia General Assembly debates over prescription drug affordability board bills, pricing transparency, and manufacturer pushback.",
+          "url": "https://cardinalnews.org/2026/02/10/general-assembly-takes-up-bills-focused-on-medication-affordability-pricing-transparency/"
+        },
+        {
+          "date": "2024-02-22",
+          "headline": "Legislation to control prescription drug costs marches on, as critics warn of unintended consequences",
+          "outlet": "Cardinal News",
+          "summary": "Lawmakers advanced Virginia Prescription Drug Affordability Board legislation in 2024 amid opposition from pharmaceutical industry groups warning of access and innovation risks.",
+          "url": "https://cardinalnews.org/2024/02/22/legislation-to-control-prescription-drug-costs-marches-on-as-critics-warn-of-unintended-consequences/"
+        }
+      ],
+      "own_case": "PhRMA argues that a Virginia Prescription Drug Affordability Board would insert state price-setting bureaucrats between doctors and patients, threaten access to medicines and biomedical innovation, and fail to address pharmacy benefit managers (PBMs) and insurers.",
+      "own_case_url": "https://phrma.org/blog/virginia-dont-let-politicians-take-away-your-medicine",
+      "profile": "PhRMA is the main national trade association representing brand-name biopharmaceutical companies on drug pricing, patents, and healthcare policy. In Virginia, it lobbies the General Assembly and contributes across party lines to legislative caucus committees and statewide political/inaugural committees.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/138861-pharmaceutical-research-manufacturers-of-america/",
+        "https://phrma.org/blog/virginia-dont-let-politicians-take-away-your-medicine",
+        "https://legiscan.com/VA/text/SB278/id/3390930"
+      ],
+      "public_debate": [
+        {
+          "point": "Consumer advocacy group Freedom Virginia launched a public tracker spotlighting that pharmaceutical interests doubled Virginia lobbying spending in 2024 to over $400,000 while fighting the PDAB bill.",
+          "source_name": "Freedom Virginia",
+          "source_type": "watchdog",
+          "url": "https://freedomva.org/new-report-in-rtd-shows-drug-companies-doubled-virginia-lobbying-spending-in-2024-to-keep-cost-of-medicine-high/"
+        },
+        {
+          "point": "Bipartisan Virginia legislators argued in a January 2026 Cardinal News op-ed that establishing a PDAB is needed to lower high prescription medicine costs for Virginia residents.",
+          "source_name": "Cardinal News (Delaney, Deeds, McLaughlin & Stanley)",
+          "source_type": "op-ed",
+          "url": "https://cardinalnews.org/2026/01/13/delaney-deeds-mclaughlin-and-stanley-its-time-to-lower-the-cost-of-medicine-in-virginia-with-a-prescription-drug-affordability-board/"
+        },
+        {
+          "point": "Industry-aligned opponents argued in a March 2025 Cardinal News column that PDAB price caps threaten patient access to medicines and biomedical research and development.",
+          "source_name": "Cardinal News",
+          "source_type": "op-ed",
+          "url": "https://cardinalnews.org/2025/03/20/prescription-drug-affordability-boards-a-threat-to-patients-and-innovation/"
+        }
+      ],
+      "va_stakes": "From 2024 through 2026, PhRMA's central documented Virginia lobbying fight has been opposing legislation to create a Prescription Drug Affordability Board (PDAB) empowered to set upper payment limits on high-cost drugs (including 2025 HB 1724 and 2026 SB 271/HB 483, which passed the General Assembly but were vetoed). Under 2026 SB 278, PhRMA is also a mandated member of Virginia's stakeholder work group evaluating the federal 340B Drug Pricing Program's governance and contract-pharmacy impacts in the Commonwealth."
+    }
+  ]
+}

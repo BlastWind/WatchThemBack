@@ -1,0 +1,297 @@
+{
+  "batch": 11,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 116481,
+    "output_tokens": 26414,
+    "cache_read_tokens": 543702,
+    "total_tokens": 686597
+  },
+  "funders": [
+    {
+      "behind": "Huntington Ingalls Industries, Inc. (HII), the publicly traded military shipbuilder that operates Newport News Shipbuilding in Newport News, Virginia; in Virginia state filings, corporate funds appear directly alongside its federal employee PAC (HIIPAC, FEC C00325092).",
+      "funder_id": "funder-0c33b2b62e",
+      "gaps_or_uncertainty": "Virginia campaign finance totals here reflect direct corporate contributions under Virginia law, whereas HIIPAC (FEC C00325092) primarily reports federal contributions. State-level investigative journalism specifically targeting HII's General Assembly lobbying is sparse compared with federal defense coverage; only one verified 2024-2026 Virginia state budget news article met the criteria.",
+      "industry": "defense-contracting",
+      "kind": "business",
+      "name": "Huntington Ingalls Industries Inc.",
+      "news": [
+        {
+          "date": "2024-03-11",
+          "headline": "$40M of Virginia budget earmarked for Navy housing near Newport News shipyard",
+          "outlet": "13News Now",
+          "summary": "The Virginia General Assembly included a $40 million treasury loan in the state budget to help finance downtown Newport News housing for Navy personnel working at Huntington Ingalls' Newport News Shipbuilding.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhhUfCUkqr6Yo67z2eqscLSZY4q2ONWo9aT0Gm6RxGS_xm9hb9dDf7WwKdl2WkgJM5-FcPeua6bo0ZvjCbi4xb1hwPPcGCatLqdvg1wiwFXofPe72QbLgJErGCL-fj82WVreSvZ07BeaQT9zBrNYcbxu95PRAFcENy5w5TuRPi6OyOMzlAm8ty-8cUDaTAcN5z9N4Z0T0oLsP6mUvlM_LbRW_1L2FvEQ0Xx5ltMR710fUo5eNl2Py371NUjRQgVVdHDQ5dgOkoW60ceQg1aEx2MDAzuxtQLGGoQLcp_jSyzZBMSQn2S1RLfR0f9g=="
+        }
+      ],
+      "own_case": "HII states that its political contributions support federal and state officials across party lines who represent communities where it operates and back workforce readiness, shipbuilding capacity, and national defense priorities.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5C_Y3D9-uucSQVNh0UTCYRY-WdRA8axG0dpS8hjDIk2-xuGW6sBhfXrzwgD5-vvNpwrfvb1s6FAWLlqOs2tKqXdDcNvcT0EOOGVtj5zM0THOSDD3ROEVpwFDQr0_q1osAuluOLFNRTOF4Q-dEcldSpV7rbf7hoQe1TTQkJsAM0w==",
+      "profile": "Huntington Ingalls Industries, Inc. is the largest U.S. military shipbuilder and Virginia's largest industrial employer, operating the Newport News Shipbuilding division (~25,000–26,000 workers) that builds and overhauls nuclear-powered aircraft carriers and submarines for the U.S. Navy.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiqOWOMjvLpSDTKGLHW6gg_14xu3vlwwoGuVHHpbK--ot3mEQJuNCNNiOeVovwfhl-ZEXKxc2TxmOIO0CCwnG1VecZ_dZDohpy6h1BBMLGHwcrA5Cs_zMtljpEMC5aLNrmzunYeFMVVnVAkCeu9j-eiwURR1dFeRGOteRU",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt8HTqIvD_mQCzkqQGp3YKGqgyv9eF4K2yMEMyDR-_73Yk6YnQjQLmQwxn4vnNGU_ifNyx1_4Ohr4P4BB7C4S6xapngPE1LkVxHuPaWhD838Br78RsoeQNlxfggfT6QN1KR6QZPnhCbz2474bsBJHnoxZ-ZUBSJDos9MqGRSw=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRM-MYlfY65uRNz-si1TSiy7USt7qIJiy9AwePcMLUeGGLXA7af3MIQobd0dWf9Lz3j38IphJS26KbTnU3FDBk10wrR0zKvQs6hfj7fmNIwhEy8vufT9oMGKTd84QfigcCFahQQYokuYg="
+      ],
+      "public_debate": [
+        {
+          "point": "Defense oversight watchdog POGO scrutinizes Huntington Ingalls and peer military contractors for deploying former congressional defense staffers as lobbyists to protect multi-billion-dollar Pentagon shipbuilding budgets.",
+          "source_name": "Project On Government Oversight (POGO)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6_NmIZSUj_4ZE0HOXOPPbwp90to6Yt1pHzUkckzMueOHMu52RQqL-k-J2p3XE4InyZ9RSAr-a3buJjG6JctGPp_RTfcObs14iVh3sZeYOdK-Q-JYywGkTsQa2_9Hyw2p4fqoRrEQMPTGJDfnkeoVq9h3FA8Tn_C5ERws9Mn4HaMvDOx6FEqhyLiAlvH4xylz69XEAZgk8pYvuh6TWIW5x3T_w"
+        }
+      ],
+      "va_stakes": "HII retains in-house and outside Richmond lobbyists (including Kemper Consulting) before the Virginia General Assembly on manufacturing and corporate tax rules, workforce training pipelines, environmental regulation, and regional infrastructure in Hampton Roads; the company holds a Virginia Sales and Use Tax Direct Payment Permit, benefited from a $40 million state budget loan supporting Navy housing near the shipyard, and contributed $25,000 to Gov. Abigail Spanberger's inaugural committee in December 2025."
+    },
+    {
+      "behind": "Virginia Hospital & Healthcare Association (VHHA), the statewide trade group representing Virginia's hospitals and health systems, through its state political action committee HosPAC funded by voluntary contributions from hospital and health system executives.",
+      "funder_id": "funder-ca473e9760",
+      "gaps_or_uncertainty": "No direct Virginia Reddit threads specifically naming VHHA or HosPAC were returned in search results; public debate items reflect documented policy analyses from think tanks and legal watchdogs participating in Virginia's COPN debate.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Virginia Hospital & Healthcare Assn PAC",
+      "news": [
+        {
+          "date": "2025-06-26",
+          "headline": "Virginia hospitals bracing for Medicaid changes",
+          "outlet": "Cardinal News",
+          "summary": "VHHA estimated that federal restrictions on state hospital provider assessment taxes and state-directed Medicaid payments could cost Virginia hospitals more than $2 billion annually, threatening rural and safety-net facilities.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrN6WvLgfYibJ0Bw002Otf1aWGqRkClhcqAESA9iEJgOX7j40GjYv2td5sKk-6_zVdkYxWuJPntio4F9MZBTqUy9xloy8h5KwPjImYjVvyq2uFErJTSKrrtIvd7-TKfY9zPe2Wg7GNlTPClIL3-_o7lWKJjpLOifO2UtGNwk8HhsOufVvyzycOhg=="
+        },
+        {
+          "date": "2026-03-18",
+          "headline": "Virginia OKs new hospitals, expansions for HCA, Bon Secours, VCU Health",
+          "outlet": "Becker's Hospital Review",
+          "summary": "Virginia's State Health Commissioner issued conditional Certificate of Public Need approvals in March 2026 for major new acute-care hospitals and expansions by VCU Health, HCA Virginia, and Bon Secours tied to charity-care conditions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-Xt5ZFvQ7NaKotFiNREhQhbWt1w3LHq5T_HbslBu3RVaeQJinwTLvfcrPnDXdLEbEnJqRW9C_M-mW8X-3wobps_Ng7P47KEiEes4a8VTL_gjfFeKjLyiUX93nzQCPQVACoKEYJ049jnXEb4m8h0Ni0dcW2p8Og65m9qKfUqBAXW_0GoJS9q73zOz1xd6t0x7yH1yM99v9W-Wp7PnEp15ztsr7EY8dFsA="
+        }
+      ],
+      "own_case": "VHHA argues that preserving Virginia's Certificate of Public Need (COPN) program prevents costly duplication of medical equipment and helps hospitals cross-subsidize mandated charity care for uninsured and low-income patients.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbySTCC0fc4K_f-TBZY23-QyojTWYsAvvYRJN782K1sc0n93rMHIpNM9wIr9X6E2NMxrAISgAzobJ2Mah6eG2Tpq-EmG8Ajq_y1AUZV5e5nHGEjsFxePaIrCPPrAWBfdBYSBwBIxn6FsuB61tUaV-HuCP8k8ldxovODbxffZmcPu9dN132Wk2mb7ZI9c37cHoDITsAi9OBxby6xhpiTr5PG5mCHVNc5_9u-KqKBu8OA0Zay2dBXse8-kGeJw==",
+      "profile": "Virginia Hospital & Healthcare Assn PAC (HosPAC) is the state-level political action committee of the Virginia Hospital & Healthcare Association, pooling donations from hospital leaders to back General Assembly and statewide candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0c94fxz4ecxO41VBKNnbrqfXo9Hslavv0_OhvF4mXjSRf3qDgzAdJRsmxX5q6Q4nO7fH2KUtPJkeyNjPw15C3seMQCsrtZKXa8Oqs8Er2v6FLajF2fPKGA8AV",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQtT85cCQ8fCpk6r1C9CQ37aG-oM9JLiAS2z1gTU1mTGzM8saxsnKpCgROi7sOXSu0CJFZKH5j498mV4USq_CwXJid_Ypq68T1e6HuH1t86M5xmurvVVnhMy9T1r-JubuHiOuQxU0MbepQ9w1A3oQy3tSCQP0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFentK-IUqKMabRAALA7ewDXGNy-fnCE_DgrXVyYjwLyD7dO8_c3OipavBMrFB2SYzn0gDWUu9OI53WjvvOLMyCB5AAjmuU7x8dQJp7Ck5wA06NJq-KH5sOYvzG3KwDTAbpJNna8A=="
+      ],
+      "public_debate": [
+        {
+          "point": "Free-market researchers at the Mercatus Center argue that Virginia's COPN laws shield incumbent hospitals from competition, drive up consumer healthcare costs, and restrict access compared with states without certificate-of-need rules.",
+          "source_name": "Mercatus Center at George Mason University",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMpvovnqxoRznBaI_PZEiAYZe_KJCGOm-S0isS-havIvHQqgeG5lktzC5DH-jLh6AcV8li1Oe3a3_osGZG3azUBZPzVg4r-6lCq940nRu9kNl-1IcvVfTPlnX7Y6WlPjBUhSg1JTfJKeitgQNq2h2ZMQKl3t8FQiEdgPzcPxlm-wCcnWmgLP7M6u_hJ3drGRjGWMyXtPdp8qQNGgO9FZqDhlIAUK881w=="
+        },
+        {
+          "point": "Public-interest litigators at the Institute for Justice characterize Virginia's COPN program as a \"government-granted monopoly\" that lets established hospital systems formally object to block independent surgical centers and imaging clinics.",
+          "source_name": "Institute for Justice",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLsea_fHUMEp_RArNY6d6i1cc_BWk5x1JYc_TcId0xjbzrxAPygfpg4dM3CkkPDyluGkaGqUHU36BnOGyGw242uy4-I2AhTlIka7rxOY1bAfif"
+        }
+      ],
+      "va_stakes": "VHHA lobbies the Virginia General Assembly and state health regulators to defend Certificate of Public Need (COPN) restrictions, protect Medicaid funding and the ~$572 million private hospital provider assessment tax used to draw federal matching dollars, and shape legislation on hospital staffing, behavioral health funding, and medical malpractice caps."
+    },
+    {
+      "behind": "Leadership PAC (VA ID: PAC-24-00001) formed by former Virginia Del. Jay Jones and Democratic co-chairs ahead of his 2025 Attorney General campaign; funded by his delegate committee Friends of Jay Jones ($63,479) and major individual donors including Google executive Vint Cerf ($50,000), investor James Ukrop ($30,000), retired Norfolk Southern CEO David R. Goode ($21,000), and Norfolk attorney/executive Adam Casagrande ($21,000).",
+      "funder_id": "funder-96ba8fe411",
+      "gaps_or_uncertainty": "Virginians for Jay Jones became inactive after rolling funds into Jones's 2025 Attorney General campaign committee; news coverage from 2025 centers on his AG race and main campaign committee donors (such as Clean Virginia Fund and DAGA) rather than this early leadership PAC specifically.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Virginians for Jay Jones",
+      "news": [
+        {
+          "date": "2025-04-21",
+          "headline": "Dem AG primary could be proxy fight between two big donors",
+          "outlet": "WVTF",
+          "summary": "WVTF reported that the 2025 Democratic Attorney General primary featuring Jay Jones pitted Clean Virginia—an anti-monopoly group backing Jones—against rival fundraising backed by Dominion Energy.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwdS3k2eoVXy_rqP-tOt96OlBy3SOAVllb6e2G5EOLANGUDpYqQrenLpQMTS7injc6nLGcj1HxY5jRTJg2uo5TZeWMe9I5VeI69yWtzh9bSris4Edm2tzMqokiDIEgR2KOHMNYwh6rzfcRl42NhYY5AwdjSL_IclSJYE8V42_Jv5nRkIuhF45voHr42q32Hw1nzep6qA=="
+        },
+        {
+          "date": "2025-10-16",
+          "headline": "Virginia AG candidates Jay Jones and Jason Miyares clash over violent rhetoric in feisty debate",
+          "outlet": "Associated Press",
+          "summary": "In their October 2025 debate, Republican incumbent Jason Miyares pressed Jay Jones over leaked 2022 text messages containing violent remarks about former House Speaker Todd Gilbert.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq3tfXOrpcP4z2-XRy-vlcWETrfxFaKiJ6koOpajvnh6pcTYkPQXiG2KeRCGZWfAkFb9z2-lZ6HFkVs6qNoCVjQcokfrOjD0A1P7jK1jZCUD9RInUQJ9u9QMZsmDwp17_PbqBFnnPStwlZNsr8twJXunEiBn5BUrS68LeDro6PoaKVEH1M9LDdxth-VpDXV-OHv3v39w38tOX0cRjyVuo="
+        },
+        {
+          "date": "2025-11-04",
+          "headline": "AP Race Call: Democrat Jay Jones elected Virginia attorney general over GOP incumbent Jason Miyares",
+          "outlet": "Associated Press",
+          "summary": "Jay Jones defeated Republican incumbent Jason Miyares in November 2025 to become Virginia's 49th Attorney General and the first Black person elected to the office.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPiM-4RpEz-s8C4_sBsPGrM3Sye90kRnqPVIGYnPcGjW3wBMCB7h3_UlxWsgxucPHgUP3w9GW5UKv9o1qMp5etTcZknBU6amLwLVMgjwjKvlLxq7xyQJwT_uL7qnmc9qoOIsZwBLmdvzA0s9slY1wYJEwiXhfdstRD-mvnFQj0IJp5m2Yp6e9u3lUu_KA_7MLZhxht"
+        }
+      ],
+      "own_case": "Jones's campaign argued that Virginia's Attorney General should refuse corporate utility money from Dominion Energy and serve as an independent consumer-protection advocate against corporate monopolies.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7WUw6BSOGdaEg7GTYoKdvd8UTDvcNMNuLCbfwCWFUkSrcdEz9MKSLDLGL9flnGeKR2rNRpaaVxqhn1wjhqZESzZF14DVHJbtQnrCgezceCoEvaASCgXzrbq1lM2igRGxOuWcykguk",
+      "profile": "Virginians for Jay Jones was a Virginia leadership PAC launched in January 2024 to organize political support and raise early funds for former Del. Jay Jones ahead of his 2025 campaign for Attorney General.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcOt00hNxjVZ_ZiPtfrk-lEAWZ8a829GcRXV7WL2t1woxuCVJ147QJxDPSBc_-89zN2rdtFWkFZiwUVOB9asjRjcOMD292p6ijo6kyVXQYwWcFlpte5sZkos8Atxm57-xx-DY9D8NDo4s3qghb13XICZtwl1Pp",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7WUw6BSOGdaEg7GTYoKdvd8UTDvcNMNuLCbfwCWFUkSrcdEz9MKSLDLGL9flnGeKR2rNRpaaVxqhn1wjhqZESzZF14DVHJbtQnrCgezceCoEvaASCgXzrbq1lM2igRGxOuWcykguk",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7PTp3dsD5BpZ3YBDeQp-7bqklv0CmQpRTTTKrWZVyAdgUHAWxxB4UzQ57fo8jBLyLPI83_yOGsxI4sZ6KYXxGmUINu2-ikYQ0Y665DR_Bqr6k97453XiZgdiZfrbnJ02sQcom5zsmQcrVsmkxMxBy7jgX-qs="
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters on r/Virginia frequently highlighted Jones's refusal of Dominion Energy donations and major backing from Clean Virginia as a key distinction in his primary and general election campaigns.",
+          "source_name": "r/Virginia (Reddit)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEeZKsOxj-GBcxRJdHDGs90qKo8gW6ku5hg7QqP22OaSBB5TEZycrgwmgXLacs6p4u8rKt0Jwjqk1bxDYCh5hkLvtyoQd4HZyz8h4iRIBMbKbyM8kRBtIae0FbsepoZTByGVeWic_DTzFdmJQZ6WN5PLE9bHYTd0VDAFU_R18BU_aMigEt361fdchOBULkEXz-0mAEJE1cEF4="
+        }
+      ],
+      "va_stakes": "Beyond rolling funds into Jones's 2025 Attorney General campaign—which also drew millions from Clean Virginia Fund and DAGA while backing tech and business donors like Vint Cerf, James Ukrop, and David R. Goode—the office Jones assumed in January 2026 oversees Virginia consumer protection, antitrust enforcement, and utility regulatory proceedings before the State Corporation Commission."
+    },
+    {
+      "behind": "Industry PAC (VA ID: PAC-24-00021) registered by a government affairs official linked to the Data Center Coalition (DCC) and bankrolled by data center developers and cloud operators: STACK Infrastructure ($500,000), CloudHQ ($500,000), Vantage Data Centers ($250,000), Amazon ($200,000), and CyrusOne ($60,000).",
+      "funder_id": "funder-69c6683ae3",
+      "gaps_or_uncertainty": "While Virginia Department of Elections filings identify the PAC's top corporate donors and Business Insider linked its registration to the Data Center Coalition, individual lobbying disclosures in Richmond are also filed separately under the Data Center Coalition and member companies.",
+      "industry": "technology-media",
+      "kind": "association",
+      "name": "VA Digital Infrastructure",
+      "news": [
+        {
+          "date": "2025-02-21",
+          "headline": "In the biggest market for data centers, Big Tech flashes cash and influence",
+          "outlet": "Business Insider",
+          "summary": "Business Insider documented how the Data Center Coalition-linked Virginia Digital Infrastructure PAC distributed $165,500 to state legislators just before the General Assembly session as 26 of 27 data-center regulatory bills failed to pass.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0iXCELMChVTWCzHLkNvrctEAgJQPWVkYE-vYXwYnlzSrdJHCvFFLaPLxsRo-lRRrV_PkQi3kukzlCQAn3xUPxOa4WgG_Q-Pe0F1BziNOtx3F5M6HiOdL5T-QGw4T8MbZi25nkW7jBKLaU5h5NLWScqqB3T5oiekL5Tn4KmiQDnGGvXCb6B7t-MB0="
+        },
+        {
+          "date": "2025-09-12",
+          "headline": "Amidst Boom, Data Center Lobby Expands Its Influence, Spending, and Tactics",
+          "outlet": "Tech Policy Press",
+          "summary": "Tech Policy Press examined how the Data Center Coalition and affiliated entities expanded Virginia campaign spending, lobbying, and digital advocacy campaigns such as Virginia Connects amid rising legislative scrutiny.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtShKxqOePSke5TjKTPKfzmQ0tNfB19TTzGUxu1E5UW-FwF0fA7KVjxstkPsaxc0LWGSh7Z0z2FrIIaRx1eCMlfuQOHHu7CfV_49WS3-BLYOuInbQyL72fVjJjK8DflpCSVXQveqWl143xz4zacRrK7CjGi4cz51TY12jAyd1U30raeP8QfkQMjxrMWsWRVtSwzTlAjKbL3pubIZc="
+        },
+        {
+          "date": "2025-09-30",
+          "headline": "Virginia Could Show How to Manage Data Center Growth. So Far, It's a Case Study in Stalling Legislation",
+          "outlet": "Inside Climate News",
+          "summary": "Inside Climate News traced how major data-center siting, noise, and grid-impact bills repeatedly stalled or drew vetoes in Virginia despite growing public pressure following a December 2024 JLARC report.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlSKICEHk4AjxCHKGAY0jPYIBiT4zMsdTD_HLPeLsuh0_Vl4P3W3qCebOvJE0oEzV5NOSq2sSlb0xuUl83A_2pincF_nXi2Drj0xhRx8gSu0kLokxQaFuX5qn1DGoHpaHEOMktYEIPr9K39EqsPn6YVgzt1D0vEq5HBvV0uTLm0irb8uq8VdYtL1E="
+        },
+        {
+          "date": "2026-07-17",
+          "headline": "After Months of Debate, Virginia Fails to Pass Data Center Clean Energy Requirements",
+          "outlet": "Inside Climate News",
+          "summary": "After months of General Assembly negotiations in 2026, lawmakers failed to enact proposed clean-energy requirements tied to Virginia's data center tax exemptions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHgmN7LEY55tHxPIA3gaAQllKWR4B062Z-nTZJStIUysThp89WO_vVFC19_IuZAs_4Ye8XQE-EnS-VcEkRZLBZX7MdvUpiWNo1W_EqxTT2jKNsttOOSjSD3FYOMaB6ai9IG8T02NPrtpPq_FTNDrBW_VH-cYrJEPxB2t4Ei9U0vex8DDgAGUOCRWOxj-85nvGjxQ0oHGL1J9sB"
+        }
+      ],
+      "own_case": "The Data Center Coalition argues that Virginia's data centers drive major local tax revenues and unveiled voluntary industry commitments to disclose water use, fund dedicated grid infrastructure, limit elected-official NDAs, and curb noise.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7MS4aKDNg_z8DdplDUTsLrRbhvWaFUZj2Pc7cI1E50XQY2M_Hg4_0hqQkVAc2_IiPiufoPUTnFe9OJTOTHQcO0iSASUcZ3BxOs1xIr0q16GIjpcgfsq9Bp8KsSnCBcb3QP8EAyKTz9Bk-oGHMI5MmbjrK0iWwN-_tEZtxA4IaEXfaD22PLYuMeIE=",
+      "profile": "VA Digital Infrastructure (also reported as Virginia Digital Infrastructure PAC) is a Virginia political action committee formed by major data center developers and Big Tech operators aligned with the Data Center Coalition to contribute to state legislators across both parties.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0iXCELMChVTWCzHLkNvrctEAgJQPWVkYE-vYXwYnlzSrdJHCvFFLaPLxsRo-lRRrV_PkQi3kukzlCQAn3xUPxOa4WgG_Q-Pe0F1BziNOtx3F5M6HiOdL5T-QGw4T8MbZi25nkW7jBKLaU5h5NLWScqqB3T5oiekL5Tn4KmiQDnGGvXCb6B7t-MB0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErFUu1AoluGY5psOK2v6Sv7ukKRoTIvGCdPEDKZdA8SHvKkYqZFT5D4LgZ3Z-CTgHpE0cgTpGpMxqFCqn5NBQlK0Ln3WTrwUIN1RyZvJhcqNRFB_EyshJvcZ6ODxdeq7pwjEdF1tGr14b18bLZ7zfAM50NQqfw29bPy8AK8Jn1udC3xCfKt_OZrowfQwVXj7VsPFwdHyajCd5KzPlL-UT_g8pK7sv6",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEACpssY_Ku320XBrJSaHE_rE5jgpSE9gi0Q8rMrNybODyNNAlIRoD9tkuvhCrI46Lc7kMZ5gVE3VC7k_hoUcors4PkNl5mmDCmIlARPLSxGkdKm4mBOKb26vCWPqTPThTY-GpZsyPoYV3SdlZa5em5zyI84L0dLA6KpzXCbaymYxZ0YmPNtN484w=="
+      ],
+      "public_debate": [
+        {
+          "point": "Conservation and ratepayer groups such as the Piedmont Environmental Council and Virginia LCV contend that the industry's voluntary pledges lack enforcement mechanisms and leave residential ratepayers exposed to data-center grid expansion costs.",
+          "source_name": "Piedmont Environmental Council",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz9CxEEv2P8_7kHpn8YNhmTmdDPVUZerVpdsSlSY1szNczhvuKYgAXtV-_M-07TgePxoeDsXlZo3kJLbvf8B3nVztdk5-cRNnB7y4-KhtcdxEgi4H4Aq1-KoFaiXaxlH1goCf9TarHsUwhkWuCnA=="
+        },
+        {
+          "point": "On r/Virginia and r/nova, residents frequently debate whether Loudoun County property tax gains justify multi-billion-dollar state sales-tax exemptions for data centers, rising electricity bills, and spillover siting into outer counties.",
+          "source_name": "r/Virginia and r/nova (Reddit)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6SzPVRhaGOdlXo0k-4d3rBeKhBFqFiyg7dvzIm5PAsXCQYDUuLZ7P0Jr0KGlE7ZgsVawNddOrlQdnO95IPFqjWEb1CEkgBYI5WyOzV9K33cj4HqapIiUEJwZyR9Gk-nSZ4Q9lqQFecZJZoxZ9uh2W37tWYwd9nE_l-wJNB6-Xym3J1DNhhLxYfaBbTA=="
+        },
+        {
+          "point": "Climate and ratepayer advocates cited polling on r/Virginia and state briefings urging the General Assembly to end loopholes on NDAs with local planning staff and mandate clean-energy and grid-cost rules.",
+          "source_name": "CCAN Action Fund",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWAVApfD_T6aLWyR31UaafwRtrkL30Vov88sB9NTXTVo7FAf4Uego1niOY465q-VkVXgXflZeVmvzxo8F6qG2yL5OcBPYn5HxIjafq2YxMldPUHiWOXn710Q28D9w0JYopqfFVRcdA69DTqcVH3IG-nC_QPpEUoYYOmJDYd4PqR_8vl-sX8ZJkYzR4zsPXtJbL7ZTVsz0q8aFXBw=="
+        }
+      ],
+      "va_stakes": "The PAC deploys campaign funds across both parties in Richmond ahead of General Assembly sessions considering dozens of bills (40+ in 2025, ~60 in 2026) affecting Virginia's billion-dollar data center sales-and-use tax exemptions, local zoning and 100+ MW siting reviews, diesel backup generator air rules, and State Corporation Commission tariffs governing who pays for transmission upgrades."
+    },
+    {
+      "behind": "House Majority PAC (FEC ID: C00495028), the Washington, D.C.-based national hybrid Super PAC aligned with U.S. House Democratic leadership, funded by national individual, labor, and corporate donors. The IRS registry lead for \"HMP INC\" (501(c)(3) NTEE A20 in Montana) is an unrelated arts charity and a false positive.",
+      "funder_id": "funder-43cf17a26c",
+      "gaps_or_uncertainty": "The Montana 501(c)(3) \"HMP INC\" lead was debunked as an unrelated arts nonprofit. HMP is an independent hybrid Super PAC aligned with House Democratic leadership rather than an official DCCC party committee; while its direct $250,000 Virginia state disclosure went to Abigail Spanberger's 2025 campaign, most of its Virginia-focused 2026 spending involves federal U.S. House ad reservations and 501(c)(4) affiliate House Majority Forward's $38M+ backing of the redistricting referendum. Only one verified news article with exact headline and date was retrieved from search results.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "HMP",
+      "news": [
+        {
+          "date": "2026-04-06",
+          "headline": "National donors pour millions into Virginia redistricting referendum campaigns",
+          "outlet": "13News Now",
+          "summary": "National outside groups poured tens of millions into Virginia's April 2026 congressional redistricting referendum, including major funding from House Majority PAC's 501(c)(4) affiliate House Majority Forward to back the \"YES\" campaign.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4VPM7axR9UWpvq8_1xrwWUYUHgyD_VeMzZho01-SM4x8_h9ZMib3mCpdmovKyHJDDCOh2yAU_rg7kSDUEKdCBbpnWdPXUaz7tXh8vUeK6ecsn5qbIORa8A5BvRs_RYj7eHLXBSyclGKoI-G0DAs5fTzvuuyH9sckSV9U-r3yqlK7WwaaHCfm_lFGENirAlszJ2BIAbGPsBmsdPyDrTpvRvKZO4mBTFnVburSPAvmoIU5Z0UFeazk0Q_nqj91HGpoM0FIGiK97WIQ5DZ3saJnnXXosbvW84wv1dLY="
+        }
+      ],
+      "own_case": "House Majority PAC states that its Virginia investments—including backing the 2026 redistricting referendum through its affiliate and reserving ads in Norfolk and Richmond—aim to secure fair maps and win a Democratic U.S. House majority.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjoRO2tKToUox38ISlpV0C0W8flsVRpcYWhMAH7qtNjV_5r-G6Gp-QMEfASXylIKfIetreteL2cjUZHcLRWfv4N69tZcOnhhkozhgis-7_TqFh5Zxp7vwOVhSGx90qCRWmwzergNHi_RqHYmGkDGblgJkeDNZZaWyJneQmJYNhq9mDlLdvGxby7LGLvc_vQQ==",
+      "profile": "HMP is House Majority PAC (FEC C00495028), a Washington, D.C.-based national hybrid PAC and Super PAC dedicated solely to electing Democrats to the U.S. House of Representatives, operating alongside its 501(c)(4) affiliate House Majority Forward.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSXWwBG7MI6on77VUqwIs-s8AhUY6wnboHobywt8t8DYhQwkVgTtHiUbxy3FNFlkTTOWxqhAI18iZWhtCXuEPY-t0KWzHRsJDU5Y3mTnHB6x747LF8IiuLCR_ChqX1ENA8xQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuOZAHc-3bTJoQFyOBhs6WBDe-YUSr3X1ky5lUbXKoljU0WvYA9mkkpLp09F1uiCeAvXOYgXhBnyrr3aPzgzEGrZ3yU4YDgI8p9i46pI5ry1p_tk0DffNS_fSVj2G71-jAu6PKog121w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjoRO2tKToUox38ISlpV0C0W8flsVRpcYWhMAH7qtNjV_5r-G6Gp-QMEfASXylIKfIetreteL2cjUZHcLRWfv4N69tZcOnhhkozhgis-7_TqFh5Zxp7vwOVhSGx90qCRWmwzergNHi_RqHYmGkDGblgJkeDNZZaWyJneQmJYNhq9mDlLdvGxby7LGLvc_vQQ=="
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia Reddit threads discussing HMP's 2026 targeting of VA-01 and VA-02 and the redistricting referendum debate whether national Super PAC money and mid-decade redistricting help counter GOP map shifts elsewhere or deepen partisan polarization.",
+          "source_name": "Reddit (Virginia political threads)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs6RPrgN2Q_h5aTBpx4sJI2S1zp4-kMXdPagzin1PCupmr38cAiaS7sfA2nLHM7NApANnU50JDpkI0R5jksVvblIIPz4IkCemcMiBawGXGJE0blx-Q4v_mHjxPkwkeowaFJIIaEsY4qRCvvu_nj7EOINxe4gz_UmKwfeocxFLcuhmJhplvxWrBOexxpVdKI01p4D2HHWPEIO4="
+        }
+      ],
+      "va_stakes": "In Virginia state disclosures, HMP contributed $250,000 to Abigail Spanberger's 2025 gubernatorial campaign; nationally and through its 501(c)(4) affiliate House Majority Forward, it also poured over $38 million into Virginia's April 2026 congressional redistricting referendum (\"Virginians for Fair Elections\") and millions into Norfolk and Richmond ad reservations targeting VA-01 and VA-02."
+    },
+    {
+      "behind": "American Federation of State, County and Municipal Employees (AFSCME) International and its union affiliates, funding the AFSCME Working Families Fund (VA ID: OSPC-12-01115), a national IRS Section 527 separate segregated political fund.",
+      "funder_id": "funder-6059d4ce70",
+      "gaps_or_uncertainty": "Federal 527 disclosures track AFSCME WFF nationally, while Virginia campaign finance trackers report over $260,000 to Abigail Spanberger alongside gifts to Jay Jones and the House Democratic Caucus (state figures vary slightly across reporting windows around the $250,000 TrackVA slice). Distinct from the unrelated Working Families Party.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "American Federation of State, County and Municipal Employees Working Families Fund (AFSCME WFF)",
+      "news": [
+        {
+          "date": "2025-12-06",
+          "headline": "Will Spanberger back Virginia Democrats' right-to-work repeal?",
+          "outlet": "Reason",
+          "summary": "Reason reported on labor expectations following AFSCME and allied unions' heavy 2025 financial backing for Abigail Spanberger as Virginia Democrats prepared legislation on right-to-work and public-sector collective bargaining.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqOFqnU4-qa89x0bcEJeux1_cTA3b-PdBgbrPEgGRrahM0Qpjj2QUKqqB0I7gfP_J2BqYrYeUUwUqAPBc3EYCXQPAVveRknvI6ZVb4H64DNvXf14uB1CA8ev3kzSFrNhFgVtwm5ECUYo08Ap9ojfrXCzPU2RimBPTFEMj4Skp1ocQXzPsD1jOy602z48L3"
+        },
+        {
+          "date": "2026-05-14",
+          "headline": "Democratic governor axes Virginia public sector collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "On May 14, 2026, Gov. Abigail Spanberger vetoed SB 378 and HB 1263—legislation backed by AFSCME to extend collective bargaining to roughly 500,000 state and local public employees—after the General Assembly rejected her delaying amendments.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYUfSnSWFT4sUhSDpmx5f0opZZ3uWDEOghe2E1ijvjaSr6UpBtLIJEfMrfO5jeJvgTigmYMWn23PsLSpEaH3KaAyfXu-9gI090sWtlu631tCMpt_3IWdJoqfJ7TGxylcL6WppEKMAnluuAvdY="
+        },
+        {
+          "date": "2026-05-15",
+          "headline": "Labor leaders call collective bargaining veto a 'betrayal' by Virginia governor",
+          "outlet": "The Guardian",
+          "summary": "AFSCME President Lee Saunders and allied Virginia union leaders condemned Gov. Spanberger's veto of the public-sector collective bargaining bill as a broken campaign promise after backing her 2025 election.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ7BzSG1gVDKNp_s3AEjVZmnf5X9Wok_3LznZJZdutDYwrZyhi9Jwy-bAo3Umr7lLhS_g2mtF3VpOPCwDmDVAKi22yjUhva8AK-QE573gNEm_rYmhCScYMfKahpuoE2UA7c8QH5eYAu8bHmz9XhXVKTmZUK9FFj6VAehSFHfC2arjT66eJjlQHbDQvOEjIrXzIiu_S3RDD"
+        }
+      ],
+      "own_case": "AFSCME argues that Virginia's roughly 500,000 state and local public service workers deserve statewide collective bargaining rights rather than having workplace voice depend on local opt-in ordinances by zip code.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTBCNRrTNGWFrNxLOck7TqjwRYHsAA4JDG0Z3OLl10dGEUsXy8c-A_WY7C1Zn7ir-5vTKcFkGf4INK7h50QMYpB1NEo0ZbdjxQfHJiIHRHVcYNf7pn_WPqlSJ3lVXLbjSLNInaKiJGsGjTr-qqpTJerh5n2To3AVxqtCs3cpxZQUxcoHtX5QDHEpezlOY=",
+      "profile": "AFSCME Working Families Fund is the national IRS Section 527 separate segregated political fund of the American Federation of State, County and Municipal Employees, supporting Democratic candidates and ballot efforts in Virginia and nationwide.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkUeeqfQsmeWLVX1vtUFMyPnPczHmZ7PNNReMxsRJavEHpjVzHaSK95eXFJlMfCJT-F7Vhie9DkxKiEMDB5LVt_zKQI11OE9L37FVBnKqDmLYQ2R4dPRmECq1nFLe3BwAkRqjZVZIkmSkOT70VBpOSgw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0R4lsxKrTASCjVZOo6btRcr3WG7_U-_KN2kXO5h6zqd4eg6wIbTZ0hPqOH7DHSmy149rmzlZppi9ZXwiiZ9fSQ47XHV9ogtfm2Qh0qwwCWhsGZVaeD0U8poI5CKwbYUTtZl9EVjPpM_VBWbKjIcm6wAgZMdfVtE8O3Z3kZXtDO5cQtR61EAM0A9b0Ao9T8xkbbS1uYBf9yMqwAUtxy21dW7KwLrnFqgWw_6c=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0yrvC82Xw7ChtJBMduwsc1Cu8nZwbM8RlPZaTz_ZMunWHFcULq6BfqTF_Ymls0G5OETEMOkZ1244W9ESDGAu28PxdomLDuN0bg8-Cqn1uf586hRer4j923fPu7hzkNNra0zTcOKfhMSccfalY6Z2LTT-d348x0HQIIJ4mJg8r9opTtf3_wX8WyG1r_iaqB5ih3AKtYyS3nXKre7yx07EroAF-NLgrlZGqHw=="
+      ],
+      "public_debate": [
+        {
+          "point": "Local government groups including the Virginia Association of Counties praised Gov. Spanberger's May 2026 veto, citing county concerns over fiscal mandates and loss of local budgeting authority.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoUczu0LLE5F_zdIHtXh0V0vCVFiD0Az0tIxpC0ZwN8e1fU-51_r3O7VkwhvhYUZxEFugxVMakW4tCtFw5ge_NaQdW4l7i8BgXgRCZdVuIKMHUeWHpOSdv6zwKBzf-CjoZPfW0T-Z5Ns7abvuNTXj5F_zLpH41lTH9E8RTGA_kb9eRKCZI5kpCZQxGYT_f0ujsLyoB5myQa1AOZ3k1abPDA1Z1dm0bbNhF8rNEV0LVEfAUXL6f5WPz7poKxgkAARgv4-sQX1PdI08="
+        },
+        {
+          "point": "Users on r/Virginia debated the May 2026 collective bargaining veto heavily, with labor supporters criticizing Spanberger's veto as a broken pledge while noting AFSCME's local contract wins in opt-in jurisdictions like Arlington and Alexandria.",
+          "source_name": "r/Virginia (Reddit)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKnfma5NipBwp2Nnzy6MCGetIBuK4ew69p_JwGwT6c1y25oJGj_6isYPczrqzVLnPesdSV1wiIM98Soys0J-6S5UA3FogpzD7RIQ7cbWUJGmCI0a2861fRAaEekpopDMyCB4iOXmMbUNQvtKHQq4t0pG626dsOxSnKI5VLJCT7KkFQ3YoAW6crp4vS8-qRpw0iVFwFp7c9vg=="
+        }
+      ],
+      "va_stakes": "AFSCME WFF backed 2025 Virginia Democratic campaigns—giving over $260,000 to Abigail Spanberger alongside contributions to Jay Jones and the House Democratic Caucus—to advance public-sector labor priorities in the General Assembly, most notably statewide public-employee collective bargaining (SB 378 / HB 1263, vetoed by Gov. Spanberger in May 2026) and right-to-work repeal."
+    }
+  ]
+}

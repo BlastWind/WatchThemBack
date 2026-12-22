@@ -1,0 +1,237 @@
+{
+  "batch": 30,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 98304,
+    "output_tokens": 34526,
+    "cache_read_tokens": 337397,
+    "total_tokens": 470227
+  },
+  "funders": [
+    {
+      "behind": "Airbnb, Inc., a publicly traded online lodging marketplace headquartered in San Francisco, California. Its connected federal PAC is AIRBNB INC. PAC (FEC C00731000), while Virginia law also permits direct corporate treasury contributions under the corporate name Airbnb Inc.",
+      "funder_id": "funder-5fd2c76f0f",
+      "gaps_or_uncertainty": "The FEC lead (C00731000) covers Airbnb's federal PAC rather than direct corporate donations in Virginia. No standalone dated 2024–2026 newspaper headline specifically about the 2025 legislative compromise (HB 2383 / SB 1402) surfaced in search results, so legislative details rely on Virginia Association of Counties summaries and legislative records.",
+      "industry": "technology-media",
+      "kind": "business",
+      "name": "Airbnb Inc.",
+      "news": [
+        {
+          "date": "2026-06-08",
+          "headline": "Who paid the $5.6M in outstanding Airbnb, Vrbo taxes in RVA?",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Reporting on Richmond's tax enforcement push and collection of $5.6 million in unpaid short-term rental taxes from operators using platforms such as Airbnb and Vrbo.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs7G8VZoevCTG1yJNfVi4muC9uZQoG9xR74Z-x17QO7_nw8CWsBOoOtkrY1qUsfeCrz5Y9GQUZ6z1TlRKHBqdc1M4tfa6BCqWm8rcehnkrguVrrfb0W3kEdc8bUjZIpLGCllJA85U7HkdeMVd55jNMvZlHRMxm8x4DMG29YNfB92WN4aTtM3Hu5_AWI-hJTP_sW0eNQSkhARRzEQ=="
+        },
+        {
+          "date": "2026-04-08",
+          "headline": "Airbnb where March shooting took place is illegal, records show",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "City records showed a Richmond short-term rental where a March 2026 shooting occurred was operating without a required city permit under primary-residence rules.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLZY7jLYToS5ergbUCfTh_f2f7UqosxGJWDUkvkPPJG55jOJI-Pyls7mz3o30qGr_oDGml4tUPSvtwWwJLs4SG6UYgFAH134Kf6904UKKnt_xVuCgzJek5i29t7vwNDAXg7UfdM9JrZJZsPgpadGvpKAClkF6yOfn2vmzxBQ6irrZhrLNC3c6i2SWuheFNB482D3gArH4xTir1kQ=="
+        }
+      ],
+      "own_case": "Airbnb states that it supports automatic state and local lodging tax collection and \"sensible\" short-term rental rules that let homeowners and renters share their spaces while protecting host address data from non-tax zoning enforcement.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNr8nCjhJgJPGSP51LkouTlY3aMOcekNj5AdIka2W79Euhya9u-27kUDwcQnmTJQ7oyeskEXyIhouo6RLTSlYto9yXq8ID2DFqFn2YclCzTIJv4kdWa6s_-nXjxNB9mUzU0aXr_s6eiC1mv7GiJmkgltx-ODiynEi9jf8XfWwd3TUyqBMba5Lo",
+      "profile": "Airbnb, Inc. operates an online marketplace connecting hosts and travelers for short-term lodging and experiences. Under Virginia tax law, it is regulated as an accommodations intermediary responsible for collecting and remitting state sales and local transient occupancy taxes.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAO1FcqySp24zsMvobk_eM_EZG5CcjP66g2tZ8fa8gVAHYaAPuS49FVQcSE9A6yNI-k6NjEOS2uplH-u_XdnP7x-gKUPT4csQD--rHjG-UwkwRcUds2MI73CDCdh3IUfCOWcfSDt2B",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9borKYWc63DnbpR8iSvbI11QyaYoryIPqO8GMBU_QGszgh6rUFbWnIkrV48q1MYYO87rceLn-dxdccuBvAo_PU0jVAd4LLNP38ejoZvU74-V4XtyXM0sRThT9XckYTieTozfP3LCKcRLsq3O2i-q1ms5SMjWmoJJiV4BPc1bkEVV2sWzUjkqVAYRsXA7h95XAkeJYpYSaPfdRY0g=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs-vF_MD5CzF7g5J0zh6iruDpdz9vJwAVXo-EkSb9BxHZ7yb0InAmhQ1v_xkbnHHTXUyv6hPiRh4HfT2QKzyPQ6daQKLAY_5fhD2yg0UEwdkI_p_aNJK2tKjmwSYmfLV7vkK34lLsw9FlJductyLuEaTIsDpFO7BPTWjkAxZK5r2kre1SOSsmtN19EyvUoZ20Yal6tu_4IShGg4lwUrg=="
+      ],
+      "public_debate": [
+        {
+          "point": "Opposed SB 544 (2024) as eroding local zoning authority over neighborhood density and contrasted the 2025 tax-reporting compromise (HB 2383 / SB 1402) with failed statewide registry bills (HB 1557 / SB 1330) that would have allowed zoning enforcement access.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrbXk7Q2i-xqKWtoo0Lk2diWYIt-V6XP-aT0G7Mwwmq-TZlUgewLjfM6hD2hyLRr8f9e8-HBagG2dQXZZHft8hVwnIqHsuiIrtSRh3JSHDVsqngtyV9FGLVRD2rXcxIRdiPVHI4uDXhcOpW25bH9gGDvGFLZXoG0JYCZ05UClLmwahVq2oK43q-mgEPko2cpObThjCB8mlR-ZSur0ISh05OA=="
+        },
+        {
+          "point": "Commenters criticize unpermitted LLC-operated rentals in residential neighborhoods and complain about slow city enforcement despite automatic lodging tax collection on platforms.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElrcYvBCBgeoHyND9mLU4ZVY2kd0E32ofi9R6GBft9mydK1Z33ARuNsPUUxrOWFIo1j-uwmgiLFoAeij8VMIcVhiPe0A6aAhOS1TaE09UrXPZs7Ixnw9XXFPZl5x6ty8uHG6T2OBCQXYclj4Ng87x7Dq14SgymzANXDoTJ7rZ0uXTfbKZILU6cLw0jFVlhRvPYmASWLh0="
+        },
+        {
+          "point": "Northern Virginia residents debate county occupancy rules, HOA bans on transient rentals, and neighborhood parking and noise impacts.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyOqDCMUI_YoT7VUmnwJwaOuZs5p2GbDOT2sXCGZ4Q8a3Zy8ncoyY0eRFl2EsP73TyAH5nNwNNxWdVDs9iSB2DaiS3ORQr8uNo8Pl1CA5qhgP0b0DwGSCqaLb4ZDnCftFu6yxLL-Z5tQn6PB03rlT-9RsdGTjxOYq09IavfYskvqMvz_qVwZ-i"
+        }
+      ],
+      "va_stakes": "Airbnb lobbied the Virginia General Assembly on HB 1461 and SB 544 (2024), which restricted new local special-use permit requirements for primary-residence short-term rentals, and struck the 2025 HB 2383 / SB 1402 compromise requiring monthly gross-receipts and address reporting solely for local tax auditing while barring sharing with zoning officials and defeating statewide registry bills (HB 1557 / SB 1330)."
+    },
+    {
+      "behind": "Northern Virginia Building Industry Association (NVBIA), which provided $253,054 combined across two donor entries, alongside Sandy Spring Bank ($10,457, listed as \"Sandy Springs Bank\") and regional builders and land-use attorneys including Mark Granville-Smith and David Gill (Wire Gill).",
+      "funder_id": "funder-5056ae115a",
+      "gaps_or_uncertainty": "\"Sandy Springs Bank\" in Virginia campaign finance records appears to be Sandy Spring Bank. Regional news outlets cover Northern Virginia housing bills and data-center land competition extensively, but no standalone 2024–2026 news headline or Reddit discussion specifically naming Nova Build PAC or NVBIA surfaced in searches.",
+      "industry": "real-estate",
+      "kind": "association",
+      "name": "Nova Build PAC",
+      "news": [],
+      "own_case": "NVBIA and Nova Build PAC argue that streamlining permitting, reducing regulatory costs, and modernizing local zoning and building codes are necessary to expand Northern Virginia's housing supply and improve affordability.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzxwF6ZrZX2fl8BqZFkEY2ICJq_uqGTKt9QynIb7t1Ge_ompOuRywXEuNia6M3VdSsxvfXHtQytnnfNMYfR7p-kuBHh95Xz3Gz7AwSkAH6mXgxybem",
+      "profile": "Nova Build PAC (PAC-12-00586) is the Virginia political action committee of the Northern Virginia Building Industry Association (NVBIA), a trade association representing residential builders, developers, and allied trades across Arlington, Alexandria, Fairfax, Loudoun, Prince William, and Fauquier counties.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzxwF6ZrZX2fl8BqZFkEY2ICJq_uqGTKt9QynIb7t1Ge_ompOuRywXEuNia6M3VdSsxvfXHtQytnnfNMYfR7p-kuBHh95Xz3Gz7AwSkAH6mXgxybem",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYudCWue6pr24lGKwxLrOqoPRGIWKTqg_LpwaS18v9oLvec1cUM9HPqkN_y7xTJ5GfOrUe8dwgHW3ov1razDvwGrgvBCvZ8EIs8uYbZkjF2T0QLFuBPkl9VTcIVz4AG8lSgk7YxhXBe_KYfTuXqDwlz7-etbRdITnLYdZGMRU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf4llc2AfeZC8HoUgyY0xPXwE_xKmCdkyXSVuQWOFQ-ziiZ_vGgWHd_u1nLCVt53X5AWlHfQx_VEu7xiUFwRBjZrHjPp33HS5s5cMNzi8pYQ=="
+      ],
+      "public_debate": [],
+      "va_stakes": "NVBIA registers lobbyists in Richmond and works with the Home Builders Association of Virginia on General Assembly housing-supply bills—including 2025–2026 measures on accessory dwelling units (SB 531), manufactured housing zoning (HB 655 / SB 346), and by-right affordable housing on religious land (HB 1279 / SB 388)—while opposing local development impact fees, rent control, and local permitting bottlenecks in Northern Virginia counties."
+    },
+    {
+      "behind": "Private-equity-backed rural internet service provider All Points Broadband, which received a major strategic investment from New York private equity firm Searchlight Capital Partners in July 2021.",
+      "funder_id": "funder-46227187ff",
+      "gaps_or_uncertainty": "Campaign finance records list the donor as \"All Point Broadband Partners, LLC\" (singular \"Point\"), whereas the operating company, website, and VPAP lobbying records use \"All Points Broadband\" (plural \"Points\"); the exact legal relationship between the LLC entity and the operating company was not verified in Virginia SCC records.",
+      "industry": "technology-media",
+      "kind": "business",
+      "name": "All Point Broadband Partners, LLC",
+      "news": [
+        {
+          "date": "2025-05-09",
+          "headline": "Virginia County Near D.C. Terminates Contract with All Points Broadband",
+          "outlet": "Broadband Breakfast",
+          "summary": "Culpeper County ended its $34 million VATI-backed broadband contract with All Points Broadband after years of delays left only one home connected out of roughly 4,300 targeted addresses.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVCtNAbM0pFGfD3qqLT14G6Si_dy0f300tWJEUNfgDLzUtx3kyLVw7gBFVegUiNXQJW26u6ow1G8FOtHSmSXiVBY_JkTPh6peWahuZ2i0v0M3iL5rOHpC6tIGH4BdmEtPtXJoCg4a8dglr_M3nY3H-F80HBb3rySJlgu9lJ-85NBBb97Gx-taPjdLqJkNa0fiEYG-E7PQj02eKq3A="
+        },
+        {
+          "date": "2025-05-05",
+          "headline": "County Terminates Broadband Contract with All Points Broadband Over Delays",
+          "outlet": "Inside Towers",
+          "summary": "Report on Culpeper County issuing a stop-work order and terminating its broadband agreement with All Points Broadband amid utility pole attachment disputes and rising middle-mile lease costs.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4XmicBvQQsb48qsvK4NipoKYk9ubbuN3VZEtK-X3l5dkFy9KWdFxdHiFt7B9UO1sv2c1Z-Xs5LE7NIUYzVHQFHDZtEzsbffJuE5GgDaP7RJuQKo8kkcHAoxrpfr4GxD0dCNSX1ODOeFUFmCOQMOGAgklWOZumhKvbryQ1JXZRCXnfmUKzk1DD6-33jfSS1ujuSSi5d5S4cB-2"
+        }
+      ],
+      "own_case": "All Points Broadband CEO Jimmy Carr stated that utility pole make-ready, permitting, and middle-mile cost obstacles caused deployment delays and argued that Culpeper County's contract termination forfeited state grant funds and private investment as crews were ready to build.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFXFt3pKHoK7c42e36Tph7hVx_-4G-iFeQF-qy36pL6uu3PG8__dWQLPItlNl7PYKjEn5pvyqsN5u8i_B1OrE_OV9A1y5fHiPBv4_3krsQa1bKMzBX6nA4fg0aqUL1",
+      "profile": "All Points Broadband (listed in Virginia campaign finance as All Point Broadband Partners, LLC) is a Virginia-based rural fiber-to-the-home and fixed wireless internet provider backed by private equity firm Searchlight Capital Partners.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWhHUS6ZKDyRv-7l-gd1PYEJomYzwEgr1Q_HF4ODOoF5sbEM1cFK5Xf6pJ9iKJerYKgtGtuTymlY1zK3NEu3Pxdb02GM1ZvlBBP4TqAxckFkAI8wlv6n3e7kytxc4mFDnBhsjUD-4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg9_C-Y48H790WabcMZ49EuDd-NON2PwPAG_y7ZJelcsBL96M7xux1x7vHpxjbed45Gag6RUXFHh4whuHhxzBCpKOqX1cjWQtxyH7Wxr3_sAs0pEugKIPYhcRYvL_Yi1cPiTTUy7_CjGnHcxle1-Vq92uE-PpQ",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFye4CIRhz31aPa0wFVU5ANTzMFWPwe6SjqswSGJ8mq2xcCsvk2n3cbuJ-BcRFmXD2J5_1TJFfW8NFJvZNmJBY1dWHITEippzt7WP94pKCx5Hrb0bMOar2P-wNpClfVsog58afLtd5o6w=="
+      ],
+      "public_debate": [
+        {
+          "point": "December 2024 legislative audit documented widespread delays across 2022 VATI broadband grants driven by utility pole make-ready disputes and rising costs, preceding DHCD \"High Risk\" monitoring of multiple All Points Broadband projects.",
+          "source_name": "Joint Legislative Audit and Review Commission (JLARC)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFye4CIRhz31aPa0wFVU5ANTzMFWPwe6SjqswSGJ8mq2xcCsvk2n3cbuJ-BcRFmXD2J5_1TJFfW8NFJvZNmJBY1dWHITEippzt7WP94pKCx5Hrb0bMOar2P-wNpClfVsog58afLtd5o6w=="
+        },
+        {
+          "point": "Rural Virginia residents compile DHCD VATI performance reports and audit APB's address checker across Northern Shenandoah Valley counties, criticizing missed deadlines and continued federal BEAD funding despite \"High Risk\" VATI ratings.",
+          "source_name": "r/Virginia & r/AllPointsBroadband",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaW2Ktud5MO7EybEkT6dcifg8ytIXpRWpjivRHJM-UR0IA4B97TwwRJpW9L6AFfRu3B5tRdnFQm1VOV5MChmvnM5WqwbhBscMZxgF-aaPp2XXiNuQemg6hfcBRE_U1rLGXd9k6RHnN0RDrP1vRHTl6lc2j8RlxidmhJ11I1A6ecePl1SHqfm-BcwI2PGMwir24jLiT2sh_XBGD6HeGHhQ="
+        }
+      ],
+      "va_stakes": "All Points Broadband retains Richmond lobbying firms (including Dogtowne Consulting and Gentry Locke) on broadband deployment and relies on state Virginia Telecommunication Initiative (VATI) and federal BEAD/ARPA subsidies; its 2022 VATI project delays contributed to the General Assembly creating the $30 million Virginia Make Ready Initiative in 2024 to subsidize utility pole attachment costs."
+    },
+    {
+      "behind": "Tenaska Virginia Partners, L.P., an energy partnership managed by Omaha-based independent power producer Tenaska (35% stake), with equity partners Tyr Energy (17.5%), JERA Americas (17.5%), John Hancock Life Insurance (15%), and J-POWER USA Development (15%).",
+      "funder_id": "funder-0efdbead91",
+      "gaps_or_uncertainty": "The donor string \"Tenaska Virginia Partners,\" has a trailing comma indicating truncation of \"Tenaska Virginia Partners, L.P.\" The proposed Expedition Generating Station expansion is being developed via Tenaska affiliate Expedition Generation Holdings, and JERA announced a partial portfolio equity transfer in September 2025 whose final post-transfer ownership split was not independently audited.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Tenaska Virginia Partners,",
+      "news": [
+        {
+          "date": "2026-08-13",
+          "headline": "Tenaska changes, data center debate dominate supervisors' return",
+          "outlet": "Fluvanna Review",
+          "summary": "Coverage of Fluvanna County Board of Supervisors discussions on changes to Tenaska's proposed gas plant and broader regional data-center energy demands.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJa8AwT4jkeaRdNYsaa6lJ8qrprkla1vVq9KOSaAuj-7BfGwkdF6b3PRht-AiDLHXCaNCLzNfXho8MUxTEXu-nSczGMoiMhEUc0uTZUco8dw36H2J7WymLGYUu9eBrm5gUnPy6ioqWMHkirNx1riN3zSB0ZJmK-wTxeNUuUguG4a_dplt5Dm9qMaeWtYPTsvdLRW2fi_JYpw=="
+        },
+        {
+          "date": "2026-03-20",
+          "headline": "A Gas Plant Proposal for Rural Virginia Gets Local Land Use Approval",
+          "outlet": "Inside Climate News",
+          "summary": "Fluvanna County supervisors voted 4–1 to approve land-use permits for Tenaska's proposed 1.5-gigawatt Expedition Generating Station over community and environmental objections.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3vbRLMqnL9oz445nieejOdlW1Tpd1xCsMb0ScmIZaIYCLGGm1KmaXX2OTQM2wxdu36i041s9MoHXgkiluX43XliMjf3r-RiOFUH5lSndiAH3Vsjof3EQ5ogicIrt31K7X_yvZXqi4EUWHZreMTN0zvxiQ7RVL2JWzd2AQmZVfPJivoiXPtvNfsxfJog=="
+        },
+        {
+          "date": "2026-03-20",
+          "headline": "Fluvanna County green-lights new power plant despite health risks",
+          "outlet": "The Daily Progress",
+          "summary": "Report on Fluvanna County approving Tenaska's proposed gas plant after debate comparing projected local tax revenues with air-pollution health impact estimates.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4Hbs1mDDsEy_iT1QTCVa61s2xAib4D1THOGgnNuyE-_fQGYG26cFmIzRohaA3L1dEm_qIw14h-J8dwsEdIir59-ahmWgQM8dzeCOd7Ib5Kf0tsAFudZN2zLQOB3qruY9A9LM1MtqB0jjS7yvu47hTxIwCDT3U9TDJZh0j-zDyyVlwGBuKlDBsxbkVLLU1soyjbaY3JxxLncXn5aRePd8q"
+        },
+        {
+          "date": "2025-10-01",
+          "headline": "Fluvanna County considers another gas-burning power plant",
+          "outlet": "WVTF",
+          "summary": "Public radio report on resident concerns over air emissions, water usage, and data-center electricity demand driving Tenaska's Fluvanna expansion plan.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkJlmekRhEQaOC_JsHwWWrhhvVno1vuCTUjc13J5Jbm5_Y6AzEyMqsr4I2aqOavv8msem8Q_dwda3NmsnZDfb6jO6GhU9l_JnIxwDxYT-9k21iMi-E8ZuN2NcjynHWAGWCEIF_s5QNJOawkvFcCV3ZrXRc6XGQeqFRGNBaFXgH_lwfliBkKzYxyBLpdNOlc0h-A_5f"
+        }
+      ],
+      "own_case": "Tenaska argues its PJM-fast-tracked Expedition Generating Station is needed for grid reliability amid data-center electricity growth and would generate an estimated $247.7 million in county tax revenue over 30 years alongside a $5 million Good Neighbor Fund and a 350-acre conservation easement.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUUx9s8Ik6oVMEIRoNDbV23uuQbdNUjvtnwZsffta9U4YgQg9-_7Y1jn8VnuPTbp8ObXCz3b2tZJP-gVMZkI2uQUmND0X4LVbn_ArrcZ5L8jp1f30ki7gMYG2lmPGviRcJ37Y2xZcyFA8Ctf-IPF9dTIkoJI-xmNE2o-MeNrIaEOXUlvb2m_G0CGO7zYxR4hjgcCiIMViu",
+      "profile": "Tenaska Virginia Partners, L.P. owns the 940-megawatt natural gas-fired Tenaska Virginia Generating Station near Scottsville in Fluvanna County, operating since 2004. Through affiliate Expedition Generation Holdings, Tenaska is proposing an adjacent $2 billion, 1.5-gigawatt gas-fired plant called the Expedition Generating Station.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6ND0HXNRwiYJMSCRbCcUlifgyYA1Jg07ZxOo2x8DppW_HzjmcabYI9HwptUbTC9ExiKzulA_4Y3QwJM3FKclzGY94SgJPGWl5fojTuEgx6L3HUHXuc6x2",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSxiYDWhsGE_wT9xF6c2lydvt-x9S3_vycIFGWqHkSOZSVCBitl2gCuwyZhIE20DFXLeYkVsnAeEbll8oywuxyOxjXrN-ha9osWt3uPMEprOgTR8hFeZF14S6gpg-GPWhgU4J5iXj3OwMa",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTC7K9Caoj4hwWa-59wXiRpohmpdiN8qowFJQglhOIxrJNMwBBYpmmgNc5nMEgVUoFVjoagF95yhWo-JjksWkqijEwiwUEqR29AVqqwgfJYuCXpC1_HMm6QzBcSYxOpxPyZNuPmjPqTwIJKe32q71pjzz53BwwHkpqZ1jISzzZeCYX9VL8y15lVC1WkejVECaOx_aRvJJ9q8zG7R_VnM6B3cKJJJPewG3hXuCnFIzBgITseNQchR6usQ=="
+      ],
+      "public_debate": [
+        {
+          "point": "Filed a Fluvanna County Circuit Court lawsuit on behalf of local residents challenging the March 2026 special-use permit approval and contesting the plant before the State Corporation Commission.",
+          "source_name": "Southern Environmental Law Center (SELC)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTC7K9Caoj4hwWa-59wXiRpohmpdiN8qowFJQglhOIxrJNMwBBYpmmgNc5nMEgVUoFVjoagF95yhWo-JjksWkqijEwiwUEqR29AVqqwgfJYuCXpC1_HMm6QzBcSYxOpxPyZNuPmjPqTwIJKe32q71pjzz53BwwHkpqZ1jISzzZeCYX9VL8y15lVC1WkejVECaOx_aRvJJ9q8zG7R_VnM6B3cKJJJPewG3hXuCnFIzBgITseNQchR6usQ=="
+        },
+        {
+          "point": "Local coalition and SCC Case PUR-2026-00102 commenters cite a Harvard-affiliated Dominici Lab health study projecting higher PM2.5 and ozone pollution, traffic near schools, and strain on local fractured-bedrock aquifers.",
+          "source_name": "Fluvanna Horizons Alliance / SCC Case PUR-2026-00102 Public Comments",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiRPZpNTK2kID7GMoRgBXZt6_HB8jFRU-4h-Q8sIFd_QO4jigJw19xQeRGyuM2Nzhb61S4ZPUVAlqtquadZq1LlfmdcFaF-dK2Tvzs0IWIq7sGu91SIUykvI4KGhvLnK0ALsaB0X3-oZZnNWBxWwLaCttubrCbODUvIQBpxiqU3rMZp9kW"
+        },
+        {
+          "point": "Opposed comprehensive-plan accord and raised environmental and land-use objections during Fluvanna Planning Commission and county permitting reviews.",
+          "source_name": "Piedmont Environmental Council (PEC)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPV8rwlbCD_4QI2EKkh-4RyLggNZCZcVQmpomzKctkZwxTqRoJIhcAxnU9T9-uoCXk_fwrNI1qVNfPwaoprQgW8H1d_Ec7exkTF6dBrjy2SGoWLtg4JWmf1cKHsyYoztx4EezTCDKOfHjrpw5fcet3UomwiEnyQTbve1riyjJ5OkOJOP892kfG6F26lglBd8R5wR3lA0kKuArkpMJcs6UUOYPZt2wu-g=="
+        }
+      ],
+      "va_stakes": "Tenaska retains Richmond lobbyists (Old Dominion Public Affairs) and is seeking state and local permits for its proposed 1.5-gigawatt Expedition Generating Station, including a State Corporation Commission Certificate of Public Convenience and Necessity (Case PUR-2026-00102), a Virginia DEQ air permit filed in April 2026, and Fluvanna County land-use approvals granted 4–1 in March 2026 and appealed in court."
+    },
+    {
+      "behind": "Unclear from public sources; campaign finance portals index Moldovan American PAC in Virginia Beach, Virginia, without publicly surfacing its individual founders, officers, or underlying donors.",
+      "funder_id": "funder-7477ac08d5",
+      "gaps_or_uncertainty": "Public web search results and VPAP/Transparency USA summaries do not list the treasurer, founders, or contributors funding Moldovan American PAC, nor any lobbying registration or news coverage. Checking itemized Schedule A filings directly in the Virginia Department of Elections portal is needed to determine who bankrolls it.",
+      "industry": "unclear",
+      "kind": "unclear",
+      "name": "Moldovan American PAC",
+      "news": [],
+      "own_case": "No public website, press release, or policy platform was found for Moldovan American PAC in public sources.",
+      "own_case_url": "",
+      "profile": "Moldovan American PAC is a political action committee based in Virginia Beach, Virginia. Public campaign finance disclosures record $75,250 in Virginia contributions during 2024–2026, including $75,000 to campaign committees of Republican Lt. Gov. and gubernatorial candidate Winsome Earle-Sears.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfsk17cxhJNeCwW7-vI-z7te_TRaA0U3dCP_S8x2NFqFPcmj3GuEtPgYf8zjEQgOJgCJ8KZKxxrN8T1S8jJWX1Rase8b0N_S6Ftp-cZ3cnlLLeFJB4JHQ1DX6RirRLXyNe99VPAo42px3WHLhSr1maIJLGbMtbbgCu",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYmLDKHoBhi0Tjhp78MvIeOZ_kVhNHkrRTNkDLbsHhBbUEYdaLF7_nxr8VJyvZlh4Z-OYvXVgjvnv0a61-N6ki14miSU5tnCdPmLofXhvqEwDqSMzbrzMfsGD_Fnb5xJoLyHThAc6ruw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZZp9_UwL0PXY54seqGiMPMSIq8aixU74JH4j4aJ9lsuLAxxY-FRVuzkPuQHp5SuLW-qLwOOjlSPyaAaooa3tATIaDELym_ZLxPACdYo3eG67my0zmciB36N3X1yfFrQkhIevIdt11Lgu9TnYhM1cqrHbWZqyfkFRvRNX_syE_sRrg7m7WCw2yvUOnVF49xZHqbx0="
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific Virginia legislation, lobbying client registration, or state regulatory proceeding is documented for Moldovan American PAC in public sources beyond its campaign contributions to Winsome Earle-Sears's statewide campaigns."
+    },
+    {
+      "behind": "Virginia House Democratic Caucus, the official legislative caucus campaign committee of House Democrats, funded by individual donors, leadership PACs, labor unions, corporate contributors, and joint fundraising committees such as the Commonwealth Victory Fund.",
+      "funder_id": "funder-bdb74d4bf9",
+      "gaps_or_uncertainty": "The donor entry appears as the unflagged acronym \"VHDC\" ($75,000); campaign finance databases (VPAP, LocalCandidates, StateNavigate) identify \"VHDC\" / \"Vhdc\" as the Virginia House Democratic Caucus and record $75,000 caucus transfers under that label, though without the underlying Virginia Department of Elections filing record it cannot be 100% ruled out that an unrelated entity shares those initials.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "VHDC",
+      "news": [],
+      "own_case": "The Virginia House Democratic Caucus states its goal is electing and protecting a Democratic majority in the House of Delegates to pass measures on minimum wage increases, paid leave, housing affordability and tenant protections, reproductive rights, and energy efficiency standards.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOp-r2nMH4YluCc7OOCUm6cg40rvIOCcyTQBi93IDLMNyEMDsX3UaoqpXgYvQ_Ha1kZjhX3jHFo7ej29J-Hdvw6Dmfm3ad_QJKo7PPWY1E-3qUccVkuhJNByV5tB5mJTX2RORxEla5OAfApkMiUciYjwm1_BXs1P3szMwNZd4Z-XdOEmjBUCKhvHqK03j9DWLGEQKporReXfyPTppWStH-QjpQ_suRdtaXrcP_8wP9aA==",
+      "profile": "VHDC is the campaign finance abbreviation for the Virginia House Democratic Caucus, the official political committee working to elect Democratic candidates to the Virginia House of Delegates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFxyhlCCVi0DQstB6HtQt_V7bQJTCshyLb9J_1fEJ4-MHaq2Ki3jr8IaDigFXImVT3EhgQuCFIxPhlumxbNV0PPjgFU7HSCV1TKr_WLtHo_kXOKIThrwba5BTGSx2otRs_088JSwwi0xN0ElaFw1QzcvO7-NrWknsAfjZIjqzcfCI1",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWlqsD1nhIxxIT6-Cm_h9C3wuAxxNaxe51vmTGpCNY_y3WsP5lwUu4fadtzb8ZA5fZV2GiAGvqvVP0MQpkD9oY0JThVcgBmkTRcuVEn1X8jnsxRsdTeZXNRfFp30KwhjDgyipsSHYresfmKqbqygAKXHGTssE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3QVEXet4olp5_0TPi5dPY4ofJRgA2GziN56h19crmZ16LTEjsLdwCuVxtDYk85uvd7uDg4wtyUVMg3XL9A6Tgc1pyKsLwbBuJSMSX4OTnlaMDXzjA2kCyAzM0jolPHEg0ntYp3XyaoTKuhcdx7_Bx-BlZlcUstuw7qmaA35sqSJE="
+      ],
+      "public_debate": [],
+      "va_stakes": "As a legislative caucus committee, the Virginia House Democratic Caucus distributes campaign contributions—including $75,000 transfers logged under \"VHDC\"—to House of Delegates candidates and employs legislative staff to coordinate House Democrats' priorities in the General Assembly."
+    }
+  ]
+}

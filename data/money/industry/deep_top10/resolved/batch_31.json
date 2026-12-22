@@ -1,0 +1,273 @@
+{
+  "batch": 31,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 90601,
+    "output_tokens": 31170,
+    "cache_read_tokens": 292306,
+    "total_tokens": 414077
+  },
+  "funders": [
+    {
+      "behind": "Founded in early 2021 by conservative Virginia Military Institute (VMI) alumni led by chairman Matt Daniel (Class of 1985) and bankrolled largely by wealthy alumni and business donors—led in 2024–2026 Virginia filings by Thomas E. (\"Teddy\") Gottwald (CEO of NewMarket Corp, $100,000 across two donor entries), George Halages (Archer Seal, $21,472), Charles Luck IV (Luck Companies, $20,834), and Margaret Hayes ($20,000).",
+      "funder_id": "funder-c9b0ba3797",
+      "gaps_or_uncertainty": "The phrase \"Spirit of VMI\" is also used rhetorically by VMI officials and alumni unrelated to the PAC, though PAC-21-00005 is legally independent from VMI. Itemized 2025–2026 candidate-by-candidate disbursements beyond the aggregate $75,000 figure and top donors were not retrieved.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Spirit of VMI PAC",
+      "news": [
+        {
+          "date": "2026-01-21",
+          "headline": "Virginia Democrats target VMI funding after anti-DEI push",
+          "outlet": "The Washington Post",
+          "summary": "Reports on Virginia Democratic legislative proposals scrutinizing VMI's state funding following an anti-DEI shift at the institute backed by conservative alumni including The Spirit of VMI PAC.",
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/01/20/vmi-state-funding-confederacy-sexism/"
+        },
+        {
+          "date": "2023-06-01",
+          "headline": "VMI chief diversity officer Jamica Love resigns amid alumni DEI war",
+          "outlet": "The Washington Post",
+          "summary": "Covers the resignation of VMI's chief diversity officer following sustained pressure from conservative alumni and The Spirit of VMI PAC against the school's DEI programs.",
+          "url": "https://www.washingtonpost.com/education/2023/06/01/vmi-jamica-love-resigns-dei/"
+        },
+        {
+          "date": "2023-02-21",
+          "headline": "VMI classmates Cedric Wins and Matt Daniel war over military college",
+          "outlet": "The Washington Post",
+          "summary": "Profiles the founding of The Spirit of VMI PAC by Matt Daniel and its public clashes with former classmate and then-Superintendent Maj. Gen. Cedric T. Wins over cultural and governance changes at VMI.",
+          "url": "https://www.washingtonpost.com/education/2023/02/21/vmi-cedric-wins-matt-daniel-dei/"
+        }
+      ],
+      "own_case": "The Spirit of VMI PAC states that it works to preserve VMI's five core pillars—the Honor Code, Regimental System, Class System, Ratline, and undergraduate education—and protect the institute from DEI programs and outside political interference.",
+      "own_case_url": "https://www.thespiritofvmi.org/",
+      "profile": "An independent Virginia single-issue political action committee (PAC-21-00005), legally separate from VMI and its official alumni agencies, formed by alumni, parents, and supporters to defend VMI's traditional military system and oppose diversity, equity, and inclusion (DEI) initiatives.",
+      "profile_sources": [
+        "https://www.thespiritofvmi.org/",
+        "https://www.vpap.org/committees/374304/the-spirit-of-vmi-pac/",
+        "https://www.vmi.edu/vmi-bov-elects-new-president/"
+      ],
+      "public_debate": [
+        {
+          "point": "Reporting notes that the PAC's anti-DEI campaigns and governance push deepened divisions among VMI alumni and drew criticism from reform supporters who view its efforts as resistance to cultural change following the 2020 state racism investigation.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://cardinalnews.org/2024/02/16/vmi-alumni-association-suspends-members-who-it-says-misused-thousands-of-email-addresses/"
+        },
+        {
+          "point": "Conservative Virginia commentary on Bacon's Rebellion has supported the traditionalist alumni effort to reshape VMI's Board of Visitors and roll back policies instituted under former Superintendent Cedric Wins.",
+          "source_name": "Bacon's Rebellion",
+          "source_type": "op-ed",
+          "url": "https://www.baconsrebellion.com/a-more-politically-diverse-board-for-vmi/"
+        },
+        {
+          "point": "In Reddit discussions on VMI's direction, some current cadets have expressed frustration that outside political groups and state-level culture-war narratives co-opt and speak over students' day-to-day experiences.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1qj73an/female_cadet_at_vmi_my_reality_within_the_corps/"
+        }
+      ],
+      "va_stakes": "The PAC backs General Assembly and statewide candidates aligned with preserving VMI's state funding, resisting bills altering VMI's independent Board of Visitors structure (such as 2026's HB 1374), blocking DEI-related budget mandates, and shaping gubernatorial BOV appointments—where major PAC donor Thomas Gottwald served as board president during leadership transitions after the 2025 non-renewal of Superintendent Cedric Wins."
+    },
+    {
+      "behind": "Privately held, fourth-generation family-owned manufacturing corporation headquartered in Mundelein, Illinois, chaired by Barry MacLean and led by President and CEO Duncan MacLean.",
+      "funder_id": "funder-f33c48385b",
+      "gaps_or_uncertainty": "Public campaign finance records via VPAP document MacLean-Fogg Company's $75,000 gift to Winsome Earle-Sears and $100,000 to Winsome PAC, and search results also referenced campaign-finance coverage on 13NewsNow and Virginia Scope without returning exact headlines or publication dates. No Virginia lobbying registration or public rationale for the out-of-state manufacturer's contributions was found, and its Virginia operational tie via minority-owned MacLean Power Systems (owner of Lynchburg-based Delta Star) is indirect.",
+      "industry": "manufacturing",
+      "kind": "business",
+      "name": "MacLean-Fogg Company",
+      "news": [],
+      "own_case": "MacLean-Fogg Company has no documented public policy statement regarding Virginia state legislation or regulation.",
+      "own_case_url": "",
+      "profile": "A Mundelein, Illinois-based industrial manufacturing company founded in 1925 that produces engineered fasteners and components, and holds a minority stake in utility hardware maker MacLean Power Systems (owner of Lynchburg, Virginia-based transformer manufacturer Delta Star, Inc.).",
+      "profile_sources": [
+        "https://macleanfogg.com/news/duncan-maclean-becomes-fourth-generation-leader-of-maclean-fogg/",
+        "https://www.macleanpower.com/mps-and-ds",
+        "https://www.vpap.org/committees/509586/top_donors/"
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific Virginia General Assembly lobbying or state regulatory proceeding involving MacLean-Fogg Company itself is documented in public sources; state campaign finance disclosures show the Illinois company contributed $75,000 to Republican Lt. Gov. Winsome Earle-Sears's campaign and $100,000 to her Winsome PAC, while minority-held affiliate MacLean Power Systems owns Lynchburg manufacturer Delta Star."
+    },
+    {
+      "behind": "Virginia PAC of JBG SMITH Properties (NYSE: JBGS), a publicly traded Bethesda, Maryland-based real estate investment trust (REIT) led by CEO Matt Kelly that serves as master developer of National Landing in Arlington and major sites in Potomac Yard (Alexandria) and Tysons.",
+      "funder_id": "funder-815e52b812",
+      "gaps_or_uncertainty": "Search results did not return an itemized recipient breakdown or state PAC ID specifically under the name \"JBG Smith Builds VA,\" so Virginia stakes and news reflect the parent company JBG SMITH Properties's documented legislative and land-use battles; additionally, exact 2024 headlines for the March 2024 arena collapse articles were not retrieved verbatim alongside their URLs.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "JBG Smith Builds VA",
+      "news": [
+        {
+          "date": "2025-12-15",
+          "headline": "New Old Town affordable housing building and 640-unit Potomac Yard project receive approval",
+          "outlet": "ALXnow",
+          "summary": "Reports the Alexandria City Council's unanimous approval of JBG SMITH's 640-unit mixed-use residential redevelopment on the remaining southern Potomac Yard parcels.",
+          "url": "https://www.alxnow.com/2025/12/15/new-old-town-affordable-housing-building-and-640-unit-potomac-yard-project-receive-approval/"
+        },
+        {
+          "date": "2025-09-24",
+          "headline": "Developer donates Potomac Yard land for 88-unit affordable housing project",
+          "outlet": "ALXnow",
+          "summary": "Covers JBG SMITH's agreement to donate a 0.55-acre parcel at 601 E. Glebe Road to Wesley Housing for an 88-unit affordable apartment building as part of its Potomac Yard buildout.",
+          "url": "https://www.alxnow.com/2025/09/24/developer-donates-potomac-yard-land-for-88-unit-affordable-housing-project/"
+        },
+        {
+          "date": "2025-08-06",
+          "headline": "JBG Smith revises Potomac Yard plans for mixed-use development",
+          "outlet": "Alexandria Times",
+          "summary": "Details JBG SMITH's revised residential and ground-floor retail plans in Potomac Yard following the collapse of the 2024 sports arena proposal.",
+          "url": "https://alextimes.com/local-news/jbg-smith-revises-potomac-yard-plans-for-mixed-use-development/"
+        },
+        {
+          "date": "2024-12-12",
+          "headline": "JBG Smith announces 750-unit residential developments in Potomac Yard",
+          "outlet": "ALXnow",
+          "summary": "Covers JBG SMITH's initial December 2024 pivot toward a multi-hundred-unit transit-oriented housing plan in southern Potomac Yard after the arena deal fell through.",
+          "url": "https://www.alxnow.com/2024/12/12/jbg-smith-announces-750-unit-residential-developments-in-potomac-yard/"
+        }
+      ],
+      "own_case": "After the March 2024 collapse of the Potomac Yard arena bill in the General Assembly, JBG SMITH CEO Matt Kelly publicly attributed the failure to partisan politics, special-interest interference, and alleged pay-to-play dynamics in the legislature, while framing subsequent Potomac Yard and Tysons projects as transit-oriented housing investments.",
+      "own_case_url": "https://www.businesswire.com/news/home/20240327931613/en/JBG-SMITH-Releases-Statement-on-Potomac-Yard-Entertainment-District-Proposal",
+      "profile": "The Virginia political action committee of JBG SMITH Properties, a major Washington-area real estate investment trust and commercial and residential developer with extensive holdings across Northern Virginia, including National Landing and Potomac Yard.",
+      "profile_sources": [
+        "https://www.sec.gov/Archives/edgar/data/1689796/000110465926016450/jbgs-20251231x10k.htm",
+        "https://www.alxnow.com/2024/03/28/jbg-smith-blames-tysons-casino-conspiracy-for-derailing-potomac-yard-deal/",
+        "https://www.pcrehomes.com/blog/jbg-smith-tysons-dulles-plaza-apartments-proposal-2026/"
+      ],
+      "public_debate": [
+        {
+          "point": "Reporting citing leaked financial studies by JPMorgan and MuniCap documented that the JBG SMITH-anchored Potomac Yard arena deal relied on roughly $1.35 billion in public debt and subsidies and optimistic hotel and parking assumptions, driving Senate opposition over taxpayer risk.",
+          "source_name": "The Washington Post",
+          "source_type": "news-analysis",
+          "url": "https://www.washingtonpost.com/dc-md-va/2023/12/15/capitals-wizards-potomac-yard-arena-finances-virginia-dc/"
+        },
+        {
+          "point": "Northern Virginia residents on Reddit regularly debate JBG SMITH's master development of National Landing around Amazon HQ2, neighborhood density changes, and stalled or converted commercial properties.",
+          "source_name": "r/SecurityAnalysis",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/SecurityAnalysis/comments/rpp4m9/anybody_have_thoughts_on_jbg_smith/"
+        }
+      ],
+      "va_stakes": "JBG SMITH sought General Assembly legislation in 2024 to create a state sports authority and bond financing for a proposed $2 billion Potomac Yard arena and entertainment district on its Alexandria site (blocked in the state Senate), and holds major local zoning and office-to-residential conversion stakes in Alexandria (640-unit Potomac Yard plan), Arlington (2200 Crystal Drive), and Fairfax County (Tysons Dulles Plaza)."
+    },
+    {
+      "behind": "The International Brotherhood of Electrical Workers (IBEW), whose Virginia campaign giving and advocacy operate through the national IBEW PAC Voluntary Fund (FEC ID C00027342) and regional Virginia locals such as Local 26 (Northern Virginia/D.C.) and Local 666 (Richmond). The provided IRS ProPublica lead (EIN 994564982, 501(c)(5), PA) did not match in search and does not appear to be the Virginia donor committee.",
+      "funder_id": "funder-bf91d2282b",
+      "gaps_or_uncertainty": "The reported funder name \"IBEW\" does not specify which exact filing committee—such as the national IBEW PAC Voluntary Fund, IBEW PAC Educational Fund, or a regional local like Local 26 or Local 666—accounted for the $74,000 in Virginia contributions. The provided IRS ProPublica lead (994564982, PA) could not be verified in ProPublica search results and appears to be a false-positive or unrelated out-of-state lead.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "IBEW",
+      "news": [
+        {
+          "date": "2026-02-27",
+          "headline": "Proposal to eliminate data center tax break creates strange bedfellows in Virginia",
+          "outlet": "WVTF (Radio IQ)",
+          "summary": "Reports that IBEW Local 26 joined data center industry lobbyists in opposing a General Assembly proposal to end Virginia's data center equipment sales tax exemption, citing tens of millions of union electrical work hours.",
+          "url": "https://www.wvtf.org/news/2026-02-27/proposal-to-eliminate-data-center-tax-break-creates-strange-bedfellows-in-virginia"
+        }
+      ],
+      "own_case": "IBEW leaders argue to Virginia lawmakers and city councils that preserving data center tax incentives, enacting municipal prevailing wage ordinances, and expanding public-sector collective bargaining protect high-paying local electrician jobs and combat wage theft and worker misclassification.",
+      "own_case_url": "https://ibew.org/richmond-va-passes-prevailing-wage-after-ibew-building-trades-campaign/",
+      "profile": "Political action funds of the International Brotherhood of Electrical Workers, a labor union representing unionized electricians, utility workers, and apprentices across construction, grid infrastructure, and energy projects in Virginia.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00027342/",
+        "https://www.vpap.org/donors/130187-intl-brotherhood-of-electrical-workers/",
+        "https://www.wvtf.org/news/2026-02-27/proposal-to-eliminate-data-center-tax-break-creates-strange-bedfellows-in-virginia"
+      ],
+      "public_debate": [
+        {
+          "point": "Conservation and consumer groups such as the Piedmont Environmental Council have urged the General Assembly to end or condition Virginia's data center tax exemptions and tighten grid and water oversight, clashing with tech groups and IBEW Local 26.",
+          "source_name": "Piedmont Environmental Council",
+          "source_type": "watchdog",
+          "url": "https://www.pecva.org/work/energy-work/data-centers/a-renewed-call-to-pass-data-center-reform-legislation/"
+        },
+        {
+          "point": "Reporting notes sharp legislative conflict between labor unions pushing to repeal Virginia's right-to-work law and business groups such as the Virginia Chamber of Commerce warning of adverse economic effects.",
+          "source_name": "WVTF (Radio IQ)",
+          "source_type": "news-analysis",
+          "url": "https://www.wvtf.org/news/2025-11-21/virginias-right-to-work-law-could-be-a-big-point-of-discussion-in-the-upcoming-session"
+        }
+      ],
+      "va_stakes": "IBEW locals and PACs lobby the General Assembly to preserve data center equipment sales-tax exemptions that drive electrical construction hours, expand public-sector collective bargaining (such as vetoed 2025 HB 2764) and municipal prevailing wage ordinances (e.g., Richmond), repeal Virginia's right-to-work law, and attach union labor standards to grid and clean-energy buildouts."
+    },
+    {
+      "behind": "Founded in 2017 by tech executives Shashikant (\"Shashi\") and Margaret Gupta (formerly of Apex CoVantage) and bankrolled by major individual Democratic donors—led in 2024–2026 Virginia filings by retired donor Thomson M. Hirst ($155,000), Margaret Gupta ($105,000), real-estate developer and Catalist chairman Albert J. Dwoskin ($105,000), Lawrence Halff ($100,000), and Charles Windham ($100,000).",
+      "funder_id": "funder-6bd8e7888d",
+      "gaps_or_uncertainty": "No 2024–2026 Virginia news articles with verifiable headlines and dates specifically covering WinVirginia were found in search; most coverage focuses on its 2017–2023 cycles. Because WinVirginia is an independent donor-funded PAC rather than an official party or caucus committee, yet its sole stated mission is winning Democratic majorities in the General Assembly, its industry sits on the boundary between `party-candidate` and `multi-issue`.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "WinVirginia",
+      "news": [],
+      "own_case": "WinVirginia states that it applies a data-driven, return-on-investment funding model—with board members separately covering overhead so donor contributions flow directly to candidates and caucuses—to elect and sustain Democratic majorities in the Virginia General Assembly.",
+      "own_case_url": "https://www.winvirginia.org/",
+      "profile": "A Virginia political action committee (PAC-17-00392) and 527 organization founded in 2017 to recruit, train, and fund Democratic candidates for the Virginia House of Delegates and State Senate.",
+      "profile_sources": [
+        "https://www.winvirginia.org/our-story",
+        "https://www.vpap.org/committees/294905/win-virginia/",
+        "https://www.influencewatch.org/political-party/win-virginia/"
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog profile documents WinVirginia as a major left-of-center PAC backed by high-dollar individual donors including the Guptas, Thomson Hirst, and Catalist chairman Albert Dwoskin, channeling funding into flipping and holding Democratic legislative seats.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://www.influencewatch.org/political-party/win-virginia/"
+        }
+      ],
+      "va_stakes": "Rather than lobbying for a single industry's legislation, WinVirginia focuses on electoral control of the Virginia General Assembly—pooling funds from wealthy individual donors (including retired backers Thomson Hirst, Lawrence Halff, and Charles Windham, real-estate developer Albert Dwoskin, and IT executive Margaret Gupta) to support Democratic legislative campaigns and caucuses."
+    },
+    {
+      "behind": "Strata Clean Energy LLC (formerly Strata Solar LLC), a Durham, North Carolina-based utility-scale solar and energy storage developer, builder, and independent power producer founded and led by CEO Markus Wilhelm (with co-founder Cathy Wilhelm), backed by institutional financing including Blackstone Credit.",
+      "funder_id": "funder-80e4fb5bee",
+      "gaps_or_uncertainty": "The reported donor name \"Strata Solar LLC\" reflects the company's prior name before rebranding to Strata Clean Energy LLC; while VPAP records its registration to lobby on utility-scale solar before the General Assembly, specific bill numbers lobbied by Strata were not itemized in search results.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Strata Solar LLC",
+      "news": [
+        {
+          "date": "2026-04",
+          "headline": "Planners deny Strata Solar plan— for the fourth time",
+          "outlet": "Culpeper Star-Exponent",
+          "summary": "Reports that Culpeper County planning officials rejected Strata's revised solar application for a fourth time before the developer withdrew the proposal.",
+          "url": "https://starexponent.com/news/local/government-politics/article_20341cb3-23aa-4cb2-9448-b534128c3dd4.html"
+        },
+        {
+          "date": "2026-03-01",
+          "headline": "Strata Clean Energy slashes Culpeper solar project in half",
+          "outlet": "Culpeper Star-Exponent",
+          "summary": "Covers Strata Clean Energy's decision to halve the size of its proposed Culpeper County solar facility in an effort to overcome local planning opposition.",
+          "url": "https://starexponent.com/news/local/business/article_5d4e9921-8278-4aeb-a597-127c4c89f4ff.html"
+        },
+        {
+          "date": "2025-12-15",
+          "headline": "Solar farms OK'd for two closed landfills along city's eastern border",
+          "outlet": "Richmond BizSense",
+          "summary": "Notes that Hanover County supervisors rejected a 250-acre solar farm proposed by Strata Clean Energy while approving solar projects on closed landfill sites near Richmond.",
+          "url": "https://richmondbizsense.com/2025/12/15/solar-farms-okd-for-two-closed-landfills-along-citys-eastern-border/"
+        }
+      ],
+      "own_case": "Strata Clean Energy states that its Virginia utility-scale solar and storage projects—such as those contracted with Dominion Energy and proposed in central Virginia—deliver clean electricity under the Virginia Clean Economy Act, substantial local economic impact, and large conservation buffers.",
+      "own_case_url": "https://stratacleanenergy.com/news/strata-clean-energy-sells-utility-scale-solar-and-is-awarded-epc-contract/",
+      "profile": "A Durham, North Carolina-based utility-scale solar and battery storage developer, EPC contractor, and independent power producer (now operating as Strata Clean Energy) that builds, owns, and sells large solar projects in Virginia.",
+      "profile_sources": [
+        "https://stratacleanenergy.com/proven-legacy/leadership/",
+        "https://www.vpap.org/lobbying/client/422521-strata-clean-energy-llc/",
+        "https://www.blackstone.com/news/press/strata-solar-partners-with-blackstone-to-fund-utility-scale-solar-and-battery-storage-development/"
+      ],
+      "public_debate": [
+        {
+          "point": "In public review of Strata's proposed 1,500-acre North Anna River Solar Farm, Hanover County residents opposed clearing timberland near the river ecosystem and urged siting solar on rooftops or brownfields instead, leading supervisors to unanimously reject the permit in September 2024.",
+          "source_name": "Hanover County public hearings / Reddit summary",
+          "source_type": "public-comment",
+          "url": "https://www.reddit.com/r/Virginia/comments/1fqsytv/hanover_county_votes_to_deny_1500acre_solar/"
+        },
+        {
+          "point": "Clean-energy commenters on Virginia Reddit threads criticized Hanover County's rejection of Strata's solar farm as inconsistent NIMBYism, noting Strata planned to keep over 900 acres in conservation buffers while counties rapidly approve energy-intensive data centers.",
+          "source_name": "r/VirginiaEnvironment",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/VirginiaEnvironment/comments/1eiholw/hanover_planners_dont_recommend_stratas_solar/"
+        }
+      ],
+      "va_stakes": "Strata is registered to lobby the Virginia General Assembly on utility-scale solar policy, develops and sells solar and storage projects through Dominion Energy RFPs under the Virginia Clean Economy Act (subject to State Corporation Commission oversight), and seeks county conditional-use permits across Virginia—winning approval in Prince Edward County (150-MW Tobacco Trail Solar, Jan. 2026) while facing denials in Hanover and Culpeper counties."
+    }
+  ]
+}

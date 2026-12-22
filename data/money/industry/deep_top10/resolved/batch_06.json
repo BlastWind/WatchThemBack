@@ -1,0 +1,262 @@
+{
+  "batch": 6,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 82323,
+    "output_tokens": 22496,
+    "cache_read_tokens": 264927,
+    "total_tokens": 369746
+  },
+  "funders": [
+    {
+      "behind": "Service Employees International Union (SEIU), a national labor union representing healthcare, public-sector, and service workers (including Virginia affiliate SEIU Virginia 512), funded through its federal political action committee, SEIU COPE.",
+      "funder_id": "funder-7e8084a5cb",
+      "gaps_or_uncertainty": "Itemized donor sources inside SEIU COPE beyond member contributions were not retrieved; several major 2026 Virginia newspaper articles on the collective bargaining veto appeared behind paywalls or as summaries, so news items rely on verified headlines and dates from accessible coverage and statements.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Service Employees International Union COPE (SEIU COPE)",
+      "news": [
+        {
+          "date": "2026-12-15",
+          "headline": "Unions, lawmakers to 'keep working at' collective bargaining bill",
+          "outlet": "Henrico Citizen",
+          "summary": "Reports that Virginia labor unions and lawmakers plan to continue pursuing statewide public-sector collective bargaining legislation following Governor Abigail Spanberger's 2026 veto.",
+          "url": "https://www.henricocitizen.com/unions-lawmakers-to-keep-working-at-collective-bargaining-bill/"
+        },
+        {
+          "date": "2026-07-01",
+          "headline": "Virginia Governor Vetoes Public-Sector Collective Bargaining Rights Bill",
+          "outlet": "Ogletree Deakins",
+          "summary": "Details Governor Spanberger's veto of SB 378 and HB 1263, which would have created a statewide public-sector collective bargaining framework and Public Employee Relations Board.",
+          "url": "https://ogletree.com/insights-resources/blog-posts/virginia-governor-vetoes-public-sector-collective-bargaining-rights-bill/"
+        },
+        {
+          "date": "2026-05-22",
+          "headline": "Governor Spanberger Vetoes Collective Bargaining Legislation Following Widespread Local Government Concerns",
+          "outlet": "Virginia Association of Counties",
+          "summary": "Covers the May 2026 veto of statewide public-sector collective bargaining bills after local governments raised fiscal and operational objections.",
+          "url": "https://www.vaco.org/county-connections/governor-spanberger-vetoes-collective-bargaining-legislation-following-widespread-local-government-concerns/"
+        },
+        {
+          "date": "2026-05-15",
+          "headline": "Spanberger breaks campaign pledge, vetoes collective bargaining bill",
+          "outlet": "International Association of Fire Fighters (IAFF)",
+          "summary": "Reports on Governor Spanberger's veto of the 2026 collective bargaining legislation and criticism from labor coalitions including SEIU and firefighters who backed her 2025 campaign.",
+          "url": "https://www.iaff.org/news/spanberger-breaks-campaign-pledge-vetoes-collective-bargaining-bill/"
+        }
+      ],
+      "own_case": "SEIU Virginia 512 and national SEIU leaders argue that statewide public-sector collective bargaining and inclusion of individual home care providers are needed to improve wages and stabilize Virginia's care and public-service workforce.",
+      "own_case_url": "https://www.seiuva.org/news/seiu-virginia-512-statement-on-governor's-changes-to-sb-378-and-hb-1263/",
+      "profile": "SEIU COPE is the federal political action committee of the Service Employees International Union, a national labor union representing healthcare, public-service, and property-service workers. In Virginia, SEIU COPE and state affiliate SEIU Virginia 512 fund Democratic candidates, including major contributions to Abigail Spanberger's gubernatorial campaign and General Assembly leaders.",
+      "profile_sources": [
+        "https://www.vpap.org/visuals/visual/vetoes-over-time/",
+        "https://www.seiuva.org/news/seiu-virginia-512-statement-on-governor's-changes-to-sb-378-and-hb-1263/",
+        "https://lis.virginia.gov/bill-details/20261/SB378/text/SB378VG"
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters on r/Virginia debated Governor Spanberger's veto of SB 378 and HB 1263, with labor-aligned users criticizing it as a broken promise to unions like SEIU while others pointed to fiscal and local tax concerns raised by counties and business groups.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1tc6kbc/breaking_spanberger_to_veto_collective_bargaining/"
+        },
+        {
+          "point": "Reported on clashes between SEIU Virginia 512 and local government associations as well as editorial boards such as The Washington Post over local budget control in the public-sector collective bargaining debate.",
+          "source_name": "Virginia Dogwood",
+          "source_type": "news-analysis",
+          "url": "https://vadogwood.com/news/politics/opponents-use-misleading-arguments-to-attack-virginias-collective-bargaining-bill/"
+        }
+      ],
+      "va_stakes": "SEIU Virginia 512 and allied labor coalitions lobbied the Virginia General Assembly in 2026 for SB 378 and HB 1263 to repeal Virginia's restrictions on statewide public-sector collective bargaining, establish a Public Employee Relations Board, and cover individual home care providers through a proposed Virginia Home Care Council, alongside higher wage floors and funding for home care workers. Governor Spanberger vetoed the legislation in May 2026 after lawmakers rejected her substitute amendments."
+    },
+    {
+      "behind": "A left-of-center pooled donor collective and political network launched in 2020 by the Democracy Alliance (operating out of Raleigh, North Carolina alongside Strategic Victory State Action and Strategic Victory Fund IE PAC); public nonprofit and 527 filings document major institutional funding from The State Engagement Fund, the National Education Association (NEA), philanthropist Amy Goldman Fowler, and donors linked to Democracy PAC, while individual 501(c)(4) donors are undisclosed.",
+      "funder_id": "funder-588903e1c4",
+      "gaps_or_uncertainty": "Because the Strategic Victory Fund network uses 501(c)(4) and 527 entities alongside a federal IE PAC, individual donors behind its pooled grants are not fully disclosed; WHRO was the primary Virginia news article found specifically reporting its 2025 contribution.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Strategic Victory Fund",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO",
+          "summary": "Reported that campaign finance disclosures show the Strategic Victory Fund contributed $500,000 to Abigail Spanberger's 2025 Virginia gubernatorial campaign, placing it among major out-of-state donors.",
+          "url": "https://www.whro.org/virginia-center-for-investigative-journalism/2025-10-30/virginia-election-campaign-finance"
+        }
+      ],
+      "own_case": "Materials associated with the Democracy Alliance describe the Strategic Victory Fund as investing in state-level civic engagement, grassroots organizing, and progressive governance capacity across battleground states.",
+      "own_case_url": "",
+      "profile": "Strategic Victory Fund is a national left-of-center pooled funding vehicle and PAC network created by the Democracy Alliance to fund progressive organizing and state-level Democratic campaigns. In Virginia, campaign finance disclosures show it contributed $500,000 to Abigail Spanberger's 2025 gubernatorial campaign and previously backed state committees such as Virginians for Fair Elections.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/581198-strategic-victory-fund/",
+        "https://www.influencewatch.org/political-party/the-strategic-victory-fund/",
+        "https://projects.propublica.org/527-explorer/orgs/824422986"
+      ],
+      "public_debate": [
+        {
+          "point": "Describes Strategic Victory Fund as a Democracy Alliance-founded dark money vehicle that pools undisclosed 501(c)(4) and 527 contributions alongside an IE PAC to influence state-level elections.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://www.influencewatch.org/political-party/the-strategic-victory-fund/"
+        }
+      ],
+      "va_stakes": "No specific industry or regulatory bill before the Virginia General Assembly is documented for Strategic Victory Fund; its documented Virginia activity consists of campaign contributions to statewide Democratic candidates and state political committees."
+    },
+    {
+      "behind": "Billionaire George Soros (with management involving his son Alex Soros and treasurer Michael Vachon), who founded and primarily bankrolls the federal super PACs Democracy PAC (FEC C00693382) and Democracy PAC II (FEC C00786624).",
+      "funder_id": "funder-98990a0764",
+      "gaps_or_uncertainty": "FEC leads C00693382 (Democracy PAC) and C00786624 (Democracy PAC II) are verified as George Soros's committees. Search results also surfaced similarly named committees in 2026 Virginia redistricting mailers—'Justice for Democracy PAC' and 'Democracy and Justice PAC'—which are separate conservative/out-of-state PACs linked to Peter Thiel and should not be conflated with Democracy PAC.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Democracy PAC",
+      "news": [
+        {
+          "date": "2025-10-17",
+          "headline": "Soros, J.B. Pritzker Give Combined $270,000 to Jay Jones in Campaign's Final Stretch",
+          "outlet": "Washington Free Beacon",
+          "summary": "Reported that George Soros's Democracy PAC contributed $250,000 to Jay Jones's 2025 Virginia attorney general campaign after giving a matching $250,000 to Abigail Spanberger's gubernatorial campaign.",
+          "url": "https://freebeacon.com/democrats/soros-j-b-pritzker-give-combined-270000-to-jay-jones-in-campaigns-final-stretch/"
+        }
+      ],
+      "own_case": "Democracy PAC and its leadership state that the super PAC funds Democratic candidates, voting rights, and progressive political organizations in federal and state elections.",
+      "own_case_url": "",
+      "profile": "Democracy PAC is a federal super PAC founded and primarily bankrolled by George Soros to support Democratic candidates and progressive committees. In Virginia, campaign finance records show it contributed $500,000 in the 2025 cycle—$250,000 to Abigail Spanberger's gubernatorial campaign and $250,000 to Jay Jones's attorney general campaign—alongside support for legislative candidates and redistricting groups.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/348905-democracy-pac/",
+        "https://www.factcheck.org/2026/08/democracy-pac-democracy-pac-ii-3/",
+        "https://www.influencewatch.org/political-party/democracy-pac-ii/"
+      ],
+      "public_debate": [
+        {
+          "point": "Profiles George Soros's Democracy PAC as a major megadonor vehicle funneling millions into state-level Democratic candidates, district attorney races, and the National Democratic Redistricting Committee.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://www.influencewatch.org/political-party/national-democratic-redistricting-committee-ndrc/"
+        }
+      ],
+      "va_stakes": "No specific industry or regulatory bill before the Virginia General Assembly is documented for Democracy PAC; its documented Virginia activity consists of campaign contributions to statewide Democratic candidates, legislative races, and national Democratic redistricting groups active in Virginia."
+    },
+    {
+      "behind": "American Federation of Teachers (AFT), AFL-CIO, a national labor union representing teachers, school staff, higher-education faculty, nurses, and public employees, funded through its federal political action committee (FEC C00028860).",
+      "funder_id": "funder-f258b21d6f",
+      "gaps_or_uncertainty": "FEC lead C00028860 matches the committee's official name. Fewer mainstream Virginia newspaper articles with accessible exact headlines specifically named AFT (as opposed to VEA or SEIU) in the 2026 collective bargaining veto coverage.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "American Federation of Teachers, AFL-CIO Committee on Political Education",
+      "news": [
+        {
+          "date": "2026-11",
+          "headline": "Virginia is opting out of the federal scholarship program. Will others follow?",
+          "outlet": "K-12 Dive",
+          "summary": "Reported that Governor Abigail Spanberger opted Virginia out of the federal Education Freedom Tax Credit program after lobbying by teachers' unions including the AFT.",
+          "url": "https://www.k12dive.com/news/virginia-is-opting-out-of-the-federal-scholarship-program-will-others-foll/874805/"
+        },
+        {
+          "date": "2026-05-14",
+          "headline": "Gov. Spanberger Betrays More Than Half a Million Public Service Workers By Vetoing Historic Collective Bargaining Legislation",
+          "outlet": "American Federation of Teachers (press release)",
+          "summary": "Joint statement by the Virginia Public Sector Labor Coalition, including AFT and VEA, condemning Governor Spanberger's May 2026 veto of HB 1263 and SB 378.",
+          "url": "https://www.aft.org/press-release/gov-spanberger-betrays-more-half-million-public-service-workers-vetoing-historic"
+        }
+      ],
+      "own_case": "AFT argues that statewide public-sector collective bargaining gives educators and public employees a voice over pay and working conditions, and urges states to reject private-school scholarship tax credits in favor of public education funding.",
+      "own_case_url": "https://www.aft.org/press-release/gov-spanberger-betrays-more-half-million-public-service-workers-vetoing-historic",
+      "profile": "American Federation of Teachers, AFL-CIO Committee on Political Education is the federal PAC of the American Federation of Teachers union. In Virginia, VPAP disclosures show AFT contributed $500,000 to Abigail Spanberger's 2025 gubernatorial campaign alongside a broader coalition of labor unions.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/487325/top_donors/",
+        "https://www.vpap.org/offices/governor/outside-groups/487325/oglabor/?year=2025",
+        "https://www.aft.org/press-release/gov-spanberger-betrays-more-half-million-public-service-workers-vetoing-historic"
+      ],
+      "public_debate": [
+        {
+          "point": "In an op-ed titled 'Abigail Spanberger Cares More About Teachers Unions Than Virginia's Students,' Fairfax County Republicans argued that opting Virginia out of the federal scholarship tax credit program favored teachers' union campaign donors over students.",
+          "source_name": "Fairfax GOP",
+          "source_type": "op-ed",
+          "url": "https://fairfaxgop.org/abigail-spanberger-cares-more-about-teachers-unions-than-virginias-students/"
+        },
+        {
+          "point": "Discussions on r/Virginia and r/nova debated the clash between AFT and other public-sector unions and Governor Spanberger over her amendments and May 2026 veto of statewide collective bargaining legislation.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1slkhf8/spanbergers_changes_to_collective_bargaining_bill/"
+        }
+      ],
+      "va_stakes": "AFT and its Virginia affiliates lobbied the General Assembly in 2026 for SB 378 and HB 1263 to replace Virginia's 2020 local opt-in law with statewide mandatory public-sector collective bargaining for teachers and public workers, which Governor Spanberger vetoed in May 2026. AFT also lobbied Democratic governors against participating in the federal Education Freedom Tax Credit scholarship program, from which Virginia opted out in late 2026."
+    },
+    {
+      "behind": "A left-of-center hybrid PAC (FEC C00654053, formerly Future Now Fund) co-founded by Adam Pritzker, Jeffrey Sachs, and former New York State Senator Daniel Squadron and affiliated with Future Now and The States Project; federal filings report major organizational donors including Future Now Action, State Government Citizens' Campaign, Pivotal Ventures, Green Advocacy Project, and America Votes Action Fund.",
+      "funder_id": "funder-c8d1277db9",
+      "gaps_or_uncertainty": "FEC lead C00654053 matches The PAC for America's Future (formerly Future Now Fund); the second registry lead (C00651109, State Government Citizens' Campaign) is a separate committee that serves as one of its top organizational donors. Search also surfaced 'United for Virginia's Future PAC,' which is a separate leadership PAC launched by Abigail Spanberger. No 2024–2026 Virginia news articles with verified headlines/dates specifically covering PAC for America's Future were found.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "PAC for America's Future",
+      "news": [],
+      "own_case": "The PAC states that its mission is to elect state legislative candidates committed to sustainable, evidence-based policy platforms and building state legislative majorities.",
+      "own_case_url": "https://thepacforamericasfuture.org/",
+      "profile": "PAC for America's Future (registered with the FEC as The PAC for America's Future, C00654053, formerly Future Now Fund) is a national hybrid PAC aligned with Future Now and The States Project that focuses on winning Democratic majorities in state legislatures. In Virginia, VPAP records track substantial contributions to the House Democratic Caucus, the Virginia Senate Democratic Caucus, General Assembly candidates, and Abigail Spanberger's gubernatorial campaign.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00654053/",
+        "https://www.vpap.org/donors/306224-the-pac-for-americas-future/",
+        "https://legilist.com/fec/committee/C00654053/the-pac-for-america-s-future"
+      ],
+      "public_debate": [
+        {
+          "point": "Profiles The PAC for America's Future (formerly Future Now Fund) as a hybrid PAC operating within the Future Now and States Project ecosystem to channel major national progressive funding into state house and senate elections.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://www.influencewatch.org/political-party/pac-for-americas-future-future-now-fund/"
+        }
+      ],
+      "va_stakes": "No specific industry or regulatory bill before the Virginia General Assembly is documented for PAC for America's Future; its documented Virginia activity consists of campaign funding to Democratic legislative caucuses, General Assembly candidates, and statewide candidates."
+    },
+    {
+      "behind": "Boyd Gaming Corporation, a Las Vegas-based casino operator that took an 80% majority stake in the Norfolk casino partnership with the Pamunkey Indian Tribe in September 2024 and contributed $1,540,000 to the committee (PAC-20-00039).",
+      "funder_id": "funder-7d7305bb03",
+      "gaps_or_uncertainty": "VPAP lobbying records list Boyd Gaming retaining Virginia lobbyists on casino gaming matters; exact splits between disbursements made directly by PAC-20-00039 and separate corporate or tribal political spending across 2025–2026 were not fully itemized in search summaries.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Boyd Pamunkey casino PAC",
+      "news": [
+        {
+          "date": "2024-10-30",
+          "headline": "Boyd Gaming president says Norfolk casino will be a $750 million project",
+          "outlet": "WHRO",
+          "summary": "Reported on the October 2024 groundbreaking of the $750 million Norfolk waterfront casino resort following Boyd Gaming's entry as majority partner alongside the Pamunkey Indian Tribe.",
+          "url": "https://www.whro.org/2024-10-30/boyd-gaming-president-says-norfolk-casino-will-be-a-750-million-project"
+        },
+        {
+          "date": "2026-08-19",
+          "headline": "Virginia Lawmakers Who Backed iGaming Bill Receive $100K in Campaign Contributions",
+          "outlet": "Casino.org",
+          "summary": "Covered Virginia General Assembly campaign contributions and legislative debates over iGaming legalization between online gambling advocates and brick-and-mortar casino operators.",
+          "url": "https://www.casino.org/news/virginia-lawmakers-who-backed-igaming-bill-receive-100k/"
+        }
+      ],
+      "own_case": "Boyd Gaming and the Pamunkey Indian Tribe state that their $750 million Norfolk casino resort and temporary Interim Gaming Hall will create jobs, spur waterfront development, and generate local and state gaming tax revenues following Norfolk voters' 2020 referendum approval.",
+      "own_case_url": "https://media.boydgaming.com/2024-10-30-boyd-gaming-and-pamunkey-tribe-break-ground-on-norfolk-casino-resort",
+      "profile": "Boyd Pamunkey casino PAC (VA committee PAC-20-00039) is the Virginia state political action committee bankrolled by Boyd Gaming Corporation in connection with its joint $750 million waterfront casino resort project with the Pamunkey Indian Tribe in Norfolk. The PAC contributes to Virginia state legislative candidates, statewide races, and Norfolk municipal officials.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/364467-boyd-pamunkey-casino/?party=oth",
+        "https://www.vpap.org/lobbying/client/205609-boyd-gaming/",
+        "https://www.whro.org/2024-10-30/boyd-gaming-president-says-norfolk-casino-will-be-a-750-million-project"
+      ],
+      "public_debate": [
+        {
+          "point": "During the September 2024 Norfolk City Council vote approving the updated Boyd-Pamunkey casino development agreement (7–1), Councilwoman Andria McClellan cast the sole dissenting vote, citing public safety, problem gambling, and the developers' refusal to ban indoor smoking.",
+          "source_name": "Norfolk City Council (WHRO reporting)",
+          "source_type": "public-comment",
+          "url": "https://www.whro.org/business-growth/2024-10-09/norfolk-casino-gets-city-sign-off-to-proceed-with-long-delayed-development"
+        },
+        {
+          "point": "Norfolk residents on r/norfolk followed the transition from the stalled earlier development group to Boyd Gaming's majority takeover, city council approvals, and the opening of the temporary gaming hall ahead of the permanent resort.",
+          "source_name": "r/norfolk",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/norfolk/comments/1g019d7/icymi_norfolk_casino_gets_city_signoff_to_proceed/"
+        }
+      ],
+      "va_stakes": "Boyd Gaming and the partnership face Virginia statutory licensing deadlines for the Norfolk casino (leading to the November 2025 opening of The Interim Gaming Hall ahead of the permanent resort targeted for late 2027), retain lobbyists at the General Assembly on casino gaming issues, and monitor or oppose General Assembly proposals to legalize online casino gambling (iGaming) that brick-and-mortar operators warn could cannibalize physical casino revenues."
+    }
+  ]
+}

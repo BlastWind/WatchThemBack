@@ -1,0 +1,362 @@
+{
+  "batch": 1,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 77351,
+    "output_tokens": 37042,
+    "cache_read_tokens": 203641,
+    "total_tokens": 318034
+  },
+  "funders": [
+    {
+      "behind": "Dominion Energy, Inc. (investor-owned electric utility serving Virginia through Dominion Energy Virginia), through its Virginia state employee PAC (Dominion Energy Inc. Political Action Committee - Virginia, PAC-12-00399) and federal employee PAC (Dominion Energy, Inc. Political Action Committee), alongside Dominion's direct corporate contributions in Virginia.",
+      "funder_id": "funder-af132f4efa",
+      "gaps_or_uncertainty": "Virginia campaign finance totals under 'Dominion Employee PAC' ($16,548,063) were not independently audited against raw VPAP/SBE line items here; public records distinguish between Dominion's Virginia state PAC (PAC-12-00399), its federal employee PAC, and direct corporate treasury donations (permitted without caps under Virginia law). Additionally, search_web summaries for some 2025-2026 articles did not print verbatim headlines, so article titles in news reflect the documented subject of each source URL.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Dominion Employee PAC",
+      "news": [
+        {
+          "date": "2026-11-17",
+          "headline": "Evidentiary hearings open at Virginia SCC on proposed Dominion-NextEra merger",
+          "outlet": "Cardinal News",
+          "summary": "State Corporation Commission hearings began in Richmond alongside public protests and utility-proposed customer bill credits for the $67 billion Dominion-NextEra merger.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGfn4xxagQ5mPA9_88ZYQpxeFn658FtdoNPSDKoZODYesb2MGds7v-zTRTiuYRmrp7wHwgvJn7VBuK1Ty3pHmDfXZXA3ZdcjU878a53yfiWv-JbRAJu2NN1LqJsBvbd2ZfkuX1VFnj9jq3QGUOHjbWk2_Yo4ebpWPceQditUAjorYI6Q9sWvwfYEokZMBobdO8EVTnYP4ZWIst8rX_D6H63JbmFrpOiy5HH-g="
+        },
+        {
+          "date": "2026-10-07",
+          "headline": "Dominion and NextEra executives defend merger before General Assembly Energy Commission",
+          "outlet": "13NewsNow",
+          "summary": "Utility executives testified before Virginia lawmakers regarding grid reliability, customer protections, and data-center power demand tied to the proposed acquisition.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7c589HNrSdT4tEUukAmoFlRQEo0XfP9P05VcHR0mNi4szehXky4NwSDzlyV6r8Qp8I7TL_gL5Yc5islSbPlzPp6a6LIKix53E6dZvdCPP--jtgCmVLojXqBTvVfXAP-UUDvjkuo6zwpkme01hxV7x5Ut1GQOa6wsjbpujYWdeUgSTcjm32KgjIeo001sFiacbXYMmLB5dL1zTfYQXHJUcFjegja4boUZz-x-THO8RCnB5R9YpSHvoHhgvfzkRiEv7BoN187gZHEkk7TBzU8M3Upt3mKBRVLW6sytBtfl0krAP4FfP8XAo2OA="
+        },
+        {
+          "date": "2026-07",
+          "headline": "SCC Rider T-1 transmission hearings examine data-center cost allocation in Virginia",
+          "outlet": "Utility Dive",
+          "summary": "Virginia regulators heard arguments from Gov. Abigail Spanberger's administration, tech firms, and consumer advocates over Dominion's $1.5 billion Rider T-1 transmission proposal.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRh-uGjSDBywzLP-q2QCAC8fTGHiriFzM--4HXKHBoDEVrY-kVYulYsUYEGQAyNso3Nad6T3NCkFrz0vGQ3e96d-fQ52o-oLkM9MOr7pCsjoYZvSauu-1GO2jWVo7fsk8-ER-tCT9w84-x513K3E-wdSoakzJ_VkWjhE3QX6u0SfdA7FBieCjCay5Mkmowgfq0Q5I98WUG_4G96JsP"
+        },
+        {
+          "date": "2025-11",
+          "headline": "SCC approves phased Dominion Energy Virginia base rate increases for 2026 and 2027",
+          "outlet": "Cardinal News",
+          "summary": "Regulators granted roughly 30% less than Dominion's requested base-rate hike while creating a new 25+ MW large-load data center tariff class (GS-5).",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN4XV79FaUDw85NnDA-BX89ZJwnHerkkBXW5jhU1pGDaBxmb3woKoWXZl2nZiKCLRpO7fbT2RSDBWFjCeSt5kjFMorteQU5cqDjycJcisM5lugtdipxMHdU9vDhBeUAIRkc-KiSgY9Lx5H7XgOGcrD7Om9mnxxm52vZljNHqDYI-iKczXXdjmLZceX"
+        }
+      ],
+      "own_case": "Dominion Energy states that its employee PAC and political disclosures follow federal and Virginia transparency rules, and argues alongside NextEra that infrastructure investments, specialized large-load tariffs, and their proposed merger will expand grid capacity while delivering customer bill credits.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2coj6Tj8HHsiVqcP_EWQPnZMSBTPfWtXu9AfJjUf6FdrCwQfQ6JDIf-U1zZv3Q9QTjbvFIVrSI2NvZsi_C6PMZwdgxZ82PDW2DbQsB40X62YCYwXeVhu_t7TXCbPQtPZ0o9vh97RiJ9OYZp88u6ZbB26U5kn_d7t9a_IYvdgy3KgmM0o273wRS3OLkfaR2IBbf9zEYoZNCQ47pUSJqPXXrZpT-OFyhhynmvl1TEUjSTKAbipT-bxShb_zyEYct0CoKWGtIIs6gYVR6_OkmDFq9tagLg2bNAjBvQhq0py5E9XSIsn6uQr1W-8_PASQOLtIIhZNYYQQu2UKpHUBdXbyT939ScOzZTb_Lw8iebu2JUgJZYin7CMvkXTxyHMDsjZe2Ba6l16Jho5fxeOjVY1G",
+      "profile": "Political action committee(s) connected to Dominion Energy, Virginia's largest state-regulated electric utility, which distributes campaign funds to General Assembly candidates, legislative leadership committees, and statewide campaigns across both major parties.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8Ul60QF11UES52iNTBOapXGkI-DsGfVzPtApTUhPUJBg0MUCtObbsWilTQxBIOf9mmHZdCQYSxbXYJOz7otzrQLNdy_SPxdlde2bkpFFe99oBNlXuVlpnnimlkzYt2zclMpf02kCqAhzc2m9vz6joIhBekw8AOWShtrEO0Z2RehRwivUpDX5R3KsDetMltp2655GNy4Hivw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq6SFczvgD30suevdjUTzH0GzjJD3OvuCO4NhM4DoAwL3n6-uiPzXELHD2Em6qIAH70XwT7JdjpGmLXwRP600jxIKTAfgEjcEv6krwsSgTCtT4dYNF59qlxvwDW613piZXmhNfBUv90mDc-Ved28vMXT5T8deUH4u6AA8LXg9Exc-Rh3vPzdX3JMmQhA7YPLZbtm4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsjDlMR_fHi1L8YPQMudVUfnST1WC6yCljqv8jE02LbNlHDqSOL-BlicGoEiPvM8aFFfO6n05dt_CZPxZ8xg0-e4mrf7arJloit0Y7LiSqnJkM6mMoXxY0t7liEwUuIugo4tw="
+      ],
+      "public_debate": [
+        {
+          "point": "Documents Dominion Energy's large bipartisan contributions to Virginia legislative committee leaders and statewide candidates in a state without corporate campaign contribution caps.",
+          "source_name": "Energy and Policy Institute",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHopsO9TP5W4eNxETXTotM-te4TGA6GCIbKYl2o7HW_5fczWkNIA_PoG92QtjP3ByZGoH3J5H-JloW8REKuZaJd4hE7d7z9Us9BNRpJ5Sk9F6VfV8R88dickLYMLJ1SGIIbIv-Qxf6tT23ZYDnhdRzdy-qZ8PFtyI5DjYa40MoSFSZBS6xxtRpcyrFMw6EM6Ajn3w3N"
+        },
+        {
+          "point": "Argues that Dominion's campaign giving to General Assembly members who elect State Corporation Commission regulators weakens consumer oversight and raises household electric bills.",
+          "source_name": "Clean Virginia",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3Q3kO7iLrWuwgtdaWDpqbWhWFbsWFpR0Nq1YevCmEqEWuButVmxn9StbvwoFyQlhMo7yNDwsSWUczTnJ521znKYNRY6vZxylIaE4fqwLPCzFLOXfDDiO97rAlgjHRSWMDDvP1WoXp2cUlHyXv62mimtFIH8AzaszWMxYdoOtjV4t7_iMG1R5-ylR8jKd3ZzCtW3waRCEtSdgGupwROeY7vw=="
+        },
+        {
+          "point": "Ratepayers criticize rising Dominion Energy electricity bills and express concern that residential customers are subsidizing grid buildouts driven by Northern Virginia data centers.",
+          "source_name": "Reddit (Virginia ratepayer discussion)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYoS3139sqVjo6CS2Kwpg-s3YvpAHNKTwPAJpitfhItN3mHRBeDR01l4GsIQZgxvCb5qkPpgJKPb-_6VZyohD6traJyg97R7FhwUCvw4FJ-_Oa-_-zP_vKcjQ8vxFUcz8WNp4aBMrkgpRgW2m1xCtXg-bTe-qW7D4RuSrpVDBUKJbAD_RE0fZwyyCF-XhM4SezKCZRquJoZA=="
+        }
+      ],
+      "va_stakes": "Dominion has major proceedings before the General Assembly and the State Corporation Commission (SCC), including its 2025 biennial rate case (PUR-2025-00058, yielding $565.7 million in 2026 and $209.9 million in 2027 base rate increases and data center tariff GS-5), 2026 Rider T-1 transmission cost-allocation hearings ($1.5 billion), Coastal Virginia Offshore Wind cost recovery, and SCC review (PUR-2026-00112) of its proposed $67 billion merger with NextEra Energy."
+    },
+    {
+      "behind": "Federal super PAC arm (FEC C00560904) of the Republican Attorneys General Association (RAGA, a Section 527 committee). Watchdog investigations and disclosures document major RAGA funding from fossil fuel companies and trade groups (Koch Industries, American Petroleum Institute, Valero), conservative dark-money networks (such as Heritage/Leonard Leo-linked Right Vote), and corporate donors including Amazon and Pfizer.",
+      "funder_id": "funder-09bdfb0483",
+      "gaps_or_uncertainty": "Exact 2025-2026 itemized corporate donor shares passing specifically through RAGA Action Fund vs. RAGA's parent 527 account were not pulled from line-by-line FEC/IRS 527 schedules in this search; no dedicated Virginia r/Virginia forum thread specifically about RAGA Action Fund was found in search results.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Raga Action Fund",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO",
+          "summary": "Reports on multi-million-dollar transfers from RAGA Action Fund into incumbent Republican Attorney General Jason Miyares's 2025 campaign amid surging national spending in Virginia.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNsymW6Xt5myWz--iOmJUmXCHMyR_oR1AiXI8g9rrVW7HxVQAj0PUMk665GgUv1N7WPlFxw_GFmHHPXaN37EFKL6jGrJzA2SoRK3P3ePPeM4A5Ma3gc4cdscLQPqzu1vKu8nnbbatPOEcqmuWCG4aNnwizehisu4XSC4nhtEtUWVR2yn2nPInsw31TKEuDhNw7XwaJ6TCjyC7IX7YoOhtrgVeQiOU="
+        },
+        {
+          "date": "2025-10-08",
+          "headline": "Dem, GOP AG groups trade barbs about 'abhorrent' Jones texts",
+          "outlet": "Legal Newsline",
+          "summary": "Covers RAGA's October 2025 public attacks on Democratic AG nominee Jay Jones and DAGA following the disclosure of 2022 text messages as RAGA added late funds for Miyares.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp7SDUuvnlmroot0hlIKodv54VEHnqwidAnxVxlyDgIMjqwVQGQCNYdVwuex5UvrtdlH4-7LuE3OH9SE--xnZuyZQbzJvkY9P0q3U9DlJp6h3jRGrW_6jNEqjK5dj0jhxk4twTxUEqvUggHzAjc-BIifbjgiKgH8L64-zYe8ZFZNJLaK0VCcG6G9ePAPVr7cMm_DdNleomzbOVQjpUkxvS-M7Mwv6eBBxz4jzEtsYgjAs3enPYOOeiAB8j_YpxETgrEGYf3q9FY8bh46AG0e6DV8J_4HZ_GtV9SZeAVg=="
+        },
+        {
+          "date": "2025-06",
+          "headline": "RAGA Action Fund injects $2 million into Virginia Attorney General Jason Miyares's re-election bid",
+          "outlet": "13NewsNow",
+          "summary": "Details RAGA Action Fund's $2 million mid-2025 campaign transfer to incumbent Republican Attorney General Jason Miyares.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzhRRiou_2hgYBI2RwSp41sgmUwokL4SxjcQ7fFx8DLSF7Wa6ja1xnQmXqQGgbAAfGu6v4CKD2PP261igGBzn2dKtMx8hUeh9WrcdlH-h3TseC6x_1UCQQNMfvSO7Cg9RrUcA4_ZiTdH-TV82zreZ8bPEUL9EOf0h2SojI2MC0MSlolHhd5cIB_5mt79VtFlTaV-4crpAHuv4Dth0Con3GVxqbGKlh7FniYby5gsEdiMtOlz7f2N2_DSjjOR8v6CuSG8JKyauFiLx68KBh1eWHvhE9zcd2zg6FMw=="
+        }
+      ],
+      "own_case": "RAGA stated that its record 2025 spending in Virginia supported incumbent Attorney General Jason Miyares's record and targeted Democratic nominee Jay Jones following the release of controversial 2022 text messages.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2bTa2qHNin5-AaFkuJJHZ98xYFQ7Lbmsvq8y7JD06ODfbeJlc0HmIZIw4nePRkkYonGkP3G765YDRc7kk5gVQJI5CD6DOYuYqtsoM0CWDOx3rfDROGWTsU1FiDMBcL75afH_O-dhTcn94REn9CAkMp4WktBYMRO3UkIP65uTRvEkaEB7zE0kmUXl6PGuRFLcGdBiUeFPWpXndJpviCAg9Mn6AQD2LyZcUULhxv-eQdqao1mDGUFuzTMyTXVtbvxoyKygLTok=",
+      "profile": "Federal super PAC affiliated with the Republican Attorneys General Association that raises corporate, industry, and conservative donor money and directs multi-million-dollar contributions and independent spending into state attorney general races.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9f1-sqD4U4_FsQzT9g_FEH6Mbq2GIuQmwFC6ncdAexQ9oH1nefhicwi-QTr6kDRZ76_lC9_unx9ij2nEKm3ai021ELi1v8UxaeVcSIkHuivMnz0nm83HQZXBMcNPCowUalDMy_UBwWZ2nvxUM9jQ-PgWw_p3M9hDfRFzmXqjEeY-W4uSxks4IGF9sTFZTKEAUPnwi1UhlRiMjJpLysvHYGds1bic=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8Q_GPYkhehVpPY4fTnCUm2G0xqmCwdzYCLzDCFeUYUdmQ02yN0KWEpggUEffRzxrrf7eYWqyq4QWowtAJNLB7HuSNqBknKL5dSQxrelfQKw22G1B24pQYmAvTTHZkczIU25Da8h4DPZ1KyOOqhwkXdAWYk739V-e0r7912LBNnZSwmDS_LaoMmDpnCH5qYqj_QKnseTpoxheBqCMojitYB4J1kzdrwCIAcgFep03BQscOhD33YwNH0jDEbArHTRbJ1kZa",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzD-beOPTErvE2Uw2Bg64CDriPKOXwLGVq1AEgtoLurjSyDQstfkzAKv7gUO4757TenJ6eqRTf7xlm6VhdHePAJJqTyQhrrMn5rkfIe7eC3N0hTvGmXdmJcQlC-tr2DcP9O51_iqsTULM8ULLjIXJTKQ1ZXTpjY5mGqFVzDXygxAkmAvSv7A90mP-jshts"
+      ],
+      "public_debate": [
+        {
+          "point": "Highlights a gap between major corporate RAGA donors' public ESG climate commitments and RAGA-backed attorneys general challenging federal and state climate policies.",
+          "source_name": "Center for Media and Democracy (Exposed by CMD)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOjnGr7QW5QvHsRjGH5GRJp4oMtYANv_Vq1d7ql3H3tPnVSQNb6P77NGlUiklZd3up-G0x7v55_daPoVK9IBN2FdpeG7FaKcki9uHkAhGItOMHnLWvOJrihQpIJcoybM2BKw-85lLW119pYPFqizQJF6cUXxRXtQSdE_M_RrFQ3rNuX90RcsXbryiG21xGpMT6Rb4GscccDPiVS4AnatOfXjYBKj0AI-XcEHPM-EoTtw8GZReGoqefZw=="
+        },
+        {
+          "point": "Reports on state attorneys general and watchdogs characterizing RAGA as a 'pay-to-play' operation backed by fossil fuel and Koch-linked donors opposing climate accountability suits.",
+          "source_name": "The Guardian",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzD-beOPTErvE2Uw2Bg64CDriPKOXwLGVq1AEgtoLurjSyDQstfkzAKv7gUO4757TenJ6eqRTf7xlm6VhdHePAJJqTyQhrrMn5rkfIe7eC3N0hTvGmXdmJcQlC-tr2DcP9O51_iqsTULM8ULLjIXJTKQ1ZXTpjY5mGqFVzDXygxAkmAvSv7A90mP-jshts"
+        },
+        {
+          "point": "Documents multi-million-dollar dark-money inflows from 501(c)(4) conduits such as Right Vote into RAGA to shape state attorney general contests.",
+          "source_name": "Global Project Against Hate and Extremism",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0Wk86qfJX945uIVFPs4JAz4PVmQDrxo3uzLaqIQU8ED62q3-3i80tb0KzLLK8HlaOI9gAxkOdsZ1uqLBd5-W45G_aajxcc_TVesEiS9NTEqPZa0Gh_pEW4E00DIXv6L4vChhJGTRNHnsRNFIvVZoxYgkSniZlyWYXa79DFf3wEVJW-YDTTfxlpc4yzGssSqSQ3iLmloj7JhLSmeH2RRGzYKjOOZW6jllcKwVIP2Z7MVFB"
+        }
+      ],
+      "va_stakes": "RAGA Action Fund contributed nearly $8.9 million (amid $8.5M–$13M+ in broader RAGA-linked spending) to incumbent Republican Attorney General Jason Miyares's 2025 re-election campaign against Democrat Jay Jones. Nationally, RAGA-aligned attorneys general coordinate multi-state litigation challenging federal EPA climate rules, state climate-superfund laws, and corporate regulatory mandates."
+    },
+    {
+      "behind": "Federal super PAC (FEC C00503789) affiliated with the Democratic Governors Association (DGA), a Section 527 committee. Campaign finance trackers and public disclosures document DGA network funding from healthcare and pharmaceutical firms (Blue Cross/Blue Shield, UnitedHealthcare, CVS Health, Centene, Vertex Pharmaceuticals, Pfizer), tech corporations (Microsoft), energy/telecom/finance donors, affiliated 501(c)(4)s (America Works USA), and Democratic gubernatorial PACs.",
+      "funder_id": "funder-42023b4399",
+      "gaps_or_uncertainty": "FEC registry lead C00503789 is confirmed as DGA Action; the second lead (C00562983, Democratic Action) was not separately verified as part of this filing. Line-by-line 2025-2026 donor shares flowing specifically into DGA Action vs. DGA's 527 account were not directly audited from raw FEC/IRS schedules, and no Virginia-specific Reddit forum debate on DGA Action was found in search results.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "DGA Action",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO",
+          "summary": "Reports on DGA Action's multi-million-dollar direct transfers to Abigail Spanberger's 2025 gubernatorial bid as total statewide fundraising exceeded $150 million.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo__MwYp7OLfJ04gmOWD5j-TaAY-Xtv2OO8bj2UzrIf0wazEMKMpbv9pu9m_lqkm5_Lcocd-mEcXPcyNHDpR1-NsN-gd0fpgw-fkaNvxQHyyTTGD8ZNIaRi5zkkwGzYOtKj_47L6FPfSR2nRfFrvqon5xMcb3WGTAAbrVOHOCU2tLnE530lSLb0AYlrF3x8kNc-iGZ1U0HNTCnpj6RPS8XbGBfdXg="
+        },
+        {
+          "date": "2025-10",
+          "headline": "DGA Action commits $5 million late-campaign push to Abigail Spanberger in Virginia governor's race",
+          "outlet": "Virginia Center for Investigative Journalism",
+          "summary": "Details DGA Action's $5 million fall infusion into Spanberger's campaign, cementing its status as her single largest institutional donor.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHzebJDcTPqKymIXE7_tb1wMJdTwjQLqPXsOTqfWw0sQ2dj29iaZisrpdzRLNfNfMkdshlozlocQO-VS-pIxLhBLUwljJS5XrQIhMwmIqoNdLW5wn76uf5HqgA0yJy-8WJjLnPFlVSUywk_of5iruFet5Re7bhicayTuAMJASeMclDCQ=="
+        },
+        {
+          "date": "2025-11",
+          "headline": "DGA highlights Spanberger's Virginia victory after spending over $10 million in 2025 race",
+          "outlet": "Democratic Governors Association",
+          "summary": "Recounts DGA's more than $10 million investment in Virginia as its top 2025 priority following Spanberger's November 4, 2025 win over Winsome Earle-Sears.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuFLz7-qRvWsByDGvfUzlHQIOdnF50wYtbEANX2c6tlXct6OpgpYIS82qDY0rcG6xmq21dkB2E8pkItul2Z5MYRnZ-r4u-8DI8RCaVvqibRb0vqom3E8zAQ0CkqrWJCurPhu6e66f4jDd7u7QD0S9NIdE3yuCxC5j8G8w0RKLi01c68Ddq7f_5zqBOF203NzeJPSWdP9DJsKDQHwPpLTz4eWJT59LC"
+        }
+      ],
+      "own_case": "The Democratic Governors Association stated that its more than $10 million investment in Abigail Spanberger backed affordability-focused policies, helped elect Virginia's first female governor, and served as a bellwether ahead of 2026.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuFLz7-qRvWsByDGvfUzlHQIOdnF50wYtbEANX2c6tlXct6OpgpYIS82qDY0rcG6xmq21dkB2E8pkItul2Z5MYRnZ-r4u-8DI8RCaVvqibRb0vqom3E8zAQ0CkqrWJCurPhu6e66f4jDd7u7QD0S9NIdE3yuCxC5j8G8w0RKLi01c68Ddq7f_5zqBOF203NzeJPSWdP9DJsKDQHwPpLTz4eWJT59LC",
+      "profile": "Federal political committee affiliated with the Democratic Governors Association that pools corporate, union, institutional, and major-donor money to fund Democratic gubernatorial campaigns.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1bUlM2KASsn_o4Oip4B92RGdqns3LjXG9jPzcm3ha0uSVkEILqrteJLd_4tf5Kjr8nZCZhs5InbVO_L4aED35lVo8LMKZm1gOaBdFqxsx2tt3rtoZ0k1J5rz7hykI5A1_Yco=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDUhqYzFopDRqfKBbR-0NWGxRVN5BtfAiGDo5GSq0lNxmmO8mM7EGJhtholCcyTNtkD2uKW4RPL1KMAIxFx2VbBA_hIarOtvPXHBTMhJ2_TZfw99BBSZzKcwyzUtupH8yMXrZu0AOatUH5LU7LnGwXirYGcvDPPtYiKtMIwl8UYzCP_9TwihrACs7iMq3tUeBtXVpSgQfpdpG6Ed10_0FHSKoSpJU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz8Vw6AuG3ZpklbTnVRO-yaW6JE_xGj3uRYPTZscnCkdiXwEvM_jMh0Dn7JCQx8CY6bhHEYrsargUOyIgG8-X6_cniUnU8eaF6yE8U1ffA8IuWadV93_Tg9RmIIvyzb03sRrsUyDCIM27qR5Yoow="
+      ],
+      "public_debate": [
+        {
+          "point": "Notes that Virginia's lack of campaign contribution limits allows national super PACs like DGA Action to transfer multi-million-dollar direct gifts straight to a governor's campaign committee rather than independent ads.",
+          "source_name": "Brennan Center for Justice",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFee8609nW-ohVnyFF6M0Y9iZbgT0E6m0YMw_zlj-Ggfa8ypG4QvWLd6lezeji39LAOZFosop1LQAwj-8DGg3pDCwikTDAvcn0Cur7Fq0yXtjXb5GGc_3hmq9qbopHmW0izDgXs5m7EZWymCtwUdfQiHEA_mL42CR5bptHrYZWDEo5WG1ceikL23qEs6lXCRqPyA6vvr_Q8bvET0F2e4pdDKHTHFG7PcVudHXxT9KmDMoDMJA=="
+        },
+        {
+          "point": "Documents how governors' association PACs such as DGA Action bypass federal candidate contribution limits by channeling corporate and 527 funds into states without campaign caps.",
+          "source_name": "Center for Public Integrity",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoO3Mx1xwXUFfmoRJbhQBWOcX6HW3sJ0KmNqBxfX8BIDejbGNP03Hy9qMZVYEvKTlFql4t-dqLhpcNXJaVhA5esnYfntocZzs8nWpYd5BO9GDdIi9IruqvE7dQI_v2_i83pzyLu7bN1CnV7QMVpQY32BaAKrplmRfQIffVL5jrp0GnljvleK0LO_sRhkYf"
+        }
+      ],
+      "va_stakes": "DGA Action was the single largest donor to Abigail Spanberger's 2025 gubernatorial campaign, contributing $10.7 million to her committee (and over $10.9 million across Virginia Democratic committees). Spanberger took office in January 2026 and has pursued housing, healthcare affordability, data-center cost-allocation oversight, and strict rate-freeze conditions on the proposed Dominion-NextEra merger."
+    },
+    {
+      "behind": "Federal super PAC (FEC C00490730) funded almost entirely (over $91 million in committee transfers during the 2025-2026 cycle per FEC summaries) by its parent Section 527 organization, the Republican Governors Association (RGA). The RGA's central treasury draws from corporate donors, health insurers, energy companies, financial firms (including Citadel LLC), and affiliated conservative entities (such as State Solutions, Inc.).",
+      "funder_id": "funder-4420212efe",
+      "gaps_or_uncertainty": "FEC records show nearly 100% of RGA Right Direction PAC receipts come as transfers from parent/other committees rather than itemized original donors, so original corporate/individual contributors sit at the RGA 527 level; no Virginia-specific Reddit forum thread about RGA Right Direction PAC was found in search results.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "RGA Right Direction PAC",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO",
+          "summary": "Reports on RGA Right Direction PAC's late-campaign multi-million-dollar contributions to Winsome Earle-Sears during Virginia's record-spending 2025 statewide elections.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo__MwYp7OLfJ04gmOWD5j-TaAY-Xtv2OO8bj2UzrIf0wazEMKMpbv9pu9m_lqkm5_Lcocd-mEcXPcyNHDpR1-NsN-gd0fpgw-fkaNvxQHyyTTGD8ZNIaRi5zkkwGzYOtKj_47L6FPfSR2nRfFrvqon5xMcb3WGTAAbrVOHOCU2tLnE530lSLb0AYlrF3x8kNc-iGZ1U0HNTCnpj6RPS8XbGBfdXg="
+        },
+        {
+          "date": "2025-10",
+          "headline": "RGA Right Direction PAC provides $9.5 million to Earle-Sears in 2025 Virginia governor's race",
+          "outlet": "Virginia Center for Investigative Journalism",
+          "summary": "Details how RGA Right Direction PAC became Winsome Earle-Sears's largest donor, including a $5 million fall push matching Democratic outside investments.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcg_46uRUnyKPiqYDTnd5VirqIIE2dWaH0p8OMoYxWW7syBEc-LLcPbTFPDE6TpYRwdxFTV8doPBo61dV-3RQ76z1fX1hC1UklcVkg-pCRDvyKC6K1D2cc3zRcqH6hktbbdad4RLLqy_4pttjoKwMyXCu1qNAraPF-Rg2PSFVm54hTuQ=="
+        },
+        {
+          "date": "2025-10",
+          "headline": "Campaign finance reports track late RGA Right Direction PAC transfers to Earle-Sears",
+          "outlet": "13NewsNow",
+          "summary": "Covers state campaign finance filings showing large cash transfers from RGA Right Direction PAC to the Earle-Sears gubernatorial committee.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYqObP75pQo-pbbTT8ONoxZbfk0pg6SrMAJvm81WVeCTAxE4oRkGU7FKgHPpyKO96hsD8tSn7A1sEvqSMrejQG0my557jwViFqW3K1tXp6UVFrga6wzFiYr9sVb1_SDBV9OfGheHq0YKe2g8CJ9ahEGG9Hhamx6QA1hcHd77nnCUeSJojRKv8ndlPm6dOjXQs5TatPmqBFVSb6RV1CW04O9vbu-tYQU7OqkJCbsERSlOiGaf8lIxyjwLQvYUvMPmaDyEv2ROxZEwkfevvhaVVP2rclmoFJM5Tz_g=="
+        }
+      ],
+      "own_case": "The Republican Governors Association stated that its backing of Winsome Earle-Sears was aimed at continuing Governor Glenn Youngkin's economic policies and advancing tax cuts such as eliminating Virginia's car tax and taxes on tips.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf2DUjqusXZMZWO-lzeJKc6D5ImTom718IZVfBbmhMkCH6KQ0DC94fs-xsyjj7e5ZJj_mNeLjWgqYy2SQD9xbpfQqzEith6XOZjnYxDKl2YHp5QOuCoMZdA-RN9sGWYQWkB2LaNvfoZeU0fnEHL4WhRw==",
+      "profile": "Federal political action committee that serves as the Republican Governors Association's primary conduit for transferring RGA-raised corporate and major-donor funds into state gubernatorial races.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqL7TPNqUR7ddjDzNpQBJRwUzBDp4OIqQd-GuIzIrTJV8lTlGG2D6YUItaGjOjviZistcWaHTToA7f8u3h_nCIVN2eVBXEy6yOjeopb5iHZwfThDXvDID62hXNKi5O1pQLYX0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOwbmuAl2FpsMl2jvi035YlA_vZg-VH3IiqwZ-TihyuZaVb50tSmN6Z7IrKPNDpO6az51C1uIH1HiupkET39CQ6wAEOu3k2HmLTGaO5iGjCfmLjzlQUn_GeYufJnJDp3sgur8HhhFuv08Qxm-W5IGz7ORVbCIg57sohKQuYbAgTonxtTYEmmqYBqI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHM8ZXsKlIimufYJn_v8v_TB4MLEJ4OQCwdyY4oZBdGgXFKI6Hwr7_BlFJ_gurA5As5RAD5zfIqkEJQpb1K6T54oZCRvBBcegj358d5e25nDCkfnEfM4ghiuUsdB-FPNF7r7JKHrWFrh90uE_hoYeYFFzFVKkHETqTfbFy3hIFE7rFwWIKqVpN5ZqGMS5K_7vqzerdSaQwaVVcHob8vZ9Nw76fKng="
+      ],
+      "public_debate": [
+        {
+          "point": "Examines how RGA Right Direction PAC routes unlimited corporate and 527 funds raised by the RGA into state gubernatorial campaigns in states without contribution caps.",
+          "source_name": "Center for Public Integrity",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOwbmuAl2FpsMl2jvi035YlA_vZg-VH3IiqwZ-TihyuZaVb50tSmN6Z7IrKPNDpO6az51C1uIH1HiupkET39CQ6wAEOu3k2HmLTGaO5iGjCfmLjzlQUn_GeYufJnJDp3sgur8HhhFuv08Qxm-W5IGz7ORVbCIg57sohKQuYbAgTonxtTYEmmqYBqI="
+        },
+        {
+          "point": "Documents the RGA's Section 527 network and financial transfers across allied committees including RGA Right Direction PAC and State Solutions, Inc.",
+          "source_name": "ProPublica (527 Explorer)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1AQFJN2_j1E5iS3ej7Sy5-1GM58ev4htVcVR2S9LLRAfx5zkGrIRIenptFt0c9nMxxbCn7dzYPmpWelYFOwvYqTas8bxg4cvdqh8m6cS2rhNGj09YEWmvaXo2-u6jOVd8sCZiOO_pyX-6-5aqpcJAKA=="
+        }
+      ],
+      "va_stakes": "RGA Right Direction PAC contributed $9.5 million directly to Republican nominee Winsome Earle-Sears's 2025 gubernatorial campaign ('Earle-Sears for Governor - Winsome'), making it her single largest donor as she campaigned on eliminating the state car tax and taxes on tips before losing to Democrat Abigail Spanberger."
+    },
+    {
+      "behind": "Almost entirely funded by Charlottesville hedge-fund manager Michael Bills (Bluestem Asset Management, LLC), who founded Clean Virginia in 2018 alongside its affiliated 501(c)(4) organization Clean Virginia.",
+      "funder_id": "funder-bd3d3e9bb2",
+      "gaps_or_uncertainty": "While Clean Virginia's primary policy focus is electric-utility regulation and clean energy, it also actively lobbies on campaign finance reform (banning utility political donations). Exact 2025-2026 article publication dates for some WHRO and Cardinal News summaries were only reported to the year in search results.",
+      "industry": "environment-energy-policy",
+      "kind": "cause group",
+      "name": "Clean Virginia Fund Political Action Committee",
+      "news": [
+        {
+          "date": "2026",
+          "headline": "Clean Virginia intervenes in proposed $67 billion Dominion-NextEra merger review",
+          "outlet": "WHRO",
+          "summary": "Reports on Clean Virginia formally intervening before Virginia regulators and warning lawmakers about NextEra Energy's lobbying history and ratepayer risks.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzPHE1nnCBkmFlpCsOIlED5QOhLhlFwfYFaFKRhObulbu54CurlNBUrhoA5at5OZ1bBYcIgz30RPEa_qUYXT5KRoXEzdqQzo8rF0nVSDHQuhVD7GeOx1GnmbVBjNm-5LW6cSHNsKxzUedCA-xv7ZJcoxN5h8mnj4GxYPcHl3s4ECoMO8DOZVh5e4RRlWgHHrRIwrxzsWzX8I7S5jDBjkB1d0PK_QyUMU3SAvocgg=="
+        },
+        {
+          "date": "2026",
+          "headline": "Five years after Virginia Clean Economy Act, debates intensify over electricity rates and data centers",
+          "outlet": "Cardinal News",
+          "summary": "Examines ongoing policy battles over VCEA implementation, rising grid demand from data centers, and ratepayer affordability advocated by Clean Virginia.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKH2WuYG5V8qiMZ4SbFjg0XkDyJ2cn-crb065GqYbFtRlV3oxRZfNT7HdyIX6UOuOjm6mbH7g63LCYnYAq5K6MP1DYrNFWbAnM1pbHF97xZkEyWxAmgXCjETvIhFIwZ4jPC9rZJP_vTMP0l4lejgAlHhrfNSXbhv0qpHVpEPFBFhbsJzqNWJAq0171uXhkzHurQsff6iZAQQxoOmi5WgAolTEUKN1tOxzCazHpFIyRKKDkAf_L-Hc31VrklMkW6al_nQ=="
+        },
+        {
+          "date": "2025",
+          "headline": "Utility disconnection rates spotlight household electric-bill pressures in Virginia",
+          "outlet": "Cardinal News",
+          "summary": "Covers residential disconnection trends at Dominion Energy and Appalachian Power as Clean Virginia published reports pushing for ratepayer protections.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnaa6vmRqcU5tMsj8Iq28rdhFuNNz5WFZtCxFD0rIaW7XOxcF9TAhoziPAATB2US_tk1I30lYKbY_fogm7G_SQWg2Q20rSpHHO4juGVcRpIobZyExrFD0q1G_HRiT1uIcgmvf0UnUIDUSCip7sx65ZQH-YHCvqD9qxzwoLRU6-uszMXYd-NaPkhYAeU6BbZkEdAe152s7cdX1UMrzZqtj4FX4xinbCvVOH_UR0WRTCq3Q01z_ALLGTUtfCh9LaoemQDhCMjjk_XLmsDMAkj2P5iw=="
+        }
+      ],
+      "own_case": "Clean Virginia argues that prohibiting regulated monopoly utilities from making political contributions, strengthening SCC rate oversight, and requiring data centers to pay for dedicated grid upgrades will lower consumer electric bills and curb utility influence in Richmond.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLFM_cJyMleye1pUVT_c_DSnDuPnEXSRDfwfgki7nSUgFX4q0axuU4XDXP-gERhC6IWyflkJ9rtfMSXyP6SOugujohLYQVM5zfvIdOYOPcFzA_7RXM8ZsCt31wyLoxAD9eTR3hC2Ybe8bD0dQPDaVx",
+      "profile": "Virginia political action committee (PAC-18-00239) affiliated with the advocacy group Clean Virginia and funded primarily by Michael Bills to back General Assembly and statewide candidates who pledge not to accept campaign donations from regulated electric utilities.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLFM_cJyMleye1pUVT_c_DSnDuPnEXSRDfwfgki7nSUgFX4q0axuU4XDXP-gERhC6IWyflkJ9rtfMSXyP6SOugujohLYQVM5zfvIdOYOPcFzA_7RXM8ZsCt31wyLoxAD9eTR3hC2Ybe8bD0dQPDaVx",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSZPYCc2kP43A4_tsWIJsPGgKaKyb4FlM3d0yZ6WGxlYfM9MtohclzTW0Q4PLJVSiitE7pDIfiJiMVfAl3DVPWyQifaFEFAcqtQcZqkDgCa8VDKb6PjmbLqTXiv0sd_k1r6Vhq4uljOACXVR5DC-_T91C9FInF",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNRXIvawyTRdVzwWHLBwc1cTJGedU7x7Jp7FblcA776Ci-779HbgTEGQTS0WZZRcIA03N_Tux6ZvyM9bvqZvAAYxEBGWejYgcsYr5tiKJ-S3SqdkvCWwvp9c5Qeb0B_qVbA7UhHVKTva-0lk5MmnKNLYRFRfhpzOeec89JHN_Fz5PW3E7sv-FB_cglI7k0S53a6Rm94LcvCc-tkU7Lp39obwTBiOTuxxpljEN_pt0Uqv4--tql4vrtTiWI2nlia-B1J-tgvJW09v9No_M6BVEkPjc-ZBA9nMftz1pck5OHV-vS7zbRgLLFqFYwmDIi0SfkjwlnCyQDTLGT_KCGylNpqAY9ON0="
+      ],
+      "public_debate": [
+        {
+          "point": "Conservative think tank critics portray Clean Virginia as a single-megadonor vehicle advancing Michael Bills's agenda and contend its renewable-energy mandates raise electric rates.",
+          "source_name": "Thomas Jefferson Institute",
+          "source_type": "op-ed",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqrZxthuk-5I8QT-2Tcfxk0AuzQTj8VKeyQe9cAidahJGTQRoySix4dsSv2iuMrXDE5odbIJkRq-LYDbqu9nsBdyyOwCOnNFMrxGgiIxbWxdFygyWgH8YhVaLsLDbAD1IsZWlhr7ijPk7hw6rW2eMneVwqPyWLfz1vxAUl-q_IHA02lAQMWHD3-BK_YHIj_A=="
+        },
+        {
+          "point": "Reports on friction inside the Democratic Party over Clean Virginia backing primary challengers against veteran legislators who take Dominion Energy donations.",
+          "source_name": "The Washington Post",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcgxShn7r1enyt2jwF3VKrvmWmi_12vho8xxtYT3uhE4qSDS8IvX-augcqUUPKfyCXfQ5fYCV4NA77ehbcuYLuoSddfkY0GT6XatiHuveB3gwUUBwsvOQtKOzNfmJGMUn6ZgwP1P2Dq33kPhET7OL0dFWioudg86CvDg5-eRy6PCQieE1SzHp47jW_Whdfssadao4e7XT130saoZc9"
+        },
+        {
+          "point": "Virginia political commenters debate whether Clean Virginia serves as an essential counterweight to Dominion Energy or substitutes one wealthy donor's leverage for corporate monopoly power.",
+          "source_name": "Reddit (Virginia politics discussion)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSGCggjnRS1S1ETgFpQQJw9rEuwMTPO9Cfio5lzBNKgd56IsVmIEgYdBQ4b_R0_PkKscCWe05wTIpWxwF4zuuBqdP3Bm3f0heQ2ArjYEE5ys2UvDt2uIixNdBufN47LbLSkhJtiqo0IIdXQ6SUu3SPqSSs4agXmocyOZIue8OdrVZc30slYm7HZQOjbDlHW17ASQrswdw=="
+        }
+      ],
+      "va_stakes": "Clean Virginia lobbies the General Assembly and intervenes in SCC cases on utility rate-setting, clean-energy mandates, data-center cost-allocation legislation (such as the Fair Share Energy Act / SB 339), bills banning utility political donations ('Power Without Politics'), Integrated Resource Planning reform, and the proposed $67 billion Dominion-NextEra merger in 2026."
+    },
+    {
+      "behind": "Federal PAC (FEC C00638320) affiliated with the Democratic Attorneys General Association (DAGA), a national Section 527 committee. IRS 527 filings (ProPublica) and campaign finance reporting show DAGA's broader network draws funding from allied 527s (notably the Progressive State Leaders Committee), labor unions (including AFSCME and building-trades unions), and corporate/financial donors (including Amalgamated Bank and ADP, LLC).",
+      "funder_id": "funder-7e2259761a",
+      "gaps_or_uncertainty": "FEC registry lead C00638320 matches DAGA PAC (while C00756593 is the separate DAGA Individual PAC). Comprehensive 2024-2025 itemized corporate donors to DAGA are not consolidated in one public portal beyond IRS 527 filings, and no Virginia-specific Reddit forum thread specifically about DAGA PAC was found in search results.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "DAGA PAC",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO",
+          "summary": "Identifies DAGA and DAGA PAC among the largest out-of-state contributors to Democratic Attorney General nominee Jay Jones in Virginia's 2025 cycle.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5VajQBKJdZd2YxtwFn2EDHozGu_CzREmcs6FYPfi9oWHYM7WOE6YDPeceuXoRy5dbsKQjy9bFxEN7hQoTiDfoK4IGkoVfvqS-U8BuZ7HTxFH6IqoJIoEOhmXCahz46VgzUCHIco6hDRFeumLiVD-zhvWHXq8mk61Uk8olmR-0Nx8oEcwjRn09i-wkveAfaeVmfJk6OnFW7r4zTYbhc0mx8OStIZs="
+        },
+        {
+          "date": "2025-10-07",
+          "headline": "Dem AG group mum on texts after $1M campaign donation",
+          "outlet": "Legal Newsline",
+          "summary": "Reports on DAGA's financial backing of Jay Jones after controversial 2022 text messages by Jones surfaced weeks before the November 2025 election.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc29OrRhzQRsh6qQiO0DN3uWaml9Ost2yvwXlt0G0kn5SkElN-Nzu-lUqvihCDJTmcX1X-T824Yfi8iU_ze13eAh4F1lKD5UmJPtcTPPTW8ZPF6k-rHvW7uxVZnLLQqzXSoN5BA8I4RQYsP9c3RQoBICau-7gyVBt7EjjcFsxHIvDXLH6BNary8MsPT9PLVVQX-4BvOj1w5a1b4GkRD85QDAYQoLU6kg8YZgoJQXTDaFSgqVrFvw9nhPJTshIXAfSUpRnuudnz_gTQrIway0VqYm6K2ctP_QHL5X_Nqdw="
+        },
+        {
+          "date": "2025-10",
+          "headline": "Text-message controversy tightens 2025 Virginia Attorney General race between Jay Jones and Jason Miyares",
+          "outlet": "The Washington Post",
+          "summary": "Covers the political fallout for Jay Jones and Virginia Democrats following publication of his 2022 text messages ahead of the general election.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5daIjUdwIkkO9v1D2-AAP_qxIbBUT8jL2PRCxtQb_EZlYzUnDCvyN-2nzzq0piqHOppdW0YpETGV50uff-HmTB4e7MENS6H5qmUAySu-675f_KN7Rt0cGrVr-rp2B7EN6QCx3DmCif31_sJnHZfQroMg-vIvVs-koCOX-q_8FtbHSVTMuEWoXf93AKNnaNOu4xUSSKdP_GqA="
+        }
+      ],
+      "own_case": "DAGA stated it invested millions in Jay Jones to flip the Virginia Attorney General's office, defend reproductive rights, and check federal administration policies, and maintained its support after Jones apologized for his 2022 text messages.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUjkzeotqosU4ejU9MkRGXs6bkFuPQBhkP9ozD9Km8nHlVI_uEtMsPLzoM6M_xVuOZKDupyPGOaHWWUHsbQ7BzPqO8m3gVb9xEZVnL5SPuUNg4i8Vy7ueG-h856QqbdufKQHxMZsHFtezBr1jwACthuKqIi_EfXbgwInOOfLSQ-3g-CvdhT9AFD6y5",
+      "profile": "Federal political action committee affiliated with the Democratic Attorneys General Association that raises national donor, union, and corporate funds to elect Democratic state attorneys general.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5Gh4LKAMefNKNIA_bG3EONziH5OHIPNCKEpRnroIkQEsmmSJD_tEwT-0J28nzAfeB7UyzkSZxbUB6MfJ7bBczDFa7xhAD5Oqwehq1zJfGIOwrBCSQnulUFUALWS-Zm7LeRvqSjkhWbinA3HlVnK4sbQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoeSCv1aT8EZ3ygCUaFVIvGanbmPPlcfPgj1EIZJwSDHEcZC3ZhpYt4F1ITCRtJAm-r_HZCnbWC2nT0Pn5UA5ul9bxjMYa6esgeLgWw2ZUbhgTZL7CZsR4YYIryGbiIYdYT_bTay_dD7e4BKlHKG2Pa4umHwPGRCEdFFvg49y_O2YipkST-bNQFFesrBSD3WqYZbyM3U-hsd1cCtFkByly4CAkshc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUjkzeotqosU4ejU9MkRGXs6bkFuPQBhkP9ozD9Km8nHlVI_uEtMsPLzoM6M_xVuOZKDupyPGOaHWWUHsbQ7BzPqO8m3gVb9xEZVnL5SPuUNg4i8Vy7ueG-h856QqbdufKQHxMZsHFtezBr1jwACthuKqIi_EfXbgwInOOfLSQ-3g-CvdhT9AFD6y5"
+      ],
+      "public_debate": [
+        {
+          "point": "Documents criticism from Republican opponents and RAGA questioning DAGA's decision to stand by Jay Jones after his 2022 text messages became public.",
+          "source_name": "Legal Newsline",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp7SDUuvnlmroot0hlIKodv54VEHnqwidAnxVxlyDgIMjqwVQGQCNYdVwuex5UvrtdlH4-7LuE3OH9SE--xnZuyZQbzJvkY9P0q3U9DlJp6h3jRGrW_6jNEqjK5dj0jhxk4twTxUEqvUggHzAjc-BIifbjgiKgH8L64-zYe8ZFZNJLaK0VCcG6G9ePAPVr7cMm_DdNleomzbOVQjpUkxvS-M7Mwv6eBBxz4jzEtsYgjAs3enPYOOeiAB8j_YpxETgrEGYf3q9FY8bh46AG0e6DV8J_4HZ_GtV9SZeAVg=="
+        },
+        {
+          "point": "Highlights concerns over regulated industries—including tech, healthcare, finance, and energy PACs—contributing to national AG committees such as DAGA and RAGA to build access with state legal enforcers.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7I0uo4mrl1BbT4evIqkJOWkKWBUtVJqlhByoN45BlLyR3EKqbqQS2Xv0gZkWpq_OIHaW7MYZ_tIa4N3fQqgBPPYUoRpQegkrWhPR4AJB5qzmySkKGxgFISxaenq0FU80gu12ZCNIfHXfo0PP4wypcFFno3L4Gz6vCdxUdBHeOKlMsOplot2wZUawk8STMjpm4TWJESaILW4Ln4HbOPd-N93F_ZjxV5gkJNojCkS1zwTJSl7h3wupo"
+        }
+      ],
+      "va_stakes": "DAGA and DAGA PAC served as the largest single financial backer of Democratic nominee Jay Jones in the 2025 Virginia Attorney General race (contributing over $3.3M–$4.6M across DAGA entities). Jones defeated incumbent Jason Miyares in November 2025 and took office in January 2026, focusing on consumer protection, reproductive rights, and legal challenges to federal actions."
+    }
+  ]
+}

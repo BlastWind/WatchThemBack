@@ -1,0 +1,200 @@
+{
+  "batch": 21,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 99102,
+    "output_tokens": 27959,
+    "cache_read_tokens": 371434,
+    "total_tokens": 498495
+  },
+  "funders": [
+    {
+      "behind": "Counterspark Inc. (EIN 80-0373809), a Washington, D.C.-based 501(c)(4) social welfare and advocacy organization that serves as the political and grassroots advocacy arm aligned with the clean-energy business association Advanced Energy United (formerly Advanced Energy Works). Its President and CEO is Heather O'Neill (who is also President and CEO of Advanced Energy United), and tax disclosures show major institutional grants from the Sixteen Thirty Fund, Advanced Energy United, and the Energy Action Fund.",
+      "funder_id": "funder-760cd232e6",
+      "gaps_or_uncertainty": "Independent journalism specifically reporting on Counterspark's Virginia political spending was not found in searches; figures on its 2025 Virginia electoral spending ($620,000 across 15 races) come from Counterspark's own announcements alongside VPAP/Transparency USA campaign-finance and lobbying disclosures. Exact 2024–2026 donor breakdowns for the 501(c)(4) beyond disclosed institutional grantors (Sixteen Thirty Fund, Advanced Energy United, Energy Action Fund) are not publicly itemized.",
+      "industry": "environment-energy-policy",
+      "kind": "cause group",
+      "name": "Counterspark INC",
+      "news": [],
+      "own_case": "Counterspark argues that defending the Virginia Clean Economy Act and accelerating clean power, grid modernization, and electric-vehicle adoption lowers consumer utility bills, improves grid reliability, and protects roughly 102,000 clean-energy jobs in Virginia.",
+      "own_case_url": "https://counterspark.org/meet-the-moment/",
+      "profile": "A Washington, D.C.-based 501(c)(4) climate and clean-energy advocacy organization aligned with Advanced Energy United. It engages in state legislative lobbying and electoral spending across target states, including Virginia.",
+      "profile_sources": [
+        "https://projects.propublica.org/nonprofits/organizations/800373809",
+        "https://www.causeiq.com/organizations/advanced-energy-economy-4,800373809/",
+        "https://www.vpap.org/lobbying/client/482522-counterspark/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Counterspark is a registered lobbying client in Virginia and announced a $620,000 electoral investment across 15 Virginia races in 2025. Its documented state policy stakes include defending the Virginia Clean Economy Act, expanding transmission and renewable-energy generation, promoting building electrification and electric vehicles, and opposing state or federal rollbacks of clean-energy mandates."
+    },
+    {
+      "behind": "Win Virginia (WinVirginia), a Democratic-aligned Virginia state PAC and 527 committee founded in 2017 by Northern Virginia tech entrepreneurs Shashikant (\"Shashi\") and Margaret Gupta. According to VPAP and InfluenceWatch, its board and largest contributors include wealthy individual donors and investors such as Edward Hart Rice, Thomson M. Hirst, real-estate developer Albert J. Dwoskin, Frederick D. and Karen Schaufeld, the Guptas, LinkedIn co-founder Reid Hoffman, and hedge-fund manager Donald Sussman.",
+      "funder_id": "funder-4eb2286678",
+      "gaps_or_uncertainty": "Filed in Virginia campaign finance records as \"WIN VA\" and publicly operating as Win Virginia / WinVirginia. No 2024–2026 journalism articles specifically reporting on Win Virginia were found in search results (a 2024 Richmond Times-Dispatch opinion match was a generic phrase false positive); most public profiles cover its 2017–2023 cycles. Classified as cause group / multi-issue because it is an independent 527 PAC rather than an official party committee, caucus, or candidate's own committee.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "WIN VA",
+      "news": [],
+      "own_case": "Win Virginia states that it applies business-style metrics, candidate training, and performance-based starter funding to help Democratic candidates compete in tight or Republican-leaning districts and build General Assembly majorities.",
+      "own_case_url": "https://www.winvirginia.org/",
+      "profile": "A left-of-center Virginia political action committee and 527 organization established in 2017 to elect Democrats to the Virginia House of Delegates and State Senate. It funds Democratic legislative candidates and caucuses using large contributions from individual donors and tech/finance executives.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/294905/win-virginia/",
+        "https://www.influencewatch.org/political-party/win-virginia/",
+        "https://www.winvirginia.org/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Win Virginia's documented stake in Richmond is winning and holding Democratic majorities in the Virginia General Assembly, channeling funds to legislative caucuses (including the House Democratic Caucus) and targeted legislative candidates rather than lobbying on a single industry bill."
+    },
+    {
+      "behind": "Candidate campaign committee of Republican Virginia Delegate Terry L. Austin (District 37, Botetourt County), who serves as Ranking Republican on the House Appropriations Committee. According to VPAP, his campaign has raised over $2.1 million across cycles, led by major corporate and industry contributors including Dominion Energy (more than $300,000 cumulatively), the Virginia Automobile & Truck Dealers Association, Pace-O-Matic (skill games), Altria Group, Sports Betting Alliance, Virginia Realtors PAC, Virginia Bankers Association, and casino operators (Live! Casino & Hotel Virginia, PPE Casino Resorts Petersburg, Rivers Portsmouth Gaming).",
+      "funder_id": "funder-5b43c1552d",
+      "gaps_or_uncertainty": "The committee appears in VPAP as \"Austin for Delegate - Terry\" (while Austin has also been associated with Everybody Wins PAC). Exact day-of-month publication date for the June 2025 Cardinal News primary coverage was not printed in the search snippet, and no specific watchdog or local-forum commentary targeting this committee's 2024–2026 disbursements was found.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Terry L. Austin for House of Delegates",
+      "news": [
+        {
+          "date": "2025-06",
+          "headline": "Austin victorious over primary challenger; Cornett, Miller and Whittle move on to general election",
+          "outlet": "Cardinal News",
+          "summary": "Delegate Terry Austin defeated primary challenger Austen Schwend with roughly 67% of the vote in Virginia's 37th House District before winning re-election in November 2025.",
+          "url": "https://cardinalnews.org/2025/06/17/austin-victorious-over-primary-challenger-cornett-miller-and-whittle-move-on-to-general-election/"
+        }
+      ],
+      "own_case": "Austin's campaign and legislative communications emphasize cutting business overregulation, securing regional infrastructure and Interstate 81 transportation funding for Western Virginia, and managing state budget negotiations as Ranking Republican on House Appropriations.",
+      "own_case_url": "https://www.delegateterryaustin.com/issues",
+      "profile": "The official candidate campaign committee of Republican Virginia House Delegate Terry L. Austin, representing District 37 in Western Virginia. In 2024–2026, the committee disbursed $126,000 as a funder to other Virginia political committees and candidates.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/223155/top_donors/",
+        "https://www.vpap.org/candidates/66559/finance_summary/",
+        "https://lis.virginia.gov/session-details/20261/member-information/H0253/member-details"
+      ],
+      "public_debate": [],
+      "va_stakes": "As Ranking Republican and budget conferee on House Appropriations, a member of House Transportation and General Laws (ABC/Gaming), and a member of the Joint Subcommittee on the Virginia Gaming Commission and MEI Project Approval Commission, Austin holds direct legislative authority over Virginia's biennial budget, I-81 highway funding, economic-development grants, and utility and gaming bills affecting major donors such as Dominion Energy, skill-game operators, casinos, and sports-betting companies."
+    },
+    {
+      "behind": "McGuireWoods LLP, an international corporate law firm headquartered in Richmond, Virginia (chaired by Jonathan Harmon), and its wholly owned public-affairs and lobbying affiliate McGuireWoods Consulting LLC (chaired by Mark T. Bowles). Its PAC and Virginia political giving are funded by partners, attorneys, and lobbyists at the firm.",
+      "funder_id": "funder-4cb267304a",
+      "gaps_or_uncertainty": "Search results noted earlier AP and Richmond Times-Dispatch reporting on Virginia's \"revolving door\" and McGuireWoods' representation of Dominion Energy, but full publication dates and headlines for those older items were not returned in the snippets and were omitted from the dated news array. VPAP also tracks separate PAC/lobbying entities associated with McGuireWoods alongside firm contributions.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "McGuirewoods LLP",
+      "news": [
+        {
+          "date": "2026-04",
+          "headline": "Virginia Legislature Bucks Governor's Amendments to Dominion-Backed Bill",
+          "outlet": "Inside Climate News",
+          "summary": "Reporting on General Assembly utility-rate legislation noted legal arguments presented by McGuireWoods attorneys representing utility interests regarding data center load growth alongside watchdog critiques from Clean Virginia.",
+          "url": "https://insideclimatenews.org/news/29042026/virginia-legislature-bucks-governors-amendments-to-dominion-backed-bills/"
+        }
+      ],
+      "own_case": "McGuireWoods Consulting states that its bipartisan Virginia government-relations team helps clients navigate General Assembly legislation, state procurement, and regulatory policies across sectors such as data centers, energy, healthcare, gaming, and transportation.",
+      "own_case_url": "https://mwcllc.com/locations/virginia",
+      "profile": "A Richmond-headquartered corporate law firm and, through McGuireWoods Consulting, one of Virginia's largest bipartisan lobbying and government-relations practices.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/firm/134495-mcguirewoods/",
+        "https://www.mcguirewoods.com/people/n/christopher-r-nolen/",
+        "https://mwcllc.com/locations/virginia"
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog group Clean Virginia characterizes McGuireWoods as a central conduit in Virginia's utility and corporate lobbying \"revolving door,\" pointing to its legal and regulatory representation of Dominion Energy before the General Assembly and the State Corporation Commission.",
+          "source_name": "Clean Virginia",
+          "source_type": "watchdog",
+          "url": "https://www.cleanvirginia.org/2019/10/08/dominion-pr-director-spins-through-revolving-door-into-northam-administration/"
+        }
+      ],
+      "va_stakes": "McGuireWoods and McGuireWoods Consulting represent dozens of registered lobbying clients and regulatory litigants before the Virginia General Assembly, executive branch, and State Corporation Commission—including Dominion Energy, data center developers, healthcare providers, gaming companies, and telecom firms—with direct stakes in utility rate regulation, data center zoning/grid rules, state budget amendments, and procurement."
+    },
+    {
+      "behind": "Care Advantage Inc., a Richmond/North Chesterfield-based home-healthcare company majority-owned since 2021 by global private-equity firm Searchlight Capital Partners (which acquired it from BelHealth Investment Partners). Dave Wagnon became CEO in February 2025, succeeding Tim Hanold (now an Operating Partner/Executive Advisor at Searchlight Capital and Care Advantage, whom Gov. Glenn Youngkin appointed in 2022 to chair Virginia's Board of Medical Assistance Services).",
+      "funder_id": "funder-dada8d7485",
+      "gaps_or_uncertainty": "Broader Virginia labor and Medicaid home-care debates (such as SEIU Virginia 512's \"Care Agenda\" for caregiver wages and collective bargaining, and Reddit caregiving threads) concern the state's Medicaid personal-care sector generally without specifically naming Care Advantage, so public_debate is left empty rather than padded. No major Virginia newspaper investigative articles specifically about Care Advantage's political spending were found in 2024–2026 searches.",
+      "industry": "health",
+      "kind": "business",
+      "name": "CARE ADVANTAGE",
+      "news": [
+        {
+          "date": "2025-02-13",
+          "headline": "Care Advantage Appoints Dave Wagnon as New CEO",
+          "outlet": "Home Health Care News",
+          "summary": "Searchlight Capital-backed Care Advantage named Dave Wagnon as CEO to succeed Tim Hanold, who moved into an Operating Partner and Executive Advisor role for Searchlight Capital and Care Advantage.",
+          "url": "https://homehealthcarenews.com/2025/02/care-advantage-appoints-dave-wagnon-as-new-ceo/"
+        },
+        {
+          "date": "2024-04-24",
+          "headline": "The M&A Strategies Behind HouseWorks, Care Advantage And PurposeCare",
+          "outlet": "Home Health Care News",
+          "summary": "Industry analysis detailed Care Advantage's private-equity-backed acquisition strategy expanding its personal-care and home-health footprint across Virginia and neighboring Mid-Atlantic states.",
+          "url": "https://homehealthcarenews.com/2024/04/prolific-acquirers-the-ma-strategies-behind-houseworks-care-advantage-and-purposecare/"
+        },
+        {
+          "date": "2023-12-06",
+          "headline": "Care Advantage Acquires Nova Home Health Care, Delivers On 18th Acquisition Since 2018",
+          "outlet": "Home Health Care News",
+          "summary": "Care Advantage completed its 18th acquisition since 2018 and sixth under Searchlight Capital Partners, expanding its Northern Virginia and Mid-Atlantic home-care operations.",
+          "url": "https://homehealthcarenews.com/2023/12/care-advantage-acquires-nova-home-health-care-delivers-on-18th-acquisition-since-2018/"
+        }
+      ],
+      "own_case": "Care Advantage argues that its value-based care partnerships with Virginia Medicaid Managed Care Organizations reduce avoidable hospitalizations and emergency visits while delivering cost-effective home care for seniors and people with disabilities.",
+      "own_case_url": "https://www.careadvantageinc.com/tim-hanold-ceo-appointed-by-governor-youngkin-to-the-board-of-medical-assistance-services/",
+      "profile": "One of the largest privately owned, private-equity-backed home-care and personal-care providers in Virginia and the Mid-Atlantic, headquartered in the Richmond area. It provides personal care aides, nursing, and Medicaid waiver home-based services.",
+      "profile_sources": [
+        "https://richmond.com/life-entertainment/health-med-fit/article_7600b28a-69ab-578f-8d7f-eeeef65b8b3e.html?mode=nowapp",
+        "https://www.careadvantageinc.com/tim-hanold-ceo-appointed-by-governor-youngkin-to-the-board-of-medical-assistance-services/",
+        "https://www.careadvantageinc.com/the-right-pieces-in-the-right-places/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Care Advantage contracts with Virginia Medicaid Managed Care Organizations to deliver personal-care and CCC Plus waiver services, giving it direct stakes in General Assembly budget rates for Medicaid home-care reimbursement, DMAS oversight and Electronic Visit Verification compliance, minimum-wage and sick-leave mandates, and proposed state home-care authority legislation; its former CEO Tim Hanold was also appointed by Gov. Youngkin to Virginia's Board of Medical Assistance Services."
+    },
+    {
+      "behind": "CloudHQ, LLC, a privately held hyperscale data-center developer headquartered in Washington, D.C., founded, owned, and led by CEO Hossein Fateh (previously co-founder of DuPont Fabros Technology, sold in 2017, and head of Cloud Capital).",
+      "funder_id": "funder-ee7303f04d",
+      "gaps_or_uncertainty": "Exact publication dates for two 2024–2026 Inside Climate News articles citing CloudHQ were not printed in search snippets (so only the dated June 2025 Business Insider and March 2025 Cardinal News articles are listed in news, with Inside Climate News in public_debate). CloudHQ is a private company and full institutional equity investors behind specific campuses are not publicly disclosed.",
+      "industry": "technology-media",
+      "kind": "business",
+      "name": "CloudHQ, LLC",
+      "news": [
+        {
+          "date": "2025-06-18",
+          "headline": "AI Runs on Dirty Power — and the Public Pays the Price",
+          "outlet": "Business Insider",
+          "summary": "An investigation into Northern Virginia's data-center boom—featuring facilities including CloudHQ—examined diesel backup generator pollution, fossil-fuel grid reliance, and industry political spending through the Data Center Coalition and its Virginia Digital Infrastructure PAC.",
+          "url": "https://www.businessinsider.com/ai-runs-dirty-power-and-the-public-pays-the-price-2025-6"
+        },
+        {
+          "date": "2025-03-12",
+          "headline": "Data centers are changing the landscape. Here's how they may affect rural Virginia.",
+          "outlet": "Cardinal News",
+          "summary": "Reporting on Virginia data-center expansion noted how neighbors in Prince William County viewed CloudHQ's noise mitigation and transparency compared with other nearby operators, while examining broader community concerns over grid, water, and land impacts.",
+          "url": "https://cardinalnews.org/2025/03/12/data-centers-are-changing-the-landscape-heres-how-they-may-affect-rural-virginia/"
+        }
+      ],
+      "own_case": "CloudHQ founder Hossein Fateh and the Data Center Coalition argue that hyperscale data centers generate massive local tax revenues that ease residential tax burdens while providing predictable, flat-load electricity demand and adopting voluntary water and cost-disclosure commitments.",
+      "own_case_url": "https://cloudcapital.com/our-team/hossein-fateh/",
+      "profile": "A Washington, D.C.-based developer and operator of hyperscale data center campuses with major facilities and expansion pipelines across Northern and Central Virginia, including Ashburn (Loudoun County), Manassas (Prince William County), and Culpeper.",
+      "profile_sources": [
+        "https://cloudcapital.com/our-team/hossein-fateh/",
+        "https://www.vpap.org/lobbying/client/323392-cloud-hq/",
+        "https://cloudhq.com/facilities/lc-campus/"
+      ],
+      "public_debate": [
+        {
+          "point": "The Piedmont Environmental Council warns that sprawling data center campuses in hubs like Loudoun and Culpeper drive soaring electricity demand, new transmission lines, water consumption, and diesel backup generator air permits, advocating state moratoriums and stricter oversight.",
+          "source_name": "Piedmont Environmental Council",
+          "source_type": "watchdog",
+          "url": "https://www.pecva.org/resources/publications/piedmont-view/a-pause-to-plan-and-other-data-center-guardrails-to-protect-virginians-and-virginia/"
+        },
+        {
+          "point": "Inside Climate News reporting on Virginia's data-center capital highlights community friction near facilities like CloudHQ in Ashburn over grid strain, residential utility rate impacts, noise, and land-use pressures.",
+          "source_name": "Inside Climate News",
+          "source_type": "news-analysis",
+          "url": "https://insideclimatenews.org/republish?article=virginia-data-center-capital-ai-boom"
+        }
+      ],
+      "va_stakes": "CloudHQ's Northern Virginia campuses (LC in Ashburn, MDC in Manassas, CLP in the Culpeper Technology Zone) depend on Virginia's data-center sales-tax exemption, county zoning rules (by-right vs. special-exception/CUP approvals), State Corporation Commission substation and transmission-line approvals, DEQ air permits for backup diesel generators, and Dominion Energy grid capacity and rate-allocation rules; CloudHQ also lobbies via Commonwealth Strategy Group LLC and belongs to the Data Center Coalition, which launched the Virginia Digital Infrastructure PAC."
+    }
+  ]
+}

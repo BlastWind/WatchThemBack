@@ -1,0 +1,11 @@
+{
+  "name": "deep_top10_funders",
+  "date": "2026-12-21",
+  "scope": "Top 10% of Virginia PACs and organisations by 2024-2026 dollars (277 of 2,774 funders, floor $42,500, covering $116.26M = 90.0% of PAC/org dollars)",
+  "raters": "Option A (user-approved 2026-12-21): 1 Antigravity flash investigative writer + URL resolver + 1 blind Antigravity flash checker",
+  "industry_rule": "Determined last from all gathered evidence: (1) who funds/owns it (va_donors, parent/PE owner), (2) documented Virginia lobbying stakes and news (overriding PR boilerplate), (3) tie-breaks: politician leadership PACs -> party-candidate; non-candidate front PACs -> backer/lobbying industry; dual-hat companies -> core business with lobbying push in va_stakes.",
+  "writer_batch_size": 6,
+  "checker_batch_size": 10,
+  "handcheck_n": 30,
+  "handcheck_seed": 20261221
+}

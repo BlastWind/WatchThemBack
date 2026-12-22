@@ -1,0 +1,244 @@
+{
+  "batch": 20,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 76994,
+    "output_tokens": 20319,
+    "cache_read_tokens": 196316,
+    "total_tokens": 293629
+  },
+  "funders": [
+    {
+      "behind": "McGuireWoods LLP and its government relations subsidiary McGuireWoods Consulting LLC, headquartered at Gateway Plaza (800 E. Canal St., Richmond, VA).",
+      "funder_id": "funder-44b66994ff",
+      "gaps_or_uncertainty": "\"McGuire Woods Gateway Plaza\" appears to be a campaign-finance filing or address-derived name for McGuireWoods' Richmond-based state PAC/firm contributions (800 E. Canal St., Richmond, VA); exact Virginia committee ID and full 2024-2026 itemized recipient breakdowns were not detailed in search snippets. No Virginia-specific watchdog or civic-forum debate threads focused on the firm's PAC were found.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "McGuire Woods Gateway Plaza",
+      "news": [
+        {
+          "date": "2025-09-16",
+          "headline": "Newly formed coalition aims to promote natural gas industry's interests in Virginia",
+          "outlet": "Cardinal News",
+          "summary": "Reports that McGuireWoods Consulting vice president Travis Blankenship helped establish the Natural Gas Coalition of Virginia to advocate on state energy policy.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAjFuiaVSa0UutOVrDkQIb3Bgv4RGFet-5-rPPZ94apXKrC3Z4KhsSd1vOQxsYwjxMs8tynLDDNm6EzTkyT48UIXWQ-4TzjymF1eeapnp4zOIxrm6lvZXCLV4hvV7inJXYnay9ffID02PQYrEdlBXEQqq2L_c-Z6gHeUbTgm5oNAS1I2hLjvApnuxM75GlE6585BIStW9xDXnqABiJIuZ9YxlkGySpr9ZFNBhc"
+        },
+        {
+          "date": "2026-05-13",
+          "headline": "Business and education leaders form group to advocate for Virginia's K-12 schools",
+          "outlet": "Cardinal News",
+          "summary": "Reports that McGuireWoods Consulting senior adviser Stewart Roberson chairs the newly formed Virginia Business-K12 Partnership advocating on school funding and workforce alignment.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA3G3_J2x6oaYnWHMWmUfIWaMP-ABoNQVfB3OiuezTMMh9Y_jmy-nvmfG2LC1Urzjor02bF44iDja1FRdsfoSqOIaQX0LSMwpBfPMpPbjGEZQLqIepZs8H5uBGq3k3afXfBeYiKaK1tVMmN2AZF86dvuVXxZzHphOnSsAqzAVFzQ7Q8vE-8lXgFTTbRNaRZ0Krhdt5iHB4GPhaxryHra7zRmThS0_QBm_4WS4="
+        }
+      ],
+      "own_case": "McGuireWoods Consulting states that its bipartisan Virginia government relations team represents businesses, trade associations, and institutions before the General Assembly and state agencies on regulatory, tax, and procurement policy.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn6wZXkRZM77jdMM7JxehqkJEo_veNoz0u0H-WMFgHbGpWcJ4VA32UJ6EqeIxhxM0FQOOQCTbVxIJbxVUEqXxdLjMGcnUrki9YKPUHsiRLGL1kvWqqbGDtbTE=",
+      "profile": "McGuireWoods LLP is a major national law firm anchored at Gateway Plaza in downtown Richmond, Virginia, operating alongside its public-affairs and lobbying subsidiary, McGuireWoods Consulting LLC. In Virginia campaign finance records, the Gateway Plaza designation reflects political funds and contributions tied to the firm's Richmond headquarters.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaaZZaHobHvi077eSvupzI4Xm87Cpa8zvjE4w1fNZqgyGyVtuUIQ9GxFSVJrBYscPKRd1n9nyYH98DAPsibU1d1AyzD9x9CosIgKUM6nZIRVvEBVyCjC-zTlVc",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeQecyXbdr3sNS8ZpBsZt4HGzGURolQ7-QvjebyIY9spUM36YHb6n4sKtgOKMA2uDlPewN8lfp84KVdtQrHKWsn73heTN7Uip9nEpm7WxZsnU98mvu3f4NVIM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtm6bT93RtJwPfDDs2UEQehiXpf7tGqUPXlwZ9Omrts5lJuBxwFejIPMy5rh3LBCjq3zZabNA02UzBbE3ZrXs4ZnaCC19_pwxF4L-d9bC2fFKy8li4X_XSUb3KSqd1qvikeGXoDt0="
+      ],
+      "public_debate": [],
+      "va_stakes": "McGuireWoods Consulting runs one of Virginia's largest state lobbying practices before the General Assembly and executive agencies, representing major corporate, utility, healthcare, and tech clients—including Dominion Resources, Google/Alphabet, HCA Healthcare, PhRMA, and Altria—on energy, data centers, Medicaid/COPN, AI, and procurement legislation. The firm also organizes state policy coalitions such as the Natural Gas Coalition of Virginia and the Virginia Business-K12 Partnership."
+    },
+    {
+      "behind": "Elevance Health, Inc. (formerly Anthem, Inc.), a publicly traded health insurer operating Anthem Blue Cross and Blue Shield and HealthKeepers Plus in Virginia, along with its employee-funded Elevance Health PAC (FEC C00197228) and pharmacy benefit subsidiary CarelonRx.",
+      "funder_id": "funder-089995c916",
+      "gaps_or_uncertainty": "Verified that the FEC registry lead (C00197228) is Elevance Health's connected federal PAC; Virginia state filings include direct corporate contributions as well as PAC giving. Most Virginia-specific news headlines naming Anthem/Elevance date to 2023-2024 hospital and PBM disputes, while 2025-2026 coverage focused largely on national Medicaid margin pressures.",
+      "industry": "health",
+      "kind": "business",
+      "name": "Elevance Health, INC",
+      "news": [
+        {
+          "date": "2023-08-29",
+          "headline": "Bon Secours sues Anthem over alleged 'slow pay and no-pay tactics' in Virginia",
+          "outlet": "Virginia Mercury / News From The States",
+          "summary": "Reports that Bon Secours Mercy Health sued Anthem Blue Cross Blue Shield in Virginia over millions of dollars in disputed hospital claims and alleged payment delays.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhOPzyoxQs9uWgN5A4jHVUrR0S5NDFaBtGYlEoQS1a-wq7ndlEm5coyFLhiq1Sdo0FRsEmK44m37Qe3036Kf24juT6Kzxq43ySlg2lXrdDQPCtTvLG5f0sMqKtL_Vq8OJaB1M0UCY36OuMjIT0KL733Gib-nBdj_GQeHgESeC0QuSgWzu43YpGbprVElIVCy8Kc5rMMmiM2hB4_3QKx4ynXOEkcXA8auet"
+        },
+        {
+          "date": "2023-08-04",
+          "headline": "Messy Bon Secours-Anthem dispute threatens to disrupt care for thousands of Virginians on Medicare",
+          "outlet": "News From The States / Virginia Mercury",
+          "summary": "Details a contract and reimbursement dispute between Anthem and Bon Secours in Virginia that threatened in-network access for Medicare Advantage patients.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFZQ6aJOFx8QdBl3GuFv_Q5FAOZYpJ3LVcq1zbJfb5Z62jqOwUqtkUb90nC9-sIiPGvG-ZJFr1eYO8oU07Axc4uVr8QK7lYM3YzXAFDN6k-0D7h-XfnK1UUACtHAnHKpUmH_ddfiySTGK2EL-88yuzpzV7pBHrKUk3wlit-n4Wzw-dcJwafnlo_-Fs3FaNb5Lavo-pp_QqBkzqyloeVZArM-qmkmAwS3wdtk4DXAEz6Xunhs_-"
+        }
+      ],
+      "own_case": "Elevance Health states in its political activity report that its lobbying and contributions support public policies advancing affordable healthcare and sustainable managed care, under Board Governance Committee oversight.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENsioMM-NmvAWZHn2vssnyig1kz1dBDTN-ZusYOFpkcvbk2krHLMIYG_lz8MGdr-DCJ5EwlED6a1McMMGE83pu55PSUhcmiAzZo2dmuIYoj9pXBuhYvdW5k1LgR_jcjbWUbkFiP8Jjwn1qTdd0dFE1JVJzwmaAorlFAvPLMXGgGvtxZln1qwPElvz6i73bVylK-Rhg8vDtz6qbEFXjQs7S4Q==",
+      "profile": "Elevance Health, Inc. is one of the largest U.S. health insurers and operates Anthem Blue Cross and Blue Shield (including Anthem Health Plans of Virginia and HealthKeepers Plus) with a major regional hub in Richmond. It participates in Virginia politics through corporate donations, Elevance Health PAC, and registered lobbyists.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV1vWDPTGrtPE68b2pSGVv5DRNs2_00N5zISpto-Yat8QznV9jWGXZ1qjurM2PdnzAAzQA7KjMdHLJoSWL-WZTcdHFTFDthxtpkMs1fL8MhDZsKTBntbvuf4bG598dXwoZirm8hU1_WMk-woYJ0MI48LJrS5B5",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG54o5BH710P1Wmx9AvvI1NJqTfAoaTBtMFbcPKJcqs7tDfK4jHjTk_9ngn7coNJoskWriOAaqBIFD9fyh342frfM94tc1ZBmZzA7laUAWvfw43oKgE8ITWDGzXBIem0-Nuy59fghjOxxjGw83UOsFxWgIFDbIo4WpwHQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENsioMM-NmvAWZHn2vssnyig1kz1dBDTN-ZusYOFpkcvbk2krHLMIYG_lz8MGdr-DCJ5EwlED6a1McMMGE83pu55PSUhcmiAzZo2dmuIYoj9pXBuhYvdW5k1LgR_jcjbWUbkFiP8Jjwn1qTdd0dFE1JVJzwmaAorlFAvPLMXGgGvtxZln1qwPElvz6i73bVylK-Rhg8vDtz6qbEFXjQs7S4Q=="
+      ],
+      "public_debate": [
+        {
+          "point": "Independent Virginia pharmacists and advocates argued during 2024 General Assembly debates that opaque PBM practices and low Medicaid dispensing fees were causing pharmacies to lose money, prompting proposals for a single state-contracted Medicaid PBM.",
+          "source_name": "Royal Examiner / Virginia Mercury reporting",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWCEmkm7p2lbi3u73FsPOMYt5112QH6zsxpn361kFTN23_A155QuEGi_JDVO_KlRpzKfYk3vUPrcJ-B0tN2o4TFUbSfLW5GX_1a_YhCLNyKFJe4PUdjvI7pO-6C3OP3aiMh74DN3JNnYvdYK_LVoYnvXRK3RbrXR4vckad7D7QNfe8N_2DbU38KZPcLoBunsTi8pocobpPTQBVAzQn87TMc8S9wHmquqkKKVYUEw=="
+        }
+      ],
+      "va_stakes": "As a major managed care contractor for Virginia Medicaid (Cardinal Care) and commercial/Medicare plans, Elevance Health lobbies the General Assembly and DMAS on Medicaid capitation rates, managed care contract oversight, prior authorization, and pharmacy benefit manager (PBM) rules affecting its CarelonRx unit. It has also faced state legislative scrutiny over PBM pricing transparency and hospital contract disputes."
+    },
+    {
+      "behind": "The United Company, a privately held, Bristol, Virginia-based diversified holding company founded by the late businessman Jim McGlothlin (who died in August 2025), with holdings spanning energy, real estate, finance, steel, healthcare, and co-ownership of Hard Rock Hotel & Casino Bristol alongside Par Ventures (Clyde Stacy) and Hard Rock International.",
+      "funder_id": "funder-1ce7c10ead",
+      "gaps_or_uncertainty": "All three registry leads provided (FEC C00152280 in IL, IRS 450338920 in ND, and IRS 820710929 in OH) are false positives for unrelated out-of-state organizations; the Virginia donor is The United Company of Bristol, VA. Because it is a diversified holding company originating in coal/energy with multi-sector assets and casino development stakes, primary industry is set to business-professional per the diversified-business rule.",
+      "industry": "business-professional",
+      "kind": "business",
+      "name": "United Company",
+      "news": [
+        {
+          "date": "2025-08",
+          "headline": "Coal magnate, casino founder, philanthropist Jim McGlothlin dies",
+          "outlet": "Cardinal News",
+          "summary": "Chronicles the life of The United Company founder Jim McGlothlin, noting his coal-industry origins, philanthropy, and role spearheading the Hard Rock Hotel & Casino Bristol through General Assembly casino legalization.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx-7xm1w9Plwcs-Wj6rinF3HvZ-WnGU2gu_kmNI0BEIRdOZQwFQNaxF3XuSUwUeFzhKsOwcERxaMr906rVOn9z7Txz-71Ee3b7V2hEM02HaEgyF8KrEcSSM1SSYZQnLPLNkkbMHtPM_W-cHWOSWsd-_DnmiUg5p4PcC_YjlTENM_ZNcUcQzW9yZsc="
+        }
+      ],
+      "own_case": "The United Company and its Hard Rock Bristol partners publicly argued that redeveloping the former Bristol Mall into a resort casino would create jobs and drive economic revitalization and tax revenue across Southwest Virginia.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlNK7KS0sbud2v8n6nQm-KyRtt7AW4dqz0v3wqeXFEVHJW7kzwd66lNEu-oNqckSIydoAKBBnHdtbke8cDmuA1nUR7lCw9TBadoRJ1U3ukgpe20mihviiuTFgCy1uwQ6z4MA8QdsI=",
+      "profile": "The United Company is a privately held, Bristol, Virginia-based diversified holding company originally built from coal production and now spanning oil and gas, real estate, steel, finance, healthcare, and hospitality.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2kn5PSRF_ujWi2ZrWtu7-SF4NViqOtKAFFoJuHrVt4D155y8V8JAwOdT_8IoKYe02DXoTeGHkSBFMpEGoDVeQgfjkdY790sMl3-nC-Cab",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVUvUCUe23hSsiqmB2UbfJREEcrp8ZfuHzcy0Xs_6FD7qkNkwgvbMKATv6lvHHXXMuT1kTxn40H9i1y79EMVMrJnwMrWl9sFLX_K9apOygVbtAJOHWig5j6eDwix0KO1-4CK8oLU2waQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExpaNyNkDSR8HCNq5dkznmjLqyoovPchxCaUwn9qFnzu2A7K2IC4F0OZt0TRhQkvy1IQhIrdYuX03-P0LdpgweG-ud-p0rcZsVS9FmWtGZdvGYPI7qcSguZBz9S6JS25Pp_dTDWupFk_DY9lPZ90FKtosAGBhLVcv_JfZwSTXSGRxf2uk21xMExhw="
+      ],
+      "public_debate": [
+        {
+          "point": "Southwest Virginia residents on Reddit have debated the distribution of Bristol casino tax revenues between the city of Bristol and surrounding Southwest Virginia counties, alongside unionization by casino workers.",
+          "source_name": "Reddit (r/Virginia, r/tricities, r/swva)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH32Bj3iEsEuTx7aR0OW4uYaKNE6Q8bsoCQZX95lz8d5ZGNSWRwojSr0-kN116ay9txYTH_UXK_yDdia5Ra68jIZT1BVRKIn-GXZZiu8clz8GSx0e2jeM581OGegW6r_WHCsi-gEhGLFmBuVllk7VwHSUysYlwQvqaD1sDStNsnkj6CJ-nyyKX-g8GpqsuPGDZ-Gf8c"
+        }
+      ],
+      "va_stakes": "With Par Ventures and Hard Rock International, The United Company lobbied the Virginia General Assembly for enabling commercial casino legislation and co-developed Virginia's first operational casino, the permanent Hard Rock Hotel & Casino Bristol (opened November 2024). Its ongoing Virginia regulatory stakes center on Virginia Lottery Board casino oversight and legislative/regional debates over Southwest Virginia gaming tax revenue sharing."
+    },
+    {
+      "behind": "Democratic leadership PAC associated with Virginia Attorney General Jay Jones (sworn in January 2026); top donors to PAC-25-00084 include VA Automobile and Truck Dealers PAC ($155,000), Kalshi Inc ($120,000), Jay Jones for Virginia ($101,695), Las Vegas Sands Corp ($100,000), and Grant & Eisenhofer P.A. ($100,000), alongside Altria, the Sports Betting Alliance, and Pace-O-Matic.",
+      "funder_id": "funder-864a276e26",
+      "gaps_or_uncertainty": "Confirmed as Jay Jones's state leadership PAC (PAC-25-00084); note minor timing differences between the prompt's 2024-2026 totals for Kalshi ($120,000) and Las Vegas Sands ($100,000) versus an earlier VPAP snapshot ($60,000 and $50,000). No standalone watchdog or Reddit debate threads specifically about Defend Virginia PAC were found.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Defend Virginia PAC",
+      "news": [
+        {
+          "date": "2026-01-16",
+          "headline": "AG-elect Jay Jones announces PAC leadership team",
+          "outlet": "Virginia Scope",
+          "summary": "Reports that incoming Attorney General Jay Jones appointed Democratic operatives Jake Rubenstein as executive director and Ben Celestino as finance director of Defend Virginia PAC.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAHdny__W0397p8mr2og1wE9S0M3-V-REmbRCLNMBkkY7ESeLg8DIsAdgFQPwtWzbR71aZ6fBmOVHZDU7pruBsLpdoLAiixggcA60MepPqxz1Exa9Wx44twUw2ua5DjsXf8ideJsIQ5qoPL3AghYMz00_VMKFBX2uZsY8Xn0Dpsmh6Y0WeA-5N"
+        }
+      ],
+      "own_case": "Defend Virginia PAC states on its fundraising platform that it supports leaders committed to protecting democratic institutions, strengthening the rule of law, and advancing safety, civil rights, and economic security for Virginia families.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhFC5pXlzv6WBWHLqNzq9OD_KsrCGD1zeRCyRcXnVc8DPUcNc1lX0HUalVDVg6OX89cHjZuPdgEYHsCoSJ_1MYJ_8JVtDiUVR-Wj_Q0KhX",
+      "profile": "Defend Virginia PAC (VA committee PAC-25-00084, registered in Williamsburg, VA) is a Democratic leadership political action committee aligned with Virginia Attorney General Jay Jones. It has raised over $1.4 million since the 2025 election cycle.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTfqhJbMGp8OglBtEmiTxje6jb2nmdvI6b0UAp5yimfo-krRaSlMjMABnHGtkOTCXUQa91c-JIz64oNB5fJIJeZH3ahFi1cVfHVwvNKelsFAtxyFSA7UBUjqxBuXV7eZgceXDnrrDMULE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGg5zbF3z0sjvMj1YZhMRnzWiMH0SPudrBuhBvMptgLYVWQ6V13p0WPNghcCuiA-s8nLuAfhw1TFmO-_i1C9F6i9t5OZYHvnibpvoXhQ2ymvEcZkw58TpRgT5kiK_YInLrNMyZ9wOvbZug8qFeUlKc",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE6v3FfKOtDAuiYrbqoVm8psynR7S2zldSUn350HoQtsRI-ElQ4kHy3Hrj5ZPuYvSLV4DjUJpgdmkgd48bwCNJSq_Oah9cHE39co3y_cGoBHFJfj_S6ZZPwDwKqXhHhOk91xtKYAcEmdwXYri3t_lA1LWDVWse6Ci4"
+      ],
+      "public_debate": [],
+      "va_stakes": "The PAC operates as a fundraising and transfer vehicle supporting Jay Jones and aligned Virginia Democratic campaigns, while drawing six-figure donations from industries with major stakes before the General Assembly and Attorney General's office—including auto dealers (VADA), prediction markets (Kalshi), casino gaming (Las Vegas Sands), sports betting, skill games (Pace-O-Matic), tobacco (Altria), and plaintiffs' law firms (Grant & Eisenhofer)."
+    },
+    {
+      "behind": "Accel Entertainment, Inc. (and subsidiary Accel Entertainment Gaming, LLC), a publicly traded distributed-gaming and route-operator company headquartered in Burr Ridge, Illinois.",
+      "funder_id": "funder-335c44ec74",
+      "gaps_or_uncertainty": "Public reporting and Accel Entertainment's 2026 earnings calls document its push for Virginia skill-game legalization and VPAP records show PAC donations (such as to United for Virginia's Future PAC), though full itemized 2024-2026 Virginia recipient totals were not extracted in search snippets.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Accel Entertainment",
+      "news": [
+        {
+          "date": "2024-02-01",
+          "headline": "Virginia considers a major expansion of gambling by legalizing 'skill games'",
+          "outlet": "Associated Press (via WVTF)",
+          "summary": "Reports that out-of-state distributed-gaming operators Accel Entertainment and J&J Ventures backed Virginia Senate legislation to create a state-monitored regulatory framework for electronic skill games.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgDPQg__BeN8KEofxQxgh4lPmEHQDcCqeJftvpcUvqJxcR5mapAVnwwSYUceDe49VJtnCd_rqglLVp7mpUp7ih1WWrHZaGB99-fmbCIO2sUhOBvNJQCPdOWZN7dOJCQo1gwuxaN9Etxte16d3l19S_UzgV0qHemQ2-mhL2PY6vWvE5A-wYFapW9AyXc5UyMQ=="
+        }
+      ],
+      "own_case": "Accel Entertainment has backed Virginia legislation and told investors in 2026 earnings calls that regulated, state-monitored route and skill gaming with third-party oversight offers a vetted alternative to unregulated gray-market machines.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5QiKl3JuHSqK0VtMJZoEUf8BrKrQLw-Df1l1XRzUIzNFzlUHQ6VVnlYEoF_c21rpXJKUVFjSY4ItrXy0HYNJB7VQuKMNhKOgE9QCvty4KkFPaAghjUeyBDKypCaco3FqzE4z7JE5CwRBsXj7jQ87gs-V9-Ot_Ys36Yxtgr7NQSyJvvVG3cV_t",
+      "profile": "Accel Entertainment, Inc. is one of the largest U.S. distributed-gaming operators, contracting to install and run video gaming terminals and amusement machines in bars, restaurants, convenience stores, and truck stops across states such as Illinois, Pennsylvania, and Georgia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwsbzd_ZTt1e_g9fa3TmkmWiSLVwVVBm4jrPtqad6RwQF1PIzr1xvR9DCeVi8P2188DbYvHHdkaCTgxvwfMKXx6-Hz6cxINgz24aznkj3HuYhC71njdX4s-ndUpJ3Lt6lbIutXeDUYZzXOIqjxvb073pCbrLKd0gIzUdeEQGIcthI1aeq7LBQK81vNMV_Jna4rQ0sa_fQe",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw6qDcRst4lrMnopCujQDzXj3dsiDShJLNiY0w5A8Wu7jkMyMPNl3Cd74AuOlhRsF9HRmgvHJNTgn6FnjdKwZ2JherOzN_FR7qRK-YaC0BXS85gOulGNXV9xr9uBeO1wepXY1A6XQft7-ChfKYmu3N41E9m0qTrw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELBUrOWffPDmjsYLkSvoCAi69zuX_AT5xSQkvn-LgVcX0hioKuwrey2HCWlbthQP0fFYTCrIZlb_Sr5HBSaCYaBXLLRmGwxShKVbzwNMfZIk_mQtWtnQMCiq8xaXUndjoAIHO6H2TpJaXfFK0IOzukhDMgFf_t0er0tBeg928P1e7bDc0tWUT7"
+      ],
+      "public_debate": [
+        {
+          "point": "On Virginia Reddit forums debating skill-game legislation and vetoes, residents express polarized views—critics describe convenience-store machines as predatory gambling competing with state lottery and casino revenue, while small-business defenders argue they provide vital income for local stores.",
+          "source_name": "Reddit (r/Virginia, r/rva)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDGnto_JswgytYIix8YHr-hC2hmr--_wzdIoWMJoRgJtdURyWNktqu-DVfqaqswgKxjhOdIv6viUMEXLW2IrinIE6f0tMFD8IOVY93D6-yUDdiiSc208BXBICS7gAHDEZZjeM3ioFJzz8_FqAdgiLaZ2jIArJIWeylqQGpg9fMAMLrdjaEts72fSbI5SuZOni5UIm3Vx4P"
+        }
+      ],
+      "va_stakes": "Accel Entertainment has lobbied and donated to Virginia PACs (including United for Virginia's Future PAC and legislative leadership PACs) to legalize and regulate electronic skill games and route-based gaming terminals—including 2024 proposals and 2026's SB 661 (capping machines at 25,000 with a 25% tax under Virginia Lottery oversight before Governor Abigail Spanberger vetoed it in April 2026)."
+    },
+    {
+      "behind": "Omega Protein Corporation (operating out of Reedville, Virginia, with harvesting partner Ocean Harvesters), a wholly owned subsidiary of Canadian seafood conglomerate Cooke Inc., which acquired it in 2017.",
+      "funder_id": "funder-abc21a363c",
+      "gaps_or_uncertainty": "The funder name in Virginia campaign finance records is misspelled \"Omega Protien\" rather than \"Omega Protein.\" Categorized as agriculture-food because Omega Protein is a commercial seafood/fishery and fish-meal/oil processor owned by Cooke Inc.",
+      "industry": "agriculture-food",
+      "kind": "business",
+      "name": "Omega Protien",
+      "news": [
+        {
+          "date": "2026-06-24",
+          "headline": "Menhaden firms deny pressuring Virginia legislators",
+          "outlet": "National Fisherman",
+          "summary": "Reports that Omega Protein and Ocean Harvesters rejected Chesapeake Bay Foundation allegations that their lobbying blocked state menhaden research funding during 2026 General Assembly budget negotiations.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdLwYRpr1tVXuCDhIgRNelfohin_KvjanvCxOb49mvM92_yuEdGu3PmXsbbwOHw-pyOt0qv9DoIty9y6jbCbDbaH_qtx3QizNWQzy8aJGGo-bVRUA8S7CNLZnzLShgU2Mwu5G5xg60dZTTOBYygS7HEfYKLPDAtwlLiYT8BaExYQPjGRUQwu2v1hhAUt0ilZccpI0XozHSpg=="
+        },
+        {
+          "date": "2026-02-06",
+          "headline": "Anglers, environmental groups again push lawmakers to halt menhaden industry in the Chesapeake Bay",
+          "outlet": "WHRO",
+          "summary": "Covers 2026 General Assembly bills backed by anglers and conservation groups to pause industrial menhaden fishing in the Chesapeake Bay and require independent observers on Ocean Harvesters vessels.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIqqUNF9t1jkq4wbry1paCxYJSEwQdsBCc5qL4Ff8HZRfpH4v4WytKZGfaS7kCKX5hQ3Rjd14yS6w88bDKB9AFN5dDcyBSb8mHxtJ7cNHHnhHTOLQKnJU2ub7fe3tdfELjV_AsoIzhXm5Icmh9ZqaVpbC2qJe0P-Kk6_Pcx7JKz-K2f-h3OR-Dn-TdWcuRF0k0rDF9uIwzAjAfW_--4xEMBQZ-Fnaawt4DRKH72PrLexrftiGoubOep3oEpnt-QWP_wy8="
+        },
+        {
+          "date": "2025-10-29",
+          "headline": "Menhaden board cuts amount harvesters can catch along the Atlantic next year",
+          "outlet": "WHRO",
+          "summary": "Reports that the ASMFC Menhaden Board voted to reduce the 2026 coastwide catch limit by 20% despite opposition from Omega Protein and Ocean Harvesters over Northern Neck economic impacts.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG741tWmW1QKTivKVZ8MaMqugA4rwgjKcBzJCBpDq76qqh2XYqGzsbp93px47WBJJxqGk9ZqKqNw5Mnm-ScafJihk-EdRyHBEr8TV2n4RYi3OXcCdTKMp1_metdQHzyhH-L7RCTIgF_DK2jBjPoxoJr5qmFDMkCKmY6RoCvEGxWbY3dQ_r57T1BJYr8uCnyjQoqhwjP0ZBoRouyh_6L_-tFwrsnoFf9JodZ3A5q-J8="
+        },
+        {
+          "date": "2025-08-07",
+          "headline": "Atlantic menhaden board raises 'red flags' on Chesapeake Bay fishery, directs study of new regulation",
+          "outlet": "WHRO",
+          "summary": "Reports that the ASMFC Menhaden Board voted over Virginia representatives' objections to study spreading out the Chesapeake Bay industrial harvest quota across seasons.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi7hkIulg2JJdAuwDvEyIG-W2KC7n28GcTjRTEEq6vhjoqXiy_jwthrcRgxELolLbPji21v6oc49f4BDzi_rIWKvgzOutT0JTyrNe3dj_epxulPhQZ02DP33J6QpeLbleNylymTboVGdZAD0KP0rWiLiAzT_8jES4HzprrhyU9VoYh0lpVtnoqO8i8lO5baX0bMZtfX_GKSrN-LwKtCthApyTYKBt-PprMyj_Q4lvBfl2Js8tilqksV3N2iCxmOfAZIU1tFA=="
+        }
+      ],
+      "own_case": "Omega Protein and Ocean Harvesters state that Atlantic menhaden are not overfished under ASMFC scientific assessments, deny exerting improper political pressure on legislators, and argue that Chesapeake Bay bans or steep cuts threaten hundreds of Northern Neck fishing and processing jobs.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN1EjZMGDDrkUSQEIrptVkkh-0c703hlOeZAEnifWImMm_Fd_fCiv7fXMs2i9LAJW0cdecT7lzAnzsQGOI3WVDpht--V1SAzziyOnZ-1VRiWOTygNi166wJ2lC5Xu-mY0yHA4yXSuPwHLNq_dM1PzZsf5X5boQSF5RI8_0KuvOnLU4_3x3cIUlKViVcjdISUz-aKZ-JrxRwgi7HlegK6dSyXDxoeHOBYdHAYcYQ1yao350g4AghSL3nbxfRfqaVZdqUZkvv_wnLd2-AqBTr_8Cxp4-3uYjtmUqXQ==",
+      "profile": "Omega Protein Corporation (misspelled \"Omega Protien\" in the campaign finance record) is a Reedville, Virginia-based commercial reduction-fishery and marine-ingredient processor owned by Canadian seafood company Cooke Inc. Together with Ocean Harvesters, it operates the last large-scale Atlantic menhaden reduction fishery, processing fish into meal and oil.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGphp_PRdxrFrd4z_p_zF3gUNPInubgA_smbUmSLu2qMZWLfqKXTTtn3gpIBI1l4BebnOSaAKMzec0JtP8wpbPIvLop6YrLMNLTP62tbdbroVGnn6Z5bvs39QJ-ogdgHh7sUTNU8ATu9bBwj3CJwlBpvsQ9BgO_ryDooSmBxbTps6thuqp4qV9q4sSGRZyKLuEe3VLh-zYgbPmZ5Hy_JdvrWsJZCFADb44M",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi1rygDZ7-zHRcP1bKXTgO2k4pNbsXncTEZG-5LH5_FpxYhQW0RmmF-UGlbC-XxIOSz5OHBwZDDhMVCOvcH9PvbiI-2uUE6wYbu36bAuMBEj-PEEWE7LYaNt9GSJ826hYOUwcbBaSxrysdpjyxcdIpf-dh5lk4bHCZsTkIRkgTL7DUdQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi0DBmak86BGpEQWJFD9-Rk-r28C5ynHmqRpSMARn37Q4nLDuotGWMgXneaxh2TWUR2xNZod1apxivHstfBnmcRa_svgnjRyTk_yObi-RYGvwWV1kZ-KDF9DstPeQbtEeAQmWYxg6ntuPAp9s5d4jgpAtk3P_DAJMDmbngvBoX6ok1bfxxRZ-zxUa6Gqmpr5aI23Vs_jrcxkkqtHzFLC86P2VslB4OtvxlSfoy2ZRk8jbtkQeaXcDO"
+      ],
+      "public_debate": [
+        {
+          "point": "The Chesapeake Bay Foundation argued that Omega Protein lobbying repeatedly stalled General Assembly funding for independent VIMS menhaden population studies in 2024-2025 despite concerns over striped bass and osprey declines.",
+          "source_name": "Chesapeake Bay Foundation",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyYTawMzevaBctBGPOyd6eGk9Xj5Nr9Tnc64S5WEDy_a1oQn5HWLfPMJeFxEPWRXigr77A2jJlyjvWsdcjSbeYRzDDnaLiZOVheznJVAGAoY2WGtJDPMUlR_HEDU3rKPlDDSYWk5TA4sOzQxQ90fUQQ_cw2NXCE-Txtb7blxl8AnBGSPdy2-jiZ7vM2sjxRnse"
+        },
+        {
+          "point": "Commenters on r/Virginia frequently criticize Virginia for permitting large-scale industrial menhaden reduction fishing in the Chesapeake Bay unlike neighboring states, linking the harvest to predator species declines while debating Northern Neck job impacts.",
+          "source_name": "Reddit (r/Virginia)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXZkXe2Xfmmt-4i1GVrkVnXkKct9WO6sYaIiPioqkCMyKU2dS4riRMl9N4DrfZk2zmwVKyCzuoxqdWeO2Ozkvj2PVOMZZKCokCMfNh5TBkXxemg1BgFdm8C0ck48utRnBfbhiThBRryfcc78HrIhaYctJ5TXIVjDwY9EHajIiu71kafpjRpzFLHmzwA8KUF3lfU6z4B__2C1M="
+        }
+      ],
+      "va_stakes": "Omega Protein lobbies the General Assembly, the Virginia Marine Resources Commission (VMRC), and the ASMFC against Chesapeake Bay purse-seine bans, catch quota cuts (including a 20% coastwide reduction for 2026), seasonal bay harvest restrictions, and mandatory onboard observer bills, while lawmakers approved $2 million in 2026 budget funding for VIMS/VMRC menhaden research. Its parent Cooke Inc.'s 2017 acquisition of Omega Protein has also faced a federal lawsuit unsealed in 2024 alleging violations of U.S. fishery citizenship-ownership rules."
+    }
+  ]
+}

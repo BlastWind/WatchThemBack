@@ -1,0 +1,296 @@
+{
+  "batch": 24,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 93020,
+    "output_tokens": 33724,
+    "cache_read_tokens": 388757,
+    "total_tokens": 515501
+  },
+  "funders": [
+    {
+      "behind": "Natural Resources Defense Council (NRDC) and its affiliated political advocacy network, the NRDC Action Fund / NRDC Action Fund PAC (while the 501(c)(3) NRDC itself does not donate directly to political candidates).",
+      "funder_id": "funder-af072a192c",
+      "gaps_or_uncertainty": "Virginia campaign finance records list this PAC simply as \"NRDC\" ($107,000); because the 501(c)(3) Natural Resources Defense Council cannot directly make candidate contributions, this entry likely reflects its affiliated 501(c)(4)/PAC arm (NRDC Action Fund / NRDC Action Votes) or joint environmental PAC filings, though exact VA committee ID mapping was not confirmed in VPAP search results.",
+      "industry": "environment-energy-policy",
+      "kind": "cause group",
+      "name": "NRDC",
+      "news": [
+        {
+          "date": "2026-01-23",
+          "headline": "Energy-efficiency bills clear House committee",
+          "outlet": "Cardinal News",
+          "summary": "Reports on House committee advancement of Virginia energy-efficiency and heat-pump transition bills, quoting NRDC Virginia policy director Walton Shepherd on ratepayer impacts.",
+          "url": "https://cardinalnews.org/2026/01/23/energy-efficiency-bills-clear-house-committee/"
+        },
+        {
+          "date": "2025-12-05",
+          "headline": "Virginia Regulators Approve First New Gas Plant Since Passage of Clean Economy Act",
+          "outlet": "Inside Climate News",
+          "summary": "Covers the Virginia State Corporation Commission approving a new natural gas plant, quoting NRDC Virginia director Walton Shepherd criticizing the decision relative to clean-energy alternatives.",
+          "url": "https://insideclimatenews.org/news/05122025/virginia-regulators-new-dominion-energy-gas-plant/"
+        },
+        {
+          "date": "2025-01-07",
+          "headline": "Commission recommends bill that would give state more say in big solar projects",
+          "outlet": "Cardinal News",
+          "summary": "Details legislative recommendations for a Virginia Energy Facility Review Board on large solar siting, quoting NRDC's Walton Shepherd in support of the framework.",
+          "url": "https://cardinalnews.org/2025/01/07/commission-recommends-bill-that-would-give-state-more-say-in-big-solar-projects/"
+        },
+        {
+          "date": "2024-09-20",
+          "headline": "Virginia Gov. Youngkin joins coalition advocating for natural gas and other energy options",
+          "outlet": "The Daily Climate",
+          "summary": "Reports on Gov. Glenn Youngkin joining a natural gas advocacy coalition and includes NRDC Virginia director Walton Shepherd's critique regarding fossil-fuel costs.",
+          "url": "https://www.dailyclimate.org/virginia-gov-youngkin-joins-coalition-advocating-for-natural-gas-and-other-energy-options-2669242269.html"
+        }
+      ],
+      "own_case": "In a December 2025 Synapse Energy Economics analysis and public policy advocacy, NRDC argues that requiring Virginia data centers to supply clean power, reforming utility profit structures, expanding energy efficiency, and rejoining RGGI could cut average Virginia household electric bills by 18% by 2030.",
+      "own_case_url": "https://www.nrdc.org/press-releases/virginia-leaders-can-act-now-blunt-rising-energy-bills-new-analysis-finds",
+      "profile": "National environmental advocacy and litigation organization (Natural Resources Defense Council) whose Virginia policy team and affiliated political arm (NRDC Action Fund) lobby on energy and climate rules and endorse state candidates.",
+      "profile_sources": [
+        "https://www.vpap.org/bills/69273/HB1450/lobbying/",
+        "https://www.nrdcactionfund.org/press-releases/nrdc-action-fund-issues-key-endorsements-in-virginia-elections",
+        "https://www.nrdc.org/virginia"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia residents on r/Virginia discussed NRDC alongside Earthjustice regarding federal environmental rollbacks, clean water protections, and public land policies affecting the state.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1xzzzzx/call_sen_warners_office_and_tell_him_to_oppose/"
+        },
+        {
+          "point": "Reddit commenters discussed NRDC's analysis arguing that Virginia's return to the Regional Greenhouse Gas Initiative (RGGI) could offset rising household electricity bills driven by data center load growth.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1v5hlwl/virginias_longawaited_return_to_rggi_comes_with/"
+        }
+      ],
+      "va_stakes": "Actively lobbies the Virginia General Assembly and intervenes at the State Corporation Commission (SCC) on Virginia Clean Economy Act compliance, data-center electricity grid cost allocation, utility energy-efficiency bills, solar-siting legislation, RGGI participation, and opposing gas plants and pipelines such as Mountain Valley Pipeline Southgate."
+    },
+    {
+      "behind": "Enova International, Inc. (NYSE: ENVA), a publicly traded Chicago-based online lender operating consumer lending brands including NetCredit and CashNetUSA.",
+      "funder_id": "funder-6e78a45333",
+      "gaps_or_uncertainty": "Campaign finance records list \"Enova, Inc.\" rather than the full corporate name Enova International, Inc.; specific Virginia General Assembly bills lobbied by its retained firm Kemper Consulting in 2024–2026 were not publicly itemized in retrieved summaries, and the January 2026 Virginia Attorney General settlement was disclosed via SEC filings rather than a state press release.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "Enova, Inc.",
+      "news": [
+        {
+          "date": "2026-07-24",
+          "headline": "What Enova Told the SEC: Its Virginia Settlement and $87M in Forgiven Debt",
+          "outlet": "Get Out of Debt Guy",
+          "summary": "Details July 2026 SEC filings revealing Enova's January 2026 consent decree with the Virginia Attorney General resolving 2018 NetCredit high-interest lending claims with roughly $87 million in debt forgiveness and $3.4 million in restitution and fees.",
+          "url": "https://getoutofdebt.org/264955/enova-netcredit-virginia-lawsuit-sec-filing"
+        },
+        {
+          "date": "2025-12-18",
+          "headline": "Enova International Outlook Revised to Positive On Grasshopper Bancorp Inc. Acquisition; 'B' Credit Rating Affirmed",
+          "outlet": "S&P Global Ratings",
+          "summary": "Reports on Enova International's $369 million agreement to acquire Grasshopper Bancorp Inc., a proposed bank acquisition that Enova later withdrew in September 2026 amid regulatory opposition.",
+          "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3496674"
+        }
+      ],
+      "own_case": "In SEC disclosures and its September 2026 statement withdrawing its Grasshopper Bank acquisition bid, Enova denies wrongdoing in its Virginia litigation, maintains that its online credit products serve borrowers lacking traditional bank options, and argues federal bank-merger reviews lacked objective statutory standards.",
+      "own_case_url": "https://ir.enova.com/2026-09-14-Enova-Withdraws-Bank-Regulatory-Applications",
+      "profile": "Chicago-based publicly traded online financial services company (Enova International, Inc.) that issues high-cost consumer installment loans and lines of credit via NetCredit and CashNetUSA as well as small-business financing.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/264297-enova-inc/",
+        "https://getoutofdebt.org/264955/enova-netcredit-virginia-lawsuit-sec-filing",
+        "https://www.sec.gov/Archives/edgar/data/1529864/000119312526174021/enva-20260331.htm"
+      ],
+      "public_debate": [
+        {
+          "point": "Consumer advocates including the National Consumer Law Center, NAACP, and Center for Responsible Lending urged federal banking regulators in 2026 to reject Enova's Grasshopper Bank acquisition, warning it could allow a lender with prior CFPB penalties to bypass state interest-rate caps such as Virginia's.",
+          "source_name": "National Consumer Law Center (NCLC)",
+          "source_type": "watchdog",
+          "url": "https://www.nclc.org/fed-urged-to-reject-bank-application-that-would-greenlight-enovas-100-apr-loans-nationwide/"
+        },
+        {
+          "point": "U.S. Senators Elizabeth Warren and Chris Van Hollen publicly pressed federal regulators to block Enova's bank acquisition bid, citing its history of high-interest loans and enforcement actions over state rate-cap evasion.",
+          "source_name": "U.S. Senators Elizabeth Warren and Chris Van Hollen (Senate Banking comment letter)",
+          "source_type": "public-comment",
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-van-hollen-press-trumps-regulators-to-block-predatory-lender-from-spreading-nationwide/"
+        }
+      ],
+      "va_stakes": "Directly affected by Virginia's 36% consumer lending rate cap and General Assembly anti-evasion proposals targeting online lenders and out-of-state bank partnerships; Enova retains Virginia lobbyists (Kemper Consulting) and in January 2026 settled an eight-year Virginia Attorney General lawsuit over NetCredit loans (up to 155% APR) by forgiving roughly $87 million in charged-off debt and paying $3.4 million in restitution and fees while denying wrongdoing."
+    },
+    {
+      "behind": "Virginia Bankers Association (VBA), the state trade association representing commercial banks in Virginia (which combined operations with the Maryland Bankers Association in 2024 under the Mid-Atlantic Bankers Association).",
+      "funder_id": "funder-040b9588ab",
+      "gaps_or_uncertainty": "Regional journalism carried limited 2024–2026 reporting specifically naming Virginia BankPAC (as distinct from its parent Virginia Bankers Association); specific bill positions before the 2024–2026 General Assembly are documented mostly in VBA legislative summaries and legal analyses rather than news articles.",
+      "industry": "finance-insurance",
+      "kind": "association",
+      "name": "Virginia Bankpac",
+      "news": [
+        {
+          "date": "2024-06-21",
+          "headline": "Virginia Bankers Association to merge with Maryland group",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Reports on the June 2024 agreement by the Virginia Bankers Association and Maryland Bankers Association to combine operations into a regional Mid-Atlantic banking association.",
+          "url": "https://richmond.com/news/local/business/article_d221f24e-2f28-11ef-85ce-47132ce15a44.html"
+        }
+      ],
+      "own_case": "The Virginia Bankers Association states that Virginia BankPAC pools voluntary banker contributions to support pro-banking legislators, protect commercial banks' franchise value, strengthen check and digital fraud prevention, and counter competitive expansions by tax-exempt credit unions.",
+      "own_case_url": "https://www.vabankers.org/article/preparing-2025",
+      "profile": "Political action committee of the Virginia Bankers Association (VBA), pooling voluntary contributions from Virginia commercial bank employees and executives to back General Assembly and statewide candidates.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/147473-va-bankers-assn/",
+        "https://www.vabankers.org/article/preparing-2025",
+        "https://www.woodsrogers.com/insights/publications/new-virginia-laws-impacting-financial-institutions-what-to-know-before-july-1-2026"
+      ],
+      "public_debate": [
+        {
+          "point": "Business reporting in Richmond has documented the ongoing policy clash in Virginia between VBA-aligned commercial banks—which argue large credit unions operate like banks while keeping tax exemptions—and credit union advocates.",
+          "source_name": "Richmond BizSense",
+          "source_type": "news-analysis",
+          "url": "https://richmondbizsense.com/2019/08/12/vacu-vs-banks-bankers-protest-local-credit-unions-expansion-plan/"
+        },
+        {
+          "point": "Credit union associations counter banking-lobby arguments by contending that their tax-exempt status returns billions in consumer benefits annually through lower loan rates, fewer fees, and service to modest-income communities.",
+          "source_name": "America's Credit Unions",
+          "source_type": "public-comment",
+          "url": "https://www.americascreditunions.org/news-media/news/defending-credit-unions-mission-amid-relentless-hypocritical-banker-attacks"
+        }
+      ],
+      "va_stakes": "Lobbies the Virginia General Assembly and state banking regulators on debtor garnishment exemptions (2026 HB 601 / SB 301), electronic fund transfer fraud rules (2026 HB 190), mortgage and debt-collection bills, AI/blockchain oversight, and opposing expanded powers and tax exemptions for Virginia credit unions."
+    },
+    {
+      "behind": "Privately held Christiansburg, Virginia multi-franchise auto dealership group owned and led by co-founder Larry Shelor and owner/CEO David Hagan (who also appears in Virginia lobbying disclosures via DMHH LLC).",
+      "funder_id": "funder-cdee3123c7",
+      "gaps_or_uncertainty": "While campaign finance filings show major Republican-leaning contributions from Shelor Motor Mile and lobbying registration by owner David Hagan's DMHH LLC, specific Virginia bills directly lobbied by Shelor Motor Mile (apart from the Virginia Automobile Dealers Association) are not detailed in public reporting; no Virginia watchdog or civic-forum debate specifically targeting Shelor Motor Mile's political impact was found.",
+      "industry": "transport-automotive",
+      "kind": "business",
+      "name": "Shelor Motor Mile, Inc.",
+      "news": [
+        {
+          "date": "2026-01-10",
+          "headline": "Harvey's GM Chevrolet Buick in Radford purchased by Shelor Motor Mile",
+          "outlet": "The Patriot",
+          "summary": "Reports that Shelor Motor Mile acquired the 66-year-old Harvey's GM Chevrolet Buick dealership in Radford upon the Harvey brothers' retirement, taking over operations in February 2026.",
+          "url": "https://pcpatriot.com/harveys-gm-chevrolet-buick-in-radford-purchased-by-shelor-motor-mile/"
+        },
+        {
+          "date": "2025-03-26",
+          "headline": "Shelor Motor Mile Ford dealership sold to Duncan Ford Mazda",
+          "outlet": "WSLS 10",
+          "summary": "Covers Shelor Motor Mile's sale of its Christiansburg Ford franchise to Duncan Ford Mazda amid manufacturer facility and EV upgrade requirements.",
+          "url": "https://www.wsls.com/news/local/2025/03/27/shelor-motor-mile-ford-dealership-sold-to-duncan-ford-mazda/"
+        },
+        {
+          "date": "2024-04-03",
+          "headline": "Shelor donates speedway, baseball stadium to Pulaski County",
+          "outlet": "Cardinal News",
+          "summary": "Details Shelor Motor Mile's donation of the Motor Mile Speedway and Calfee Park baseball stadium properties to Pulaski County for community and economic development use.",
+          "url": "https://cardinalnews.org/2024/04/03/shelor-donates-speedway-baseball-stadium-to-pulaski-county/"
+        }
+      ],
+      "own_case": "Shelor Motor Mile and aligned Virginia franchised auto dealers argue through industry bodies like VADA that independent local dealerships anchor regional jobs and civic philanthropy and that Virginia's dealer franchise protections prevent automakers from bypassing local dealers via direct-to-consumer sales.",
+      "own_case_url": "",
+      "profile": "Major privately owned New River Valley automotive dealership conglomerate headquartered in Christiansburg, Virginia, operating multiple new- and used-vehicle franchises across Southwest Virginia.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/143149-shelor-motor-mile/",
+        "https://www.vpap.org/lobbying/client/439892-dmhh-llc/",
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?242+ful+HR744+pdf"
+      ],
+      "public_debate": [],
+      "va_stakes": "Subject to Virginia motor vehicle dealer franchise laws, state dealer licensing, EV infrastructure rules, and local/state auto taxation; co-founder Larry Shelor is a former chair of the Virginia Automobile Dealers Association (VADA), which lobbies the General Assembly to protect franchise laws against factory-direct sales, and owner David Hagan has registered in Virginia lobbying disclosures via DMHH LLC."
+    },
+    {
+      "behind": "Norfolk Southern Corporation (NYSE: NSC), a publicly traded Class I freight railroad operating across Virginia and the eastern United States (affiliated with FEC PAC Norfolk Southern Corporation Good Government Fund, C00009282).",
+      "funder_id": "funder-c08cb1b1f8",
+      "gaps_or_uncertainty": "The registry lead (Norfolk Southern Corporation Good Government Fund, FEC C00009282) is confirmed as Norfolk Southern's federal corporate PAC; Virginia campaign finance filings list \"Norfolk Southern Corp,\" which may reflect direct corporate contributions (permitted in Virginia), PAC contributions, or both.",
+      "industry": "transport-automotive",
+      "kind": "business",
+      "name": "Norfolk Southern Corp",
+      "news": [
+        {
+          "date": "2026-04-16",
+          "headline": "Virginia governor signs two-person crew bill",
+          "outlet": "Trains Magazine",
+          "summary": "Reports that Gov. Abigail Spanberger signed Virginia SB 191 mandating two-person freight train crews starting July 2026, a measure opposed by Class I railroads such as Norfolk Southern.",
+          "url": "https://www.trains.com/pro/regulatory/virginia-governor-signs-two-person-crew-bill/"
+        },
+        {
+          "date": "2025-08-25",
+          "headline": "Railroad industry group drops lawsuit over broadband crossings in Virginia",
+          "outlet": "Cardinal News",
+          "summary": "Covers the Association of American Railroads dropping its remaining federal court challenge to Virginia's 2023 broadband rail-crossing law after the Virginia Supreme Court ruled for Norfolk Southern against Cox Communications.",
+          "url": "https://cardinalnews.org/2025/08/25/railroad-industry-group-drops-lawsuit-over-broadband-crossings-in-virginia/"
+        },
+        {
+          "date": "2025-05-23",
+          "headline": "Virginia Supreme Court, examining new law, rules in railroad's favor against internet provider",
+          "outlet": "Cardinal News",
+          "summary": "Reports on the Virginia Supreme Court ruling that Cox Communications could not use Virginia's 2023 broadband crossing statute to exercise eminent domain over Norfolk Southern property.",
+          "url": "https://cardinalnews.org/2025/05/23/virginia-supreme-court-examining-new-law-rules-in-railroads-favor-against-internet-provider/"
+        },
+        {
+          "date": "2024-08-27",
+          "headline": "New plan to return Amtrak to New River Valley gets state authority’s OK",
+          "outlet": "Cardinal News",
+          "summary": "Details the Virginia Passenger Rail Authority's $444 million agreement with Norfolk Southern to purchase the Manassas Line and extend Amtrak service to Christiansburg.",
+          "url": "https://cardinalnews.org/2024/08/27/new-plan-to-return-amtrak-to-new-river-valley-gets-state-authoritys-ok/"
+        }
+      ],
+      "own_case": "In an October 2025 Cardinal News op-ed and corporate statements, Norfolk Southern contends that it provides fair, competitive rail access at the Port of Virginia while partnering with the state on passenger rail expansion and arguing that train crew staffing should be governed federally rather than by state mandates.",
+      "own_case_url": "https://cardinalnews.org/2025/10/20/norfolk-southern-setting-the-record-straight-norfolk-southerns-commitment-to-fair-rail-access-in-hampton-roads/",
+      "profile": "Publicly traded Class I freight railroad (formerly headquartered in Norfolk, Virginia and now based in Atlanta) operating major freight lines, coal corridors, and Port of Virginia rail connections across the Commonwealth.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/lobbyist/253882-robert-bohannon/",
+        "https://lis.virginia.gov/bill-details/20261/SB191",
+        "https://cardinalnews.org/2024/08/27/new-plan-to-return-amtrak-to-new-river-valley-gets-state-authoritys-ok/"
+      ],
+      "public_debate": [
+        {
+          "point": "In an October 2025 Cardinal News op-ed, former Virginia Gov. Jim Gilmore argued that Norfolk Southern's control over on-dock rail access at Norfolk International Terminals and the Belt Line Railroad creates a rail monopoly that forces freight onto highways.",
+          "source_name": "Former Virginia Gov. Jim Gilmore (Cardinal News)",
+          "source_type": "op-ed",
+          "url": "https://cardinalnews.org/2025/10/20/gilmore-competition-at-the-port-of-virginia-makes-all-of-virginia-better/"
+        },
+        {
+          "point": "Commenters on r/Virginia debated the Virginia Supreme Court ruling siding with Norfolk Southern over Cox Communications, criticizing railroad crossing fees and delays to rural broadband deployment.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1ktinnd/virginia_supreme_court_examining_new_law_rules_in/"
+        },
+        {
+          "point": "Virginia residents on r/Virginia discussed blocked road crossings, traffic disruptions, and local neighborhood impacts tied to Norfolk Southern freight trains.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/mhjqoj/norfolk_southern_regularly_blocks_access_to_my/"
+        }
+      ],
+      "va_stakes": "Lobbies the Virginia General Assembly and contracts with the Virginia Passenger Rail Authority (VPRA) on train crew mandates (opposing the two-person crew bill enacted via 2026 SB 191), a $444 million 2024 passenger-rail and Manassas Line deal, broadband rail-crossing fees (winning a May 2025 Virginia Supreme Court ruling), coal-car emissions reporting, and Port of Virginia freight access."
+    },
+    {
+      "behind": "Carpenters Legislative Program of Greater Pennsylvania (Greater PA Carpenters PAC/PEC), a labor union political committee affiliated with the Eastern Atlantic States Regional Council of Carpenters (EASRCC, part of the United Brotherhood of Carpenters and Joiners of America).",
+      "funder_id": "funder-0cd61403ac",
+      "gaps_or_uncertainty": "Virginia campaign finance filings list \"Greater PA Carpenters,\" corresponding to the Pennsylvania-based Carpenters Legislative Program of Greater Pennsylvania PAC (linked to the multi-state Eastern Atlantic States Regional Council of Carpenters); aside from campaign-finance roundups, no standalone Virginia news articles or public-debate threads specifically covering this PAC's Virginia activity were found.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Greater PA Carpenters",
+      "news": [
+        {
+          "date": "2025-06-10",
+          "headline": "Spanberger is dominating Earle-Sears in fundraising",
+          "outlet": "Virginia Scope",
+          "summary": "Covers 2025 statewide campaign finance filings in Virginia, noting the Carpenters Legislative Program of Greater Pennsylvania's $100,000 contribution to Sen. Aaron Rouse's lieutenant governor campaign.",
+          "url": "https://www.virginiascope.com/spanberger-is-dominating-earle-sears-in-fundraising/"
+        }
+      ],
+      "own_case": "Through the Eastern Atlantic States Regional Council of Carpenters, the union argues that Project Labor Agreements, prevailing wage standards, and registered apprenticeships protect Virginia construction workers from wage theft and ensure skilled local labor on data center and public infrastructure builds.",
+      "own_case_url": "https://easdatacenters.com/building-the-future-of-tech-eas-carpenters-power-the-data-center-boom/",
+      "profile": "Out-of-state labor union PAC (registered as Carpenters Legislative Program of Greater Pennsylvania) tied to the United Brotherhood of Carpenters' Eastern Atlantic States Regional Council of Carpenters, representing union carpenters across Pennsylvania, Virginia, and neighboring states.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/280621/carpenters-legislative-program-of-greater-pennsylvania/",
+        "https://www.vpap.org/lobbying/client/370214-eastern-atlantic-states-council-carpenters/",
+        "https://easdatacenters.com/building-the-future-of-tech-eas-carpenters-power-the-data-center-boom/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Contributed $100,000 to Sen. Aaron Rouse's 2025 Virginia lieutenant governor campaign while its parent council (EASRCC) lobbies the General Assembly and local governments on prevailing wage calculations (including 2026 survey rules), Project Labor Agreements on Virginia data center projects, contractor wage-theft liability, and opposing right-to-work expansion."
+    }
+  ]
+}

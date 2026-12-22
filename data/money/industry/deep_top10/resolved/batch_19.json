@@ -1,0 +1,292 @@
+{
+  "batch": 19,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 130478,
+    "output_tokens": 34343,
+    "cache_read_tokens": 518750,
+    "total_tokens": 683571
+  },
+  "funders": [
+    {
+      "behind": "Founded in 2022 by actor and activist Jane Fonda; according to FEC filings and InfluenceWatch, the hybrid PAC is bankrolled by individual donors and philanthropists including Jane Fonda, Jill Soffer, Adam Lewis, Abigail Disney, Cynthia Sears, Michael Koss, Adelaide Gomer, and Richard Ziman.",
+      "funder_id": "funder-94eccc1069",
+      "gaps_or_uncertainty": "No 2024–2026 mainstream Virginia news articles specifically profiling the PAC's $155,000 in Virginia contributions were found; the two verified news reports are from 2023, while 2025 endorsements (such as Jay Jones and Ghazala Hashmi) are documented on the PAC's site and campaign trackers. Isolating Virginia-based individual donors from national donors requires parsing FEC Schedule A filings for C00806893 directly.",
+      "industry": "environment-energy-policy",
+      "kind": "cause group",
+      "name": "Jane Fonda Climate PAC",
+      "news": [
+        {
+          "date": "2023-06-27",
+          "headline": "Virginians Are Fighting Climate Change Through Down-Ballot Races",
+          "outlet": "The Nation",
+          "summary": "Reports on Jane Fonda Climate PAC backing down-ballot Virginia legislative candidates in 2023 to counter fossil-fuel and Dominion Energy influence in Richmond.",
+          "url": "https://www.thenation.com/article/politics/virginia-elections-climate-change/"
+        },
+        {
+          "date": "2023-05-26",
+          "headline": "Actor and activist Jane Fonda weighs in on Mason District supervisor race",
+          "outlet": "FFXnow",
+          "summary": "Covers Jane Fonda Climate PAC endorsing Fairfax County Mason District supervisor candidate Andres Jimenez over local solar and electric-vehicle infrastructure priorities.",
+          "url": "https://www.ffxnow.com/2023/05/26/actor-jane-fonda-weighs-in-on-mason-district-supervisor-race/"
+        }
+      ],
+      "own_case": "JanePAC argues that electing state legislative and local officials in battleground states like Virginia is critical to advancing clean-energy mandates and overcoming fossil-fuel industry lobbying when federal climate action stalls.",
+      "own_case_url": "https://www.janepac.com/about",
+      "profile": "A Washington, D.C.-based federal hybrid political action committee (FEC ID C00806893), also known as JanePAC, that endorses and funds state, local, and federal Democratic candidates who support climate legislation and pledge to refuse fossil-fuel industry contributions.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00806893/",
+        "https://www.influencewatch.org/political-party/jane-fonda-climate-pac/",
+        "https://www.vpap.org/donors/462615-jane-fonda-climate-pac/"
+      ],
+      "public_debate": [
+        {
+          "point": "Documents the PAC as a vehicle funded by wealthy out-of-state individual donors and philanthropists that channels money into state-level Democratic races in Virginia and elsewhere.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://www.influencewatch.org/political-party/jane-fonda-climate-pac/"
+        },
+        {
+          "point": "Criticizes Virginia Democratic candidates backed by Jane Fonda Climate PAC, arguing their clean-energy and RGGI-aligned policies would raise electricity bills and threaten grid reliability while characterizing the spending as coordinated outside environmental activism.",
+          "source_name": "Restoration News",
+          "source_type": "news-analysis",
+          "url": "https://restoration-news.com/article/climate-activist-running-for-delegate-seat-could-put-virginia-on-the-path-toward-power-blackouts"
+        }
+      ],
+      "va_stakes": "In Virginia, the PAC funds Democratic General Assembly and statewide candidates—including 2023 legislative contenders and 2025 statewide nominees such as Ghazala Hashmi and Jay Jones—to support clean-energy mandates like the Virginia Clean Economy Act and counter fossil-fuel and Dominion Energy influence."
+    },
+    {
+      "behind": "A D.C.-based federal PAC and 527 committee (FEC ID C00674127; VA committee OSPC-25-00002) founded in 2016 by Deepak Raj and former Kansas State Rep. Raj Goyle alongside sister organizations Indian American Impact (501(c)(4)) and Indian American Impact Project (501(c)(3)); funded by South Asian diaspora individual donors and institutional grants from left-leaning philanthropic networks such as the Open Society Policy Center.",
+      "funder_id": "funder-8ce6eb072d",
+      "gaps_or_uncertainty": "Mainstream Virginia press coverage specifically profiling state-level committee OSPC-25-00002 is sparse compared to the group's own releases and South Asian diaspora outlets; exact donor breakdowns behind the $153,000 in 2024–2026 Virginia spending require parsing FEC and Virginia Department of Elections filings.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Indian American Impact Fund",
+      "news": [
+        {
+          "date": "2025-10-27",
+          "headline": "Indian American Leaders Rally for Voter Engagement at ‘Diwali Day of Action’ in Northern Virginia",
+          "outlet": "South Asian Herald",
+          "summary": "Reports on a Northern Virginia voter-mobilization rally co-hosted by Indian American Impact and the AAPI Victory Fund featuring Virginia candidates and officials including Suhas Subramanyam, Ghazala Hashmi, Kannan Srinivasan, and JJ Singh.",
+          "url": "https://southasianherald.com/indian-american-leaders-rally-for-voter-engagement-at-diwali-day-of-action-in-northern-virginia/"
+        }
+      ],
+      "own_case": "Indian American Impact Fund states that it builds political representation and voter turnout among South Asian Americans—part of Virginia's growing Asian American electorate—by backing Democratic and South Asian candidates on issues such as reproductive freedom and gun safety.",
+      "own_case_url": "https://iaimpact.org/state/virginia/",
+      "profile": "A national Democratic-aligned political action committee and 527 organization that recruits, endorses, and funds Indian American and South Asian American candidates running for federal, state, and local offices, and mobilizes South Asian voters.",
+      "profile_sources": [
+        "https://www.influencewatch.org/non-profit/indian-american-impact-project/",
+        "https://projects.propublica.org/527-explorer/orgs/823371048",
+        "https://www.vpap.org/donors/512731-indian-american-impact-fund/"
+      ],
+      "public_debate": [
+        {
+          "point": "Profiles the group as a left-of-center, Democratic-aligned political network funded by institutional progressive donors rather than a nonpartisan civic organization.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://www.influencewatch.org/non-profit/indian-american-impact/"
+        },
+        {
+          "point": "Discusses outside PAC spending by Indian-American Impact Fund in competitive Virginia primaries such as Virginia's 10th Congressional District.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1dc2vwx/the_democratic_primary_in_virginias_10th/"
+        }
+      ],
+      "va_stakes": "The PAC has no documented industry or regulatory business before Virginia agencies; its Virginia stakes center on electoral representation and Democratic majorities in Northern Virginia and statewide races, backing Suhas Subramanyam in VA-10 (2024), Kannan Srinivasan and JJ Singh in 2025 legislative special elections, Ghazala Hashmi for Lt. Governor (2025), and Abigail Spanberger for Governor."
+    },
+    {
+      "behind": "The PAC (VA ID PAC-12-00260) of the Virginia Transportation Construction Alliance (501(c)(6), IRS EIN 54-0449173), a Richmond-based trade group formed in 2005 from the merger of the Virginia Road Builders Association and Virginia Aggregates Association; bankrolled by road, bridge, paving, and aggregate companies including top VA PAC donors Adams Construction Co. ($21,500), MAKCO, Inc. ($21,500), Lee Hy Paving Corp. ($16,000), Orders Construction Co. ($14,500), and Luck Stone ($13,000).",
+      "funder_id": "funder-6d95292df4",
+      "gaps_or_uncertainty": "Standalone 2024–2026 Virginia news articles and entity-specific watchdog or forum discussions naming VTCA or VTCA PAC were not found in search results (note that \"VTCA\" on Virginia Reddit forums commonly refers to the unrelated Virginia Tort Claims Act). Documented legislative positions come from VTCA's own publications and VPAP filings.",
+      "industry": "construction",
+      "kind": "association",
+      "name": "Virginia Transportation Construction Alliance Political Action Committee (VTCA PAC)",
+      "news": [],
+      "own_case": "VTCA and its educational arm Virginians for Better Transportation argue that protecting dedicated transportation funds, preserving Virginia's Right-to-Work law for a largely non-union workforce, and requiring independent third-party cost-benefit reviews before using Project Labor Agreements keep infrastructure delivery competitive and support over 146,000 jobs.",
+      "own_case_url": "https://www.vtca.org/news/ctb-approves-balanced-guidelines-on-project-labor-agreements-what-it-means-for-virginias-highway-a",
+      "profile": "The state political action committee of Virginia's main trade association for heavy highway contractors, engineering consultants, aggregate producers, and transportation construction suppliers.",
+      "profile_sources": [
+        "https://www.vtca.org/who-we-are",
+        "https://www.vpap.org/lobbying/client/148814-va-transportation-construction-alliance/",
+        "https://www.vtca.org/news/vtca-annual-meeting-charts-bold-path-forward-at-the-greenbrier"
+      ],
+      "public_debate": [],
+      "va_stakes": "VTCA lobbies the Virginia General Assembly, VDOT, and the Commonwealth Transportation Board to protect dedicated Commonwealth Transportation Fund revenues from diversion, expand highway and bridge capital funding and design-build delivery, defend Right-to-Work and restrict mandatory Project Labor Agreements (backing the CTB's November 2025 PLA guidelines), and enact work-zone speed enforcement and safety lighting bills."
+    },
+    {
+      "behind": "The Virginia state PAC (PAC-17-00651) of the National Democratic Redistricting Committee (NDRC), a national Democratic-aligned redistricting organization chaired by former U.S. Attorney General Eric Holder and led by President John Bisognano; funded directly by the national NDRC non-profit ($710,150) and NDRC political committee ($400,000).",
+      "funder_id": "funder-04b9087b78",
+      "gaps_or_uncertainty": "While national NDRC advocacy and the 2025–2026 Virginia redistricting referendum and court ruling are extensively covered, exact recipient-by-recipient disbursements from PAC-17-00651 to Virginia candidates or referendum committees in 2024–2026 are not detailed in retrieved news summaries and require direct inspection of Virginia Department of Elections or VPAP filings.",
+      "industry": "elections-representation",
+      "kind": "cause group",
+      "name": "National Democratic Redistricting Committee - VA",
+      "news": [
+        {
+          "date": "2025-10-29",
+          "headline": "Here's the redistricting plan Virginia Democrats want voters to approve",
+          "outlet": "The Washington Post",
+          "summary": "Details the Virginia General Assembly's special-session constitutional amendment proposal to allow temporary mid-decade congressional redistricting ahead of the 2026 midterm elections.",
+          "url": "https://www.washingtonpost.com/dc-md-va/2025/10/28/virginia-redistricting-assembly-trump-amendment/"
+        },
+        {
+          "date": "2026-04-22",
+          "headline": "Virginia voters approve redistricting plan that could boost Democrats' seats in Congress",
+          "outlet": "Associated Press",
+          "summary": "Reports on Virginia voters narrowly approving the April 21, 2026 special referendum backed by Democrats and national redistricting advocates to redraw congressional maps.",
+          "url": "https://www.ap.org/news-highlights/elections/2026/virginia-voters-approve-redistricting-plan-that-could-boost-democrats-seats-in-congress/"
+        },
+        {
+          "date": "2026-05-08",
+          "headline": "Virginia Supreme Court strikes down Democrats' redistricting plan, dimming party's midterm hopes",
+          "outlet": "WUSA9",
+          "summary": "Covers the Supreme Court of Virginia's 4–3 ruling nullifying the voter-approved redistricting amendment due to constitutional procedural violations during the 2025 special session.",
+          "url": "https://www.wusa9.com/article/associatedpress/associatedpress/virginia-supreme-court-strikes-down-democrats-redistricting-plan-dimming-partys-midterm-hopes/616-7b775520-b383-4c81-b188-03332fc2087b"
+        }
+      ],
+      "own_case": "NDRC argues that Virginia's proposed temporary congressional map and April 2026 referendum were a necessary, voter-approved defensive response to counter mid-decade Republican gerrymandering in states such as Texas, Missouri, and North Carolina, and condemned the Virginia Supreme Court's ruling as judicial overreach.",
+      "own_case_url": "https://democraticredistricting.com/ndrc-statement-on-virginias-proposed-congressional-map/",
+      "profile": "The Virginia state political action committee affiliate of the National Democratic Redistricting Committee, a national organization focused on congressional and state legislative redistricting strategy, litigation, and ballot measures.",
+      "profile_sources": [
+        "https://www.vpap.org/updates/4870-2026-congressional-redistricting/",
+        "https://apnews.com/article/redistricting-virginia-congress-democrats-republicans-12a31037f3c9a94d3cb9fbcaaf84d94f",
+        "https://www.ap.org/news-highlights/elections/2026/virginia-voters-approve-redistricting-plan-that-could-boost-democrats-seats-in-congress/"
+      ],
+      "public_debate": [
+        {
+          "point": "Examines the contradiction between Democrats' prior advocacy for independent redistricting commissions and Virginia's 2025–2026 push for a partisan mid-decade map, with critics warning of a race to the bottom on democratic norms.",
+          "source_name": "The Hill",
+          "source_type": "news-analysis",
+          "url": "https://thehill.com/opinion/campaign/5835882-fair-redistricting-virginia-amendment/"
+        },
+        {
+          "point": "Features an Ask Me Anything session by NDRC President John Bisognano on mid-decade redistricting battles alongside polarized user debate over whether Virginia's referendum was a justified countermeasure or an abandonment of reform.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1tkmoc0/im_the_president_of_the_ndrc_the_midterm/"
+        },
+        {
+          "point": "Analyzes the legal and political stakes of Virginia's mid-decade 10–1 redistricting proposal within the broader national redistricting battle.",
+          "source_name": "Brennan Center for Justice",
+          "source_type": "op-ed",
+          "url": "https://www.brennancenter.org/our-work/analysis-opinion/va-redistricting-referendum-shows-peril-scotus-gerrymandering-rulings"
+        }
+      ],
+      "va_stakes": "In 2025–2026, NDRC backed the Virginia General Assembly's special-session constitutional amendment and April 21, 2026 referendum to temporarily bypass Virginia's bipartisan redistricting commission and redraw congressional maps ahead of the 2026 midterms, which the Supreme Court of Virginia struck down 4–3 on May 8, 2026 on procedural grounds."
+    },
+    {
+      "behind": "The non-federal account (VA ID OSPC-17-00423) of the National Education Association (NEA) Fund for Children and Public Education, the national PAC of the NEA teachers' union; funded by voluntary member contributions (including members of its Virginia affiliate, the Virginia Education Association) rather than mandatory union dues.",
+      "funder_id": "funder-ad01f3378a",
+      "gaps_or_uncertainty": "While $150,000 in 2024–2026 Virginia spending is recorded under OSPC-17-00423, the \"Non-Federal Unitemized Account\" designation reflects aggregate small/unitemized non-federal receipts rather than named large donors; public news coverage commonly discusses NEA and its state affiliate VEA jointly rather than separating OSPC-17-00423 transactions.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "NEA Fund for Children and Public Education Non-Federal Unitemized Account",
+      "news": [
+        {
+          "date": "2026-05-14",
+          "headline": "Democratic governor axes Virginia public sector collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Reports on Gov. Abigail Spanberger vetoing public-sector collective bargaining legislation (SB 378 and HB 1263) backed by the NEA, VEA, and other labor organizations.",
+          "url": "https://www.courthousenews.com/democratic-governor-axes-virginia-public-sector-collective-bargaining-bill/?ref=paydayreport.com"
+        },
+        {
+          "date": "2026-11-13",
+          "headline": "Spanberger reverses Virginia plan to participate in Trump's school vouchers",
+          "outlet": "The Washington Post",
+          "summary": "Covers Gov. Abigail Spanberger opting Virginia out of a federal private-school scholarship tax-credit program, a decision supported by the NEA and VEA.",
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/11/13/spanberger-reverse-decision-participate-trumps-school-vouchers/"
+        },
+        {
+          "date": "2026-11-16",
+          "headline": "Virginia is opting out of the federal scholarship program. Will others follow?",
+          "outlet": "K-12 Dive",
+          "summary": "Examines Virginia's withdrawal from the federal voucher tax-credit program and teachers' unions' warnings that participation would divert funds from public schools.",
+          "url": "https://www.k12dive.com/news/virginia-is-opting-out-of-the-federal-scholarship-program-will-others-foll/874805/"
+        }
+      ],
+      "own_case": "The NEA and VEA argue that increasing state public-school funding, repealing Virginia's collective bargaining ban for educators, and opting out of federal private-school voucher tax credits are necessary to address teacher shortages and keep public dollars in public schools.",
+      "own_case_url": "https://www.nea.org/about-nea/media-center/press-releases/vea-statement-governor-spanbergers-veto-public-sector-collective-bargaining-legislation",
+      "profile": "The Virginia-registered out-of-state PAC account of the National Education Association, the largest U.S. teachers' union, used to contribute to state and local non-federal candidates and committees.",
+      "profile_sources": [
+        "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/28ebb94c-fb49-e711-97d8-984be103f032/pdf/cfreports",
+        "https://projects.propublica.org/527-explorer/orgs/521140991",
+        "https://www.vpap.org/committees/487325/top_donors/"
+      ],
+      "public_debate": [
+        {
+          "point": "Critiques rising K-12 administrative spending relative to reading and math performance and advocates school choice alternatives such as charters, ESAs, and microschools over union-backed mandates.",
+          "source_name": "Virginia Institute for Public Policy",
+          "source_type": "watchdog",
+          "url": "https://virginiainstitute.org/publications/power-of-the-pen-2026.pdf?blm_aid=144315"
+        },
+        {
+          "point": "Tracks teachers' union campaign spending in Virginia's 2025 gubernatorial election, highlighting union contributions to Abigail Spanberger while criticizing union influence on school policy.",
+          "source_name": "Defending Education",
+          "source_type": "watchdog",
+          "url": "https://defendinged.org/investigations/teachers-unions-spending/"
+        },
+        {
+          "point": "Debates Virginia public school policy, union organizing, and right-to-work restrictions among residents and teachers.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1df058u/why_is_rockingham_county_leaving_the_virginia/"
+        }
+      ],
+      "va_stakes": "Alongside the state-level VEA Fund, NEA backed Democrat Abigail Spanberger's 2025 gubernatorial bid and legislative candidates, lobbying the General Assembly in 2024–2026 to overhaul Virginia's Standards of Quality (SOQ) funding formula per JLARC recommendations, oppose private-school voucher tax credits (an opt-out Spanberger announced in November 2026), and pass public-sector collective bargaining (SB 378 / HB 1263, vetoed by Spanberger in May 2026)."
+    },
+    {
+      "behind": "Filing spelling variant of the Virginia Sheriffs' Association (VSA) and its state PAC (tracked on VPAP as \"Va Sheriffs Assn\"), a professional association of Virginia's elected constitutional sheriffs and deputies led by Executive Director John W. Jones and 2025–2026 President Richmond City Sheriff Antionette V. Irving; the PAC is administered by the VSA executive director and board of directors.",
+      "funder_id": "funder-edd95830e9",
+      "gaps_or_uncertainty": "The name \"Virginia Sherrif Association\" appears to be a campaign finance filing misspelling of the Virginia Sheriffs' Association (VSA) / Va Sheriffs Assn PAC; no separate organization named \"Virginia Sherrif Association\" was found. Specific underlying contributors to the VSA PAC (member contributions vs. association funds) are not detailed in retrieved public summaries and require checking Virginia Department of Elections filings directly.",
+      "industry": "business-professional",
+      "kind": "association",
+      "name": "Virginia Sherrif Association",
+      "news": [
+        {
+          "date": "2024-03-21",
+          "headline": "Youngkin signs 36 more bills but vetoes 22 criminal justice measures",
+          "outlet": "Cardinal News",
+          "summary": "Reports on Gov. Glenn Youngkin's vetoes of 22 criminal justice bills, noting VSA Executive Director John Jones welcomed the vetoes after urging him to block jail overdose measure HB 161.",
+          "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/"
+        },
+        {
+          "date": "2026-09-01",
+          "headline": "Martinsville sheriff and city native Steve Draper remembered for his outreach and long tenure",
+          "outlet": "Cardinal News",
+          "summary": "Covers tributes to longtime Martinsville Sheriff and former VSA president Steve Draper, quoting VSA Executive Director John Jones on his tenure.",
+          "url": "https://cardinalnews.org/2026/09/01/martinsville-sheriff-and-city-native-steve-draper-remembered-for-his-outreach-and-long-tenure/"
+        }
+      ],
+      "own_case": "VSA argues that sheriffs, as constitutional officers without independent taxing authority who depend on state and local appropriations, need at-will hiring and disciplinary discretion and opposes public-sector collective bargaining bills for sheriffs' offices as fiscally unworkable.",
+      "own_case_url": "https://vasheriff.org/2026/02/11/vsa-sheriffs-deputies-and-state-leaders-convene-to-advocate-for-enhanced-public-safety/",
+      "profile": "A statewide association of elected Virginia sheriffs and deputy personnel (recorded in filing data as \"Virginia Sherrif Association\") that conducts legislative lobbying, training, cooperative procurement, and bipartisan PAC giving to General Assembly incumbents and caucuses.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/148736-va-sheriffs-assn/",
+        "https://www.vpap.org/lobbying/client/148736-va-sheriffs-assn/",
+        "https://vasheriff.org/2026/02/11/vsa-sheriffs-deputies-and-state-leaders-convene-to-advocate-for-enhanced-public-safety/"
+      ],
+      "public_debate": [
+        {
+          "point": "Disputes VSA Executive Director John Jones's characterization of vetoed jail overdose bill HB 161, arguing the measure was not dangerous and would have strengthened inmate safety.",
+          "source_name": "Cardinal News (Letter to the Editor)",
+          "source_type": "op-ed",
+          "url": "https://cardinalnews.org/2024/03/26/vetoed-bill-dealing-with-inmates-who-overdose-was-not-a-dangerous-bill/"
+        },
+        {
+          "point": "Debates accountability limits in Virginia's system of elected constitutional sheriffs versus appointed police chiefs, noting elected sheriffs face oversight mainly at four-year elections.",
+          "source_name": "r/LoudounSubButBetter",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/LoudounSubButBetter/comments/1ltkjag/please_sign_loudoun_needs_a_police_dept_with/"
+        },
+        {
+          "point": "Examines legislative and legal disputes over local Virginia sheriffs' and jails' Section 287(g) immigration enforcement agreements with ICE.",
+          "source_name": "Bolts",
+          "source_type": "news-analysis",
+          "url": "https://boltsmag.org/virginia-sheriffs-suspending-contracts-with-ice-immigration/"
+        }
+      ],
+      "va_stakes": "VSA lobbies the General Assembly on Compensation Board deputy pay and staffing, local jail funding and standards, criminal justice vetoes (such as supporting Gov. Youngkin's 2024 veto of HB 161), and opposing collective bargaining bills for sheriffs' offices (such as SB 378, HB 1263, and HB 715 in 2026) and mandatory deputy procedural-guarantee mandates, while navigating state restrictions on jail ICE 287(g) partnerships."
+    }
+  ]
+}

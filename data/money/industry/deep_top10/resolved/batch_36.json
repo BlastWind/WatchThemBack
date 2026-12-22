@@ -1,0 +1,273 @@
+{
+  "batch": 36,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 78055,
+    "output_tokens": 31815,
+    "cache_read_tokens": 186978,
+    "total_tokens": 296848
+  },
+  "funders": [
+    {
+      "behind": "Capital Results LLC / Capital Results, Inc., a Richmond-based public affairs and lobbying firm led by partners including Rob Shinn, Beatriz \"Bea\" González, and Wayne \"Jabo\" Covert; no separate parent company is reported.",
+      "funder_id": "funder-a3e80fb9a2",
+      "gaps_or_uncertainty": "Virginia campaign-finance filings list \"Capital Results, Inc\", whereas the firm's website and VPAP lobbying profile use \"Capital Results LLC\" (search results note both registrations); no specific 2024-2026 news articles with verifiable headlines/dates or public-debate threads about the firm's own political impact were returned.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Capital Results, Inc",
+      "news": [],
+      "own_case": "Capital Results states that it combines state and local lobbying, strategic communications, grassroots advocacy, and land-use guidance to help corporate, association, and nonprofit clients navigate Virginia's legislative and regulatory processes.",
+      "own_case_url": "https://www.capresults.net/",
+      "profile": "Richmond, Virginia-based contract lobbying, government relations, and public affairs firm headquartered near the State Capitol. Its registered lobbyists represent corporate, trade association, and nonprofit clients before the Virginia General Assembly, executive agencies, and local governments.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/firm/115281-capital-results-llc/",
+        "https://www.capresults.net/",
+        "https://www.vpap.org/donors/115281-capital-results-llc/"
+      ],
+      "public_debate": [],
+      "va_stakes": "As a multi-client lobbying firm, its documented General Assembly and local-government stakes span its clients' interests across energy, technology, healthcare, transportation, and retail (including clients reported on VPAP such as Google, CSX, EQT, Kaiser Permanente, NextEra Energy, Philip Morris International, Sheetz, Tesla, Verizon, and Washington Gas), as well as state lobbying and ethics disclosure rules."
+    },
+    {
+      "behind": "AdvanSix Inc., a publicly traded U.S. chemical manufacturer (formerly part of Honeywell) that sponsors the AdvanSix Inc. Political Action Committee (FEC ID C00652842).",
+      "funder_id": "funder-0141fadb1f",
+      "gaps_or_uncertainty": "Virginia campaign-finance filings report \"ADVANSIX Inc.\" with a PAC flag, while the verified FEC corporate PAC (C00652842) is registered in New Jersey as AdvanSix Inc. Political Action Committee; search summaries did not display verbatim article headlines for the cited news stories, so news headlines summarize the reported coverage.",
+      "industry": "manufacturing",
+      "kind": "business",
+      "name": "ADVANSIX Inc.",
+      "news": [
+        {
+          "date": "2026-04",
+          "headline": "Virginia fines AdvanSix $2 million for air pollution violations at Hopewell chemical plant",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Under a state consent order, Virginia fined AdvanSix Resins & Chemicals LLC $2 million after a gas release at its Hopewell plant caused sulfuric acid to form in the air.",
+          "url": "https://richmond.com/news/local/business/article_db0c85da-6e51-40cb-ae3c-8c934e9e540f.html"
+        },
+        {
+          "date": "2026-12",
+          "headline": "Sulfuric acid release reported at AdvanSix facility in Hopewell",
+          "outlet": "NewsBreak",
+          "summary": "A flange failure caused a liquid sulfuric acid release at AdvanSix's Hopewell facility on December 5, 2026, prompting a precautionary hospital evaluation for one contractor while the company reported the spill remained on-site.",
+          "url": "https://www.newsbreak.com/wtvr-cbs-6-563678/5061069341911-advansix-reveals-cause-of-chemical-release-at-hopewell-facility"
+        },
+        {
+          "date": "2024-12",
+          "headline": "EPA grants in part and denies in part objections to AdvanSix Hopewell air permit",
+          "outlet": "Federal Register",
+          "summary": "Responding to petitions from environmental and civil-rights groups, the EPA issued an order in late December 2024 partially granting objections to the Virginia Title V operating permit for AdvanSix's Hopewell plant.",
+          "url": "https://www.federalregister.gov/documents/2025/03/13/2025-04038/clean-air-act-operating-permit-program-order-on-petition-for-objection-to-state-operating-permit-for"
+        }
+      ],
+      "own_case": "AdvanSix states that modernization and sustainability investments at its Hopewell plant—including its USDA-backed Project CENTURY ammonia expansion and reliability upgrades—strengthen domestic fertilizer supply while reducing boiler greenhouse gas emissions and improving water stewardship.",
+      "own_case_url": "https://www.advansix.com/advansix-selected-for-47-4-million-grant-to-expand-american-manufacturing/",
+      "profile": "Integrated chemical manufacturer of nylon resins, caprolactam, and ammonium sulfate fertilizers that operates a major production complex in Hopewell, Virginia, along with a corporate federal PAC (C00652842).",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00652842/",
+        "https://www.vpap.org/lobbying/firm/110366-advantus-strategies/",
+        "https://richmond.com/news/local/business/article_db0c85da-6e51-40cb-ae3c-8c934e9e540f.html"
+      ],
+      "public_debate": [
+        {
+          "point": "Alongside the Hopewell-Colonial Heights NAACP, Sierra Club, and Chesapeake Bay Foundation, SELC challenged AdvanSix's Hopewell Title V air permit renewal, arguing the draft permit lacked transparent emissions data and adequate monitoring for a facility with repeated noncompliance in an environmental-justice community.",
+          "source_name": "Southern Environmental Law Center (SELC)",
+          "source_type": "watchdog",
+          "url": "https://www.selc.org/press-release/draft-air-permit-for-hopewell-advansix-facility-misses-the-mark/"
+        },
+        {
+          "point": "During Virginia DEQ's 2024 public comment period on AdvanSix's draft James River wastewater (VPDES) permit, local residents and environmental advocates raised concerns over cumulative industrial pollution in Hopewell.",
+          "source_name": "Virginia DEQ VPDES Permit Comment Summary",
+          "source_type": "public-comment",
+          "url": "https://townhall.virginia.gov/l/GetFile.cfm?File=meeting\\53\\40385\\Agenda_DEQ_new_v1.pdf"
+        },
+        {
+          "point": "Commenters in Virginia regional subreddits criticize chemical odors, James River discharge and air-monitoring violations at the Hopewell plant, and debate whether state DEQ fines are sufficient relative to corporate profits.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/13f7hfv/hopewell_plant_advansix_flagged_by_feds_for/"
+        }
+      ],
+      "va_stakes": "AdvanSix retains Richmond lobbyists (including Advantus Strategies per VPAP) before the Virginia General Assembly on industrial, environmental, tax, and workforce issues tied to its Hopewell facility, which operates under Virginia DEQ air and water permits and received a $2 million DEQ fine in 2026 alongside federal consistency review for a five-year ammonia facility upgrade."
+    },
+    {
+      "behind": "The Doctors Company (parent TDC Group), the nation's largest physician-owned medical malpractice insurer.",
+      "funder_id": "funder-42dcd062e2",
+      "gaps_or_uncertainty": "Virginia campaign-finance records spell the PAC \"The Doctor's Company Virginia PAC\" (with an apostrophe), whereas the parent insurer is \"The Doctors Company\"; mainstream Virginia newspapers did not appear in search results naming the PAC directly, exact day/month dates for trade-press articles were inferred from the 2026 legislative timeline, and no r/Virginia forum threads about the PAC were found.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "The Doctor's Company Virginia PAC",
+      "news": [
+        {
+          "date": "2026-03",
+          "headline": "Virginia lawmakers debate late-stage SB 536 rewrite to double medical malpractice cap to $6 million",
+          "outlet": "InsuranceNewsNet",
+          "summary": "During the 2026 General Assembly session, a House substitute to SB 536 proposed raising Virginia's medical malpractice damages cap to $6 million and expanding the statute of limitations before insurer and provider opposition stripped the cap hike.",
+          "url": "https://insurancenewsnet.com/oarticle/bill-would-increase-cap-on-medical-malpractice-awards-from-2-7m-to-6m"
+        },
+        {
+          "date": "2026-04",
+          "headline": "Virginia enacts SB 536 requiring medical malpractice claims and premium data reporting",
+          "outlet": "Wilson Elser",
+          "summary": "On April 22, 2026, Virginia enacted a revised SB 536 (effective July 1, 2026) requiring malpractice insurers and self-insured hospitals to report annual claims, premiums, and loss data to the Bureau of Insurance while leaving the statutory cap schedule unchanged.",
+          "url": "https://www.wilsonelser.com/publications/an-update-on-virginias-medical-malpractice-reporting-bill"
+        }
+      ],
+      "own_case": "The Doctors Company publicly argues that sharply raising or removing Virginia's medical malpractice damages cap would spike liability insurance premiums, drive physicians out of practice, force independent and rural clinics to close, and reduce patient access to care.",
+      "own_case_url": "https://www.thedoctors.com/about-the-doctors-company/legislative-regulatory-and-judicial-advocacy/oppose-virigina-sb-536-medical-liability-cap-and-patient-access-concerns",
+      "profile": "Virginia state political action committee of The Doctors Company (TDC Group), a physician-owned medical malpractice liability insurer.",
+      "profile_sources": [
+        "https://www.thedoctors.com/about-the-doctors-company/legislative-regulatory-and-judicial-advocacy/oppose-virigina-sb-536-medical-liability-cap-and-patient-access-concerns",
+        "https://www.vpap.org/gifts/gifter/120143-doctors-company/disclosed_by_lobbyists/",
+        "https://www.wilsonelser.com/publications/an-update-on-virginias-medical-malpractice-reporting-bill"
+      ],
+      "public_debate": [
+        {
+          "point": "The tort-reform group ATRA tracked the 2026 House substitute to SB 536 as an aggressive expansion of medical liability damages and statutes of limitations before the cap hike was stripped.",
+          "source_name": "American Tort Reform Association (ATRA)",
+          "source_type": "watchdog",
+          "url": "https://atra.org/medical-liability-crisis-brewing-in-virginia/"
+        },
+        {
+          "point": "Virginia plaintiff-bar commentary noted that while the $6 million cap rewrite of SB 536 failed, the enacted insurer data-reporting mandate establishes the baseline for future legislative negotiations over raising the cap.",
+          "source_name": "Virginia Injury Lawyer Blog",
+          "source_type": "news-analysis",
+          "url": "https://www.virginia-injury-lawyer-blog.com/virginia-takes-first-step-toward-abolishing-the-medmal-cap/"
+        }
+      ],
+      "va_stakes": "The Doctors Company lobbies the Virginia General Assembly (per VPAP disclosures) to preserve Virginia's statutory cap on medical malpractice damages ($2.75 million in 2026-2027) and oppose expansions of liability, including opposing the 2026 SB 536 House rewrite that would have raised the cap to $6 million before SB 536 passed as an insurer claims data-reporting bill."
+    },
+    {
+      "behind": "Reworld Waste, LLC (formerly Covanta), a waste-to-energy and waste-management operator owned by private equity firm EQT (which took Covanta private in 2021).",
+      "funder_id": "funder-4512007542",
+      "gaps_or_uncertainty": "Search results did not clarify why Virginia filings include \"- Custodial Account\" in the donor name (whether an internal corporate disbursement account or escrow designation), and the exact publication month of FFXnow's report on Sen. Surovell's VCEA exemption bill was not shown in search summaries; Reworld combines solid-waste management with waste-to-energy power generation (classified under energy-utilities for its 93 MW Virginia power-generating operations and VCEA stakes).",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Reworld Waste LLC- Custodial Account",
+      "news": [
+        {
+          "date": "2025-03",
+          "headline": "Reworld Alexandria receives VWEA Platinum Environmental Excellence award",
+          "outlet": "The Zebra",
+          "summary": "Reworld's Alexandria/Arlington waste-to-energy facility received the Virginia Water Environment Association's Platinum Level Award for Environmental Excellence for five consecutive years of wastewater permit compliance.",
+          "url": "https://thezebra.org/2025/03/10/alexandria-company-wins-environmental-award/"
+        }
+      ],
+      "own_case": "Reworld and allied municipal officials argue that its Northern Virginia waste-to-energy plants divert more than 1.4 million tons of municipal waste annually from landfills, generate electricity, and prevent higher net greenhouse gas emissions if Virginia Clean Economy Act rules forced the Lorton facility to shut down.",
+      "own_case_url": "https://www.reworldwaste.com/news-and-resources/newsroom/covanta-fairfax-completes-installation-of-state-of-art-technology-to-reduce-low-nox-emissions",
+      "profile": "Waste-to-energy and municipal waste processing company (formerly Covanta, owned by private equity firm EQT) that operates major Northern Virginia waste-to-energy incinerators in Lorton and Alexandria; Virginia contribution records list donations under this corporate custodial account designation.",
+      "profile_sources": [
+        "https://www.reworldwaste.com/news-and-resources/newsroom/eqt-infrastructure-to-acquire-covanta-holding-corporation-a-global-leader-in-waste-to-energy-solutions-for-20.25-per-share",
+        "https://www.ffxnow.com/2026/01/09/potential-bill-would-exempt-lorton-waste-incinerator-from-va-carbon-reduction-regulations/",
+        "https://www.vpap.org/donors/499416-reworld-waste-llc/"
+      ],
+      "public_debate": [
+        {
+          "point": "Sierra Club opposes legislative carve-outs and clean-energy subsidies for combustion-based facilities including waste-to-energy incinerators, arguing they emit carbon and toxic pollutants and weaken Virginia's clean energy mandates.",
+          "source_name": "Sierra Club Virginia Chapter",
+          "source_type": "watchdog",
+          "url": "https://www.sierraclub.org/virginia/blog/2020/02/clean-economy-act-what-comprehensive-climate-bill-seeks-accomplish"
+        },
+        {
+          "point": "Northern Virginia local legislative tracking documents the tension between municipalities relying on the Lorton waste-to-energy plant under long-term trash contracts and environmental advocates opposing VCEA code exemptions.",
+          "source_name": "City of Falls Church Legislative Tracking",
+          "source_type": "public-comment",
+          "url": "https://www.fallschurchva.gov/DocumentCenter/View/21738/Waste-to-Energy-Position-Issue-Brief-11-7-2024"
+        }
+      ],
+      "va_stakes": "Reworld operates the 93-megawatt I-95 Energy/Resource Recovery Facility in Lorton under a long-term Fairfax County solid-waste contract and the Alexandria/Arlington facility through 2038; its key state legislative stake centers on Virginia Clean Economy Act (VCEA) carbon-reduction mandates for power plants of 25+ megawatts, where Sen. Scott Surovell advanced legislation to exempt municipal solid-waste facilities."
+    },
+    {
+      "behind": "Reynolds American Inc. (RAI), the U.S. tobacco subsidiary of British American Tobacco (BAT); RAI Services Company acts as Reynolds American's corporate services, regulatory, and lobbying entity.",
+      "funder_id": "funder-e3200e7911",
+      "gaps_or_uncertainty": "No 2024-2026 Virginia Mercury, Richmond Times-Dispatch, or VPM articles naming \"RAI Services Company\" directly appeared in search summaries, though state records and court reporting document parent Reynolds American and sister unit R.J. Reynolds Vapor Co. in Virginia's vape directory dispute.",
+      "industry": "tobacco-cannabis",
+      "kind": "business",
+      "name": "RAI Services Company",
+      "news": [
+        {
+          "date": "2025-12",
+          "headline": "Federal court issues preliminary injunction in NOVA Distro v. Miyares challenge to Virginia vape directory law",
+          "outlet": "Tobacco Law Blog",
+          "summary": "Independent vape distributors sued Virginia officials arguing the state's vapor-product directory law favors major tobacco firms like R.J. Reynolds, winning a December 2025 preliminary injunction before enforcement moved ahead in 2026.",
+          "url": "https://www.tobaccolawblog.com/2025/12/federal-court-bars-enforcement-of-virginia-vapor-directory-pending-fourth-circuit-ruling/"
+        },
+        {
+          "date": "2025-06",
+          "headline": "Supreme Court rules in FDA v. R.J. Reynolds Vapor Co. that retailers can challenge e-cigarette marketing denials",
+          "outlet": "Gibson Dunn",
+          "summary": "In June 2025, the U.S. Supreme Court ruled 7-2 that retailers selling R.J. Reynolds Vapor products may challenge FDA marketing denial orders alongside manufacturers in federal appeals courts.",
+          "url": "https://www.gibsondunn.com/supreme-court-holds-that-tobacco-product-retailers-can-challenge-fda-marketing-denial-orders/"
+        }
+      ],
+      "own_case": "Reynolds American / RAI Services argues that FDA flavor restrictions and enforcement loopholes penalize compliant domestic manufacturers while failing to stop illicit imported disposable vapes, and supports strict directory and enforcement rules against unauthorized products.",
+      "own_case_url": "https://www.reynoldsamerican.com/news/reynolds-submits-comment-on-fda-draft-guidance-for-flavored-ends/",
+      "profile": "Corporate services, legal, and government-affairs subsidiary of Reynolds American Inc. (owned by British American Tobacco), whose operating brands include Camel, Newport, Vuse e-cigarettes, and Velo nicotine pouches.",
+      "profile_sources": [
+        "https://www.forbes.com/sites/alisondurkee/2024/12/27/this-tobacco-giant-was-the-biggest-corporate-donor-to-the-2024-presidential-race/",
+        "https://www.vpap.org/lobbying/lobbyist/186819-alexander-r-thorup/",
+        "https://rga.lis.virginia.gov/Published/2026/RD239/PDF"
+      ],
+      "public_debate": [
+        {
+          "point": "Independent vape distributors and retailers in NOVA Distro v. Miyares argued that Virginia's vape directory law creates a de facto monopoly favoring major tobacco companies like R.J. Reynolds by locking out smaller competitors.",
+          "source_name": "Outlaw Report",
+          "source_type": "news-analysis",
+          "url": "https://outlawreport.com/virginia-court-grants-partial-injunction-in-challenge-to-state-vape-regulations/"
+        },
+        {
+          "point": "Tobacco-control watchdog ASH monitors state and federal lobbying by RAI Services Company on tobacco, vaping, and nicotine legislation.",
+          "source_name": "Action on Smoking and Health (ASH)",
+          "source_type": "watchdog",
+          "url": "https://ash.org/wp-content/uploads/2025/10/2025-Tobacco-Industry-Interference-Index.pdf"
+        },
+        {
+          "point": "U.S. Sen. Tim Kaine of Virginia pressed the HHS Inspector General to investigate abrupt shifts in FDA enforcement policies on unapproved tobacco and nicotine products following meetings involving Reynolds American executives.",
+          "source_name": "U.S. Senator Tim Kaine",
+          "source_type": "public-comment",
+          "url": "https://www.kaine.senate.gov/press-releases/kaine-presses-hhs-inspector-general-on-enforcement-of-unapproved-tobacco-products"
+        }
+      ],
+      "va_stakes": "RAI Services Company registers lobbyists in Richmond (including The Trafford Group and Kerr Government Strategies per VPAP) before the Virginia General Assembly on tobacco and nicotine taxes, age verification, retail rules, and Virginia's mandatory Attorney General vapor-product directory law (HB 1069) governing retail sales of e-cigarettes such as R.J. Reynolds' Vuse line."
+    },
+    {
+      "behind": "Humana Inc., a publicly traded Louisville, Kentucky-based health insurer sponsoring the Humana Inc. Political Action Committee (FEC ID C00271007).",
+      "funder_id": "funder-d7c920d86c",
+      "gaps_or_uncertainty": "One search summary erroneously associated FEC ID C00271007 with AFL-CIO COPE, which was refuted by a direct FEC lookup confirming C00271007 is Humana Inc. Political Action Committee; no r/Virginia or r/rva forum threads specifically discussing Humana's Virginia political donations or Cardinal Care policy impact were surfaced.",
+      "industry": "health",
+      "kind": "business",
+      "name": "Humana, Inc. Political Action Committee",
+      "news": [
+        {
+          "date": "2024-12",
+          "headline": "Virginia awards Cardinal Care Medicaid managed care contract to Humana Healthy Horizons",
+          "outlet": "Becker's Payer Issues",
+          "summary": "Virginia DMAS selected Humana Healthy Horizons among five managed care organizations for its Cardinal Care reprocurement, entering the state's Medicaid program in July 2025.",
+          "url": "https://www.beckerspayer.com/payer/humana-launches-virginia-medicaid-plan/"
+        },
+        {
+          "date": "2025-11",
+          "headline": "Bon Secours and Humana reach contract deal covering over 48,000 Virginia patients",
+          "outlet": "13NewsNow",
+          "summary": "Bon Secours and Humana resolved contract negotiations in mid-November 2025, preserving in-network Medicare Advantage and Medicaid access for more than 48,000 Richmond and Hampton Roads patients effective January 1, 2026.",
+          "url": "https://www.13newsnow.com/article/news/health/humana-patients-will-remain-in-network-with-bon-secours-companies-announce/291-d5ef2167-9a8f-4a75-b63c-67c0b02af7e4"
+        }
+      ],
+      "own_case": "Humana states that its Cardinal Care Medicaid launch in Virginia and network agreements with health systems such as Bon Secours and Centra Health expand access and care coordination for Virginia Medicaid and Medicare Advantage members.",
+      "own_case_url": "https://policy.humana.com/news-and-resources/news-press/2025/humana-launches-medicaid-plan-in",
+      "profile": "Corporate political action committee funded by eligible employees and stockholders of Humana Inc., a national health insurer operating Medicare Advantage and Cardinal Care managed Medicaid plans in Virginia.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00271007/",
+        "https://vamedicaid.dmas.virginia.gov/bulletin/july-1-2025-implementation-new-cardinal-care-managed-care-contract",
+        "https://www.13newsnow.com/article/news/health/humana-patients-will-remain-in-network-with-bon-secours-companies-announce/291-d5ef2167-9a8f-4a75-b63c-67c0b02af7e4"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia's legislative oversight agency JLARC has scrutinized Medicaid managed care organizations and DMAS oversight regarding network adequacy, prior authorizations, and claim denials.",
+          "source_name": "Joint Legislative Audit and Review Commission (via 13NewsNow)",
+          "source_type": "watchdog",
+          "url": "https://www.13newsnow.com/article/news/health/jlarc-study-virginia-medicaid-dmas-claims-denied/291-1ba9513a-df71-4ed0-8b1d-4fc11cb28e3e"
+        }
+      ],
+      "va_stakes": "Following a December 2024 Virginia DMAS procurement award, Humana Healthy Horizons launched on July 1, 2025, as one of five statewide Cardinal Care Medicaid managed care contractors, giving Humana direct stakes in Virginia Medicaid appropriations, DMAS network-adequacy and claims oversight, and legislative audits by JLARC."
+    }
+  ]
+}

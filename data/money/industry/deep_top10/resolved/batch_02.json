@@ -1,0 +1,280 @@
+{
+  "batch": 2,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 74375,
+    "output_tokens": 22112,
+    "cache_read_tokens": 195722,
+    "total_tokens": 292209
+  },
+  "funders": [
+    {
+      "behind": "Virginia Republican leadership PAC (VA committee PAC-21-00095) affiliated with former Attorney General Jason Miyares; major 2024–2026 donors include Dominion Energy Political Action Committee ($625,000), Richard Gilliam of Cumberland Resources ($225,000), Miyares for Virginia ($140,000), Dave Perno of Loyalty Automotive ($125,000), and Reginald Brown of Kirkland & Ellis ($110,000).",
+      "funder_id": "funder-d596cad252",
+      "gaps_or_uncertainty": "The IRS 501(c)(3) registry lead \"SAFER VIRGINIA\" (EIN 37-2106038, safervirginia.org) is a false positive for an unrelated charity focused on sex-offense laws and the sex offender registry. Only one 2025 news article had an exact headline and publication date returned in search snippets; no Virginia-specific Reddit threads on this PAC were found.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "A Safer Virginia PAC",
+      "news": [
+        {
+          "date": "2025-07-17",
+          "headline": "Who donated to Virginia candidates? Campaign finance reports released",
+          "outlet": "13News Now",
+          "summary": "Covers midyear 2025 campaign finance disclosures detailing major contributions from Dominion Energy and A Safer Virginia PAC to Attorney General Jason Miyares' campaign.",
+          "url": "https://www.13newsnow.com/article/news/local/virginia/who-donated-to-virginia-candidates-campaign-finance-reports-released/291-4fe22b4c-c0c1-464f-b994-316c699e6bbc"
+        }
+      ],
+      "own_case": "Jason Miyares and his political operation frame their \"Safer Virginia\" platform around public-safety and enforcement initiatives such as Ceasefire Virginia and the One Pill Can Kill fentanyl campaign.",
+      "own_case_url": "https://jasonmiyares.com/",
+      "profile": "A Virginia Republican leadership political action committee created in 2021 and tied to Attorney General Jason Miyares. It has raised and spent millions of dollars on advertising and campaign contributions supporting Miyares and allied Virginia Republican candidates.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/422159/a-safer-virginia-pac/",
+        "https://www.vpap.org/committees/422159/a-safer-virginia-pac/",
+        "https://www.cleanvirginia.org/2025/11/03/dominion-energy-spending-in-virginia-elections-nears-all-time-high/"
+      ],
+      "public_debate": [
+        {
+          "point": "Consumer advocates and clean-energy watchdogs argue that Dominion Energy's large donations to A Safer Virginia PAC and Jason Miyares create conflicts of interest because the Attorney General's office represents utility ratepayers in State Corporation Commission proceedings.",
+          "source_name": "Clean Virginia",
+          "source_type": "watchdog",
+          "url": "https://www.cleanvirginia.org/2025/11/03/dominion-energy-spending-in-virginia-elections-nears-all-time-high/"
+        },
+        {
+          "point": "Public radio reporting noted that regulated corporate interests such as Dominion Energy use safety-branded leadership PACs like A Safer Virginia PAC to channel large sums into Virginia statewide races.",
+          "source_name": "WVTF",
+          "source_type": "news-analysis",
+          "url": "https://www.wvtf.org/news/2025-10-17/the-latest-campaign-finance-numbers-show-a-tightening-race-for-governor"
+        },
+        {
+          "point": "Political commentary scrutinized Dominion Energy's six-figure contributions to A Safer Virginia PAC and how corporate money moves through leadership committees in Richmond.",
+          "source_name": "Bacon's Rebellion",
+          "source_type": "op-ed",
+          "url": "https://www.baconsrebellion.com/a-million-reasons-to-worry-either-way-the-election-goes/"
+        }
+      ],
+      "va_stakes": "As Attorney General Jason Miyares' leadership PAC, it routes funds from major Virginia regulated interests—led by Dominion Energy PAC ($625,000), energy developer Richard Gilliam, and auto/legal donors—into statewide and legislative campaigns. The Attorney General's office participates in utility rate cases before the State Corporation Commission and enforces Virginia consumer-protection statutes affecting major donors."
+    },
+    {
+      "behind": "State political and lobbying arm of the national Sports Betting Alliance (SBA), an industry trade coalition funded by online sportsbook and gaming operators DraftKings, FanDuel, BetMGM, bet365, and Fanatics Betting & Gaming.",
+      "funder_id": "funder-79cde24b4e",
+      "gaps_or_uncertainty": "Virginia filings and news reports frequently refer to the group simply as \"Sports Betting Alliance\" alongside \"Virginia Sports Betting Alliance\"; additional 2024–2026 articles in Cardinal News and Legal Sports Report were surfaced without full publication dates or verbatim headlines in snippets, so only the exact dated August 15, 2026 report is listed under news.",
+      "industry": "gambling",
+      "kind": "association",
+      "name": "Virginia Sports Betting Alliance",
+      "news": [
+        {
+          "date": "2026-08-15",
+          "headline": "Senators get $100,000 thank you's",
+          "outlet": "Poole Report (Substack)",
+          "summary": "Campaign finance reporting by David Poole revealed the Sports Betting Alliance gave $100,000 post-session donations to five Republican senators who backed iGaming bill SB 118 and to bill sponsor Sen. Mamie Locke.",
+          "url": "https://davidmpoole.substack.com/p/senators-get-100000-thank-yous"
+        }
+      ],
+      "own_case": "The Sports Betting Alliance argues that legalizing and regulating online casinos (HB 161 and SB 118) would move Virginians away from unregulated offshore and crypto-gambling sites, enforce age-21 responsible gaming tools, and generate roughly $300 million annually for Virginia public education.",
+      "own_case_url": "https://sportsbettingalliance.org/va/",
+      "profile": "A trade coalition and political contributor representing major licensed online sports betting operators in Virginia. It lobbies the Virginia General Assembly, runs policy roundtables, and makes six-figure campaign donations to state lawmakers.",
+      "profile_sources": [
+        "https://sportsbettingalliance.org/",
+        "https://www.vpap.org/lobbying/client/437576-va-sports-betting-alliance/",
+        "https://www.casino.org/news/virginia-lawmakers-who-backed-igaming-bill-receive-100k/"
+      ],
+      "public_debate": [
+        {
+          "point": "Industry reporting noted that the alliance's $100,000 post-session checks to five crossover GOP senators and bill sponsor Mamie Locke were among the largest single donations those legislators had ever received, drawing criticism from the National Association Against iGaming representing competing land-based casino interests.",
+          "source_name": "Legal Sports Report",
+          "source_type": "news-analysis",
+          "url": "https://www.legalsportsreport.com/273749/industry-group-against-online-casino-calls-out-va-political-contributions/"
+        },
+        {
+          "point": "Users on Virginia subreddits debated the alliance's push to legalize online casino gambling (HB 161 / SB 118) and scrutinized the scale and timing of its campaign contributions to state senators.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1r6ptsu/virginia_senate_rejects_online_casino_bill_then/"
+        }
+      ],
+      "va_stakes": "The alliance is the primary lobbying coalition pushing the Virginia General Assembly to legalize and license online casino gaming (iGaming), notably backing 2026 bills HB 161 and SB 118 with a proposed 20% tax rate and partnerships with land-based casinos. It also lobbies on Virginia sports wagering taxation, licensing, and Virginia Lottery Board regulatory rules."
+    },
+    {
+      "behind": "Corporate subsidiary formed in September 2023 by Reston-based real estate developer Comstock Holding Companies, Inc. (led by Chairman and CEO Christopher D. Clemente), operating alongside Clemente and Comstock's corporate PAC, Building a Remarkable Virginia.",
+      "funder_id": "funder-28e24414dc",
+      "gaps_or_uncertainty": "Comstock's Virginia political spending is divided among Comstock Hospitality Holding, LLC, parent Comstock Holding Companies, CEO Christopher Clemente, and its PAC \"Building a Remarkable Virginia,\" so aggregate figures ($3.5M+) cover the broader Comstock campaign rather than this LLC alone. No standalone Comstock press-release URL on the Tysons casino proposal was retrieved.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "Comstock Hospitality Holding, LLC",
+      "news": [
+        {
+          "date": "2026-03-17",
+          "headline": "General Assembly Sends Casino Bill to the Governor",
+          "outlet": "Annandale Today",
+          "summary": "Reports that the Virginia General Assembly passed SB 756 authorizing a Fairfax County casino referendum tied to Comstock's Tysons proposal and sent it to Governor Abigail Spanberger.",
+          "url": "https://annandaletoday.com/general-assembly-sends-casino-bill-to-the-governor/"
+        },
+        {
+          "date": "2026-04-09",
+          "headline": "Governor Spanberger Vetoes Proposed Fairfax Casino",
+          "outlet": "Office of the Governor of Virginia (virginia.gov)",
+          "summary": "Official announcement of Governor Abigail Spanberger's veto of SB 756, blocking state authorization for a Fairfax County casino in Tysons.",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/april-releases/name-1116115-en.html"
+        }
+      ],
+      "own_case": "Comstock and its supporters argue that a Tysons casino and mixed-use entertainment district near the Spring Hill Metro station would anchor hotels, retail, and a concert venue while generating new tax revenue for Fairfax County and Virginia, and Comstock has stated it never pursued a casino in Reston or Herndon.",
+      "own_case_url": "",
+      "profile": "A hospitality and development LLC formed by Northern Virginia real estate developer Comstock Holding Companies. Rather than a PAC, it functions as a major corporate campaign donor in Virginia state elections.",
+      "profile_sources": [
+        "https://ir.comstock.com/news/news-details/2024/Comstock-Announces-Topping-Out-of-JW-Marriott-Hotel-and-Residences/default.aspx",
+        "https://patch.com/virginia/reston/2-5m-spent-tysons-casino-backer-lobbyists-donations",
+        "https://www.vpap.org/donors/494001-comstock-hospitality-holdings/"
+      ],
+      "public_debate": [
+        {
+          "point": "Grassroots civic coalitions including No Fairfax Casino and Fairfax County homeowners associations opposed Comstock's Tysons casino bills, citing traffic congestion, strain on public services, and circumvention of local authority.",
+          "source_name": "No Fairfax Casino Coalition",
+          "source_type": "watchdog",
+          "url": "https://nofairfaxcasino.org/fact-sheets-%26-faqs"
+        },
+        {
+          "point": "The Fairfax County Board of Supervisors formally opposed the state casino legislation, a local objection cited by Governor Spanberger in vetoing SB 756 in April 2026.",
+          "source_name": "Reston Association / Local Civic Coverage",
+          "source_type": "public-comment",
+          "url": "https://www.reston.org/CivicAlerts.aspx?AID=124"
+        },
+        {
+          "point": "Northern Virginia residents on Reddit criticized Comstock's multi-million-dollar lobbying push in Richmond for a Tysons casino as out of step with local voter and county-board opposition.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/nova/comments/1io39zk/tysons_casino_bill_killed_for_2025_va_legislative/"
+        }
+      ],
+      "va_stakes": "Comstock Hospitality Holding, LLC and its parent company spent over $3.5 million across lobbyists, campaign donations, and PACs to pass General Assembly bills (2025 SB 982 and 2026 SB 756) making Fairfax County eligible for a commercial casino near the Spring Hill Metro station in Tysons. The 2026 bill passed the legislature in March 2026 before being vetoed by Governor Abigail Spanberger on April 9, 2026."
+    },
+    {
+      "behind": "Virginia Republican leadership PAC (VA committee PAC-23-00032) affiliated with House Republican Leader Del. Terry Kilgore; top 2024–2026 donors include Richard Gilliam / Cumberland Development ($1,000,000), Dominion Energy Inc. PAC ($655,000), Sports Betting Alliance ($600,000), Spirit of Virginia PAC ($460,000), and VA Operators for Skill / Pace-O-Matic ($235,000).",
+      "funder_id": "funder-9745003e2b",
+      "gaps_or_uncertainty": "The IRS 501(c)(3) registry lead \"MOVING MOUNTAINS\" (EIN 99-3304629, movingmountains24.org) is a false positive for an unrelated Rockingham County brain-injury nonprofit. No Virginia-specific Reddit threads discussing Moving Mountains PAC were found.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Moving Mountains",
+      "news": [
+        {
+          "date": "2025-10-22",
+          "headline": "Big money flows to Virginia delegate candidates in Hampton Roads",
+          "outlet": "Virginia Center for Investigative Journalism (VCIJ)",
+          "summary": "Investigative reporting tracks large contributions from Terry Kilgore's Moving Mountains PAC into competitive Hampton Roads House of Delegates elections.",
+          "url": "https://vcij.org/stories/big-money-flows-to-virginia-delegate-candidates-in-hampton-roads"
+        },
+        {
+          "date": "2025-10-21",
+          "headline": "$250K Spent On Political Advertising In Delegate's Race Via Unassociated Groups",
+          "outlet": "Fredericksburg Patch",
+          "summary": "Details outside and leadership-PAC ad spending involving Terry Kilgore's Moving Mountains PAC in a 2025 Virginia House of Delegates race.",
+          "url": "https://patch.com/virginia/fredericksburg/250k-spent-political-advertising-delegates-race-unassociated-groups"
+        }
+      ],
+      "own_case": "Moving Mountains PAC has no standalone policy website; as Del. Terry Kilgore's House leadership committee, it raises and transfers campaign funds to elect and retain Virginia House Republican majorities.",
+      "own_case_url": "",
+      "profile": "A major Virginia Republican leadership political action committee established in 2023 and tied to House Republican Leader Delegate Terry Kilgore. It pools seven-figure corporate, energy, gambling, and GOP leadership contributions for redistribution to House of Delegates campaigns.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/460872/moving-mountains-pac/",
+        "https://cfreports.elections.virginia.gov/Report/ReportPDF/453687",
+        "https://vcij.org/stories/big-money-flows-to-virginia-delegate-candidates-in-hampton-roads"
+      ],
+      "public_debate": [
+        {
+          "point": "Nonpartisan campaign-finance tracker VPAP documents how Moving Mountains PAC operates as a pass-through hub pooling major donations from Dominion Energy, gambling coalitions, and wealthy individual donors into swing House races.",
+          "source_name": "Virginia Public Access Project (VPAP)",
+          "source_type": "watchdog",
+          "url": "https://www.vpap.org/committees/460872/moving-mountains-pac/"
+        },
+        {
+          "point": "Anti-monopoly watchdog Clean Virginia tracks and criticizes state leadership committees and lawmakers accepting large contributions from regulated utilities like Dominion Energy.",
+          "source_name": "Clean Virginia",
+          "source_type": "watchdog",
+          "url": "https://www.cleanvirginia.org/the-list/"
+        }
+      ],
+      "va_stakes": "Moving Mountains PAC channels funding from donors with major General Assembly stakes—including regulated utility Dominion Energy ($655,000), iGaming lobby Sports Betting Alliance ($600,000), skill-game operators VA Operators for Skill ($235,000), and coal/development executive Richard Gilliam ($1,000,000)—to House Republican leadership and competitive legislative candidates."
+    },
+    {
+      "behind": "Trade association officially named the Virginia Automobile Dealers Association (VADA), representing franchised new car and truck dealerships across Virginia (led by President and CEO Don Hall) and operating the Virginia Auto & Truck Dealers PAC funded by dealership owners, dealer groups, and industry partners.",
+      "funder_id": "funder-2035762271",
+      "gaps_or_uncertainty": "Campaign finance records sometimes abbreviate the name as \"Virginia Auto Dealers Association\" rather than \"Virginia Automobile Dealers Association\" or its PAC name \"Virginia Auto & Truck Dealers PAC.\" No genuine Virginia Reddit threads specifically debating VADA's legislative lobbying were found.",
+      "industry": "transport-automotive",
+      "kind": "association",
+      "name": "Virginia Auto Dealers Association",
+      "news": [
+        {
+          "date": "2025-12-30",
+          "headline": "Don Hall Outlines 2026 Market Outlook and OEM Pressure",
+          "outlet": "CBT News",
+          "summary": "Covers VADA President and CEO Don Hall's assessment of automaker OEM pressures, franchise relations, and 2026 dealership market conditions in Virginia.",
+          "url": "https://www.cbtnews.com/vadas-don-hall-outlines-market-outlook-oem-pressures-franchise-risks-heading-into-2026/"
+        },
+        {
+          "date": "2024-06-05",
+          "headline": "Youngkin says Virginia won't follow California's clean car standards anymore",
+          "outlet": "FFXnow / Virginia Mercury",
+          "summary": "Reports on Governor Youngkin ending Virginia's alignment with California Clean Cars EV mandates, an issue where VADA weighed dealership EV inventory rules and shifting consumer demand.",
+          "url": "https://www.ffxnow.com/2024/06/05/youngkin-says-virginia-wont-follow-californias-clean-car-standards-anymore/"
+        }
+      ],
+      "own_case": "VADA maintains that Virginia's franchised dealership system protects consumers through local service competition, warranty accountability, and disclosed processing fees, and says its PAC gives to candidates of both parties to keep a seat at the table in Richmond.",
+      "own_case_url": "https://vada.com/dealer-resources/legislative-and-legal-info/",
+      "profile": "The statewide trade association and political action committee representing franchised new automobile and truck dealerships in Virginia. It is one of the largest and longest-standing business lobbying and bipartisan campaign-spending organizations in Richmond.",
+      "profile_sources": [
+        "https://vada.com/dealer-resources/legislative-and-legal-info/",
+        "https://vadapac.com/",
+        "https://www.transparencyusa.org/va/committee/va-automobile-and-truck-dealers-pac-pac-12-00524-pac"
+      ],
+      "public_debate": [
+        {
+          "point": "EV industry outlets have criticized VADA's legal and legislative opposition to direct-to-consumer manufacturer stores (such as Tesla and Scout Motors), arguing franchise restrictions impede consumer choice and EV adoption.",
+          "source_name": "Electrek",
+          "source_type": "news-analysis",
+          "url": "https://electrek.co/2018/01/10/virginians-ev-tax-credit/"
+        },
+        {
+          "point": "Regional reporting highlighted VADA and its PAC as a prominent bipartisan donor in Richmond that distributes contributions across both Democratic and Republican legislative caucuses and candidates.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://cardinalnews.org/2025/11/24/behind-virginia-democrats-blue-wave-of-votes-was-a-green-wave-of-money/"
+        }
+      ],
+      "va_stakes": "VADA lobbies the Virginia General Assembly and DMV on state auto franchise protections—including opposing direct-to-consumer EV sales by automakers such as Tesla and Scout—as well as warranty/recall reimbursement rates, dealer processing fees, vehicle sales taxes, and Virginia's Clean Cars EV standards."
+    },
+    {
+      "behind": "Federal political action arm of the Democratic Lieutenant Governors Association (DLGA; FEC ID C00685719, Washington, D.C.), a national Democratic party-aligned committee chaired in 2025 by Pennsylvania Lt. Gov. Austin Davis (with former Virginia Lt. Gov. Justin Fairfax having served as founding chair in 2018).",
+      "funder_id": "funder-53015744af",
+      "gaps_or_uncertainty": "Individual donor breakdowns inside the national FEC committee C00685719 were not pulled in Virginia state-level summaries; no genuine Virginia-specific watchdog critique or Virginia subreddit debate focused on DLGA PAC itself was found.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "DLGA PAC",
+      "news": [
+        {
+          "date": "2025-06-30",
+          "headline": "Hashmi to receive $1M from Democratic Lieutenant Governors' Association",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Reports the DLGA's $1 million commitment to Democratic lieutenant governor nominee Ghazala Hashmi after her primary win, the largest single donation to a Virginia lieutenant governor nominee on record.",
+          "url": "https://richmond.com/news/state-regional/government-politics/elections/article_ff8f0735-ee59-4d22-b92e-7653c5e7b28e.html"
+        },
+        {
+          "date": "2025-06-30",
+          "headline": "Ghazala Hashmi Lands Historic $1 Million Boost In VA Lt. Gov. Race",
+          "outlet": "India West",
+          "summary": "Covers the DLGA's $1 million general-election investment for Ghazala Hashmi, noting it doubled the Republican Governors Association's commitment to GOP opponent John Reid.",
+          "url": "https://indiawest.com/ghazala-hashmi-lands-historic-1-million-boost-in-va-lt-gov-race/"
+        }
+      ],
+      "own_case": "The DLGA stated its $1 million investment in Ghazala Hashmi backed a champion for public education, Medicaid protection, and reproductive healthcare access while strengthening the Democratic statewide bench.",
+      "own_case_url": "https://demlgs.org/dlga-announces-initial-1-million-investment-in-the-virginia-lt-governors-race/",
+      "profile": "A national Democratic political action committee focused exclusively on electing and supporting Democratic lieutenant governors and statewide candidates across U.S. states.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00685719/",
+        "https://demlgs.org/",
+        "https://richmond.com/news/state-regional/government-politics/elections/article_ff8f0735-ee59-4d22-b92e-7653c5e7b28e.html"
+      ],
+      "public_debate": [],
+      "va_stakes": "DLGA PAC has no documented corporate or regulatory business before the Virginia General Assembly; its Virginia stake is electoral, having invested over $1 million in 2025 to elect Democrat Ghazala Hashmi as Lieutenant Governor (who presides over and breaks ties in the Virginia Senate)."
+    }
+  ]
+}

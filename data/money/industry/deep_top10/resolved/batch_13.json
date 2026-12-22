@@ -1,0 +1,265 @@
+{
+  "batch": 13,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 98306,
+    "output_tokens": 31274,
+    "cache_read_tokens": 403596,
+    "total_tokens": 533176
+  },
+  "funders": [
+    {
+      "behind": "UNITE HERE, the North American hospitality, gaming, food-service, and airport workers' labor union (active in Virginia primarily through Local 25 and Local 23, and registered in Virginia campaign/lobbying filings alongside federal PACs such as UNITE HERE TIP Campaign Committee).",
+      "funder_id": "funder-fd5512e605",
+      "gaps_or_uncertainty": "Virginia campaign-finance disclosures report contributions under 'Unite Here' alongside federal FEC committees (UNITE HERE TIP Campaign Committee C00004861 and UNITE HERE PAC C00627372) and state/local committees; the exact split across Local 25, Local 23, and the national PAC in the $227,500 Virginia total was not broken out in search summaries.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Unite Here",
+      "news": [
+        {
+          "date": "2026-03-26",
+          "headline": "At Tysons rally, labor groups press Spanberger to sign Fairfax casino bill",
+          "outlet": "FFXnow",
+          "summary": "UNITE HERE Local 25 and allied labor unions rallied at the proposed Tysons resort site urging Gov. Abigail Spanberger to sign SB 756 authorizing a Fairfax County casino referendum.",
+          "url": "https://www.ffxnow.com/2026/03/26/at-tysons-rally-labor-groups-press-spanberger-to-sign-fairfax-casino-bill/"
+        },
+        {
+          "date": "2026-03-25",
+          "headline": "Union Rally Urges Governor To Sign Fairfax County Casino Bill",
+          "outlet": "Patch",
+          "summary": "UNITE HERE Local 25 organizers argued at a Tysons rally that the proposed casino and mixed-use project would create roughly 2,000 construction jobs and 3,000 permanent hospitality jobs.",
+          "url": "https://patch.com/virginia/mclean/union-rally-urges-governor-sign-fairfax-county-casino-bill"
+        },
+        {
+          "date": "2024-05",
+          "headline": "Virginia: Unite Here Union Threatening Lawsuit Against Petersburg Over Casino Developer Choice",
+          "outlet": "Casinos.com",
+          "summary": "UNITE HERE Local 25 threatened a Virginia Freedom of Information Act lawsuit against the Petersburg City Council over closed-door deliberations when selecting Cordish Companies as its preferred casino operator.",
+          "url": "https://www.casinos.com/us/news/virginia-unite-here-union-threatening-lawsuit-against-petersburg-over-casino-developer-choice"
+        }
+      ],
+      "own_case": "UNITE HERE Locals 23 and 25 argue that backing Democratic candidates and union-supported casino resorts brings thousands of living-wage, benefits-protected hospitality jobs to Virginia.",
+      "own_case_url": "https://unitehere.org/press-releases/unite-here-endorses-abigail-spanberger-for-virginia-governor/",
+      "profile": "UNITE HERE is a labor union representing hotel, casino, food-service, airport, and campus hospitality workers across North America, operating in Virginia through Local 25 (Northern Virginia/D.C. area) and Local 23 (South/Mid-Atlantic). Its political committees contribute to Virginia Democratic candidates and mount large member-led voter canvassing campaigns.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/146943-unite-state-local-committee/",
+        "https://unitehere.org/press-releases/casino-workers-union-responds-to-frivolous-richmond-gaming-lawsuit/",
+        "https://www.casino.org/news/virginia-senate-leader-scott-surovell-folds-on-tysons-casino-effort/"
+      ],
+      "public_debate": [
+        {
+          "point": "In r/nova discussions on the Tysons casino proposal, while labor supporters welcomed union hospitality jobs and tax revenue, many Northern Virginia residents opposed a Tysons casino over traffic, local voter opposition, and community impact.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/nova/comments/1g9sk7v/unions_take_their_30_pieces_of_silver_to_rally/"
+        },
+        {
+          "point": "Fairfax County officials and local groups such as the Tysons Stakeholder Alliance criticized the union-backed SB 756 push as state-level preemption overriding local board opposition prior to Gov. Spanberger's April 2026 veto.",
+          "source_name": "FOX 5 DC",
+          "source_type": "news-analysis",
+          "url": "https://www.fox5dc.com/news/proposed-tysons-casino-faces-new-setback-county-board-voices-opposition"
+        }
+      ],
+      "va_stakes": "In Virginia, UNITE HERE has lobbied for public-sector collective bargaining, hospitality worker wages and benefits, and union-staffed casino developments—backing SB 756 for a Tysons casino referendum (vetoed by Gov. Abigail Spanberger in April 2026) and threatening a 2024 Virginia FOIA lawsuit over Petersburg's closed-door casino operator selection of Cordish Companies."
+    },
+    {
+      "behind": "A joint initiative of Future Now Action (501(c)(4)) and The PAC for America's Future, co-founded by former New York State Sen. Daniel Squadron, Adam Pritzker, and economist Jeffrey Sachs, and funded by major Democratic donors and grassroots 'Giving Circles.'",
+      "funder_id": "funder-ed916340b0",
+      "gaps_or_uncertainty": "Virginia campaign-finance records attribute $221,388 to 'The States Project' in 2024–2026, while the organization also channels larger multi-million-dollar sums through affiliated entities such as The PAC for America's Future; individual contributors behind its pooled giving circles are largely not itemized in state reports.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "The States Project",
+      "news": [
+        {
+          "date": "2025-10",
+          "headline": "Virginia Democrats aim to redraw maps to help party gain seats in Congress",
+          "outlet": "The Guardian",
+          "summary": "Reported that The States Project announced a $5 million donation to support Virginia Democrats in October 2025 as lawmakers convened a special session toward mid-decade congressional redistricting.",
+          "url": "https://www.theguardian.com/us-news/2025/oct/24/virginia-redistrict-maps-democrats"
+        }
+      ],
+      "own_case": "The States Project argues that investing in competitive state legislative races in Virginia builds durable governing majorities to protect abortion access, voting rights, public education, and working-family wages.",
+      "own_case_url": "https://statesproject.org/state/virginia/",
+      "profile": "The States Project is a national Democratic-aligned political organization that raises money from major donors and pooled giving circles to win and defend Democratic majorities in state legislatures. In Virginia, it channels funds through committees such as The PAC for America's Future into targeted House of Delegates and State Senate races.",
+      "profile_sources": [
+        "https://www.vpap.org/elections/state/",
+        "https://statesproject.org/2025-impact/",
+        "https://www.influencewatch.org/organization/states-project/"
+      ],
+      "public_debate": [
+        {
+          "point": "Conservative watchdog InfluenceWatch characterizes The States Project as a national left-leaning donor and dark-money network pairing 501(c)(4) Future Now Action with The PAC for America's Future to pour out-of-state funds into state legislative races like Virginia's.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://www.influencewatch.org/organization/states-project/"
+        },
+        {
+          "point": "Conservative op-ed commentary in The Hill argues that outside national money and progressive legislative majorities push uniform national agendas on taxes, gun restrictions, and redistricting that clash with Virginia swing voters.",
+          "source_name": "The Hill",
+          "source_type": "op-ed",
+          "url": "https://thehill.com/opinion/campaign/5726725-virginia-democrats-will-fail-if-they-try-to-copy-paste-a-california-agenda/"
+        },
+        {
+          "point": "Commenters on r/Virginia have debated the policy priorities—including gun restrictions, tax proposals, and mid-decade redistricting—advanced by the expanded Democratic General Assembly majorities backed by outside spending groups.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1qwrfsl/general_assembly_democrats_have_reached_agreement/"
+        }
+      ],
+      "va_stakes": "In Virginia, The States Project invested heavily in the 2023 and 2025 General Assembly elections—reporting a $7 million investment in 2025 House of Delegates races and a $5 million pledge around the October 2025 special session—to secure Democratic majorities advancing minimum-wage increases, abortion-access and voting-rights constitutional amendments, housing bills, and mid-decade congressional redistricting."
+    },
+    {
+      "behind": "Philip Morris International Inc. (PMI), the publicly traded global tobacco and nicotine manufacturer (via its U.S. affiliate PMI U.S. Corporate Services Inc., alongside subsidiary Swedish Match North America LLC, maker of ZYN).",
+      "funder_id": "funder-15568fc36e",
+      "gaps_or_uncertainty": "Virginia campaign disclosures spell the name 'PMI US Corporation Services,' a slight variant of the registered entity 'PMI U.S. Corporate Services Inc.'; unrelated Virginia property-management franchises ('PMI Virginia') and Power Monitors, Inc. share the 'PMI' acronym and were excluded. Few 2024–2026 Virginia news articles specifically name PMI US Corporation Services compared to coverage of Altria/Philip Morris USA.",
+      "industry": "tobacco-cannabis",
+      "kind": "business",
+      "name": "PMI US Corporation Services",
+      "news": [
+        {
+          "date": "2026-04-01",
+          "headline": "Attorney General recommends that commonwealth attorneys enforce new vape regulation",
+          "outlet": "Virginia Scope",
+          "summary": "Reported on Virginia's rollout and Attorney General guidance for enforcing the General Assembly's new vapor-product directory law restricting unauthorized e-cigarettes—a central state regulatory arena for major tobacco companies including PMI.",
+          "url": "https://www.virginiascope.com/attorney-general-directs-commonwealth-attorneys-to-enforce-new-vape-regulation/"
+        }
+      ],
+      "own_case": "Philip Morris International argues that regulatory frameworks and FDA Modified Risk Tobacco Product pathways for smoke-free alternatives like ZYN and IQOS help transition adult smokers away from combustible cigarettes.",
+      "own_case_url": "https://www.pmi.com/media-center/press-releases/press-details?newsId=30231",
+      "profile": "PMI US Corporation Services (registered in corporate and lobbying filings as PMI U.S. Corporate Services Inc.) is a U.S. corporate-services subsidiary of Philip Morris International Inc., which is incorporated in Virginia while operationally headquartered in Stamford, Connecticut. It handles PMI's U.S. public affairs, lobbying, and political giving—distinct from domestic cigarette maker Philip Morris USA (Altria).",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/161624-philip-morris-international/",
+        "https://www.vpap.org/committees/597946/donor/161624/",
+        "https://www.sec.gov/Archives/edgar/data/1413329/000141332925000150/pm-20250630.htm"
+      ],
+      "public_debate": [
+        {
+          "point": "Tobacco-control watchdog ASH documented a sharp expansion in PMI's state-level registered lobbyists across the U.S. as the company advocates for policies favorable to IQOS and ZYN.",
+          "source_name": "Action on Smoking and Health (ASH)",
+          "source_type": "watchdog",
+          "url": "https://ash.org/tobacco-money/"
+        },
+        {
+          "point": "Independent vape retailers and industry trade groups challenged Virginia's vapor-product directory law in court, arguing the FDA-authorization rules backed by major tobacco companies unfairly restrict smaller competitors.",
+          "source_name": "Vaping360",
+          "source_type": "news-analysis",
+          "url": "https://vaping360.com/vape-news/philip-morris-opens-1-2-billion-zyn-manufacturing-campus/"
+        },
+        {
+          "point": "In r/rva discussions, Richmond residents distinguish between Altria/Philip Morris USA's local manufacturing footprint and Philip Morris International, criticizing PMI's global tobacco marketing while debating the ethics of working in the tobacco industry.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/sl8r3h/is_richmond_still_known_as_the_tobacco_capital_of/"
+        }
+      ],
+      "va_stakes": "PMI lobbies the Virginia General Assembly and state regulators on tobacco, nicotine pouch (ZYN), heated-tobacco (IQOS), and vapor-product regulation and taxation—including Virginia's vapor-product retail directory law—and donated $100,000 to the Spanberger Inaugural Committee 2026 in December 2025 alongside contributions to committees such as the House Republican Campaign Committee."
+    },
+    {
+      "behind": "Virginia's member-owned electric cooperatives—led in VA-PAC donor filings by Old Dominion Electric Cooperative ($479,032 across entries), Rappahannock Electric Cooperative ($321,250 across entries), and Southside Electric Cooperative ($216,340)—and co-located in Glen Allen, VA with the Virginia, Maryland & Delaware Association of Electric Cooperatives (VMDAEC).",
+      "funder_id": "funder-357cc05f3e",
+      "gaps_or_uncertainty": "While Community-Owned Power PAC (PAC-21-00087) is clearly funded by Virginia electric cooperatives and shares a Glen Allen address with VMDAEC, one search summary inaccurately rendered 'NOVEC' as 'Nova Electric Cooperative'; verified top donors come directly from the VA committee filing.",
+      "industry": "energy-utilities",
+      "kind": "association",
+      "name": "Community - Owned Power",
+      "news": [
+        {
+          "date": "2026-11-01",
+          "headline": "As power costs rise, N.Va. cooperative raises rates again",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Reported on Northern Virginia Electric Cooperative rate increases driven by regional data-center demand growth, inflation, and higher PJM wholesale capacity prices.",
+          "url": "https://richmond.com/news/state-regional/business/article_63054c22-370a-40f6-b67c-87112bc99a0f.html"
+        },
+        {
+          "date": "2026-07-15",
+          "headline": "Who pays for data center power lines? Virginia hearing could change the answer",
+          "outlet": "WUSA9",
+          "summary": "Covered State Corporation Commission proceedings in which Old Dominion Electric Cooperative and environmental advocates argued for a 'but-for' test requiring data centers to pay upfront for dedicated transmission lines.",
+          "url": "https://www.wusa9.com/article/news/investigations/data-center-transmission-lines-dominion-energy-state-corporation-commission-rider-t1/65-52f2a48b-5e85-4b3f-8d6a-4802d42fcd80"
+        },
+        {
+          "date": "2025-04-21",
+          "headline": "Va. co-op proposes path to keep data centers from boosting electric bills",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Detailed how Rappahannock Electric Cooperative proposed ring-fenced procurement and subsidiary structures to prevent massive data-center loads from raising traditional member electricity bills.",
+          "url": "https://richmond.com/news/state-regional/business/article_bcb7b4de-a307-4a78-88fa-63ac487e9348.html"
+        }
+      ],
+      "own_case": "VMDAEC and member cooperatives such as ODEC and Rappahannock Electric Cooperative argue that non-profit, member-owned utilities need tailored clean-energy timelines, Virtual Power Plant flexibility, and upfront data-center cost protections to keep rural residential bills affordable.",
+      "own_case_url": "https://myrec.coop/planning-responsibly-growing-energy-needs",
+      "profile": "Community-Owned Power (PAC-21-00087) is a Glen Allen-based Virginia political action committee funded by the Commonwealth's non-profit wholesale and distribution electric cooperatives. It distributes bipartisan campaign contributions to Virginia General Assembly candidates, party caucuses, and statewide officials.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/409797/community-owned-power-pac/",
+        "https://cfreports.elections.virginia.gov/Report/ReportPDF/398567",
+        "https://vmdaec.com/governmental-affairs"
+      ],
+      "public_debate": [
+        {
+          "point": "Utility watchdog Energy and Policy Institute tracks ODEC's wholesale coal-plant ownership and legislative positioning around Virginia clean-energy mandates.",
+          "source_name": "Energy and Policy Institute",
+          "source_type": "watchdog",
+          "url": "https://energyandpolicy.org/category/front-groups/virginia-energy-consumer-trust/"
+        },
+        {
+          "point": "Users on r/nova and r/Virginia debate cooperative rate hikes, Power Cost Adjustment charges, and fears that Northern Virginia data-center demand will strain grid reliability and raise residential bills.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1nr4csf/rappahannock_electric_cooperatives_ceo_one_data/"
+        },
+        {
+          "point": "Some electric-cooperative members on Reddit complain of 'corporate drift' at rural co-ops, citing reduced local outreach and steep fees for line modifications in exclusive service territories.",
+          "source_name": "r/cooperatives",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/cooperatives/comments/1m97rmt/i_think_our_local_electric_cooperative_is_being/"
+        }
+      ],
+      "va_stakes": "Electric cooperatives and VMDAEC lobby the Virginia General Assembly and State Corporation Commission (SCC) on cooperative governance, large-load/data-center subsidiary and cost-allocation rules (such as 2025's SB 1197 and SCC 'but-for' transmission cost allocation so residential members do not subsidize data centers), Virtual Power Plant pilots (2026's SB 487), and clean-energy compliance timelines."
+    },
+    {
+      "behind": "Charlottesville-based Smith family private investment and family-office entity (associated with Stuart P. Smith and the family of late AMVEST Corp. coal/natural-gas and finance founder Carl W. Smith and Hunter J. Smith, who also operate the Smith Vicars Family Foundation).",
+      "funder_id": "funder-d1ebfdb54f",
+      "gaps_or_uncertainty": "Public records confirm Smith, Vicars & Company LLC is a Charlottesville private investment/family-office entity linked to the Smith Vicars Family Foundation (formerly Hunter Smith Family Foundation) and the Carl W. Smith / AMVEST Corp. legacy, but private LLC ownership stakes, current portfolio holdings, and any specific legislative goals behind its donations are not publicly disclosed.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "Smith, Vicars & Company LLC",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO",
+          "summary": "WHRO's campaign-finance reporting on major donors in Virginia's 2025 statewide elections noted Smith Vicars & Co. among top corporate contributors backing Attorney General Jason Miyares and A Safer Virginia PAC.",
+          "url": "https://www.whro.org/virginia-center-for-investigative-journalism/2025-10-30/virginia-election-campaign-finance"
+        }
+      ],
+      "own_case": "Smith, Vicars & Company LLC has published no public policy platform or advocacy statement regarding its Virginia political contributions.",
+      "own_case_url": "",
+      "profile": "Smith, Vicars & Company LLC (also listed as Smith Vicars & Co. LLC) is a Charlottesville, Virginia private investment and financial advisory firm descending from a former SEC-registered broker-dealer (CRD #13197) and the Smith family's AMVEST energy and finance fortune. It acts as a major corporate donor in Virginia Republican statewide politics.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/162538-smith-vicars-co-llc/",
+        "https://brokercheck.finra.org/firm/summary/13197",
+        "https://www.smithvicarsfamilyfoundation.org/about"
+      ],
+      "public_debate": [],
+      "va_stakes": "No Virginia General Assembly lobbying registrations or specific state legislative/regulatory bills tied to Smith, Vicars & Company LLC were found in public records; its documented political activity consists of large contributions to Virginia Republican statewide campaigns and leadership PACs, including Miyares for Attorney General, A Safer Virginia PAC, and Glenn Youngkin's Spirit of Virginia PAC."
+    },
+    {
+      "behind": "Williams Mullen (legally Williams, Mullen, Clark & Dobbins, P.C.), a Richmond-headquartered corporate law and Virginia government-relations firm owned by its partners/shareholders.",
+      "funder_id": "funder-dc85ac86e7",
+      "gaps_or_uncertainty": "Virginia campaign-finance records use the formal corporate name 'Williams, Mullen, Clark & Dobbins,' while the firm operates publicly as 'Williams Mullen.' Because the firm gives bipartisanly across legislative caucuses and lobbies for a wide range of corporate clients, no single sector stake defines its political spending, and no 2024–2026 investigative news articles examining its campaign donations were found.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Williams, Mullen, Clark & Dobbins",
+      "news": [],
+      "own_case": "Williams Mullen presents its bipartisan Government Relations Group as helping businesses, trade associations, and nonprofits navigate Virginia General Assembly legislation, regulatory agencies, and executive transitions.",
+      "own_case_url": "https://www.williamsmullen.com/services/practice/government-relations",
+      "profile": "Williams, Mullen, Clark & Dobbins (operating publicly as Williams Mullen) is a major mid-Atlantic corporate law and government-relations firm founded in 1909 and headquartered in Richmond, Virginia. Its Government Relations Group—which includes former House Courts of Justice Chair Dave Albo and former state officials—combines bipartisan political giving with an active Richmond contract lobbying practice.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/firm/150524-williams-mullen/",
+        "https://www.vpap.org/donors/150524-williams-mullen/?page=1&party=dem",
+        "https://www.williamsmullen.com/services/practice/government-relations"
+      ],
+      "public_debate": [],
+      "va_stakes": "Williams Mullen lobbies the Virginia General Assembly and state agencies on behalf of clients across energy, health care, tobacco, alcohol, transportation, and real estate—with VPAP disclosures listing clients such as Altria, American Clean Power Association, RWE Americas, Merck, Compass Pathways, and Hims & Hers—while also representing developers such as Thalhimer Realty Partners in Richmond's Diamond District litigation."
+    }
+  ]
+}

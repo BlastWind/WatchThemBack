@@ -1,0 +1,177 @@
+{
+  "batch": 40,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 85132,
+    "output_tokens": 29203,
+    "cache_read_tokens": 270527,
+    "total_tokens": 384862
+  },
+  "funders": [
+    {
+      "behind": "Voluntary political action committee of the SMART Transportation Division (SMART-TD), the largest U.S. railroad labor union (part of the International Association of Sheet Metal, Air, Rail and Transportation Workers), funded by voluntary member contributions and operating locally through the merged SMART-TD Virginia and Washington, D.C. Safety and Legislative Board led by Ronnie Hobbs.",
+      "funder_id": "funder-a7358fed8e",
+      "gaps_or_uncertainty": "Individual Virginia PAC recipient breakdowns from VPAP were not itemized in search summaries; trade and union coverage documented the two-person crew legislative fight from 2024 to 2026, while broader Virginia Mercury/RTD general-news headlines were not returned verbatim.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "SMART Transportation Division PAC",
+      "news": [
+        {
+          "date": "2026-04-16",
+          "headline": "Virginia Governor Signs Two-Person Crew Bill",
+          "outlet": "Trains News Wire",
+          "summary": "Coverage of Gov. Abigail Spanberger signing Virginia's two-person freight train crew mandate into law in April 2026 following earlier legislative efforts and a 2024 veto.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQibUMEPZuEwOaJZcidR8MIQhfU0J6NOI4UwQWzbwBNwb9iDdav5iNx5rV6Fv9VYpDQ1V6PnTO8MoCVRTa_Q-n5Ot-OPVNAklSxHP8mWyzuI75kyClPUESxflsvfkbvzmsi5cAfNcnSzR34w_-RKI1oUlWgnmV8RIykGBAJRpD5Hvb8VG0PYp_dg=="
+        }
+      ],
+      "own_case": "SMART-TD argues that legally mandating at least two qualified crew members (an engineer and a conductor) on freight trains is essential for rail safety, emergency response, and preventing single-person crew reductions by Class I railroads.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMO6rSmELfw1MfuiykLJInRZYCEq8RbytIMfGaV_9THo9yUXUv-_Bs1cI2PnTaybu62QpV_cAU9dVwziOHMT4SDUtIrnzbQibLLuX4Gg_695BPYG0f5rpBxp_lDfWGY2vkZ47lAeu6C0ktQesKE5R5ERgrsVZvj8v7HJvL9mPHfnTApQwBF5HExw==",
+      "profile": "Federal political action committee of the SMART Transportation Division, a labor union representing freight and passenger rail, bus, transit, and airline workers. In Virginia, its state legislative board merged with D.C.'s board effective 2025 to lobby in Richmond on rail staffing and transit laws.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMO6rSmELfw1MfuiykLJInRZYCEq8RbytIMfGaV_9THo9yUXUv-_Bs1cI2PnTaybu62QpV_cAU9dVwziOHMT4SDUtIrnzbQibLLuX4Gg_695BPYG0f5rpBxp_lDfWGY2vkZ47lAeu6C0ktQesKE5R5ERgrsVZvj8v7HJvL9mPHfnTApQwBF5HExw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYksMIAr_jSnXYBsHuin_VoqP9ihbn39GHtTKKANnIsOED6wr9Zr3Qc_TjR1-FyqVpUUpOZO39FbkJ-0bh-eZnTN9NBoyA4ZY5CPXG4G5cfeXxGp2ynW0SmR5YzhD7yyGU53XeTxTTBU0CCn5WbCaVu-EVHjMc2vN2CQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZqsF3NvpLZrRvR1tiNTuxQ30cPwQmO8YEeZskI2cB746Qx4J2NbuZOkvw9njdMulkcuCG_482GiZUu9R26LGYbbrJ6Dhl3lnIMayYKgsJ6H6v9G9WY2_2ar_9i5neoquXP1WrpHrKYiRHJrAfGtbv4w=="
+      ],
+      "public_debate": [
+        {
+          "point": "Freight railroads and former Gov. Glenn Youngkin, who vetoed a 2024 two-person crew bill, argued that state crew-size mandates burden short-line railroads and supply chains and belong under federal rulemaking rather than state law.",
+          "source_name": "Trains News Wire",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6BfVR8r5ifAnIrxAJfOMh_LACnAh4kWJ3uw6agbxfN1sUDF75iWJZtn6uO7OQhrFzwkpanOQFgFWdxVcYSxQpG92Ib6sH6ePqk9abG8eOJf_WgJ_YdI_6FtdRkRwzVGJ0Hs4w_xxgdE74nzP8N75rdZngyuvfm_RzeFa0wzyzW8Jcr-o3erBAS5iATyqovMjJDzlmGhI="
+        }
+      ],
+      "va_stakes": "Documented Virginia legislative priority was passing a mandatory two-person freight train crew law (HB 25 / SB 191, signed by Gov. Abigail Spanberger on April 13, 2026 after a 2024 bill was vetoed by Gov. Glenn Youngkin), alongside monitoring Virginia Passenger Rail Authority legislation (HB 446, HB 141) and SCC rail-safety oversight."
+    },
+    {
+      "behind": "IRS-registered 501(c)(4) social welfare nonprofit corporation Delta Dental Plan of Virginia (EIN 54-0844477, headquartered in Roanoke, Virginia), operating as a dental benefits insurance carrier and linked to the Delta Dental of Virginia PAC and Delta Dental of Virginia Foundation.",
+      "funder_id": "funder-a06cdf449e",
+      "gaps_or_uncertainty": "No dated general-interest Virginia newspaper headlines (e.g., Virginia Mercury or Richmond Times-Dispatch) were returned in searches; state legislative texts, VPAP lobbying filings, and dental trade association (VDA/ADA) records document HB 1132 and carrier business-practice rules. Routine r/rva and r/Virginia Reddit threads asking which dentists accept Delta Dental were excluded per rules.",
+      "industry": "health",
+      "kind": "business",
+      "name": "Delta Dental Plan of Virginia",
+      "news": [],
+      "own_case": "Delta Dental of Virginia states that it complies with Virginia's Ethics and Fairness in Carrier Business Practices Act, collaborates on carrier-provider administrative processes, and funds oral-health safety-net clinics across the state through its foundation.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEor-52_GYBnP80S4HKCTcx6iPJ3K_TFrmHMruRlvoruKDodZ13Q_KBZb9jiQoVAZacC3GNPMnzeP0VJHSVDQNws0zF8hJ5_cPaRBVPe_eXBXOoHKxg1agMPaHzS5LeUs3Q7XEQFMeX",
+      "profile": "Roanoke-based 501(c)(4) nonprofit dental insurance carrier and registered Virginia lobbying client that retains outside lobbyists (including Kemper Consulting and Guthridge Associates) on insurance and dental service plan legislation.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwTd88v_5TXtuID61QbCis7w_YL-H3CGyoEv9GmBkeNbEYSE7glwQw666ODCyxPQls9TwACrRMu8aGG7_NC47cojpXFOKKsmHTV1J4hD6c2qeeXjUMqEOC9RnmkYmjFIuGIQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4PfuqLU7I0CaTHN1hEjgLajGqhI6J-A1bSbVDrKOtpW4rOzBqH0mSZ3EaW5UisTazHAlUJyvhRPRvijGwajh5Xg6UsWzxFZX223SfU1oqjA47MSWLNRqQoMtz1BJfaBbcIvuhlzPe90sm_VOb4h27FPcp-hnis2cddA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZxk65Re8t-DMMsow6YR_zeR_Gs7mX9JLliO945ylGWTtO9pE0h2LFexcAd-EMSWi6tOCOeSIGVu5Fw8vmPQp7K236iOwlum1OeVRkY1TTckU_HukiO57g4yazaVnKG2XmfRZqTr22PE8qap8tCMlG5-_zxKN-yQ=="
+      ],
+      "public_debate": [
+        {
+          "point": "The Virginia Dental Association (VDA) backed HB 1132 and tracks carrier payment and administrative disputes through its Dental Insurance Grievance (DIG) tracker to press insurers on actual loss ratios and provider reimbursement practices.",
+          "source_name": "American Dental Association News",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoC3kWDURBuy3fe8dPbkSZYZB-RgeSx7-Rpfak5K0a6DrpBdbjEC3NfJUsI3pC63EfZXeZfbcnwjAPXai-ZyaG9pSVktEjzW5MuEdzF4Yk72cBr9du6nro4Mic9A=="
+        }
+      ],
+      "va_stakes": "Subject to Virginia Bureau of Insurance / State Corporation Commission regulation and General Assembly insurance mandates, including 2024's HB 1132 (requiring annual public dental actual loss ratio reports starting in 2025 and an SCC carrier-ethics work group) and 2025 legislation regulating carrier payment-transaction fees."
+    },
+    {
+      "behind": "Political action and voter-mobilization platform created by Crooked Media (founded by former Obama aides Jon Favreau, Jon Lovett, Tommy Vietor, and Dan Pfeiffer), operating through federal nonconnected PAC Vote Save America (FEC C00835587) and 501(c)(4) affiliate Vote Save America Action (EIN 92-2979246).",
+      "funder_id": "funder-91455ef284",
+      "gaps_or_uncertainty": "Virginia political-news searches collided with unrelated coverage of the federal \"SAVE America Act\" voting legislation; no dated Virginia newspaper articles specifically profiling Vote Save America's Virginia spending were returned in search summaries, though state campaign finance disclosures document its House of Delegates donations.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Vote Save America (VSA)",
+      "news": [],
+      "own_case": "Vote Save America states that its \"No Off Years\" and down-ballot fundraising programs mobilize volunteers and small-dollar donors in states like Virginia to elect Democratic candidates and protect abortion access and voting rights.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx0mUKYw55vF-4N6SmNgfhoqcPxuT1tXiGG-5sLtFVNodxI1PjFB7_HrQP387qXdkTLxJDmaywLbZBHngdHhZKnx7n2mRPnf9pLCNIvQwXIidMJcTMJ-MA-lGSz3tlkPsLf1HLiMHeD2cJV99pOJxYNYLgIRU=",
+      "profile": "Progressive fundraising, volunteer organizing, and voter-information platform run by media company Crooked Media, pairing a federal nonconnected PAC with a 501(c)(4) action arm.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSTcMCUG1sjgRQeXmIkUz_n7wKOmWMGYKz5ZZAkKECepdtqwhOU3NdPC1EjOfAoG6y9ikMaLwVjCe7yfk0F2gOhoX6nfvJjeycSozQ7igrU5fH42oozvK-8gqussgsK7qzd6g5dEprs8lardkQSs_juCcwRCE0Q8sk4EZyWUwG3g_SmBZMw2ZcnfuRrXTpZeEW",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoCXW62g0ChdeMihlh1PviMGZPkiH_UN6t4fmEGTT37IyHGK2XHOZG5ZyAq5VOjLXkQLBQQRFc6pdQeHdTTz-FRffwp1kgBB3lktOFQLxWkoWiO9nquQWKahPxZqvkddOD8RokU-MvVX8ELhkrjXZCerubuICgUGG_03aCIj-y",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzhFDsRB9izW14-wRP-qmAzcvsxFRYi6sM-0WpasmCw1N8tiE9oXeqX0OJm5eZiHnFH0Tgu_VCxzmhZCAvUz8cWkRYpGEpudYo7GeFKSgfuyDOcJq_HEdQXqmbL9QT548N6QoaVk3BhwBhKbQnB8K6psmooQ8="
+      ],
+      "public_debate": [
+        {
+          "point": "Users in Northern Virginia's r/nova subreddit have recommended Vote Save America during election cycles as a reference tool for checking voter registration, reviewing down-ballot Virginia candidates, and reading summaries of local ballot amendments.",
+          "source_name": "Reddit r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDgA7TKKxjvirztMJR78VqKgaURDWZ7WMmDwtgmbmuqWKclAN-vywbM-bfnUa62IzDSg9Y9ZkSxmj1ZVfimTWdK5Sja-XeL8GdjFkyUNzyIRE2EZnRRI8P9fljUUJ_rPVjYDAYQvGNvE64NkS7TKLiHaznJRHiBurlEhxaGql4gHimbXfHh86cvh3O2B3VUgVZvf-E"
+        }
+      ],
+      "va_stakes": "Channelled campaign contributions and volunteer mobilization into competitive Virginia General Assembly races during the 2023–2025 cycles—including state disclosure filings showing donations to House of Delegates Democratic candidates John McAuliff, Leslie Mehta, and Nicole Cole, and earlier organizing with New Virginia Majority and Sen. Lashrecse Aird—with no documented corporate regulatory or licensing stakes before the state."
+    },
+    {
+      "behind": "Federal Super PAC (FEC C00826719, registered Oct. 10, 2022 in Washington, D.C., with Republican compliance specialist Cabell Hobbs as treasurer) affiliated with Bipartisan Network LLC, founded by former Kentucky GOP general counsel and Justice Action Network president Holly Harris alongside Democratic strategist Carrie Glenn; major documented funding includes Texas billionaire philanthropist John Arnold.",
+      "funder_id": "funder-206552757b",
+      "gaps_or_uncertainty": "Complete itemized donor totals for C00826719 beyond John Arnold's major documented backing were not extracted from raw FEC schedules, and no Virginia news articles or Virginia lobbying registrations were found for the PAC itself. Generic r/Virginia threads about bipartisan politics did not reference this PAC and were excluded.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "The Bipartisan Network PAC",
+      "news": [],
+      "own_case": "The Bipartisan Network states that it seeks to bridge partisan divides and back cross-partisan federal and state officials, while major backer John Arnold's policy organization Arnold Ventures advocates bipartisan energy-permitting, healthcare cost, and criminal-justice legislation.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEElDeucnXwdw4lOlWmesS3TqS6_fKbjIh6HoyY08N8rCbm4lfyKCuwdsocyqAW8EX478NH1x7vxCrbrKMWS8FGnC-tb9Q73ZvWXqaG9Hc3TdR5oYmW7nkkTgkKhYExxL6hf3ywZ5F3woQ82OnBAkvA0Y-hC-OLbeGgACA1-GMo4blwyG5bdMR4KeJZKJnNbN1eeiJcaFstC9B45k032yd9ccHOy0Rj2Q7mVWTWkx78tn-bl6xpf_iowOI=",
+      "profile": "Washington, D.C.-based independent-expenditure Super PAC tied to Bipartisan Network LLC, led by cross-party political operatives to fund moderate or cross-aisle candidates and inaugural or caucus committees across multiple states.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHGYa12BS81aFMmTixcsr84m6hO-ghBmV6oIPwYDB4D6AQo5h_eW6nKcVlWz0_fVq_5MfgQf_0z7pyguaoLu2NGHqPlDGelz04wpKRZo6UoqBJVN3Syo96f7KVv0HkjK_CgzY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHysui89ybu1YqoricJrNHAsarmcXPunxLIzMpSMFm_Q6ajFvqKilYFflTnU9bTcUnrvdNOSbPFYLT_UOlycYWpTS80F-3_Ke4HkAEuhfPV3Pj93FWQifEEtHBceOrwBbKEJrhhE5ZytLXS8dcPm6GVUD3E",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES3X64rkqIhsOIEkPeKhhbZBc_1jM557ZnO8zFxsIJ4dieS7uU8veWbNppi9TVD6shHbtJjmY7yAoY7LLdX01NTmf05OguMbJIECCNZXn3d2vTZQoZ43P9BxnUIs0BqVfeRJfpibIZefw2TIpIIzc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIiZFqisd_hUkX8TmFfBtZSnqjY7OWi7dYMi3lkTM2BWYb58lImSL4C6tTAju53o4co-LCFruIsYA6Kzlqjy0Fe4YwMWCtaj8S-HVTfnHOxJjmO1H8fiyaPPhWDtob-89BADReTk1E7Jz_8quLJu8A4QPbcXzfrSBeZYmLdJ5RL97vT2q7OHZglGZrAp86qtsMAbX5cXqrZ6mFh4pAqqF2MdohYw=="
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog profile on InfluenceWatch documents that Bipartisan Network LLC and its PAC were launched in late 2022 by former Republican Party of Kentucky counsel Holly Harris and Democratic strategist Carrie Glenn as a cross-partisan political network.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHysui89ybu1YqoricJrNHAsarmcXPunxLIzMpSMFm_Q6ajFvqKilYFflTnU9bTcUnrvdNOSbPFYLT_UOlycYWpTS80F-3_Ke4HkAEuhfPV3Pj93FWQifEEtHBceOrwBbKEJrhhE5ZytLXS8dcPm6GVUD3E"
+        }
+      ],
+      "va_stakes": "VPAP records show Virginia contributions of $25,000 to the Spanberger Inaugural Committee, $7,500 to Silent Majority PAC, and $1,000 to Surovell for Senate; no specific Virginia General Assembly bill lobbying or state regulatory proceeding by the PAC itself is documented in public sources."
+    },
+    {
+      "behind": "Joint venture between Baltimore-based real-estate and gaming developer The Cordish Companies (operator of the Live! Casino brand) and Bruce Smith Enterprise (founded by NFL Hall of Famer and Virginia developer Bruce Smith).",
+      "funder_id": "funder-bc45c7649f",
+      "gaps_or_uncertainty": "Search summaries referenced Richmond Times-Dispatch, Virginia Scope, and gaming-trade coverage of the 2024 Petersburg selection, Jan. 22, 2026 temporary opening, and $100M+ revenue/October 2026 hotel topping-out, but did not print verbatim article headlines and publication dates, so news is left empty rather than guessing headlines.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Live Casino Virginia",
+      "news": [],
+      "own_case": "Live! Casino & Hotel Virginia and its city partners argue the $1.4 billion Petersburg project delivers jobs, municipal tax revenue, and community-benefit funding for education, housing, healthcare, and public safety.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR9CMGEtyOB750GVOOG36c58i0-ctZ-4F7XFkr6wkdJgMYUW8E7xcsygc3DTYbah7tLPx-BtCmC2ECYuwse66NR83Ns_vCi7-O9f9hDMxj3Tjj5fOTWnPJSSenD2QdRLVEtS7ShyD55ePVqvhwZgJj6kUJI-ZcEylQpP0huJroR53W0g2WGN_i-Qqf5CSjHnPQQV0BxmPElVrTQtLcrzJMNYRICDXiSCR1kCQZ_iqcxuj_VhUGn1X0iEgK",
+      "profile": "Operator and developer of the $1.4 billion Live! Casino & Hotel Virginia resort in Petersburg, which opened a 75,000-square-foot temporary gaming facility on January 22, 2026 while building its permanent hotel and casino complex slated for 2027.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY0LCymvfGfq6o1-1nFRHvP84JmniTNR_kTYZRUkdYRAe6s6UvPKpi6KlK2OX3S2LsWgEjvSxueVHJQIAWpGUw8o9VKHYNKk_zTkHng32fFgJxfHY84rAH5mSCT80H4L8FacNq_F9HSSWVyphxR9-j1Y590X0k",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF-rhsL5My0bjEl5gwbl8TE0H3g87cyUTBKa8gSsj_WAY67DGX0MLpkxBsrsRd_5OaYkHd-o3DQikzWuXWpheHA9eQ7Gvc9hfiLT-GLZ18qwLQyUYzj9RsjOw3ipQ5JaZBKYjG2W4t_sfYjKOnyrO6yyxhn-wCFMutAYwYQ6DNAmR2sd6o9pBKiW_kzAhIM9DuMSnq7_hVXIi8wauMMU8F9pCh6NAooQmoW16K2epY_v9KLkiZIcQcj7wX",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv-0dPyzcvmL7397AUsfPiu3V2b-Kb0oz67esEWu6FOZlS98S8kpYUwiOnZhOtjEmkC8WnVr-DOaZ_mSH6ql-NzgW_bVoRNB2q01AnGg_B9HfG0p3V26WDv4y5l4LopSwek9z6de3vu6dGrNcPVG2MuyYJfluY7TumR1XB3CY="
+      ],
+      "public_debate": [
+        {
+          "point": "Hospitality union UNITE HERE Local 25 criticized Petersburg City Council's April 2024 closed-session vote halting a competitive RFP to pick Cordish and threatened a Virginia Freedom of Information Act lawsuit demanding selection records.",
+          "source_name": "UNITE HERE",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH18hhN1dvpZ6oe8Ugw1WqnWmJVwFJ-4fGDDHEqrkdX9DzPDJYFBId1SSY8l1nAQiBAQHUDY1iwizh16AWeHvlhyKrpUGe1gcyFKvtD9R9H5sftFI2tPGzmrSZb6vQWU720NWjAyzQBz9-_Ce-vDK7gSBY_BtTUTlqt1DRee0voQgr_I-LRCt7hIFez01sACmo3NU8YQWJ-1EJWzpmxC6LjaX-D"
+        },
+        {
+          "point": "Commenters on r/Virginia and r/rva debated Petersburg's approval of Live! Casino following Richmond's two referendum rejections, weighing projected tax and job gains against skepticism over casino developments.",
+          "source_name": "Reddit r/Virginia & r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvTlfZBvElibrqBG-SWBZ39SDH1j0SD-yqcxftpVxmOESTDNXinFQhLCvYB1j4j6QHSMG04fWqGQhO51ju3l81DvZJbgnLRbXYvtpvhNNZ-vgVhZ0o5JDgQ5iOdMqLdZ8UaTp4h2LTNgjQsolCZftzHplkphNGOcJoQhzWNNLS2wPdqvcxPKzOXmLAcXZjUM7bRiuGHw=="
+        }
+      ],
+      "va_stakes": "Directly governed by Virginia casino statutes—specifically 2024 General Assembly bill SB 628 replacing Richmond with Petersburg as an eligible casino host city, Petersburg's April 2024 developer selection and November 2024 voter referendum (roughly 81.5% yes), Virginia Lottery Board casino licensing in January 2026, and city benefit-payment oversight."
+    },
+    {
+      "behind": "Dallas-based publicly traded midstream energy master limited partnership Energy Transfer LP (NYSE: ET), contributing in Virginia via its employee-funded Energy Transfer Employee Management Company PAC (FEC C00438754); owns the general partner and a large stake in Sunoco LP (owner of a Virginia Beach refined-products terminal acquired from NuStar) and holds Southwest Virginia acreage through Penn Virginia Operating Company.",
+      "funder_id": "funder-ec416c5e50",
+      "gaps_or_uncertainty": "Initial search summaries conflated Williams' Transco pipeline (SSEP) and EQT's Mountain Valley Pipeline with Energy Transfer; follow-up searches confirmed those interstate gas pipelines in Virginia are operated by Williams and EQT, not Energy Transfer. Cardinal News covered Energy Transfer's Wise County land partnership, but an exact article headline/publication date was not printed in search summaries, so news is left empty.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Energy Transfer LP",
+      "news": [],
+      "own_case": "Energy Transfer and regional economic-development partners frame their 65,000-acre Wise County land partnership with the Energy DELTA Lab as supporting an \"all-of-the-above\" energy strategy to attract jobs, energy projects, and data-center infrastructure to Southwest Virginia.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERzzGvCAjVKdIDeq9AMmk7fTmQoBTKr7SjIP83vQMoYFNz4wmHfDX7JyetjqsPrqhf34YjS10TlyCydvUpklhCUhEJqNRrraUM7IzI9vbbekFfXe6tkiPiLXQK_1gDsyNLhBYj0yA4ER75ujlDXTjLBRRgHVEA4gN88PHSGEmv9MwH7QZFaivMXBd7aJHAlvW_5xIykp_yXD_LompIByIcnNe8xQehPHCMcg==",
+      "profile": "Major U.S. oil, natural gas, and refined-products midstream company that gives to Virginia political campaigns via its corporate employee PAC and holds Virginia land and terminal interests through subsidiaries and affiliates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm3UDRuCizizVNKPhj9ral1-IP84X6Hx5--PPD_b9dy_j0uXuqImQlc6YCKkdsrBdZxzcl5pgqRMOKFn_U31nWpzXwglp4Z3qLhxj3whZslGNSc1nd_K7KwKksJ9ZdyPUR2lX8ts6Y_5GWDWYihTIy9BfsHx5UiPK5YFKVKZabvhu2g68fXHHVTA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERzzGvCAjVKdIDeq9AMmk7fTmQoBTKr7SjIP83vQMoYFNz4wmHfDX7JyetjqsPrqhf34YjS10TlyCydvUpklhCUhEJqNRrraUM7IzI9vbbekFfXe6tkiPiLXQK_1gDsyNLhBYj0yA4ER75ujlDXTjLBRRgHVEA4gN88PHSGEmv9MwH7QZFaivMXBd7aJHAlvW_5xIykp_yXD_LompIByIcnNe8xQehPHCMcg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGlEe5DjNmhYnM2MSeg-oAAxoZ80le4GhGMwKS8ZwiFZ447ouXxgisPrbM9fn8rUGEm0jwvpMLxewttSXLM41NBkqoO9xDSqAl0kL90q-gXVxPt_StTuBuZaNR4IxoIv9XJjzKJIHUQJGcRBvp3qUf6fID2gccyurKY8eshZxmY43vaA1MHUUHUT9z4fBRJt66yLfwbwZ24GkpIOI9MMYhRVi2a6E2z-4BXFOdFob6ayPaSsSUN5KZcHHfKx0x6EKTHsSL"
+      ],
+      "public_debate": [],
+      "va_stakes": "Documented Virginia interests include a late-2023 agreement with Wise County and the state-backed Energy DELTA Lab to redevelop roughly 65,000 acres of former coal-mined land (held via Penn Virginia Operating Company) for solar, hydrogen, storage, nuclear, and mine-water-cooled data center projects, plus refined-products terminal operations in Virginia Beach through affiliate Sunoco LP and state-level PAC giving tracked by VPAP."
+    }
+  ]
+}

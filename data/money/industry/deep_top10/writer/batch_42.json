@@ -1,0 +1,331 @@
+{
+  "batch": 42,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 78736,
+    "output_tokens": 34855,
+    "cache_read_tokens": 255344,
+    "total_tokens": 368935
+  },
+  "funders": [
+    {
+      "behind": "Dues-paying career firefighters and emergency medical services personnel represented by the International Association of Fire Fighters (IAFF), a Washington, D.C.-based AFL-CIO labor union whose Virginia state affiliate is the Virginia Professional Fire Fighters (VPFF) and whose federal PAC is IAFF FIREPAC (FEC C00029447).",
+      "funder_id": "funder-70d40591c2",
+      "gaps_or_uncertainty": "FEC and IRS 501(c)(5) records confirm the national union identity, while Virginia lobbying and campaign giving are split across the national IAFF, its state affiliate VPFF, and local IAFF chapter PACs (such as Fairfax Local 2068); exact publication day-of-month dates were not printed in several search summaries.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "International Association of Fire Fighters",
+      "news": [
+        {
+          "date": "2026-08",
+          "headline": "Firefighters union censures Spanberger over collective bargaining",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Delegates at the IAFF convention unanimously voted to censure Virginia Governor Abigail Spanberger after she vetoed statewide public-sector collective bargaining legislation in May 2026.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENnoWxhKQNnURhm9ndnYhxBMRRLtzKFR-lshM-sOnkg3RrmnfmraTpGrubecdFU5Zv1CVk6zB-3cLTj6ba9ypWVuu3T9c1vxFXT5bPW3xMyQ0PJ-azJ2NYtWW4qd0qLYgqCrOuFWPQ0LHqRzq1JRNXkN1yPXYcPh9ShkVFMAVVSqd-rg5bStGofNZYdJvJklyItnbdqwZKhAAs73mxiMy1eCvNLg=="
+        },
+        {
+          "date": "2026-08",
+          "headline": "IAFF convention delegates censure Gov. Spanberger following collective bargaining veto",
+          "outlet": "Kingsport Times-News",
+          "summary": "IAFF convention delegates adopted a VPFF-backed resolution warning the union will oppose Spanberger in future political endeavors unless collective bargaining rights for Virginia emergency workers are enacted.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-2c586prpzCg19EVtP5oCWcQvB8IP7wVpWInJ19QSJSITNWobHIrpPCRgmxjveMUbEB7U0a9Ylart0E-KvWeQDI3prqJcJpnQrpBKy-ax9uD5594Ta99HVf-agetdS2cNp0D3wVFBbn4qnxjN3gMo6MlSF1QSlJ9OIb1uWPcQgxRVVg=="
+        },
+        {
+          "date": "2026-05",
+          "headline": "Collective bargaining legislative battle ends in Spanberger veto of SB 378 and HB 1263",
+          "outlet": "Henrico Citizen",
+          "summary": "Reporting detailed the 2026 General Assembly passage and subsequent gubernatorial veto of bills extending collective bargaining rights to Virginia firefighters, EMS workers, and other public employees.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEshAnHzV_wWYQvXxBtBI0F2kv5kP-WfEA6i7yQ781NEjqXewBN9oPK8zG9Lz1olkd5ZpHSwhP0bxOaAk-_7wm_lLpHQqYI9o4UFxm0aXaJcyfqwoh789Uo-fmaelCXJ6ewVNrOmYTfP_ZdkZXMnmGcQ-XBWwthcTbgkhn4hr7EWnO9GP3KKz8MZIMcYIHISsQ-z_Vym8nqR-w73Zxop3klXS3Ef80jaw_rU6riiAkCABSkFkqzx4vzMw=="
+        },
+        {
+          "date": "2026-06",
+          "headline": "Virginia lawmakers back state grant funding for firefighter cancer screenings",
+          "outlet": "Cardinal News",
+          "summary": "Virginia's 2026 legislative session included state funding for local firefighter cancer screening grants backed by the Virginia Professional Fire Fighters.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtQjbCNHRvpvx2Wm_hdVQTqIqbyN2Ak4nXNKkSRCuoJe_6ZuOZs5HF0G3GbP62PCOrJDoarGznONBHcJsntzgnbkaDUxbQjaHG4qGWlsA0S43iZIA9RjQWHijisLgaaTU17OBOV58tOnguXl9HWzjkrvePWwoJhth7K0naBBNuz_vjWsgMFEXhn-Z_ZRYiRpVOWgFfGG1IR5H7baYbXAS-WQnU3NwwMnq_-9wtudlUXumH7Zb_F9sw6kM8KdQ4_EKRPA=="
+        }
+      ],
+      "own_case": "The IAFF and its Virginia affiliate argue that firefighters, paramedics, and 911 dispatchers deserve statutory collective bargaining rights, expanded workers' compensation and Line-of-Duty Act cancer protections, and state cancer-screening grants, asserting that Gov. Spanberger broke a campaign pledge when she vetoed SB 378 and HB 1263.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmE2ZGLLL9BgL4K_xIMNbE2LnvC9o4zAyEhy_UFV1GpYrfPLf6wGTXcceddBOevczHXt-rl8I4yq0G0qsP1JusQWYGVyMLQ_TQevQlhgaewXhhZdEZDhkOsRPbHT8AICfqM2WC1xz9eYnsgjnbTn5xMI2oqaCV8jh-6JBd1eaUxmr-vbjwtzaAP5QLYmdATeXhj6ae",
+      "profile": "The International Association of Fire Fighters (IAFF) is a North American labor union representing over 365,000 career firefighters, paramedics, and emergency medical workers. In Virginia, it operates alongside its state affiliate, the Virginia Professional Fire Fighters (VPFF), lobbying lawmakers and funding state and federal political committees.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeDS07m4SbjnIn3cz2_Ex7Le9IrFrBgjCgZqIeRJ55MmXLANtuxLDBsjb6u2Zh1Nepyz-AAz6992nW4E-n_iTnra2QRebyHeRJExnFXR1S3PMZ5sFTcQKKCye_WCDU2d_pAoW3Hx_z5ajQDm6p7klw0eqWn2E=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdnCnaZX8kzy75ZgvuSnQ_bWuJX78ndtnSB_KEGJR9_JjmXzUi5MzhapCsD_76cWdhwKSP2kYLzxYZmVlg0b5-JJ7bNUWf7GRLaAUE3ZA-_NyoMrp7ZWuf8n65c8l7X7RYvKGUXPIm4RB5w-05wwKLhpCmY4HkzdmGPDRmkNu1Fk-P8oqtTnem3HL005QFpEenjoYLP8aFMq_wu3BsGWG28SKjgOo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7xhxcQ5iJ8c8zGkrZlBi1SuSvm41JXgaztlbIkyTfAxLfIB8Q-pWuS4zlJM1Wastxw5ek5ojDxJixhgOOAvVB6tDXmrSTRLWzMZR1NHgTsWJNBVuGa_M6nWZz2Q28Np0TsCFTds5Oo5InI6v58soVfopGkuo4UmpTxYDg9vkC95cxQImT"
+      ],
+      "public_debate": [
+        {
+          "point": "Local government groups including VACo opposed mandatory statewide collective bargaining (SB 378 and HB 1263) and backed Gov. Spanberger's May 2026 veto, arguing the mandate would override local decision-making, disrupt local budget timelines, and raise local tax burdens.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJOP70uISv4GEfISxua1X0tlf4DuwXaXLlxDCVBAHzgOdEmHxoRDW_6Jyug7qMCvRl_vNrcbHWjDBDKP6GD0_78s95wtN46xR2vuWGvf6DyAXgkkk5t61oFhctE6nf0yP03o0Z0JCRdZmCtaO2OpqY7dAEx7tM2SgSfkpj-vU8bGgfp4NuzNLQ0b2pqgURW2Y9qP_i6SWx3___cXiB-YDJSLjfRSdFQGyoAdeAFXqlSamvs4jt5dpRwmcJymGjLSDKS1wm6mIxnj1zfg=="
+        },
+        {
+          "point": "Virginia Reddit commenters debated the IAFF and VPFF convention censure of Gov. Spanberger over her collective bargaining veto and its implications for future Democratic support among public-safety unions.",
+          "source_name": "Reddit (Virginia political discussion)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAolTwhhBPi6IGA1x2MoK6xKMcgb-qQXc7Uq-cs51KAGIDolCAKV45HTgMOPUoEzuKNBL75kUkj13aKdVWrXpULK5xmhcuUm2obZY5Ja6k1StHrYfsr-GSCXqnIz9N8ohxwsnTHoSsuyIjNDHpaI0QIu3TOxQMqZMN2X9k2VjLm4BBD0QbrxWbXXa6l82SEDMAPsA="
+        }
+      ],
+      "va_stakes": "IAFF and VPFF lobby the Virginia General Assembly for mandatory statewide public-sector collective bargaining (2026's SB 378 and HB 1263, vetoed by Gov. Spanberger), expanded firefighter cancer presumptions under the Virginia Workers' Compensation Act (the 2025 Dannie Wilson Act), Line-of-Duty Act (LODA) parity, and state firefighter cancer-screening grants (HB 393)."
+    },
+    {
+      "behind": "Allan Myers, Inc. (operating in Virginia as Allan Myers VA, Inc.), a privately held Mid-Atlantic heavy civil construction, highway paving, and materials contractor headquartered in Pennsylvania with regional offices in Henrico County and nine Virginia asphalt plants.",
+      "funder_id": "funder-81bd5f8a60",
+      "gaps_or_uncertainty": "No investigative reporting on Allan Myers' Virginia campaign contributions was found beyond VPAP disclosures (which include a $50,000 contribution to the Spanberger Inaugural Committee); individual private shareholders were not detailed in public search summaries, and the most prominent local zoning fight (Manassas asphalt plant denial) occurred in 2020.",
+      "industry": "construction",
+      "kind": "business",
+      "name": "Allan Myers, INC",
+      "news": [
+        {
+          "date": "2025-04",
+          "headline": "Allan Myers acquires Basic Construction assets and asphalt plant in Newport News",
+          "outlet": "Virginia Transportation Construction Alliance (VTCA)",
+          "summary": "Allan Myers acquired construction assets and an operating Newport News asphalt plant from Basic Construction, bringing its Virginia total to nine asphalt plants and adding over 80 employees along the I-64 corridor.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1qfMjSFOVND6xZMTirVCm4AidQara_hZCcaFg1UPyZGy2g9i90IDZnlslO_5du7l-yGK2WFc2cS_0QCQkP5n8oGklQo787DZ-Cd6scxp7jpJt5C7bE_n7c8dML_Jq5zCwArTViStTmPqlMCuVZhDlOKB5tIXIewVC_aIgh_sPbu2V_SqZTb43swCb3G6O"
+        },
+        {
+          "date": "2025",
+          "headline": "Allan Myers VA Inc. renews nearly 20,000-square-foot Henrico County office lease",
+          "outlet": "Henrico Citizen",
+          "summary": "Local commercial real estate reporting noted Allan Myers VA Inc.'s renewal of a nearly 20,000-square-foot regional office lease in Henrico County to support its Central Virginia operations.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd8gnC5xsM0HcJs4spE2p0BEMjMjvsVOzmB0_xYwbK3MKs_xR-9XUo_rBH7Y2GDmTE3jEU1L9AwqdN2smREH9cXalf9JZYoTwNSja-PR01Vv4ROXRA4VUQSYQ1X9DVAhASL0B-68IQkXIz0g01XCW8bVOelNPGiF1-NIo="
+        },
+        {
+          "date": "2025",
+          "headline": "Rep. Rob Wittman tours Allan Myers New Kent asphalt plant for pavement supply-chain discussions",
+          "outlet": "National Asphalt Pavement Association (NAPA Now)",
+          "summary": "U.S. Rep. Rob Wittman visited Allan Myers' New Kent, Virginia asphalt facility in late 2025 to discuss recycled asphalt pavement (RAP) and federal-state highway infrastructure supply chains.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0bFOzSoenGJq5IUuBzOVFif0IhU-65nR-eOvrHxXI_6lRF2y7IILrefQC_-i1CIFMxpRlMeWoT9X1EI1SSU-kpGBpHIsFEZb5UENOfzAawIH-rQP5hygGOl3z"
+        }
+      ],
+      "own_case": "Through trade groups such as the Virginia Transportation Construction Alliance and Virginia Asphalt Association, Allan Myers advocates for sustained state highway funding, progressive design-build VDOT contracting, and domestic asphalt infrastructure supply chains.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY9BNnu8nXb6ja5IwmE6Ua7S8728keYzleMDD8v0oIGrrCsN_mhmCgxcFWHtysX01g1QeEMsxr7CfBx3QitH4_wuA_EGx8hOQnHgMaxc7ZZ--Hp2tkW7ZqOO8by5LWrvZt57syYNSTbmVktuqGBFnWv-h1TcImniF4c07Iy5r6GQYmbk5z2z2A-pkcYLpkhoRnPnDvOwHKqnR9PUcIw3U=",
+      "profile": "Allan Myers, Inc. is a major Mid-Atlantic heavy civil construction contractor and asphalt and aggregates producer with nine asphalt plants across Virginia. It delivers large-scale highway and bridge projects and participates in Virginia transportation policy through the Virginia Transportation Construction Alliance (VTCA) and Virginia Asphalt Association.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIq-Xbx4KoDeVWMie08-JtLIVdpTafbDy3NPYexttqxv5n0iS8gB85nhdwCvIgItiPjc7kGg8VHC7VZZ7s4iy0Qi5Tk8HtrigbcnUuxUZ4mVsUpfYHjuQhDKrrmYYq9-AyDRz74m85xHY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-SPNhTkBABCLePkKvqLx4jFyVUFSsxjLV8z6IcA7PQm5xGEj4Jzjy6r4hGSLObotEPd_pcYDDaSupeT_Vys6LLExbshtPZ3c-cJKlPiiPRiC2L_w464qZwt-F-1hhGttepY6O8cSJk3Ykxpz8a4l6aZcvwHlo7QGa9j-emxNEjuXNg8CYjyCvaK1Rcw9Up_3ivxXXeZaU",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY9BNnu8nXb6ja5IwmE6Ua7S8728keYzleMDD8v0oIGrrCsN_mhmCgxcFWHtysX01g1QeEMsxr7CfBx3QitH4_wuA_EGx8hOQnHgMaxc7ZZ--Hp2tkW7ZqOO8by5LWrvZt57syYNSTbmVktuqGBFnWv-h1TcImniF4c07Iy5r6GQYmbk5z2z2A-pkcYLpkhoRnPnDvOwHKqnR9PUcIw3U="
+      ],
+      "public_debate": [
+        {
+          "point": "Prince William County residents protested a proposed Allan Myers asphalt plant near Manassas homes and Mullen Elementary School over traffic, noise, and air pollution concerns, leading the Board of Supervisors to vote 5–3 to deny the special-use permit in September 2020.",
+          "source_name": "WUSA9",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNqClCGzx4QQZYdRK3HWZVOjUKrXlcaYcnGXIZTsWRzty_vArE6jW5jvIaSU9u-i9k3j4300EQ43Htuxp-8pVigCAKUTonImWq4FgmIaplL9cnPg8TwbFlsV4-dnBor3kEzKmNEFk3YdgeHbwk46WKfOtnw_l234g8UNJtLV9eCsCDy6nIP1Y2Wa6USAMVqIY5-jbL-qI3jxJSPYA7a9uXN__iWMRJ4v1yu2RAXHyvBVnuk2tgxiWN1YCeyJ4vQVU2qyVMuvqx"
+        },
+        {
+          "point": "Users on r/rva discussed Allan Myers' heavy highway construction footprint in Central Virginia and field compliance roles monitoring Virginia DEQ and EPA stormwater runoff rules on job sites.",
+          "source_name": "Reddit (r/rva)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnP9TmWp1MiwMO0pDN-YkLKg_r7kaWWHyBDXvRkyo3g58ZewBubj9NjozeXKZIdc-uf2AdVS16DnAD_Ov41EKbdUkBRRVLRq61EdgWVljEUbEiKXXqvsGbSRo6TC03M2696hdjN5SUGVBe9RNN3zMXdTbj-cchAjWRxjC1g6B4M5BeHEMvKKux"
+        }
+      ],
+      "va_stakes": "Allan Myers holds major Virginia Department of Transportation (VDOT) contracts—including the $60 million I-95/Route 123 progressive design-build interchange in Prince William County, I-64 widening projects, and the $3.7 billion I-66 Express Lanes P3 via FAM Construction—giving it direct stakes in state transportation budgets, VDOT contracting rules, and local zoning/environmental permits for asphalt plants, alongside $50,000 to the Spanberger Inaugural Committee tracked by VPAP."
+    },
+    {
+      "behind": "A Mississippi-registered limited liability company (with Ridgeland and Jackson, Mississippi addresses) identified by the Center for Media and Democracy as a real estate entity; its individual beneficial owners are not disclosed in the retrieved public filings.",
+      "funder_id": "funder-90440e87ad",
+      "gaps_or_uncertainty": "Public records confirm the Mississippi registration and political contributions to RAGA and Jason Miyares, and the Center for Media and Democracy identifies it as a real estate entity; however, its beneficial owners, active commercial operations, and any concrete business or regulatory stake in Virginia remain undocumented in retrieved public sources.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "The Hurst Group LLC",
+      "news": [],
+      "own_case": "No public policy statement or website explaining its Virginia political contributions was found for The Hurst Group LLC.",
+      "own_case_url": "",
+      "profile": "The Hurst Group LLC is a Mississippi-based limited liability company described by watchdog reporting as a real estate entity that serves as a major corporate donor to Republican state attorney general campaigns. Public filings show it donating to the Republican Attorneys General Association (RAGA) and directly to Virginia Attorney General Jason Miyares's campaign.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_80WULFGCh8LScWnvCNVsuvp6c5j6Vh8cWnwJpmDfzk9qUkOogja60R2vN3QQhvn4h7TVRTRhXNfowSQEurWh0UvaqY0MNRwxCLt7aPkg_GbAqkw7x2eReV01YCbR5WS-KHh-SWJI_kVk5gOEwU0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_xyi7n1-mt0mPYzRdGeOQWSt2poYR57Zppl48xlIJM88B6D7plNDkAi2sTDBijmIkqHoe00bWzZJ5sPg2iyFQOOnHYGn_MZOktWIlHyBkuvfta57B4GxPt_vhF68dWbqvr2Ksi1s7iRJiOtOXZI-4Ud0WXuYYTuMRcV7iEZL5n-F0Kex3QgKmgAE1ViPlKJ0UdKnJvxZmYNGuzaLsfU4y18GTlQ_OtpFXZrEdCKb1xceaP1ZF8eQjdml2",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbc5vATRKZf3LdQpolC06RYD78ntuIQ0M3J_qAKfa1lb01kqaLt1HFLfGXoEW6FIrH93xf4ofPXBfmktki0u0nC3jr5lXSpq7bRizYVUu7DlPMB2FfbbrzTTa1NDL2af2alKMuBKEtgDinJ79w2OQqJ73k-nhf48wjyGdquzkwMqhL6bwUAbjU2F-liZa0GQePfCubATZ7oSIvKiMbCFShy7DoCtiR7E09z9D2TXIhwlAeeMU-G_1eXjh1xGsxDxQK-_Tn21wVS5bJnm7v7IWTki0eDw=="
+      ],
+      "public_debate": [
+        {
+          "point": "Investigations of IRS 8872 filings identified The Hurst Group as a top corporate donor to the Republican Attorneys General Association ($250,000 in late 2023 and $160,000 in H1 2025), raising transparency scrutiny over large out-of-state LLC funds flowing into state attorney general races.",
+          "source_name": "Center for Media and Democracy (ExposedbyCMD)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_xyi7n1-mt0mPYzRdGeOQWSt2poYR57Zppl48xlIJM88B6D7plNDkAi2sTDBijmIkqHoe00bWzZJ5sPg2iyFQOOnHYGn_MZOktWIlHyBkuvfta57B4GxPt_vhF68dWbqvr2Ksi1s7iRJiOtOXZI-4Ud0WXuYYTuMRcV7iEZL5n-F0Kex3QgKmgAE1ViPlKJ0UdKnJvxZmYNGuzaLsfU4y18GTlQ_OtpFXZrEdCKb1xceaP1ZF8eQjdml2"
+        }
+      ],
+      "va_stakes": "No specific Virginia business operations, state contracts, or General Assembly bills are documented for The Hurst Group LLC in retrieved public sources; its documented Virginia political activity consists of campaign contributions to Attorney General Jason Miyares alongside six-figure gifts to RAGA ($250,000 in 2023 and $160,000 in 2025), which backs Republican state attorneys general."
+    },
+    {
+      "behind": "Voluntary political contributions and union member funds of the American Federation of Teachers (AFT), a national AFL-CIO labor union representing K-12 educators, school support staff, higher-education faculty and staff, and public-sector workers; AFT COPE (Committee on Political Education) is AFT's political action committee.",
+      "funder_id": "funder-95759d6ba1",
+      "gaps_or_uncertainty": "AFT COPE is verified as the American Federation of Teachers' political committee, though most Virginia news reporting discusses the parent union (AFT) and its state partner the Virginia Education Association (VEA) rather than distinguishing AFT COPE from AFT's $500,000 overall campaign support.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "AFT COPE",
+      "news": [
+        {
+          "date": "2026-05",
+          "headline": "Spanberger vetoes Virginia public-sector collective bargaining bill despite union backing",
+          "outlet": "Courthouse News Service",
+          "summary": "Gov. Abigail Spanberger vetoed HB 1263 and SB 378, drawing sharp criticism from AFT, VEA, and public-sector labor coalitions after AFT contributed $500,000 to her gubernatorial campaign.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFBze-_xASkfMJ24DTmEu0rSBIMxo5KQ3Y-_tNCOXiNvG-aEy7eePUsm6KDaXZ7gBQBGrrlgpqe_SIiKmuGEMBLc2-uy4ONyhXEjOtKEsZHUrrMfpU00AVFu-deaU3hp0Bve-dIfRxRWpoWX6uVz34JBNbBm2QI87d_zmZ4LmzNxmHC2TNFyxpl2I9AiYn3Ltxd6Y0toJbQlmtxHecFuI="
+        },
+        {
+          "date": "2026-05",
+          "headline": "Virginia governor vetoes collective bargaining bill for 500,000 public workers",
+          "outlet": "The Guardian",
+          "summary": "Gov. Spanberger's May 14, 2026 veto of collective bargaining legislation triggered backlash from AFT, AFSCME, SEIU, and VEA leaders who accused her of breaking campaign promises.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-OVzcoHJzfFSDgusSMGw-wSIQLwHrft2yy2ZnGrP2wRErlAwEJQaLVgCUOWNsmwIp9nSDG59MTI-_5krxmtLE8M_KMSCrzB3h2KkryYS3UsIytOOV2KcTINb2UiS6M3EBwQ4adKmsqCiSp9iIlnbmrl5h6J0Tjmhzb-8SLJWEMyG3eM8MrN1RLhWDIj2cZYyUGQgCHPwn"
+        },
+        {
+          "date": "2026-05",
+          "headline": "General Assembly rejects Spanberger collective bargaining amendments ahead of veto",
+          "outlet": "Cardinal News",
+          "summary": "Democratic lawmakers rejected Gov. Spanberger's proposed amendments—including delaying mandatory local bargaining until 2030—leading to her veto of the teachers and public-worker bargaining measure.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3yKZIoZxwqOZ3VT7NzHDWGQlxGeXeRW2QB9aJemFMkvju7MumvSebi8mJGT2Z4xV-xqGl_jzZ1-ieyNnll1kiD2Hq_vz4gFT90mO-qdmzgg9B2RjPgEdEU_M6AoFtxUg1Zg8JDddlKH4xE_m6dqp9JLGhZe7m9rHjxWG5Dk00psLTLiyg6yExJtywUHMUqiRf6YjlxmOwV0fq_4bZYk2_rkdsT7SZChQLDOqtjgE9XLZW6A=="
+        },
+        {
+          "date": "2026",
+          "headline": "Senate Democrats and Spanberger move to reshape Virginia public university boards",
+          "outlet": "Virginia Scope",
+          "summary": "Higher-education governance disputes in Richmond centered on efforts by Gov. Spanberger and Senate Democrats to overhaul public university boards following conflicts over DEI policies under the prior administration.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMpNntRJiwgCpLN83vKcZsMiUQFSbd1oSOop-jbGIV_nWo1e8BV5duPcgCFWjU_Ma8BDzfZ4mYwcR3vHvlJWKZacvHqY9MDxxHNETU_JgtIH6Stw4NOnySeSTukC6yqJJl6GPn8eOvYrtMeagYG1WE8iyfid4XGANYMAy6Ax0JVR8yeyqCbSTll43xxN4PdHVExYAGWfbjq4CwUeJC8NZ-15gn6-Y="
+        }
+      ],
+      "own_case": "AFT and the Virginia Public Sector Labor Coalition argue that K-12 educators, higher-education staff, and public-service workers need mandatory statewide collective bargaining rights, competitive teacher pay, and strong public school funding, calling Spanberger's May 2026 veto a betrayal of over 500,000 workers.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeoXH6fHYGCktyd_WwDIVMAdvHc35JpGv2C71d9RUoPJhUnDEA2nApxr-WnChqbHKufdvislqTKm2TUK1MEqdrZdsFChM-dc2MtRFHUCK33MjGs77AvXIxnY_qrcT8AOyAUEaHhJL9jBpn1NtncZ8kLsoaaOtsq2-_qf3p36-jBM-lGi2d0kuInVxXrygV3dgcK15uKtrUJ6GD4w_V4JpzZszQWR5dXkU=",
+      "profile": "AFT COPE is the political action arm of the American Federation of Teachers, an AFL-CIO union representing educators, school staff, and public employees. In Virginia, AFT works alongside the Virginia Education Association (VEA) and labor coalitions to fund state candidates and lobby on education funding and public-sector labor law.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkgDLt8xDPcW7F8Az6yb8QKT8SpVdIJNpDttJp-joLJfOz72t2kSkVw4jzq-p6BtCMDHGD6TzobIwzWIsjUAHLO9ADbEJvFnbYG9c=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk7Nz2gIsNvCICH8eNaCZ83nyu2Oe_kLkxp8i7W_sPUHKg_r3s3kyo3aWESdc8cQ8o5qOpfXXyAhpn1gWF0DL7Mc5Poo-jUb7P7nIJLdcssaT4s1pFnjYpTDo_eRLP19YHy08cEBd0SsqEMUPplDoZHTiMpliY34x3RimRfNQbwDkL2pnpnm47sdzhjMx4DTYu31yTyOH_j7VjJgHnwUWkJY150wSmDIE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFBze-_xASkfMJ24DTmEu0rSBIMxo5KQ3Y-_tNCOXiNvG-aEy7eePUsm6KDaXZ7gBQBGrrlgpqe_SIiKmuGEMBLc2-uy4ONyhXEjOtKEsZHUrrMfpU00AVFu-deaU3hp0Bve-dIfRxRWpoWX6uVz34JBNbBm2QI87d_zmZ4LmzNxmHC2TNFyxpl2I9AiYn3Ltxd6Y0toJbQlmtxHecFuI="
+      ],
+      "public_debate": [
+        {
+          "point": "Local government organizations including the Virginia Association of Counties praised Spanberger's veto of HB 1263 and SB 378, warning that a statewide collective bargaining mandate would override local school board and county budget control.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvO2I8Js-iaBzdsnmcWha-5Gt5cpcnYHNsSXcqguenS4GH1WJR3BbQi7e1jm0_cQyOKICzFxpLI4ur3OUYzAPDdB1w9K3Hg4_zFK9cfdTBrVn48njBW0DtIQjIpiBwKOPHDigryX6aCfMpsDHuEKF_kt2L7zwGvkyJZ5XloN7jhhdFLOA6KulWBbD-5-bM5bcPlQ-Ak4Tw3jWIJayw2bZjWbkRj6pvQ5NUvOYMIiPvMc4Zd4Q4hZOgv2PmKwUKlx2O6GzXc5_l9uZiQA=="
+        },
+        {
+          "point": "Republican critics such as the Fairfax County GOP highlighted AFT's $500,000 contribution to Spanberger in criticizing union political influence over Virginia public education and labor policy.",
+          "source_name": "Fairfax County Republican Committee",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgQGiEiZtHQkusUB4QqiuN8fWqLWnb2WX_19bgUIVQlU-f9QX4Ntcq8LTdXnnsrf0Fyp5AIWYx1jLDjCYFx9-jV9_1hcw5YqOGTKX0KdYBbYldni21vFFAdi2WtG0QrddzINht7Q6rF5H_9gZmgcK9Y3uF1GOllA0YA3JMRAF0imag1KalGggxTdLC-10FaOG5-7ObwTY3FQ=="
+        }
+      ],
+      "va_stakes": "AFT and its Virginia partners lobby the General Assembly to repeal Virginia's public-sector collective bargaining ban (2026's SB 378 and HB 1263, vetoed by Gov. Spanberger in May 2026 after AFT contributed $500,000 to her campaign), raise K-12 teacher pay toward the national average (following Gov. Youngkin's 2024 vetoes of SB 104 and HB 187), and shape public university governance."
+    },
+    {
+      "behind": "A subsidiary or filing variant of The AES Corporation (NYSE: AES), a Fortune 500 global power generation and utility company headquartered in Arlington, Virginia that develops utility-scale solar and battery storage projects in Virginia through AES Clean Energy.",
+      "funder_id": "funder-b5577cb649",
+      "gaps_or_uncertainty": "'AES Distribution Energy, Inc.' appears to be a filing variant for The AES Corporation's distributed/clean energy arm (commonly named 'AES Distributed Energy' or 'AES Clean Energy'); VPAP lobbying and PAC profiles are recorded under The AES Corporation / Applied Energy Services / AES Corporation PAC. Exact publication days were not printed in several search summaries.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "AES Distribution Energy, Inc.",
+      "news": [
+        {
+          "date": "2025-03",
+          "headline": "Virginia Supreme Court upholds SCC approval of AES's Sycamore Cross Solar project",
+          "outlet": "Blankingship & Keith (Legal Alert)",
+          "summary": "The Supreme Court of Virginia affirmed the State Corporation Commission's approval of AES's 240 MW Sycamore Cross Solar facility in Isle of Wight and Surry counties, rejecting a labor union appeal over VCEA local-hiring criteria.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeDVAtAHgetqbeyq0nIVxNcz4GP8i5teiSxBQWrOluTghxGzWxsObz56vnGeZKNwDESb_s3gvf5QF0O0qD0oxk9_VfFlowa16U935LGDZrH3IcaN6Cfyw9_2qSyfCgetsuKybA4M5O68oR7ilH067FZ25d4bZo3r_XEEpYAt8BBLEuqPesJ_ZGwXp_a-TlmVPVr2U5q7xZecai-NBL0wYIVROvB4ctIqkhgeyqdpPfF9n4MqjIls62ScIDB4LBPcdQYCadeOLYm8PvsNhZ7oqPtUUzfLs1iV8V9Taqu5wm4sWroOp7RpWJ7ktKNrN-SA=="
+        },
+        {
+          "date": "2024",
+          "headline": "Virginia lawmakers clash over local solar bans as developers warn of PJM grid backlogs",
+          "outlet": "Inside Climate News",
+          "summary": "Coverage of Virginia General Assembly solar-siting debates noted AES representatives raising concerns over regional grid interconnection backlogs at PJM Interconnection alongside local land-use restrictions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvk38PVfyDn_srpeOkgN0fKhN2k7-2JBl_xRD7Z7haueJ-jWtyZgQ1d3p8-CXK5U9IU8TkxtOsWcLXW3TMBNGl84zHwr1P4hSLb2k7mnSzgaEtpXgO_a49_30hiXAAooY-AUD3i_WTEIJQtRGP4oiItQeUT5_3mOb8teOk9jCtYGTNvqbYjQF1JYmTocJbyxjpdA=="
+        },
+        {
+          "date": "2024-09",
+          "headline": "Spotsylvania Solar Energy Center marks four years of operation with sheep grazing management",
+          "outlet": "The Free Lance-Star (Fredericksburg.com)",
+          "summary": "Local reporting reviewed the four-year operational track record of AES's 6,350-acre Spotsylvania Solar Energy Center, noting its agrivoltaic sheep grazing program following early construction-era community opposition.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnyJnxQsU4HcUpsUpBOno7TzpHSinmyRIRDdB_9CZy44nxu8K9hp9rr7U28H3t9BCAmtRAhKyO2GqauzNYC-vxtIprXwDRa24do2VR6sI38EfIS0SW06S_6XVnjPpA-wCC_es-WdkJxXlzwX5UiJdL_JXGBGHsy2enYJP_mkrpNjcv8510PBxNWrOqe38MBQJNcHm4itkZhGtrkiGacjaLJ9_PLcKHHEDtqfIKaAb9sfNUW-v5nhwrcodufyWo3EPwXxL6o-uyuegjlpUgDp5T2w9tmEPupWpJXmET5UnHdtSg-YQ="
+        },
+        {
+          "date": "2025",
+          "headline": "AES advances Fitch Solar proposal amid Fauquier County land-use debate",
+          "outlet": "Fredericksburg Free Press",
+          "summary": "Local reporting tracked AES's proposed Fitch Solar facility in Fauquier County within broader Piedmont debates over utility-scale solar permitting.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRQ0XPLMQrYEFkYXoZq8LhF_Im7hy1wxC8JEKowleTARCag4RXVSdSzyzh8DWHV_O_IcJWmL1Jw_auH_JZP5YfTT9KfOvoNIJrvN2djEGQKTZ8ph0OjCGFrA8TxoUGdCyd8k3GS6qq-YUGA3Jy9I0V8kplwkJwieJlEa-ANdsv3bQscTdRqCsYhNdih74kDLf1db6OwtmxrLfkE2O1nzM="
+        }
+      ],
+      "own_case": "AES states that its utility-scale solar, battery storage, and 24/7 carbon-free energy portfolios supply Virginia's data-center demand while delivering local county tax revenues and jobs, and urges policy reforms to resolve PJM grid interconnection delays.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3-FD0R1MRGbgAb5soErQ44CuddShRs1WNJJds-PR_DJQa-7xLd-H0WEllvCRaKHM0E4fPTFNHAAhP2pxofjYOo6pSkQ7RJE2gEXbeez-NgV-JF2kcZOlE68xGxEkNSuWgOFsfz-aDEYfH43JKGWES4dNJmTyCW-p0mQ==",
+      "profile": "AES Distribution Energy, Inc. is an entity associated with Arlington, Virginia-based power company The AES Corporation, which develops distributed and utility-scale solar and battery storage projects through AES Clean Energy. In Virginia, AES operates facilities including Spotsylvania Solar, Cavalier Solar, and Sycamore Cross Solar, supplying major corporate data-center buyers such as Microsoft and Google.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoOE-sHsF0A3KztHQaCieCOik2d5jl8SbsOvxLgVNQt3bVIGT9TochzIVMw6QTbC70FxlLafuhqsY24G7B7CtBspBGYkepaTklimbj3z3QhfC3WE7AzmcKLeekkJVyYQvBI98XkLexPtXWTvnyDOFDpkDfkp9AvDpIzW-bOSo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiMGxEK11I2Fry7AkIMSEEqqHldjltlermsN2SQJXNQAea531BkjLHIJVbJrJC4afptvR4xRKMnm3vjUUCZJRAiKnXWaydJoB7ogz9tiHWi10CIqbSNMvNTGjOO6p5ZcRZ9rE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG84oFG8Wrh3whiQXpCSffvbCGroln3x4y136Qv0Fq0vtVO1-zVE3RSG-FIoJjXeq8ITQQlK2fbWsBFWb2bSbzHsGyfYodSCAh9mxd4QhCoJu87WsjZulXmJ0QgLJni6vYRxV0-ixZoGJxast85w6pNWl5_OaYMYfgXH9-EKuAakIUDkf-HDBxIiPUwdJcPtSuZOVcRtftpCqL0Xio5i6v74DroQMCPdNIZLXhe1lMoGLBd6u06ks6T-LwkHvxTA66r07mk6_rffK7II3bDkSCrO2B5L8iH3w5stznZBSul8UKX45S8MR6FjISQyMn1sE8="
+      ],
+      "public_debate": [
+        {
+          "point": "The West Virginia & Appalachian Laborers' District Council challenged the SCC's approval of AES's Sycamore Cross Solar project up to the Virginia Supreme Court, arguing the project lacked binding local hiring guarantees under the Virginia Clean Economy Act.",
+          "source_name": "West Virginia & Appalachian Laborers' District Council (via Blankingship & Keith case summary)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG84oFG8Wrh3whiQXpCSffvbCGroln3x4y136Qv0Fq0vtVO1-zVE3RSG-FIoJjXeq8ITQQlK2fbWsBFWb2bSbzHsGyfYodSCAh9mxd4QhCoJu87WsjZulXmJ0QgLJni6vYRxV0-ixZoGJxast85w6pNWl5_OaYMYfgXH9-EKuAakIUDkf-HDBxIiPUwdJcPtSuZOVcRtftpCqL0Xio5i6v74DroQMCPdNIZLXhe1lMoGLBd6u06ks6T-LwkHvxTA66r07mk6_rffK7II3bDkSCrO2B5L8iH3w5stznZBSul8UKX45S8MR6FjISQyMn1sE8="
+        },
+        {
+          "point": "Local residents and land-use critics opposed AES's 6,350-acre Spotsylvania Solar Energy Center over forest clearing, habitat loss, rural visual impacts, and proximity to homes.",
+          "source_name": "Environmental Justice Atlas (Spotsylvania Solar dispute summary)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMaPXb3XmPKQICX710tY05NluZT-p4wt-JhYE9iYoI1JoXdRMQeMibjAQmb10wYhVHu8OMQhOk3IpylNuN4w0FHgGt3jNcNJ93HdWVRU88bJFjFYXAGtHZp-PsP7jrw27t6TqbWDITwfaseOhiBoxpLPh37Yf-rIalb_tsRdr-_LGK-TpHP1s="
+        }
+      ],
+      "va_stakes": "AES lobbies the Virginia General Assembly on renewable generation, solar siting, and PJM grid interconnection rules, and defends project certificates before the Virginia State Corporation Commission (SCC)—including a March 2025 Virginia Supreme Court win upholding SCC approval of its 240 MW Sycamore Cross Solar project—while navigating shared-solar laws and county conditional-use permits across rural Virginia."
+    },
+    {
+      "behind": "A national IRS Section 527 segregated political fund of the American Federation of State, County and Municipal Employees (AFSCME), the Washington, D.C.-based AFL-CIO public-sector labor union (Virginia committee ID OSPC-12-01115).",
+      "funder_id": "funder-b55e82da3c",
+      "gaps_or_uncertainty": "ProPublica 527 records confirm the AFSCME Working Families Fund is an AFSCME segregated fund registered in Virginia under OSPC-12-01115; Virginia news reporting and legislative statements appear under the parent AFSCME union and the Virginia Public Sector Labor Coalition rather than the Working Families Fund specifically.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "American Federation of State, County and Municipal Employees Working Families Fund",
+      "news": [
+        {
+          "date": "2026-05",
+          "headline": "Virginia governor vetoes collective bargaining bill for 500,000 public workers",
+          "outlet": "The Guardian",
+          "summary": "Gov. Abigail Spanberger vetoed SB 378 and HB 1263 on May 14, 2026, prompting condemnation from AFSCME, IAFF, SEIU, and VEA over what unions called a broken campaign pledge.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-OVzcoHJzfFSDgusSMGw-wSIQLwHrft2yy2ZnGrP2wRErlAwEJQaLVgCUOWNsmwIp9nSDG59MTI-_5krxmtLE8M_KMSCrzB3h2KkryYS3UsIytOOV2KcTINb2UiS6M3EBwQ4adKmsqCiSp9iIlnbmrl5h6J0Tjmhzb-8SLJWEMyG3eM8MrN1RLhWDIj2cZYyUGQgCHPwn"
+        },
+        {
+          "date": "2026-05",
+          "headline": "Spanberger vetoes Virginia collective bargaining overhaul backed by AFSCME and labor coalition",
+          "outlet": "Courthouse News Service",
+          "summary": "Coverage detailed the May 2026 veto standoff between Gov. Spanberger and public-sector unions including AFSCME after lawmakers rejected her proposed amendments.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFBze-_xASkfMJ24DTmEu0rSBIMxo5KQ3Y-_tNCOXiNvG-aEy7eePUsm6KDaXZ7gBQBGrrlgpqe_SIiKmuGEMBLc2-uy4ONyhXEjOtKEsZHUrrMfpU00AVFu-deaU3hp0Bve-dIfRxRWpoWX6uVz34JBNbBm2QI87d_zmZ4LmzNxmHC2TNFyxpl2I9AiYn3Ltxd6Y0toJbQlmtxHecFuI="
+        },
+        {
+          "date": "2026-05",
+          "headline": "General Assembly rejects Spanberger's 2030 delay and rewrites to collective bargaining bill",
+          "outlet": "Cardinal News",
+          "summary": "Lawmakers rejected Gov. Spanberger's substitute amendments to SB 378 and HB 1263 before she vetoed the bill covering state, municipal, and higher-education workers.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3yKZIoZxwqOZ3VT7NzHDWGQlxGeXeRW2QB9aJemFMkvju7MumvSebi8mJGT2Z4xV-xqGl_jzZ1-ieyNnll1kiD2Hq_vz4gFT90mO-qdmzgg9B2RjPgEdEU_M6AoFtxUg1Zg8JDddlKH4xE_m6dqp9JLGhZe7m9rHjxWG5Dk00psLTLiyg6yExJtywUHMUqiRf6YjlxmOwV0fq_4bZYk2_rkdsT7SZChQLDOqtjgE9XLZW6A=="
+        },
+        {
+          "date": "2026-05",
+          "headline": "Virginia Governor Vetoes Public-Sector Collective Bargaining Legislation",
+          "outlet": "Ogletree Deakins (Labor Law Update)",
+          "summary": "Legal analysis of Spanberger's May 14, 2026 veto of SB 378 and HB 1263 outlined the proposed Public Employee Relations Board and bargaining mandate for roughly 500,000 public workers.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF93y0thwelAsniYqozYWSxb3M5JmGaaPKRR9KWRyzvtGDQypB62QLu9ydY7434mMLvvoMmfJpu0yJKNsgOO_afhkity2Rz85wnYfFG9hhBnJvDvXmH9m59JMBImZabO6YBq6NjWV84MAiA_FyOE_vnlZZUQuqwW3rMSzUcLmo3o8vS8n5-PjCxh3qJijp2C-Tzq_drg4c3ITAFKMNLcK6zZ40q6CAQmyZAvJHFmWyZWo6r"
+        }
+      ],
+      "own_case": "AFSCME President Lee Saunders and the union argue that Virginia's roughly 500,000 state and local public-service workers deserve statutory collective bargaining rights over wages and working conditions, condemning Gov. Spanberger's May 2026 veto as a broken campaign commitment.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGcDYpqfxiFldd1XMQgfpR-ZufEVkaJlZYB0PcwCUj2aTgIA71zoDaqGSQNPO2C9Z37QRD4TrIzbhvMNMMK_JodFZL8U9Rs3LQOKSD3TDogTLMmSx_Ruzc6IaYTbNwg3O1QeC8Qzv-6BLLMMbrtS7QINPNnnbFqRKH9UFUTJqHCsRiSG-Z53qrYHnMxtRMcHb0fGs=",
+      "profile": "The AFSCME Working Families Fund is the national IRS 527 political organization affiliated with the American Federation of State, County and Municipal Employees (AFSCME), representing state, county, municipal, and public-service workers. Registered in Virginia as committee OSPC-12-01115, it funds state elections aligned with public-employee labor priorities.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZqHkrBGKKyPoWyPfQtMUvGX0pavP028qADmUC7ZpUB1ri5SH1gMO9ckINx3YVpkpqQJwBuf9U3ULBPFiBGCKy_zruwtW_V_svDfh8bVb-L5WF7ijv-w7Jk_pvuDUJK2ckeyOtWg43OT4iZz46eaeAWQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERF5godqrB3DpE73VgK45FePwRssNwo42Pmgc8JtJuW6eBjJYZ4idF0OalHdG9WhfMgRICxjOlK_a00TTNulUIEHGCVeMHskBZYx0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGX7dIHXDNljJ16xmLrWI-N4GPUuqAMiC2IswXDY69bwxr2KRlVODBAB5knmjdS8SOibvrxzBz6wRS9tKkoPGu-y82sBGAme7-OOjgxG1CHqCb1iVYUMmyUoYnnBIBgJOnBuHwJ0jk5c-a66QUsiRdV_-O9yA8iapwEr6g-nzSzyTE73fDTjFlDGzYGVErSACAiA=="
+      ],
+      "public_debate": [
+        {
+          "point": "The Virginia Association of Counties lobbied against SB 378 and HB 1263 and welcomed Spanberger's May 2026 veto, arguing a statewide bargaining mandate would undermine county budget timelines, local governing autonomy, and local tax stability.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsCjzLwICKwIxrPQXSikdjfiQvB09SCw_v57Gmytr6jxZfudJ0V83tSbMurL81KPKGC3ewf8TPg7yRm52titeuHy5wIZbGtQUgrg_lPeyAJ0P93Me10wxXQtzP1D0ICBqBYuDu1_x2UP6IXaTZvvPM2xvXet-34aHVU3Wf82kLrBZp2fMhtI1htdeGEzcCnA5eguf9miDyCvj617rlQJ1NqkDDtmC6wSN1JVdPojbhUqaWwgHfNfj9v-Dn0CAGxksAT5N6xJOtBpGgoA=="
+        }
+      ],
+      "va_stakes": "AFSCME lobbies the Virginia General Assembly and governor to repeal Virginia's public-sector collective bargaining ban and create a Public Employee Relations Board covering roughly 500,000 state and local government workers—backing 2026's SB 378 and HB 1263, which passed the legislature before Gov. Spanberger vetoed them on May 14, 2026."
+    }
+  ]
+}

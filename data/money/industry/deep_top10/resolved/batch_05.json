@@ -1,0 +1,295 @@
+{
+  "batch": 5,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 94743,
+    "output_tokens": 41335,
+    "cache_read_tokens": 316109,
+    "total_tokens": 452187
+  },
+  "funders": [
+    {
+      "behind": "Virginia Beer Wholesalers Association (501(c)(6) trade group) and its PAC (PAC-12-00191), funded by licensed Virginia beer distributors led by Premium Distributors of Va., LLC, Virginia Eagle Distributing Co., Blue Ridge Beverage Co., Inc., Brown Distributing Co., Inc., and Hoffman Beverage Co., Inc.",
+      "funder_id": "funder-24f728a73e",
+      "gaps_or_uncertainty": "The IRS 501(c)(6) lead (EIN 54-0628431) matches the Virginia Beer Wholesalers Association, which sponsors PAC-12-00191. Mainstream 2024-2026 Virginia newspaper articles naming VBWA specifically were sparse; reporting relied on beverage trade press, VDACS filings, and industry records.",
+      "industry": "alcohol",
+      "kind": "association",
+      "name": "VIRGINIA BEER WHOLESALERS ASSOCIATION",
+      "news": [
+        {
+          "date": "2026-10-01",
+          "headline": "Virginia's State-Backed Beer Distributor Moved Nearly 12 Times More Volume in Fiscal 2026",
+          "outlet": "Vinetur",
+          "summary": "Reports on volume growth at the Virginia Beer Distribution Company, the state-backed limited self-distribution conduit created through the BILD Act compromise with VBWA.",
+          "url": "https://www.vinetur.com/en/20261001108142/virginias-state-backed-beer-distributor-moved-nearly-12-times-more-volume-in-fiscal-2026.html"
+        }
+      ],
+      "own_case": "The Virginia Beer Wholesalers Association argues that Virginia's three-tier alcohol distribution system protects independent, family-owned local businesses, prevents manufacturer monopolies, secures tax collection, and provides statewide market access for craft brewers.",
+      "own_case_url": "https://vbwa.org/a-look-at-beer-bills-in-2023/",
+      "profile": "The Virginia Beer Wholesalers Association (VBWA) is a statewide trade association and political action committee representing independent beer distributors operating within Virginia's three-tier alcohol regulatory system. Its PAC pools contributions from regional beer wholesalers to support Virginia legislative campaigns and party caucuses.",
+      "profile_sources": [
+        "https://vbwa.org/a-look-at-beer-bills-in-2023/",
+        "https://www.vpap.org/lobbying/client/147525-va-beer-wholesalers-assn/",
+        "https://www.vdacs.virginia.gov/boards-virginia-beer-distribution.shtml"
+      ],
+      "public_debate": [
+        {
+          "point": "Small craft producers and competition commenters argue that state beer franchise laws and mega-wholesaler consolidation (such as Reyes Holdings/Premium Distributors) lock breweries into rigid territories and stifle independent brands.",
+          "source_name": "Federal Trade Commission / Treasury Public Comment (regulations.gov)",
+          "source_type": "public-comment",
+          "url": "https://downloads.regulations.gov/TTB-2021-0007-0503/attachment_1.pdf"
+        },
+        {
+          "point": "Brewery workers and commenters on Reddit argue that distributor markups under the three-tier system squeeze craft brewery margins and drove the push for limited self-distribution under the BILD Act and VBDC.",
+          "source_name": "r/TheBrewery",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/TheBrewery/comments/1becdm6/how_much_are_your_distributors_marking_up_your/"
+        }
+      ],
+      "va_stakes": "VBWA lobbies the General Assembly and Virginia ABC to preserve the three-tier system and Virginia Beer Franchise Act territory protections, while shaping limited self-distribution rules such as the Beer Industry Limited Distribution (BILD) Act (HB 2258) and the Virginia Beer Distribution Company. It also lobbies on retail cannabis and infused-beverage market rules, ABC advertising limits, extended producer responsibility/bottle deposit bills, and right-to-work laws."
+    },
+    {
+      "behind": "Laborers' International Union of North America (LIUNA) Mid-Atlantic Region (headquartered in Reston, VA), funded through transfers from affiliated district councils including the Laborers Mid-Atlantic Regional Organizing Coalition (MAROC), West Virginia and Pennsylvania laborers' councils, and union member contributions.",
+      "funder_id": "funder-87bbb522fe",
+      "gaps_or_uncertainty": "The source dataset contains a spelling error (\"Polictcal\" for Political) in the PAC name; the official name is Mid-Atlantic Laborers' Political Education Fund (MALPEF). While ProPublica, VPAP, and local outlets documented its political and inaugural contributions, standalone 2024-2026 mainstream news articles naming MALPEF specifically in the headline were limited.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Mid-Atlantic Laborers Polictcal Education Fund (MALPEF)",
+      "news": [
+        {
+          "date": "2026-05-12",
+          "headline": "Virginia Leaders Press Governor to Sign Collective Bargaining Bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Reports on Northern Virginia local officials urging Gov. Abigail Spanberger to sign public-employee collective bargaining legislation sought by Virginia labor unions.",
+          "url": "https://www.courthousenews.com/virginia-leaders-press-governor-to-sign-collective-bargaining-bill/"
+        }
+      ],
+      "own_case": "LIUNA Mid-Atlantic argues that prevailing wage standards, Project Labor Agreements, and opposing right-to-work laws improve jobsite safety, protect wages and retirement benefits, and ensure public infrastructure projects use trained local workers.",
+      "own_case_url": "https://www.liunamidatlantic.org/post/the-state-of-the-construction-industry-a-comprehensive-overview",
+      "profile": "The Mid-Atlantic Laborers' Political Education Fund (MALPEF; spelled \"Polictcal\" in the source filing) is the Virginia political action committee of the Laborers' International Union of North America (LIUNA) Mid-Atlantic Region, representing construction and public-sector workers across Virginia and five neighboring jurisdictions. Alongside MAROC, it channels union political funds into state and local Virginia races and lobbying.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/135064/mid-atlantic-laborers-political-education-fund/",
+        "https://projects.propublica.org/527-explorer/orgs/814037020/details/9767249",
+        "https://www.liunamidatlantic.org/"
+      ],
+      "public_debate": [
+        {
+          "point": "Open-shop contractor associations such as Associated Builders and Contractors argue that union-backed Project Labor Agreements restrict open bidding, increase taxpayer construction costs, and force non-union employers into double benefit contributions.",
+          "source_name": "TheTruthAboutPLAs (Associated Builders and Contractors)",
+          "source_type": "watchdog",
+          "url": "https://thetruthaboutplas.com/wp-content/uploads/2020/01/PLA-One-Pager-Virginia-2020-012220-1.pdf"
+        }
+      ],
+      "va_stakes": "LIUNA Mid-Atlantic lobbies the General Assembly and Virginia localities to defend prevailing wage rules, expand public-sector collective bargaining, adopt Project Labor Agreements on major public construction (such as Loudoun County's $40M+ project threshold), and oppose proposals reinforcing Virginia's right-to-work law. It also engages on public infrastructure procurement and offshore wind workforce standards."
+    },
+    {
+      "behind": "Legislative caucus PAC of the Virginia Legislative Black Caucus (37 Democratic members of the Virginia General Assembly in the 2026-2028 term, chaired by Del. Luke Torian), bankrolled heavily by corporate and utility PACs—historically led by Dominion Energy ($750,000+ cumulative), Amazon, real-estate/casino developer Comstock, and gambling/skill-game interests—alongside labor unions such as the Virginia AFL-CIO.",
+      "funder_id": "funder-5158faf2c8",
+      "gaps_or_uncertainty": "The source dataset contains a typo (\"Causus\" for Caucus). While VPAP and watchdog reporting document Dominion Energy, major corporations, gaming interests, and labor unions as major cumulative VLBC PAC donors, complete 2024-2026 itemized donor totals for this specific PAC were not detailed in public summaries.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Virginia Legislative Black Causus",
+      "news": [
+        {
+          "date": "2025-12-19",
+          "headline": "Virginia Legislative Black Caucus announces 2026/28 leadership team, reaches historic membership",
+          "outlet": "The Legacy Newspaper",
+          "summary": "Reports the VLBC reaching a record 37 members for the 2026-2028 term under Chair Del. Luke Torian and Vice Chair Sen. Angelia Williams Graves.",
+          "url": "https://www.legacynewspaper.com/virginia-legislative-black-caucus-announces-2026-28-leadership-team-reaches-historic-membership/"
+        },
+        {
+          "date": "2025-01-15",
+          "headline": "Virginia Legislative Black Caucus lays out priorities for 2025 session",
+          "outlet": "13News Now",
+          "summary": "Outlines the caucus's 2025 General Assembly agenda, including tenant eviction protections, retail cannabis regulation, reproductive rights, and health equity bills.",
+          "url": "https://www.13newsnow.com/article/news/local/virginia/virginia-legislative-black-caucus-lays-out-priorities-for-2025-session/291-06e7d593-9ace-4f87-ad79-2985bace5ef0"
+        },
+        {
+          "date": "2024-11-26",
+          "headline": "Black lawmakers say they're horrified by prisoners burning themselves to escape",
+          "outlet": "WVTF",
+          "summary": "Covers VLBC legislators demanding immediate oversight and action after reports of incarcerated people burning themselves to seek transfers from Red Onion State Prison.",
+          "url": "https://www.wvtf.org/news/2024-11-26/black-lawmakers-say-theyre-horrified-by-prisoners-burning-themselves-to-escape"
+        },
+        {
+          "date": "2024-06-14",
+          "headline": "Virginia Legislative Black Caucus condemns AG Miyares' push to modify DEI standards for law schools",
+          "outlet": "13News Now",
+          "summary": "Reports the caucus's criticism of Attorney General Jason Miyares joining a multi-state letter urging changes to American Bar Association law school DEI standards.",
+          "url": "https://www.13newsnow.com/article/news/local/virginia/black-virginia-lawmakers-condemn-jason-miyares-push-to-modify-dei-standards-law-schools/291-2e850e61-84eb-4773-8b81-f1b1b55fe421"
+        }
+      ],
+      "own_case": "The Virginia Legislative Black Caucus states that its legislative agenda advances racial equity, civil rights, affordable housing, healthcare equity, and worker protections across Virginia.",
+      "own_case_url": "https://www.13newsnow.com/article/news/local/virginia/virginia-legislative-black-caucus-lays-out-priorities-for-2025-session/291-06e7d593-9ace-4f87-ad79-2985bace5ef0",
+      "profile": "The Virginia Legislative Black Caucus (VLBC; spelled \"Causus\" in the source filing) is the official caucus and political action committee of Black Democratic legislators in the Virginia General Assembly, expanding to 37 members for 2026-2028. Its PAC raises money largely from regulated utilities, corporations, gambling interests, and unions to fund caucus operations and legislative elections.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/148771/virginia-legislative-black-caucus/",
+        "https://energyandpolicy.org/dominion-campaign-finance-2020-va/",
+        "https://www.legacynewspaper.com/virginia-legislative-black-caucus-announces-2026-28-leadership-team-reaches-historic-membership/"
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog reporting documents Dominion Energy's large off-cycle institutional contributions to legislative caucuses, including the VLBC PAC, raising scrutiny over regulated utility influence in Richmond.",
+          "source_name": "Energy and Policy Institute",
+          "source_type": "watchdog",
+          "url": "https://energyandpolicy.org/dominion-campaign-finance-2020-va/"
+        },
+        {
+          "point": "Anti-monopoly advocacy group Clean Virginia criticizes lawmakers and caucuses that accept Dominion Energy PAC contributions and funds primary or general election challengers who pledge not to take utility money.",
+          "source_name": "Virginia Scope (reporting on Clean Virginia)",
+          "source_type": "news-analysis",
+          "url": "https://www.virginiascope.com/clean-virginia-launches-text-campaign-highlighting-dominion-donations-to-lawmakers/"
+        }
+      ],
+      "va_stakes": "As a 37-member legislative bloc, the VLBC advances bills on voting access, prison oversight (including Red Onion State Prison), tenant eviction protections, sickle-cell and maternal health equity, minimum wage/paid leave, and retail cannabis regulation. At the same time, major corporate donors to the VLBC PAC—including Dominion Energy, data-center/tech firms, and casino and skill-game operators—hold direct stakes in utility rate, energy, and gambling legislation."
+    },
+    {
+      "behind": "Affiliated PAC (PAC-12-00361) of the Virginia League of Conservation Voters (VALCV), funded predominantly by the national League of Conservation Voters ($8,784,000), alongside NextGen Climate Action Committee ($238,000), the Virginia Senate Democratic Caucus ($200,000), Carfax co-founder Richard Raines ($165,000), and Blue Haven Initiative ($100,000).",
+      "funder_id": "funder-958e77c83d",
+      "gaps_or_uncertainty": "PAC donor composition is documented from VA committee PAC-12-00361 disclosures, and Cardinal News and VALCV publications verify its 2024-2026 Virginia legislative activities.",
+      "industry": "environment-energy-policy",
+      "kind": "cause group",
+      "name": "Virginia League of Conservation Voters-PAC",
+      "news": [
+        {
+          "date": "2026-10-01",
+          "headline": "Spanberger unveils energy plan to meet growing Virginia demand",
+          "outlet": "Cardinal News",
+          "summary": "Reports VALCV advocacy director Blair St. Ledger-Olson responding to Gov. Spanberger's energy plan by calling for a pause on new data center approvals until community and utility-rate safeguards are enacted.",
+          "url": "https://cardinalnews.org/2026/10/01/spanberger-unveils-energy-plan-with-focus-on-achieving-a-net-zero-power-sector-by-2050/"
+        },
+        {
+          "date": "2026-02-12",
+          "headline": "Unsung heroes? Or mass murderers? The General Assembly turns its attention to ... fungi",
+          "outlet": "Cardinal News",
+          "summary": "Notes VALCV consulting on HB 1475 to establish a Virginia Fungi Task Force linking fungal stewardship with watershed protection and climate resilience.",
+          "url": "https://cardinalnews.org/2026/02/12/unsung-heroes-or-mass-murderers-the-general-assembly-turns-its-attention-to-fungi/"
+        },
+        {
+          "date": "2026-01-15",
+          "headline": "In his final address, Youngkin urges lawmakers to work with Trump",
+          "outlet": "Cardinal News",
+          "summary": "Cites VALCV tracking of dedicated flood-resilience and energy-efficiency funding lost after Virginia exited the Regional Greenhouse Gas Initiative (RGGI).",
+          "url": "https://cardinalnews.org/2026/01/15/in-his-final-address-youngkin-urges-lawmakers-to-work-with-trump/"
+        }
+      ],
+      "own_case": "Virginia LCV argues that unchecked data center growth and utility monopoly power drive up household electric bills and fossil-fuel emissions, urging lawmakers to rejoin RGGI, expand clean energy, and pause new data center approvals pending binding guardrails.",
+      "own_case_url": "https://valcv.org/newsroom/general-assembly-concludes-with-historic-wins-for-clean-energy-work-left-undone-on-data-centers/",
+      "profile": "The Virginia League of Conservation Voters PAC is the electoral and campaign-spending committee of the Virginia League of Conservation Voters, a statewide environmental advocacy group. Funded mostly by national climate donors, it spends heavily in Virginia legislative and statewide races and publishes an annual Conservation Scorecard grading all 140 General Assembly members.",
+      "profile_sources": [
+        "https://valcv.org/newsroom/general-assembly-concludes-with-historic-wins-for-clean-energy-work-left-undone-on-data-centers/",
+        "https://cardinalnews.org/2026/10/01/spanberger-unveils-energy-plan-with-focus-on-achieving-a-net-zero-power-sector-by-2050/",
+        "https://valcv.org/es/newsroom/virginia-lcv-responds-to-dominion-press-statement-attacking-authors-of-critical-report/"
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters in r/Virginia debate environmental advocates' calls for a statewide data center moratorium, weighing grid strain, rising electric bills, and water use against local tax revenue and tech investment.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1xts2bm/virginia_environmental_groups_ask_for_data_center/"
+        },
+        {
+          "point": "Regional political reporting notes deep General Assembly divides between lawmakers backed by Dominion Energy and those aligned with Virginia LCV's Conservation Scorecard on utility and climate bills.",
+          "source_name": "Royal Examiner",
+          "source_type": "news-analysis",
+          "url": "https://royalexaminer.com/virginia-elections-overshadowed-by-cultural-issues-as-environmental-concerns-languish-despite-major-energy-lobby-funding/"
+        }
+      ],
+      "va_stakes": "VALCV lobbies the General Assembly and State Corporation Commission on RGGI participation, clean-energy and shared-solar mandates, utility monopoly oversight, and data-center regulation—including calling in 2026 for a pause on new data center approvals until transparency, SCC oversight, water, backup-generator, and ratepayer-protection laws pass."
+    },
+    {
+      "behind": "Subsidiary/operating affiliate of Chicago-based Rush Street Gaming (founded and chaired by Neil Bluhm; CEO Tim Drehkoff; principal contact Jacob M. Oberman), with minority equity participation by private accredited minority investors under its Portsmouth agreement.",
+      "funder_id": "funder-35150a2d9f",
+      "gaps_or_uncertainty": "The source filing omits the trailing \"s\" (\"River Portsmouth Gaming LLC\" vs. Virginia Lottery/VPAP name \"Rivers Portsmouth Gaming, LLC\"). Rush Street Gaming is the controlling parent operator, while exact ownership shares of private minority equity investors are not public.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "River Portsmouth Gaming LLC",
+      "news": [
+        {
+          "date": "2026-07-16",
+          "headline": "Rivers Casino Portsmouth Continues Driving Regional Growth",
+          "outlet": "Casino.org",
+          "summary": "Reports $161.3 million in mid-year 2026 gross gaming revenue at Rivers Casino Portsmouth alongside surrounding residential and hotel development.",
+          "url": "https://www.casino.org/news/rivers-casino-portsmouth-continues-driving-regional-growth/"
+        },
+        {
+          "date": "2026-05-08",
+          "headline": "Topping off ceremony held at new hotel at Rivers Casino Portsmouth",
+          "outlet": "13News Now",
+          "summary": "Covers the topping-off milestone for the $65 million, 106-room Landing Hotel expansion adjacent to Rivers Casino Portsmouth ahead of competition in Norfolk.",
+          "url": "https://www.13newsnow.com/video/news/local/mycity/portsmouth/topping-off-ceremony-held-at-new-hotel-at-rivers-casino-portsmouth-6p/291-f6bb934b-1e58-49b2-bfa8-851dbff8e7b5"
+        },
+        {
+          "date": "2025-10-31",
+          "headline": "Rivers Casino Portsmouth workers make history with Virginia's first-ever union contract",
+          "outlet": "13News Now",
+          "summary": "Reports that Rivers Casino Portsmouth employees represented by Teamsters Local 822 voted 95% to ratify Virginia's first casino union collective bargaining agreement.",
+          "url": "https://www.13newsnow.com/article/money/business/rivers-casino-portsmouth-workers-make-history-with-virginias-first-ever-union-contract/291-ace60655-3f6b-4f1f-9787-fa70d7671017"
+        },
+        {
+          "date": "2025-01-17",
+          "headline": "Rivers Casino Portsmouth's 2024 revenue surpasses Danville, Bristol",
+          "outlet": "13News Now",
+          "summary": "Details Virginia Lottery figures showing Rivers Casino Portsmouth led Virginia's commercial casinos with over $309 million in 2024 gaming revenue.",
+          "url": "https://www.13newsnow.com/article/news/local/mycity/portsmouth/rivers-casino-portsmouth-revenue-2024-danville-bristol/291-f6a9d790-f0d5-4699-9d04-19a6051d70dc"
+        }
+      ],
+      "own_case": "Rivers Casino Portsmouth and Rush Street Gaming state that the facility drives regional economic growth, gaming tax revenue, minority equity participation, and local hospitality and unionized jobs.",
+      "own_case_url": "https://www.riverscasino.com/portsmouth/press/rivers-casino-portsmouth-promises-local-private-sector-minority-owners",
+      "profile": "River Portsmouth Gaming LLC (officially registered as Rivers Portsmouth Gaming, LLC) is the Rush Street Gaming affiliate that owns and operates Rivers Casino Portsmouth, Virginia's first permanent commercial casino, which opened in January 2023. It is both a bipartisan campaign donor to General Assembly leaders and a registered state lobbying client.",
+      "profile_sources": [
+        "https://townhall.virginia.gov/l/GetFile.cfm?File=Meeting\\101\\37250\\Minutes_VAL_37250_v1.pdf",
+        "https://www.vpap.org/lobbying/client/387574-rivers-portsmouth-gaming-llc/",
+        "https://www.vpap.org/lobbying/client/387574-rivers-portsmouth-gaming-llc/"
+      ],
+      "public_debate": [
+        {
+          "point": "Local visitors and residents on Reddit criticize indoor cigarette smoke on the gaming floor permitted under Virginia's Indoor Clean Air Act casino exemption, even after the facility expanded non-smoking areas.",
+          "source_name": "r/norfolk",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/norfolk/comments/10kky3b/concerns_over_rivers_casino_portsmouths_smoking/"
+        },
+        {
+          "point": "Public radio reporting highlights that commercial casinos, online sportsbooks, and skill-game companies spend millions on Virginia campaigns amid competing legislative lobbying over gambling expansion.",
+          "source_name": "WVTF",
+          "source_type": "news-analysis",
+          "url": "https://www.wvtf.org/news/2025-11-20/gambling-interests-are-investing-heavily-in-virginias-legislative-process"
+        }
+      ],
+      "va_stakes": "Rivers Portsmouth Gaming lobbies the General Assembly and Virginia Lottery Board on casino gaming rules, tax structures, and competing bills to legalize online casino gambling (such as SB 880) and determine whether physical casinos hold exclusive online platform access (such as BetRivers), alongside defending brick-and-mortar market share against skill games and rival casinos."
+    },
+    {
+      "behind": "Political committee of the Virginia Wine Wholesalers Association (VWWA), funded by licensed wine distributors in Virginia led historically by Republic National Distributing Co. (RNDC, $1.6M+), Breakthru Beverage Virginia ($810k+), Johnson Brothers Service Distributing, Va Imports Ltd., and Blue Ridge Beverage Co.",
+      "funder_id": "funder-829c1e17ba",
+      "gaps_or_uncertainty": "The reported funder name omits \"Association\" (it corresponds to the Virginia Wine Wholesalers Association committee). No standalone 2023-2026 mainstream Virginia news articles profiling the VWWA PAC were found, though VPAP records, General Assembly acts, and its 2023 VinoShipper amicus brief verify its backers and stakes.",
+      "industry": "alcohol",
+      "kind": "association",
+      "name": "VIRGINIA WINE WHOLESALERS",
+      "news": [],
+      "own_case": "The Virginia Wine Wholesalers Association argues that Virginia's three-tier distribution system protects market competition, consumer choice, reliable excise tax collection, and ABC regulatory compliance.",
+      "own_case_url": "https://www.vwwa.org/three-tier-system-1",
+      "profile": "VIRGINIA WINE WHOLESALERS is the political committee of the Virginia Wine Wholesalers Association (VWWA), a trade association representing licensed wine distributors under Virginia's three-tier alcohol distribution system. Its committee pools contributions from major national and regional beverage wholesalers operating in Virginia to donate to state political campaigns.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/148861/va-wine-wholesalers-assn/",
+        "https://www.vwwa.org/",
+        "https://law.justia.com/cases/virginia/court-of-appeals/2023/0973-22-2.html"
+      ],
+      "public_debate": [
+        {
+          "point": "Wine producer groups note industry friction over Virginia wine franchise rules that grant wholesalers exclusive, hard-to-terminate brand territories similar to beer distribution laws.",
+          "source_name": "Wine Institute",
+          "source_type": "news-analysis",
+          "url": "https://wineinstitute.org/state-alert/virginia-law-impacts-wineries-ability-to-establish-wholesaler-sales-territories/"
+        },
+        {
+          "point": "Legal commentators note that the 2023 VinoShipper appellate ruling supported by the VWWA and VBWA curtailed online third-party direct-to-consumer shipping models in favor of licensed three-tier wholesale channels.",
+          "source_name": "Alcohol Law Review (Substack)",
+          "source_type": "news-analysis",
+          "url": "https://stevenunlimited.substack.com/p/inside-view-of-virginia-abc"
+        }
+      ],
+      "va_stakes": "VWWA lobbies the General Assembly and Virginia ABC on wine franchise territory protections, tied-house restrictions (Code of Virginia §§ 4.1-215 and 4.1-216), Virginia Winery Distribution Company board/self-distribution statutes, excise tax reporting, and packaging/litter bills, and filed an amicus brief in the 2023 VinoShipper Court of Appeals case defending three-tier limits on out-of-state online wine shipping."
+    }
+  ]
+}

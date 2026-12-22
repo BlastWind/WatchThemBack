@@ -1,0 +1,241 @@
+{
+  "batch": 41,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 72966,
+    "output_tokens": 25828,
+    "cache_read_tokens": 128886,
+    "total_tokens": 227680
+  },
+  "funders": [
+    {
+      "behind": "The Cigna Group (formerly Cigna Corporation), a publicly traded healthcare and insurance company that operates Cigna Healthcare and pharmacy benefit manager (PBM) Express Scripts / Evernorth; its federal PAC is The Cigna Group Employee Political Action Committee (FEC ID C00085316), funded by voluntary employee contributions.",
+      "funder_id": "funder-0c432c3bfd",
+      "gaps_or_uncertainty": "The Cigna Group's Virginia political spending is linked in federal/state filings to The Cigna Group Employee PAC and corporate/trade-association activity (e.g., Virginia Association of Health Plans). Article headlines in `news` summarize the returned reporting because full page titles were not printed verbatim in search summaries.",
+      "industry": "health",
+      "kind": "business",
+      "name": "The Cigna Group",
+      "news": [
+        {
+          "date": "2025-04",
+          "headline": "Bon Secours and Cigna reach multi-year agreement keeping Virginia hospitals in-network",
+          "outlet": "13News Now",
+          "summary": "Bon Secours Mercy Health and Cigna reached a multi-year contract agreement in early April 2025 after a brief extension, keeping eight Virginia hospitals and affiliated practices in-network for more than 30,000 Virginians.",
+          "url": "https://www.13newsnow.com/article/news/health/bon-secours-reaches-insurance-agreement-with-cigna/291-a164689a-de35-473f-9dda-8929d851a597"
+        },
+        {
+          "date": "2025-03",
+          "headline": "Virginia SCC orders Cigna Healthcare and other insurers to reimburse consumers",
+          "outlet": "InsuranceNewsNet",
+          "summary": "The Virginia State Corporation Commission's Bureau of Insurance ordered Cigna Healthcare in March 2025 to reimburse customers nearly $404,000 after finding it improperly reduced claims based on incorrect Medicare-eligibility assumptions and settled a communications probe.",
+          "url": "https://insurancenewsnet.com/oarticle/virginia-scc-orders-two-big-health-insurers-to-reimburse-hundreds"
+        },
+        {
+          "date": "2025",
+          "headline": "Virginia lawmakers advance Save Local Pharmacies PBM legislation",
+          "outlet": "13News Now",
+          "summary": "Virginia legislators pursued bills aimed at restricting spread pricing, retroactive fee recoupments, and reimbursement practices of major pharmacy benefit managers such as Cigna's Express Scripts.",
+          "url": "https://www.13newsnow.com/article/news/local/virginia/youngkin-signs-law-pharmacy-benefit-managers-virginia/291-7f70864b-f0e1-4c73-b2ec-6ae0adc13dbe"
+        },
+        {
+          "date": "2024",
+          "headline": "Cigna exits Virginia's individual ACA health insurance marketplace",
+          "outlet": "Carson Health Advisor",
+          "summary": "Cigna withdrew from Virginia's individual Affordable Care Act insurance marketplace as part of a broader national exit, requiring affected Virginia enrollees to choose other carriers during open enrollment.",
+          "url": "https://carsonhealthadvisor.com/carrier-leaving-marketplace-virginia"
+        }
+      ],
+      "own_case": "The Cigna Group states in its policy disclosures that integrated health plans and pharmacy benefit managers lower total healthcare costs, manage specialty drug utilization, and are introducing transparent, rebate-free pharmacy models and streamlined prior authorizations.",
+      "own_case_url": "https://www.thecignagroup.com/static/www-thecignagroup-com/docs/annual-political-contributions-2024.pdf",
+      "profile": "The Cigna Group is a major health insurer and healthcare services corporation that operates Cigna Healthcare and pharmacy benefit manager Express Scripts / Evernorth. Its employee-funded federal PAC (C00085316) and state-level corporate giving back candidates and legislative caucuses in Virginia.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00085316/",
+        "https://www.thecignagroup.com/our-impact/esg/healthy-company/lobbying-activity-political-contributions",
+        "https://www.vpap.org/vendors/116745-cigna-corp/"
+      ],
+      "public_debate": [
+        {
+          "point": "The Virginia Pharmacists Association and independent pharmacy advocates support state PBM oversight under the Bureau of Insurance to curb spread pricing, retroactive recoupments, and below-cost reimbursements by major PBMs including Express Scripts.",
+          "source_name": "Virginia Pharmacists Association",
+          "source_type": "watchdog",
+          "url": "https://virginiapharmacists.org/pbm-licensure-and-regulation-complaints/"
+        },
+        {
+          "point": "Virginia State Corporation Commission regulatory reviews faulted Cigna policies on autism and transgender coverage and separately penalized Cigna Healthcare nearly $404,000 in March 2025 over improper Medicare-eligibility claim reductions.",
+          "source_name": "Daily Progress / Virginia SCC Bureau of Insurance",
+          "source_type": "news-analysis",
+          "url": "https://dailyprogress.com/news/state-regional/business/health-care/article_760c621b-dad9-5993-b7ea-8bfe3baff56a.html"
+        }
+      ],
+      "va_stakes": "Cigna has direct stakes in Virginia General Assembly legislation regulating PBMs like Express Scripts—including 2026's HB 830 (enacted to mandate pass-through pricing, ban retroactive claim reductions, and create a single state Medicaid PBM administrator) and SB 410—as well as Virginia Association of Health Plans lobbying. It is also regulated by the Virginia State Corporation Commission's Bureau of Insurance, which ordered Cigna Healthcare to pay nearly $404,000 in consumer reimbursements in March 2025, and negotiates commercial reimbursement contracts with Virginia health systems such as Bon Secours."
+    },
+    {
+      "behind": "International Association of Sheet Metal, Air, Rail and Transportation Workers (SMART), a North American labor union; its federal PAC (FEC ID C00007542, SMART PAL) is funded by voluntary contributions from union members and staff, and its Virginia lobbying operates through the merged SMART-TD Virginia and D.C. Safety and Legislative Board.",
+      "funder_id": "funder-241425a768",
+      "gaps_or_uncertainty": "Public Virginia reporting focuses on SMART's Transportation Division (SMART-TD) rail-safety lobbying rather than its sheet-metal building-trades agenda in the state. Article headlines in `news` summarize the returned reporting.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Sheet Metal Air Rail Transportation Political Action League",
+      "news": [
+        {
+          "date": "2026-04-13",
+          "headline": "Governor Abigail Spanberger signs Virginia two-person freight train crew bill into law",
+          "outlet": "SMART Union",
+          "summary": "Following years of lobbying by SMART-TD's Virginia/D.C. legislative board and members, Governor Abigail Spanberger signed Virginia's two-person freight train crew requirement into law on April 13, 2026.",
+          "url": "https://www.smart-union.org/elections-have-impact-two-person-crew-becomes-law-in-va/"
+        },
+        {
+          "date": "2026-01",
+          "headline": "Virginia House passes two-person freight crew bill HB 25",
+          "outlet": "Trains",
+          "summary": "The Virginia House of Delegates passed House Bill 25 by a 65-31 vote in January 2026, advancing SMART-TD's renewed push for mandatory two-person freight train crews.",
+          "url": "https://www.trains.com/pro/regulatory/virginia-governor-signs-two-person-crew-bill/"
+        },
+        {
+          "date": "2024-03",
+          "headline": "Governor Glenn Youngkin vetoes Virginia two-person train crew legislation",
+          "outlet": "Trains",
+          "summary": "Former Governor Glenn Youngkin vetoed two-person freight train crew legislation in March 2024, calling state-level rules premature ahead of Federal Railroad Administration action.",
+          "url": "https://www.trains.com/trn/news-reviews/news-wire/virginia-governor-vetoes-two-person-crew-bill/"
+        },
+        {
+          "date": "2025",
+          "headline": "Virginia lawmakers and Governor Spanberger clash over right-to-work repeal proposals",
+          "outlet": "WVTF",
+          "summary": "Ahead of the 2026 General Assembly session, labor advocates pushed proposals to repeal Virginia's right-to-work law while Governor Abigail Spanberger signaled opposition to a full repeal.",
+          "url": "https://www.wvtf.org/news/2025-11-21/virginias-right-to-work-law-could-be-a-big-point-of-discussion-in-the-upcoming-session"
+        }
+      ],
+      "own_case": "SMART-TD argues that requiring both a certified engineer and a conductor on freight trains operating in Virginia is an essential safety standard to monitor tracks, protect rail-corridor communities, and respond to emergencies.",
+      "own_case_url": "https://www.smart-union.org/elections-have-impact-two-person-crew-becomes-law-in-va/",
+      "profile": "Sheet Metal, Air, Rail and Transportation Political Action League (SMART PAL) is the federal political action committee of the SMART union, representing sheet metal, rail, transit, and manufacturing workers. It pools voluntary member and staff contributions to back candidates and safety legislation.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00007542/",
+        "https://www.vpap.org/lobbying/client/242178-sheet-metal-air-rail-and-transportation-union/",
+        "https://www.smart-union.org/virginia-and-dc-legislative-boards-merge/"
+      ],
+      "public_debate": [
+        {
+          "point": "In his March 2024 veto statement, Governor Glenn Youngkin and industry critics argued a state two-person rail crew mandate was premature ahead of federal FRA rules, could burden short-line railroads and supply chains, and lacked evidence over automated safety technology.",
+          "source_name": "News From The States / Virginia Governor's Office",
+          "source_type": "public-comment",
+          "url": "https://www.newsfromthestates.com/article/new-federal-rule-requires-two-person-crews-trains-similar-va-bill-vetoed"
+        }
+      ],
+      "va_stakes": "SMART-TD's merged Virginia/D.C. Safety and Legislative Board lobbied the Virginia General Assembly for years to enact a statutory two-person freight train crew mandate—vetoed by Gov. Glenn Youngkin in March 2024 and enacted under Gov. Abigail Spanberger in April 2026 (HB 25)—and tracks Virginia prevailing-wage and right-to-work legislation."
+    },
+    {
+      "behind": "Guru Holdings, LLC, a Georgia-registered holding company associated in campaign finance filings with Hartwell, Georgia (ZIP 30643)—the same Hartwell, GA address tied in Pennsylvania campaign records to skill-game company Pace-O-Matic founder and president Michael Pace (Pace-O-Matic operates in Virginia as Queen of Virginia Skill and Entertainment).",
+      "funder_id": "funder-24d6612a5c",
+      "gaps_or_uncertainty": "Direct Georgia Secretary of State or Virginia SCC beneficial-ownership records for Guru Holdings, LLC were not retrieved; its connection to Pace-O-Matic rests on shared Hartwell, GA (30643) filing details alongside Michael Pace in Pennsylvania campaign finance records and its Virginia donations during skill-game legislative debates. No standalone Virginia news articles profiling Guru Holdings by name were found.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Guru Holdings",
+      "news": [],
+      "own_case": "Skill-game operators allied with Pace-O-Matic / Queen of Virginia publicly argue that legalizing and taxing skill games supports Virginia convenience stores, truck stops, and small businesses while generating state tax revenue; Guru Holdings itself has no public policy statement page.",
+      "own_case_url": "",
+      "profile": "Guru Holdings, LLC is a private holding company linked to Hartwell, Georgia and skill-gaming corporate networks associated with Pace-O-Matic. It has made corporate political contributions in Virginia (including to House Speaker Don Scott's political committee) and Pennsylvania alongside Pace-O-Matic leadership.",
+      "profile_sources": [
+        "https://www.campaignfinanceonline.pa.gov/Pages/ShowReport.aspx?ReportID=412513&isStatement=0&is24Hour=0",
+        "https://www.polityus.org/politicians/don-scott/donors/2025?view=receipts&sort=amount",
+        "https://www.vpap.org/candidates/320293/top_donors/?page=10"
+      ],
+      "public_debate": [],
+      "va_stakes": "Skill-game businesses and Hartwell, GA-linked entities tied to Pace-O-Matic have direct financial stakes in Virginia General Assembly bills and gubernatorial actions determining whether electronic skill games in convenience stores and truck stops are legalized, taxed, and regulated (such as SB 661 and related proposals)."
+    },
+    {
+      "behind": "Crow Holdings (Dallas, Texas), the Trammell Crow family's real estate investment and development firm; Crow Family Branch Partnership (variants such as Harlan R. Crow Family Branch Partnership, L.P.) is a family investment vehicle formed by billionaire real estate developer and Republican megadonor Harlan Crow.",
+      "funder_id": "funder-3464fc1b42",
+      "gaps_or_uncertainty": "Virginia campaign disclosures list the donor as 'Crow Family Branch Partnership' without specifying the exact L.P. sub-entity name, though reporting ties it to Harlan Crow. No specific Virginia General Assembly lobbying or bill directly involving the partnership is documented, and news headlines summarize returned coverage.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "Crow Family Branch Partnership",
+      "news": [
+        {
+          "date": "2025-07",
+          "headline": "Midyear Virginia campaign filings show $50,000 Earle-Sears donation from Crow Family Branch Partnership",
+          "outlet": "13News Now",
+          "summary": "Midyear 2025 Virginia campaign finance reports showed Harlan Crow's investment firm Crow Family Branch Partnership donated $50,000 to Republican gubernatorial candidate Winsome Earle-Sears.",
+          "url": "https://www.13newsnow.com/article/news/local/virginia/who-donated-to-virginia-candidates-campaign-finance-reports-released/291-4fe22b4c-c0c1-464f-b994-316c699e6bbc"
+        },
+        {
+          "date": "2025-07",
+          "headline": "Harlan Crow entities back Winsome Earle-Sears' Virginia governor race",
+          "outlet": "American Journal News",
+          "summary": "Reporting on 2025 Virginia fundraising highlighted contributions from Harlan Crow and his Crow Family Branch Partnership to Winsome Earle-Sears' campaign alongside broader scrutiny of Crow's national political giving.",
+          "url": "https://americanjournalnews.com/megadonor-embroiled-in-ethics-scandal-gave-thousands-to-winsome-earle-sears/"
+        }
+      ],
+      "own_case": "Crow Family Branch Partnership has not issued a Virginia policy statement; parent firm Crow Holdings presents its business as developing and managing multifamily, industrial, and commercial real estate across U.S. growth markets including Northern Virginia.",
+      "own_case_url": "",
+      "profile": "Crow Family Branch Partnership is a private family investment partnership associated with Dallas-based Crow Holdings and billionaire real estate developer Harlan Crow. In Virginia politics, it contributed $50,000 to Winsome Earle-Sears' 2025 gubernatorial campaign.",
+      "profile_sources": [
+        "https://www.13newsnow.com/article/news/local/virginia/who-donated-to-virginia-candidates-campaign-finance-reports-released/291-4fe22b4c-c0c1-464f-b994-316c699e6bbc",
+        "https://www.crowholdings.com/contact/"
+      ],
+      "public_debate": [
+        {
+          "point": "The Democratic Party of Virginia criticized Winsome Earle-Sears for accepting $50,000 from Harlan Crow's Crow Family Branch Partnership and related entities, citing Crow's role in U.S. Supreme Court ethics controversies.",
+          "source_name": "Democratic Party of Virginia",
+          "source_type": "public-comment",
+          "url": "https://vademocrats.org/news/new-shady-far-right-billionaire-embroiled-in-ethics-scandal-gave-thousands-to-winsome-earle-sears/"
+        }
+      ],
+      "va_stakes": "Parent organization Crow Holdings and its development affiliates hold and develop multifamily residential and industrial/logistics real estate in Northern Virginia (Fairfax, Loudoun, and Prince William counties), giving the broader enterprise interests in local zoning, housing, and commercial property rules, though no specific Virginia General Assembly bill or state regulatory proceeding tied directly to Crow Family Branch Partnership is documented."
+    },
+    {
+      "behind": "Guarantee Trust Life Insurance Company (GTL), a privately held, family-managed insurance carrier headquartered in Glenview, Illinois, led by Chairman, President, and CEO Richard S. Holson III (third generation of the Holson family).",
+      "funder_id": "funder-34ad9f5f6b",
+      "gaps_or_uncertainty": "GTL sells both life insurance (final expense) and supplemental health policies (hospital indemnity, critical illness, short-term care), making its industry straddle finance-insurance and health; categorized under finance-insurance as a life and supplemental insurer with no documented Virginia health-plan legislative lobbying. National watchdog criticism (ALEC Health & Human Services Task Force ties) and older FTC medical-discount enforcement actions exist, but no Virginia-specific news or public debate was found.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "Guarantee Trust Life Insurance Co.",
+      "news": [],
+      "own_case": "Guarantee Trust Life Insurance Company markets its final-expense life and supplemental health policies as covering out-of-pocket medical and end-of-life costs; it has no public statement on Virginia policy or legislation.",
+      "own_case_url": "",
+      "profile": "Guarantee Trust Life Insurance Co. is a privately held, Illinois-based insurance company selling life and supplemental health policies (such as hospital indemnity, critical illness, and short-term care) through independent agents nationwide, including in Virginia. VPAP records show a $50,000 contribution from GTL to Winsome Earle-Sears' 2025 Virginia gubernatorial campaign.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/127778-guarantee-trust-life-insurance-co/",
+        "https://gtlic.com/state-approval-lists/",
+        "https://www.sourcewatch.org/index.php/Richard_S._Holson,_II"
+      ],
+      "public_debate": [],
+      "va_stakes": "GTL is licensed to sell approved life and supplemental health insurance plans in Virginia under State Corporation Commission Bureau of Insurance oversight and contributed $50,000 to Earle-Sears for Governor; however, no specific Virginia General Assembly bill, state lobbying registration, or Bureau of Insurance enforcement action involving GTL is documented in public reporting."
+    },
+    {
+      "behind": "M.C. Dean, Inc., a privately held electrical engineering, systems integration, and modular mission-critical infrastructure company headquartered in Tysons (Dulles area), Virginia, majority-owned and led by CEO William 'Bill' Dean.",
+      "funder_id": "funder-3e4eccba35",
+      "gaps_or_uncertainty": "M.C. Dean also performs substantial federal/defense contracting and operates large-scale modular manufacturing in Caroline County; categorized under construction as an electrical design-build engineering and infrastructure contractor. Reddit discussions on r/nova concern job applications, security clearances, and workplace culture rather than Virginia political or regulatory debates, so `public_debate` is empty. Headlines in `news` summarize the returned reporting.",
+      "industry": "construction",
+      "kind": "business",
+      "name": "M. C. Dean Inc.",
+      "news": [
+        {
+          "date": "2026-10-13",
+          "headline": "Governor Spanberger announces M.C. Dean $412.5 million Caroline County expansion backed by up to $45 million in state incentives",
+          "outlet": "Office of the Governor of Virginia / Location Decision",
+          "summary": "Governor Abigail Spanberger announced a $412.5 million, 1,950-job expansion of M.C. Dean's Modular Mission Critical campus in Caroline County, supported by Virginia's MEI Project Approval Commission backing up to $45 million in state assistance pending General Assembly approval.",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1124740-en.html"
+        },
+        {
+          "date": "2026-12",
+          "headline": "M.C. Dean and Extreme Steel launch Ladysmith, Virginia structural steel venture for modular data centers",
+          "outlet": "US Data Center Projects",
+          "summary": "M.C. Dean and Extreme Steel Inc. launched the Dean Extreme Steel joint venture in Ladysmith, Caroline County, Virginia, to supply structural steel for modular data center systems.",
+          "url": "https://usdatacenterprojects.com/virginia/m-c-dean-and-extreme-steel-launch-joint-venture-to-develop-steel-plant-for-supporting-data-centers-in-ladysmith-virginia"
+        }
+      ],
+      "own_case": "M.C. Dean and Virginia state economic-development announcements present its Caroline County Modular Mission Critical expansion as creating 1,950 jobs, establishing a Caroline High School power-systems training center, and expanding domestic capacity for AI and data-center power infrastructure.",
+      "own_case_url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1124740-en.html",
+      "profile": "M.C. Dean, Inc. is a Tysons, Virginia-based electrical engineering, design-build, and systems integration contractor majority-owned by CEO William 'Bill' Dean. It builds mission-critical electrical, security, and modular power systems for commercial hyperscale data centers in Virginia as well as federal and defense clients.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/579954/",
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1124740-en.html",
+        "https://washingtonian.com/2014/04/01/bill-dean-would-like-to-explain-himself/"
+      ],
+      "public_debate": [],
+      "va_stakes": "M.C. Dean retains McGuireWoods Consulting to lobby the Virginia General Assembly and state agencies on performance grants, economic development incentives, site selection, public-private partnerships (P3s), and procurement policy; in October 2026, Virginia's MEI Project Approval Commission backed up to $45 million in state incentives (subject to General Assembly approval) for its $412.5 million Caroline County manufacturing expansion serving data-center infrastructure."
+    }
+  ]
+}

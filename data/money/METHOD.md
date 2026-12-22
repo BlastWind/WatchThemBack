@@ -498,3 +498,25 @@ Weak points first:
 - Name-alone tags trust the name: "X Employee PAC" is taken to be X's.
 
 Where shown: funder pages and the largest-funders list name the industry; the database has `industry` (the shared list) and `funder_industry` (each tag, who decided, its source). Next (the user, 2026-12-21: "go"): an evidence pass on the 304 untagged funders, official records first (a PAC's own Virginia reports, FEC committee records, IRS exempt-organisation lists), web search only for the rest. The other 2,226 funders (5% of dollars) wait.
+
+## Industry tags and descriptions, all 2,774 funders (2026-12-21)
+
+Weak points first:
+- **Not yet checked by a person.** Neither the tier-1 hand check (`tag1/decide/queues/2-handcheck.json`) nor the new 30-item random hand check (`data/decide/2026-12-21/queues/5-industry-handcheck.json`, fixed seed 20261221, 10 with published descriptions) has been answered yet, so there is no measured error rate.
+- **Rater 2 used three different models across the 93 batches** (`industry/check/method/models.md`): Opus (32 batches, 85.9% industry agreement, 37.7% `supported = yes`), Haiku (43 batches, 82.6% agreement, 24.7% `yes`, 14 blank `supported` values left unedited in raw files), and Antigravity `flash` (18 batches, 84.4% agreement, 23.9% `yes`, 0 blanks, with pre-fetched `source`/`source2` text and `search_web`). Because `funder_descriptions.py` publishes a description only on `supported = yes`, stricter/lower `yes` rates on Haiku and Flash mean fewer published descriptions, not unverified ones.
+- **2 unresolved search redirect links** remain in `check/rater_1/` (`i1904` and `i2537`, `vertexaisearch.cloud.google.com/grounding-api-redirect/...`); the other 224 redirect URLs from `search_web` resolved to direct public URLs.
+- **475 conflicts ($10.61M) and 331 both-unclear funders** remain untagged until the user rules on the decision page. Only the 136 conflicts of $5,000 or more (plus all 6 tier-1 disagreements, $10.19M = 96.0% of conflict dollars) are queued on the decision page (`2-industry-splits.json`); smaller conflicts and unanswered items stay Unclear per rule `industry_rest`.
+- **`raters.py final` does not pass on `check/`** because Haiku left 14 `supported` cells blank; raw rater files are kept untouched per the never-rewrite rule, and `funder_descriptions.py` reads the 93 raw batch files directly.
+- **Registry leads are leads only** (`registry_match.py` matched 419 of 2,774 funders to FEC/IRS master files; common names can hit the wrong entity, so raters were instructed to verify).
+
+Method and counts:
+1. `funder_list.py` built `data/money/industry/funders.csv`: all 2,774 PACs and businesses/organisations that gave ($129.13M; candidate and party committees excluded), enriched with FEC/IRS registry leads (`registry/matches.csv`) and Virginia committee donor summaries for 181 state-filing PACs.
+2. **Rater 1 (writer)** (`industry/describe/`, 93 batches of 30, Opus): blind to earlier tier-1 tags; found a public page for each funder, wrote a <=35-word neutral description, and assigned `kind`, `industry`, and `behind`. Privacy rule kept out street addresses, phones, emails, and private people's names.
+3. **Rater 2 (checker)** (`industry/check/`, 93 batches of 30, Opus/Haiku/Flash): saw only `name`, `flag`, rater 1's description and cited URLs (never rater 1's `kind`, `industry`, or `behind`); checked whether the cited page supports the description and independently chose `kind` and `industry` (searching the web when no page settled it).
+4. `funder_descriptions.py apply` -> `data/money/industry/described.csv`:
+   - **1,968** funders with two-rater-agreed, evidenced industry tags (published);
+   - **475** conflicts (442 rater 1 vs rater 2, 27 same industry with no cited URL from either rater, 6 both agree with each other but contradict tier 1);
+   - **331** unclear to both raters;
+   - **804** descriptions published (`supported = yes` with an `http` source URL); 948 marked `no` or `partly`.
+5. `funder_industries.py` -> `data/money/industry/assignments.csv`: **1,970 tags published** ($117.23M, 90.8% of PAC/org dollars: 465 of 548 tier-1 funders covering $112.75M of $123.02M, and 1,505 of 2,226 tier-2 funders covering $4.48M of $6.11M; 1,968 from `described.csv` plus 2 evidenced tier-1 tags not contradicted by the description pass).
+6. `funder_descriptions.py decide` wrote `data/decide/2026-12-21/queues/2-industry-splits.json` (136 items, ids `ind_<funder_id>`) and `5-industry-handcheck.json` (30 items, ids `hci_<funder_id>`). User answers in `data/decide/2026-12-21/answers.json` override the raters at the next run of `funder_industries.py`.

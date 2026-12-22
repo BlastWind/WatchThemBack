@@ -1,0 +1,245 @@
+{
+  "batch": 27,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 87914,
+    "output_tokens": 22391,
+    "cache_read_tokens": 329894,
+    "total_tokens": 440199
+  },
+  "funders": [
+    {
+      "behind": "Republican leadership PAC associated with Virginia Delegate Israel O'Quinn (R-District 44), bankrolled in Virginia filings primarily by investor-owned electric utilities: Dominion Energy Inc. Political Action Committee ($400,000 total across two differently spelled committee entries) and American Electric Power Co. Virginia Committee ($50,000). The ProPublica 501(c)(3) lead for 'PATRIA INC' in Tennessee is an unrelated charity.",
+      "funder_id": "funder-4c508be701",
+      "gaps_or_uncertainty": "Debunked the ProPublica registry lead for IRS 501(c)(3) PATRIA INC (TN, NTEE A23) as an unrelated organization. VPAP identifies Patria PAC as a Republican leadership PAC associated with Del. Israel O'Quinn, and Virginia filings show Dominion Energy PAC ($250,000 + $150,000 under two spellings) and AEP Virginia ($50,000) as its top donors, though the PAC has no standalone website, named treasurer in search summaries, or dedicated 2023-2026 press coverage.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Patria Pac",
+      "news": [],
+      "own_case": "Patria PAC has no public policy website; Delegate Israel O'Quinn's campaign platform argues for reliable baseload electricity generation in Southwest Virginia—including Dominion's hybrid coal-biomass plant and emerging small modular nuclear reactors—while opposing cap-and-trade rules he says raise utility costs.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsEbPbCkl2rNdKp8uyJVmC8mA_sV5AwswGzszaB4dR3334yxDbueE9mcqovQ22T5JGJz2CyaJ_wjo248EWHSBfiScZU33PyXWmz3c2gMrsswyrglufWDmIlkj2ZBmDMyLl8PNVt8WZgLv8hqbhtA==",
+      "profile": "Patria PAC is a Virginia Republican leadership political action committee (committee ID PAC-25-00059) associated with House Delegate Israel O'Quinn that raises corporate utility PAC money and distributes campaign funds to Virginia House Republican candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-NpfVCj2Y1Im164sgFfDI28G0_4f7ODXAC_x4qXHwL-6Bl5BXWATwh1CUx17wOqCfWMe_x9rAoCJrxowzmn-zSlhs0KlwU9m6dPVmlqc4RY5eiBuZEBEASv8PsiWg6vZa51MULxfv",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOe44pS1BTIH4XdP_nrCJKqQaUBDSnIl-ZIJzR8p74EbqW4xIT8_6tRClJX-QpJh8OLFxLAHWOeEFLEQvbUa9b_jtfYOyruwzTKppISax1lF_LSC1tMeh4_FrZq8Yd7yMGVJgRWeipYA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqEtwfAlXgWa7l3v6t9oLIo4Zch1Hlx1FXrsuSkPYJKRE6NC17U0LSTDgbofTGDBAi2FwK7wIwpK6sp0M6BPlZLGY6rTeVF6VP_nQVEhjKcDlf-3KtLlwcMfEta1X1U1dRUuvJRo2LXA=="
+      ],
+      "public_debate": [],
+      "va_stakes": "Because Patria PAC is tied to Del. Israel O'Quinn—a senior member of the House Commerce/Labor and Coal and Energy committees—and receives $450,000 in combined Virginia PAC donations from Dominion Energy and American Electric Power, its activity intersects directly with Virginia electric utility regulation, baseload generation policy, and ratepayer legislation."
+    },
+    {
+      "behind": "CP&O, LLC, a Hampton Roads stevedoring and marine terminal operating joint venture owned by The Cooper Group (Cooper/T. Smith), Ports America, and Ceres Marine Terminals, which is the PAC's sole reported Virginia donor ($190,000).",
+      "funder_id": "funder-2f78ba33e6",
+      "gaps_or_uncertainty": "No 2023-2026 news articles or public forum debates specifically examining CP and O Virginia PAC or CP&O's legislative positions were found; recent 2025-2026 Port of Virginia automation litigation by the ILA targeted the Virginia Port Authority and Virginia International Terminals rather than naming CP&O directly.",
+      "industry": "transport-automotive",
+      "kind": "business",
+      "name": "CP and O Virginia PAC",
+      "news": [],
+      "own_case": "CP&O, LLC and the Virginia Maritime Association publicly emphasize fast vessel turnaround, terminal modernization, and labor-management stability at the Port of Virginia to support maritime cargo growth.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWJx1yaqSSPHmPtGDGg9p2j39vWzurasdovsPzzFOY9QMjQDzKa-OP9nzmcAjcS2cNVXpS865JQahkxhuV6mo8A2AVv0p0Bf8_7tmlThO2e2b7Utp8LaUMo4l0vaQRl_2pY0IfvyB2eGNNd8gf2ZFeAkBkcxZ4OjCOM_ri_ZuxKc-4PmbRu0t8YVS_OwAYqctyMSROiXyKB4Y0Wb3d_jcxwv8Zc8je",
+      "profile": "CP and O Virginia PAC (committee ID PAC-22-00023) is the state political action committee of CP&O, LLC, a joint-venture marine terminal and stevedoring operator working across the Port of Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM5s016FLkN864jgo7MqsFL2cxWoxYq8HJ15i5V9_Du5DO5A2PJaT8w1ejMXxs6XH9v4Swu2N55LRZwCTU_4uWxK19_xPa1J3P_1PKpQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPLSvQ2_Gqb-bIXFccsIZvV93nMGu0eEMqlaSNN_RrsZVQhuth2e7j_gawAqFrLdurQdu-QoCfuYNiaFBNuUAgFaUSVJPCb0VvAu3qu7mUtV5OpXpRQRETd9CKp4tjPukQEsY2SnSiNygjMQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-N2mzdBMyR35QAv7FySKEs3q4ALf_39DeMeTmiFwBxG9fnUGRWp65pH6cXZhxoW9lsk0VHEcYrHwxWJnlEK5DibOS2LM4DDAcLD_cIFoCzQ2_wi3XkEyoyALeLpFa-mMczYHAdPYD4hWxmw=="
+      ],
+      "public_debate": [],
+      "va_stakes": "CP&O, LLC operates under a 10-year stevedoring license with the state-owned Virginia Port Authority at terminals including Norfolk International Terminals, Virginia International Gateway, Newport News, and Lambert's Point, and retains registered lobbyists (Kemper Consulting) before the Virginia General Assembly on port, maritime infrastructure, and state transport policy."
+    },
+    {
+      "behind": "Virginia Manufactured and Modular Housing Association (VAMMHA), a Richmond-based statewide trade association representing factory-built home manufacturers, retailers, suppliers, and manufactured-home community operators.",
+      "funder_id": "funder-ad5f645588",
+      "gaps_or_uncertainty": "Input funder name contains a typo ('Manufctured'). Individual member contributions into the VAMMHA PAC were not detailed in search summaries. VAMMHA spans factory-built home manufacturers, dealers, and land-lease community operators; categorized under real-estate as a home-building and housing association.",
+      "industry": "real-estate",
+      "kind": "association",
+      "name": "Virginia Manufctured & Modular Housing Association PAC",
+      "news": [
+        {
+          "date": "2026-01-13",
+          "headline": "Historically, aesthetically maligned manufactured housing could expand under newly proposed Virginia legislation",
+          "outlet": "WVTF (Radio IQ)",
+          "summary": "Reports on 2026 General Assembly legislation backed by VAMMHA executive director Randy Grumbine to expand where modern manufactured homes can be sited across residential zoning districts.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDEPWvotN1tv6KQmb0W8ZKRVNKHuuphG2FbR952I1v9lH7_9mQgyqLSdH3D50DSEOp4KmptOgVL80EC0Wsa9oi8zzWQcKzNz063RfY07cGdZ7gc_UBkXFTT5HjsHf5GsI43TBTu5xZH12WbK09X4pNU9QT9na5x_e4f9ZTODhl4EByZgHkO46CnRUDZ-PMTuYY28_i8BaWv_7cQ3TNKv2V9lEPTAk7MpoOLYO_l-0Nt6NI_fCpF3ymP6xfO2lmSV-JfXjy9X3o8gd8dw=="
+        },
+        {
+          "date": "2026-06",
+          "headline": "Governor Spanberger Signs Bipartisan Bills to Expand Homeownership, Lower Housing Costs",
+          "outlet": "Office of the Governor of Virginia",
+          "summary": "Announces enactment of bipartisan housing legislation supported by VAMMHA giving manufactured homes equal zoning standing with site-built single-family houses.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYE5AHcHYTb63WL0jKmSqp2w02mVqGShJ8iWFjM-EETVCegnwU3bCZT21LGrvoGCD9z-HZs3wdl5nQW8cEpaVeyTlhUz-LpkUJXrjtJpfS5dTPD2uhqIVZNN9EbDCVKJAvKEsS1j0lb8Ll-6ozlceUj4vJjaB35_V0HbSzkCcaE9kuTZ6-stO_8e66bnEOlGttP-617g=="
+        },
+        {
+          "date": "2026-11",
+          "headline": "Arlington lawmaker carries housing legislation for governor's new affordability agenda",
+          "outlet": "ARLnow",
+          "summary": "Covers follow-up Virginia affordability legislation backed by VAMMHA to remove permanent-chassis mandates and further streamline siting of factory-built housing.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOwY_CoPxmiiY0_twfRk1QfSz2OYupnPanFNAqSfNB4KPNb-d_wd1X9qACR-Sx6Uxwc8hQ9ZiygkJMVoHBcIQJFQ6vH4njfZA6MiWeAtIYX429o2AyGUiIqb1Qrpl4hf1FzcFm55MVBebmJexzr1YM9M18l_VNXih3bxQumE3i8zVHK0vq5Lc1bLkFOXRyfWh-Bl8C3AzAWOei3TJpUKEWUMhjJ12_UHqpIxO4sQ=="
+        }
+      ],
+      "own_case": "VAMMHA argues that modern factory-built manufactured and modular homes meet strict building standards and that ending local zoning exclusion and permanent-chassis mandates expands affordable homeownership and workforce housing supply in Virginia.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhVwIedkRzuz62vyRTHJJNZ06R4MU9BF4FNPf0N2Nlakn2aZE9R9HUggFtULx1sfWZSDcWf-6pZF03Q8_QXLmVOIpL0qOMQpJh3ZBw1HzfUEfm",
+      "profile": "The state political action committee of the Virginia Manufactured and Modular Housing Association (VAMMHA), a Richmond trade group representing factory-built housing manufacturers, dealers, and land-lease communities.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELObH5W5IRgsny4mhZLPhT3iM3q3xSfrtMnUM9YkyP8k6WftqWqdziiFbAPp9DhikIyarJu9vYApTU2QuEwuf1xjW6j07CgDixNzSMfPHyweNtpvkwzVKldUPr_0Lc84Vdnw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKA5-xUyFSsRefxtJi1XdgdYyZ4l13N0rE0QkEXfL23_onNOscu9zEDc5-G3tISv3bbrEbQfHlsCruvpR1HGqq3sFZzAMpZ2hFmUhvCYHiz1LDS4HCQe9UHJNklXIk8E4TSuYYoLf_",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKakJFeVmz6Wy310wffnhNRKdncvqMzMQ3UgFmsX8REjapvcXhA5kRkqs9y-IPmfZ4AiPjO5FFbVdt-U0pOZYNSnf25aLVx4Hg4GgApw7A41sWnGCpld2XQ1U-232Sg_8YOBBV0q26MA=="
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia commenters debating housing affordability and SB 346 weigh allowing manufactured homes in single-family residential zones as a lower-cost supply tool against local land-use and infrastructure concerns.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQIUqLPoLj4Mtp5v_GSpkwA3SvP9O5RThp3bXMa-b8v1w5B63dm7ir9XJMrsWmWgp9SJEaPd3zQa3t0xIJxkMZ7BQRiafW-U6S1zBqFJvwt_aUqPvpq457qGDhEiLSvFX3mr3j4TIGuy3G-PJY_jCUnhTOy2_GfEbqKRzvnUu6FrTENXJLkRMBOIMeFuAWzeGqgTsX6XTQg3U4kA=="
+        }
+      ],
+      "va_stakes": "VAMMHA lobbies the Virginia General Assembly on zoning preemption, building codes, and mobile-home park continuity—backing 2026 enacted laws SB 346 / HB 655 (requiring localities to allow manufactured homes on permanent foundations in all single-family residential zones) and HB 1463 (protecting placement of HUD-code homes on open lots in nonconforming parks)."
+    },
+    {
+      "behind": "Coalition of Virginia convenience-store and gas-station operators (led by SADASHIV LLC at $45,000 and JAW III, Inc. at $30,000), route game distributors (SNR Amusements Inc. and Green Amusements, Inc. at $30,000 each), and North Carolina-based electronic skill-game developer Banilla Games, Inc. ($30,000 in VA committee filings).",
+      "funder_id": "funder-78027c548e",
+      "gaps_or_uncertainty": "Virginia Skill Game PAC (PAC-23-00079) is funded by Banilla Games, distributors, and convenience-store hosts, operating alongside but distinct from larger skill-game firm Pace-O-Matic's separate political spending. Specific recent 2026 contributor totals beyond the provided top-donor list were not itemized in search summaries.",
+      "industry": "gambling",
+      "kind": "association",
+      "name": "virginia skill game pac",
+      "news": [
+        {
+          "date": "2024-07-11",
+          "headline": "Skill games remain illegal in Virginia, but some businesses are evading the ban",
+          "outlet": "WHRO / Virginia Mercury",
+          "summary": "Reports on businesses operating skill-game variants despite Virginia's ban while Banilla Games and convenience-store interests funded Virginia Skill Game PAC donations to General Assembly leaders.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyGeY7nkfyjJ1pagZQnV4aPSuQJ1MqGf-aJpe4t6ehB_F3ZHXpxcvd8L0dBMAaPG-yleDPF-TfJwrhYpxDw2LYTlW30E6SrZCrmRmHZSd3_1m_bFyzEnaoVLLwVMwM58oeedKkpDY95_w67eO1DgwmTM1Pv_jAbE57w8jjV0PtH8FwjN-KFOldJOHol26tAXW1Znh11SXQUNtuvU-qLMlHD_iCQqZlb0fofUW50TBhTRizDZEYjWR6Yg=="
+        },
+        {
+          "date": "2025-08-08",
+          "headline": "'Skill game' operator was main source of funds to federal PAC that donated to Rouse's campaigns",
+          "outlet": "Cardinal News",
+          "summary": "Investigates how skill-game operators moved major campaign funds through federal and state PACs to key Virginia lawmakers such as Sen. Aaron Rouse ahead of legalization debates.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQOJ0q-PfYeYwIn9qbrJXmELNdm9UgrQ2tZpKYDVn2juXRJE4s8B9lz7IbRihp8FJ4w8IrFyLT0zQdlgzcMbhfHjbvhQP2vkRqlK0LFENWXei9Mozhf2mBxdjIPPxb6TcChUXHdwgLHY0KSoZPJ-xgk3xiYW-6qWnqzGgTsd83VZ78WnGdyXCG3NndfVw-FiOKhuFStlJvBgRItxGElGsm2kaGWB1Nm5IVAXRCz2y-VwPkG750-zM="
+        },
+        {
+          "date": "2026-04-10",
+          "headline": "Spanberger vetoes skill gaming legalization, citing lack of oversight and community risks",
+          "outlet": "13News Now",
+          "summary": "Covers Governor Abigail Spanberger's April 2026 veto of SB 661, citing inadequate centralized gambling regulation and disparities in where skill games are concentrated.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW4qOK0azSiGTxxvUawcD5UZVMJIlrqNb2msKOZBeh2r7BjOMazc_foTODFHYJjchVyNiMa-AtfN0CEo75O4X92dWdsGMb1OSWVJQBoac7oVJetILKAiHcDKgNSNAznHAc1xSGwWotjjaFIiEH_Bbt9D7iu_LvQVZ9BaH9vmpq4_ZnJx3BhaY3wnfDza5_zEj4UVWS0T3PqU8-jIxV5RsVOzgirHCuvesSfVJ8zssmg9muKvxwpshEmUD9FLIE-jOk_1TKiUcUdeXhShFbs_SzfUWCmGfLf-KS4w0Y9ebJ3avrfpVpVkmaJ8FL_Sph"
+        },
+        {
+          "date": "2026-12-02",
+          "headline": "Insert loophole here: Problematic legal definition has allowed tens of thousands of 'skill games' to proliferate in Virginia",
+          "outlet": "Cardinal News",
+          "summary": "Documents how legal gray areas and strained state enforcement allowed tens of thousands of skill games to keep operating in Virginia after the ban and 2026 veto.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiq3TH7f7QLOYwFkiZVqzOT2GmJg8kp2pgJg3_fny9A8kKQjPLsR38yz0zQ0FyFgm8KfNgPccpwroAh2GdZbJK3jHXL4ANP4ZmKVkNQQDkVANA87thd3mAMMH-86SZzdbJl9ZYyS2JZf-VTSwbdi0OWzGU1cjvjl6Pjw3x1uasObOI_9msGlkH6UduiDUV5Nt2KIA5fX7LXTqPbxtTaDWNpj9FmJaBZtg8UX8IA_MVDvCuSn35vBREVvyO-9fMzImPVAg7QC6VadgLt7G6VVuA5pjegA=="
+        }
+      ],
+      "own_case": "Skill-game operators, developers, and small convenience-store owners argue that regulating and taxing electronic skill games under Virginia Lottery oversight provides an economic lifeline for small businesses and funds state education priorities.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXI7JBNd-fmyi4Pz-W8P3KqhIGCoLWsrJGgmi0bRwce4k8vmvNVTJzWGqk5cI0YndR0Hcycz3KLffdOyGjNEztehuebhDhSBKiD0IDR_0NoBcE4Vk_GkqmqvIR2q0D0VHYnEwEvan6DGPUG2LqdSKhcLZJ30LvgTWGpswX1XdP-2R95CVcjt8mKLaTyKpk2AtfrOyt71E=",
+      "profile": "Virginia Skill Game PAC (committee ID PAC-23-00079), registered in Chester, Virginia, is an industry political action committee funded by electronic skill-game developers, distributors, and convenience-store/gas-station operators to back state lawmakers.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO9V1qP5_cGbJqCIrOEaT4w2jokhanF9R82H535VimzfakT8sJquD8z-MbXM5K2oCNLm-MRYfquBgHZXelYZ3air9se8YcqBp1wf2Xsw4jE9IwQ5PIHCFlK-9SWxgNPJjmQp17JOL7duEgmaNPfs1EhM9EafTV",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfcPmktYbm9s91B5fUfPEq7o-EAmDpurSC55eZ4JOFAukJlkGaPCfgXZwhwMSTQq-Zjxz7CWhicU9Ty0KUOIPwd8cjc0k6ER6n8REiUHa7hXGOyiV4MXBxZWXi1VEM8cHcOSlzMuc18OxPugF2sVos2w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsc7tvR_mt7ojnLrF9JmH_MkSqPYcZ8sPJYIpa3PfLdmE_c1T4aJwuPuB6xQU-dayBdM7gu1A6Ymkp1KGeuqJ7bTrK_StqdNZgXnev12VWAkGtJZkGYtkdB_w1zAVKudr3VfcrGZJwFzFbR2IDXXsAEmoH8MIrQT-4kURfkKeaSW_24X7X-hO0x1VXZfKwzBXnfcPJUME2pM8OiCw2ZExB5oVehA=="
+      ],
+      "public_debate": [
+        {
+          "point": "In vetoing SB 661, Gov. Abigail Spanberger warned that Virginia lacks a unified independent gaming regulator and cited state data showing skill games are disproportionately concentrated in lower-income, Black, and Hispanic communities.",
+          "source_name": "Office of the Governor of Virginia (virginia.gov)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO5r7kagB7-L8252ELq1nNjcT3cTNmMqp5TyHzKG_0zbDAb84qNRi0NM7BmH1Kjh8ZMlXBjyX5zgSfCbM95aGuLb8FLHVcsMTac5VG16JQTBybQxDRE3nxjJcFSrwr0b8xouCR3sX0ROsw5cT-hMEpanORexKkUKDiRx48imEDHMjSpKzJNIMON06sQ_ye3Y5R2hDn2b8="
+        },
+        {
+          "point": "Cardinal News reporting criticized how skill-game operators channeled funds through federal and state PACs into General Assembly leadership campaigns ahead of legalization votes.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQOJ0q-PfYeYwIn9qbrJXmELNdm9UgrQ2tZpKYDVn2juXRJE4s8B9lz7IbRihp8FJ4w8IrFyLT0zQdlgzcMbhfHjbvhQP2vkRqlK0LFENWXei9Mozhf2mBxdjIPPxb6TcChUXHdwgLHY0KSoZPJ-xgk3xiYW-6qWnqzGgTsd83VZ78WnGdyXCG3NndfVw-FiOKhuFStlJvBgRItxGElGsm2kaGWB1Nm5IVAXRCz2y-VwPkG750-zM="
+        },
+        {
+          "point": "Virginia Reddit users frequently debate whether convenience-store skill games are predatory, unregulated slot-like machines or an unfairly singled-out small-business revenue stream compared to casinos and the Virginia Lottery.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf_6ZDyG731yg3wEz4bNcj8Lnb0y-Lf1noXLBp2ow3i7jXPSg6vRfy3XMLqh_8h0H213CQJgkA-tzj1lLjSORuZoiiSFP6Fih8Z1f9ZXkqywceKlqihXlxqDodlehnTN4fIJCuTKqg1G7aiN4tMj-1FNMClAry0CDockslj5xdS_Hk4Ceck86jHrIgxMAhmj9RYowelMfDgtRFsA=="
+        }
+      ],
+      "va_stakes": "The PAC backs bipartisan General Assembly leaders to overturn Virginia's statutory ban on electronic skill games and enact a licensed, taxed framework—such as 2026's SB 661 (25% gross-profits tax, Virginia Lottery oversight, 25,000-machine cap), which Gov. Abigail Spanberger vetoed in April 2026."
+    },
+    {
+      "behind": "CVS Health Corporation (NYSE: CVS), a publicly traded Woonsocket, RI healthcare company that owns CVS Pharmacy retail stores, pharmacy benefit manager (PBM) CVS Caremark, and health insurer Aetna.",
+      "funder_id": "funder-22ab61f814",
+      "gaps_or_uncertainty": "Virginia campaign finance disclosures record donations under 'CVS Health Corporate Office' as well as separate CVS Caremark and PAC entries; specific 2024-2026 Virginia dollar breakdowns across subsidiaries were not itemized in search summaries.",
+      "industry": "health",
+      "kind": "business",
+      "name": "CVS Health Corporate Office",
+      "news": [
+        {
+          "date": "2025-05-05",
+          "headline": "Governor Youngkin signs bill to protect local pharmacies in Virginia",
+          "outlet": "13News Now",
+          "summary": "Reports enactment of the bipartisan Save Local Pharmacies Act transitioning Virginia's Medicaid program to a single state-contracted PBM to address below-cost pharmacy reimbursements.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFulFxIz-olih2VA-FbFsXtsGjkBnsb9e1jKCR85DD4C9fegEcOdlHcrOKClxiEOzDFpl5A74LFKotegxb3EHeKREQnATCtPDWMvgFSNuUgf29RuuB9C8v8gbF6T6hXgwnDgEoPdhw9JTa_fXEsS808Wq3xAHUMlRKfbjKtIMghLo186CXgxJr-I9TzSJXfR8BBVwmMfp1loK4L86y_r6nZbz52NdK1V18fx9RBlyMV4EUOWxxkrhHQWRdtiawsMR8UL2ro6vNvbXX6Yw=="
+        },
+        {
+          "date": "2025-12-19",
+          "headline": "Virginia sues prescription drug middlemen over costs of diabetes medicine",
+          "outlet": "Courthouse News Service",
+          "summary": "Covers Virginia Attorney General Jason Miyares's Richmond Circuit Court lawsuit against CVS Caremark and other PBMs alleging they inflated insulin list prices and kept rebates under the Virginia Consumer Protection Act.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcyG5Uj8qzWcgwgW-d8nNto3aDEheBGffadJFKT3IcUwFX30pE0RuWmARORlLfEDGz_yRFjaQXCuT7t3cCXaLIvUyFgnQ3PLgoABbQneTGYSsjnbkeVqXl6K9FH300vknGasRjADfhtaP8O1IuTvuqDTY4AnzrTiMrOZfkv5UlGL7rYapZt9_BIn3y82oxorSCiFwG38DqAT2j7aRTrgw="
+        },
+        {
+          "date": "2026-07",
+          "headline": "FTC Reaches Settlement With CVS Caremark Over Insulin Rebate Practices",
+          "outlet": "AJMC",
+          "summary": "Reports a federal FTC settlement with CVS Caremark over list-price-driven insulin rebate practices, paralleling Virginia's state lawsuit and legislative PBM restrictions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL1LznIjFMUTFGYUgtkbqFZ2WfEobAYreIATGwWNHpQG_5kpyuKY4oK5yRt0n1bvRyJjvxqD2TfQ-BgFOLNYIUA0sTy9SCP3mGZyKGJguo_RjhdmZDEr7pH0R8Ea2_5MOSceZZNbojEU6qsb8mLYFTCIBLmgPCxL5GDKLyy2McqOCmwLcTsNc6Q5N_mXu6CK0pskC1JlqAkWs4PSEal2NhyfS8U_tbZ6KqE_Y="
+        }
+      ],
+      "own_case": "CVS Health and PBM industry representatives maintain that pharmacy benefit managers negotiate manufacturer rebates and manage formularies to hold down prescription drug costs for plans and taxpayers, and argue that blaming PBMs overlooks manufacturers' list-price setting.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAklZ2SMIgVBarxAh27WpTriKvk-0qfvug6yi9h4Fc4bG-QXnChUt9bLeadmB8M2YS4idx07L44bda7AMZTFmSJJgwpae0GIWhjee3OOY2YmPvG8jbWYjAUZ75wy1MM-HEV6bzipQ88iYiY18TDY0hbqKfHfub9SFZCiMXNfA=",
+      "profile": "CVS Health Corporate Office represents CVS Health Corporation, an integrated healthcare corporation combining CVS Pharmacy retail stores, major pharmacy benefit manager (PBM) CVS Caremark, and health insurer Aetna.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg6uzfMfS8gL47JpCYnaGJ8372HKAyykJNbsfaS7-Ium0Y6la8-Ptc_CHGTshDoQ_z5Wy4CdS8tEjqIxuM07hLHWlfUs_TKPrwGcoXcIHK_4wqT4CoLjZsZ25g7PzoV4FKjGdF9yRzHzTqcnNORlwPEnrmoUHqMh0xFi4vb5uTFPUHUT4QiYpQfNM_2q0TMcL1HeWsv2GNJszWY2s7D9m8_y7Lw5rKjh80732Sc3q40p5R5AAH_5l-",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP0wamCoD2-bplpm5QOwC6A0qRMMS5X7NFFvV64lQ5JgMNddApx9779ZMQikKKWAlmGE-zLPWnu6-Hr968gtBnp6qN7xVGeTP5mp__zsbL6RHcA8a5Z6XIujvzD3Nht_hrdyl5mZayNY4LXy2HNIA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpWZDFW4yKVNjQrhrfOQbEROuXbyFrFKXBbIhlnsi_T99hYQ1GgZbsX-UmyOyOxxBKESoUhTXB1LnpDmrgoQh9Vw0Uae36idsI3FZMizIh55-84-1MeycpPCCJE7dq0stAudteKGyX0UPXM06L7e7CszIzJos="
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia Attorney General Jason Miyares and bipartisan legislators contended that vertically integrated PBMs owning competing retail and mail-order pharmacies create conflicts of interest that squeeze independent community pharmacies.",
+          "source_name": "13News Now / Virginia Attorney General",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs8U1tqHBbGknZAo1W6B1EvFBimXV8yoq69rtglBQ1TYpcbLv4zxvds7HlsFjl_S_eTUamYNUL0dps2RvaFoIR_hzDntYcIGKqIFJeORIy7iji8Qs5K9-1uIx3wHI2uuBpO5mjlgymEKPpc-EW7KEKUHqSqC-GZzYXcu-akx6kBV-Yq4-k1imhr-LhSlgdOPV_gdTWrxz_X33xqIb_rG6mvpU4wvkxjzWTz1tG5gkYSwsYh5M4E1-BCagomJVhBrrm8kqRcwjFW48C8UyIZoD7YtkB2h7_FU1pPHv8Df-FkfbP2EfYEpL_HaZxKR0="
+        },
+        {
+          "point": "Independent Virginia pharmacists testified that Medicaid PBM reimbursements averaged about $1.09 per prescription against a $10.65 dispensing cost, threatening rural pharmacy closures.",
+          "source_name": "Rappahannock Times / Virginia Pharmacists Association",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNtJs6U7TJb0XsjClV8KRmjVA8O9kBKC05cf6p06Wr5l4WZvq9RWcLK8W4SYAHa-d-jsCpjBlQEZcK6ACRYduRnOBeLwBK9uCcMpDsITM-QRCpJHU6fhxbLnFMdIfEUYuxs28LIR0ynihWkMTfoZr6GzOQ_h52nbfcPpUU9_G9K48="
+        },
+        {
+          "point": "On r/Virginia, commenters discussing local pharmacy closures frequently criticize PBM reimbursement rules and CVS Caremark's vertical integration while debating whether state PBM statutes have lowered patient costs.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsDEOW0MnIkOlZ9MY4uybFU9PBBrgi68a0EA6S4OfnyHn8sCdZPlSQ6RLFp2UBYfcOtkLDAtNGMgW9cY-W__7Q0u6ns3qk3Qwj_vR0LXe_EH-GBJgwXah17jrhBCmEGG9JikcKtBLXmCfevt_CsdCEpkpQ4LDlDQ0cliKvszI9tG7VSh2SxgPBu0KuEm-6RbqjJBOJqncgXd9FxVei-VY="
+        }
+      ],
+      "va_stakes": "CVS Health retains registered lobbyists in Virginia and faces major state legislative and legal actions targeting its CVS Caremark PBM unit—including 2025's Save Local Pharmacies Act (moving Virginia Medicaid to a single state-contracted PBM), 2026's SB 669 restricting PBM fees and affiliated-pharmacy favoritism, and AG Jason Miyares's December 2025 insulin-pricing lawsuit."
+    },
+    {
+      "behind": "Fairfax, Virginia LLC whose municipal property and tax records list it in care of Kelly Guzzo, PLC at 3925 Chain Bridge Rd, Unit 202, Fairfax, VA 22030—a consumer-protection law firm co-founded by Kristi C. Kelly (former equity partner at Sen. Scott Surovell's law firm) and Andrew Guzzo. Individual LLC members/managers are not publicly disclosed in Virginia SCC annual reports.",
+      "funder_id": "funder-a18397e361",
+      "gaps_or_uncertainty": "Virginia State Corporation Commission (SCC) annual reports do not publicly list an LLC's beneficial owners or managers. Public City of Fairfax property records link Team CAG LLC to Kelly Guzzo, PLC's commercial office unit at 3925 Chain Bridge Rd Unit 202 and VPAP links it to the legal sector, but the exact individual owners and what 'CAG' stands for remain unverified in public records. No 2023-2026 news coverage or public forum discussion specifically about Team CAG LLC was found.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Team CAG LLC",
+      "news": [],
+      "own_case": "Team CAG LLC has no public website or policy statement; its associated consumer-protection law firm, Kelly Guzzo, PLC, states its practice focuses on representing Virginia consumers against predatory lending, credit-reporting inaccuracies, and abusive debt collection.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSnBcXInRDBxGxn_YniXk325FRyr6l3qQgrRGn2vigxiZw_YAw3Zk_CIGueU9i77gFs3ykFDDMUeYvFGB723Oi_DVxs-rc9kAW3RIl6R3qS3J_ooTWwj0f6VcFO9jLateq6QS6CaDaD__PU8YTQ8eFRVTL2Y1gF2ffAAOkqBwb",
+      "profile": "Team CAG LLC is a Fairfax, Virginia limited liability company registered in care of consumer-protection law firm Kelly Guzzo, PLC that has emerged as a major donor to Northern Virginia Democratic state legislators, led by contributions to Senate Majority Leader Scott Surovell.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgRA_ti1kZwtqs-kDKE_Fmch13n4ds9OVxC-3UvXMXE_LYajG-b26KNlgv6ZfWufdP-KmO2PkTXzh9WWgFoLY1S2-dVRu73t9dPPnla5Q-zpy0i1Z9Wje5AN0nUQgXOi1GpKapAprM63S_WtaYb5FI3CQqyI_CJYjdL-XaNSWlLjgs",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJByQ4MxFXrxG8JtTJFjie7Sl_vih7Mg3JcG-LWIYaRuxS59Aild7saR9UkDmztiiG7e8FTUKAtC12SMjBJz3TlKWIR9b6yyaRmF_VcUKhMxI4cUqoMfr274bi87-Jg15Lq_MZUnxbr72I",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEircGEDeiF2MmEeo78XX3QMixqDWwDcchwq5hB9g3TIbgOSEfvsJxlchm7UQ0cpnnIwQWSFyboRynx3QqXjUERFK4XRshPRbJC_fHnZBC-g7m82b7jyHugCzo8FktI4VcX9cteUmJkt9HjJxKtym-t0wRv641RrlloarSwtShTHyoTRqZG"
+      ],
+      "public_debate": [],
+      "va_stakes": "No registered lobbyists or bill filings under the name Team CAG LLC were found in public records; its associated law firm Kelly Guzzo, PLC litigates consumer-protection and predatory-lending cases under Virginia law including the Virginia Consumer Protection Act, while Team CAG LLC concentrates its political donations on Northern Virginia lawmakers led by Sen. Scott Surovell and Del. Marcus Simon."
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "batch": 29,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 69477,
+    "output_tokens": 23103,
+    "cache_read_tokens": 239579,
+    "total_tokens": 332159
+  },
+  "funders": [
+    {
+      "behind": "Vantage Data Centers, majority-backed by digital infrastructure investor DigitalBridge Group, Inc. alongside institutional investors including Silver Lake and AustralianSuper.",
+      "funder_id": "funder-91d99fb120",
+      "gaps_or_uncertainty": "Direct Virginia lobbying disclosures separate from Data Center Coalition activity were not detailed in retrieved summaries; own_case_url was left empty because no direct Virginia policy statement page from Vantage was verified.",
+      "industry": "technology-media",
+      "kind": "business",
+      "name": "Vantage Data Centers Management LLC",
+      "news": [
+        {
+          "date": "2026-12-21",
+          "headline": "Could Virginia make data centers pay for their carbon pollution?",
+          "outlet": "Canary Media",
+          "summary": "Canary Media examined proposals in Virginia to price data center carbon emissions, noting that Vantage's Loudoun County campus runs eight natural-gas turbines generating 132 MW around the clock due to grid connection delays.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI69qKvk4Mq0L2i15gWcZJdLlY3_UUq6eW93XxKKcchX7ewDMuqUy8B7AGWnP4zrT77PdRP8hdQN9VzVfakhvWRaT37oCp2Yl1G10d8oQy_xfz-ZoDOwwBE0x9DCyDRmXiv2s49L7stIDycqNk2cQZIybzpEsqAmN5sHTN2c9Owj4ywsbkW1vTttESIJtKZFLhucn4"
+        },
+        {
+          "date": "2026-07-20",
+          "headline": "Virginia couldn't stop Sterling data center's 24-hour diesel generator use, regulator says",
+          "outlet": "WUSA9",
+          "summary": "WUSA9 reported that a turbine power failure at Vantage Data Centers' VA2 campus in Sterling forced emergency diesel generators to run for nearly 24 hours during a Code Red air quality alert, with the Virginia DEQ stating it lacked permit authority to halt emergency operation.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeem0tdj0TLdJl9mex3lyrHJKRU3FEqqgmjoM2gTxte3zTLQyA9ZZujm_NAzPwWqCdcCIiqrYFeMl4LVIdO0xMj2SzV5379i3cZk02oG0pPCcW1l0dZlNTq9ZhX8cYTZkKS1yKOf7llLmJwNihVzfZbLPf1w1iyB8e2SQcP2sa_w4zPLKrg9bQWZp3reB-GZFUobDH36lFIXCn2saf1vIZjqJgwYdONcZH5hNNFKgTePdVURuQVUc3EGaWYJIjtNU7t7icvOgb9bzCmC3-ZEey_2xhP7tjjYDc93y96wURdQ=="
+        },
+        {
+          "date": "2026-04-07",
+          "headline": "As data center noise concerns grow, Loudoun Co. officials discuss possible mitigation efforts",
+          "outlet": "WUSA9",
+          "summary": "WUSA9 reported on Loudoun County officials weighing noise mitigation rules as residents near Vantage's Glenn Drive complex in Sterling complained of continuous hums from on-site gas turbines.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz_TAknVC2h5NwZqITxxJmtC95ShyYuwQKnkG8EQL5cPBqhTi-894kkm0ZNZ_Rs0VBKHmdoI8d01yfRG9ik8VyyZ9hcD81E-P16yBqoUAyZTyMvH49YuWT6CH1Ibv-Wiffy3CThB_0ecAfL9eRorB6GTn9J4FxI3Y3FcKWk_etT3Anufke6JCWPc00LupOSZ89Ii7J3dgJethcl3SkSJ7C_4gWoA2eTlaA50DjGnSgFZMZAKZfuYg="
+        }
+      ],
+      "own_case": "Vantage Data Centers and industry coalition members argue that Virginia data centers deliver major capital investment and tax revenue and that permitted on-site generation bridges multi-year utility grid connection delays.",
+      "own_case_url": "",
+      "profile": "Vantage Data Centers Management LLC is the management arm of Vantage Data Centers, a hyperscale data center campus developer and operator backed by DigitalBridge Group. It builds and operates large campuses in Northern Virginia, including its VA2 campus in Sterling and expansions into Stafford County.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7okbIAqAVlYx7K9s93vPvXetNpYOO5yr7qu6NafL2uUwbbyEd7WDP_qdlkQbgHUYpKDYuT95duzelTiWpInV8WlhxajztvRXUNvmjegTLjar7iI19sOfFMQpiuGoMEAT3QENv9dwUpl6QVGjKdcEvm0EOomNw4FxpneqhXMlqFOmlFBM9f37g2cQx4UJgztJEGpXbJB0QXCXnyKHt4u1angFF2CMawfiIQjwsZClZTKZZ31zmiLZ1P5nQIvCoMIEelx3o1g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIdqOZbkTvYXunE9I4PSX7-e7i3e5qSUCUdSvBEYkQUJ87oXo-CarYu3o2MDfhEiWDJDpXSYuHfcN-PAkztgFgcsfe2s2X9EolD_a_BbM-CZo9cFFhwINxjUct3pjpxcCOXZ5QJKL9QjgSIR-U3bAbEmN48ZQjsQQQJ6_EzHUoaKRtaTvwrpHGSIo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3YOs6xOCCU9WWAF2d3937gQU9Yen1seTa5HfLPi7q5dKTMyMZgTAI0fU_7GQMvH12308iZxGCHxKgEa4Wp4JPSenVZpCkiiSnYWVviekANykmib2qovKPOV-S8BLPpCRbNYjCa0IVVB0gdQ=="
+      ],
+      "public_debate": [
+        {
+          "point": "A Piedmont Environmental Council and EmPower Analytics study estimated that nitrogen oxide and fine particulate emissions from Vantage's permitted on-site power generation in Loudoun County could cause $53 million to $99 million in annual regional health damages.",
+          "source_name": "Piedmont Environmental Council",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOXv5lsJqTC_t2VczCUpLzysUIMCbho_iP5mkfRNhPW7lj6cjGpkmhQ1bs-TFQUcZ5d00zMSBv0N-Pq8DjX3oUJXP2cdqJolASkNvcR9Av6JseYAz5cKiHA4IxtKf8kSsGq-uDKQUIWU4iD7z_DMIZ-oL1CupFDNr62jk1VFyYpLHC70dVPhCKiJmEBMCbNRJC1KfLIC9_5HxLsA39G1Cvo5P6FwrME1WZ4lctHFTSmUfEkoYtjuUUrlW59HF-QsqAgV8phmwhwFXdQHD92Gg3LnZtUWzxy5geb5aKhqYa"
+        },
+        {
+          "point": "Northern Virginia residents on r/nova reported persistent mechanical noise from temporary generators and on-site gas turbines at Vantage's Sterling campus, prompting local discussion of county zoning and noise ordinance loopholes.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyAcLT7gYuJ6snd0zm-t3jETwV9XYr9T5igT8GqtCZNw8pB447W5fO3T1sBTPi-ST9_aH1BOFCY1w_fsj9YHDKzX9xT-WOtV2c4AMP-8ssR84aOdzrGEszcmVxLLZOTwaUlvdeAR62ur8tADqWm07FBUUJtQ41e8LFR_HDYsAG4UGvPO5opRnZwSopw6d-LwKkjcVMhYPO"
+        }
+      ],
+      "va_stakes": "Vantage holds Virginia DEQ air permits for on-site gas turbines and backup diesel generators at its Northern Virginia facilities and faces Loudoun County noise and zoning scrutiny. At the state level, Vantage participates in the Data Center Coalition, which lobbies the General Assembly on Virginia's data center sales-and-use tax exemptions, siting rules, and grid cost allocation."
+    },
+    {
+      "behind": "Arrow International, Inc. (headquartered in Brooklyn, Ohio), a portfolio company of private equity firm Platinum Equity, which acquired it in December 2020.",
+      "funder_id": "funder-277f0208bb",
+      "gaps_or_uncertainty": "No 2023–2026 Virginia news articles or entity-specific watchdog/forum debates naming Arrow International were found; Virginia gaming news during this period largely focused on commercial casinos and convenience-store skill games rather than charitable pull-tab suppliers.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Arrow International, INC",
+      "news": [],
+      "own_case": "In testimony before Virginia's Joint Subcommittee to Study Charitable Gaming, Arrow International advocated strict eligibility and background criteria for electronic pull-tab manufacturers and stronger VDACS enforcement against unauthorized gambling.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzn_ZH8z8ZDDuhsnFpLCPZ_125F_nfuzTAu80HdIecC9rM1r_JUgUM7KZRR-MMCRcd5VuIIlpm-ZqxMEgczTYvzScutP9uvQW95QpRvPoxnssZBQ2QWShRk3ALPGBNn7F6wJuGY53fqU3epOneTKqXwcZV8DsJbm8=",
+      "profile": "Arrow International, Inc. is a major U.S. manufacturer and supplier of charitable gaming products—including paper pull-tabs, bingo paper and equipment, and electronic pull-tab (E-Tab) gaming systems—owned by private equity firm Platinum Equity.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZOFlar2FVEY-NiBSxVAF-9pP4piAvOBTdQlhLCm30A-qGYPs6H1_wiuFgcjTRve6uyUSH1E57U6BQxNI9NTqVKkZmz14ghM3IlRRlFD4j5iK2LZa846apdIXWGIoYIuimTZV52_vGmyhrmVNAxCf8NarKmlk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF4cvDL4fjjusb2FSA0N6SDsmDbEeN6ByRYbIgcy1383nXwKVlslfOEHrWpe5itJJN683UGhIXXblH_vF5HeLajLzhNFr7kMY6hTAMWqiO2JO_fDeszYLGrMyyboqKw_2-MbWQp0-irST-mmHqBbSnrwqwUASTBwHUeSdAWjB9Cg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzn_ZH8z8ZDDuhsnFpLCPZ_125F_nfuzTAu80HdIecC9rM1r_JUgUM7KZRR-MMCRcd5VuIIlpm-ZqxMEgczTYvzScutP9uvQW95QpRvPoxnssZBQ2QWShRk3ALPGBNn7F6wJuGY53fqU3epOneTKqXwcZV8DsJbm8="
+      ],
+      "public_debate": [],
+      "va_stakes": "Arrow International is licensed in Virginia by the Department of Agriculture and Consumer Services (VDACS) Office of Charitable and Regulatory Programs as a manufacturer of electronic pull-tab and charitable gaming systems. It has a direct stake in General Assembly and VDACS rules governing electronic pull-tabs, charitable gaming revenue requirements, and competition from unregulated skill games."
+    },
+    {
+      "behind": "Greater Than PAC (FEC ID C00709485), co-founded in 2019 by Margot Phillips (listed as treasurer in FEC filings) and Meredith McNeill, and funded primarily by pooled small-dollar individual pledges from women's giving cohorts across the U.S.",
+      "funder_id": "funder-655d70efbd",
+      "gaps_or_uncertainty": "Verified that the FEC registry lead (C00709485, South Burlington, VT) matches the Greater Than PAC tracked in Virginia campaign filings. No 2023–2026 Virginia news articles or public-debate items specifically covering Greater Than PAC were found, and recipient-level Virginia disbursement breakdowns were not retrieved.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Greater Than",
+      "news": [],
+      "own_case": "Greater Than states that it builds a progressive political bench by organizing women into small giving cohorts that research races and pool 100% of member pledges for endorsed state and local candidates, over 70% of whom are women.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPq4eJXBsBuLXWbv1MCglSBO04H99yC2f_s-JS-fyZq1fHbOPPc5Ik7KEdOza2WvPPi51eKrbYuPmrmpShjbhWYLNc0iVxscZncmV02OhFCuGwirkY",
+      "profile": "Greater Than is a federally registered nonqualified political action committee (FEC ID C00709485, based in South Burlington, Vermont) and women's grassroots giving network. It pools small-dollar member contributions to fund progressive candidates—predominantly women—running for state and local offices.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqtlXCDPpgYjv4fy-b7CTMjFIsVHaeO8f9cWw_2ag3sA7xk5cgMdSpgto9L2jY3zBvlTibxD8wLxpeAfr3DHFl1KYQYIG4FTam8DkKvWLU2Qn_Kdj64sqpdRi5FEl2IAGto6M=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdIqGJYR0KKbTAblWPt8dNmTD_rbTIyk4uFrQPVv64MZAErK3YQlppfpGcaCA818vx2zLagTQ5C2W_AVHP3C24rKW4o7luBxPEbtPHsXTnnWwJ_R1gLE0ih5fx3U4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLumK2_XVQP2np5UHUoDi8TYt8kCsPJcPw4CjbYgdEM8ySMcK_tU-0UmbQuKb5ptDVcVssLqzGn6xv_4SmVoVnPPbNjsMrWdNHu4_L2fgCM1lbAS9zh6vzV_4nAUkZhtqVaNlPBVr0siU="
+      ],
+      "public_debate": [],
+      "va_stakes": "Greater Than has no documented commercial or regulatory business before the Virginia General Assembly or state agencies; its documented Virginia political involvement consists of campaign contributions to progressive Democratic candidates running for the Virginia House of Delegates."
+    },
+    {
+      "behind": "Founded and led by retired Virginia Senate Majority Leader Richard \"Dick\" Saslaw using roughly $450,000 rolled over from his Saslaw for Senate committee, alongside major corporate donors including electric utility Dominion Energy ($50,000) and transformer maker Delta Star Inc.",
+      "funder_id": "funder-80e460cfee",
+      "gaps_or_uncertainty": "The reported name \"The Virginia Foward PAC\" appears to be a filing misspelling of \"The Virginia Forward PAC.\" Only one dedicated news report (Cardinal News, July 2025) was found, and full recipient-level spending details were not captured in retrieved summaries.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "The Virginia Foward PAC",
+      "news": [
+        {
+          "date": "2025-07-01",
+          "headline": "Saslaw is back and he has a new PAC",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News reported that retired Democratic Senate Majority Leader Dick Saslaw launched Virginia Forward PAC with roughly $450,000 transferred from his former Senate campaign committee to support moderate Democratic legislative candidates.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP-MdpSmwWTy-TG5mHsO8c02nixIrzr-1YRcUrBP-CxREDhzPfEY5UcyUQw53F3E8GrsCN_YHXhJvgw8py_KPw0mNGCNEosNl6i0bIbhLlrd4tBU_wAn0NwVOe3cQGI6zsBIa_idt1gA4V01wHDg5WEbXdOXybnxcEUQbctAs="
+        }
+      ],
+      "own_case": "Founder Dick Saslaw stated that Virginia Forward PAC supports pragmatic, centrist Democratic candidates to maintain legislative majorities without imposing ideological or donor litmus tests such as rejecting utility contributions.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP1-Nae1y1tA9H42WYFd4w6C3-dgVsFrItwwlUWHyYJB-4X7pYczPTZDkFpC4XPCqKtDDJG4Z2bGzZoVkZZ-oBSfvAaLoJ_lEO5aklfVWBtwHASwBAHEoCF_CUcXpfUmQdZv0vU9UbGr2n9EuouEgsP_FDobaBi7Lul2jAotI=",
+      "profile": "The Virginia Forward PAC (entered in some filings as \"The Virginia Foward PAC\") is a Virginia Democratic leadership political action committee launched in mid-2025 by former Senate Majority Leader Dick Saslaw. It channels funds into competitive General Assembly races to support business-friendly, centrist Democrats.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP-MdpSmwWTy-TG5mHsO8c02nixIrzr-1YRcUrBP-CxREDhzPfEY5UcyUQw53F3E8GrsCN_YHXhJvgw8py_KPw0mNGCNEosNl6i0bIbhLlrd4tBU_wAn0NwVOe3cQGI6zsBIa_idt1gA4V01wHDg5WEbXdOXybnxcEUQbctAs=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6f2M-OFVUJ5NrRXPF7j3WQDgoqvUXGOJRpJZiWspMwzrQ0hHB9XBaXmQx_VOK0AQgG9qj4gBM83FX3DC85VIeuQWodLljKTvZBKSDqGnWwiae-ZJQr_-sH6jKml7pwq_RezzWE_wcMgOisVH3W6trottayNfe"
+      ],
+      "public_debate": [
+        {
+          "point": "Cardinal News analysis contrasted Saslaw's acceptance of corporate utility money—including a $50,000 contribution from Dominion Energy—with reform groups like Clean Virginia that require supported candidates to refuse utility donations.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP1-Nae1y1tA9H42WYFd4w6C3-dgVsFrItwwlUWHyYJB-4X7pYczPTZDkFpC4XPCqKtDDJG4Z2bGzZoVkZZ-oBSfvAaLoJ_lEO5aklfVWBtwHASwBAHEoCF_CUcXpfUmQdZv0vU9UbGr2n9EuouEgsP_FDobaBi7Lul2jAotI="
+        }
+      ],
+      "va_stakes": "As a leadership PAC, it has no commercial business before the state, but it channels funds—including $50,000 from Dominion Energy and donations from industrial manufacturer Delta Star Inc.—to moderate General Assembly candidates open to utility and business interests."
+    },
+    {
+      "behind": "The Williams Companies, Inc. (NYSE: WMB), a publicly traded Tulsa, Oklahoma-based energy infrastructure corporation that owns the Transco pipeline system (and sponsors the corporate PAC FEC ID C00040394).",
+      "funder_id": "funder-d91871e533",
+      "gaps_or_uncertainty": "State campaign filings list the corporate parent name; retrieved summaries did not confirm whether its Virginia political contributions came from corporate treasury funds or its federal PAC (FEC ID C00040394).",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Williams Companies Inc., The",
+      "news": [
+        {
+          "date": "2026-08-14",
+          "headline": "State levies $179,000 penalty over Transco work in Pittsylvania County",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News reported that the Virginia DEQ issued a $179,000 civil penalty against Williams Companies after inspections of Transco expansion work in Pittsylvania County found erosion, sediment, and stormwater violations.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6LnvC5g80V4Dc-DPCzL0MBJMitCWtcIuPHsmyv66enpxp415KIvEMj4rvqd3Wy0LdGF1cvvxT1sQZpoR3RKDmanFwvnHKcA0W7RMNp6RVcXM-LmEGJI6ci8Y8FCMdPiTigGCwkEpMb46tifn6kuxiInE5KpUM4iwd_X75klxBU6j1t5pl7tB8a12exLwuej5SeFWXcwhGpckk8FlOgA=="
+        },
+        {
+          "date": "2025-05-13",
+          "headline": "Transco plans another natural gas pipeline project for Virginia",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News detailed Williams Companies' proposed Transco Power Express pipeline project originating in Pittsylvania County to carry natural gas northward toward Virginia data center and electric power markets.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKYUrdRq0fKwSX-_HAbEllbez9gJaNuZ-nY0VWvB3sT7Z-jpN4CSTx_TchyqUF1VZShYu7KCHZsI6nA5JOY7gq2GFH4Dib3clrpLhrqQSFyfLHI3zjl2S6Jb_A09z9fGl4sh4R9ktVP1-AOVKTFbwosww5t1-rjPHdZQGgg-0xBcnABsMrWdvapm_Fxd0Tyw=="
+        }
+      ],
+      "own_case": "Williams Companies and the Natural Gas Coalition of Virginia argue that expanded natural gas pipeline capacity is necessary to provide reliable, affordable power for growing electricity and data center demand alongside renewable energy.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE60mofoSdjeLiNrW3FOaI6iNqmzFcoZm_NLew6WwICP_G1Bw2adwv9mOFyxNu_H4q8LzVvm9NRBSyBBpTuhiCep9OGZ7eCUHewwsUwtbQ2BPuqNSZ9yWyWKhblCaIhR91oSUJ_Ug0JnHhsxWqdxL4tEcJ2iGOR0N9M14AL0B4VLNStpgT74OvztMccXRmNro0fIuUQza4n9KpQ3XqQPTh42x4aNQ77qGffG74b0Q==",
+      "profile": "The Williams Companies, Inc. is a Tulsa, Oklahoma-based midstream energy company that owns and operates interstate natural gas pipelines, including the Transcontinental Gas Pipe Line (Transco) network traversing central and southern Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKYUrdRq0fKwSX-_HAbEllbez9gJaNuZ-nY0VWvB3sT7Z-jpN4CSTx_TchyqUF1VZShYu7KCHZsI6nA5JOY7gq2GFH4Dib3clrpLhrqQSFyfLHI3zjl2S6Jb_A09z9fGl4sh4R9ktVP1-AOVKTFbwosww5t1-rjPHdZQGgg-0xBcnABsMrWdvapm_Fxd0Tyw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE60mofoSdjeLiNrW3FOaI6iNqmzFcoZm_NLew6WwICP_G1Bw2adwv9mOFyxNu_H4q8LzVvm9NRBSyBBpTuhiCep9OGZ7eCUHewwsUwtbQ2BPuqNSZ9yWyWKhblCaIhR91oSUJ_Ug0JnHhsxWqdxL4tEcJ2iGOR0N9M14AL0B4VLNStpgT74OvztMccXRmNro0fIuUQza4n9KpQ3XqQPTh42x4aNQ77qGffG74b0Q==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPS2hAFJ1Q71m6DhvjSCw_6EphBHaf_1Bvybev8evbIQgtlB_fYH-ibqiEtb4Y5zVsn_kJFTlWsZ1khSSXcG0V-dLjt1FqkMqR8usD3i6Pw3mvYnjyZxqQ6_2vb1lruqR7KikXdCQ0XEHk7xX3o9fGYtPiLOHgNqdVANrKDos="
+      ],
+      "public_debate": [
+        {
+          "point": "SELC and conservation allies sought FERC rehearing and sued over federal Clean Water Act permits, arguing Williams' Southeast Supply Enhancement Project trenches over 150 streams and wetlands and risks locking ratepayers into fossil fuel infrastructure based on speculative data center forecasts.",
+          "source_name": "Southern Environmental Law Center (SELC)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsq4BHgJ4bWQgSUVrI8tX4r2Up9mEeE4hu-mfjKU--S8zrvMBLPbpB0y96CCpIH8dimHlc7VqMsOAcGtkX_QqWIaF2U8eCq7PIXabjsy68sf3glHVMAfvPYBetdv1c2OQ-Fpl3L_NyHkAfGYiw6KJFLo6DJhX2sSHaIGzzfzYR0vlNl8fBeCudAoipagucs2LHGczpVmGImHdIBEwya6pYpytE"
+        },
+        {
+          "point": "Appalachian Voices criticized Virginia DEQ's approval of water permits for the Transco expansion, citing risks to the Dan and Banister rivers and community impacts in Pittsylvania County.",
+          "source_name": "Appalachian Voices",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQZYRXtp8KWhoYoVhApe_vDdsZsfUdkxFRNrHaojFJ_zPJmif5--0a0SLmDw04jvwodciUiWI5cs-Wj2borZShHJUc4jRgRg6TfznEKfM_r15WHMo0L-QAq9mquzoUUYBDN1MYQ7TCFFZNUKDK"
+        }
+      ],
+      "va_stakes": "Williams is constructing the Transco Southeast Supply Enhancement Project (roughly 26–28 miles of pipeline looping and compressor upgrades in Pittsylvania County) and proposing the Transco Power Express pipeline in Virginia. Its operations depend on Virginia DEQ water protection permits, state stormwater compliance enforcement, and state energy policies governing natural gas infrastructure for data centers."
+    },
+    {
+      "behind": "Win Virginia (WinVA), a PAC founded in 2017 by business and technology leaders Shashikant (\"Shashi\") and Margaret Gupta; major documented donors include commercial real estate investor Edward Hart Rice, tech billionaire Reid Hoffman, Albert J. Dwoskin, the Guptas, and Frederick Schaufeld.",
+      "funder_id": "funder-626f00265f",
+      "gaps_or_uncertainty": "No 2023–2026 news articles specifically about WinVA were found (the most recent retrieved news item is from 2017); classified as cause group / multi-issue rather than party-candidate because it is an independent donor-funded PAC outside formal party or legislative caucus committees, though its sole focus is electing Democratic General Assembly majorities.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "WinVA",
+      "news": [
+        {
+          "date": "2017-06-30",
+          "headline": "Tom Perriello joins Win Virginia PAC as CEO",
+          "outlet": "Augusta Free Press",
+          "summary": "Augusta Free Press reported that former congressman Tom Perriello became CEO of Win Virginia PAC shortly after its 2017 launch to build Democratic legislative majorities in the General Assembly.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnbuheR3tgMAfIZD7DnKLmsd-ckWSqwmHakYvRZWcmlY_CWucdHqZgAeORyxsq8ethB-NnClRI8d3WJDNdQKSk_GjO8Wkp9m8Sc7KX7fhV8IViJs6tF05fmIk5exfzPXPP3Oja8pYPTYfAVK622aGTy5FdVaa2Wa2oDvctyLSR4OM="
+        }
+      ],
+      "own_case": "Win Virginia states that it aims to build and protect Democratic majorities in the Virginia General Assembly using performance-based funding metrics, data-driven targeting, and candidate mentoring.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeqzzyr-dxtL4jFZTje8ucbHmwN2JomttaHOndMwEiHRDvnuoSvtx8nmlH4Ouh9bm_Y3uZ1GPxrrokessfk6O9flJnb_Bt8adIIbbRI1mTCNk=",
+      "profile": "WinVA (Win Virginia / WinVirginia) is a Virginia Democratic-aligned political action committee established in 2017 by Shashikant and Margaret Gupta to recruit, train, and fund Democratic candidates for the Virginia General Assembly.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUa1nZ1hFZMqWDj9M2FohqPCSTWod6VVejkZ-brzSbPFO8wzxG2MeSQsugHy1nh1b74--q-nrHoJ_1VlLmnYWTk260RcIMXTYqfP6rLRwkeD251t_kUQb8MsfhfM8XkhOr8AuTNn7DnC8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeqzzyr-dxtL4jFZTje8ucbHmwN2JomttaHOndMwEiHRDvnuoSvtx8nmlH4Ouh9bm_Y3uZ1GPxrrokessfk6O9flJnb_Bt8adIIbbRI1mTCNk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMlnOPgd_3AYVqavASxky3-6WmKp6dCIMrVa9SFWaiiUMeZZ_5tA30Fhfr6t4OfA_TPiwo5n32OUX1kNmBgatxOZhtGfZeUPDXOKJd8-Yx9Q2HePC8o_4lrH6-Gqd8yQC5yWBVIum4to1joSEKbxNSY54="
+      ],
+      "public_debate": [
+        {
+          "point": "InfluenceWatch profiles Win Virginia as a major-donor-backed Democratic PAC heavily funded by real estate investor Edward Hart Rice and tech billionaire Reid Hoffman to contest Virginia legislative races.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMlnOPgd_3AYVqavASxky3-6WmKp6dCIMrVa9SFWaiiUMeZZ_5tA30Fhfr6t4OfA_TPiwo5n32OUX1kNmBgatxOZhtGfZeUPDXOKJd8-Yx9Q2HePC8o_4lrH6-Gqd8yQC5yWBVIum4to1joSEKbxNSY54="
+        }
+      ],
+      "va_stakes": "WinVA has no documented commercial or regulatory business before Virginia agencies; its sole documented Virginia stake is funding Democratic candidates and legislative caucuses to win and hold majorities in the Virginia House of Delegates and State Senate."
+    }
+  ]
+}

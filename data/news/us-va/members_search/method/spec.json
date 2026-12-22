@@ -1,0 +1,10 @@
+{
+  "name": "members_search_news",
+  "date": "2026-12-21",
+  "scope": "All 148 sitting members of the Virginia General Assembly (106 House, 42 Senate)",
+  "raters": "Option A (user-approved 2026-12-21): 1 Antigravity flash search-first news gatherer + URL resolver + 1 Antigravity flash verifier",
+  "writer_batch_size": 6,
+  "checker_batch_size": 15,
+  "handcheck_n": 30,
+  "handcheck_seed": 20261221
+}

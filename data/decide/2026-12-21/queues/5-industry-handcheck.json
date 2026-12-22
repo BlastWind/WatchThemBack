@@ -1,0 +1,988 @@
+{
+ "order": 5,
+ "title": "Industry hand check: 30 published tags and descriptions",
+ "about": "A uniform random sample (fixed seed 20261221) of the 1968 funders published by the description raters (10 of these 30 also carry a published description). Mark each right or wrong; the share marked wrong is the only measured error rate.",
+ "stack": true,
+ "items": [
+  {
+   "id": "hci_funder-756132b925",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Building A Remarkable Virginia",
+     "num": "$395,500 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Real estate (business)",
+     "url": "https://cfreports.elections.virginia.gov/Committee/Index/b232cc95-f6ce-4e57-ad95-50fc92b59274"
+    },
+    {
+     "k": "Behind it",
+     "v": "PAC funded mainly by Comstock Companies, a Reston real-estate developer, and its executives"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-18946d939a",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Jushi Inc PAC",
+     "num": "$161,500 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Tobacco and cannabis (business)",
+     "url": "https://www.nasdaq.com/press-release/jushi-holdings-inc.-opens-sixth-beyond-hellotm-dispensary-in-woodbridge-virginia-2023"
+    },
+    {
+     "k": "Behind it",
+     "v": "PAC of Jushi, a cannabis company"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-abc21a363c",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Omega Protien",
+     "num": "$128,250 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Agriculture and food (business)",
+     "url": "https://Www.wikipedia.org/wiki/Omega_Protein"
+    },
+    {
+     "k": "Behind it",
+     "v": "menhaden fishing and processing company"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-4490db96c4",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "East Coast Amusements, LLC",
+     "num": "$100,000 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Business and professional groups (business)",
+     "url": "https://virginiacraftbeer.com/level-up-how-east-coast-amusements-is-changing-the-brewery-experience/"
+    },
+    {
+     "k": "Behind it",
+     "v": "Richmond-area amusement equipment operator"
+    },
+    {
+     "k": "Description",
+     "v": "A Richmond-area company that installs and maintains arcade games, jukeboxes and similar machines in breweries and bars, sharing the revenue with the venue.",
+     "url": "https://virginiacraftbeer.com/level-up-how-east-coast-amusements-is-changing-the-brewery-experience/"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-4c508be701",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Patria Pac",
+     "num": "$96,000 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Party and candidate groups (party or candidate group)",
+     "url": "https://cfreports.elections.virginia.gov/Committee/Index/43b46a42-0680-441f-8f8e-96715d383668"
+    },
+    {
+     "k": "Behind it",
+     "v": "Republican leadership committee, per VPAP; largest reported giver is Dominion Energy's PAC"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-3464fc1b42",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Crow Family Branch Partnership",
+     "num": "$50,000 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Real estate (business)",
+     "url": "https://www.sourcewatch.org/index.php/Crow_Family_Holdings"
+    },
+    {
+     "k": "Behind it",
+     "v": "family investment partnership within Crow Family Holdings"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-58973714e4",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "American Chemical Council",
+     "num": "$38,000 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Manufacturing and industry (association)",
+     "url": "https://americanchemistry.com/About"
+    },
+    {
+     "k": "Behind it",
+     "v": "trade association of U.S. chemical companies (American Chemistry Council)"
+    },
+    {
+     "k": "Description",
+     "v": "Washington-based trade association of the U.S. chemical industry, founded in 1872 as the Manufacturing Chemists' Association; represents chemical, plastics and chlorine makers.",
+     "url": "https://americanchemistry.com/About"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-5f1a4ec2bc",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "K-VA-T Foods Stores, Inc.",
+     "num": "$30,000 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Retail and hospitality (business)",
+     "url": "https://www.foodcity.com/content/aboutus/"
+    },
+    {
+     "k": "Behind it",
+     "v": "operator of the Food City supermarket chain"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-86aa19ecd5",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Rutter Mills, LLP",
+     "num": "$20,000 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Law, lobbying and consulting (business)",
+     "url": "https://downtownnorfolk.org/go/rutter-mills-llp"
+    },
+    {
+     "k": "Behind it",
+     "v": "law firm in Norfolk, Virginia"
+    },
+    {
+     "k": "Description",
+     "v": "A law firm in Norfolk, Virginia, that handles personal injury cases.",
+     "url": "https://downtownnorfolk.org/go/rutter-mills-llp"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-985017f480",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Presidential Coalition LLC",
+     "num": "$16,000 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Multi-issue and other causes (cause group)",
+     "url": "https://causes.anedot.com/cee3323b1c8e74e942770"
+    },
+    {
+     "k": "Behind it",
+     "v": "527 political organisation affiliated with Citizens United"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-8bcf6fe7b5",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "TRUGreen",
+     "num": "$14,500 \u00b7 tier 1"
+    },
+    {
+     "k": "Industry",
+     "v": "Business and professional groups (business)",
+     "url": "https://www.trugreen.com/local-lawn-care/tennessee/memphis-metro"
+    },
+    {
+     "k": "Behind it",
+     "v": "national lawn care company"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-e65adac0da",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "NEET Midatlantic",
+     "num": "$14,500 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Energy and utilities (business)",
+     "url": "https://www.oca.pa.gov/wp-content/uploads/NEET-MARL-PROJECT-NEET-Statement-No.-2-Pawlowski-Direct-w-exhibits.pdf"
+    },
+    {
+     "k": "Behind it",
+     "v": "subsidiary of NextEra Energy Transmission (NextEra Energy)"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-75cbf04f3c",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "LKQ Corp",
+     "num": "$10,500 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Transportation and automotive (business)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065696/000106569626000012/lkq-20251231.htm"
+    },
+    {
+     "k": "Description",
+     "v": "Distributor of alternative vehicle replacement parts, including aftermarket, recycled and remanufactured collision and mechanical parts, in North America and Europe.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065696/000106569626000012/lkq-20251231.htm"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-d9d03f3f33",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Continental Casualty Company",
+     "num": "$3,250 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Finance and insurance (business)",
+     "url": "https://en.wikipedia.org/wiki/CNA_Financial"
+    },
+    {
+     "k": "Behind it",
+     "v": "CNA Financial's main property and casualty insurer"
+    },
+    {
+     "k": "Description",
+     "v": "Principal property and casualty insurance subsidiary of CNA Financial, which is majority-owned by Loews Corporation.",
+     "url": "https://en.wikipedia.org/wiki/CNA_Financial"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-9e6089c6d1",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "John Edward's Senate Campaign",
+     "num": "$3,000 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Party and candidate groups (party or candidate group)",
+     "url": "https://cfreports.elections.virginia.gov/Report/ReportXML/474447"
+    },
+    {
+     "k": "Behind it",
+     "v": "a candidate's Senate campaign"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-c873f8486b",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Asian American Hotel Owners Association Pac",
+     "num": "$2,500 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Retail and hospitality (association)",
+     "url": "https://aahoa.com/advocacy/government-affairs/about-aahoa-pac"
+    },
+    {
+     "k": "Behind it",
+     "v": "political committee of the Asian American Hotel Owners Association"
+    },
+    {
+     "k": "Description",
+     "v": "Political action committee of the Asian American Hotel Owners Association, a trade association of hotel owners.",
+     "url": "https://aahoa.com/advocacy/government-affairs/about-aahoa-pac"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-fce6237165",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Pro-Choice Virginia d/b/a REPRO Rising Virginia",
+     "num": "$2,500 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Multi-issue and other causes (cause group)",
+     "url": "https://virginiamercury.com/2022/06/09/one-of-virginias-biggest-pro-choice-advocacy-groups-is-preparing-for-a-post-roe-future/"
+    },
+    {
+     "k": "Behind it",
+     "v": "PAC of REPRO Rising Virginia (formerly NARAL Pro-Choice Virginia)"
+    },
+    {
+     "k": "Description",
+     "v": "PAC of REPRO Rising Virginia, formerly NARAL Pro-Choice Virginia, which says it works to protect the right to make reproductive decisions, including legal abortion.",
+     "url": "https://virginiamercury.com/2022/06/09/one-of-virginias-biggest-pro-choice-advocacy-groups-is-preparing-for-a-post-roe-future/"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-134a0ea8ed",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Bristol Myers Squibb",
+     "num": "$2,000 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Health care (business)",
+     "url": "https://www.Wikipedia.org/wiki/Bristol_Myers"
+    },
+    {
+     "k": "Behind it",
+     "v": "pharmaceutical company"
+    },
+    {
+     "k": "Description",
+     "v": "A biopharmaceutical company that develops, makes and sells medicines for cancer, heart disease, immunology and other conditions.",
+     "url": "https://www.Wikipedia.org/wiki/Bristol_Myers"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-182d26c2cf",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Eldon James and Associates",
+     "num": "$1,700 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Law, lobbying and consulting (business)",
+     "url": "https://www.eldonjamesassociates.com/"
+    },
+    {
+     "k": "Behind it",
+     "v": "Virginia lobbying and consulting firm"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-9642e10f02",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Michael J. Self Grain Farms, LLC",
+     "num": "$1,000 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Agriculture and food (business)",
+     "url": "https://farm.ewg.org/top_recips.php?fips=51159&progcode=total&regionname=RichmondCounty%2CVirginia"
+    },
+    {
+     "k": "Behind it",
+     "v": "grain farm"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-a028f5e012",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Cigna Corporation Employee PAC",
+     "num": "$1,000 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Health care (business)",
+     "url": "https://projects.propublica.org/itemizer/committee/C00085316/2022"
+    },
+    {
+     "k": "Behind it",
+     "v": "employee PAC of The Cigna Group"
+    },
+    {
+     "k": "Description",
+     "v": "Employee political action committee of The Cigna Group (formerly Cigna Corporation), a managed health care and health insurance company based in Bloomfield, Connecticut.",
+     "url": "https://projects.propublica.org/itemizer/committee/C00085316/2022"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-4aef8d93b9",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Old Dominion Public Affairs LLC",
+     "num": "$1,000 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Law, lobbying and consulting (business)",
+     "url": "https://www.vpap.org/lobbying/firm/319770"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-6e4f335b6b",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Waterford Reservation LLC",
+     "num": "$1,000 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Retail and hospitality (business)",
+     "url": "https://www.waterfordreservations.com/about-us"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-0fb9f802d6",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Lawn Beautician Inc.",
+     "num": "$1,000 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Business and professional groups (business)",
+     "url": "https://www.thebluebook.com/iProView/801903/a-lawn-beautician/subcontractors/"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-1cd9a2101e",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Virginia Asian American Store PAC",
+     "num": "$1,000 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Retail and hospitality (association)",
+     "url": "https://cfreports.elections.virginia.gov/Committee/Index/a23cf22e-ff3d-4b1c-88c6-541e04504103"
+    },
+    {
+     "k": "Behind it",
+     "v": "PAC of the Virginia Asian American Store Owners Association"
+    },
+    {
+     "k": "Description",
+     "v": "The political action committee of an association of Asian American store owners in Virginia. Its large contributions come mostly from convenience-store, gaming and skill-game companies.",
+     "url": "https://cfreports.elections.virginia.gov/Committee/Index/a23cf22e-ff3d-4b1c-88c6-541e04504103"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-106d624453",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Aegis Agency LLC - General",
+     "num": "$500 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Finance and insurance (business)",
+     "url": "https://lantern.llc/b/aegis-agency-fredericksburg/book"
+    },
+    {
+     "k": "Behind it",
+     "v": "independent insurance agency"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-43f439ca56",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Chiropactic Political Action Committee",
+     "num": "$500 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Health care (association)",
+     "url": "https://www.vpap.org/committees/319379/chiropractic-pac-of-virginia/"
+    },
+    {
+     "k": "Behind it",
+     "v": "PAC of Virginia chiropractors; the Virginia Chiropractic Association is its largest donor"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-b751216335",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Atlantic Land and Development Company LLC",
+     "num": "$500 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Real estate (business)",
+     "url": "https://cfreports.elections.virginia.gov/Report/ScheduleA/105515"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: no page)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-f9b11176dd",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Asian American Action Fund - Virginia",
+     "num": "$200 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Multi-issue and other causes (cause group)",
+     "url": "https://bluevoterguide.org/endorser-org/Asian_American_Action_Fund/VA/2287"
+    },
+    {
+     "k": "Behind it",
+     "v": "Virginia committee of the Asian American Action Fund"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hci_funder-96e413fa82",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Virginia Federation of Republican Women (VFRW)",
+     "num": "$200 \u00b7 tier 2"
+    },
+    {
+     "k": "Industry",
+     "v": "Party and candidate groups (party or candidate group)",
+     "url": "https://www.nfrw.org/news/ArtMID/10689/ArticleID/1962/Virginia-Republican-Women-Celebrate-Centennial-of-Congressional-Passage-of-19th-Amendment"
+    },
+    {
+     "k": "Behind it",
+     "v": "state affiliate of the National Federation of Republican Women"
+    },
+    {
+     "k": "Description",
+     "v": "not published (rater 2: partly)"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  }
+ ]
+}

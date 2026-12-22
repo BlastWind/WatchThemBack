@@ -1,0 +1,246 @@
+{
+  "batch": 44,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 77169,
+    "output_tokens": 26744,
+    "cache_read_tokens": 191922,
+    "total_tokens": 295835
+  },
+  "funders": [
+    {
+      "behind": "Virginia Assisted Living Association (VALA), a statewide trade association representing licensed assisted living and memory care facilities; top PAC donors tracked on VPAP include senior living operators such as Sunrise Senior Living, Brookdale Senior Living, and Commonwealth Assisted Living.",
+      "funder_id": "funder-19dd5fb036",
+      "gaps_or_uncertainty": "The reported filing name \"Virginia Assisted Associated Living PAC\" appears to be a minor wording variant/clerical error for the Virginia Assisted Living Association PAC (VALA PAC / Va Assisted Living Assn Committee). Exact 2024–2026 recipient breakdowns for the $46,700 total were not retrieved in full from search summaries.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Virginia Assisted Associated Living PAC",
+      "news": [
+        {
+          "date": "2026-11-11",
+          "headline": "Virginia JLARC review finds assisted living costs increasingly unaffordable for seniors",
+          "outlet": "13News Now",
+          "summary": "A November 2026 JLARC review found roughly 80% of older Virginians cannot afford private-pay assisted living and most facilities decline state Auxiliary Grant recipients due to low reimbursement caps.",
+          "url": "https://www.13newsnow.com/article/life/virginia-jlarc-review-finds-assisted-living-costs-increasingly-unaffordable-for-seniors/291-193f7383-755d-40c9-b2e7-bb90e4e05fa5"
+        }
+      ],
+      "own_case": "The Virginia Assisted Living Association argues that Virginia's Auxiliary Grant reimbursement cap (around $2,130 per month) falls far below actual care and operating costs, and urges the General Assembly to expand and raise Auxiliary Grant payments while addressing workforce and licensing burdens.",
+      "own_case_url": "https://www.valainfo.org/webinars",
+      "profile": "The political action committee of the Virginia Assisted Living Association (VALA), a trade organization representing licensed assisted living and memory care communities across Virginia. The PAC pools funds from senior living operators, administrators, and corporate partners to support state political candidates.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/147367/va-assisted-living-assn/",
+        "https://www.vpap.org/lobbying/client/147367-va-assisted-living-assn/",
+        "https://www.valainfo.org/"
+      ],
+      "public_debate": [
+        {
+          "point": "JLARC's 2026 review reported that roughly two-thirds of Virginia assisted living facilities do not accept Auxiliary Grant recipients, leaving only about 10% of assisted living residents supported by the program while median private-pay rates approach $7,000 per month.",
+          "source_name": "Virginia Joint Legislative Audit and Review Commission (via VACo)",
+          "source_type": "watchdog",
+          "url": "https://www.vaco.org/county-connections/jlarc-reviews-assisted-living-and-in-home-care-for-older-adults-proposes-changes-to-auxiliary-grant/"
+        }
+      ],
+      "va_stakes": "VALA retains lobbyists (including Cozen O'Connor) to lobby the Virginia General Assembly, Department of Social Services, and Department of Health Professions on assisted living facility licensing, staffing, and workforce rules. Its central legislative and budget priority is increasing state Auxiliary Grant reimbursement rates for low-income seniors and adults with disabilities."
+    },
+    {
+      "behind": "Roanoke Gas Company, a regulated natural gas distribution utility, and its parent holding company RGC Resources, Inc. (NASDAQ: RGCO), which is also a minority partner in the Mountain Valley Pipeline joint venture.",
+      "funder_id": "funder-f52889d1b1",
+      "gaps_or_uncertainty": "The campaign finance filing misspells \"Committee\" as \"Committe.\" Exact 2024–2026 PAC recipient breakdowns and individual contributor lists to the PAC were not retrieved from search summaries.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Roanoke Gas Political Action Committe",
+      "news": [
+        {
+          "date": "2026-01-06",
+          "headline": "Roanoke Gas seeks rate increase",
+          "outlet": "Cardinal News",
+          "summary": "Citing inflation, Roanoke Gas sought a base rate increase projected to add $4.22 per month to a typical residential bill, with interim rates taking effect January 1, 2026, pending State Corporation Commission review.",
+          "url": "https://cardinalnews.org/2026/01/06/roanoke-gas-seeks-rate-increase/"
+        },
+        {
+          "date": "2024-10-23",
+          "headline": "Roanoke Gas rate increase closer to approval",
+          "outlet": "Cardinal News",
+          "summary": "Roanoke Gas and State Corporation Commission staff filed a proposed compromise for a base rate hike adding roughly $4.02 to a typical monthly residential bill (later finalized in April 2025 at $4.08 million in added annual revenue).",
+          "url": "https://cardinalnews.org/2024/10/23/roanoke-gas-rate-increase-closer-to-approval/"
+        },
+        {
+          "date": "2024-03-18",
+          "headline": "Roanoke Gas seeks rate increase as business expenses rise",
+          "outlet": "Cardinal News",
+          "summary": "Roanoke Gas filed for its second base rate increase in under two years with the State Corporation Commission, citing inflation in wages, insurance, and financing costs.",
+          "url": "https://cardinalnews.org/2024/03/18/roanoke-gas-seeks-rate-increase-as-business-expenses-rise/"
+        }
+      ],
+      "own_case": "Roanoke Gas argues that periodic SCC base rate adjustments are required to cover inflationary operating, maintenance, and capital costs, and that connecting to the Mountain Valley Pipeline supports new customer growth and regional business park development.",
+      "own_case_url": "https://cardinalnews.org/2026/06/15/chamber-leaders-at-2-mvp-is-a-regional-asset-mvp-boost-will-be-too/",
+      "profile": "The political action committee affiliated with Roanoke Gas Company, an investor-owned natural gas utility serving the Roanoke Valley and surrounding southwest Virginia communities as the primary subsidiary of RGC Resources, Inc. (the filing omits the final \"e\" in \"Committe\").",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/141592-roanoke-gas-co/bills/?year=2022&issue=29",
+        "https://www.roanokegas.com/wp-content/uploads/2026/03/Annual-Report-2025_FINAL.pdf",
+        "https://www.mvpboost.info/"
+      ],
+      "public_debate": [
+        {
+          "point": "Energy and Policy Institute reporting examines how regulated Virginia utilities deploy lobbying and trade association spending and tracks legislative efforts to prevent utilities from passing political and lobbying expenses onto ratepayers.",
+          "source_name": "Energy and Policy Institute",
+          "source_type": "watchdog",
+          "url": "https://energyandpolicy.org/virginia-bill-would-bar-utilities-from-charging-customers-for-politics-joining-other-states/"
+        },
+        {
+          "point": "DeSmog documents natural gas utility and coalition advocacy in Virginia aimed at expanding gas infrastructure and opposing state decarbonization mandates.",
+          "source_name": "DeSmog",
+          "source_type": "watchdog",
+          "url": "https://www.desmog.com/your-energy-america/"
+        }
+      ],
+      "va_stakes": "Roanoke Gas and RGC Resources lobby the Virginia General Assembly (via company executives and retained firm Lindl Corp) on natural gas infrastructure, permitting, and underground utility prevailing-wage legislation. Before the Virginia State Corporation Commission, Roanoke Gas regularly pursues base rate increases (including a $4.08 million hike finalized in April 2025 and Case No. PUR-2025-00209 filed in December 2025), SAVE Act pipe-replacement riders, and renewable natural gas cost recovery, while parent RGC Resources holds an ownership stake in the Mountain Valley Pipeline."
+    },
+    {
+      "behind": "Holcomb Law, P.C., a private Hampton Roads law firm founded by attorney and retired U.S. Navy pilot Wayne E. Holcomb; his wife, Colleen Holmes Holcomb, is an attorney with the firm, former Eagle Forum president (2020–2022), former Virginia lobbyist, and 2019 Republican House of Delegates candidate (District 91).",
+      "funder_id": "funder-3bd05f8acb",
+      "gaps_or_uncertainty": "VPAP records show Holcomb Law PC gave $51,899 cumulatively to Holcomb for Delegate - Colleen, including $15,600 on October 6, 2025, before that committee became inactive; the remaining recipients making up the $46,174 reported for 2024–2026 (and whether any family or political link exists with Virginia Beach Sheriff Rocky Holcomb) were not confirmed in search results.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Holcomb Law",
+      "news": [],
+      "own_case": "Holcomb Law presents itself publicly as a regional Hampton Roads family law, mediation, and defense firm rather than a public-policy advocacy group, and has no documented public policy statements on Virginia legislation.",
+      "own_case_url": "",
+      "profile": "Holcomb Law, P.C. is a private Hampton Roads law firm founded in 2010 with offices in Newport News, Hampton, Yorktown, and Virginia Beach, focusing on family law, military divorce, estate planning, mediation, and criminal/traffic defense.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/331762/holcomb-for-delegate-colleen/",
+        "https://www.vpap.org/committees/331762/donor/280513/",
+        "https://profiles.superlawyers.com/virginia/newport-news/lawyer/wayne-e-holcomb/36e2fba8-a418-4142-9b6d-1640bbb017e3.html"
+      ],
+      "public_debate": [],
+      "va_stakes": "Public records indicate Holcomb Law, P.C. does not operate as a registered Richmond lobbying firm, and no specific Virginia bill or state regulatory proceeding tied to its legal practice is documented in public sources. On VPAP, the firm's main documented political role is funding Colleen Holcomb's House of Delegates campaign committee (including $15,600 in October 2025)."
+    },
+    {
+      "behind": "Joint venture led by operator EQT Corporation (which acquired Equitrans Midstream in 2024), alongside joint-venture partners NextEra Energy, Con Edison, AltaGas, and RGC Resources (parent of Roanoke Gas).",
+      "funder_id": "funder-05ece5fa23",
+      "gaps_or_uncertainty": "The campaign finance filing misspells \"Pipeline\" as \"Pipleline.\" Exact recipient-by-recipient breakdown of the $46,000 in 2024–2026 contributions was not retrieved from search summaries.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Mountain Valley Pipleline LLC",
+      "news": [
+        {
+          "date": "2026-07",
+          "headline": "DEQ suspends MVP compressor station permit",
+          "outlet": "WVTF",
+          "summary": "Virginia environmental regulators temporarily suspended processing of the air permit for the proposed Swann Compressor Station in Montgomery County over conflicts between county site letters and the county's opposition before FERC.",
+          "url": "https://www.wvtf.org/news/2026-07-03/deq-suspends-mvp-compressor-station-permit"
+        },
+        {
+          "date": "2025-11",
+          "headline": "MVP Boost Project draws opposition and support, as deadline nears to comment to FERC",
+          "outlet": "WVTF",
+          "summary": "Local public meetings and FERC comment deadlines sparked organized resident opposition and industry support regarding the proposed MVP Boost compressor station in Elliston, Montgomery County.",
+          "url": "https://www.wvtf.org/news/2025-11-25/first-deadline-to-comment-on-mvp-compressor-station-in-elliston-is-nov-26"
+        },
+        {
+          "date": "2025-10",
+          "headline": "MVP asks federal government for permission to build a new gas compressor station in Montgomery County",
+          "outlet": "WVTF",
+          "summary": "Mountain Valley Pipeline developers formally applied to FERC in October 2025 to expand capacity by 600,000 dekatherms per day and build a new compressor station in Montgomery County.",
+          "url": "https://www.wvtf.org/news/2025-10-24/mvp-asks-federal-government-for-permission-to-build-a-new-gas-compressor-station-in-montgomery-county"
+        },
+        {
+          "date": "2025-07",
+          "headline": "Mountain Valley Pipeline weighs possible expansion, new Virginia compressor station",
+          "outlet": "Cardinal News",
+          "summary": "Reporting detailed early plans for the MVP Boost expansion to raise pipeline throughput by roughly 25–30% by upgrading West Virginia compression and constructing a new Virginia compressor station.",
+          "url": "https://cardinalnews.org/2025/07/25/mountain-valley-pipeline-weighs-possible-expansion-new-virginia-compressor-station/"
+        }
+      ],
+      "own_case": "Mountain Valley Pipeline, LLC and its joint-venture partners argue that the mainline and the MVP Boost expansion are necessary to supply growing natural gas demand from utilities, power generation, and industrial customers across the Mid-Atlantic and Southeast.",
+      "own_case_url": "https://www.mvpboost.info/",
+      "profile": "Mountain Valley Pipeline, LLC (misspelled \"Pipleline\" in the campaign finance filing) is the joint-venture entity that owns and operates the 303-mile Mountain Valley Pipeline carrying natural gas from West Virginia into Pittsylvania County, Virginia, which entered commercial service in June 2024.",
+      "profile_sources": [
+        "https://cardinalnews.org/2025/07/25/mountain-valley-pipeline-weighs-possible-expansion-new-virginia-compressor-station/",
+        "https://www.mvpboost.info/",
+        "https://www.vpap.org/donors/344418-mountain-valley-pipeline/"
+      ],
+      "public_debate": [
+        {
+          "point": "Sierra Club and allied environmental organizations criticized FERC's November 2026 approval of the MVP Boost certificate while the Virginia DEQ air permit for the Swann Compressor Station remained unresolved.",
+          "source_name": "Sierra Club Virginia Chapter",
+          "source_type": "watchdog",
+          "url": "https://www.sierraclub.org/press-releases/2026/11/ferc-approves-mvp-boost-despite-documented-harm-and-missing-state-permit"
+        },
+        {
+          "point": "In December 2025, the Montgomery County Board of Supervisors voted formally to oppose the proposed Swann Compressor Station before FERC, citing environmental, safety, and emergency-access concerns.",
+          "source_name": "Montgomery County Board of Supervisors (via Cardinal News)",
+          "source_type": "public-comment",
+          "url": "https://cardinalnews.org/2025/12/19/then-now-mountain-valley-pipeline-moves-ahead-with-montgomery-county-compressor-station/"
+        },
+        {
+          "point": "Commenters on r/Virginia criticized Virginia DEQ fines against MVP for recurring erosion and sediment control violations as too small to deter water-quality infractions.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1ebtvxk/virginia_fines_mountain_valley_pipeline_for/"
+        }
+      ],
+      "va_stakes": "Mountain Valley Pipeline, LLC and its partners face major Virginia regulatory proceedings and legislative debates over pipeline permitting, state water-quality enforcement, and critical-infrastructure rules: it is seeking a Virginia DEQ air permit for the proposed Swann Compressor Station in Montgomery County under its FERC-approved MVP Boost expansion, advancing the MVP Southgate extension (which received DEQ water permits in January 2026) from Pittsylvania County into North Carolina, and addressing ongoing DEQ erosion and sediment compliance reviews."
+    },
+    {
+      "behind": "Northern Virginia Electric Cooperative (NOVEC), a member-owned, not-for-profit electric distribution cooperative governed by an elected board of member-directors and led by President and CEO Kristen Senechal.",
+      "funder_id": "funder-6dbf91c362",
+      "gaps_or_uncertainty": "Exact 2024–2026 campaign recipients for NOVEC's $45,500 total (and whether contributions were made by a NOVEC-affiliated PAC or the cooperative itself) were not retrieved in search summaries.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Novec",
+      "news": [
+        {
+          "date": "2026-11-01",
+          "headline": "NOVEC Hikes Rates Again, Adds $13 a Month as Data Centers Drain the Grid",
+          "outlet": "Hoodline",
+          "summary": "NOVEC implemented a November 2026 rate increase combining a Power Cost Adjustment jump and a 5% distribution charge hike—adding about $13.35 per month for a 1,000 kWh residential bill—amid rising PJM wholesale capacity prices and regional data center load growth.",
+          "url": "https://hoodline.com/2026/11/novec-hikes-rates-again-adds-13-a-month-as-data-centers-drain-the-grid/"
+        }
+      ],
+      "own_case": "NOVEC states that it has a legal obligation to serve locally approved projects, passes wholesale power costs through without profit, and shields residential members from data center subsidies by directly assigning over $1.7 billion in dedicated substation and grid infrastructure costs to large-load customers.",
+      "own_case_url": "https://www.novec.com/About_NOVEC/PCA-Power-Cost-Adjustment.cfm",
+      "profile": "Northern Virginia Electric Cooperative (NOVEC) is a member-owned, not-for-profit electric distribution cooperative serving Northern Virginia customers across parts of Loudoun, Prince William, Fairfax, Fauquier, Stafford, and Clarke counties.",
+      "profile_sources": [
+        "https://www.novec.com/About_NOVEC/upload/2026-Annual-Report-forweb-compressed.pdf",
+        "https://www.newsfromthestates.com/article/now-what-heck-do-we-do-about-data-centers",
+        "https://www.novec.com/About_NOVEC/upload/2024-2025_AR_PoweringProgress-compressed.pdf"
+      ],
+      "public_debate": [
+        {
+          "point": "The Piedmont Environmental Council and allied conservation groups warn that rapid data center expansion in NOVEC and Dominion service territories is driving rushed substation and transmission approvals and raising cost-shifting and emissions concerns because electric cooperatives remain largely exempt from Virginia Clean Economy Act mandates.",
+          "source_name": "Piedmont Environmental Council (PEC)",
+          "source_type": "watchdog",
+          "url": "https://www.pecva.org/our-work/energy-matters/data-centers-energy-demand/data-center-news/?_page=70"
+        },
+        {
+          "point": "Residents on r/nova express frustration over rising electricity bills and PJM capacity auction spikes, questioning whether data center load growth is driving up costs for everyday Northern Virginia ratepayers.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/nova/comments/1m6fxj4/anyone_elses_electricity_bill_double_this_month/"
+        }
+      ],
+      "va_stakes": "NOVEC serves nearly 80 data center accounts in Northern Virginia and purchases most of its wholesale power from the PJM market while remaining largely exempt from Virginia Clean Economy Act renewable mandates. It faces General Assembly debates over data center ratepayer cost-allocation and oversight, local and state approvals for new substations (such as Diamond Hill and Arcola), and State Corporation Commission rate filings including a 2024 residential rate rebalancing and November 2026 distribution and Power Cost Adjustment hikes."
+    },
+    {
+      "behind": "Blue Ridge Beverage Company, Inc., a privately held, family-owned beverage wholesaler led by President and CEO Jacqueline Archer and the Archer family.",
+      "funder_id": "funder-789ad3ef90",
+      "gaps_or_uncertainty": "No independent 2024–2026 news reporting covering Blue Ridge Beverage's Virginia political spending or lobbying was found beyond VPAP records, trade-association legislative summaries, and an August 2025 Campbell County facility relocation announcement; exact 2024–2026 recipient breakdowns for the $45,138 total were not retrieved.",
+      "industry": "alcohol",
+      "kind": "business",
+      "name": "Blue Ridge Beverage CO, Inc.",
+      "news": [],
+      "own_case": "Through the Virginia Beer Wholesalers Association, Blue Ridge Beverage and fellow independent distributors argue that Virginia's three-tier distribution system and franchise protections support family-owned local businesses, orderly alcohol regulation, and strict regulatory parity for hemp-derived and THC-infused beverages.",
+      "own_case_url": "https://vbwa.org/q12026/",
+      "profile": "Blue Ridge Beverage Company, Inc. is a family-owned beverage distributor headquartered in Salem, Virginia, with operations across Southwest and Central Virginia distributing beer, wine, cider, hard seltzers, and non-alcoholic beverages.",
+      "profile_sources": [
+        "https://www.blueridgebeverage.com/",
+        "https://www.vpap.org/vendors/113757-blue-ridge-beverage-co-salem/",
+        "https://vbwa.org/a-strong-and-unified-voice-in-a-changing-regulated-marketplace/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Blue Ridge Beverage participates on the board and legislative committee of the Virginia Beer Wholesalers Association and contributes to the Virginia Wine Wholesalers Association and Virginia Beverage Association. Its documented Virginia policy stakes before the General Assembly and the Virginia Alcoholic Beverage Control Authority center on preserving Virginia's three-tier alcohol distribution system, distributor franchise protections, beverage taxation, tied-house licensing rules, and proposed retail cannabis and THC-infused beverage regulations."
+    }
+  ]
+}

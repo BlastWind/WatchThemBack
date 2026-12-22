@@ -1,0 +1,324 @@
+{
+  "batch": 39,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 81856,
+    "output_tokens": 33423,
+    "cache_read_tokens": 190812,
+    "total_tokens": 306091
+  },
+  "funders": [
+    {
+      "behind": "AT&T Inc., the Dallas-based telecommunications corporation, via its employee-funded federal PAC (AT&T Inc. Employee Federal Political Action Committee, FEC C00109017) and registered corporate lobbying in Virginia. (Note: FEC lead C00377044 is AT&T's separate Ohio employee PAC.)",
+      "funder_id": "funder-87d4b05df2",
+      "gaps_or_uncertainty": "The FEC Ohio employee PAC registry lead (C00377044) is Ohio-specific rather than Virginia-focused. While VPAP tracks AT&T corporate lobbying and campaign/vendor records, exact 2024–2026 Virginia candidate recipient totals under the aggregated 'AT & T' label and specific AT&T positions on individual General Assembly bills beyond wireless permitting (HB 277) were not itemized in search summaries. No Virginia-specific watchdog or r/Virginia public debate items on AT&T's state political activity were found.",
+      "industry": "technology-media",
+      "kind": "business",
+      "name": "AT & T",
+      "news": [
+        {
+          "date": "2026-04-14",
+          "headline": "Virginia Enacts Law to Streamline Wireless Infrastructure Upgrades",
+          "outlet": "Broadband Breakfast",
+          "summary": "Virginia enacted HB 277 limiting local governments from denying minor wireless facility modifications, following testimony on carrier coverage gaps including AT&T, Verizon, and T-Mobile.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDCNZz0wIe8gnNJSrW0tVlBFOb62uA9KI2sIINo4AxSHpS3CYDuQxp8WRYyU3RjgC0cV2rq0u07ucQvF1qqg2R5xVBkFgwY1mxcMDBwjtvvOh_oOkjyLCn8bWZhS1Ta-OBvAJEsOvtFobXWPYsGFJwPnA_VAlB27LRc9Pc7vIplIlBp6auzGucOKljXuxRbBVR55eUMW2eHw=="
+        },
+        {
+          "date": "2026-12",
+          "headline": "AT&T to Pay $59M in Data Breach Settlements With 42 States",
+          "outlet": "VitalLaw",
+          "summary": "A bipartisan coalition of 42 state attorneys general, including Virginia, reached a $59 million settlement with AT&T in December 2026 over 2019 and 2024 customer data breaches.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQPgjEze5oLT64Tj9g8wsvWR0tX-aX-lRm72TL3O2Cw4pry3Srp13pWV0Pqn8Kz6B4vaiIUtydFeOfOTUnFEqVhLv31Vn1Rh7a0VJ7foniMKGb7HztBd8i2WuJh05X0IBO_613kmA_r8qWbFvEg_mmoHycgBU4PiKlyue1BUCxq5aCx_rVaaBwIo40NWUm6jB86PEqYz8AxdjDQsbvb9NNdAXZ5HOdgnUEg2Tm7tEL0yyeQjc="
+        }
+      ],
+      "own_case": "AT&T highlights its network investments in wireless and fiber connectivity and states in its semi-annual Political Engagement Reports that its employee PAC and lobbying follow transparent governance and bipartisan public-policy engagement.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUZ7rWHyvD4mWR6nFMG91QwpAdguzJlRysn_ThHeHpjbUAHfwQYP62QzXJKPgdbUbFzcFXtk2fh97gQoGe4FrpEFrWzy1OycIplzE60QUWva13uwqeUhvcRdKOPuVEdMkNt1xB8RviSDGJ5cr8D7J_AGQJjrkZVED-rrwzV60faCOkn3KROsfinOoy",
+      "profile": "AT&T Inc. is a major U.S. wireless, fiber broadband, and wireline telecommunications company whose Virginia political footprint combines employee-funded federal PAC contributions (C00109017) and registered corporate lobbying in Richmond.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbZJrO08G3JSBDKqrIWXtnzWpTIdsKuEou3KGcbY1W8vS0aWsWkPFYvYk1FnYafuvP6_g53B0LTTOps1LqqC3h-X4tHX1aP6N5mch4SpAChxX2GMOzPV09KebDBoZAh3kVGns=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5wygZjHNCDMvy4HuaT5JPzjtVym34slrpZknlmjDj345jDaU_2r3lwpx8znP7ZoZcbBHfzlllC9TipvFQw_QJ9vYaKkAY1s2rv1CnG-rHFqjfNAOKZQtgDMRzJpBr_qolnJ4i",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDCNZz0wIe8gnNJSrW0tVlBFOb62uA9KI2sIINo4AxSHpS3CYDuQxp8WRYyU3RjgC0cV2rq0u07ucQvF1qqg2R5xVBkFgwY1mxcMDBwjtvvOh_oOkjyLCn8bWZhS1Ta-OBvAJEsOvtFobXWPYsGFJwPnA_VAlB27LRc9Pc7vIplIlBp6auzGucOKljXuxRbBVR55eUMW2eHw=="
+      ],
+      "public_debate": [],
+      "va_stakes": "Documented Virginia legislative and regulatory stakes include wireless infrastructure permitting (such as HB 277, enacted in April 2026 to restrict local denials of qualifying wireless facility modifications), State Corporation Commission dockets on wireline corporate restructuring and broadband pole attachments, and state consumer-protection enforcement following the December 2026 multistate data-breach settlement."
+    },
+    {
+      "behind": "Political action committee (PAC-19-01031) of the Prince William Chamber of Commerce, overwhelmingly bankrolled among its top VA donors by gaming operator Churchill Downs Incorporated ($166,000, operator of The Rose Gaming Resort / Rosie's in Dumfries), alongside housing and developer donors Metro Virginia PAC ($10,000) and Robin Garcia / Mike Garcia Homes ($10,000), cannabis retailer East Coast Collective ($10,000), and Washington Gas Light Company PAC ($3,000).",
+      "funder_id": "funder-7415552631",
+      "gaps_or_uncertainty": "Churchill Downs's $166,000 top-donor figure reflects cumulative VA filings and exceeds the PAC's $53,500 2024–2026 contribution total noted in the batch prompt (likely reflecting multi-cycle receipts, operating expenses, or non-candidate spending). Exact candidate-by-candidate endorsement and disbursement lists for PAC-19-01031 in 2024–2026 were not retrieved in full.",
+      "industry": "business-professional",
+      "kind": "association",
+      "name": "Prince William Chamber PAC",
+      "news": [
+        {
+          "date": "2025-09-12",
+          "headline": "Chamber Shake-Up: Monroe Steps Down, Snare Takes Over Amid Past Controversy",
+          "outlet": "Potomac Local News",
+          "summary": "Newly appointed Prince William Chamber of Commerce Board Chair Jinnae Monroe resigned days into her term amid internal leadership tensions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqGOclMa_JEd54ODC_qf5tIEv2T9RlCCtmGgJY50O8VbijQ_lm5o1pSwXSty35Cwjl0V0gYKcE40ZC8H40kreQTnHNF24jDaaTL2RNsLqAGjqcRnyrxSzUbrxSmU8eQA1T1j9ZtTCriaLIovKhWUohDie8rbRx6u8gbw=="
+        },
+        {
+          "date": "2026-01-12",
+          "headline": "Prince William Chamber CEO Robert Sweeney to Depart After Leadership Investigation",
+          "outlet": "Potomac Local News",
+          "summary": "Longtime Prince William Chamber of Commerce CEO Bob Sweeney announced his departure in early 2026 following a leadership investigation tied to workplace and board turnover.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6L3b4fAskhoSCRto-AoQ-oYPDcUcBrZcwmb3RJRsECB1oLLR6TTou5U2n758vQyi-eOoy_selgkhORGoLVwGh-BtM93OGQLQ5IV3bChNgqU4y_wmudXRt3IDla02F33F8mR5OnkqsjaX9Uqu2KFCRrMcYgZtHxVsYlmHGnTWOTNinYXYDcDbA-t8EQU3mDqo8hvi0wOJUta1i1FTmsKe_P8n0xuIIgRl2Qv59VQiwUfc="
+        }
+      ],
+      "own_case": "The Prince William Chamber of Commerce argues that data centers and major commercial developments such as Churchill Downs's The Rose Gaming Resort generate vital local tax revenue, jobs, and school funding for Prince William County.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe4q3D9oQo5G9G1DrWZQVLMWTM0JKevpQpidqOcT0DEEh76thdCM93S94VtC8BKycX0p_G7Tg721jMLNR-rGEkpeM8w1hQvJXeLySmniGg1c4t6ARxFNN5S_xG2RFYLMu0HlmJd85_Hz8nOzoMFdD0bdWKiY_59WEaLlswkglH9t_sgZ8kPyj3HxkuSAQhA-5iukwF-kJMsk3MAQoC25i0S-TK2Q==",
+      "profile": "Prince William Chamber PAC (PAC-19-01031) is the state political action committee of the Prince William Chamber of Commerce, a Northern Virginia business association whose largest documented PAC donor is gaming operator Churchill Downs Incorporated.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjX4BmYDE9fcLuqr3zQIkNSjHo6LQ31DBPIpayHc7DUnRUXeAUG2dz4WoZJEmzDWEqVNC-qv7aiVEWa1TdCvosZvzwDf6tfl7ySrDV3zKtzfzP9YlpSTntv7yXCASmPQK8O4d6bDLpZ_-NVJUj1acoer6x7r6iKNg=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe4q3D9oQo5G9G1DrWZQVLMWTM0JKevpQpidqOcT0DEEh76thdCM93S94VtC8BKycX0p_G7Tg721jMLNR-rGEkpeM8w1hQvJXeLySmniGg1c4t6ARxFNN5S_xG2RFYLMu0HlmJd85_Hz8nOzoMFdD0bdWKiY_59WEaLlswkglH9t_sgZ8kPyj3HxkuSAQhA-5iukwF-kJMsk3MAQoC25i0S-TK2Q==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqWc6qyT75SNkhzOylYuVZt6OScwAMfGf3euNTVyv1-ncgxUb1dwkbXjCHRpd5I55r-CpiD1jv3XUzlTqQ0qN5gr9Z7Jf0ROHlXPh3wi2HDTtn9zNb3vZjWa0urZH1"
+      ],
+      "public_debate": [
+        {
+          "point": "Citizen coalition Protect Prince William County argues that pro-development county supervisors and local business advocates prioritize data center and developer interests over residential noise, power-grid, and environmental concerns.",
+          "source_name": "Protect Prince William County",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpeC1FxhRGXtRtJ9E1tjNCoTVqVu0Hc2FHPXv6feyCQ5VqY7ddMVBPjo71oaJWbfWyN5xiJ4pol5PJVcRG8jNBB-8CAFnEKkFue0iwibd87h3kt8cnpezNIaSXBn2ZWXsvi6z4Ohkc6oUiCWbLOVj5AEQ="
+        }
+      ],
+      "va_stakes": "Documented Virginia policy stakes center on defending data center expansion and opposing stricter zoning buffers and Special Use Permit restrictions in Prince William County, alongside supporting local hospitality and gaming development including Churchill Downs's The Rose Gaming Resort in Dumfries, whose general manager sits on the Chamber's board."
+    },
+    {
+      "behind": "Communications Workers of America (CWA), the national labor union representing telecommunications, media, higher-education, and public-service workers, funded by voluntary member contributions to its federal Political Contributions Committee (FEC C00002089).",
+      "funder_id": "funder-8cd83b2a11",
+      "gaps_or_uncertainty": "Exact 2024–2026 Virginia state vs. federal contribution splits between federal CWA-COPE PCC (C00002089) and state affiliate Communication Workers of America - Cope VA on VPAP were not itemized in search summaries. No Virginia-specific third-party watchdog or r/Virginia discussion evaluating CWA-COPE PCC was found.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "CWA-COPE PCC",
+      "news": [
+        {
+          "date": "2026-05",
+          "headline": "Spanberger vetoes Virginia public-sector collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Governor Abigail Spanberger vetoed 2026 General Assembly legislation backed by labor unions including CWA that would have established statewide public-sector collective bargaining rights.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBLiBESCGgc1PYdL4j5m9taTzFu-th0dKnBoNqYSC8zB4pkpsh2mks-2iDDdQX7VlknR9cSSqKnD-Wk7ncUnMIAG3b86dSoCHwxj7tQXgsEO-7j10cK4yo-uj7-yZubuWaM7XJsqkDfyWIilGIUxBTOH2eK3-I9jK16LGD0sZLlUpxF3uhb_wvfxskn4BObrbBrSqCZrNvSA=="
+        },
+        {
+          "date": "2026-05",
+          "headline": "Virginia labor groups react to veto of public-sector collective bargaining legislation",
+          "outlet": "Henrico Citizen",
+          "summary": "Virginia Mercury and local reporting detailed rallies, rollcalls, and pushback from public-sector labor coalitions including CWA after the governor vetoed the 2026 collective bargaining bill.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbfLgJq7AMATltUEmSxhz2_igH-ExjarQek44QIrQI6GFzQbipoVSzkp_-yFeo2IV-uBNvw8pMJUWG4UJZ0AuKTzCzoAjwo0Oe0ItFhcIIn0uDhfc-EVn_4ry5Qstw0oHZ4bjaYEHXrYRiDjQUHk62wsi1M9N7aIw365EvcQWsf3wPWNJKag4U0AaeoYrLSzfFJOHN"
+        },
+        {
+          "date": "2026-11",
+          "headline": "Roanoke school bus drivers vote to join Communications Workers of America",
+          "outlet": "WSLS 10",
+          "summary": "School bus drivers, mechanics, and aides employed by Roanoke City Public Schools contractor Zum Transportation voted in an NLRB election to unionize with CWA Local 2204.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFovHKAmRte5AFj_5fI0NmWCJghrT33fQtWoN6kyMhU1qIGVrDn-jSHEFX_iFcc40iNneEdTRfUsxa8vuhNBY5oZuF_ai2VaUxz6sx2TusYtsQ6V_4pT7Z-vC2Lm_woB8U4O4NUJiytsvIMJqzkUUmaGe3N7U27fF6q7UECdpc="
+        }
+      ],
+      "own_case": "CWA publicly argues that Virginia's state, local, and university workers deserve uniform statutory collective bargaining rights, criticizing Governor Abigail Spanberger's May 2026 veto of SB 378 and HB 1263 as a broken promise to working Virginians.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbASEn8kQkFXViarLTy0KTGJQgtjljIOU-vzVWSRYrK0tkv5zR5ohaBKNHWSHJbamfJa2pVrj7ihpAqeMFC8EbhBG0sAyUiAWvNBNOyXgXWlDih4a-JKOM2QPOqK505n3AFNyoFoIg7RXzauGEW23K80YTV1XkKiRTpJmhAGlwkzrAcGD2L9G2vZs6bNyoN8DMYbnro5M=",
+      "profile": "CWA-COPE PCC is the federal political action committee (FEC C00002089) of the Communications Workers of America, a major labor union active in Virginia through telecom locals, District 2-13, and United Campus Workers of Virginia (UCWVA-CWA Local 2265).",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwGMNZo04_j3x1w8oJk6Lanvjm7jijNjt0P4s3aQ8vddNG4EAropzyVujFT6Fh88mLdhHvTIIuP3rwaa6aI-rSOPO0tGzhvNt8ruK9cg9e8Ij_RFBCr1XZXOfl1IAYj3VD_wA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWdAv0LSKQvdosAGT9fJHvRlRP8_DW5YTMVV_5lcywxiYDrulwir3CqJFkK1jtt12gj8gTo9HbTvFrlK1LJ7awi9mMiwpZdilhvnEDg31KpQv6cplk9rofv9GYVQ9P-tVBBsF82pct7T3Zy2gQ",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbASEn8kQkFXViarLTy0KTGJQgtjljIOU-vzVWSRYrK0tkv5zR5ohaBKNHWSHJbamfJa2pVrj7ihpAqeMFC8EbhBG0sAyUiAWvNBNOyXgXWlDih4a-JKOM2QPOqK505n3AFNyoFoIg7RXzauGEW23K80YTV1XkKiRTpJmhAGlwkzrAcGD2L9G2vZs6bNyoN8DMYbnro5M="
+      ],
+      "public_debate": [],
+      "va_stakes": "Documented Virginia legislative stakes center on passing statewide public-sector collective bargaining legislation (including 2026 bills SB 378 and HB 1263, vetoed in May 2026), securing bargaining rights and higher pay for public university workers at UVA, VCU, William & Mary, Virginia Tech, and George Mason University via UCWVA-CWA, and representing telecom and municipal transit workers."
+    },
+    {
+      "behind": "MGM Resorts International, the publicly traded Las Vegas-based casino and hospitality corporation that owns and operates the MGM National Harbor resort and casino in Maryland across the Potomac River from Northern Virginia.",
+      "funder_id": "funder-0c38a8cb60",
+      "gaps_or_uncertainty": "The name 'MGM Resorts International Division' appears to be a campaign-finance name variant for corporate political contributions by MGM Resorts International; exact recipient lists for the $53,000 in 2024–2026 contributions were not itemized in search summaries. No direct public policy statement page authored by MGM specifically on Tysons was returned.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "MGM Resorts International Division",
+      "news": [
+        {
+          "date": "2025-01-08",
+          "headline": "MGM, others spent $755K to defeat bill allowing casino in Virginia's D.C. suburbs",
+          "outlet": "CDC Gaming",
+          "summary": "State disclosures showed MGM Resorts International and allies spent hundreds of thousands on lobbying, PR, and campaign donations to defeat Northern Virginia casino legislation.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgsfsJYCPhn6UUkK1vN3cqB2tvd3etJu7K19ZnzQal-qOtghaIyTupryZA-_0J_yVWmC-KQsM4La-nNKszPQamHweT98cxCZPuO3cB5VBGC-oL3fARgVOqhrlNYu14gT-uMtY8ySp6gJwmoOrOW07V9np_GHktGualI5HAs1_Nwim0eaYigTQCqt6Mi8wNUXS7xeFeCtA3RqQ4u4lfe7HS"
+        },
+        {
+          "date": "2025-02-12",
+          "headline": "Virginia House panel casts Tysons casino bill aside",
+          "outlet": "The Washington Post",
+          "summary": "A Virginia House subcommittee sidelined 2025 legislation to authorize a Tysons casino amid heavy lobbying from opponents including MGM Resorts and local officials.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjmfP-uayXu0YqXYmOPilY69DASj0LNIrk6QzWHMVamw0-12jL1rVGr4ljpUW9Z1hu2kOUPCn5nKvmq7J9Vy3LaG3obBGZPNhq-JYH4ZnFBEonc5wWy2tsBHEn_n4jc651LzwAUWRWJUatLHC0UNy7-zWUR5NfH8Ng8zPVWFS1zHBYdERcclRSQ6eXFedqfJUPCTNU2hiV3w=="
+        },
+        {
+          "date": "2026-03-13",
+          "headline": "BREAKING: Revised bill would allow temporary Tysons casino without local approval",
+          "outlet": "FFXnow",
+          "summary": "Lawmakers advanced an amended 2026 Fairfax County casino referendum bill during intense late-session lobbying before Governor Spanberger later vetoed the measure.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlM0Qh-ziXAG0T9clbw8VtjGOaVUI2Oq-dq8d5nUqOsBtd3Bip5VDTMalCj287z2XXjPTllTVAY7YDKoRO8Gr2hgjU3RsYUhDcliAo3opDy3Ohsi2Y0qlvFHU4agda0SzpGFwiLMtFNBgYfNvaLLemvt4AkVio7AsL2GcN4jOfKj6xE-h6sTdJEJNbm2QnqxbYcIaDsdOQcIkE7eBrxKYm1_RqN3QYou3l"
+        },
+        {
+          "date": "2026-03-19",
+          "headline": "Virginia: Does Tysons need a casino? Fairfax officials disagree with state lawmakers",
+          "outlet": "CDC Gaming",
+          "summary": "Fairfax County officials clashed with General Assembly casino proponents over state authorization bills opposed by MGM Resorts International.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa1W-inYNuZHFJdmBgw69yGcGfFIEe0ZGdF1xXscwTd2Y4bttEw6vDfCDsY-imYcDj5zAC9-LffgkNpsojQBh2gcEVYnkLven71tDF0C8cNK6KAUKvysp9M221YbYu_vVzB8S85WX7jGjrAqduGieGZ9K_U1RZOrgG6yb30bf7ogNyxkvBcW_XXWYM9dtLRlS2pygFTT0sk2yEfB9QYvMSOZaptSw="
+        }
+      ],
+      "own_case": "MGM Resorts and allied opposition campaigns argued against authorizing a Northern Virginia casino in Fairfax County, funding public-affairs and polling efforts that highlighted local opposition while defending MGM National Harbor's regional market.",
+      "own_case_url": "",
+      "profile": "MGM Resorts International Division reflects Virginia campaign contributions from casino operator MGM Resorts International, owner of MGM National Harbor just across the Potomac River in Maryland.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmA8SYtLi_w7YmR2t-2vy4N6ByQuPSLeH4VwRuKCoItTb3yWvVjKKsnMV9jLStx3RUYJPYWg9A0Di6HMjia_6dfNI2FfSYV2zN9xlXj5gRCZ3QZX1g9lkBfCwcbqQ=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgsfsJYCPhn6UUkK1vN3cqB2tvd3etJu7K19ZnzQal-qOtghaIyTupryZA-_0J_yVWmC-KQsM4La-nNKszPQamHweT98cxCZPuO3cB5VBGC-oL3fARgVOqhrlNYu14gT-uMtY8ySp6gJwmoOrOW07V9np_GHktGualI5HAs1_Nwim0eaYigTQCqt6Mi8wNUXS7xeFeCtA3RqQ4u4lfe7HS",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsSMg2S-2Dk_bQUl8eEkSKhBVUxbFxbgYEuZ1yMtHO9LjskwHNI6fYXnzRutRIkB7M75vrFm6xw5LDKqRb7pm82QZLKtR4xBEmWIAaZkUSBKAnxVJqOleg9k_I64Inyl8bB8eaH6vbpUaIyZoc1oFzJZMoLdeIkvIRclOJraxBe8b4dLgYZ1zD4Hsh"
+      ],
+      "public_debate": [
+        {
+          "point": "Fairfax County Board of Supervisors formally opposed state casino authorization bills introduced without county request, citing local land-use authority and community concerns.",
+          "source_name": "Fairfax County Board of Supervisors",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyg4s-k5DFVe-bro74NXGNRrXMnOtpcZzn0xaeTAEMHhlF487oIFPB-40xs8YnHRWRh1OPE7ptZAElvTKl3msw9W6k8JZbIVWaqTvBbJp0mgm2ukNGikuaxGkJzuL2GMJGQiXYbXDkGJqorP2YMaf728-C4RmuNoY3RW-hKuTsQKOnnvlCIJto4cLCsPuL3eHvoKRoCIxRLuIMXwz1CdjZtlRa56oUhhy9jCuUoetbSd404NNNgdfHPWsEPQ=="
+        },
+        {
+          "point": "Commenters on r/nova debate whether a Silver Line casino would keep Northern Virginia gambling revenue in-state instead of going to MGM National Harbor, while noting MGM's heavy lobbying to protect its regional market and criticizing casino traffic and social costs.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdsYYmQ3ZG4d2nwpV8mr-dsBb8uRCdT6J1xmUGYq7LmQOr6bGY91t3kDTdhpiEEz6HUsULz3oI16xf4DJRdXmJr2mi2j1L66muV7O3dGy-c9Bu3xDuXZE77GLw-Lc7wSf0HePU9HCBCPELp8LvNmiI2vGsvW1e_XZau3XFxxu6RQtUVVUul2-cklC0Yi8iJXAyeHw="
+        },
+        {
+          "point": "A Washington Post opinion column argued Fairfax County residents do not want a Tysons casino amid traffic, density, and community objections.",
+          "source_name": "The Washington Post",
+          "source_type": "op-ed",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECaUKKP6Nql6r5QzBfFGkLzH9gU3gaWgs5fJQl3Bq93XeCpjZoaQgjlDu82HCq3aJjOX8y9xlQ14tbnGnHtJXmP4JCWbgLIGt-ue6jje3rTwKuSdU-GSu2nzg4cg9Lup31-qoOLJfq4hpTiHzbdmWVPfqvBGyK8xhaauISI3G_VkWnFNBTZyfDUTgPKsiWWAmk9rw="
+        }
+      ],
+      "va_stakes": "Documented Virginia legislative stakes center on defeating 2024–2026 General Assembly bills to authorize a competing casino in Fairfax County / Tysons (backed by developer Comstock); VPAP and press reports document nearly $600,000 in MGM Virginia lobbying (including the May 2025–April 2026 cycle), PR spending with PLUS Communications, and allied opposition efforts prior to Governor Spanberger's 2026 veto."
+    },
+    {
+      "behind": "Member-owned, not-for-profit electric distribution cooperative (IRS 501(c)(12), EIN 54-0346923) serving Northern Virginia counties including Prince William, Loudoun, Fairfax, Fauquier, Stafford, and Clarke.",
+      "funder_id": "funder-a9d6b1a8af",
+      "gaps_or_uncertainty": "On VPAP lobbying disclosures, NOVEC appears under the name 'Nova Electric Cooperative' (retaining external lobbyists such as Lindl Corp and Commonwealth Consultants). Exact recipient breakdown of the $52,500 in 2024–2026 campaign contributions was not itemized in search summaries.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Northern Virginia Electric Co-Op",
+      "news": [
+        {
+          "date": "2026-11",
+          "headline": "NOVEC rate and Power Cost Adjustment increase takes effect amid data center load growth",
+          "outlet": "Hoodline",
+          "summary": "NOVEC implemented a November 2026 rate and Power Cost Adjustment increase adding roughly $13.35 per month for a typical 1,000 kWh residential customer as data centers account for a dominant share of energy sales.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPA8zTkHUQo45I-FwZSkYFdU_rVFNP_yym0o25cmfZaGqvHo8ageMPKpS_opIsmeMxwhQFsI9PDM-LwdU5iAwC-8qY3AhLex-uD1bxV37EBclZgWP6DLOY4-JPYOdDrxdWyzL3_X1OXyZPXh2cenPS-LHOF3Oxj8_MxHL9kEDYwOO8wW2O48_wpgNO30fcVRODft8eZ3nY1qHq"
+        },
+        {
+          "date": "2026-12-09",
+          "headline": "Prince William Co. data center substation gets Planning Commission approval during second vote",
+          "outlet": "FOX 5 DC",
+          "summary": "The Prince William County Planning Commission voted 5–3 to approve NOVEC's 300-megawatt Diamond Hill substation in Bristow after earlier denying the data-center-serving facility.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcBGagLDxoA5BwX_q1aqLcvvxHCPKWg_pI-JHMMeYbZ7t9skQymoANW03QZEAfcgfXP6sGuqsDmy9R23G_FTGCle7rJ9ZVGrwTQGvqXgWF2DiMkZhw2SV6O8AI80th_Z5Rlplj1iG7aFOjZaj0z1R4F_pfTef3iDWIjydIe-Rgge4QmeqwL7LbIxnfb5hRW3IJA3UAZd3eCrEZIZ8d4FR1M6x0bYoPEvjB"
+        },
+        {
+          "date": "2026-12-11",
+          "headline": "Prince William Planning Commission Recommends Approval of NOVEC Substation Near Linton Hall Road in Bristow",
+          "outlet": "Bristow Beat",
+          "summary": "Bristow Beat detailed the Planning Commission's reversed 5–3 recommendation supporting NOVEC's Diamond Hill substation after footprint adjustments and screening-wall commitments.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxEjLCJNnskvCF_J7EkKM7DFzqY2o51e0A5Rf-D9JGgrRszS-aLlv9e0MvkbIsGfp-NPVy8nBCGGRlX5BGx6I0uZzNbbfHrB9U-J4ktrCFg9qdIjYmNuOYoP-SUdX2U20-sD0EuL9_U270kGHuwgn7JeC1WEHJQkK8yaTGxk7L-2f2iK0N43DjEice88n54rLpizvlnOyp0Cf9bP3nSbS96vJ5AI3b"
+        },
+        {
+          "date": "2026-12-16",
+          "headline": "Majority of Supervisor Vote Against Revisiting Diamond Hill Substation, Allowing the Project to Progress",
+          "outlet": "Bristow Beat",
+          "summary": "The Prince William Board of County Supervisors declined to reconsider the Planning Commission's approval, allowing NOVEC's Bristow data-center substation to proceed.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9X9KuXctf3w2Z6GnnC30Ejvy2HU0kEf20ivq_cT2ckLPkMkwqSuS9qL4QVrQV5v-sBma2FXVbEayd40GnjrnWl59mHfERXuMlTwZDUBVh_TzqMSpMPHh7F_A9lzqS1uZDFAut91SpCmojVvIbf00eAEuIiLw98rLZBIajonY9krRiUcZJpgYoie8f-qAKCXI9-unvFDCRPY-RXgQFLphlrWtM-IX9acd3AGjMws-P_Wa80lvhK-T-B5DadiI_JQ=="
+        }
+      ],
+      "own_case": "NOVEC states that data center developers cover upfront infrastructure costs via advance payments so residential members do not subsidize hookups, and that its November 2026 Power Cost Adjustment increase reflects pass-through wholesale market and grid costs while it continues returning capital credits to members.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtM1Y43F81CASr-4h85HviDp9fI3tI7XXKODOQ_xeHiFBudgreDyTrtB9b9SI-MhfkZhuHo31PR6HVsaBv0qJyKRoxcRANNZaeo2VpoECX6qHXqGQj_60YhlPKeaqAYlPWHBE2Sf2Co6dE5m4_Y9tw_CsNTi39",
+      "profile": "Northern Virginia Electric Cooperative (NOVEC) is a member-owned, not-for-profit 501(c)(12) electric distribution utility serving Northern Virginia households and major data center corridors in Loudoun and Prince William counties.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXwCJUHfrhERo2-vb3jzpbxj0aym1e5--JSUnukVXZ4raR2Wg1EPUbdrnWF3nynP85cveFoxkxjQ5VxxPCwK0ZjUP6RLqXSVeNZ-92zbIEcVCkHwOCwMxaYSJBx1OZJstTKEmhc7mbqhgIEtZUNRoTqn13fmPs6Q8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKVjG_Nvr3Rd2nDJ-PI_Ib5Uo9vdrr9_L6qFapOkJJCLXKf0ibz27nUWlQ_FjG1KDaGNnnnBrdrBp3XBf3PV-CpUjkvuOUTZvCvyR7fnFNlH3FZVRg4n2uWgm3atceLwefvL4tpZ6RfCsvjZNYqtoT3YLnAw09VjJKc1U2",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0cMwcDWgPhYbdUjcFAS1U5i3AA2T2-t8j4l1Ju3wYtJMKxij3QOgkCzvxtTDjzPi3nvxUMYe0aL7nGI4OCP6F1QLEBlsJtgxM6aUJaSVF2DXr7udE5o_CJhvwLRglFpH3uMUOrs0fZ4UvVI7WGWtFjFKsml6V"
+      ],
+      "public_debate": [
+        {
+          "point": "The Piedmont Environmental Council backed General Assembly oversight bills such as HB 155 and SB 619 requiring State Corporation Commission review of high-load data center facilities over 25 MW to weigh grid reliability and ratepayer cost impacts across utilities and cooperatives.",
+          "source_name": "Piedmont Environmental Council",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELcIbBl3jHBNUSlKu5GKUpewXYYvOlG2qTp6KfpLicgbf8YSC9Fwl7jjeCvkz53llKLAVXsRzkDYzJkvS9SWldFcJD41XilwMmrX-wFfxEFNAJq6t5Ad5vwIXlzhCyxvXo5tPxs7851CMqBKRX3JgfXzmStt0arpD0A1cH8GhXXVJP7Eg49PcWcXecmZNBX0pkOUP7krpCNYyq"
+        },
+        {
+          "point": "Commenters on r/nova compare NOVEC's historically lower rates to Dominion Energy while questioning whether rapid data center load growth drives up wholesale power costs and residential electricity bills.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBr-hIt3JeO8AhWlzcPJXS_Le1ui_BrVKi3FgLMNeU3K1ZAwzE7ARa8vCoswII17RqOLzUx9y3OOFx9-63JhPDr5kC5bmUSxnhSXML2qWPilWt1BTPlgbJn3rj3JNGaALlz3MjvMsHIEfJF9z9S5zH8HKn3dNtlzsdXPlIq2CF6FM3Duq7VV8v9TBv8X60JcGm1Jm1"
+        }
+      ],
+      "va_stakes": "Documented Virginia legislative and regulatory stakes include General Assembly oversight of electric cooperatives, net energy metering, and data-center power demand (including 2026 SCC data-center load reporting mandates and high-load bills HB 155 / SB 619), utility easements and pole attachments (lobbying via Lindl Corp and Commonwealth Consultants), and local permitting for the 300-MW Diamond Hill substation serving a Bristow data center campus."
+    },
+    {
+      "behind": "State campaign committee (CC-23-00761) of Democratic State Senator L. Louise Lucas (D-Portsmouth), Senate President Pro Tempore and Chair of the Senate Finance and Appropriations Committee; top documented VA donors include Dominion Energy PAC ($605,459), Comstock Hospitality Holdings LLC ($200,000), skill-game companies J&J Ventures Gaming LLC ($155,000) and Accel Entertainment Gaming LLC ($75,000), and PPE Casino Resorts Petersburg ($85,000).",
+      "funder_id": "funder-050280f299",
+      "gaps_or_uncertainty": "Campaign donor totals in the batch prompt (e.g., $605,459 from Dominion Energy PAC) reflect multi-cycle cumulative top donors to CC-23-00761 rather than only 2024–2026 receipts. Note that Lucas was federally indicted in October 2026 and pleaded not guilty; allegations in the indictment remain pending court proceedings.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "L LOUISE LUCAS CAMPAIGN",
+      "news": [
+        {
+          "date": "2026-07",
+          "headline": "Sen. Louise Lucas used $300,000 in campaign funds for legal defense, reports show",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Campaign finance filings showed Senator Lucas transferred $300,000 from her campaign committee to a legal defense fund and D.C. law firm on June 30, 2026, one day before Virginia's ban on personal use of campaign funds took effect.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaxGc3FqUemqFkNJ5pu1H1XiEp9n-HZF75CcPQMH0EmVyI__eC4GdUAELPbfNyEmaA7KO7ifCkjODakJq1FnqZeXc7yPdFBsTiP0vnQbs72Cfmcfi0YTZIabeA7HOr8cKXs03yG_b__KBJmLZQ-A-OK0MKIkExp4oAB1_unoQmMZUdbvykA_MB3jjGHe2eoxJIjZmphDKP7vvlTEPOwagupXsfAaLrag=="
+        },
+        {
+          "date": "2026-07",
+          "headline": "Campaign finance reports detail $300,000 legal defense transfers from Sen. Lucas's committee",
+          "outlet": "13News Now",
+          "summary": "Regional reporting detailed Lucas's $100,000 transfer to a legal defense fund and $200,000 payment to Lewis Baach Kaufmann Middlemiss PLLC ahead of Virginia's new personal-use restriction.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXepKGlTugRxezZvmDSiEjq3sO5PQOvFLiHnbIuox4JKic1T161fWHxiTAZIiQrv6tsUlRz5Bn4OWh_FoaXlUFPiyF-k-akIMSfWc51rY8HO8ic7INIqPRtMwOiuFTwyIZXT34JCseKFMAVSy7vwDjonXI00gwlFQYdLeOyUOg1_XUnp_dfg2Hhr6j2_QnsrMUUrOZt3e5ZZGhRl46F0dF9GrdqMKRkfqXSfGZasNfYsStO0kMCg=="
+        },
+        {
+          "date": "2026-10",
+          "headline": "State Sen. Louise Lucas indicted on federal racketeering and drug conspiracy charges",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Federal prosecutors indicted Senator Lucas and family associates in October 2026 on racketeering conspiracy, marijuana distribution, money laundering, and bribery-related charges tied to Portsmouth cannabis businesses; she pleaded not guilty.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExgT8MiKyj92lFwNBshjby3lEK8iK7A9LIuQ4irLxcMrt45MxKeIphdqPexV-MTim5vsSwMhCdcen7_YIRqfGgft6CB56wKSH69A-r6sGplxuzR95EdeXddOJOnkuM0OQXdLSbNVlIqp4iM5O7_o6378cCClK9DO-EuTHT5VD39Tpymk5VTYkyYxgGTbaGRoi1dRQIyjF8RjftU6DLZb2K4mo4"
+        },
+        {
+          "date": "2026-10",
+          "headline": "Federal indictment filed against Virginia State Senator Louise Lucas and associates",
+          "outlet": "U.S. Department of Justice",
+          "summary": "DOJ announced a multi-count federal indictment accusing Lucas and co-defendants of a racketeering enterprise involving illegal marijuana distribution, money laundering, and honest services fraud.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDVhk0au3BzWbPUnR-ZkcslgzDLrIAD6TlVy8-CW0ysQV4Jx35VjSiePthuJdYebohGu61Z8FLy0XEj1MTFPcZQzqC_Kkdi0pJ47zm7qWA_sgeeCroEj9EzEPpI2nwJhwZRWsoW0mlC6UWaf8UVR9ugYjbQz3_3kyLlRznIeQAoq3dPw-xQiWH4ICglivMecr2zXavvQv8cWl_UkjPH9d7eS9PPrG3"
+        }
+      ],
+      "own_case": "Lucas has denied the federal charges, pleaded not guilty while refusing to step down, and argued in legislative advocacy and joint op-eds on public schools that her Senate leadership delivers state budget investments for education and Hampton Roads communities.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHayJ9rvnxzV4IiAhZOcbDmXXTQwYxOtalUoUrEVaYb4ylyeXMVz-48bC6pdR3eykF6PqLTPH9CFNhZMCvbB6Tlf8XCUBSdU95OcI3NNTru2HM2sY7VfPUKnQgS-kwP-ak93EF8nNhb5dea-Rp8CXmNVnInXJ3wms6UFJsp1TAwAG40oyQhVJGMkvJH42ol_BiEdoT8a31igbvaX6bkHZ9ARMtbdHx0Ljm5_0Gk931KsQqk4IL5pV55hH87RjzLcTxvKQ==",
+      "profile": "L Louise Lucas Campaign (CC-23-00761) is the state campaign committee of Virginia State Senator L. Louise Lucas (D-Portsmouth), Chair of the Senate Finance and Appropriations Committee and Senate President Pro Tempore.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJgvK9fMWXDo6d2LXFDmNHCNY0K16IZYUBU-pd2fH8ePGIZXo2Y9mnqWXb7ELm7qv9Bou0_UXQugaoPN8OqeN75YFtgtIWqgiT474K_6PzMP4WoM484PW1Jv6appGkM4oxzkY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaxGc3FqUemqFkNJ5pu1H1XiEp9n-HZF75CcPQMH0EmVyI__eC4GdUAELPbfNyEmaA7KO7ifCkjODakJq1FnqZeXc7yPdFBsTiP0vnQbs72Cfmcfi0YTZIabeA7HOr8cKXs03yG_b__KBJmLZQ-A-OK0MKIkExp4oAB1_unoQmMZUdbvykA_MB3jjGHe2eoxJIjZmphDKP7vvlTEPOwagupXsfAaLrag==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDVhk0au3BzWbPUnR-ZkcslgzDLrIAD6TlVy8-CW0ysQV4Jx35VjSiePthuJdYebohGu61Z8FLy0XEj1MTFPcZQzqC_Kkdi0pJ47zm7qWA_sgeeCroEj9EzEPpI2nwJhwZRWsoW0mlC6UWaf8UVR9ugYjbQz3_3kyLlRznIeQAoq3dPw-xQiWH4ICglivMecr2zXavvQv8cWl_UkjPH9d7eS9PPrG3"
+      ],
+      "public_debate": [
+        {
+          "point": "Clean Virginia's Power in the Dark VA tracker highlights that Lucas accepted over $1.1 million cumulatively from Dominion Energy and additional funds from Appalachian Power from 2010 through early 2026 while chairing Senate Finance and Appropriations during utility and data-center debates.",
+          "source_name": "Clean Virginia (Power in the Dark VA)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuM8MNCs7T587gD329MaDgY4p0jp3lCds-Tgm-dlaohkm_lI7ZwCuKQIjP5kgjv9nsoM4yNJD0DLC_ep10AkUrQYl7tAYCsRNcivheuDxBHCOvs3kD5cK9bY6zqkedqg5qo0xYLQ=="
+        },
+        {
+          "point": "Commenters on r/Virginia scrutinized Lucas's legislative shifts on skill-game legislation after accepting thousands of dollars in donations from skill-game operators and committee maneuvering over convenience-store gaming machines.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-VonQe4g9I-35TMzOg1oC6EcQSj46k60xP7Zcdy4wR1cvGKkEzWE2hcfAwqmBtDVMQg6i50d5-hnIDddBu0tbRjUtgbMwens45enlD1dSsH6Xd-WAfGv27LMiJ3qyMHarzo7Qw4nyPPpub6ZQgLycsLX7IweL0j4rnKysbI_6JF8BaAO__jP_jfY_xCJfyRdjCaPyfSLxvFkrtzmtfg=="
+        },
+        {
+          "point": "Discussions on r/Virginia focused on her October 2026 federal indictment and reports that she transferred $300,000 in campaign funds toward legal defense before Virginia's personal-use ban took effect.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeq49_lhz4pstn-keFyC5PIS3KuVpXtBABDSZ6xFaGUfvrt_Ws71fUFaRhMsedRhWiXDZoCy0p8ksgsBz2syM4axKER_rV1V3dgydV_E0At3LWk3LKOEa0O2bgb8dLru-icYB-9nqrhMkVkr1q8Lbqp3bjzHnxxC6WF05W7gt_YIPHgCBMZJHBLW28gQWKGBAeg66ZbQchNVjYxQ=="
+        }
+      ],
+      "va_stakes": "As Senate Finance and Appropriations Chair, Lucas holds key gatekeeping authority over state budget, tax, energy, and gaming legislation affecting her top donors—Dominion Energy (utility rates and data-center rules), Comstock (Fairfax/Tysons casino proposals), PPE Casino Resorts (Petersburg casino), and skill-game operators (J&J Ventures, Accel Entertainment); in June 2026 she transferred $300,000 from her campaign fund for legal defense a day before Virginia's personal-use ban took effect, ahead of an October 2026 federal indictment tied to Portsmouth cannabis businesses."
+    }
+  ]
+}

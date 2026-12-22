@@ -1,0 +1,318 @@
+{
+  "batch": 18,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 84065,
+    "output_tokens": 33038,
+    "cache_read_tokens": 142260,
+    "total_tokens": 259363
+  },
+  "funders": [
+    {
+      "behind": "Sponsored and primarily funded by Associated Builders and Contractors of Virginia (ABC Virginia / ABC VA), the state chapter of the national merit-shop construction trade association; Truist also appears in Virginia campaign finance records as a reported contributor ($55,532) to PAC-12-00324.",
+      "funder_id": "funder-743eacc9e9",
+      "gaps_or_uncertainty": "Limited independent 2024–2026 Virginia newspaper coverage of the PAC itself; the context behind Truist ($55,532) appearing among top reported Virginia donors to PAC-12-00324 (e.g., whether a sponsorship, transfer, or financial-institution entry) was not detailed in public search results.",
+      "industry": "construction",
+      "kind": "association",
+      "name": "Associated Builders & Contractors PAC",
+      "news": [
+        {
+          "date": "2026-05-22",
+          "headline": "Alexandria confirms the $6.9 million PLA estimate behind the attack ads, but disputes how the ads frame it",
+          "outlet": "The Alexandria Brief",
+          "summary": "Covers an anti-Project Labor Agreement campaign in Alexandria funded by a coalition including ABC Virginia and Associated General Contractors of Virginia, and the city's response disputing how its $6.9 million cost estimate was framed.",
+          "url": "https://www.alexandriabrief.com/did-alexandria-hide-the-cost-of-its-city-hall-labor-deal-whats-proven-and-what-isnt/"
+        }
+      ],
+      "own_case": "ABC Virginia argues that government-mandated Project Labor Agreements and expanded prevailing wage laws inflate taxpayer construction costs and exclude nonunion merit-shop contractors and workers from public projects.",
+      "own_case_url": "https://abc-chesapeake.org/priority-issues/",
+      "profile": "Associated Builders & Contractors PAC (Virginia committee PAC-12-00324) is the state political action committee of the Virginia chapter of Associated Builders and Contractors, a trade association representing merit-shop (nonunion) commercial and industrial construction contractors, subcontractors, and suppliers.",
+      "profile_sources": [
+        "https://www.abcva.org/news/",
+        "https://www.abcva.org/news/",
+        "https://www.vpap.org/committees/112188/associated-builders-contractors-va-chapter/"
+      ],
+      "public_debate": [
+        {
+          "point": "Alexandria city officials confirmed the $6.9 million Project Labor Agreement cost estimate cited in ads by the ABC Virginia-backed coalition but disputed the ads' framing of the figure.",
+          "source_name": "The Alexandria Brief",
+          "source_type": "news-analysis",
+          "url": "https://www.alexandriabrief.com/did-alexandria-hide-the-cost-of-its-city-hall-labor-deal-whats-proven-and-what-isnt/"
+        }
+      ],
+      "va_stakes": "ABC Virginia lobbies the Virginia General Assembly and local governments against mandatory Project Labor Agreements on public works, monitors and opposes expansions of prevailing wage rules (such as 2026 HB 260) and contractor lien changes (opposing 2026 HB 42), while member contractors actively build Northern Virginia data centers."
+    },
+    {
+      "behind": "Sponsored by Jushi Holdings Inc., a publicly traded multi-state cannabis operator headquartered in Boca Raton, Florida, co-founded and chaired by CEO Jim Cacioppo, which operates in Virginia through wholly owned subsidiary Dalitso LLC.",
+      "funder_id": "funder-18946d939a",
+      "gaps_or_uncertainty": "Individual contributors to the Virginia PAC and exact headlines for some 2026 Virginia regional summaries quoting Jushi leadership (such as Cardinal News' January 15, 2026 report) were not available in full in search snippets.",
+      "industry": "tobacco-cannabis",
+      "kind": "business",
+      "name": "Jushi Inc PAC",
+      "news": [
+        {
+          "date": "2025-10-29",
+          "headline": "Cannabis MSO Jushi sues DoorDash, Total Wine over hemp THC sales",
+          "outlet": "MJBizDaily",
+          "summary": "Reports on Jushi Holdings' litigation targeting retail and delivery platforms over unregulated intoxicating hemp-derived THC products that compete with state-licensed cannabis operators.",
+          "url": "https://mjbizdaily.com/news/marijuana-mso-sues-doordash-total-wine-to-halt-hemp-thc-sales/407686/"
+        },
+        {
+          "date": "2024-03-14",
+          "headline": "Jushi seeks efficiency, awaits new adult-use cannabis markets",
+          "outlet": "MJBizDaily",
+          "summary": "Covers Jushi Holdings' financial performance and operational preparations while awaiting potential adult-use cannabis retail launches in markets including Virginia.",
+          "url": "https://mjbizdaily.com/news/jushi-looks-to-boost-efficiency-as-it-awaits-new-adult-use-cannabis-markets/387229/"
+        }
+      ],
+      "own_case": "Jushi argues that transferring medical oversight to the Virginia Cannabis Control Authority, cracking down on untested intoxicating hemp products, and establishing regulated adult-use retail sales protect consumers and build on licensed medical infrastructure.",
+      "own_case_url": "https://ir.jushico.com/news-events/press-releases/detail/267/jushi-announces-support-and-appreciation-for-virginias",
+      "profile": "Jushi Inc PAC is the Virginia political action committee of Jushi Holdings Inc., a multi-state cannabis company that owns Virginia pharmaceutical processor Dalitso LLC, a 93,000-square-foot cultivation and processing facility in Manassas, and Beyond/Hello medical cannabis dispensaries in Northern Virginia.",
+      "profile_sources": [
+        "https://ir.jushico.com/news-events/press-releases/detail/146/jushi-holdings-inc-closes-acquisition-of-dalitso-llc",
+        "https://ir.jushico.com/news-events/press-releases/detail/345/james-cacioppo-acquires-additional-securities-of-jushi",
+        "https://ir.jushico.com/news-events/press-releases/detail/267/jushi-announces-support-and-appreciation-for-virginias"
+      ],
+      "public_debate": [
+        {
+          "point": "Medical cannabis patients on r/VirginiaMMJ criticize Virginia's regional processor structure—under which Jushi's Beyond/Hello holds the sole Northern Virginia license—as an oligopoly that limits competition and drives high retail prices.",
+          "source_name": "r/harrisonburg",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/harrisonburg/comments/1ox3qxf/cutting_through_the_misinformation_about_a/"
+        },
+        {
+          "point": "Posters on r/VirginiaMMJ accuse multi-state operators including Jushi/Beyond/Hello of charging steep markups compared with D.C. or home-grown cannabis while offering inconsistent in-house flower quality.",
+          "source_name": "r/VirginiaMMJ",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/VirginiaMMJ/comments/186pqtt/price_of_medical_cannabis_in_virginia_is_too_high/"
+        }
+      ],
+      "va_stakes": "As Northern Virginia's licensed medical pharmaceutical processor (Health Service Area II), Jushi engages with the Virginia General Assembly and Cannabis Control Authority on adult-use retail market legislation, medical program rules, and restrictions on intoxicating hemp-derived cannabinoids."
+    },
+    {
+      "behind": "Sponsored by the Virginia Association of Nurse Anesthesiology (VANA, formerly the Virginia Association of Nurse Anesthetists) and funded by member Certified Registered Nurse Anesthetists (CRNAs).",
+      "funder_id": "funder-dee672292e",
+      "gaps_or_uncertainty": "The committee name appears in Virginia campaign-finance records with singular \"CRNA\" (\"Virginia CRNA Who Care About Health Care PAC\"), whereas VANA refers to it as \"Virginia CRNAs Who Care About Healthcare PAC.\" Individual member donor lists for the PAC were not retrieved in detail.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Virginia CRNA Who Care About Health Care PAC",
+      "news": [
+        {
+          "date": "2026-09-16",
+          "headline": "Understanding Virginia's new law to license anesthesia assistants",
+          "outlet": "VCU College of Health Professions",
+          "summary": "Features an interview with VANA Government Relations Director Meredith Joyner examining the effects of Virginia's Certified Anesthesiologist Assistant licensure law on CRNAs and the anesthesia workforce.",
+          "url": "https://nrsa.chp.vcu.edu/about-us/featured-news/understanding-virginias-new-law-to-license-anesthesia-assistants.html"
+        },
+        {
+          "date": "2025-03-25",
+          "headline": "Certified anesthesiologist assistants earn practice authority in Virginia",
+          "outlet": "Becker's ASC Review",
+          "summary": "Reports on Governor Glenn Youngkin signing SB 882 to authorize Certified Anesthesiologist Assistants in Virginia, a measure opposed by CRNA organizations.",
+          "url": "https://www.beckersasc.com/anesthesia/certified-anesthesiologist-assistants-earn-practice-authority-in-virginia/"
+        },
+        {
+          "date": "2025-03-25",
+          "headline": "Certified Anesthesiologist Assistants Now Authorized to Practice in Virginia",
+          "outlet": "OR Today",
+          "summary": "Details Virginia's enactment of SB 882 effective July 1, 2025, establishing Board of Medicine licensure for anesthesiologist assistants practicing under physician supervision.",
+          "url": "https://ortoday.com/certified-anesthesiologist-assistants-now-authorized-to-practice-in-virginia/"
+        },
+        {
+          "date": "2025-01-23",
+          "headline": "Senate subcommittee advances bill to license certified anesthesiologist assistants after debate over training slots",
+          "outlet": "Citizen Portal",
+          "summary": "Covers Virginia Senate subcommittee debate on SB 882, including testimony from CRNA advocates concerned that licensing anesthesiologist assistants could strain clinical training placements.",
+          "url": "https://citizenportal.ai/articles/6420081/washington/san-juan-county/sold-out-winter-market-prompts-fair-board-to-consider-schedule-changes"
+        }
+      ],
+      "own_case": "VANA argues that removing statutory physician supervision for CRNAs and avoiding restricted-practice roles such as Anesthesiologist Assistants improves patient access and preserves clinical training slots without reducing anesthesia safety.",
+      "own_case_url": "https://virginiacrna.org/action-needed-to-stop-aas-and-remove-supervision-of-crnas/",
+      "profile": "Virginia CRNA Who Care About Health Care PAC (Virginia CRNA-PAC) is the state political action committee of the Virginia Association of Nurse Anesthesiology (VANA), the professional association for Certified Registered Nurse Anesthetists in Virginia.",
+      "profile_sources": [
+        "https://virginiacrna.org/donate-to-virginia-crna-pac-today/",
+        "https://virginiacrna.org/legislative-update-where-do-we-stand-on-key-issues-today/",
+        "https://www.vpap.org/donors/147416-va-assn-of-nurse-anesthetists/"
+      ],
+      "public_debate": [
+        {
+          "point": "The Virginia Society of Anesthesiologists maintains that a physician-led anesthesia care team and licensing Certified Anesthesiologist Assistants under physician supervision protect patient safety and address staffing needs.",
+          "source_name": "Virginia Society of Anesthesiologists",
+          "source_type": "public-comment",
+          "url": "https://vsahq.org/wp-content/uploads/2025/03/VSA-Update-Spring-2025-remake-DRAFTv2.pdf"
+        },
+        {
+          "point": "A Virginia Joint Commission on Health Care staff evaluation noted that while physician groups raise patient-safety concerns over independent CRNA practice, comparative clinical literature reviewed showed safe anesthesia delivery by CRNAs.",
+          "source_name": "Virginia Joint Commission on Health Care",
+          "source_type": "news-analysis",
+          "url": "https://jchc.virginia.gov/documents/CRNA%20report.pdf"
+        }
+      ],
+      "va_stakes": "VANA and its PAC lobby the Virginia General Assembly to end statutory physician supervision requirements for CRNAs (Va. Code § 54.1-2957), opposed 2025 legislation licensing Certified Anesthesiologist Assistants (SB 882 / HB 1647), and oppose increases to Virginia's medical malpractice liability cap (such as SB 536)."
+    },
+    {
+      "behind": "Wholly owned U.S. subsidiary of Anheuser-Busch InBev SA/NV (AB InBev), a publicly traded global brewing company; operates the Anheuser-Busch Companies LLC PAC (FEC committee C00034488).",
+      "funder_id": "funder-9056d83413",
+      "gaps_or_uncertainty": "Virginia campaign finance records report the corporate entity name \"Anheuser-Busch Companies, LLC\" with a PAC flag (corresponding to FEC C00034488). Recent 2024–2026 Virginia news largely consists of Williamsburg brewery investment announcements; detailed state lobbying disclosures on Virginia alcohol franchise or hemp-THC bills and Virginia-specific public opposition threads were sparse in search results.",
+      "industry": "alcohol",
+      "kind": "business",
+      "name": "Anheuser-Busch Companies, LLC",
+      "news": [
+        {
+          "date": "2026-05-21",
+          "headline": "Anheuser-Busch Invests $5.8 Million in Williamsburg VA Brewery, Expands Local Manufacturing Skills Training",
+          "outlet": "PR Newswire",
+          "summary": "Announces a $5.8 million investment in Anheuser-Busch's Williamsburg, Virginia brewery to expand Michelob ULTRA production and establish an on-site technical skills training center.",
+          "url": "https://www.prnewswire.com/news-releases/anheuser-busch-invests-5-8-million-in-williamsburg-va-brewery-expands-local-manufacturing-skills-training-302779024.html"
+        },
+        {
+          "date": "2025-03-10",
+          "headline": "Anheuser-Busch to Invest $4.2M in Virginia Brewery",
+          "outlet": "Food Manufacturing",
+          "summary": "Reports on Anheuser-Busch's $4.2 million capital upgrade investment in its James City County/Williamsburg brewery equipment.",
+          "url": "https://www.foodmanufacturing.com/capital-investment/news/22935524/anheuserbusch-to-invest-42m-in-virginia-brewery"
+        },
+        {
+          "date": "2024-08-26",
+          "headline": "Anheuser-Busch to invest $6.5 million in brewery improvements",
+          "outlet": "13News Now (WVEC)",
+          "summary": "Covers Anheuser-Busch's $6.5 million facility improvement investment at its long-running Williamsburg brewery.",
+          "url": "https://www.13newsnow.com/video/news/local/virginia/williamsburg/anheuser-busch-to-invest-65-million-in-brewery-improvements/291-d2d683f5-8ea7-47a1-a606-fc55037cf0e8"
+        }
+      ],
+      "own_case": "Anheuser-Busch highlights its Williamsburg brewery investments as supporting Virginia manufacturing and veteran employment, while joining alcohol industry groups in urging stricter rules on competing hemp-derived THC beverages.",
+      "own_case_url": "https://www.anheuser-busch.com/newsroom/Anheuser-Busch-Invests-5.8-Million-in-Williamsburg-Brewery",
+      "profile": "Anheuser-Busch Companies, LLC is the U.S. brewing subsidiary of multinational Anheuser-Busch InBev (AB InBev); in Virginia, it operates a major flagship brewery in Williamsburg (James City County) opened in 1972 and participates in political giving through its corporate PAC.",
+      "profile_sources": [
+        "https://www.anheuser-busch.com/newsroom/Anheuser-Busch-Invests-5.8-Million-in-Williamsburg-Brewery",
+        "https://www.brewbound.com/news/legislative-roundup-virginia-retailers-may-have-to-keep-na-and-alc-versions-of-crossover-drinks-separate-texas-illinois-introduce-dtc-bills/",
+        "https://hempsupporter.com/bill/virginia-tell-your-attorney-general-to-support-hemp/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Anheuser-Busch operates a major Williamsburg brewery subject to Virginia labor and manufacturing rules, supported General Assembly restrictions on retail placement of lookalike \"crossover\" beverages (S.B. 809 / H.B. 1979), operates under the Virginia Beer Franchise Act's three-tier distribution rules, and has joined alcohol industry efforts to restrict competing hemp-derived THC drinks."
+    },
+    {
+      "behind": "Organized as a 501(c)(4) social welfare nonprofit (IRS 26-1377619) that does not publicly disclose individual donors; public campaign finance records (VPAP) show allied funding and coordination with Movement Voter Project PAC, SEIU, AFSCME, Clean Virginia Fund, and Virginia League of Conservation Voters.",
+      "funder_id": "funder-dcee259820",
+      "gaps_or_uncertainty": "As a 501(c)(4) nonprofit, New Virginia Majority is not required to publicly disclose its individual donors; public funding visibility is limited to institutional partners and transfers involving affiliated political committees.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "New Virginia Majority",
+      "news": [
+        {
+          "date": "2026-02-03",
+          "headline": "Rent stabilization bills backed by Richmond fail in Virginia General Assembly",
+          "outlet": "The Richmonder",
+          "summary": "Reports on the defeat of rent-stabilization bills in the Virginia General Assembly backed by New Virginia Majority and Legal Aid Justice Center following opposition from real estate and business groups.",
+          "url": "https://www.richmonder.org/rent-stabilization-bills-backed-by-richmond-fail-in-virginia-general-assembly/"
+        },
+        {
+          "date": "2025-12-22",
+          "headline": "Richmond's immigrant populations remain uneasy entering 2026",
+          "outlet": "The Richmonder",
+          "summary": "Highlights New Virginia Majority organizer Josue Castillo's advocacy for a local Richmond \"trust policy\" restricting city agency cooperation with federal immigration enforcement.",
+          "url": "https://www.richmonder.org/richmonds-immigrant-populations-remain-uneasy-entering-2026/"
+        },
+        {
+          "date": "2025-10-29",
+          "headline": "Detainments and Trust Policies: ICE in Richmond",
+          "outlet": "VPM",
+          "summary": "Features a VPM interview with New Virginia Majority organizer Josue Castillo examining local trust policies and ICE activity in Richmond.",
+          "url": "https://rvasgotissues.vpm.org/2025/10/29/ice-in-richmond/"
+        },
+        {
+          "date": "2024-10-20",
+          "headline": "With business background and progressive backing, Harrison Roday makes debut in Richmond politics",
+          "outlet": "The Richmonder",
+          "summary": "Details New Virginia Majority's more than $50,000 in backing and grassroots organizing for Richmond mayoral candidate Harrison Roday.",
+          "url": "https://www.richmonder.org/with-business-background-and-progressive-backing-harrison-roday-makes-debut-in-richmond-politics/"
+        }
+      ],
+      "own_case": "New Virginia Majority argues through its Working Class People's Agenda that higher minimum wages, paid leave, rent stabilization, expanded voting access, and local immigrant trust policies protect working-class and marginalized Virginians.",
+      "own_case_url": "https://www.newvirginiamajority.org/new_virginia_majority_statement_on_2026_legislative_session",
+      "profile": "New Virginia Majority is a Virginia-based progressive 501(c)(4) grassroots organizing, voter-mobilization, and advocacy organization focused on working-class communities, communities of color, and immigrant residents.",
+      "profile_sources": [
+        "https://ballotpedia.org/New_Virginia_Majority",
+        "https://www.vpap.org/committees/154220/top_donors/",
+        "https://www.vpap.org/committees/154220/new-va-majority/"
+      ],
+      "public_debate": [
+        {
+          "point": "In debate over NVM-backed rent-stabilization bills, Virginia Realtors, the Virginia Apartment Management Association, and the Northern Virginia Chamber of Commerce argued rent caps discourage housing supply and harm the market.",
+          "source_name": "The Richmonder (Virginia Realtors / VAMA)",
+          "source_type": "news-analysis",
+          "url": "https://www.richmonder.org/rent-stabilization-bills-backed-by-richmond-fail-in-virginia-general-assembly/"
+        },
+        {
+          "point": "Conservative watchdog Capital Research Center scrutinizes New Virginia Majority's 501(c)(4) structure and coalition spending alongside the Democratic Party of Virginia and national progressive groups.",
+          "source_name": "Capital Research Center",
+          "source_type": "watchdog",
+          "url": "https://capitalresearch.org/article/major-donors-to-the-virgina-redistricting-ballot-measure/"
+        }
+      ],
+      "va_stakes": "New Virginia Majority lobbies the Virginia General Assembly and local governments for minimum-wage increases, paid sick leave, public-employee collective bargaining, tenant rent-stabilization authority, immigrant trust policies, voting-rights expansion, and intervenes in State Corporation Commission utility cases."
+    },
+    {
+      "behind": "Sponsored by the Virginia Farm Bureau Federation (VFBF), a member-funded agricultural advocacy organization representing Virginia farmers and rural landowners through its AgPAC.",
+      "funder_id": "funder-335fab9075",
+      "gaps_or_uncertainty": "The Virginia campaign-finance name \"VA Farm Bureau\" reflects the Virginia Farm Bureau Federation's political arm (AgPAC); the organization also operates an affiliated insurance business (Virginia Farm Bureau Mutual Insurance Company), though state legislative lobbying centers on agricultural and rural land-use policy.",
+      "industry": "agriculture-food",
+      "kind": "association",
+      "name": "VA Farm Bureau",
+      "news": [
+        {
+          "date": "2026-08-03",
+          "headline": "Virginia lays groundwork to combine more solar with farming",
+          "outlet": "Canary Media",
+          "summary": "Covers Virginia's rollout of agrivoltaics standards following legislation supported by agricultural and conservation stakeholders including the Virginia Farm Bureau.",
+          "url": "https://www.canarymedia.com/articles/food-and-farms/virginia-solar-with-farming"
+        },
+        {
+          "date": "2026-06-24",
+          "headline": "Tech Briefs: Virginia adds a new term, agrivoltaics, to its code of laws",
+          "outlet": "Cardinal News",
+          "summary": "Reports on Virginia's enactment of SB 340 / HB 508 codifying agrivoltaics, legislation developed with input from the Virginia Farm Bureau Federation and Piedmont Environmental Council.",
+          "url": "https://cardinalnews.org/2026/06/24/tech-briefs-virginia-adds-a-new-term-agrivoltaics-to-its-code-of-laws/"
+        },
+        {
+          "date": "2026-04-28",
+          "headline": "Virginia's new law blocks counties from banning solar",
+          "outlet": "Canary Media",
+          "summary": "Reports on Virginia's new law restricting blanket county bans on solar installations, an issue contested by local governments and rural farm advocates.",
+          "url": "https://www.canarymedia.com/articles/solar/virginia-blocks-counties-from-banning-solar"
+        },
+        {
+          "date": "2026-01-30",
+          "headline": "Bills to stop blanket local bans on solar advance in General Assembly",
+          "outlet": "Cardinal News",
+          "summary": "Covers General Assembly advancement of solar-siting bills aimed at curbing county-level solar bans opposed by rural local-control groups.",
+          "url": "https://cardinalnews.org/2026/01/30/bill-to-stop-blanket-local-bans-on-solar-advances-in-general-assembly/"
+        }
+      ],
+      "own_case": "Virginia Farm Bureau argues that preserving local county zoning control and ensuring agrivoltaic projects prioritize agricultural production protect productive Virginia farmland and rural economies from unchecked utility-scale solar conversion.",
+      "own_case_url": "https://articles.vafb.com/vfbf-saves-local-governments-right-to-determine-solar-facility-locations/",
+      "profile": "VA Farm Bureau (Virginia Farm Bureau Federation and its political action committee, AgPAC) is Virginia's largest agricultural membership organization, representing farmers, livestock producers, and rural landowners across the Commonwealth.",
+      "profile_sources": [
+        "https://www.vafb.com/membership-at-work/farmers-in-action/vfbf-agpac",
+        "https://articles.vafb.com/vfbf-saves-local-governments-right-to-determine-solar-facility-locations/",
+        "https://articles.vafb.com/gov-spanberger-signs-farm-focused-legislation-defining-agrivoltaics/"
+      ],
+      "public_debate": [
+        {
+          "point": "Clean-energy advocates argue that county-level solar restrictions backed by the Virginia Farm Bureau and local government associations create a patchwork that threatens Virginia's ability to meet Virginia Clean Economy Act targets.",
+          "source_name": "Canary Media",
+          "source_type": "news-analysis",
+          "url": "https://www.canarymedia.com/articles/solar/virginia-lawmakers-solar-farm-change-restrictions"
+        },
+        {
+          "point": "Commenters on r/Virginia debate county solar restrictions and farmland preservation against individual landowners' property rights to lease acreage for solar development and state clean-energy goals.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1qyoarn/most_of_virginia_restricts_solar_farms_lawmakers/"
+        }
+      ],
+      "va_stakes": "In the Virginia General Assembly, Virginia Farm Bureau lobbies to preserve local county zoning authority against state overrides for utility-scale solar siting, helped craft 2026 legislation defining \"agrivoltaics\" (SB 340 / HB 508), defends Virginia's Right-to-Farm Act, and backs large-animal veterinary workforce incentives."
+    }
+  ]
+}

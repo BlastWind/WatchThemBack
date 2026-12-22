@@ -576,18 +576,23 @@ Each step ends with something the user can check. Nothing here adds a second gov
    splits are Unclear, marked "raters disagreed". The user left that question unanswered, so this is the default
    stated on the page. The user marked all 30 hand-checked agreed placements right. Method: data/money/METHOD.md.
 7. **Industry and PAC labels:** propose the list (ask), then tag the 803 committees, then the 1,500 organisations.
-   2026-12-21: the user approved a 24-entry list (`data/registry/industries.json`). Two raters tagged the 548 largest
-   funders. The 244 tags with evidence are published; 170 tags rest on memory and are held. Next, with the user's
-   agreement: an evidence pass on the 304 untagged funders (registry leads in `data/money/industry/registry/`,
-   each PAC's own Virginia donors, the record's own page). Short descriptions of each organisation will follow,
-   from open sources before any search: IRS 990 mission statements, Wikidata, the organisation's own site. The
-   searches still needed will run as separate `claude -p` runs, each with its own search allowance. Test both on a
-   small sample first. Tier 2 (2,226 funders, 5% of dollars) waits for that test.
-8. **News** for people and PACs (ask before any outlet not yet approved; since 2026-12-20 any public website is
-   approved). The user agreed on 2026-12-21 to test open news indexes before any search: GDELT, Common Crawl News,
-   and Virginia outlets' feeds.
-8. **News** for people and PACs, from the approved outlets (ask before any outlet not yet approved).
-9. Later: Law, the permanent archive.
+   2026-12-21: the user approved a 24-entry list (`data/registry/industries.json`). Tier 1 (548 largest funders) gave
+   244 evidenced tags (170 memory-only tags held). Then a full two-rater evidence and description pass ran over all
+   2,774 PACs and organisations (`data/money/industry/describe/` on Opus; `check/` on Opus 32 / Haiku 43 / Antigravity
+   Flash 18 batches; registry leads + Virginia PAC donors + web search). Result (`described.csv`, `assignments.csv`):
+   1,970 evidenced industry tags published ($117.2M, 90.8% of PAC/org dollars: 465/548 tier 1, 1,505/2,226 tier 2) and
+   804 verified descriptions. 136 larger conflicts (>= $5,000, 96% of conflict dollars) and a 30-item random hand check
+   are queued on `data/decide/2026-12-21/` for the user's review. Method and weak points: `data/money/METHOD.md`.
+8. **News** for people and PACs (built 2026-12-21, waiting on user review): fetched from Cardinal News, VPM, WRIC and
+   Virginia Business (`data/news/us-va/SOURCES.md`; 22,335 candidate mentions in 12,646 articles for 537 of 1,228
+   entities). Two blind raters (Sonnet, no web) judged the top 10 candidates per entity (3,350): 3,121 agreed, 229
+   split; 2,552 mentions for 440 entities built into `news_article`, `news_mention` and `news.json` (shown on member,
+   politician and funder pages). Splits (229), a 30-item hand check, and outlet/coverage rules are on
+   `data/decide/2026-12-21/`.
+9. **Law and the archive** (built 2026-12-21 except 2026 links and Zenodo toggle): 33,139 Code of Virginia sections and
+   135,712 history citations loaded (`law`, `law_change`, `bill_law`; 86% match with LIS's 2024 file; 2026 links not
+   published yet, shown as "Not found by us yet"). `LICENSE` (MIT), `LICENSE-DATA.md` (CC BY 4.0) and `.zenodo.json`
+   added; Zenodo toggle and LIS API key choice are on `data/decide/2026-12-21/`.
 
 ### Still to decide (the agent's recommendation first)
 
@@ -669,3 +674,47 @@ Decided since (the user, 2026-12-20):
 - Industry tags and PAC labels are model judgments about named groups. Two raters agreeing shows the list can be
   applied consistently, not that a tag is right; the hand-check sample is what measures it.
 - Not in this plan, though the data for it exists today: Funder × Topic, how a funder's money lines up with topics.
+
+## Money network and evidence search, 2026-12-21
+
+The user approved funder-to-funder payments (2026-12-21) and asked for the network, the search procedure and the rater
+pipeline to be built together. Opus writes code; Haiku searches and rates; one writer and one blind checker ("Option A",
+the user, 2026-12-21). The site page is the agent's design, for the user to review.
+
+### The network
+- **Payments** come only from the state's files: every committee's receipts (Schedule A), latest version of each report,
+  for all committee types, not only candidates. What a payer reports spending (Schedule D) is a cross-check, never added.
+- **Nodes** are committees and the organisations and named people who fund them. A committee that also gives is one node.
+  Donors have no id in the state's files, so a donor is tied to a registered committee only by an exact, unique
+  normalised name or a ruling in the ledger. Uncertain pairs go to the user, largest dollars first.
+- **"Run by" and "affiliated with"** are researched links with a source. They are drawn dashed and never added to money.
+- **The trail ends** where the state's record does. A donor is labelled "donors not disclosed" only with a source;
+  otherwise it says "no Virginia filing of its own donors".
+- Money mixes inside a committee. A path shows each step's own amount and share. Never state or compute that one
+  donor's dollars reached a later recipient.
+
+Page data, `app/static/data/us-va/network/` (the contract between `build_network.py` and the page):
+- `graph.json`: `{period:{from,to}, source, floor, nodes:[{id,name,kind,ctype,code,funder_id,politician_id,member_id,in,out,ends}], edges:[[from,to,total,gifts]]}`.
+  `kind`: committee, organisation or person. `from`/`to` are indexes into nodes. Edges below `floor` dollars are left out
+  and the page says so. `ends`: '' for a committee that files here, else 'no-filing' or 'not-disclosed'.
+- `node/<id>.json`: `{id,name,kind,ctype,code,spellings,in:{total,individuals_small,rows:[{id,name,total,gifts,first,last,share,report}]},out:{...same},reported_out,links:[{type,id,name,text,source}],ends_source}`.
+  `report` is a link to a filing on cfreports.elections.virginia.gov; `reported_out` is what the committee itself says it spent.
+
+### The search procedure (any funder, any government)
+Research fills blanks; it is not open-ended. Facts are kept at the level where they can be reused: the government (once),
+the entity (once for every government), a fight (once per government), and the entity in a government.
+1. From our data, no search: who it funds, when, votes, vetoes, every PAC and party it gives to; for a donation near a
+   vote, the margin and the fundraising-ban law.
+2. Open the group's own site before searching for who it is.
+3. Starting searches, one blank each, by parent or project name rather than the registered name: what it wants from this
+   government; lawsuits, investigations, settlements; who is behind it when the site does not say.
+4. At most three follow-ups, only for an empty blank, a contradiction or a newly found name.
+5. The checker picks the industry blind, tries to disprove the main claim and names what is missing (one search).
+Stop on a blank with one original record or two independent sources, or after two differently worded searches fail
+("not found by us"). Every search is logged with its blank and whether it filled it, so searches that never pay are cut.
+- Searching is plain code (Hound), its results saved as inputs; a rater reads saved results and pages, and may ask for
+  follow-ups, which code runs. This keeps the evidence and saves tokens.
+- A search preview is a lead. A claim is published only with a page we opened and an exact quote that code finds in it.
+- Say "stake", never "motive". Criminal or misconduct allegations about a named person or group are held for the user.
+- Forum posts are leads, or are labelled as a forum discussion; they are never "what people think".
+- News is the evidence that fills the blanks, for funders; sitting members get their own news searches.

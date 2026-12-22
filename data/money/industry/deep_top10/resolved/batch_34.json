@@ -1,0 +1,233 @@
+{
+  "batch": 34,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 91885,
+    "output_tokens": 23314,
+    "cache_read_tokens": 354216,
+    "total_tokens": 469415
+  },
+  "funders": [
+    {
+      "behind": "Corporate affiliate of Baltimore-based The Cordish Companies (structured in Virginia filings as Petersburg Community Development Holdings I, LLC), which partnered with Bruce Smith Enterprise in PPE Casino Resorts Petersburg, LLC to develop Live! Casino & Hotel Virginia.",
+      "funder_id": "funder-0c646c452f",
+      "gaps_or_uncertainty": "Virginia campaign finance disclosures list the donor as \"Community Dev Holdings\" / \"Community Dev Holdings LLC\" at 601 E. Pratt St., Baltimore, MD (The Cordish Companies' headquarters), which corresponds to Cordish affiliate Petersburg Community Development Holdings I, LLC; no standalone public website exists for the holding entity itself. Under TrackVA's industry list, classified as gambling because this specific affiliate holds Cordish's casino joint-venture stake (while parent The Cordish Companies is broadly a real-estate development and casino/entertainment company).",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Community Dev Holdings",
+      "news": [
+        {
+          "date": "2026-10-11",
+          "headline": "Petersburg's casino already made $100 million. It's just the beginning.",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Reports that Cordish Companies' temporary Live! Casino Virginia generated $100 million in Petersburg while construction proceeded on the permanent $600 million casino resort.",
+          "url": "https://richmond.com/news/local/business/article_f315d6d3-583e-412d-b779-1331e832771c.html"
+        },
+        {
+          "date": "2026-10-12",
+          "headline": "Virginia's $600M Casino Resort in Petersburg Tops Off",
+          "outlet": "Casino.org",
+          "summary": "Covers the October 2026 topping-off milestone for The Cordish Companies and Bruce Smith Enterprise's permanent $600 million Live! Casino & Hotel Virginia resort.",
+          "url": "https://www.casino.org/news/virginias-600m-casino-resort-in-petersburg-reaches-new-heights/"
+        },
+        {
+          "date": "2026-01-21",
+          "headline": "Petersburg's tent casino readies for its big moment",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Details final preparations ahead of the January 2026 opening of Cordish's interim casino facility in Petersburg.",
+          "url": "https://richmond.com/news/local/business/article_af99bed3-ed7d-4f04-b04d-9dc4c0683771.html"
+        }
+      ],
+      "own_case": "The Cordish Companies and Bruce Smith Enterprise state that Live! Casino Virginia brings jobs, local tax revenue, and a multi-phase entertainment district to Petersburg.",
+      "own_case_url": "https://www.livech.com/globalnews/2025121827-live-casino-and-hotel-virginia-opens-jan22",
+      "profile": "Community Dev Holdings LLC (601 E. Pratt St., Baltimore, MD) is a corporate affiliate of The Cordish Companies, a Baltimore-based real-estate development and casino entertainment firm. In Virginia, Cordish affiliate Petersburg Community Development Holdings I, LLC co-owns PPE Casino Resorts Petersburg, LLC alongside Bruce Smith Enterprise.",
+      "profile_sources": [
+        "https://www.casinos.com/us/news/virginia-lottery-signs-off-on-petersburg-casino-proposal",
+        "https://cf.ncsbe.gov/CFOrgLkup/ReportDetail?RID=232898&TP=ALL",
+        "https://www.vpap.org/candidates/77899/top_donors/"
+      ],
+      "public_debate": [
+        {
+          "point": "Local commenters debate whether Cordish's $1.4 billion Petersburg project will generate broad economic revitalization or primarily low-wage service jobs.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/zldnvs/cordish_unveils_14_billion_plan_for_casino_resort/"
+        },
+        {
+          "point": "Threads cite frustration from nearby Petersburg business owners reporting limited foot-traffic spillover from early casino visitors.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1rb252z/petersburg_business_owners_say_theyve_had_zero/"
+        },
+        {
+          "point": "Users discuss the state legislative maneuvering that enabled Petersburg's casino referendum and project after Richmond voters rejected a Richmond casino.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/10nj62i/petersburg_casino/"
+        }
+      ],
+      "va_stakes": "Its documented Virginia stake is the $1.4 billion Live! Casino & Hotel Virginia development in Petersburg (including a $600 million permanent casino resort and an interim casino that opened in January 2026), which required General Assembly authorization and local voter referendum approval."
+    },
+    {
+      "behind": "Charlottesville-based single-family office and investment holding company managed by biotechnology entrepreneur and PBM Capital Group CEO Paul B. Manning (with co-manager and Virginia lobbying contact Don Mosman).",
+      "funder_id": "funder-254b77d731",
+      "gaps_or_uncertainty": "Tiger Lily Capital LLC's lobbying disclosures list broad state budget and corporate/financial matters without itemized bill numbers in public summaries; it spans private equity, healthcare/biotech (via PBM Capital), and Charlottesville real estate (via Stony Point Development Group), so it is classified under finance-insurance as a single-family investment office. No dedicated Reddit threads specifically discussing Tiger Lily Capital's political contributions were found.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "Tiger Lily Capital, LLC",
+      "news": [
+        {
+          "date": "2024-09-04",
+          "headline": "Big changes in the works at Dairy Market",
+          "outlet": "C-VILLE Weekly",
+          "summary": "Covers vendor turnover, lease transitions, and redevelopment plans overseen by Tiger Lily Capital and its subsidiary Stony Point Development Group at Charlottesville's Dairy Market.",
+          "url": "https://c-ville.com/big-changes-in-the-works-at-dairy-market/"
+        }
+      ],
+      "own_case": "Paul Manning and the University of Virginia describe the Paul and Diane Manning Institute of Biotechnology—backed by a $100 million Manning family gift alongside state and university funding—as an initiative to build a major translational medicine and life-sciences hub in Charlottesville.",
+      "own_case_url": "https://manninginstitute.virginia.edu/news-and-stories",
+      "profile": "Tiger Lily Capital, LLC is a single-family office in Charlottesville, Virginia, led by investor Paul B. Manning. It manages private equity, life-sciences, and real-estate holdings, including Charlottesville's Stony Point Development Group (developer of the Dairy Market food hall).",
+      "profile_sources": [
+        "https://www.sec.gov/Archives/edgar/data/1819576/000110465920090432/tm2025040d2_ex10-5.htm",
+        "https://www.vpap.org/lobbying/client/291680-tiger-lily-capital-llc/",
+        "https://c-ville.com/big-changes-in-the-works-at-dairy-market/"
+      ],
+      "public_debate": [
+        {
+          "point": "Regional reporting notes that Manning and four other UVA Board of Visitors members resigned in January 2026 at Gov. Abigail Spanberger's request following contentious board disputes over DEI policies and the mid-2025 ouster of UVA President Jim Ryan.",
+          "source_name": "C-VILLE Weekly",
+          "source_type": "news-analysis",
+          "url": "https://c-ville.com/resignations-portend-big-board-of-visitors-changes-as-spanberger-takes-office/"
+        },
+        {
+          "point": "Coverage of UVA governance documents that public letters and board actions during Manning's tenure drew scrutiny over political pressure on university leadership ahead of Jim Ryan's 2025 resignation.",
+          "source_name": "UVA Magazine",
+          "source_type": "news-analysis",
+          "url": "https://uvamagazine.org/articles/gov_spanberger_reshapes_uva_board_of_visitors"
+        }
+      ],
+      "va_stakes": "Virginia Conflict of Interest and Ethics Advisory Council filings show Tiger Lily Capital LLC lobbies on Virginia state budget and corporate/financial matters; Paul Manning also served on the UVA Board of Visitors from July 2023 until resigning at incoming Gov. Abigail Spanberger's request in January 2026, alongside state-backed investment in UVA's Manning Institute of Biotechnology."
+    },
+    {
+      "behind": "Political action committee (VA ID PAC-25-00031, also operating as federal Bluegrass PAC in Blacksburg, VA) primarily bankrolled by Georgia-based electronic \"skill game\" manufacturer Pace-O-Matic Inc. and its Virginia affiliate/executives: POM of Virginia ($50,000), Pace-O-Matic co-founder Karmin Pace ($50,000), and Pace-O-Matic President/CEO Paul Goldean ($30,000).",
+      "funder_id": "funder-9118e83d6a",
+      "gaps_or_uncertainty": "Bluegrass Virginia (VA PAC-25-00031, registered May 6, 2025) shares its name/network with Blacksburg-based federal Bluegrass PAC; Cardinal News reported that federal reporting schedules delayed public disclosure of Pace-O-Matic's funding until after Virginia's June 2025 primary. Note that Karmin Pace's donor occupation/employer entry lists Appalachian Conservation Institute in raw VA records, while public records confirm Karmin Pace is co-founder of Pace-O-Matic Inc.",
+      "industry": "gambling",
+      "kind": "other",
+      "name": "Bluegrass Virginia",
+      "news": [
+        {
+          "date": "2025-08-08",
+          "headline": "'Skill game' operator was main source of funds to federal PAC that donated to Rouse's campaigns",
+          "outlet": "Cardinal News",
+          "summary": "Reveals that Pace-O-Matic's Virginia affiliate and executives were the main financial backers of Bluegrass PAC, a major donor to Sen. Aaron Rouse, sponsor of Virginia skill-game legalization legislation.",
+          "url": "https://cardinalnews.org/2025/08/08/skill-game-operator-was-main-source-of-funds-to-federal-pac-that-donated-to-rouses-campaigns/"
+        },
+        {
+          "date": "2025-07-28",
+          "headline": "The largest donor to Rouse's lieutenant governor campaign won't be known until months after the primary",
+          "outlet": "Cardinal News",
+          "summary": "Examines how Bluegrass PAC's federal filing schedule allowed large contributions to flow into Virginia's 2025 lieutenant governor race before its underlying donors were publicly disclosed.",
+          "url": "https://cardinalnews.org/2025/07/28/the-largest-donor-to-rouses-lieutenant-governor-campaign-wont-be-known-until-months-after-the-primary/"
+        }
+      ],
+      "own_case": "Pace-O-Matic and supporters of SB 661 argue that regulated electronic skill games provide crucial supplemental revenue for small convenience stores, truck stops, restaurants, and fraternal organizations while generating state tax revenue.",
+      "own_case_url": "https://paceomatic.com/author/pom/",
+      "profile": "Bluegrass Virginia (PAC-25-00031, linked with federal Bluegrass PAC) is a Virginia-focused political action committee that backed Democratic legislative and statewide candidates in 2025, including Sen. Aaron Rouse and Jay Jones. Its primary documented funding comes from Pace-O-Matic (\"Queen of Virginia\" skill games) and its top executives.",
+      "profile_sources": [
+        "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/66737a5f-e545-4ddb-98a8-39322c296fbc/pdf/cfreports",
+        "https://cardinalnews.org/2025/08/08/skill-game-operator-was-main-source-of-funds-to-federal-pac-that-donated-to-rouses-campaigns/",
+        "https://paceomatic.com/leadership-team/"
+      ],
+      "public_debate": [
+        {
+          "point": "Opposes Pace-O-Matic's QVS2 cashless skill-game rollout and legalization efforts, calling the devices predatory \"neighborhood slot machines.\"",
+          "source_name": "The Family Foundation",
+          "source_type": "watchdog",
+          "url": "https://www.familyfoundation.org/blog/ywytzx5xcms8g5fusk87qoi9d5we99"
+        },
+        {
+          "point": "Critics argue Pace-O-Matic's skill games act as digital slot machines concentrated in low-income communities and express skepticism of \"small business lifeline\" claims.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/1ffj7g5/anyone_else_seeing_skill_games_back_operating/"
+        }
+      ],
+      "va_stakes": "Its backers at Pace-O-Matic and POM of Virginia have lobbied the Virginia General Assembly to overturn Virginia's skill-game ban and enact a licensing and 25% gross-profit tax framework—including SB 661 in the 2026 session, which passed both chambers before being vetoed by Gov. Abigail Spanberger in April 2026."
+    },
+    {
+      "behind": "CareFirst, Inc. / CareFirst BlueCross BlueShield, a nonprofit health insurer serving Maryland, Washington, D.C., and Northern Virginia (operating in Virginia via CareFirst BlueChoice, Inc., Group Hospitalization and Medical Services, Inc., and First Care, Inc.).",
+      "funder_id": "funder-5227a8a0ea",
+      "gaps_or_uncertainty": "No 2024–2026 investigative Virginia political reporting specifically targeting CareFirst's lobbying or legislative campaigns was found; public rate-filing coverage focused on statewide Virginia ACA premium increases overall rather than CareFirst alone. Northern Virginia Reddit discussions (`r/nova`) centered on consumer plan comparisons and provider pre-authorization/network navigation rather than Virginia regulatory or legislative debate, and were filtered out.",
+      "industry": "health",
+      "kind": "business",
+      "name": "CareFirst",
+      "news": [],
+      "own_case": "In its public ACA rate-increase justifications, CareFirst states that proposed premium adjustments for its regional risk pools reflect rising medical and pharmaceutical costs, higher utilization, and ACA risk-adjustment parameters.",
+      "own_case_url": "https://member.carefirst.com/members/mandates-policies/aca-rate-increase-justification.page",
+      "profile": "CareFirst (CareFirst BlueCross BlueShield) is a regional nonprofit health insurance carrier operating across Maryland, D.C., and portions of Northern Virginia. In Virginia, it offers individual, family, and employer health plans through CareFirst BlueChoice, Inc., Group Hospitalization and Medical Services, Inc. (GHMSI), and First Care, Inc.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/115417-carefirst-blue-cross-blue-shield/",
+        "https://www.vpap.org/donors/115417-carefirst-blue-cross-blue-shield/",
+        "https://www.member.carefirst.com/members/news/news-detail.page"
+      ],
+      "public_debate": [],
+      "va_stakes": "CareFirst is a registered Virginia lobbying client and is regulated by the Virginia State Corporation Commission's Bureau of Insurance, where it submits annual Northern Virginia ACA rate filings and faces General Assembly mandates governing the Virginia Health Benefit Exchange, Commonwealth Health Reinsurance Program, prior authorization, and coverage rules."
+    },
+    {
+      "behind": "Corporation-affiliated Virginia PAC (PAC-20-00040) sponsored and primarily bankrolled by Charlottesville-based real-estate investment and property management firm Seminole Trail Management, LLC / Seminole Trail Properties, LLC ($280,000 in VA donor disclosures) and its principal Richard M. Hewitt.",
+      "funder_id": "funder-6926e147f0",
+      "gaps_or_uncertainty": "No specific watchdog reports, op-eds, or Reddit threads directly naming Virginia Future PAC or Seminole Trail Management's political activity were found. Specific Virginia General Assembly bill numbers lobbied by the PAC were not separately itemized in public summaries beyond its stated landlord/tenant policy purpose.",
+      "industry": "real-estate",
+      "kind": "other",
+      "name": "Virginia Future Pac",
+      "news": [
+        {
+          "date": "2026-01-08",
+          "headline": "-$185M in two weeks: Cville firm quietly made two year-end apartment buys in Henrico",
+          "outlet": "Richmond BizSense",
+          "summary": "Details Seminole Trail Management's year-end Henrico County apartment acquisitions, noting the Virginia Future PAC backer has invested over $325 million in the Richmond market since 2022.",
+          "url": "https://richmondbizsense.com/2026/01/08/cville-firm-seminole-trail-added-second-year-end-buy-in-henrico-this-time-at-120m/"
+        }
+      ],
+      "own_case": "In its Virginia Department of Elections statement of organization, Virginia Future PAC states that it supports candidates committed to \"fair property management and landlord/tenant laws in Virginia.\"",
+      "own_case_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/bdae1ef4-572d-4cdf-9232-ba78a63bd7d7/pdf/cfreports",
+      "profile": "Virginia Future PAC (PAC-20-00040) is a Charlottesville-based corporate-affiliated political action committee established in 2020 and funded primarily by Seminole Trail Properties LLC / Seminole Trail Management LLC and Richard M. Hewitt. Its sponsor owns and manages thousands of apartment units and millions of square feet of commercial real estate across Virginia.",
+      "profile_sources": [
+        "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/bdae1ef4-572d-4cdf-9232-ba78a63bd7d7/pdf/cfreports",
+        "https://www.vpap.org/committees/364977/virginia-future-pac/",
+        "https://seminoletrailmanagement.com/about/"
+      ],
+      "public_debate": [],
+      "va_stakes": "According to its state committee filing, Virginia Future PAC backs candidates aligned with property-management positions on Virginia landlord-tenant law, giving major Virginia landlord Seminole Trail Management a direct stake in General Assembly changes to the Virginia Residential Landlord and Tenant Act, tenant fee caps, and rental regulations."
+    },
+    {
+      "behind": "Wholly owned corporate subsidiary/holding entity of publicly traded solid-waste and recycling company Republic Services, Inc. (stemming from legacy Allied Waste corporate structure).",
+      "funder_id": "funder-f08f5bceec",
+      "gaps_or_uncertainty": "Note potential name confusion with unrelated Winchester property manager \"AIP Management, LLC\" and global affiliate-marketing network \"Awin\"; SEC and campaign-finance records confirm AWIN Management, Inc. is a Republic Services subsidiary. Classified under business-professional because TrackVA's industry list has no dedicated waste-management/landfill category (\"businesses that fit no other entry\"). No standalone Virginia General Assembly news articles specifically naming Awin Management Inc or Republic Services' Virginia lobbying were found, and r/nova Reddit threads on Republic Services focused on residential trash pickup and billing rather than Virginia policy.",
+      "industry": "business-professional",
+      "kind": "business",
+      "name": "Awin Management Inc",
+      "news": [
+        {
+          "date": "2024-04-02",
+          "headline": "$1.2 billion contract to handle commercial waste is approved by Baltimore County Council",
+          "outlet": "Baltimore Brew",
+          "summary": "Reports that Baltimore County renewed long-term commercial waste hauling arrangements sending municipal trash to Republic Services' King and Queen Sanitary Landfill in Little Plymouth, Virginia.",
+          "url": "https://www.baltimorebrew.com/2024/04/02/1-2-billion-contract-to-handle-commercial-waste-is-approved-by-baltimore-county-council/"
+        }
+      ],
+      "own_case": "Republic Services states that its landfills use engineered liners, leachate containment, and gas-collection networks to convert landfill biogas into renewable natural gas and electricity while targeting a 35% greenhouse-gas reduction by 2030.",
+      "own_case_url": "https://www.republicservices.com/blog/republic-services-takes-action-at-landfills",
+      "profile": "AWIN Management, Inc. is a corporate holding and management subsidiary of Republic Services, Inc. Parent company Republic Services operates hauling divisions, transfer stations, and major landfills across Virginia, including Old Dominion Landfill in Henrico County, King and Queen Sanitary Landfill, and Lawrenceville Landfill.",
+      "profile_sources": [
+        "https://www.followthemoney.org/entity-details?eid=26283286",
+        "https://www.sec.gov/Archives/edgar/data/1060391/000119312512067094/d266251dex211.htm",
+        "https://www.republicservices.com/facilities;location=Virginia"
+      ],
+      "public_debate": [],
+      "va_stakes": "Republic Services operates multiple Virginia solid-waste landfills and hauling contracts subject to Virginia Department of Environmental Quality (DEQ) landfill permitting, Virginia's statewide solid-waste management plan update, local disposal/tipping-fee contracts, and landfill-gas/PFAS regulatory compliance."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "batch": 47,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 44739,
+    "output_tokens": 8366,
+    "cache_read_tokens": 209176,
+    "total_tokens": 262281
+  },
+  "funders": [
+    {
+      "behind": "Vote Mama Foundation, Inc. (EIN 84-2454432, Melville, NY) is a 501(c)(3) nonprofit founded and led by CEO Liuba Grechen Shirley; as a 501(c)(3), it is not required to disclose individual donors on its Form 990, though documented funding includes grassroots contributions and institutional grants such as from Schusterman Family Philanthropies. It shares leadership with sister organizations Vote Mama Action Fund / Vote Mama Lobby (501(c)(4)) and Vote Mama PAC (a federal hybrid PAC, FEC ID C00692137, which endorses and funds Democratic mothers running for office, including in Virginia).",
+      "funder_id": "funder-03a49e0e97",
+      "gaps_or_uncertainty": "Entity/filing discrepancy: Virginia campaign finance data lists \"Vote Mama Foundation, Inc\" ($42,500) with a PAC flag, whereas IRS records for Vote Mama Foundation Inc. (EIN 84-2454432) show a 501(c)(3) charity prohibited from partisan electioneering; Virginia candidate contributions tracked on VPAP are associated with its sister committee, Vote Mama PAC, and public search results do not settle whether the $42,500 Virginia record reflects a mislabeled filing or a transfer. As a 501(c)(3), the foundation does not publicly disclose individual donors on Form 990. No Virginia-specific op-eds, watchdog critiques, or local forum threads specifically addressing Vote Mama Foundation were found.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Vote Mama Foundation, Inc",
+      "news": [
+        {
+          "date": "2025-04-30",
+          "headline": "America's child care crunch is keeping parents from running for public office because they simply 'cannot make it all work,' state senator says",
+          "outlet": "Fortune",
+          "summary": "Reports on Vote Mama Foundation analyses showing low representation of mothers of minor children in state legislatures and highlights the Virginia House of Delegates' childcare stipend for members during sessions.",
+          "url": "https://fortune.com/article/child-care-crisis-keeping-parents-from-public-office-politics/"
+        },
+        {
+          "date": "2024-10-21",
+          "headline": "Virginia ranks high for mom legislators with young kids",
+          "outlet": "Axios",
+          "summary": "Cites Vote Mama Foundation data showing Virginia ranks near the top nationally for state legislators who are mothers of young children, after the share doubled from prior tracking cycles.",
+          "url": "https://www.axios.com/local/richmond/2024/10/21/virginia-mom-legislators-young-kids"
+        }
+      ],
+      "own_case": "Vote Mama Foundation states that structural caregiving costs keep mothers of minor children underrepresented in office and points to Virginia's legislative childcare stipend and dependent-care campaign spending rules as models for reducing barriers for parent-lawmakers.",
+      "own_case_url": "https://votemamafoundation.org/solutions/",
+      "profile": "Vote Mama Foundation, Inc. is a Melville, New York–based 501(c)(3) nonprofit founded by Liuba Grechen Shirley that researches maternal representation in politics and educates the public on structural barriers facing caregivers running for or serving in office. It operates alongside sister entities Vote Mama Lobby (501(c)(4)) and Vote Mama PAC, which endorses and funds Democratic mothers in federal, state, and local races, including in Virginia.",
+      "profile_sources": [
+        "https://projects.propublica.org/nonprofits/organizations/842454432",
+        "https://votemamafoundation.org/new-study-every-state-legislature-now-has-a-mom-of-minor-children-serving/",
+        "https://www.vpap.org/"
+      ],
+      "public_debate": [],
+      "va_stakes": "In Virginia, Vote Mama Foundation tracks legislative representation of mothers and highlights state policies affecting parent-candidates and lawmakers, including Virginia's statute permitting campaign funds for dependent care (Va. Code § 24.2-948.6) and the Virginia House of Delegates' $300-per-child weekly legislative childcare stipend (piloted in 2025 and continued for 2026). Meanwhile, its affiliated Vote Mama PAC endorses and donates to Democratic legislative and local candidates in Virginia, though public records do not show direct General Assembly lobbying filings by the 501(c)(3) foundation itself."
+    }
+  ]
+}

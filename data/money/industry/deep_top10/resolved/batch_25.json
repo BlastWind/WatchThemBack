@@ -1,0 +1,241 @@
+{
+  "batch": 25,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 99630,
+    "output_tokens": 26234,
+    "cache_read_tokens": 347238,
+    "total_tokens": 473102
+  },
+  "funders": [
+    {
+      "behind": "Family-owned amusement and gaming-machine business based in Chester, Virginia, led by brothers Nathan Thompson (president) and Andrew Thompson, third-generation owners of a company founded in 1948 as Cavalier Vending Corp.",
+      "funder_id": "funder-4490db96c4",
+      "gaps_or_uncertainty": "Recent 2024–2026 Virginia news coverage of the skill-games lobby focuses on manufacturer Pace-O-Matic and broader industry PACs rather than profiling East Coast Amusements by name, so the news entry reflects the most recent named coverage found (2021) and public_debate reflects the broader Virginia skill-games policy fight involving Queen of Virginia machines it distributes.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "East Coast Amusements, LLC",
+      "news": [
+        {
+          "date": "2021-06-21",
+          "headline": "Virginia's skill game ban is set for next week; Emporia truck stop owner and former NASCAR driver races to court to stop it",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Coverage of Virginia's impending skill-game ban noted East Coast Amusements owners Nathan and Andrew Thompson participating in community meal relief organized alongside Queen of Virginia skill-game operators.",
+          "url": "https://richmond.com/news/state-and-regional/govt-and-politics/article_34acd328-696e-53f3-8ef9-c56129daf98a.html"
+        }
+      ],
+      "own_case": "East Coast Amusements and Virginia skill-game coalitions argue that electronic skill games such as Queen of Virginia terminals provide vital revenue-sharing income for local restaurants, bars, and small businesses and should be taxed and regulated rather than prohibited.",
+      "own_case_url": "https://ecagames.com/queen-of-va-skill-games",
+      "profile": "East Coast Amusements, LLC is a Chester, Virginia–based amusement vendor and route operator that supplies arcade games, digital jukeboxes, and electronic skill games (including Pace-O-Matic's Queen of Virginia machines) to bars, breweries, restaurants, and retail venues on a revenue-sharing basis.",
+      "profile_sources": [
+        "https://ecagames.com/about",
+        "https://ecagames.com/queen-of-va-skill-games",
+        "https://projects.statenavigate.com/finance/donor/index.html?donor_id=36631"
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters on r/Virginia and r/rva frequently criticize Queen of Virginia and similar skill-game machines in convenience stores as slot-like gambling devices that exploit low-income players and repeatedly return through software or legal loopholes despite legislative bans.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/1ffj7g5/anyone_else_seeing_skill_games_back_operating/"
+        },
+        {
+          "point": "Editorial commentary in the Richmond Times-Dispatch argued that skill-game operators were skirting Virginia's statutory ban by deploying modified terminals while lobbying lawmakers to legalize the machines.",
+          "source_name": "Richmond Times-Dispatch",
+          "source_type": "op-ed",
+          "url": "https://richmond.com/opinion/column/article_171073da-8b18-11ef-87fc-bf231c1259f6.html"
+        }
+      ],
+      "va_stakes": "East Coast Amusements' revenue-sharing skill-game operations depend directly on Virginia General Assembly legislation and state enforcement governing whether electronic skill games are banned or legalized, taxed, and regulated under state oversight; its Chester address has also been linked in campaign-finance and advocacy records to skill-game coalition efforts."
+    },
+    {
+      "behind": "Federal Super PAC (FEC ID C00627075, registered in Washington, D.C. since 2016) serving as the independent expenditure arm of the Democratic Legislative Campaign Committee (DLCC) and funded by institutional and individual Democratic donors backing state legislative races.",
+      "funder_id": "funder-5651028c83",
+      "gaps_or_uncertainty": "Itemized top contributors inside FEC committee C00627075 were not directly retrieved in search summaries beyond its connection to the DLCC network; Virginia-specific reporting mentioning Legislative Majority PAC by name is limited to campaign-finance summaries.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Legislative Majority PAC",
+      "news": [
+        {
+          "date": "2025-11-24",
+          "headline": "Behind Virginia Democrats’ blue wave of votes was a green wave of money. Some challengers outspent Republican incumbents 14-1 on television.",
+          "outlet": "Cardinal News",
+          "summary": "Campaign-finance analysis noted that Legislative Majority PAC was among the top major donors channeling millions of dollars into Virginia's House Democratic Caucus to fund legislative races.",
+          "url": "https://cardinalnews.org/2025/11/24/behind-virginia-democrats-blue-wave-of-votes-was-a-green-wave-of-money/"
+        }
+      ],
+      "own_case": "The DLCC and Legislative Majority PAC state that investing national resources in state legislative campaigns is necessary to build and defend Democratic majorities in battleground states such as Virginia on issues including reproductive rights and health care.",
+      "own_case_url": "https://www.dlcc.org/news/press/dlcc-reaffirms-plan-win-statehouse-majorities-2017-annual-meeting/",
+      "profile": "Legislative Majority PAC is a Washington, D.C.–based federal Super PAC affiliated with the Democratic Legislative Campaign Committee (DLCC) that directs major contributions to state legislative campaign committees and candidates nationwide, including Virginia's House Democratic Caucus and Virginia Senate Democratic Caucus.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00627075/",
+        "https://www.dlcc.org/news/press/dlcc-reaffirms-plan-win-statehouse-majorities-2017-annual-meeting/",
+        "https://www.vpap.org/donors/299578-legislative-majority-pac/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Legislative Majority PAC has no documented commercial or regulatory stake before Virginia state agencies; its documented Virginia role is electoral, funding Democratic General Assembly caucuses and statewide/legislative candidates to win and hold legislative majorities."
+    },
+    {
+      "behind": "Political education committee of the Carpenters Legislative Program of Greater Pennsylvania, funded by voluntary union member contributions and affiliated with the Eastern Atlantic States Regional Council of Carpenters (EASRCC) of the United Brotherhood of Carpenters.",
+      "funder_id": "funder-58244d7795",
+      "gaps_or_uncertainty": "In Virginia disclosures the committee appears under variants including \"Greater PA Carpenters PEC\" and \"Carpenters Legislative Program of Greater Pennsylvania PAC,\" alongside a separate Virginia-based affiliate (\"Greater VA Carpenters PEC\"); no Virginia watchdog or local forum debate specifically addressing this out-of-state PEC was found.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Greater PA Carpenters PEC",
+      "news": [
+        {
+          "date": "2025-06-10",
+          "headline": "Spanberger is dominating Earle-Sears in fundraising",
+          "outlet": "Virginia Scope",
+          "summary": "Campaign-finance reporting noted that the Greater PA Carpenters PAC contributed $100,000 to Democratic State Senator Aaron Rouse's 2025 campaign.",
+          "url": "https://www.virginiascope.com/spanberger-is-dominating-earle-sears-in-fundraising/"
+        },
+        {
+          "date": "2025-06-16",
+          "headline": "Virginia Democratic Party LG, AG primary endorsements: I want a redo",
+          "outlet": "Augusta Free Press",
+          "summary": "Commentary on the 2025 Democratic lieutenant governor primary cited the Greater Pennsylvania Carpenters PAC's $100,000 donation as a major boost for candidate Aaron Rouse.",
+          "url": "https://augustafreepress.com/news/virginia-democratic-party-lg-ag-primary-endorsements-i-want-a-redo/"
+        }
+      ],
+      "own_case": "The Eastern Atlantic States Regional Council of Carpenters argues that prevailing-wage rules, registered apprenticeships, project labor agreements on major builds such as data centers, and anti-misclassification laws protect local middle-class construction careers and safety standards.",
+      "own_case_url": "https://easdatacenters.com/carpenters-building-trades-back-pla-on-fredericksburg-data-center/",
+      "profile": "Greater PA Carpenters PEC is a Philadelphia-based labor political action committee linked to the Eastern Atlantic States Regional Council of Carpenters, which represents carpenters, millwrights, and interior-systems trades across Mid-Atlantic states including Pennsylvania and Virginia.",
+      "profile_sources": [
+        "https://www.vpap.org/candidates/320293/top_donors/",
+        "https://eascarpenters.org/eas-regional-council-of-carpenters-endorses-bob-casey-for-u-s-senate/",
+        "https://www.vpap.org/lobbying/client/370214-eastern-atlantic-states-council-carpenters/"
+      ],
+      "public_debate": [],
+      "va_stakes": "While Greater PA Carpenters PEC is based in Pennsylvania, it contributed $100,000 to Virginia State Senator Aaron Rouse's 2025 campaign, and its parent council (EASRCC) lobbies the Virginia General Assembly on prevailing-wage laws, registered apprenticeships, worker misclassification, wage theft, and union labor agreements on Virginia data center projects."
+    },
+    {
+      "behind": "Private holding and investment company in McLean, Virginia tied to Northern Virginia technology entrepreneur and venture investor Mehul Sanghani (founder of federal IT/AI firm Octo, acquired by IBM in 2023, and managing partner of Greycore Ventures).",
+      "funder_id": "funder-7fc868b3ce",
+      "gaps_or_uncertainty": "Corporate filings and full asset holdings for Sanghani Holdings Inc are not detailed in public search results, and no standalone lobbying registrations exist under the company's name; reporting centers on principal Mehul Sanghani's personal contributions, tech background, and Virginia Tech appointments.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "Sanghani Holdings Inc",
+      "news": [
+        {
+          "date": "2025-11-14",
+          "headline": "Spanberger inaugural team: People who wrote big checks to get her ear",
+          "outlet": "Augusta Free Press",
+          "summary": "Reporting on Governor-elect Abigail Spanberger's inaugural committee highlighted major campaign donors named to the planning leadership, including Mehul and Hema Sanghani.",
+          "url": "https://augustafreepress.com/news/spanberger-inaugural-team-people-who-wrote-big-checks-to-get-her-ear/"
+        },
+        {
+          "date": "2026-04-14",
+          "headline": "Board of Visitors concludes two-day meeting in Blacksburg",
+          "outlet": "Virginia Tech News",
+          "summary": "Virginia Tech reported that Governor Abigail Spanberger appointed Mehul Sanghani to the Virginia Tech Board of Visitors to fill a term beginning July 1, 2026, with immediate service on the university's presidential search committee.",
+          "url": "https://news.vt.edu/articles/2026/04/cm-bovrecap-041426.html"
+        }
+      ],
+      "own_case": "Neither Sanghani Holdings Inc nor Mehul Sanghani has published a legislative policy platform in Virginia; in university and philanthropic remarks, Sanghani has emphasized artificial-intelligence research, higher-education governance, and technology entrepreneurship in the Commonwealth.",
+      "own_case_url": "",
+      "profile": "Sanghani Holdings Inc is a McLean, Virginia–based corporate holding entity associated with Northern Virginia technology executive, investor, and Virginia Tech benefactor Mehul Sanghani, used for investments and state political contributions.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/377375-sanghani-holdings-inc/",
+        "https://greycore.ai/",
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/april-releases/name-1116611-en.html"
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific Virginia General Assembly lobbying or regulatory filings are documented for Sanghani Holdings Inc itself; its political footprint consists of $100,000 in state campaign donations (including to Aaron Rouse), while principal Mehul Sanghani endowed Virginia Tech's Sanghani Center for AI and Data Analytics and was appointed by Governor Abigail Spanberger to her inaugural committee and the Virginia Tech Board of Visitors."
+    },
+    {
+      "behind": "Federal political action committee (FEC ID C00027342, Washington, D.C.) of the International Brotherhood of Electrical Workers (IBEW), an AFL-CIO–affiliated labor union funded by voluntary member contributions.",
+      "funder_id": "funder-bbf34841f7",
+      "gaps_or_uncertainty": "In Virginia state campaign-finance records, contributions appear both from the national IBEW PAC (FEC C00027342) and from Virginia local union PACs and funds (such as Local 26 and Local 666).",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "International Brotherhood of Electrical Workers (IBEW) PAC",
+      "news": [
+        {
+          "date": "2025-07-17",
+          "headline": "Sears, Spanberger offer their take on Virginia's data center-driven future",
+          "outlet": "WVTF (Radio IQ)",
+          "summary": "Examined how Northern Virginia's data center boom is driving demand for union electrician training and jobs, featuring interviews with IBEW Local 666 and Local 26 leaders alongside the 2025 gubernatorial candidates.",
+          "url": "https://www.wvtf.org/news/2025-07-17/sears-spanberger-offer-their-take-on-virginias-data-center-driven-future"
+        },
+        {
+          "date": "2025-07-31",
+          "headline": "Abigail Spanberger announces plan to boost Virginia's economy",
+          "outlet": "Virginia Independent News",
+          "summary": "Covered gubernatorial candidate Abigail Spanberger's economic and workforce agenda alongside organized labor outreach including meetings with IBEW representatives.",
+          "url": "https://virginiaindependentnews.com/economy/abigail-spanberger-announces-plan-to-boost-virginias-economy/"
+        },
+        {
+          "date": "2026-01-06",
+          "headline": "Labor relations group: Big labor Virginia state senator spins anti-right-to-work fables",
+          "outlet": "Cardinal News",
+          "summary": "Reported on General Assembly debate over Virginia's right-to-work statute, noting labor-union advocacy involving groups including the IBEW.",
+          "url": "https://cardinalnews.org/2026/01/06/labor-relations-group-big-labor-virginia-state-senator-spins-anti-right-to-work-fables/"
+        },
+        {
+          "date": "2024-10-24",
+          "headline": "Millions of dollars are going to Virginia's federal elections",
+          "outlet": "Cardinal News",
+          "summary": "Tracked major PAC and outside political spending in Virginia's 2024 election cycle, including contributions from the IBEW.",
+          "url": "https://cardinalnews.org/2024/10/24/millions-of-dollars-are-going-to-virginias-federal-elections/"
+        }
+      ],
+      "own_case": "The IBEW argues that prevailing-wage standards, project labor agreements, registered apprenticeships, and anti-misclassification enforcement ensure safe, family-supporting careers for Virginia electrical workers building data centers and energy infrastructure.",
+      "own_case_url": "https://ibewgov.org/candidate-for-virginia-governor-draws-ibew-support/",
+      "profile": "The International Brotherhood of Electrical Workers (IBEW) PAC is the national political action committee of the electrical workers' union, pooling voluntary member contributions to support aligned federal and state candidates alongside Virginia locals including Local 26 (Northern Virginia), Local 666 (Richmond), Local 80 (Norfolk), and Local 1340 (Newport News).",
+      "profile_sources": [
+        "https://ibewgov.org/candidate-for-virginia-governor-draws-ibew-support/",
+        "https://www.vpap.org/donors/130187-intl-brotherhood-of-electrical-workers/",
+        "https://ibew.org/safety-right-to-work-prevailing-wage-at-stake-in-virginia-election-nov-5/"
+      ],
+      "public_debate": [
+        {
+          "point": "In an op-ed published in Cardinal News, former U.S. Senator Kyrsten Sinema argued that proposed regulatory and labor-related policies in Virginia risk chasing away the data center industry that supports major construction employment.",
+          "source_name": "Cardinal News",
+          "source_type": "op-ed",
+          "url": "https://cardinalnews.org/2026/05/19/sinema-virginia-is-chasing-away-the-industry-that-built-its-economy/"
+        },
+        {
+          "point": "Members on r/IBEW debate organizing challenges for Local 26 in right-to-work Northern Virginia and weigh lucrative data center pay scales against concerns over grid strain, water use, and automation.",
+          "source_name": "r/IBEW",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/IBEW/comments/1demroa/anger_over_ibew_26_contract/"
+        },
+        {
+          "point": "Users on local Virginia Reddit threads discussed Richmond's IBEW- and building-trades-backed prevailing wage ordinance as a measure to curb wage theft and worker misclassification on public construction contracts.",
+          "source_name": "r/RVA_electricians",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/RVA_electricians/comments/1i18jfa/i_hate_the_way_the_electrical_worker_comes_up_in/"
+        }
+      ],
+      "va_stakes": "IBEW PAC and Virginia union locals lobby the General Assembly and Governor's office for prevailing-wage requirements, project labor agreements, registered apprenticeships, energy and grid-buildout policy, enforcement against worker misclassification and wage theft, and reforms to Virginia's right-to-work law, while backing data center construction that generates union electrical jobs."
+    },
+    {
+      "behind": "Filing name variant/misspelling for Commercial Development Political Action Committee (Virginia ID PAC-12-00310, Alexandria, VA), sponsored by the Virginia Association for Commercial Real Estate (VACRE), a statewide coalition of CREDA Northern Virginia (formerly NAIOP Northern Virginia), Greater Richmond Association for Commercial Real Estate (GRACRE), and Hampton Roads Association for Commercial Real Estate (HRACRE).",
+      "funder_id": "funder-eb6863f506",
+      "gaps_or_uncertainty": "\"Commercial Develpers PAC\" appears to be a misspelled campaign-finance entry for Virginia's registered \"Commercial Development Political Action Committee\" (PAC-12-00310, Alexandria); itemized 2024–2026 donor tables inside PAC-12-00310 and recent news articles naming the PAC directly were not found in web search summaries.",
+      "industry": "real-estate",
+      "kind": "association",
+      "name": "Commercial Develpers PAC",
+      "news": [],
+      "own_case": "Commercial real estate associations in the VACRE coalition (including CREDA Northern Virginia, formerly NAIOP) argue that predictable zoning and permitting rules, pro-growth property tax policies, and supportive infrastructure foster commercial investment and local tax revenues across Virginia.",
+      "own_case_url": "https://credava.org/aws/NVA/pt/sp/vacre",
+      "profile": "Commercial Develpers PAC (registered in Virginia as Commercial Development Political Action Committee, PAC-12-00310) is the state political action committee of the Virginia Association for Commercial Real Estate (VACRE), pooling contributions from regional commercial development associations and real estate firms to back Virginia legislative candidates across both parties.",
+      "profile_sources": [
+        "https://cfreports.elections.virginia.gov/Committee/Index/6d863651-d079-e111-bf23-984be103f032",
+        "https://credava.org/aws/NVA/pt/sp/vacre",
+        "https://cdn.ymaws.com/hracre.org/resource/resmgr/legislative/2022-VACRE-General_Assembly-.pdf"
+      ],
+      "public_debate": [
+        {
+          "point": "Residents and local watchdogs on r/nova and r/Virginia criticize \"by-right\" industrial and commercial zoning for data centers backed by developer coalitions such as NAIOP/VACRE, arguing it bypasses public hearings while imposing noise, water, and electricity-rate burdens on nearby communities.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1ykpaiq/i_mapped_every_data_center_proposed_in_virginia/"
+        }
+      ],
+      "va_stakes": "Through VACRE lobbyists and member groups such as CREDA/NAIOP Northern Virginia, the coalition lobbies the Virginia General Assembly and localities on commercial land-use entitlements, local rollbacks of \"by-right\" data center zoning, 2025–2026 site-assessment mandates, commercial property taxation, and utility-capacity policy."
+    }
+  ]
+}

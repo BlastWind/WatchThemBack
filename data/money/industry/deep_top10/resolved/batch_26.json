@@ -1,0 +1,316 @@
+{
+  "batch": 26,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 85669,
+    "output_tokens": 36476,
+    "cache_read_tokens": 322256,
+    "total_tokens": 444401
+  },
+  "funders": [
+    {
+      "behind": "Northern Virginia Labor Federation, AFL-CIO (NoVA Labor), the regional AFL-CIO central labor council representing affiliated local unions across Northern Virginia, led by President Virginia Diamond.",
+      "funder_id": "funder-76234bd0e7",
+      "gaps_or_uncertainty": "The filing name contains a spelling typo (\"Fereration\" for Federation). Exact publication dates and verbatim headlines for the March 2024 FFXnow Potomac Yard report and 2025 Patch Tysons casino report were summarized rather than printed verbatim in search results, and candidate-by-candidate 2024–2026 disbursements were not itemized in retrieved summaries.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "NoVA Labor Fereration AFL-CIO",
+      "news": [
+        {
+          "date": "2024-10-18",
+          "headline": "JUST IN: Union workers to rally in support of possible Tysons casino",
+          "outlet": "FFXnow",
+          "summary": "Reports on the Northern Virginia Labor Federation and the Fairfax County Jobs Coalition organizing a rally at the Fairfax County Government Center backing a proposed Tysons casino with union project labor agreements.",
+          "url": "https://www.ffxnow.com/2024/10/18/just-in-union-workers-to-rally-in-support-of-possible-tysons-casino/"
+        },
+        {
+          "date": "2024-03",
+          "headline": "Potomac Yard arena deal collapse and labor standards opposition",
+          "outlet": "FFXnow",
+          "summary": "Covers the collapse of the proposed $2 billion Potomac Yard arena deal in Alexandria after NoVA Labor and allied unions opposed the initial plan over missing labor protections.",
+          "url": "https://www.ffxnow.com/2024/03/28/potomac-yard-developer-blames-tysons-talk-for-failure-of-pro-sports-arena-deal/"
+        },
+        {
+          "date": "2025",
+          "headline": "Tysons casino debate in Fairfax County and the Virginia General Assembly",
+          "outlet": "Patch",
+          "summary": "Reports on legislative battles over a proposed Tysons casino supported by NoVA Labor and developer Comstock alongside opposition from local community coalitions.",
+          "url": "https://patch.com/virginia/mclean/tysons-casino-discussion-hosted-fairfax-county-naacp-gum-springs"
+        }
+      ],
+      "own_case": "NoVA Labor argues that repealing Virginia's right-to-work restrictions, enacting statewide public-sector collective bargaining, and securing project labor agreements on major developments create union-scale wages and middle-class jobs across Northern Virginia.",
+      "own_case_url": "https://va-aflcio.org/northern-virginia-labor-federation-afl-cio/about-us",
+      "profile": "Northern Virginia Labor Federation, AFL-CIO (NoVA Labor; misspelled \"Fereration\" in the filing) is the regional AFL-CIO central labor council representing local unions and working people across Northern Virginia. It coordinates political endorsements, campaign spending, and grassroots mobilization on behalf of affiliated public- and private-sector unions.",
+      "profile_sources": [
+        "https://va-aflcio.org/northern-virginia-labor-federation-afl-cio/about-us",
+        "https://www.vpap.org/lobbying/client/148763-va-afl-cio/",
+        "https://www.fxbgadvance.com/p/news-nova-meeting-celebrates-labor"
+      ],
+      "public_debate": [
+        {
+          "point": "Fairfax County community coalitions opposed the Tysons casino legislation backed by NoVA Labor and developer Comstock, raising land-use and neighborhood impact objections.",
+          "source_name": "Patch / Fairfax community coalitions",
+          "source_type": "news-analysis",
+          "url": "https://patch.com/virginia/mclean/tysons-casino-discussion-hosted-fairfax-county-naacp-gum-springs"
+        },
+        {
+          "point": "Commenters on r/Virginia debate expanding public-sector collective bargaining in Virginia and how regional labor coalitions push lawmakers on union protections.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1rvhk05/virginia_lawmakers_pass_bill_to_end_collective/"
+        }
+      ],
+      "va_stakes": "NoVA Labor advocates before the Virginia General Assembly and county boards for statewide public-sector collective bargaining rights, opposing Virginia's right-to-work law, and attaching project labor agreements (PLAs) to major developments. In 2024–2026, it opposed the initial Potomac Yard arena proposal over missing labor protections and backed Tysons casino legislation (including SB 756) after the developer agreed to PLAs for union construction and hospitality jobs."
+    },
+    {
+      "behind": "Commonwealth Sportsmen's Alliance PAC, Inc. (Powhatan, VA), whose largest documented donor is the Virginia Hunting Dog Alliance (VAHDA, led by COO Kirby Burch), alongside the Tidewater Foxhunters Association, local hunt clubs, and individual sportsmen.",
+      "funder_id": "funder-1ec03d6da1",
+      "gaps_or_uncertainty": "The filing misspells \"Commonwealth\" as \"Commonweath.\" Note that the U.S. Sportsmen's Alliance is a separate national organization with similar policy stances; while 2026 General Assembly firearm-bill alerts from the national Sportsmen's Alliance align with the coalition, direct lobbying registrations specifically under the \"Commonwealth Sportsmen's Alliance PAC\" name were not separately itemized beyond VPAP/Transparency USA donor records and VAHDA coverage.",
+      "industry": "guns",
+      "kind": "cause group",
+      "name": "Commonweath Sportsmen's Alliance PAC",
+      "news": [
+        {
+          "date": "2026-02-24",
+          "headline": "Virginia could soon require permit to hunt with dogs",
+          "outlet": "Cardinal News",
+          "summary": "Covers General Assembly legislation that would require a permit to hunt with dogs and features testimony from Kirby Burch of the Virginia Hunting Dog Alliance, the top donor to Commonwealth Sportsmen's Alliance PAC.",
+          "url": "https://cardinalnews.org/2026/02/24/virginia-could-soon-require-permit-to-hunt-with-dogs/"
+        },
+        {
+          "date": "2026-09-22",
+          "headline": "Data on hunting dogs shows more complaints being made, but fewer violations alleged",
+          "outlet": "Cardinal News",
+          "summary": "Examines Virginia Department of Wildlife Resources complaint data on hunting dogs and quotes VAHDA COO Kirby Burch advocating neighbor-to-neighbor conflict resolution rather than state permits.",
+          "url": "https://cardinalnews.org/2026/09/22/data-on-hunting-dogs-shows-more-complaints-being-made-but-fewer-violations-alleged/"
+        }
+      ],
+      "own_case": "The alliance and its allied Virginia Hunting Dog Alliance argue that statewide hunting-dog permits and new firearm restrictions burden traditional Virginia hunters and gun owners, and contend that landowner-hunter disputes are best resolved through voluntary \"neighbor-to-neighbor\" outreach.",
+      "own_case_url": "https://vahda.org/",
+      "profile": "A Powhatan-based Virginia political action committee (Commonwealth Sportsmen's Alliance PAC, Inc., misspelled \"Commonweath\" in the filing) closely allied with the Virginia Hunting Dog Alliance. It pools funds from hound-hunting organizations, local hunt clubs, and outdoor sportsmen to donate to state legislative candidates and caucuses.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/117786/commonwealth-sportsmens-alliance/",
+        "https://www.vpap.org/donors/117786-commonwealth-sportsmens-alliance/?party=all",
+        "https://vahda.net/about-us/"
+      ],
+      "public_debate": [
+        {
+          "point": "Rural landowners and non-hunting residents on r/Virginia criticize VAHDA and hound-hunting groups over Virginia's \"right to retrieve\" statute, citing property trespassing, safety concerns, and abandoned or mistreated hunting dogs.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/uo09qm/private_property_owners_sue_over_virginias/"
+        },
+        {
+          "point": "Commenters discuss VAHDA's lobbying influence in the General Assembly and Department of Wildlife Resources over proposed hunting-dog permits and property-rights lawsuits.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/uo09qm/private_property_owners_sue_over_virginias/"
+        }
+      ],
+      "va_stakes": "The PAC and allied Virginia Hunting Dog Alliance lobby the Virginia General Assembly and the Department of Wildlife Resources against mandatory permits for hunting with dogs and against limits on Virginia's \"right to retrieve\" hunting dogs on private land, as well as opposing firearm bills including 2026 assault-firearm and magazine bans (SB 749 / HB 217), age limits (HB 1525), waiting periods, safe-storage mandates, and a proposed 11% excise tax on firearms and ammunition (SB 763)."
+    },
+    {
+      "behind": "Privately owned and operated by CEO Dr. Atul Gupta, a Lynchburg business owner, business professor, and longtime member and former chair of the Lynchburg City School Board.",
+      "funder_id": "funder-5f71ae5d93",
+      "gaps_or_uncertainty": "UES's specific higher-education client roster and any state-level legislative goals behind its $97,500 in 2024–2026 Virginia political contributions are not disclosed in public reporting; no Virginia General Assembly lobbying registration was found for UES.",
+      "industry": "business-professional",
+      "kind": "business",
+      "name": "University Education Services",
+      "news": [
+        {
+          "date": "2024-07-02",
+          "headline": "Lynchburg school board member just appointed for third term has given thousands to city council campaigns",
+          "outlet": "Cardinal News",
+          "summary": "Reports that Lynchburg City School Board member Atul Gupta and his company University Education Services contributed thousands of dollars to Lynchburg City Council members who voted on reappointing him to a third term.",
+          "url": "https://cardinalnews.org/author/lisa-rowan/page/13/"
+        }
+      ],
+      "own_case": "No public Virginia policy advocacy statement from University Education Services was found; the company presents itself publicly as an outsourced enrollment, student-support, and administrative customer-service provider for colleges and universities.",
+      "own_case_url": "http://www.uessolutions.org/",
+      "profile": "University Education Services (UES Inc.) is a private, for-profit company in Lynchburg, Virginia that provides outsourced administrative support, enrollment communication, call-center operations, and customer-service platforms to higher-education institutions. Despite its name and Lynchburg base, it is a private business rather than an arm of Liberty University or another university.",
+      "profile_sources": [
+        "https://cardinalnews.org/2024/07/02/lynchburg-school-board-member-just-appointed-for-3rd-term-has-given-thousands-to-city-council-campaigns/",
+        "http://www.uessolutions.org/",
+        "https://www.polityus.org/donors/org-university-education-services"
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific Virginia General Assembly bill or state regulatory action sought directly by UES is documented in public sources, though UES and Gupta have donated tens of thousands of dollars to House of Delegates candidates (including Dels. Wendell Walker, Tim Griffin, and Terry Kilgore, and Sen. Ghazala Hashmi) and to Lynchburg City Council members who vote on Lynchburg City School Board appointments, including Gupta's own reappointment."
+    },
+    {
+      "behind": "Political action committee of the Virginia Equine Alliance (representing the Virginia Horsemen's Benevolent & Protective Association, Virginia Thoroughbred Association, and Virginia Harness Horse Association), funded by the Virginia Equine Alliance and Virginia Thoroughbred Association, whose racing purse ecosystem is tied to Churchill Downs Incorporated's Colonial Downs racetrack and Rosie's Gaming Emporium historical horse racing (HHR) venues.",
+      "funder_id": "funder-c7752116b1",
+      "gaps_or_uncertainty": "Exact publication days and verbatim headlines for the 2025 Virginia Horse Racing / Richmonder and 2026 Thoroughbred Daily News items were summarized rather than printed verbatim in search results. Classified under gambling rather than agriculture-food because its documented legislative stakes center on Historical Horse Racing (HHR) and pari-mutuel wagering regulation and revenues.",
+      "industry": "gambling",
+      "kind": "association",
+      "name": "Virginia Equine PAC (VEPAC)",
+      "news": [
+        {
+          "date": "2024-08-24",
+          "headline": "Virginia horsemen fear oversight consolidation after clawing back from the brink",
+          "outlet": "WVTF",
+          "summary": "Reports on warnings from the Virginia Equine Alliance and horsemen during a General Assembly study that folding HHR regulation into a unified Virginia Gaming Commission could threaten racing purse revenues.",
+          "url": "https://www.wvtf.org/news/2024-08-24/virginia-horsemen-fear-oversight-consolidation-after-clawing-back-from-the-brink"
+        },
+        {
+          "date": "2025",
+          "headline": "Virginia Gaming Commission proposal worries racing interests",
+          "outlet": "Virginia Equine Alliance / Virginia Horse Racing",
+          "summary": "Details opposition from the Virginia Equine Alliance and Virginia Thoroughbred Association to HB 2498, which sought to shift HHR oversight out of the Virginia Racing Commission.",
+          "url": "https://virginiahorseracing.com/news/virginia-gaming-commission-proposal-worries-racing-interests/"
+        },
+        {
+          "date": "2025",
+          "headline": "State budget shifts Richmond Rosie's local tax revenue split with New Kent County",
+          "outlet": "The Richmonder",
+          "summary": "Covers a General Assembly budget change ending the requirement that Richmond share half of its local tax revenue from Rosie's Gaming Emporium with New Kent County, home to Colonial Downs.",
+          "url": "https://www.richmonder.org/pending-virginia-budget-gives-richmond-bigger-boost-in-rosies-gambling-revenue/"
+        },
+        {
+          "date": "2026-12",
+          "headline": "Virginia horse industry economic impact study",
+          "outlet": "Thoroughbred Daily News",
+          "summary": "Reports on a George Mason University study for the Virginia Horse Industry Board estimating a $4.05 billion statewide equine economic impact, including nearly $907 million from horse racing and HHR.",
+          "url": "https://www.thoroughbreddailynews.com/virginias-horse-industry-estimated-economic-impact-at-over-4-billion/"
+        }
+      ],
+      "own_case": "The Virginia Equine Alliance and racing advocates argue that keeping HHR oversight under the Virginia Racing Commission and preserving statutory HHR revenues are vital to sustain Colonial Downs, racing purses, and Virginia's horse farms and open space.",
+      "own_case_url": "https://virginiahorseracing.com/virginia-equine-alliance/",
+      "profile": "Virginia Equine PAC (VEPAC) is the political action committee representing Virginia's horse racing, breeding, and track industry, backed by the Virginia Equine Alliance and the Virginia Thoroughbred Association. It donates to General Assembly candidates and political funds to defend statutory racing and wagering revenue streams.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/148045/va-equine-pac/",
+        "https://virginiahorseracing.com/virginia-equine-alliance/",
+        "https://www.wvtf.org/news/2024-08-24/virginia-horsemen-fear-oversight-consolidation-after-clawing-back-from-the-brink"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia Redditors describe Rosie's Gaming Emporium HHR machines as functioning like slot parlors operating under a horse-racing legal carve-out rather than traditional pari-mutuel wagering.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/c8rmxb/anyone_been_to_rosies/"
+        },
+        {
+          "point": "Forum threads highlight state audit scrutiny of regulatory gaps and internal controls in Virginia's horse racing and HHR gaming oversight.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1j8bfd4/audit_reveals_state_horse_racing_agency_lacked/"
+        }
+      ],
+      "va_stakes": "VEPAC and the Virginia Equine Alliance lobby the Virginia General Assembly to protect Historical Horse Racing (HHR) revenues that fund track purses and breeder programs, opposing 2024–2025 proposals such as HB 2498 to move HHR oversight from the Virginia Racing Commission to the Virginia Lottery or a consolidated Virginia Gaming Commission, and monitoring bills affecting pari-mutuel breakage and revenue splits (including 2025 HB 1742 and HB 2166, and the Richmond/New Kent Rosie's tax split)."
+    },
+    {
+      "behind": "Political action committee of the Virginia Education Association (VEA, formally The VEA Fund for Children and Public Education), funded by voluntary contributions from Virginia public school teachers and education support employees affiliated with the National Education Association (NEA).",
+      "funder_id": "funder-1ba31fc015",
+      "gaps_or_uncertainty": "The \"4/72\" label is a reporting/filing identifier used for The VEA Fund for Children and Public Education in campaign finance disclosures. Exact publication days and verbatim headlines for the Courthouse News Service and Ballotpedia items were summarized rather than quoted verbatim in search results.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "VEA Fund 4/72",
+      "news": [
+        {
+          "date": "2026-05",
+          "headline": "Labor leaders call collective bargaining veto a 'betrayal' by Virginia governor",
+          "outlet": "The Guardian",
+          "summary": "Reports on backlash from the VEA and allied unions after Gov. Abigail Spanberger vetoed statewide public-sector collective bargaining legislation on May 14, 2026.",
+          "url": "https://www.theguardian.com/us-news/2026/may/15/collective-bargaining-bill-veto-virginia-governor"
+        },
+        {
+          "date": "2026-05-15",
+          "headline": "VEA Statement on Governor Spanberger’s Veto of Public Sector Collective Bargaining Legislation",
+          "outlet": "Virginia Education Association",
+          "summary": "Formal VEA statement criticizing Gov. Spanberger's May 2026 veto of the General Assembly's statewide collective bargaining bill.",
+          "url": "https://www.veanea.org/spanberger-veto-statement/"
+        },
+        {
+          "date": "2026-04",
+          "headline": "Virginia General Assembly passes and defends public-sector collective bargaining framework",
+          "outlet": "Courthouse News Service",
+          "summary": "Covers the 2026 legislative battle over HB 1263 and SB 378 championed by the VEA and public-sector labor groups, including lawmakers' rejection of Gov. Spanberger's proposed amendments.",
+          "url": "https://www.courthousenews.com/democratic-governor-axes-virginia-public-sector-collective-bargaining-bill/"
+        },
+        {
+          "date": "2025",
+          "headline": "2025 Virginia Education Association endorsements for statewide and House races",
+          "outlet": "Ballotpedia",
+          "summary": "Documents VEA's 2025 electoral endorsements for Abigail Spanberger, Ghazala Hashmi, and a slate of House of Delegates candidates.",
+          "url": "https://ballotpedia.org/Endorsements_by_Virginia_Education_Association"
+        }
+      ],
+      "own_case": "The VEA argues that statewide public-sector collective bargaining, stronger state K-12 funding formulas, and higher educator pay are essential to address teacher shortages and support public schools rather than diverting public money to vouchers.",
+      "own_case_url": "https://veafund.org/",
+      "profile": "The VEA Fund for Children and Public Education (tracked in Virginia disclosures as VEA Fund 4/72) is the political action committee of the Virginia Education Association, the statewide union for public school teachers and education support personnel. It screens, endorses, and contributes to statewide and General Assembly candidates aligned with its public-education and labor agenda.",
+      "profile_sources": [
+        "https://veafund.org/about/",
+        "https://www.localcandidates.org/donors/org-vea-fund-4-72",
+        "https://www.veanea.org/spanberger-veto-statement/"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia teachers on r/Virginia debate the effectiveness of local VEA chapters across school divisions under the state's local-opt-in collective bargaining rules.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/16ar7d5/is_virginia_for_teachers/"
+        },
+        {
+          "point": "Educators compare VEA's union and collective bargaining lobbying with non-union rival Virginia Professional Educators (VPE), which focuses on liability insurance without union advocacy.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1vifrgv/does_anyone_have_experience_with_virginia/"
+        },
+        {
+          "point": "Conservative critics oppose VEA's push for mandatory statewide public-sector collective bargaining, arguing it raises taxpayer costs and limits school management flexibility.",
+          "source_name": "Freedom Foundation",
+          "source_type": "op-ed",
+          "url": "https://www.freedomfoundation.com/labor/youngkin-administration-moves-to-protect-public-employees-and-taxpayers-from-union-excesses/"
+        }
+      ],
+      "va_stakes": "VEA and VEA Fund 4/72 lobby the Virginia General Assembly and the governor for mandatory statewide public-sector collective bargaining (including 2026 bills HB 1263 and SB 378, vetoed by Gov. Spanberger in May 2026), increased state K-12 Standards of Quality funding and teacher pay, support-staff ratios, and opposition to school vouchers and charter expansion."
+    },
+    {
+      "behind": "VAMAPAC, the political action committee of the Virginia Apartment Management Association (VAMA, led by CEO Patrick McCloud), funded by corporate and individual contributions from member apartment owners and property management firms, alongside grant backing from the National Apartment Association (NAA).",
+      "funder_id": "funder-0fb07d0cfb",
+      "gaps_or_uncertainty": "A granular list of individual corporate donors to VAMAPAC for 2024–2026 was not retrieved beyond VAMA's disclosure that it accepts corporate and individual member contributions and receives NAA grants. Exact publication date and verbatim headline for the 2024 NAA summary on Woodrock River Walk v. Rice were summarized rather than printed verbatim in search results.",
+      "industry": "real-estate",
+      "kind": "association",
+      "name": "VA Apt Management Association PAC",
+      "news": [
+        {
+          "date": "2024-06-14",
+          "headline": "These companies top list of Richmond eviction filers, public records show",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Analyzes court records on Richmond's highest-volume eviction filers and quotes VAMA CEO Patrick McCloud arguing that unlawful detainer filings do not mean tenants are physically evicted.",
+          "url": "https://richmond.com/news/local/business/real-estate/article_91a65dba-2369-11ef-be3c-8fb5551c36a4.html"
+        },
+        {
+          "date": "2024",
+          "headline": "Virginia Supreme Court ruling in Woodrock River Walk v. Rice clarifies CARES Act eviction notice rules",
+          "outlet": "National Apartment Association",
+          "summary": "Covers the appellate victory backed by VAMA and NAA establishing that Virginia landlords violate the federal CARES Act 30-day notice rule only if a writ of eviction is executed within 30 days, not when filing an unlawful detainer.",
+          "url": "https://naahq.org/va-supreme-court-solidifies-cares-act-win-housing-providers"
+        }
+      ],
+      "own_case": "VAMA CEO Patrick McCloud argues that treating court filings as completed evictions misleads the public because most cases resolve before a lockout, and contends that local rent-control proposals would shrink rental housing supply.",
+      "own_case_url": "https://richmond.com/opinion/column/column-shaming-housing-providers-won-t-help-struggling-renters/article_76c16e2d-475b-5643-97da-421a4b0a5167.html",
+      "profile": "VA Apt Management Association PAC (VAMAPAC) is the political action committee of the Virginia Apartment Management Association, the statewide trade association for multifamily rental owners and property management companies. Unlike federal PACs, VAMAPAC accepts both corporate and individual member contributions and disburses funds to General Assembly candidates and caucuses through VAMA's Legislative Committee.",
+      "profile_sources": [
+        "https://www.vamaonline.org/page/VAMAPAC",
+        "https://www.vpap.org/donors/147354-va-apartment-management-assn/",
+        "https://housingsolutionscoalition.org/rent-stabilization-bills-backed-by-richmond-fail-in-virginia-general-assembly/"
+      ],
+      "public_debate": [
+        {
+          "point": "Housing researchers and tenant advocates argue that high volumes of unlawful detainer filings by large corporate apartment operators damage tenants' credit and housing stability even when physical lockouts do not occur.",
+          "source_name": "RVA Eviction Lab / Virginia Center for Investigative Journalism",
+          "source_type": "watchdog",
+          "url": "https://vcij.org/stories/what-the-end-of-rent-relief-means-for-virginia-tenants"
+        },
+        {
+          "point": "Richmond renters on r/rva discuss high-volume eviction filers among large apartment complexes and how Virginia's landlord-tenant grace-period bills (such as HB 15) affect eviction timelines.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/1biydt8/eviction_rates/"
+        }
+      ],
+      "va_stakes": "VAMA and VAMAPAC lobby the Virginia General Assembly and participate in Virginia Housing Commission stakeholder workgroups to oppose local rent-control and rent-stabilization bills and shape changes to the Virginia Residential Landlord and Tenant Act (VRLTA), eviction timelines, notice rules, and lease fees; VAMA also backed appellate litigation in Woodrock River Walk v. Rice (2024–2025) over federal CARES Act 30-day eviction notice rules."
+    }
+  ]
+}

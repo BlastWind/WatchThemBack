@@ -1,0 +1,229 @@
+{
+  "batch": 46,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 86766,
+    "output_tokens": 28316,
+    "cache_read_tokens": 269221,
+    "total_tokens": 384303
+  },
+  "funders": [
+    {
+      "behind": "Unified Virginia Chiropractic Association (UVCA), the statewide professional trade association for doctors of chiropractic (formed from the unification of the Virginia Chiropractic Association), whose members fund ChiroPAC as a separate segregated political committee.",
+      "funder_id": "funder-e57c38cc49",
+      "gaps_or_uncertainty": "Individual donor breakdowns within ChiroPAC beyond UVCA members were not retrieved in detail; no mainstream 2024-2026 Virginia newspaper coverage or local Reddit civic debate specifically about Chiropractic PAC of VA was found; exact verbatim headline for the March 2025 Chiropractic Economics report on SB 1015 was not printed in the search snippet.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Chiropractic PAC Of VA",
+      "news": [
+        {
+          "date": "2025-03",
+          "headline": "Virginia enacts SB 1015 allowing chiropractors to recommend vitamins and supplements",
+          "outlet": "Chiropractic Economics",
+          "summary": "Chiropractic Economics reported that Gov. Glenn Youngkin signed SB 1015 on March 21, 2025, following unanimous General Assembly passage, updating Virginia law to allow chiropractors to recommend vitamins, minerals, and food supplements.",
+          "url": "https://www.chiroeco.com/virginia-senate-bill-1015-allowing-dcs-to-recommend-supplements-signed-into-law/"
+        }
+      ],
+      "own_case": "The Unified Virginia Chiropractic Association states that ChiroPAC supports Virginia legislative and executive candidates without regard to party who foster, advance, and protect chiropractic care, professional scope of practice, and insurance reimbursement parity.",
+      "own_case_url": "https://virginiachiropractic.org/virginia-chiropractic-political-action-committee/",
+      "profile": "Chiropractic PAC of Virginia (ChiroPAC) is the state political action committee of the Unified Virginia Chiropractic Association (UVCA), the trade group representing doctors of chiropractic in Virginia. Funded by voluntary contributions from members, it supports state candidates aligned with chiropractic practice priorities.",
+      "profile_sources": [
+        "https://virginiachiropractic.org/virginia-chiropractic-political-action-committee/",
+        "https://www.vpap.org/committees/319379/chiropractic-pac-of-virginia/",
+        "https://lis.virginia.gov/bill-details/20251/SB1015"
+      ],
+      "public_debate": [],
+      "va_stakes": "Through UVCA and its lobbying firm The Keeney Group, the profession lobbies the Virginia General Assembly and Board of Medicine on chiropractic scope of practice, licensing, and managed-care reimbursement parity. Enacted measures include SB 1015 / HB 1646 (2025 Chapter 184), authorizing chiropractors to recommend vitamins, minerals, and food supplements, and HB 1026 (2026 Chapter 724), establishing licensure by endorsement for foreign-trained chiropractors."
+    },
+    {
+      "behind": "Publix Super Markets, Inc., a privately held, employee-owned supermarket chain headquartered in Lakeland, Florida; its affiliated federal PAC is Publix Super Markets, Inc. Associates PAC (FEC C00400705), while VPAP records Virginia state-level donations and lobbying directly under Publix Super Markets, Inc.",
+      "funder_id": "funder-c252a32373",
+      "gaps_or_uncertainty": "Whether Virginia filing totals reflect strictly corporate treasury contributions or include federal Associates PAC (FEC C00400705) funds was not separated in search summaries; no 2024-2026 Virginia news coverage specifically examining Publix's General Assembly lobbying or campaign donations was found, and local Virginia Reddit discussions focused on store expansion and pricing rather than state political activity.",
+      "industry": "retail-hospitality",
+      "kind": "business",
+      "name": "Publix Super Markets",
+      "news": [
+        {
+          "date": "2026-08",
+          "headline": "Caroline County approves economic development incentives for first Publix store",
+          "outlet": "Fredericksburg Free Press",
+          "summary": "In August 2026, the Caroline County Board of Supervisors unanimously approved a performance-based incentive agreement to bring a 53,400-square-foot Publix supermarket to Ladysmith.",
+          "url": "https://www.fredericksburgfreepress.com/2026/08/12/biz-beat-roundup-publix-set-to-build-caroline-location/"
+        },
+        {
+          "date": "2025-10",
+          "headline": "Publix signs lease for first Prince William County store near Manassas",
+          "outlet": "Patch",
+          "summary": "Publix announced in October 2025 that it signed a lease for a 50,325-square-foot store at Ashland Square near Manassas, marking its entry into Prince William County.",
+          "url": "https://patch.com/virginia/manassas/publix-open-prince-william-county-location-report"
+        },
+        {
+          "date": "2026-12",
+          "headline": "Publix announces plans for Daleville Town Center and Barboursville Virginia stores",
+          "outlet": "Progressive Grocer",
+          "summary": "In December 2026, Publix announced plans to open a 53,322-square-foot supermarket at Daleville Town Center in Botetourt County alongside a planned 50,323-square-foot store in Barboursville.",
+          "url": "https://progressivegrocer.com/publix-plans-6-new-supermarkets-virginia-kentucky-and-carolinas"
+        }
+      ],
+      "own_case": "Publix emphasizes its model as the largest employee-owned company in the United States and has stated publicly that founding-family heiress Julie Jenkins Fancelli is not an employee and does not speak for the corporation on political donations.",
+      "own_case_url": "https://corporate.publix.com/about-publix",
+      "profile": "Publix Super Markets, Inc. is an employee-owned regional supermarket and pharmacy chain operating across the Southeastern United States, including an expanding store footprint in Virginia. In Virginia state politics, it makes corporate campaign donations to candidates and retail/grocery trade PACs and registers in-house lobbyists.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/140161-publix-super-markets-inc/",
+        "https://www.vpap.org/candidates/194425/top_donors/?page=6",
+        "https://www.fec.gov/data/committee/C00400705/"
+      ],
+      "public_debate": [],
+      "va_stakes": "State lobbying disclosures tracked by VPAP show Publix lobbies the General Assembly on pharmacy, alcohol, and tobacco rules, food safety, employment law, and organized retail crime, and contributes heavily to the Virginia Food Industry Association and Virginia Retail Federation PACs. As it expands in Virginia, it also interfaces with local economic development incentives, state minimum wage hikes, and local disposable plastic bag taxes."
+    },
+    {
+      "behind": "Virginia Oil and Gas Association (VOGA), an Abingdon-based industry trade association founded in 1977 representing oil and natural gas producers, developers, and service companies operating in Virginia (led by President Lawton Mullins).",
+      "funder_id": "funder-7033dc3e01",
+      "gaps_or_uncertainty": "Specific 2024-2026 General Assembly bill numbers lobbied by VOGA and an itemized breakdown of member company dues or PAC contributors were not retrieved in detail; exact verbatim headline of the September 2025 Cardinal News article was not printed in the search snippet.",
+      "industry": "energy-utilities",
+      "kind": "association",
+      "name": "VA Oil and Gas Association",
+      "news": [
+        {
+          "date": "2025-09",
+          "headline": "Natural Gas Coalition of Virginia launches with Virginia Oil and Gas Association as member",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News reported in September 2025 that VOGA joined utilities, pipeline developers, and producers in launching the Natural Gas Coalition of Virginia, with VOGA President Lawton Mullins saying VOGA remains focused on direct legislative and regulatory lobbying.",
+          "url": "https://cardinalnews.org/2025/09/16/newly-formed-coalition-aims-to-promote-natural-gas-industrys-interests-in-virginia/"
+        }
+      ],
+      "own_case": "VOGA President Lawton Mullins stated in Cardinal News that VOGA focuses on improving Virginia's legislative and regulatory environment through direct lobbying while partnering with the Natural Gas Coalition of Virginia to educate policymakers and the public on natural gas reliability and affordability.",
+      "own_case_url": "https://www.vaoilandgas.com/",
+      "profile": "The Virginia Oil and Gas Association (VOGA) is an Abingdon-based trade association established in 1977 representing oil and natural gas producers, developers, and related service firms in Virginia. It operates a state PAC and registers as a lobbying client before the Virginia General Assembly.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/148270/va-oil-gas-assn/",
+        "https://www.vpap.org/lobbying/client/148270-va-oil-gas-assn/",
+        "https://cardinalnews.org/2025/09/16/newly-formed-coalition-aims-to-promote-natural-gas-industrys-interests-in-virginia/"
+      ],
+      "public_debate": [
+        {
+          "point": "Appalachian Voices state energy policy director Peter Anderson criticized the Natural Gas Coalition of Virginia (which VOGA joined), questioning why the industry formed a new coalition when natural gas is already Virginia's top energy source and warning that expanding methane infrastructure locks the state into costly, polluting investments rather than faster-deployed renewables and battery storage.",
+          "source_name": "Appalachian Voices (quoted in Cardinal News)",
+          "source_type": "watchdog",
+          "url": "https://cardinalnews.org/2025/09/16/newly-formed-coalition-aims-to-promote-natural-gas-industrys-interests-in-virginia/"
+        }
+      ],
+      "va_stakes": "VOGA lobbies the General Assembly and engages with the Virginia Department of Energy's Division of Gas and Oil and the Virginia Gas and Oil Board on well permitting, spacing and pooling, hydraulic fracturing rules, pipelines, and carbon-reduction policy. In September 2025, VOGA joined the Natural Gas Coalition of Virginia alongside utilities and pipeline companies to advocate for natural gas amid surging data-center power demand."
+    },
+    {
+      "behind": "A Henrico/Richmond-based coalition of Virginia general contractors and construction businesses; state procurement workgroup records and VPAP disclosures link it to Virginia contractor Jack Dyer (owner of Gulf Seaboard General Contractors Inc.) and lobbyist Matt Benka, with financial support from affiliated construction firms and industry individuals.",
+      "funder_id": "funder-d06965ae8f",
+      "gaps_or_uncertainty": "The Virginia campaign finance filing spells the name 'The Virginia Contractor Procurment Alliance' (missing an 'e' in Procurement), whereas VPAP and legislative records spell it 'Virginia Contractor Procurement Alliance (VCPA)'; a full roster of member firms and specific 2024-2026 bill numbers beyond earlier VPPA/cooperative procurement fights and pay-if-paid workgroups were not itemized in search summaries; no 2024-2026 mainstream news or Reddit threads covering VCPA were found.",
+      "industry": "construction",
+      "kind": "association",
+      "name": "The Virginia Contractor Procurment Alliance",
+      "news": [],
+      "own_case": "VCPA and allied construction groups argue that restricting cooperative procurement for public construction and preserving freedom-of-contract terms protect open, fair competitive bidding and taxpayer interests in Virginia.",
+      "own_case_url": "https://iibec.org/iibec-advocacy-efforts-alive-and-well-in-virginia/",
+      "profile": "The Virginia Contractor Procurement Alliance (recorded in state campaign filings as 'The Virginia Contractor Procurment Alliance') is a Richmond-area construction contractor coalition and political donor organization. It pools contributions from Virginia contractors and retains lobbying representation on public contracting policy.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/264137-virginia-contractor-procurement-alliance/",
+        "https://iibec.org/iibec-advocacy-efforts-alive-and-well-in-virginia/",
+        "https://dgs.virginia.gov/globalassets/business-units/policy/pwg/minutes/draft-pwg-meeting-minutes-07-18-2023-meeting-5.pdf"
+      ],
+      "public_debate": [],
+      "va_stakes": "VCPA lobbies the Virginia General Assembly and participates in state procurement workgroups regarding the Virginia Public Procurement Act (VPPA), public construction delivery methods, and subcontractor payment statutes. Documented positions include opposing bills expanding cooperative procurement for public construction (such as HB 467 and SB 418), engaging on construction-management rules and 'pay-if-paid' / prompt-payment mandates, and monitoring small-business (SWaM) procurement preferences."
+    },
+    {
+      "behind": "Verano Holdings Corp. (led by CEO George Archos), a publicly traded Chicago-based multi-state cannabis operator (MSO) operating in Virginia through its August 2024 acquisition of The Cannabist Company's Eastern Virginia subsidiary (Columbia Care Eastern Virginia LLC).",
+      "funder_id": "funder-6803745730",
+      "gaps_or_uncertainty": "Whether Verano Holdings, LLC employs separate Virginia-registered lobbyists alongside its VPAP-tracked campaign contributions was not separately confirmed; exact publication day/month for the 2026 MJBizDaily article and verbatim news headlines were not printed in search summaries.",
+      "industry": "tobacco-cannabis",
+      "kind": "business",
+      "name": "Verano Holdings, LLC",
+      "news": [
+        {
+          "date": "2024-08",
+          "headline": "Verano closes $90M acquisition of Cannabist Co. Virginia cannabis operations",
+          "outlet": "MJBizDaily",
+          "summary": "MJBizDaily reported on Verano's $90 million deal to acquire The Cannabist Company's Virginia operations, transferring one cultivation site, one production facility, and six medical dispensaries in Eastern Virginia.",
+          "url": "https://mjbizdaily.com/news/verano-to-acquire-arizona-virginia-cannabis-licenses-from-cannabist-co/393720/"
+        },
+        {
+          "date": "2026",
+          "headline": "Verano expands Virginia cultivation footprint ahead of adult-use conversion",
+          "outlet": "MJBizDaily",
+          "summary": "MJBizDaily reported that Verano completed a second Virginia cultivation facility, added automation, and prepared to pay a $10 million state conversion fee ahead of Virginia's adult-use market transition.",
+          "url": "https://mjbizdaily.com/news/how-cannabis-mso-verano-is-preparing-for-a-major-new-market/618307/"
+        },
+        {
+          "date": "2026-03",
+          "headline": "Virginia General Assembly passes regulated adult-use retail cannabis framework",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "The Richmond Times-Dispatch reported in March 2026 that Virginia lawmakers passed legislation establishing a regulated adult-use retail cannabis market set to launch in July 2027.",
+          "url": "https://richmond.com/news/state-regional/government-politics/article_66ca38c8-d2c7-43ed-9f1e-da3e4f119d95.html"
+        }
+      ],
+      "own_case": "Verano states that its Eastern Virginia acquisition and facility investments expand patient access across Health Service Area 5's two million residents while preparing its cultivation and retail footprint cleanly for Virginia's adult-use transition.",
+      "own_case_url": "https://investors.verano.com/news-releases/news-release-details/verano-enters-agreements-cannabist-company-acquire-one-its",
+      "profile": "Verano Holdings, LLC is a subsidiary of Chicago-based multi-state cannabis operator Verano Holdings Corp. In August 2024, it closed a $90 million deal to acquire The Cannabist Company's Eastern Virginia assets, securing an exclusive regional medical cannabis license, a Portsmouth cultivation/production facility, and six dispensaries.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/523200-verano-holdings/",
+        "https://investors.verano.com/news-releases/news-release-details/verano-announces-closing-acquisition-arizona-and-virginia",
+        "https://mjbizdaily.com/news/how-cannabis-mso-verano-is-preparing-for-a-major-new-market/618307/"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia medical cannabis patients on r/VirginiaMMJ discuss Verano's takeover of Eastern Virginia (HSA 5) under Virginia's single-operator regional licensing structure, raising complaints about flower dryness, product consistency, and high retail prices compared with neighboring states while calling for broader market competition.",
+          "source_name": "r/VirginiaMMJ",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/VirginiaMMJ/comments/1gsackr/verano_sucks/"
+        }
+      ],
+      "va_stakes": "Holding the exclusive medical cannabis permit for Eastern Virginia (HSA 5), Verano's Virginia stakes center on the terms of converting existing medical licensees into the regulated adult-use retail market passed in March 2026 (effective July 1, 2027), including a reported $10 million conversion fee, cultivation canopy and license caps, tax rates, and state limits on competing hemp-derived THC products."
+    },
+    {
+      "behind": "Acadia Healthcare Company, Inc., a publicly traded for-profit behavioral healthcare operator headquartered in Franklin, Tennessee; its connected federal committees are Acadia Healthcare Company Inc. FEDPAC (FEC C00496919) and Acadia Healthcare Company, Inc. PAC (FEC C00897470).",
+      "funder_id": "funder-b7b64ad639",
+      "gaps_or_uncertainty": "Whether the $42,700 in Virginia campaign contributions originates solely from Acadia's federal FEDPAC (C00496919), its newer C00897470 committee, or corporate funds on VPAP was not separated in search summaries; exact publication dates and verbatim headlines for the FFXnow articles were not printed in search snippets (dated to the March 2026 Chantilly opening).",
+      "industry": "health",
+      "kind": "business",
+      "name": "Acadia Healthcare Company Inc PAC",
+      "news": [
+        {
+          "date": "2026-03",
+          "headline": "Northern Virginia Adolescent Treatment Center opens in Chantilly under Acadia affiliate contract",
+          "outlet": "FFXnow",
+          "summary": "FFXnow reported in March 2026 on the opening of the 16-bed Northern Virginia Adolescent Treatment Center in Chantilly, operated by Acadia affiliate Northern Virginia Behavioral Health LLC under a Fairfax County contract backed by Virginia Opioid Abatement Authority funds.",
+          "url": "https://www.ffxnow.com/2025/08/15/new-fairfax-aims-to-open-regional-teen-detox-and-crisis-center-next-year/"
+        },
+        {
+          "date": "2025",
+          "headline": "Fairfax County awards multi-year youth treatment center operating contract to Acadia Healthcare affiliate",
+          "outlet": "FFXnow",
+          "summary": "FFXnow reported that Fairfax County awarded Northern Virginia Behavioral Health LLC, an Acadia Healthcare affiliate, a multi-year contract with roughly $4.5 million in first-year funding to run the regional adolescent detox and crisis center through March 2030.",
+          "url": "https://www.ffxnow.com/2025/08/15/new-fairfax-aims-to-open-regional-teen-detox-and-crisis-center-next-year/"
+        }
+      ],
+      "own_case": "Acadia Healthcare states that its partnership with Northern Virginia Community Services Boards and the Virginia Opioid Abatement Authority fills a critical gap by providing medically managed adolescent detox, addiction treatment, and crisis stabilization close to home.",
+      "own_case_url": "https://www.acadiahealthcare.com/about/news-media-events/acadia-announces-opening-of-new-adolescent-treatment-center/",
+      "profile": "Acadia Healthcare Company Inc PAC is the political action committee of Acadia Healthcare Company, Inc., a Franklin, Tennessee-based for-profit behavioral health provider. In Virginia, Acadia operates facilities including Mount Regis Center (Salem), Southstone/Hopewood Recovery Center (Halifax County), and the Northern Virginia Adolescent Treatment Center (Chantilly).",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00496919/",
+        "https://www.vpap.org/lobbying/client/229384-acadia-healthcare/",
+        "https://www.ffxnow.com/2025/08/15/new-fairfax-aims-to-open-regional-teen-detox-and-crisis-center-next-year/"
+      ],
+      "public_debate": [
+        {
+          "point": "Halifax County residents and the county Planning Commission (which unanimously voted to deny a 2022 permit before being overruled by the Board of Supervisors) raised local safety and oversight objections tied to runaways and care complaints at Acadia's former Southstone Behavioral Health youth facility.",
+          "source_name": "SoVaNOW (Halifax County Planning Commission and residents)",
+          "source_type": "public-comment",
+          "url": "https://www.sovanow.com/articles/planners-reject-southstone-site-for-women/"
+        },
+        {
+          "point": "Reporting by KFF Health News and federal enforcement actions—including a $19.85 million September 2024 False Claims Act settlement and DOJ scrutiny over medically unnecessary inpatient stays and staffing—have heightened scrutiny of Acadia's operations as it takes on public behavioral health contracts.",
+          "source_name": "KFF Health News",
+          "source_type": "news-analysis",
+          "url": "https://kffhealthnews.org/morning-breakout/acadia-healthcare-under-scrutiny-by-va-over-alleged-fraud-scheme/"
+        }
+      ],
+      "va_stakes": "Acadia Healthcare retains Two Capitols Consulting to lobby the Virginia General Assembly on mental health, addiction, and substance abuse legislation, alongside state licensing and Certificate of Public Need (COPN) rules for psychiatric and treatment beds. It also holds a multi-year Fairfax County contract supported by Virginia Opioid Abatement Authority funds to operate the 16-bed Chantilly youth treatment center opened in March 2026."
+    }
+  ]
+}

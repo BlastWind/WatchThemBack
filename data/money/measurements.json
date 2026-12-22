@@ -2,7 +2,7 @@
  "committees_matched": 155,
  "contributions_loaded": 424701,
  "contributions_with_negative_amount": 0,
- "descriptions_published": 0,
+ "descriptions_published": 804,
  "distinct_raw_names_organisations": 6654,
  "dollars_dropped_from_members_own_committee": 2474569.94,
  "dollars_loaded": 259784316.04,
@@ -22,7 +22,7 @@
  "individual_groups": 110029,
  "individual_groups_with_no_zip_kept_inside_one_committee": 8,
  "individuals_under_100_folded_into_aggregate": 18658,
- "industry_tags_published": 244,
+ "industry_tags_published": 1970,
  "kind_basis": {
   "IsIndividual flag in Schedule A": 110029,
   "name equals a committee registered with the Department of Elections": 528,

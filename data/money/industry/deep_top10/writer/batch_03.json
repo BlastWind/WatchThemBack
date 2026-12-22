@@ -1,0 +1,296 @@
+{
+  "batch": 3,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 106876,
+    "output_tokens": 31420,
+    "cache_read_tokens": 360272,
+    "total_tokens": 498568
+  },
+  "funders": [
+    {
+      "behind": "Hard Rock International / Hard Rock Hotel & Casino Bristol and its Bristol casino development partners The United Company (Jim McGlothlin), Par Ventures Inc., and Clyde E. Stacy.",
+      "funder_id": "funder-ab00467bee",
+      "gaps_or_uncertainty": "Virginia campaign-finance records (VPAP, Virginia Department of Elections) file the committee as \"Betting on VA Jobs\" or \"Betting on Virginia Jobs\" (PAC-19-00555); this entry treats \"Betting On Jobs PAC\" as that committee, as no separate FEC or Virginia committee under the exact string \"Betting On Jobs PAC\" was found. No 2024–2026 news articles with exact headlines dedicated specifically to this PAC were retrieved, and no standalone PAC website was found.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Betting On Jobs PAC",
+      "news": [
+        {
+          "date": "2023-06-14",
+          "headline": "Veteran Democratic powerbrokers face off in Hampton Roads Senate primary",
+          "outlet": "Virginia Center for Investigative Journalism (VCIJ)",
+          "summary": "Reports on campaign finance in a Hampton Roads Virginia Senate primary and identifies Betting on Virginia Jobs as a PAC funded by Bristol casino developers Hard Rock, Par Ventures, and The United Company.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr70fQh-AxImPVyzUlGKPfKFoo8DObsQBnY3vn_fh_o7DCpsYu4hERMHDjIGbkNCj0r5V0Tm5dvAfzpFw-rbSwcCvPge6N3QIC8FF_hlz5NVFQcvwFDyqQKHST5utfCr_5Nqiz7L_jfDBHabX5eDDQJTNdwgpmDkvILkfOeWoqZHjzeVjkmHzxNFt6-B0hEXaBHVBaQ6agorI="
+        }
+      ],
+      "own_case": "Casino-aligned supporters argue that regulated commercial casinos such as Hard Rock Bristol create jobs, tourism, and tax revenue in economically distressed regions while competing against untaxed, unregulated convenience-store skill games.",
+      "own_case_url": "",
+      "profile": "A Virginia single-issue political action committee (filed as Betting on VA Jobs / Betting on Virginia Jobs, PAC-19-00555) formed by commercial casino developers and gaming interests. It distributes contributions across both Democratic and Republican legislative leaders, party caucuses, and statewide candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsCaiixdiQAd-BF1X8dydumUHZhqlk50iyeFYQ0G-gNF_QWLOkQsewqofVuzGc0Ke6LON8xo7IgnEZtxZCdT4b48gMB3dC5VQt8bmswp_vQf50T17A5vFcmoztbTXSLGcz4J1aJp4gH-gCA4WAdWoYWT-KDvQ6",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr70fQh-AxImPVyzUlGKPfKFoo8DObsQBnY3vn_fh_o7DCpsYu4hERMHDjIGbkNCj0r5V0Tm5dvAfzpFw-rbSwcCvPge6N3QIC8FF_hlz5NVFQcvwFDyqQKHST5utfCr_5Nqiz7L_jfDBHabX5eDDQJTNdwgpmDkvILkfOeWoqZHjzeVjkmHzxNFt6-B0hEXaBHVBaQ6agorI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOz2xgAge1UP2xvdGrd0ShBepPG_MelJn9EciZnjnns-iOT3G87eByOVlumwDRdaSCaKCprzBLB_WIeQ72U5Dm6UndPYA4CZ9v5RFOGNCM7jLBTvLjaYatc880LvXh6_evYemVclZVms2Z9btCYUjv1xjpwBNrzEz0oplxkG0JtxkUdNM-YA=="
+      ],
+      "public_debate": [
+        {
+          "point": "Residents and local commenters on r/Virginia and r/rva debate Virginia's casino expansions and convenience-store skill-game bills, weighing promised tax revenue and jobs against concerns over problem gambling, crime, and whether school-funding promises materialize.",
+          "source_name": "r/Virginia and r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp6Wu1RWmrggFQNXgvOF9Mjjq78PDV2RMLX96RoAKXcFYJoMaszc9Exau-4bXOg_f0YzsHGDAPY7ur38081ujzRg7gKy5TfXtNv2CYo_ssjuTIPk0sfIqTnx-s8tuRtD1CE5c3n4RqENWUgAxaDa0Ib7M3iiIveKmPStnHSD_kZe3YHPbH4a_RNcgLJdcoTpobHclDEA=="
+        }
+      ],
+      "va_stakes": "Backs General Assembly policies and gaming regulations that protect licensed brick-and-mortar casinos—particularly Hard Rock's Bristol casino investment—amid legislative battles over legalizing competing convenience-store \"skill games,\" expanding online casino gambling, and authorizing new Virginia casino markets."
+    },
+    {
+      "behind": "Affiliated with the Republican State Leadership Committee (RSLC), a national 527 organization funded by major corporate and trade-association donors documented in IRS and watchdog filings, including the U.S. Chamber of Commerce, ExxonMobil, Devon Energy, Koch Industries, Walmart, Blue Cross/Blue Shield, Reynolds American, Las Vegas Sands, and Meta.",
+      "funder_id": "funder-869d670af8",
+      "gaps_or_uncertainty": "FEC C00779595 is verified as RSLC PAC (affiliated with the RSLC); however, watchdog donor breakdowns largely document the parent RSLC 527 account rather than C00779595's standalone 2025–2026 donor roster, which requires checking FEC C00779595 filings directly.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "RSLC PAC",
+      "news": [
+        {
+          "date": "2025-06-10",
+          "headline": "RSLC Unveils Strategic GOTV Initiative in Virginia and New Jersey",
+          "outlet": "Insider NJ",
+          "summary": "Reports on the RSLC launching a multi-million-dollar paid canvassing and voter-turnout operation in Virginia with the House Republican Campaign Committee ahead of the 2025 legislative elections.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM1AFJTsamHyOMJjHDZxg58AlpNKjxm0-1-rz0BsRGvwnY-zMj9MCjfVBZK6lcdOMg5NhGC-1O0LUk5nKIqXqUJaxv_H4L2qTZ6jNi0jYb5b_pXWC3yWT9MAtkFeoP2j6iPd_qTZDjjaOixOAZRMnBFtPuglGi_0jN4d6sXHuEbCaw-Qnzixh6JFU9Y31odcsvTg=="
+        },
+        {
+          "date": "2025-08-12",
+          "headline": "Ballotpedia identified 23 Virginia House races as battlegrounds",
+          "outlet": "Ballotpedia News",
+          "summary": "Covers campaign spending and digital advertising strategies deployed by the RSLC and Democratic Legislative Campaign Committee in competitive 2025 Virginia House of Delegates districts.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkvQ86xCwhiNBfPlBHakubsFq6q214m_YxbVqx6muWLitVCMSN1RzDz_ee_3_xYNhfomtpxQGGyGNU705JniXpmu0wHi2Jc8z49R4p_eml8ozbLV5-yhtaRHGh9unr8QdBffaMQd5uQca1JHnWhKjN23WhNYDuJzYq4bV1uowzBlKSBB1iYVt2mAqeW0dGBLY1oZtdApDkeAluxUATmQ=="
+        }
+      ],
+      "own_case": "RSLC PAC argues that electing Republican state legislators in Virginia prevents unified Democratic control in Richmond and blocks Democratic-backed tax and regulatory proposals.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExFTMtU7vW0P7nuo1z-e9cUEtyrpANwZrzq6AW73HXBX7HV5z3Wiy3Smw92SH2Bs1bh1N02Mav7YlIlIBagkA-J1ta3qrrwXud2M1RLWiKILMZG62BNyKrXA4Vil15_DyPMiAugYekbZA6-nXJlxyqJdj7zQIdEPmGDAJye_X42pAd0Sm_pCqQCc11azib_nFfn4ITkfyvsSfhSHrphMfx1lWEnO_CZoEprfQqeNw41m8e",
+      "profile": "A federal independent-expenditure-only Super PAC (FEC C00779595) affiliated with the Republican State Leadership Committee, a national Republican committee focused on electing GOP candidates to state legislatures and down-ballot state offices.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKc7_7FJyf6-Oyo8KQCeBCPgi_8c0gUlZohxwTdIZKpxJVXGUfS809bCzoBafG8ju6Uyi2mEfV_TIj7XbZ-l9WoKZ9GhMQyswfviLBrRwHF2Vr-wD2Sm6N03BNskVWBbNDwao=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8zXz34kuEmmgIU3Kl_gB_Gy_cew0tMc4rtxcWXCogUQ89HBLC3EnufOP5vevF2VUZ95LmpKTtdy8ZjTwUTOEY7OXlEqexisN2BwDmA0MD0jY3lpZYoSXHrpYYAyrCQRHqDo4GaWok4FoAjy5w3PcljNePkTJ9iWljTAf3eo7lBxem4mO6RSaro7ZqLpEfQqJkIzoAHR2DwGHQx2f1ezjrpdNUiQS3tBDf6ubE55aXCJe1tzQFjyvePHKKKrHogA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtdamZVJI83si_vCW9xbzk1wxSyRG0yORVzVMLL5RAav6kErQzTKOBrZyehc0trVh6pi_ckhXSJ5DsPpqvDnWHbMx6uNN0vJZYHLFug5RHbhH6voDnQpIINwM0RxUo9_Ioba08fWZj60GHfUzFOYasSOEtDZxdds9Qh2nStlWOcdYkmQGPamiFEA=="
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog CREW documents how the RSLC channels corporate treasury contributions into statehouse elections and notes that the group scaled back voluntary monthly public disclosure reporting.",
+          "source_name": "Citizens for Responsibility and Ethics in Washington (CREW)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8zXz34kuEmmgIU3Kl_gB_Gy_cew0tMc4rtxcWXCogUQ89HBLC3EnufOP5vevF2VUZ95LmpKTtdy8ZjTwUTOEY7OXlEqexisN2BwDmA0MD0jY3lpZYoSXHrpYYAyrCQRHqDo4GaWok4FoAjy5w3PcljNePkTJ9iWljTAf3eo7lBxem4mO6RSaro7ZqLpEfQqJkIzoAHR2DwGHQx2f1ezjrpdNUiQS3tBDf6ubE55aXCJe1tzQFjyvePHKKKrHogA=="
+        },
+        {
+          "point": "Center for Political Accountability analysis notes that major corporations use 527 groups like the RSLC to support state legislative majorities in key policy battles.",
+          "source_name": "Mississippi Free Press / Center for Political Accountability",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEorFfJmrxgppWj8IvrjRfK6ZZT0B5Qus_j4UBV4KT2c1vgSSr912bT6KI7KnzJOhKXEo6vsMtOki49BnOl2ZQioT9p6Th0-Kx3lcjVBSYi0hCew0WUDAzbAEHyXd2Vus5SQyzI1cyCGhjdJsg_sAWxbQfOE6l_cJVyabU02vtx-_7cLtY3J3TEJjsROEceRCNB8wyh"
+        }
+      ],
+      "va_stakes": "Deploys millions of dollars into Virginia House of Delegates and statewide elections—including a 2025 seven-figure get-out-the-vote and advertising partnership with Governor Glenn Youngkin's \"Secure Your Vote\" effort—to defend GOP legislative seats and prevent a Democratic supermajority in the General Assembly."
+    },
+    {
+      "behind": "Funded by Democratic-aligned 501(c)(4) nonprofits, PACs, and major donors; FEC campaign-finance trackers list top contributors including Responsive Government Action, Sixteen Thirty Fund, AB PAC, Contours Inc., Global Impact Social Welfare Fund, and LinkedIn co-founder Reid Hoffman.",
+      "funder_id": "funder-2c95fea188",
+      "gaps_or_uncertainty": "Major contributors include 501(c)(4) organizations (such as Sixteen Thirty Fund and Responsive Government Action) that do not publicly disclose their own underlying individual donors; exact itemized Virginia disbursements across all 2025–2026 committees beyond the $750,000 Defend Virginia / Jay Jones contribution should be checked against VPAP.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Government That Works PAC",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO Public Media",
+          "summary": "Reports on heavy out-of-state spending in Virginia's 2025 statewide campaigns, citing Government That Works PAC as a major donor in the attorney general's race.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhY3Xrm2Hzz2UJVj8V8FhpgKECyAAIKOAwoRNfFOTJlsqs4Llo_Pd9AFzSzcJFsvm7woajGadYfEEM0ZPHDuKDdZtzKL3olMczpqoo8iZriY4djP6S6WpvaqmE57ymWuTMsbwbCrE-E6rCTtpOHkrxsRdODxI9l29fxW5CfUlJRiSJv37eLjyPXfaIgB58hkGe2A-9kpfDFeI3RhgOc93nlMAodVc="
+        },
+        {
+          "date": "2026-02-20",
+          "headline": "Dark money floods Texas’ U.S. Senate primary races",
+          "outlet": "The Texas Tribune",
+          "summary": "Identifies Government That Works PAC as a conduit for funds from the Sixteen Thirty Fund in major federal and state election spending.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9jt53O_0uJ-XT6DLvS25fKggABGqnGWzFBN21CdROjaISbJxkQbZXHe1S1Qs1TYFebkTPHaGayQU3SxLXbxXDsVG0k6iIJDaYPCqTZum8TGShL_MNehr8w7RrBYca7DjPF4JGxRsp3OrFirtaduZH7YiCxL1ZWJyN7bge8TBOwZZa4U_mntOP61k9D96qY7c3yXgP3ZV4xVu_DkihjEDYnv2WwpY="
+        },
+        {
+          "date": "2026-04-30",
+          "headline": "A New Web of Secret Money Is Shaping Democratic Races Across the Country",
+          "outlet": "Sludge",
+          "summary": "Investigates a network of dark-money nonprofits and super PACs, including Government That Works PAC, deploying undisclosed-donor funds into Democratic races nationwide.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmLBlj85hSNLgiVYiKIoRAdzMngd93MHplb1TDWk-pscGpe027XmfvOB4o1VaM4ltdMYKqvTyV8KizBTybeHrVWDHkFzqNhdb07gW9qVHbndZUgNyvCARJXJh7t0sdL0bVy_dqf9ha4-DxIRx3wBPeABOQdt16vIhU2-pfvDZbmjT4kJC59vJygsDbFdstgRPGfggnVIwX_pgHpa2lB2c8TA=="
+        }
+      ],
+      "own_case": "On its website, Government That Works PAC states that it backs independent-minded candidates focused on overcoming partisan gridlock, lowering the cost of living, and improving government accountability.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEk3QRbTY4KFPP7_KMCR73ZO9pPekrhMXTlIVcJWXMbHbVrvUH_-iuupITzeWqSjgzNsYnZSw7cWAYJYe3OC9QVLFzWEuQRhrh-0w94DVlg6Wxqm-M9aXBFg==",
+      "profile": "A Washington, D.C.-based federal hybrid PAC (FEC C00915595, registered August 11, 2025) that raised over $105 million for the 2025–2026 election cycle and funds Democratic-aligned committees and candidates across federal, state, and local races.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERA6QcSuDBkg0wIyGe0nJ9auIot3vmOPXli07XGCLMnEBojXhfBUvLgtVuN7VoI3JDq2lux1LCYqlNZgK15qu_p3mFYeLF-kY4NhoAR_kXmDiUqlBTA6aU17GKfZagLA_5DaI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbALuEEiB_x2bsodB4lIcFiQJCx75AsxglnGHhzO1c73rYXOrke7WGgOBob4hDtot2_WatWpaHUjlWE1rFXJamsXYfjf43i2rp_UAJgO1SuGXDOO3_VOy9i-WcZHic2zUubg8cnVOiUcsqKScqJmuV",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNBPO-pZigmkEWr6hrdJHOmwCCbF5Nvh2DnP84FDVHX_QEjCQ6I4q5sQMGKY39rwY7cAeknlEHKgPauhSxN-Guo177EROB3xIAOakqr_vqT5H6qup7dv8eroaEE9j8GY0TIxCSl3iaCZjKfQ11gUf0Z5EG"
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog outlet Sludge highlights how Government That Works PAC acts as a conduit for millions of dollars from 501(c)(4) dark-money groups such as the Sixteen Thirty Fund into competitive races.",
+          "source_name": "Sludge",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmLBlj85hSNLgiVYiKIoRAdzMngd93MHplb1TDWk-pscGpe027XmfvOB4o1VaM4ltdMYKqvTyV8KizBTybeHrVWDHkFzqNhdb07gW9qVHbndZUgNyvCARJXJh7t0sdL0bVy_dqf9ha4-DxIRx3wBPeABOQdt16vIhU2-pfvDZbmjT4kJC59vJygsDbFdstgRPGfggnVIwX_pgHpa2lB2c8TA=="
+        },
+        {
+          "point": "WHRO Public Media notes that Virginia's lack of campaign contribution limits allows national outside PACs like Government That Works PAC to inject six- and seven-figure sums into state races.",
+          "source_name": "WHRO Public Media",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhY3Xrm2Hzz2UJVj8V8FhpgKECyAAIKOAwoRNfFOTJlsqs4Llo_Pd9AFzSzcJFsvm7woajGadYfEEM0ZPHDuKDdZtzKL3olMczpqoo8iZriY4djP6S6WpvaqmE57ymWuTMsbwbCrE-E6rCTtpOHkrxsRdODxI9l29fxW5CfUlJRiSJv37eLjyPXfaIgB58hkGe2A-9kpfDFeI3RhgOc93nlMAodVc="
+        }
+      ],
+      "va_stakes": "No Virginia commercial or regulatory business stake is documented in public filings; its documented Virginia activity is electoral, including $750,000 contributed to Jay Jones's 2025 attorney general committee (Defend Virginia PAC) and donations to state/local Democratic-aligned PACs (Build the Bench, Rural Ground Game) and Virginia Beach City Council campaigns."
+    },
+    {
+      "behind": "A national 527 political organization of Democratic state attorneys general backed by corporate donors—including major technology firms such as Google, Meta, Amazon, and DoorDash documented in IRS filings and watchdog reports—alongside labor unions, law firms, and Democratic donors.",
+      "funder_id": "funder-c94c4b3e76",
+      "gaps_or_uncertainty": "DAGA's $4.6M+ Virginia cycle total reported via VPAP reflects aggregate support to Jay Jones's campaign across 2025; itemized corporate donor shares funding DAGA's national 527 account are reported in IRS Form 8872 filings rather than Virginia-only disclosures.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Democratic Attorneys General Association",
+      "news": [
+        {
+          "date": "2025-10-08",
+          "headline": "Democrats largely stand behind Jay Jones after violent texts",
+          "outlet": "The Washington Post",
+          "summary": "Reports on how national Democratic groups, including the Democratic Attorneys General Association, maintained backing for Virginia Attorney General nominee Jay Jones despite late-campaign controversy over resurfaced 2022 text messages.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA0Uvth3fz3yDzGpoyIK9iRXnYWy0U7yOtr8V6ExTGoyQt8wxgyGZOc8ngYAENlb_O9cpGIxXF--8_gxiCMxCM1EIOuil3X1ic_nOtlw--zZAB-LwuX9Y1Dq4V-tF8valaNuslUfSq6jMhtT6iLPg-wf4D3ImXqxY1G4DSFp53L6D5gDucFI75XppiQX4jiCdVwGfSwGBwJA=="
+        }
+      ],
+      "own_case": "DAGA states that electing Democratic attorneys general such as Jay Jones in Virginia protects reproductive rights, voting rights, and consumers while challenging federal policies from the Trump administration.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPgkjxI66E9rlM9dQlWcXw2NvyU0Srx4-V7ZxGscX5ytaSmUYNynApf99FvEjYLNMyKWxRwriyNsoNtOnODWxxkp4dquBhh01HCHyPx-05Jt8TRIe21UlTk-U76t6SYBxBntT3RA1oSupsyhzBNSQaon8ISw74Gig_UxVq_Pr4Gkrwxf9XdU0GFGAz",
+      "profile": "A Washington, D.C.-based national 527 political organization that recruits, funds, and supports Democratic candidates for state attorney general across the United States.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJF3KYCxubTprJ9VgOZwKqy4TEhker0lOJQ5nYR7KeSdS3AEt4MOME-_QhD9lzjad5KTuVjdV2zRLZQ5RRFdKAnVSvtaMUJWNK41YdWtkQkg-SpGJ685QKKswypIhLkwh1gExyFMijt-OJK0tcP44QYYPDztKYH1SZjdFY",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwozYxnxzFhP7OSc_KFAVvfKEJNMIBuBmKGaxO6jGesBh3DgPFPrLO6-vGwZysPbfx3w39HMccAnmxjoh0T7522x-jBnZX55-26cM45smh8PKmizpwHa8z3br58eDhjCvZhqglIo_x-YG8F68GYAh8",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPgkjxI66E9rlM9dQlWcXw2NvyU0Srx4-V7ZxGscX5ytaSmUYNynApf99FvEjYLNMyKWxRwriyNsoNtOnODWxxkp4dquBhh01HCHyPx-05Jt8TRIe21UlTk-U76t6SYBxBntT3RA1oSupsyhzBNSQaon8ISw74Gig_UxVq_Pr4Gkrwxf9XdU0GFGAz"
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog outlet Sludge reports that major technology and AI companies—including Google, Meta, and Amazon—have donated heavily to DAGA and RAGA while state attorneys general pursue AI, data-privacy, and antitrust oversight.",
+          "source_name": "Sludge",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlZUZkLgtk243hHkBDSLy9tG2GPJefeIXKiLlmJ7Uax7TWse17oJYjHYwwm0KzF_TbgYBZvvTQwBlT6cnwv77FcUPfmrJSPtSFCj-zZMkLWV4RFJYDn_ZQQifGnWCVW_dTdfE5e4VpX_QJoXIYJb4_Fu99XOajVxh20NRNNdFeVsqqqB96OUFJ5KG7"
+        },
+        {
+          "point": "Commentary in The Gazette / Washington Examiner notes watchdog questions over institutional donors including DAGA maintaining support for Jay Jones in Virginia's 2025 AG race after his 2022 text messages surfaced.",
+          "source_name": "The Gazette / Washington Examiner",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZtKwH7Nf1BxqagSvX15ASh2Jhfe5nglDq0yezj6olHUcjVcqQLioTVS1qqfBWAZB7oZ5MJUjLlKfJ2ejVb8YkCyWDi-NMOR65s5y4srQX8TUVmB0AWGIBX_wl9LmdJRbMT5c6j96quunzBl8IRLv4Khc6R0Q8QthW6zPQNY3O7XqaXez-Fco7rt8fV8y-m5WUq3Qz8WN1ao-0AbU="
+        }
+      ],
+      "va_stakes": "Served as the largest single outside donor to Democrat Jay Jones's 2025 Virginia Attorney General campaign (contributing over $4.6 million across the cycle per VPAP) to flip Virginia's chief legal and regulatory enforcement office, which oversees state consumer protection, antitrust, data privacy, and statutory enforcement."
+    },
+    {
+      "behind": "Wholly owned subsidiary of Altria Group, Inc., the Henrico County/Richmond-headquartered tobacco and nicotine conglomerate behind Marlboro (Philip Morris USA), NJOY e-vapor, and on! oral nicotine pouches.",
+      "funder_id": "funder-0e3b1d09b5",
+      "gaps_or_uncertainty": "Listed under the slightly shortened spelling \"Altria Client Service LLC\" (corporate entity name: Altria Client Services LLC). Specific 2026 General Assembly bill positions beyond Virginia's HB 1069 / SB 550 vape directory implementation were not exhaustively checked against LIS lobbyist filings.",
+      "industry": "tobacco-cannabis",
+      "kind": "business",
+      "name": "Altria Client Service LLC",
+      "news": [
+        {
+          "date": "2025-12-24",
+          "headline": "Federal Court Bars Enforcement of Virginia Vapor Directory, Pending Fourth Circuit Ruling",
+          "outlet": "Tobacco Law Blog",
+          "summary": "Reports on federal court litigation pausing enforcement of Virginia's HB 1069 nicotine vapor product directory law pending Fourth Circuit review.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvVa42yXwaky9jTl7EWRT7FGlZ3ZZeQOCmGLk-Ui4BORPUYD2DfBuCS6rrTJrqVa-A6YQSnjeJVSdnyICKwqTTnyPtPgahynl1K2lC4np8UMsDE5Z60pvq6MImIgCTyy5QWxiuF1swzRBm7RJwDMGKa3NOUYPfq51LqIdXcXCB9AU78r1muUPnQd4CI1uf9fNzwQIY-4i9DZFIjzIJ1YOJUWRGMoUhyRXLAXm8YAy3K-wdxo9P8oE="
+        },
+        {
+          "date": "2026-03-30",
+          "headline": "Virginia's Vape Product Law Is Now Being Enforced — What Retailers Need to Know",
+          "outlet": "Virginia Retail Federation",
+          "summary": "Details the start of active Virginia Attorney General enforcement of the nicotine vapor directory law restricting retail sales to certified products.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDf-fZwVmpGLlTZVrzUGHiCsjAqVbLLoMyzYH6CG7YgqmJopNmrKYk3N1KNHrrfPRjrn2pputTlPONvcYi9thmo1htWAGQkNIhVJjvNuzbO-Dhx8Dl-X0UiVPZ_zwCMKue1GpoeEY0v9IHpfVADZqALPKpw74InGPY7byI-FMW2Z4ssdUMzlsJzKyzmaZAVyZScnQIMVJnxfgEgPJrnUUUGlZQoB1EYr4fGSzrSm570A=="
+        }
+      ],
+      "own_case": "Altria publicly argues that state vapor product directories and penalties against unlisted items curb an illicit market of unauthorized foreign disposable vapes while supporting adult smokers' transition to FDA-authorized smoke-free products.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2xxIZvnV-Z-XORzsKW57Jo5Wdh0HE-CbD_yNcVqDAh0-u8xb-buGzKOWjT6eFHCfmvNdXPueT2iCTf7h1l6X9gSeuEFbjXGvi5X5L93Y9tFy4-wIkoBqB_c95XaSE55yIYmztBHtjRiZV0ntaSM5vpQ2S8QjEQvg5d7MeQ0cUdiZ9S10WuqMQJcinm7rT573obsgbF3UTIj08KOoVcGStAYzTWWwnB9BeZAk7B0HEGZEV2YA2nXA3Bc6rhPjK",
+      "profile": "The corporate services and government-affairs subsidiary of Richmond-area tobacco manufacturer Altria Group, Inc., consistently ranking among Virginia's top-spending lobbying clients and contributing across both major political parties in state elections.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7mX_NjFccJHOF7Z5-w50sGbVIygdAoIbQPmtUR8tpSUdjxiXh3IuRu0od9hrHDBsVyuLOl1f7LImdGpzsq8UcD3eKypso52DWyyg-hYk-3aXG1p7yfocBmwInzGs=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJKpD50k_LT7Za8nD8725bK-LFJTj36--_MZxAdn8NQPZc8R25lh0Zbrg038JUbYgM8OlEw55REuGw0TrBYkfjwGDTjVxL93nWiPcmy4YTBI7KI0q-C_Zx_grCGktJrmQ-ZgXnINE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2xxIZvnV-Z-XORzsKW57Jo5Wdh0HE-CbD_yNcVqDAh0-u8xb-buGzKOWjT6eFHCfmvNdXPueT2iCTf7h1l6X9gSeuEFbjXGvi5X5L93Y9tFy4-wIkoBqB_c95XaSE55yIYmztBHtjRiZV0ntaSM5vpQ2S8QjEQvg5d7MeQ0cUdiZ9S10WuqMQJcinm7rT573obsgbF3UTIj08KOoVcGStAYzTWWwnB9BeZAk7B0HEGZEV2YA2nXA3Bc6rhPjK"
+      ],
+      "public_debate": [
+        {
+          "point": "Vaping360 reports criticism from independent vape businesses and consumer advocates that PMTA registry bills backed by Altria restrict competition and squeeze out independent vape shops in favor of major tobacco companies.",
+          "source_name": "Vaping360",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuvVGxG84Fj1gv4hkeLIoVfBMvOIW1PBEp33Y7SC8SESSYxRw1DES13Nt3k8svkp3BKM2ga5rSHLjjIOBY07RT-r9brY4m7DPeXOlRAZCBQ6yE1s-ktL0A4kECmC00g0xzYjgcZSGzNniKmTo84WFMfLa22oy1daliDxjUxlDjIabIYvYts_C9lvFZCWJ-Juliv9dKcH163C23IAlTUGlic_cl3KsIizxhciA="
+        },
+        {
+          "point": "Commenters and local vape-shop owners on r/Virginia report that Virginia's vape product directory enforcement clears independent e-liquids from store shelves and leaves primarily corporate-backed brands such as Altria's NJOY.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6Dm1MEW5L0uhZTh0BljwwTh-QMejPSiep1Plb340SQchaoUE4UjmelLFNsfRNAQVszkntoz1-QtIK46FaGiWU9bqWO4t843w6pnDYYv2JOw-s1uYc2shwg0VwJr_L-hyf_GTXm07XtRsF90VyhMF-2h0oHLwi6rYy17QPuIOC1jIVjT3NM5yTOTtzhIu3V0k7DAvQXPna9Bpzfg=="
+        }
+      ],
+      "va_stakes": "Lobbies the Virginia General Assembly on tobacco and nicotine taxation, state budget provisions, and product standards—most notably backing 2024's HB 1069 (Chapter 828), which created an Attorney General-enforced state vape product directory restricting retail sales to FDA-authorized or timely-PMTA-filed products (including Altria's NJOY) while prohibiting unlisted disposable vapes."
+    },
+    {
+      "behind": "Governor Glenn Youngkin's leadership PAC (PAC-21-00010), primarily bankrolled by out-of-state billionaires Thomas Peterffy (Interactive Brokers) and Jeff Yass (Susquehanna International Group), alongside RSLC PAC, Future of Education LLC, and Glenn Youngkin.",
+      "funder_id": "funder-34ff40ac34",
+      "gaps_or_uncertainty": "VPAP profiles and news reports cite varying cumulative totals for Thomas Peterffy and Jeff Yass depending on reporting cutoff dates versus the 2024–2026 summary ($5.0M Peterffy / $4.5M Yass). No standalone Spirit of Virginia PAC website URL was returned by search.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Spirit Of Virginia PAC",
+      "news": [
+        {
+          "date": "2025-03-05",
+          "headline": "Packed Pacs: how billionaires in the US are bankrolling Republicans at the state level",
+          "outlet": "The Guardian",
+          "summary": "Examines how out-of-state billionaires Thomas Peterffy and Jeff Yass fund state-level Republican committees including Glenn Youngkin's Spirit of Virginia PAC.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsAXC-emYGpuhkppDJkJaDj7ja2EoQkk39qznTioNWmyMcfS-tZboCvHLIizG_B-mcFRFGj4FFyW4cIMcPeVg2_6Tb5xdVkFG0_b2dci-DKUOIvcCPUx320ESgu8LHJObiRX9qfvsuYGi6XhHJIOeO7SYodkrdZpdPrkd8W6taMAVXhkAF"
+        },
+        {
+          "date": "2025-04-29",
+          "headline": "Youngkin defends bid to oust Va. candidate over claims of racy photos",
+          "outlet": "The Washington Post",
+          "summary": "Reports on Spirit of Virginia PAC and Youngkin's political team pressuring GOP lieutenant governor nominee John Reid to drop out, leading Reid to send a cease-and-desist letter to PAC director Matt Moran.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYkaXXKY-Kafyq2krJR64cUG7vqOTp_w956ycStmVbjEX2AEGUJoXMarMpy1lupKRiynynLgDHFdyBJ8IRw6zl4FtO7x9a_W3UY0mSemH4V7jGPHoEcvUc3UzyYM_C_HEWYxYsT7-5sMUVVhc3xxgbNQhPU7jZJjO54IqVfM5mSelD0nr98Ly8FlpQ2W7K2rsjJSbu63c="
+        },
+        {
+          "date": "2025-04-30",
+          "headline": "Audio clip adds fuel to dispute between Youngkin aide and GOP nominee",
+          "outlet": "The Washington Post",
+          "summary": "Details an audio recording of a meeting between Spirit of Virginia PAC executive director Matt Moran and John Reid's staff during the 2025 intra-party dispute, preceding Moran's resignation.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw1hP08enppL_SM6L6rxt3EICyzvuWtz6lFAfgHLUh77INzwlr9igOnyfROD_YdGPl7S5xeIOjTlyiJwQGguAguEfTunUxJxPkl58aV6ZbwGGk6o5r0P0JDA-hN1ty3LQQhfwLO5lGoB5cP8Or93_JeXer2io4perqDQlfvQl8yYscGOF01xm6PkFD1Q=="
+        },
+        {
+          "date": "2025-05-01",
+          "headline": "Secret audio raises questions in GOP dispute but offers no clear answers",
+          "outlet": "Virginia Scope",
+          "summary": "Analyzes leaked audio involving Spirit of Virginia PAC leadership and the 2025 Virginia Republican lieutenant governor controversy.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgEM55Pu8oJ6IjMIgOiP3dHO0WaDUhATibLzbEDWOSo3JKadPC6O3YXL9zYAq-n_eMO1PI225Tqn-SA4rMzzp4HtO7E7QZkQOFoLIFFf6ROz-_l3Kc2giI42YC2d9Wk1e9I8mv6Uet5PdYe7Cxni1tumrTjbgUU1nSoO9eFIqUeNVAIA5o-AAc2VHbyCd65mKOiySdco0k32j3RmQ="
+        }
+      ],
+      "own_case": "Youngkin and Spirit of Virginia PAC argue that electing conservative candidates across Virginia advances tax relief, economic growth, public safety, and parental choice in education.",
+      "own_case_url": "",
+      "profile": "A Virginia leadership political action committee (PAC-21-00010) established to back Governor Glenn Youngkin's political agenda, fund Republican state legislative and statewide candidates, and support aligned conservative initiatives.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZdKSiBGolbMglHfnJMhegbTA2ZTMQpuMlR_75QsTkEqTucpByTl6xQyfWjJCDVMY0W9mlRov08Zb_FxW4Y-Azlj0A3iV0ImJfYLOh09dphUGHMtETmMyVki0exh5l9Yu2-s4MjTSkbVtEcHqY1z1g",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsAXC-emYGpuhkppDJkJaDj7ja2EoQkk39qznTioNWmyMcfS-tZboCvHLIizG_B-mcFRFGj4FFyW4cIMcPeVg2_6Tb5xdVkFG0_b2dci-DKUOIvcCPUx320ESgu8LHJObiRX9qfvsuYGi6XhHJIOeO7SYodkrdZpdPrkd8W6taMAVXhkAF",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYkaXXKY-Kafyq2krJR64cUG7vqOTp_w956ycStmVbjEX2AEGUJoXMarMpy1lupKRiynynLgDHFdyBJ8IRw6zl4FtO7x9a_W3UY0mSemH4V7jGPHoEcvUc3UzyYM_C_HEWYxYsT7-5sMUVVhc3xxgbNQhPU7jZJjO54IqVfM5mSelD0nr98Ly8FlpQ2W7K2rsjJSbu63c="
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters on r/Virginia criticize Youngkin's acceptance of millions in Spirit of Virginia donations from Jeff Yass (whose firm holds a stake in TikTok owner ByteDance) alongside Youngkin's state ban on TikTok.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkL8kK2Q9P4nhBNynsabqbpBame6bgm5kBhZ3AwMtBbZox2EyEnoha5iuxnaJzK0Q4EthIEqBCsh6UDipTKzkQqYTMc6i7ayOxLJzF_g2JfBjr8D1FW-93lMfTiAUVmOqhlm_CdUKOnpquSDEtc89juBZq5E_wq3fn2-qdyB1Ri778lkga8UUMqlQhzYPJT6C4fDVqDkFJCVs="
+        },
+        {
+          "point": "Forum users on r/Virginia scrutinize major donors to Spirit of Virginia PAC subsequently receiving appointments to Virginia state boards and commissions.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCOCdbgB8kXJtRadE8BW5nEBtQS7qRpZxiMy5NhG3a-dFYUNYSEei_gbSe2vlOZ0N_vilq1BBvldrxN3kuH8z9qIzIXSlTDdbyx4UYWAQtDVCpu4RUBsPSyAb6c_alrHX1pm9UA_mlqGxVG0wl5AG_8bqg0CDyu-rsfw3LHdUaR15CKHIWkZx34Lgn-wWwaEOuJFWZTG1zKQ=="
+        }
+      ],
+      "va_stakes": "Leverages Virginia's lack of campaign contribution limits to channel tens of millions of dollars into General Assembly and statewide elections in support of Youngkin's tax-cut, education/school-choice, and regulatory priorities, while exerting direct influence over Virginia GOP statewide candidate selection and party leadership."
+    }
+  ]
+}

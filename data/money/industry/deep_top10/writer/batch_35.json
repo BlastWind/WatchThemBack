@@ -1,0 +1,250 @@
+{
+  "batch": 35,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 79550,
+    "output_tokens": 28179,
+    "cache_read_tokens": 193318,
+    "total_tokens": 301047
+  },
+  "funders": [
+    {
+      "behind": "Enterprise Mobility (formerly Enterprise Holdings, Inc.), a privately held vehicle-rental company owned by the Taylor family that operates Enterprise Rent-A-Car, National Car Rental, and Alamo Rent A Car; its federal and state PAC is registered with the FEC (ID C00219642).",
+      "funder_id": "funder-f0163a3078",
+      "gaps_or_uncertainty": "The Virginia filing misspells the name as \"Emterprise Mobility\"; verified as the Enterprise Holdings, Inc. / Enterprise Mobility Political Action Committee (FEC ID C00219642). No 2023-2026 Virginia news articles or public debate items specifically covering Enterprise Mobility's Virginia lobbying or PAC activity were found, and specific 2024-2026 bill positions beyond general Motor Vehicle Rental Tax monitoring are not detailed in public summaries.",
+      "industry": "transport-automotive",
+      "kind": "business",
+      "name": "Enterprise Holdings, Inc/Emterprise Mobility Political Action Committee",
+      "news": [],
+      "own_case": "Through its \"Care Before You Share\" coalition alongside the American Car Rental Association and Virginia Municipal League, Enterprise Mobility argued that peer-to-peer car-sharing platforms such as Turo should collect and remit Virginia's 10% Motor Vehicle Rental Tax and follow the same regulatory rules as traditional rental companies.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqwMIq3__b_6GucNl-jR_IemYeeWDorZNEXCsONZphuvdudn5d1gkeb8MGqL_pFxkkQU48Nv2Y0VXCxbDPsF6BjSN4UHb3j0PoVBktNSECXKd_AGNOi-mU70KF7sALkU9HEm9bS5QdbOwPgyr0ldEwomJynDKGfWVWPvpLj2IDY0f2TeF4atQqF7WMCekBrKnHKfjGQ0J2cMCnw0zPZ3URhHqNBPgfbkILut5jD-Oy9MwQI8Rs9NVS7PjD7c9MrHhAEKtQBmR8XcKy-fO1CGTgdB5OYA3ze_9FA5QRajJdJJXmrE3nWdNwZljWiXQFIuGVprMH5qFRHQamcPrWE361VgO2nIa7VeTWnJlgbUlNERw0QWHe1GiLcO84TzUpAQJ8SAIrUq7L7TQ1npZ4A30=",
+      "profile": "The Enterprise Holdings, Inc. / Enterprise Mobility Political Action Committee (misspelled \"Emterprise\" in the state filing) is the corporate employee PAC of Enterprise Mobility, a privately held, St. Louis-based car rental corporation. Enterprise Mobility operates Enterprise Rent-A-Car, National Car Rental, and Alamo Rent A Car across Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcNpWA7zOwgNhfRn9ZoHVrVoMibn1SiR1vCfUrp6mT8_6HYhnYMS0I1l5XAJz57zEq3xVvrckgfApgeTCNvhx0FGj_KVYCKPV3adiurDul4Q3R1M7h01sv_MvcH-2fhjjmH9c=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEyCGfx0z_a2a2RWzDt2g1npsdrOzQEHzcEiiKQWp0OIObnz6moJ5ChiCVzJTaTEfSUrSKQvwMjrbAwaMDTY9LzKNOIqjeU1IlcBkoZVZU9AZ1HAe8po06p0e3TYDBKXCTk42lm9Uxe_4vpIPCwdzBLesZ343K",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnZN3h_nElfyPpCLMBfAHupc7IOhkdlVTNTB9kVI5kN2Ozet9aQVUfJyl4Xdyck48Clf6XInpcY7LsQx09OCHkOxEKbF4ao87mEuhBxilF3AaFFIk72TlebK90vB-O5ALSRzYfPKBjojx8XCxQmnDydHFTbvao67C61wOdptU7rtI2pJLeUUxK5MnafvSzihrMjWfLmXf_J5glQQWIzv2KmVLh-Qcptz-JZsctBFVXnljDYXBInEChzyyqi0iRI3wDyIMX1aubFeuMUobZ8fRowsZ7afPqN6L2uhpvob9diEnPggTeBJio3kHmDC1nhNUg7EPNp6xJPqYPlG254ok3ywHrM7a7p0v7QjryfXaEVFKPi0NI4ZteasIm9itG8_w26J4fs4TQ7BXgQvmALdhU4l4="
+      ],
+      "public_debate": [],
+      "va_stakes": "Enterprise Mobility is registered to lobby in Virginia and has focused on Virginia's Motor Vehicle Rental Tax (Va. Code § 58.1-1735 et seq.), tax parity for peer-to-peer car-sharing platforms (backing 2020 bills SB 749 and HB 891/892), and transportation liability and tax rules before the General Assembly."
+    },
+    {
+      "behind": "LifePoint Health Inc., a for-profit hospital operator owned by private equity firm Apollo Global Management; in Virginia, LifePoint operates Sovah Health (Danville and Martinsville), Wythe County Community Hospital, Twin County Regional Healthcare, Clinch Valley Medical Center, Fauquier Health, and rehabilitation joint ventures.",
+      "funder_id": "funder-b0f5ee854b",
+      "gaps_or_uncertainty": "Specific 2024-2026 Virginia General Assembly bill numbers lobbied directly by Virginia Lifepoint Hospitals PAC and itemized internal PAC donor rosters were not detailed in retrieved summaries beyond VPAP lobbying client disclosures and general COPN and Medicaid policy positions.",
+      "industry": "health",
+      "kind": "business",
+      "name": "Virginia Lifepoint Hospitals Pac",
+      "news": [
+        {
+          "date": "2025-06-26",
+          "headline": "Virginia hospitals bracing for Medicaid changes",
+          "outlet": "Cardinal News",
+          "summary": "Reports that rural Virginia hospital systems, including LifePoint Health facilities, face financial strain from proposed federal Medicaid and provider-tax changes.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb2XfGXtDIHXeWYgjLTLhQYEMScmMW49ZyJ2_xcA4gl__ThuFeLiKoIK6O75zbjz0RfEHUXk6pBTjevXGkOLDn4nSc4gX8tPGADJSuIxopfvxpF2pIxLuze9OF-9x7L8tGBJD5eu6I4WD-kfrC--60BeSh0fS3PrYPiCuHYqH8v6LNHsTNUi1fVQY="
+        },
+        {
+          "date": "2025-01-09",
+          "headline": "Private equity firms got rich while shirking obligations to hospitals, Senate report finds",
+          "outlet": "Healthcare Dive",
+          "summary": "Covers a bipartisan Senate Budget Committee report investigating Apollo Global Management's ownership of LifePoint Health and alleging cost-cutting and understaffing at private-equity-backed hospitals.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-e8JKeTOSm-fwdxAWfhZYIWbzzeRwu1liiffhZi2kqqUzVOSsF2m26fxkYtJ9Bcookm72Jnllkrx99z-y9LviskwxKh_2ZYkqnHisfuYob92jPC-4She62BNnjSgUYbxPeSO0teZscqqhnZloKVMFFevR9sBf7qHPcsNNvvbrTMKFiz_4VYSxCA=="
+        }
+      ],
+      "own_case": "LifePoint Health highlights its uncompensated and charity care spending and facility joint ventures in Virginia communities, while established Virginia hospital operators argue that the state's Certificate of Public Need (COPN) law prevents wasteful service duplication and sustains rural care.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH87Al0jtMD10NjRKUJePWXitn7bnwj5_e-1ldSsdP9BiJbneHN2n8QhYNBMb3oxgXjZVVpdY3GsRIhWT6y9Tnm1OIQajbtO1arrZcw7tiupCdtWiRN5y0R5l0W0xrXE_xHu0C4mgSLM6CrVER9jjPZRmwyXlfeLnhOLazm9yNE7M4MnL2YeagXxUqZmhHQuV43DxCX2G0I-ntY0mTTcQ==",
+      "profile": "Virginia Lifepoint Hospitals PAC is the state political action committee of LifePoint Health, a for-profit community hospital chain controlled by private equity firm Apollo Global Management. In Virginia, LifePoint runs several rural and regional acute-care hospitals and co-operates specialty rehabilitation facilities.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT0bG7DkuY5YSj77BKTvZj3S5eZelWaKsX_f5VnDX37wRbKcywAC8x5JVgtlMld_mlHMB-e8ssUcWVuPslpPckKq7aJwWJko24NtDrz05GUDBnAfLTIYA_99g3wmM03XCkeChLRI9Asbl8c0PT9DMYn3gLtZ4TFOFziZIAz13w1FALRlWL6_2cw6nYll3BT6bW0L2XB-DOtMCNWBSNFUAdupfczq-E1g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJqu1I9weCBZwXZ_t0aImz-EZ3UL2Lnh2atWnoHQNL4Mwn1jLHoLPWGNp9azx_M8LG7x2XKAJi4KXpYae4ui898WnG09mZkPsf_jq21B4VORbretusSOobhpAQGbr4bhAvx8w9ze0DO7UH5SKbyH1dhx92NcK46gnH",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwUnvKR1WDSq-1TVPrY2ByvqN1Kd5dqFjasqEfaHO2MMnh4338-G3pJPTwFsZMyGdJlf2i64862thETfroxRzAJJPAAGuk8nMKAvGQtlcGpgrT2Mz9BLLBEvsMGlyorkNBx-qz9YDqbCw789rnR1W4m1F1OA=="
+      ],
+      "public_debate": [
+        {
+          "point": "A January 2025 bipartisan Senate Budget Committee report on Apollo Global Management's ownership of LifePoint Health concluded that debt and cost-cutting strategies harmed capital investment, staffing, and charity care obligations at LifePoint facilities.",
+          "source_name": "U.S. Senate Budget Committee",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPxF3ggdc24K9i6uokbe8nPXIyWWsh0TdK_H9WMoN_QYUinDR93U-mwBqXI9NaMn0SDO15l7Wa_AI29GXbQGQ-HRdPJP7L6hxTXEeEwgOUKk7JoqpjR8IsCRNb9YXNyok945XdpeyE7DxzAEnXJ7KeSBHTiEZBh-paC3cT9uyvCTV1NUtZlF9DpTAGvg75G1tUSj_lrztF_u9LrlgrosIFpxb9SlCEvww1cPAi7g3jR5an8UTKN33y32S8E9bxAHhoyFkItWBe-xiUgc8rfiIn"
+        },
+        {
+          "point": "Free-market policy researchers and physician groups contend that Virginia's Certificate of Public Need (COPN) laws, defended by incumbent hospital systems, restrict competition, limit outpatient alternatives, and raise healthcare prices.",
+          "source_name": "Mercatus Center",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD2_qqTZOlnNGAgGDekXL-1o_3KVUTNyvm1XQ2Dc-bygMWqz8GxVpGh06ouYJy26bWCEqN9b9iAidKAoABGvTrq2neihqR--JC2iOUPfCPihTg6quVlHmnKUSOt7M-NURPdo7yKxyWBKNIgOXLyg8T7VhVCQ-3ch6W_o7cOj7YxZ98tYJE"
+        },
+        {
+          "point": "Virginia forum users and rural hospital workers report concerns over understaffing, tight margins, and closure vulnerabilities at rural community hospitals operated by corporate health networks.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBsipZjIbqVQ133pDwW6GIS4q9RIkMUmaQE3gOIQZ69UP3DvEdYM-aXX5a1-p70dxH2jfVNAMuK2pFRRRUSHKhOhdeHeFenEs_8Rm4Q4a0jaSgMl0zGui6OX6Ne4dNuTrw84q5WlSjW2qZSzePyo2O9sc4VV5TSsmt7VO90_TgHTSUyBSxDgTCnvvN4NUezWBwdK7Q2-y3ar6L"
+        }
+      ],
+      "va_stakes": "LifePoint is registered as a Virginia lobbying client; documented stakes before the General Assembly and state health regulators include defending Virginia's Certificate of Public Need (COPN) expansion restrictions, Medicaid funding and provider-tax rules, hospital staffing policies, and state approvals for rehabilitation and behavioral health facilities."
+    },
+    {
+      "behind": "CNX Resources Corporation (formerly CONSOL Energy's natural gas business), a publicly traded Appalachian oil and gas producer headquartered in Canonsburg, Pennsylvania.",
+      "funder_id": "funder-608eda99f5",
+      "gaps_or_uncertainty": "Reported as CNX Gas Company (the operating subsidiary of CNX Resources Corporation). Specific 2025-2026 General Assembly bill positions advanced through the newly formed Natural Gas Coalition of Virginia were not itemized in retrieved public records.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "CNX Gas Company",
+      "news": [
+        {
+          "date": "2025-09",
+          "headline": "Newly formed coalition aims to promote natural gas industry's interests in Virginia",
+          "outlet": "Cardinal News",
+          "summary": "Reports that CNX Resources joined gas utilities and pipeline developers to launch the Natural Gas Coalition of Virginia to advocate for natural gas in state energy policy.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNUn6drdLJXf8piEwT4NSXCmpT3v5oc2dDPGsJvru3z_7lvo0XiCruv5_a4I0galtFlC28CAct_E1jwA9DpEVmQnkooqHU8U4z5Yp1bMATdroNt2m-0XbgZ0f9DIJXqSTNmoTtxly0vNGTL9yF0KpU9HW3d7BBpt609spilfgVpus0rAPygR1hOJph7ZvaExon9KdwcLItfS8HwJr362dXlIrjSKWSt4IYJwMV-g=="
+        },
+        {
+          "date": "2024-09-14",
+          "headline": "CNX Resources expands operations in Southwest Virginia",
+          "outlet": "The Bristol Herald Courier",
+          "summary": "Covers CNX Resources' operational expansion and regional headquarters transition in Richlands, Virginia, supported by local economic development financing.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoH6vWX9MC2mbDo9T2ClMiDmQahgZsT5oU46TZ0wAEajmJePSCxYuygZS4go6Gdx3N8CLdUCIaxGU1b3JV-cvYlA38Qy5PLYpU528gZNHWfPtQo-OuLVF9Nlrm4VGPgrnmp57eBooGD-3MhyqxiGHL8Gd0CXQOcUcEV52XtOWyhF4eRY-helOtA7_9tfIIjkbx3Q0azkwbpwYk4TWEREn3"
+        },
+        {
+          "date": "2023-05-31",
+          "headline": "CNX Resources to expand in Richlands",
+          "outlet": "Cardinal News",
+          "summary": "Details CNX Resources' plan to relocate and expand its Southwest Virginia headquarters in Richlands with backing from the Virginia Coalfield Economic Development Authority.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnVdUC7vhNbWG4QqRk3augDdcibCcs87s_j89cvqRtRX09XfNxxz5rtEB_tGrLApONYhN2MtiZKxrC6b2bIkc2sfOUS_glhDqQrPAXZpOj6sprvaS6zJrSioXcUEJZS-yvZbb6dJpX-NgLy02rnNHfqvyF946zHA57sjijHGtVnT-dfA=="
+        }
+      ],
+      "own_case": "CNX Resources and the Natural Gas Coalition of Virginia argue that natural gas and coalbed methane capture provide reliable, affordable energy for Virginia's grid while creating jobs and economic development in Southwest Virginia.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhP7NtUXEYYV0qgWAVcwaqGiHijgq2T4PyT36oMLWKJr1BTatRfJbDTEsR0RR19ay7jfpA6fpdzYUIr7PqWkBNVS1wUKqq-AjtJuYWVQQmy1o5zzjEwBJkJyf0waVPDWCHc7Q05jAi-IBaXQ_PCZ7JyK0z4enXB8htBKteRPtxgR7C1ezS_0k=",
+      "profile": "CNX Gas Company is the operating subsidiary of CNX Resources Corporation, Virginia's largest producer of natural gas and coalbed methane. Its Virginia operations are concentrated in Southwest Virginia counties including Buchanan, Tazewell, and Russell.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6RimL79dssJjmzWGl_wgSmso_Z-RMWPN2JFG4Y7EMsy5zMfjYqLxVlevF-fWD0hs_cREW7udmg9whOsWTlxPm7QMuIv_nNTJxfBcd2-_TrK4bJPNftvzllHfeWb-3B7ENKyRlf33Olc0HG-Dz0mEPyKXfX2w=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXmXda_j8vsD5BjVTU46DN2q1l8c7MCMgOzqf-CdefIeDETLmIWp3waj1zFheh-Hi5tbdJvvv1qChyra_13FaPLmwJJYM2eEE2HXBr9dplPWeC5r_N4-LfEC8S1HpV2Tov_rcyQpeu6KAAeHtJc7D26pf8NAHyH7QnXaJwEhXaEj6cWJY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJXIQzSB59nZ_o9qzizn1c5WFBNz6R7A4XK7h2f6z0Q3SBI2M43UmCnYb6uomaH9nES-HbT8LTJC72_cEiOXtLi86APtu9XtobM0nmME9ckfdlmNvT6pm4AVOrZpE3ikuyh1z3cWLN9SzkKOe6cpDxgXI5OuvdHa4_vlsBb76glCA="
+      ],
+      "public_debate": [
+        {
+          "point": "Public radio reporting documents long-running disputes and federal class-action litigation between Southwest Virginia landowners and gas producers including CNX over coalbed methane ownership, escrowed royalties, and post-production fee deductions.",
+          "source_name": "WVTF / Radio IQ",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ENOFcm4CLh9_ZwPiy1oi2cuu3xR0S60T_ATFkHlRBYsRxPykU_X-GzliKRst0AvXx8NO3BAAR4iwXiPsLoexAGw0OMNuXpHs5gaSxtppTwALVi6x98XoAzMX9Rx2732eiYpMHjciuRidYgSPKcnuraS4zjFVcC-aKDkGBbrBgdZDQr8OaRYXWA=="
+        },
+        {
+          "point": "Affected Southwest Virginia landowners resisted General Assembly escrow-disbursement bills (such as HB 461), fearing statutory shortcuts could weaken their claims in pending class-action lawsuits against gas operators.",
+          "source_name": "The Bristol Herald Courier",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQw8kFxiLTWjAdwr0Ej7ol5Cg8pM80sd7aQePGKyV2MkKnGv3cVkMuTPI_RA96neKjrm9JtjLOvOxRmMymBVXjDC-zUdxqnq4ztz6a3Xvk1_zZOsQJbd6OoI36xt_vIzJBOU_PKuA613UH6IoaSbQRk4ieH6tSfQeMbcMoMipC7EIr9Es="
+        }
+      ],
+      "va_stakes": "CNX retains registered Richmond lobbyists (such as McGuireWoods) and participates in the Natural Gas Coalition of Virginia; documented Virginia stakes include Virginia Gas and Oil Board permitting and coalbed methane escrow rules, General Assembly legislation on CBM royalty escrow accounts (such as HB 461), state energy policy on natural gas generation, and VCEDA economic development support for its Richlands regional base."
+    },
+    {
+      "behind": "AIA Virginia (Virginia Society of the American Institute of Architects), the state professional association of licensed architects in Virginia; its state PAC is funded solely by voluntary donations from individual members.",
+      "funder_id": "funder-714ecad6cd",
+      "gaps_or_uncertainty": "Reported under its historic name \"Virginia Society of AIA\" (now AIA Virginia). External Virginia news articles and independent watchdog commentary specifically addressing AIA Virginia's lobbying or PAC donations in 2024-2026 were not found in searched outlets.",
+      "industry": "construction",
+      "kind": "association",
+      "name": "Virginia Society of AIA",
+      "news": [],
+      "own_case": "AIA Virginia states that its nonpartisan PAC helps architects maintain a seat at the table with legislators on the House and Senate General Laws committees to advise on building codes, Qualifications-Based Selection procurement, historic tax credits, and professional licensure.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2I1jbSvuPXO6oLPIu9Azmdknih9gOSfvmmQJ_XvwZY15q6P_i0u98HQruw7-A2o7OhDbLG06Xs7BxuajZWxEog_sDS3HasNDMzXHlFpbu6drYdVA=",
+      "profile": "Virginia Society of AIA (now operating as AIA Virginia) is the Virginia chapter of the American Institute of Architects, representing licensed architects across five regional chapters. Its PAC collects voluntary member contributions to support General Assembly candidates and leadership committees.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2I1jbSvuPXO6oLPIu9Azmdknih9gOSfvmmQJ_XvwZY15q6P_i0u98HQruw7-A2o7OhDbLG06Xs7BxuajZWxEog_sDS3HasNDMzXHlFpbu6drYdVA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWSkU14YC_wDwOOfIhkuM5W5cYNRM96KntUvaJdDqE2hS6ahXyvRY6ne2KAXUWVqkatLTvCm8Kvr8Xkzb96vud9-kbqhuPo2ipKHroS2335g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEeELjUp2109JHTb1RFj0-IG_2Xr8081BHAqXRYebA7jFxmoOt3iNVjBfwP_BiDgQcsXqt25rV5FlQRqZSD9n0Jyb-__MbFK0Y1iD8x8axgc-uvqzpLT9wDku10A44b6GufcPGn9Joyu46et0S4Du33hmez_H5exQAj-8GCYcIhd7Rl2Rx"
+      ],
+      "public_debate": [],
+      "va_stakes": "AIA Virginia lobbies the General Assembly and state agencies on the Virginia Uniform Statewide Building Code (through DHCD/BHCD), Qualifications-Based Selection rules under the Virginia Public Procurement Act, the 25% Virginia Historic Rehabilitation Tax Credit (e.g., SB 556 in 2024), DPOR architectural licensure, and housing and zoning measures including single-staircase building-code study bills (HB 368/SB 195) and adaptive-reuse/ADU legislation."
+    },
+    {
+      "behind": "The Cedrus Group LLC, a Washington, D.C./McLean-based mixed-use real estate and data center development company led by developer Jeff Mulhausen.",
+      "funder_id": "funder-0a53627c42",
+      "gaps_or_uncertainty": "Unrelated businesses share similar names (including Cedars International LLC in Virginia consulting, Cedrus LLC in Great Falls, and unrelated sales firms discussed on Reddit as Cedrus Management); verified this funder is the D.C./McLean real estate and data center developer led by Jeff Mulhausen. Direct General Assembly bill lobbying beyond local Prince William County land-use approvals and campaign contributions is not detailed in retrieved filings.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "The Cedrus Group",
+      "news": [
+        {
+          "date": "2025-07-08",
+          "headline": "Prince William County residents fighting residential data center project",
+          "outlet": "Augusta Free Press",
+          "summary": "Reports on resident opposition in Dumfries to McLean-based Cedrus Group's proposed Lexora Park data center project adjacent to the Four Seasons 55+ retirement community.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQxwMkcPl79alAQWCOcrUeqBezL1dH8ZC3JxYlz93AAGjn_rRYm_gSnbbGId157QrSE2c7lMPSmKjAJrrNGQMjAUrdEq8-02odF3qPXtr0rM19d1BVX8sZr5J8wAJotxHoETwZVTVv6fGPnIWqfqFr05k2XpOICChnRfUNuTpxc8gvV23qfPCvxF0gD6_YVuuCXCD5_xMX0SokKUNqO17O9Q=="
+        },
+        {
+          "date": "2025-10-29",
+          "headline": "Money Shouts",
+          "outlet": "The New Energy Crisis",
+          "summary": "Details campaign contributions from Cedrus Group principal Jeff Mulhausen ($70,000 to state and Prince William County officials) and Alejandra Duarte Mulhausen ($100,000 to Supervisor Yesli Vega) alongside the firm's Dumfries data center proposal.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7gCgVqmP10X-2pbn3PPGxPYL4It97uLuNrQtlIijxjrJ1GyFjp-6ZM33_1NMQJg4UgCTUZ3MA9tgEJIzlWw2eEqUNkEGz1WT6BTz9GSsEKj_C9Cc0cMtEGQ1y-9EMM7jH"
+        },
+        {
+          "date": "2025-10-15",
+          "headline": "The Power Alliance",
+          "outlet": "The New Energy Crisis",
+          "summary": "Examines campaign financing by Northern Virginia data center developers, citing Jeff Mulhausen's donations in Prince William County races.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyoknaS2nH395zgr2jDr0FHmFZRtwRrO-5DJ_bceb7_SHiLRuksONRcWRy10mDtWEytaMegU27nxxFq-ucKVclk0wn40expS1o5lbSUxtKVgdsJl-c4SfgeenPI8E5MGo2"
+        }
+      ],
+      "own_case": "The Cedrus Group presents itself as a mixed-use real estate developer focused on master-planned communities, and in Prince William County negotiated proposed mitigation and financial arrangements with the neighboring Four Seasons HOA board while seeking rezoning for its Lexora Park data center project.",
+      "own_case_url": "",
+      "profile": "The Cedrus Group is a private Washington, D.C.-area mixed-use real estate and data center development firm led by Jeff Mulhausen. In Northern Virginia, the firm has pursued large-scale data center land-use approvals while the company and its principals contributed heavily to state and Prince William County political campaigns.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCNtmXox7cCw-2xoJ7xuyoZYQBMfpxoGrDdfHKYcpOV8y7ZngbhlOvSf-XuH6iVcjFqID1VJAhwMMReIRDeEjyKE_94QMWgNoryUu-C6bsJ7p23tc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaVI4wAhqQKDZk1Sh5r9bIExabPhgtkkqynyglTqlH-jJvD3KVNYv1a5FQdzYvRA0Abu_vlkoOQiTvKQI05org2pt_ujBVYlpx0dsr-UHpeDK-L_g1jGHqEuZOeTid-GFosec49J7rOIf2Jpbh78eelP-F-SFBCpSpTNuAYwxJvc_DEGzlzQaAGUZW8-bbN2aNgUp44wpSRFQI3tTBUvEomw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7xxTaRLHo9K4zaEQZypBwr-9qqg2gO8gdcOnQLuUF8Qex8jOk-XyBhZUuZT94QgSKZVoAzBPcs9gz9IyNCv-D9NJ2Th5sZyZcX1kOxdOMNU8RHZjljbvNqOYFbi6Ul8yR"
+      ],
+      "public_debate": [
+        {
+          "point": "Investigative reporting scrutinized large campaign donations from Cedrus Group principal Jeff Mulhausen and his spouse to Prince William County supervisors and state candidates considering data center approvals.",
+          "source_name": "The New Energy Crisis",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7xxTaRLHo9K4zaEQZypBwr-9qqg2gO8gdcOnQLuUF8Qex8jOk-XyBhZUuZT94QgSKZVoAzBPcs9gz9IyNCv-D9NJ2Th5sZyZcX1kOxdOMNU8RHZjljbvNqOYFbi6Ul8yR"
+        },
+        {
+          "point": "Residents of the Four Seasons 55+ community organized against Cedrus Group's Lexora Park proposal for 75-foot data centers 300 feet from their neighborhood, citing noise, diesel generators, and an unpublicized HOA board agreement.",
+          "source_name": "Four Seasons residents (via Augusta Free Press)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQxwMkcPl79alAQWCOcrUeqBezL1dH8ZC3JxYlz93AAGjn_rRYm_gSnbbGId157QrSE2c7lMPSmKjAJrrNGQMjAUrdEq8-02odF3qPXtr0rM19d1BVX8sZr5J8wAJotxHoETwZVTVv6fGPnIWqfqFr05k2XpOICChnRfUNuTpxc8gvV23qfPCvxF0gD6_YVuuCXCD5_xMX0SokKUNqO17O9Q=="
+        },
+        {
+          "point": "Northern Virginia Reddit commenters discussed Prince William County planning staff objections and community pushback against data center developments near residential neighborhoods and parklands.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxR5AwptdWg_clzVHZwz_goVcg8SabesbnwrpMmhlRC6nniiNmSp5-rChNLCl8X7NcRJ1sTsQvVsqzu9G0iKQ_uHtoKgGZKcQs5Luzrz4AlaUNDNXyg1160-kzPUhlIVw99w85qpzzOlZ1rD84tQ6dxVdLElAU6Ao5heJeDfkmjGGqTVoMB-Tvn7NJmAWngA=="
+        }
+      ],
+      "va_stakes": "Documented Virginia stakes center on Prince William County data center zoning and development approvals, specifically Cedrus Group's 2025 Lexora Park proposal to build up to five 75-foot data centers with diesel generators near the Four Seasons 55+ community in Dumfries, alongside state and county debates over data center siting and grid demand."
+    },
+    {
+      "behind": "Philip Morris International Inc. (PMI), via its U.S. corporate services subsidiary PMI US Corporate Services Inc. (formerly PMI Global Services Inc.) and affiliate Swedish Match North America LLC (maker of Zyn nicotine pouches).",
+      "funder_id": "funder-b2ab8dc98a",
+      "gaps_or_uncertainty": "Distinct from Richmond-based Altria Group (Philip Morris USA), which separated from PMI in 2008; also unrelated to Virginia property management firms using the acronym \"PMI\" (Property Management Inc.). Specific Virginia General Assembly bill positions taken by PMI US Corporate Services beyond its VPAP lobbying registration on tobacco/nicotine issues and 2024-2026 Virginia news articles specifically covering PMI's state lobbying were not found in retrieved sources.",
+      "industry": "tobacco-cannabis",
+      "kind": "business",
+      "name": "PMI US Corp Services",
+      "news": [],
+      "own_case": "Philip Morris International argues that regulators and lawmakers should differentiate between combustible cigarettes and FDA-authorized smoke-free nicotine products (such as heated tobacco and oral nicotine pouches) so adult smokers can access lower-risk alternatives while restricting underage sales.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ6La-cKNW8DgJjqXspbyPMmEGKfyFYzjOBfHI69x1ADXr9Zwft_LWetOOw0uiBoOfm5bA9PDwwHV8UrzlVvFoK4m5TZJgj6r5_8Og8yGOC0xCCoee_c0DH2Ut9uYTl6I9",
+      "profile": "PMI US Corporate Services Inc. (filed as \"PMI US Corp Services\") is the U.S. corporate and government-affairs subsidiary of Philip Morris International Inc. (PMI), a global tobacco and nicotine manufacturer separate from Altria Group since 2008. Following its acquisition of Zyn-maker Swedish Match (whose U.S. headquarters operations are tied to Richmond) and U.S. rights to IQOS, PMI expanded its Virginia lobbying presence.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEoyPvEZfxtdmRD9cBE1E2udxcbZWZUKmM7c6V5h_iWYRjXNcv65OJoFNVPKMPWPu1683TB-K-RNYVAnSt5purX7P1PXP7-_ti7HzzVPILJsvplfWa72MK9bRG92pT_O2Zcf8tRS6lvvMJWTpmHP9SaRJqXLkpOzOv90OnAAQ=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL5Z-1N0gQ1dgjZtGZjJBNldfgvoUVYZ8KOlR-cMWTtoDysG-Kx4giVC2i_j_Nse_lOH1-bbamD41lsT0toma89JrXCgN8FH3LEykg2FpazrQ-j65s2hgQ-m6FpzQaryfq7lpec4w_C7KK3KtVNQ6LS6bBHIyQFU1YDLWRxDU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-kv-zNVU4dAfJXf5EHsoqnEIuXE990ZqdcwoCbd8ejGFI4Yfii6ICRUEbyrObBWCH-rC_HVZo5brpknp9dGU0tIkxx7KldUMqPXPGGB7HuVNSqj-M2ibeg0sQGdjwY_08XNDNnC-GOs_uN3CHGqp5JPbuGpnTQdKSezbVM9ZX4Z22ribmVuo2lW8DKhAjAN9sqZv3"
+      ],
+      "public_debate": [
+        {
+          "point": "Public health researchers at the University of Bath argue that PMI uses \"smoke-free\" and harm-reduction lobbying to normalize corporate access to policymakers and win favorable regulation and tax treatment for newer nicotine products while continuing global cigarette sales.",
+          "source_name": "Tobacco Tactics (University of Bath)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpcDdexR9LKiM72z_-4hR2trO0m6b0tr5zcl-jqvmUwDrd2ORdScZK0mAj3ByKgFwDf_Bq2I907FjpQnLja2vtHcsFfpNlORpQ9QqdHIz49a0JVNcIbBuWHrk7QuxzQRZBuEiUJZzo999yd0ai2NwRXudeKYfLSBb8"
+        },
+        {
+          "point": "Anti-tobacco advocacy trackers document PMI's accelerated state-level U.S. government affairs lobbying around alternative nicotine products and criticize tobacco industry influence over state nicotine regulation.",
+          "source_name": "Action on Smoking and Health (ASH)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaCUAVZOt1A13JW-nB8pLdvYTe2XVbjYPcTwXfFpoLMW65-tIGoMxx1ZvgtPFFc_BlRH0u_9XrqkYiF4t9mzPTfvmSlrqY5jP23ygqbYNuutpG5s8="
+        }
+      ],
+      "va_stakes": "VPAP records show PMI US Corporate Services retaining Richmond lobbyists (including Capital Results LLC) on tobacco and nicotine issues before the Virginia General Assembly, amid state legislation on nicotine/vape product directories, taxation, smoke-free alternatives, and retail tobacco/nicotine licensing (such as 2024 HB 1069 and 2026 HB 308)."
+    }
+  ]
+}

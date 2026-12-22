@@ -1,0 +1,298 @@
+{
+  "batch": 10,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 112145,
+    "output_tokens": 37495,
+    "cache_read_tokens": 352114,
+    "total_tokens": 501754
+  },
+  "funders": [
+    {
+      "behind": "Baltimore-Washington Construction & Public Employees Laborers' District Council, an affiliate of the Laborers' International Union of North America (LIUNA); funded through union member check-off funds and District Council trusts (Virginia PAC ID PAC-13-00456).",
+      "funder_id": "funder-f1a9f17bb5",
+      "gaps_or_uncertainty": "State PAC disclosures track Virginia PAC-13-00456, but journalism typically covers parent union LIUNA or the Baltimore-DC Metro Building Trades Council rather than this specific district council PAC; exact itemized 2024–2026 candidate-level recipient splits were not pulled.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "LiUNA Baltimore Washington Construction and Public Employees Laborers PAC",
+      "news": [
+        {
+          "date": "2026-03",
+          "headline": "At Tysons rally, labor groups press Spanberger to sign Fairfax casino bill",
+          "outlet": "FFXnow",
+          "summary": "LiUNA joined a labor coalition at a Tysons rally urging Gov. Abigail Spanberger to sign legislation authorizing a Fairfax County casino development, pointing to pledged union construction and service jobs.",
+          "url": "https://www.ffxnow.com/2026/03/26/at-tysons-rally-labor-groups-press-spanberger-to-sign-fairfax-casino-bill/"
+        },
+        {
+          "date": "2026-11",
+          "headline": "Loudoun County PLA policy now covers county jobs of $40 million or more",
+          "outlet": "WhatIsAPLA / Loudoun Times-Mirror",
+          "summary": "Loudoun County supervisors voted 7-2 to require Project Labor Agreements on county construction contracts of $40 million or more, a policy backed by the Baltimore-DC Metro Building Trades Council and regional LIUNA affiliates.",
+          "url": "https://whatisapla.com/loudoun-county-pla-policy-covers-jobs-40-million-or-more/"
+        }
+      ],
+      "own_case": "LIUNA argues that prevailing wage standards and Project Labor Agreements protect local construction workers from wage undercutting, sustain registered apprenticeship training, and keep complex public and data-center projects on schedule and within budget.",
+      "own_case_url": "https://www.liuna.org/prevailing-wage-and-davis-bacon",
+      "profile": "Virginia state-registered political action committee (PAC-13-00456) for the Baltimore-Washington Construction & Public Employees Laborers' District Council, a regional affiliate of LIUNA. It represents construction and public-sector laborers across the Washington-Baltimore corridor and Northern Virginia and contributes heavily to Democratic legislative candidates and caucuses.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/232339/baltimore-washington-construction-public-employees-laborers-pac/",
+        "https://projects.propublica.org/527-explorer/orgs/463464558/",
+        "https://www.vpap.org/lobbying/client/132142-laborers-international-union-of-north-america/"
+      ],
+      "public_debate": [
+        {
+          "point": "Reported on Loudoun County's November 2026 mandate for PLAs over $40 million and highlighted FOIA-obtained cost estimates and contractor objections claiming PLAs raise public construction costs.",
+          "source_name": "Virginia Transportation Construction Alliance (VTCA)",
+          "source_type": "watchdog",
+          "url": "https://www.vtca.org/news/loudoun-supervisors-mandate-plas-on-county-construction-projects-of-40-million-and-above"
+        },
+        {
+          "point": "Open-shop contractor groups contend that mandatory PLAs in Northern Virginia exclude non-union and minority-owned contractors and reduce worker take-home pay through union dues and benefit-fund deductions.",
+          "source_name": "Associated Builders and Contractors / Virginians for Fairness",
+          "source_type": "public-comment",
+          "url": "https://virginians4fairness.org/pla-myth"
+        },
+        {
+          "point": "Virginia Reddit users debating data center tax incentives weigh whether state subsidies should require prevailing wage and union labor standards.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1ua51fv/a_state_study_found_that_data_center_tax_break/"
+        }
+      ],
+      "va_stakes": "LIUNA and its regional district council lobby the Virginia General Assembly and local county boards on prevailing wage laws, Project Labor Agreements (PLAs) on public works and data centers, public-sector collective bargaining legislation (SB 378 / HB 1263 in 2026), and union-built development projects such as the proposed Tysons casino complex."
+    },
+    {
+      "behind": "Trade association PAC for Virginia's member credit unions, historically operated by the Virginia Credit Union League (VACUPAC), which merged into The League of Credit Unions & Affiliates in January 2025 (and approved a merger with the MD|DC Credit Union Association in late 2026).",
+      "funder_id": "funder-26afc4a45d",
+      "gaps_or_uncertainty": "Virginia filings list this committee as Virginia Credit Union Association PAC alongside legacy Va Credit Union League / VACUPAC entries following the 2025 merger into The League of Credit Unions & Affiliates. State-level Virginia mainstream news coverage specifically naming the PAC by name is limited; Reddit threads on Virginia Credit Union focused on consumer banking rather than General Assembly policy and were excluded.",
+      "industry": "finance-insurance",
+      "kind": "association",
+      "name": "Virginia Credit Union Association PAC",
+      "news": [
+        {
+          "date": "2024-09",
+          "headline": "LSCU & Virginia Credit Union League Plan Merger",
+          "outlet": "Credit Union Times",
+          "summary": "The Virginia Credit Union League and the League of Southeastern Credit Unions announced plans to merge, taking effect in January 2025 as The League of Credit Unions & Affiliates.",
+          "url": "https://cutimes.com/2024/09/03/lscu-virginia-credit-union-league-plan-merger/"
+        }
+      ],
+      "own_case": "The League of Credit Unions & Affiliates argues that credit unions' not-for-profit, member-owned structure justifies preserving their tax-exempt status and interchange revenue while expanding municipal deposit options to give local governments and consumers lower fees and better rates.",
+      "own_case_url": "https://theleagueinsider.the-league.coop/advocacy/virginia-advocacy-summit-brings-credit-unions-together-at-the-capitol/",
+      "profile": "State-level political action committee representing member-owned credit unions across Virginia and contributing on a bipartisan basis to General Assembly legislators and statewide candidates. In Virginia campaign finance filings, the trade group's committee also appears as Va Credit Union League and VACUPAC.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/147686/va-credit-union-league/",
+        "https://lis.virginia.gov/bill-details/20261/HB902/text/HB902ER",
+        "https://theleagueinsider.the-league.coop/advocacy/virginia-advocacy-summit-brings-credit-unions-together-at-the-capitol/"
+      ],
+      "public_debate": [
+        {
+          "point": "Banking groups argue that large credit unions operate like commercial banks while escaping Virginia's Bank Franchise Tax and Community Reinvestment Act requirements, and therefore should not hold municipal public deposits.",
+          "source_name": "Independent Community Bankers of America (ICBA)",
+          "source_type": "public-comment",
+          "url": "https://www.icba.org/web/payments/w/tax-exempt-credit-unions-shouldn-t-access-public-funds-letter-to-the-editor"
+        },
+        {
+          "point": "Merchant coalitions contend that credit union and bank opposition to swipe-fee restrictions protects card network interchange fees at the expense of retailers and consumers.",
+          "source_name": "Merchants Payments Coalition",
+          "source_type": "public-comment",
+          "url": "https://merchantspaymentscoalition.com/tell-congress-reform-credit-card-swipe-fees"
+        }
+      ],
+      "va_stakes": "Before the Virginia General Assembly and State Corporation Commission, the association lobbies on out-of-state credit union regulation (2026 HB 902), director-interlock exemptions for Virginia-domiciled credit unions (2026 SB 734), credit card swipe fees on sales tax (2026 SB 774), bank-account garnishment protections (2026 HB 601 / SB 301), and preserving credit unions' tax-exempt status and access to municipal public deposits."
+    },
+    {
+      "behind": "International labor union representing plumbers, pipefitters, steamfitters, and HVACR service technicians across the U.S. and Canada (with Virginia locals including Local 10 in Richmond/Roanoke, Local 602 in Northern Virginia, and Local 477 in Hampton Roads, plus the Mid-Atlantic Pipe Trades Association and the UA Political Issues Fund).",
+      "funder_id": "funder-6d184e8044",
+      "gaps_or_uncertainty": "TrackVA lists the parent union name without a PAC flag; VPAP separately tracks both the union's $300,000 aggregate support and the United Association of Plumbing and Pipe Fitting - Political Issues Fund (including a $68,698 independent expenditure for Spanberger on Sept. 9, 2025).",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "United Association of Journeymen and Apprentices of the Pipe Fitting Industry",
+      "news": [
+        {
+          "date": "2025-12",
+          "headline": "Spanberger Names Former U.S. Official as Secretary of Labor",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Gov.-elect Abigail Spanberger appointed former federal Wage and Hour Administrator Jessica Looman as Virginia Secretary of Labor, a selection praised by the United Association after its Mid-Atlantic Pipe Trades affiliate endorsed her.",
+          "url": "https://richmond.com/news/state-regional/government-politics/article_e5fafb86-c6aa-40ac-859a-603cec97798c.html"
+        },
+        {
+          "date": "2026-05",
+          "headline": "Democratic governor axes Virginia public sector collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Gov. Abigail Spanberger vetoed SB 378 / HB 1263, which would have extended statewide collective bargaining rights to roughly 500,000 Virginia public employees, prompting criticism from union coalitions that had backed her 2025 campaign.",
+          "url": "https://www.courthousenews.com/democratic-governor-axes-virginia-public-sector-collective-bargaining-bill/"
+        }
+      ],
+      "own_case": "The United Association and Mid-Atlantic Pipe Trades argue that registered apprenticeships, prevailing wages, and project labor agreements ensure high-skill pipefitting and welding quality for Northern Virginia's liquid-cooled data centers and public infrastructure while protecting workers against wage theft.",
+      "own_case_url": "https://abigailspanberger.com/new-mid-atlantic-pipe-trades-association-endorses-abigail-spanberger-for-governor-of-virginia/",
+      "profile": "National building-trades labor union representing plumbing, pipefitting, steamfitting, and sprinkler-fitting workers, operating in Virginia through regional locals and the Mid-Atlantic Pipe Trades Association. In Virginia state disclosures, the union's Political Issues Fund and committees have provided major backing to Democratic statewide campaigns, including $300,000 in tracked support and digital independent expenditures for Abigail Spanberger.",
+      "profile_sources": [
+        "https://www.vpap.org/candidates/302383/top_donors/",
+        "https://www.vpap.org/candidates/302383/indexpenditures/list/?election=11777&candidate=302383&position=all&spender=400325",
+        "https://www.uagetinvolved.org/about-us/"
+      ],
+      "public_debate": [
+        {
+          "point": "Editorial argued Spanberger's veto of the General Assembly's public-sector collective bargaining bill protected taxpayers and local governments from mandated union bargaining costs.",
+          "source_name": "The Washington Post (Opinion)",
+          "source_type": "op-ed",
+          "url": "https://www.washingtonpost.com/opinions/2026/05/13/spanberger-veto-collective-bargaining-bill-is-win-taxpayers/"
+        },
+        {
+          "point": "County officials supported vetoing a uniform statewide collective bargaining mandate, arguing it would create fiscal and administrative burdens for local governments.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://www.vaco.org/county-connections/governor-spanberger-vetoes-collective-bargaining-legislation-following-widespread-local-government-concerns/"
+        }
+      ],
+      "va_stakes": "In Virginia, the UA and Mid-Atlantic Pipe Trades lobby for prevailing wage enforcement, Project Labor Agreements on Northern Virginia liquid-cooled data centers and public works, registered apprenticeship funding, mechanical/plumbing licensing standards, and statewide public-sector collective bargaining (including protesting Gov. Spanberger's May 2026 veto of SB 378 / HB 1263 despite earlier endorsing her and praising her appointment of Jessica Looman as Labor Secretary)."
+    },
+    {
+      "behind": "Federal political action committee of the National Education Association (NEA) (FEC ID C00003251), funded by voluntary member contributions from teachers and education support staff; operates alongside state affiliate Virginia Education Association (VEA) and its VEA Fund for Children and Public Education.",
+      "funder_id": "funder-22c93808fa",
+      "gaps_or_uncertainty": "FEC registry lead C00003251 is confirmed as the NEA's federal PAC; state-level Virginia disclosures sometimes aggregate national NEA Fund transfers with state affiliate VEA Fund for Children and Public Education spending.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "The NEA Fund for Children & Public Education",
+      "news": [
+        {
+          "date": "2026",
+          "headline": "Spanberger reverses Virginia plan to participate in Trump's school vouchers",
+          "outlet": "The Washington Post",
+          "summary": "Gov. Abigail Spanberger reversed outgoing Gov. Glenn Youngkin's decision to opt Virginia into a federal private-school voucher/tax-credit program opposed by the NEA and VEA, drawing pushback from critics who cited teachers-union campaign contributions.",
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/11/13/spanberger-reverse-decision-participate-trumps-school-vouchers/"
+        },
+        {
+          "date": "2026-05",
+          "headline": "Democratic governor axes Virginia public sector collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Gov. Spanberger vetoed SB 378 / HB 1263, prompting sharp criticism from the NEA and VEA over the denial of statewide collective bargaining rights for public school employees.",
+          "url": "https://www.courthousenews.com/democratic-governor-axes-virginia-public-sector-collective-bargaining-bill/"
+        }
+      ],
+      "own_case": "The NEA and VEA argue that investing in public schools, competitive educator pay, and statewide collective bargaining addresses teacher shortages, whereas private-school vouchers and tax-credit scholarships siphon scarce public resources into unaccountable private institutions.",
+      "own_case_url": "https://www.veanea.org/federal-vouchers-local-consequences-whats-at-stake-for-virginias-public-schools/",
+      "profile": "National PAC of the National Education Association (FEC C00003251), the largest U.S. teachers' union, funded by voluntary member contributions rather than union treasury dues. In Virginia, it channels significant funding into Democratic legislative and gubernatorial campaigns alongside its state affiliate, the Virginia Education Association.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00003251/",
+        "https://projects.statenavigate.com/finance/donor/index.html?donor_id=79730",
+        "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+amd+HB187AG"
+      ],
+      "public_debate": [
+        {
+          "point": "Political critics highlight large NEA and VEA campaign contributions to Democratic lawmakers and Gov. Spanberger as driving union-aligned resistance to school choice and federal voucher tax credits.",
+          "source_name": "Fairfax County Republican Committee / Defending Education",
+          "source_type": "watchdog",
+          "url": "https://fairfaxgop.org/abigail-spanberger-cares-more-about-teachers-unions-than-virginias-students/"
+        },
+        {
+          "point": "Reporting has scrutinized how out-of-state and federal PACs such as the NEA Fund file on federal reporting calendars that can lag behind Virginia's odd-year state election disclosure deadlines.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://cardinalnews.org/2025/08/08/skill-game-operator-was-main-source-of-funds-to-federal-pac-that-donated-to-rouses-campaigns/"
+        },
+        {
+          "point": "Former Gov. Youngkin vetoed legislation tying Virginia teacher pay targets to NEA national salary rankings, criticizing the NEA's calculation methodology as flawed and overly rigid for state budgeting.",
+          "source_name": "Virginia Governor's Office (HB 187 veto statement)",
+          "source_type": "public-comment",
+          "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+amd+HB187AG"
+        }
+      ],
+      "va_stakes": "In Virginia, the NEA and VEA lobby the General Assembly and governor on K-12 public school funding and teacher raises (including 2024 HB 187 tying raises to NEA national-average salary benchmarks, vetoed by Gov. Youngkin), statewide public-sector collective bargaining (SB 378 / HB 1263, vetoed by Gov. Spanberger in May 2026), and blocking private-school voucher or federal tax-credit scholarship participation (reversing Youngkin's opt-in under Spanberger in 2026)."
+    },
+    {
+      "behind": "Political action committee of the Virginia Maritime Association (VMA), a Hampton Roads-based trade association representing Port of Virginia terminal operators, shipping lines, pilots, tugboat operators, ship-repair firms, railroads, and logistics companies (related maritime industry donors include Hampton Roads Shipping Association, Virginia Pilots Association, CP & O, McAllister Towing of Virginia, and T. Parker Host).",
+      "funder_id": "funder-498f9b411c",
+      "gaps_or_uncertainty": "While VMA's own 2026 legislative summaries, Virginia LIS bill records (HB 5, SB 120, HB 1451, HB 67), and VPAP donor profiles document VMA's activity, no independent third-party news article headline specifically naming Virginia Maritime Association PAC in 2024–2026 was returned in search results, so news is left empty rather than extrapolated.",
+      "industry": "transport-automotive",
+      "kind": "association",
+      "name": "Virginia Maritime Assn PAC",
+      "news": [],
+      "own_case": "The Virginia Maritime Association argues that protecting maritime employers from duplicative warehouse quota regulations and securing Longshore-act carve-outs in paid sick leave laws preserves Port of Virginia competitiveness, logistics investment, and regional supply-chain jobs.",
+      "own_case_url": "https://vamaritime.com/Web/Web/Advocacy/Legislative-Action.aspx",
+      "profile": "State political action committee of the Virginia Maritime Association, known as 'The Voice of Port Industries,' representing maritime, shipping, and port logistics businesses centered around the Port of Virginia in Hampton Roads. It contributes primarily on a bipartisan basis to Hampton Roads lawmakers and key transportation and budget committee members.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/148218/top_donors/",
+        "https://vamaritime.com/Web/Web/Advocacy/Legislative-Action.aspx",
+        "https://vamaritime.com/Web/Web/Advocacy/Legislative-Action.aspx"
+      ],
+      "public_debate": [
+        {
+          "point": "Supporters of the Warehouse Workers Protection Act, which VMA helped defeat, argued large distribution centers need mandatory written quota disclosures and limits on algorithmic monitoring to protect worker safety.",
+          "source_name": "Virginia General Assembly (HB 1451 / SB 120 legislative record)",
+          "source_type": "public-comment",
+          "url": "https://lis.virginia.gov/bill-details/20261/HB1451"
+        },
+        {
+          "point": "Financial analysts and Virginia commenters tracking the Port of Virginia's offshore wind hub and Coastal Virginia Offshore Wind note federal stop-work pauses add millions in project cost risks while proponents argue port-supported wind capacity is needed for grid demand.",
+          "source_name": "RBC Capital Markets / offshore wind coverage via r/Virginia",
+          "source_type": "watchdog",
+          "url": "https://www.reddit.com/r/Virginia/comments/1p5rs3z/if_vas_offshore_wind_farm_doesnt_come_online_as/"
+        }
+      ],
+      "va_stakes": "Before the Virginia General Assembly, VMA lobbied to defeat the Warehouse Workers Protection Act (SB 120 / HB 1451 in 2026 and SB 967 in 2025), secured a maritime collective-bargaining carve-out in Virginia's 2026 paid sick leave mandate (HB 5 / SB 199), backed offshore wind and maritime workforce training bills (2026 HB 67 / SB 25 and SB 592), and defends port freight funding, cargo tax credits, and maritime sales tax exemptions."
+    },
+    {
+      "behind": "501(c)(4) gun-policy advocacy organization co-founded and primarily bankrolled by former New York City Mayor Michael Bloomberg, operating alongside its federal PAC (FEC C00640086), independent-expenditure arm (FEC C90015025), Everytown for Gun Safety Victory Fund, and grassroots chapters Moms Demand Action and Students Demand Action (IRS EIN 20-8802884).",
+      "funder_id": "funder-6d74500802",
+      "gaps_or_uncertainty": "TrackVA lists 'Everytown For Gun Safety Action Fund' with a PAC flag; registry leads correspond to its 501(c)(4) entity (IRS 20-8802884), its connected PAC (FEC C00640086), and its independent-expenditure filing (FEC C90015025). Exact Virginia-only 2024–2026 disbursement splits between the 501(c)(4), PAC, and Victory Fund were not independently audited here.",
+      "industry": "guns",
+      "kind": "cause group",
+      "name": "Everytown For Gun Safety Action Fund",
+      "news": [
+        {
+          "date": "2025-11",
+          "headline": "Virginia's Election of a Democratic Governor Primes the State for Gun Reform",
+          "outlet": "The Trace",
+          "summary": "Following heavy Everytown spending and mobilization, the 2025 election of Abigail Spanberger and Democratic legislative majorities positioned Virginia for sweeping new gun restrictions.",
+          "url": "https://www.thetrace.org/2025/11/abigail-spanberger-gun-reform-virginia/"
+        },
+        {
+          "date": "2026",
+          "headline": "Spanberger signs assault weapons ban, package of criminal justice and energy bills",
+          "outlet": "Royal Examiner",
+          "summary": "Gov. Abigail Spanberger signed Virginia's assault weapons ban and broader gun-safety package passed by the General Assembly in 2026.",
+          "url": "https://royalexaminer.com/spanberger-signs-assault-weapons-ban-package-of-criminal-justice-and-energy-bills/"
+        },
+        {
+          "date": "2026",
+          "headline": "New Virginia law banning 'assault firearms' prompts quick lawsuits from gun-rights groups",
+          "outlet": "AP News",
+          "summary": "Gun-rights groups filed immediate legal challenges against Virginia's 2026 ban on certain semi-automatic firearms and high-capacity magazines.",
+          "url": "https://apnews.com/article/guns-assault-weapons-virginia-f3cb8a609e06a3fc02dc7315520b8b64"
+        }
+      ],
+      "own_case": "Everytown argues that its 2025 Virginia investments and the resulting 2026 laws—including the assault-firearms ban, magazine limits, and secure-storage measures—fulfill voter mandates to reduce gun violence and counter NRA influence.",
+      "own_case_url": "https://www.everytown.org/press/victory-for-gun-safety-governor-spanberger-signs-historic-assault-weapons-ban-and-comprehensive-gun-safety-package-into-law/",
+      "profile": "National gun-control advocacy and political spending organization (501(c)(4) and affiliated PACs) heavily funded by Michael Bloomberg, working with its grassroots arm Moms Demand Action. In Virginia's 2025 elections, Everytown spent heavily to elect Gov. Abigail Spanberger—a former Moms Demand Action volunteer—and a House of Delegates majority including 13 Moms Demand Action volunteers.",
+      "profile_sources": [
+        "https://thereload.com/bloomberg-cash-boosted-everytowns-midterm-election-spending-to-near-50-million-member-exclusive/",
+        "https://www.everytown.org/press/everytown-for-gun-safety-endorses-abigail-spanberger-former-moms-demand-action-volunteer-for-governor-of-virginia-announces-1-million-investment-in-virginia-governors-race/",
+        "https://www.everytown.org/press/victory-for-gun-safety-governor-spanberger-signs-historic-assault-weapons-ban-and-comprehensive-gun-safety-package-into-law/"
+      ],
+      "public_debate": [
+        {
+          "point": "VCDL condemns Virginia's Everytown-backed 2026 gun laws as unconstitutional infringements on law-abiding gun owners and is pursuing court challenges alongside Second Amendment sanctuary advocacy.",
+          "source_name": "Virginia Citizens Defense League (VCDL)",
+          "source_type": "public-comment",
+          "url": "https://www.vcdl.org/2026-legislative-changes"
+        },
+        {
+          "point": "Analysis of FEC disclosures documents how Michael Bloomberg serves as Everytown's primary financial anchor, funding tens of millions in national and state-level political spending.",
+          "source_name": "The Reload",
+          "source_type": "news-analysis",
+          "url": "https://thereload.com/bloomberg-cash-boosted-everytowns-midterm-election-spending-to-near-50-million-member-exclusive/"
+        },
+        {
+          "point": "Legal analysis outlines constitutional litigation against Virginia's 2026 assault-firearms and magazine ban—including NRA and U.S. DOJ lawsuits—alongside local Commonwealth's Attorneys declining enforcement.",
+          "source_name": "Goff Voltin Legal Analysis",
+          "source_type": "news-analysis",
+          "url": "https://goffvoltin.com/virginia-assault-weapons-ban-2026-whats-the-current-status/"
+        }
+      ],
+      "va_stakes": "In Virginia, Everytown lobbies the General Assembly and governor for firearm restrictions, culminating in 2026 with Gov. Spanberger signing a slate of over 20 gun-control bills including a statewide ban on certain semi-automatic 'assault firearms' and high-capacity magazines, ghost-gun limits, and domestic-violence firearm surrender rules; Everytown now backs state defense against NRA and U.S. DOJ lawsuits challenging the 2026 ban."
+    }
+  ]
+}

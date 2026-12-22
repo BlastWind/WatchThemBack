@@ -1,0 +1,261 @@
+{
+  "batch": 37,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 157468,
+    "output_tokens": 26115,
+    "cache_read_tokens": 324683,
+    "total_tokens": 508266
+  },
+  "funders": [
+    {
+      "behind": "Affiliated real estate entity linked in Virginia Beach municipal records to The Dragas Companies, a Virginia Beach-based residential and commercial developer led by President and CEO Helen E. Dragas.",
+      "funder_id": "funder-dbe181b19c",
+      "gaps_or_uncertainty": "Public Virginia Beach municipal records list Edgewater West, LLC alongside Dragas Associates, Inc. and other Dragas-affiliated entities, though direct ownership percentages and individual managing members were not retrieved from Virginia SCC entity filings. Public news coverage pertains to parent/affiliated developer The Dragas Companies rather than Edgewater West, LLC by name; Edgewater West, LLC is distinct from Edgewater West Condominiums in Gulf Shores, Alabama.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "Edgewater West, LLC",
+      "news": [
+        {
+          "date": "2026-06-17",
+          "headline": "City may sell Virginia Beach National property to refurbish course, add housing",
+          "outlet": "WHRO",
+          "summary": "WHRO reported that Virginia Beach was considering selling the city-owned Virginia Beach National Golf Club property to The Dragas Companies for a housing and golf-course redevelopment proposal called Princess Anne Landing.",
+          "url": "https://www.whro.org/local-government/2026-06-17/city-may-sell-virginia-beach-national-property-to-refurbish-course-add-housing"
+        },
+        {
+          "date": "2026-12-08",
+          "headline": "Affordable housing pledged for Virginia Beach National project is less than anticipated",
+          "outlet": "WHRO",
+          "summary": "WHRO reported ahead of planning hearings that the guaranteed affordable housing component in The Dragas Companies' Princess Anne Landing proposal was smaller than earlier city expectations.",
+          "url": "https://www.whro.org/news/local-news/2026-12-08/affordable-housing-pledged-for-virginia-beach-national-project-is-less-than-anticipated"
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "Planning Commission backs approval for Virginia Beach National redevelopment project",
+          "outlet": "WHRO",
+          "summary": "The Virginia Beach Planning Commission voted to recommend rezoning land for The Dragas Companies' 661-unit Princess Anne Landing residential project and childcare center ahead of a City Council vote.",
+          "url": "https://www.whro.org/local-government/2026-12-10/planning-commission-backs-approval-for-virginia-beach-national-redevelopment-project"
+        }
+      ],
+      "own_case": "Proponents of The Dragas Companies' Princess Anne Landing proposal argue that the $17.9 million purchase and redevelopment will refurbish the city-owned golf course while adding 661 for-sale housing units, including designated affordable purchase units, and a childcare center.",
+      "own_case_url": "",
+      "profile": "Edgewater West, LLC is a Virginia Beach real estate entity affiliated with The Dragas Companies network, alongside Dragas Associates, Inc. and Edgewater East, LLC. In Virginia campaign finance disclosures tracked by VPAP, it operates as a corporate donor to state-level candidates and committees.",
+      "profile_sources": [
+        "https://edocs.vbgov.com/WebLink/DocView.aspx?id=51833288&dbid=0&repo=CityClerk&page=36",
+        "https://www.vpap.org/committees/509586/top_donors/?page=3",
+        "https://www.whro.org/local-government/2026-12-10/planning-commission-backs-approval-for-virginia-beach-national-redevelopment-project"
+      ],
+      "public_debate": [
+        {
+          "point": "Responsible Growth VB criticized the Virginia Beach National Golf Club sale to The Dragas Companies over confidential 2024 nondisclosure talks, loss of a public municipal asset, and environmental concerns raised in a July 2026 federal Clean Water Act and habitat lawsuit.",
+          "source_name": "Responsible Growth VB",
+          "source_type": "watchdog",
+          "url": "https://www.responsiblegrowthvb.org/vb-national-golf-club/"
+        },
+        {
+          "point": "WHRO reported before December 2026 rezoning hearings that Dragas's guaranteed affordable-housing pledge for Princess Anne Landing was lower than what city officials and critics had initially anticipated.",
+          "source_name": "WHRO",
+          "source_type": "news-analysis",
+          "url": "https://www.whro.org/news/local-news/2026-12-08/affordable-housing-pledged-for-virginia-beach-national-project-is-less-than-anticipated"
+        }
+      ],
+      "va_stakes": "Through its affiliated developer The Dragas Companies, the organization holds major municipal land-use and rezoning stakes in Virginia Beach—including the proposed $17.9 million acquisition and Princess Anne Landing redevelopment of the Virginia Beach National Golf Club site, which requires City Council rezoning approval."
+    },
+    {
+      "behind": "Delta Star, Inc., a power-transformer manufacturer headquartered in Lynchburg, Virginia; acquired by MacLean Power Systems (MPS) in November 2026.",
+      "funder_id": "funder-58d6da83b5",
+      "gaps_or_uncertainty": "Specific Virginia General Assembly bills lobbied by Delta Star or its registered lobbyists were not identified in public news searches; documented state stakes center on economic development subsidies and grid-modernization energy policy.",
+      "industry": "manufacturing",
+      "kind": "business",
+      "name": "Delta Star Inc.",
+      "news": [
+        {
+          "date": "2025-04-17",
+          "headline": "Delta Star Inc. Expands Lynchburg Manufacturing Facility",
+          "outlet": "Virginia Economic Development Partnership (VEDP)",
+          "summary": "Gov. Glenn Youngkin and VEDP announced a $2.3 million Commonwealth's Opportunity Fund grant supporting Delta Star's $35 million, 300-job expansion in Lynchburg.",
+          "url": "https://www.vedp.org/press-release/2025-04/delta-star-lynchburg"
+        },
+        {
+          "date": "2025-04-18",
+          "headline": "Delta Star to invest $35 million in Lynchburg, add 300 jobs",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News reported on Delta Star's $35 million Lynchburg facility expansion adding 300 manufacturing jobs to meet transformer demand.",
+          "url": "https://cardinalnews.org/2025/04/18/delta-star-to-invest-35-million-in-lynchburg-add-300-jobs/"
+        },
+        {
+          "date": "2026-09-01",
+          "headline": "Delta Star to be Acquired by MacLean Power Systems",
+          "outlet": "Delta Star",
+          "summary": "Delta Star announced a definitive agreement to be acquired by electrical infrastructure supplier MacLean Power Systems.",
+          "url": "https://www.deltastar.com/newsroom/acquisition/"
+        },
+        {
+          "date": "2026-11-02",
+          "headline": "MacLean Power Systems Completes Acquisition of Delta Star",
+          "outlet": "Delta Star",
+          "summary": "MacLean Power Systems completed its acquisition of Delta Star while maintaining its Lynchburg transformer manufacturing operations.",
+          "url": "https://www.deltastar.com/newsroom/a-maclean-power-systems-company/"
+        }
+      ],
+      "own_case": "Delta Star states that its Lynchburg plant expansions and 2026 combination with MacLean Power Systems expand domestic transformer and mobile-substation capacity to support North American electrical grid modernization and data-center power demand.",
+      "own_case_url": "https://www.deltastar.com/newsroom/a-maclean-power-systems-company/",
+      "profile": "Delta Star, Inc. is a Lynchburg, Virginia manufacturer of medium- and bulk-power transformers, mobile substations, and portable skid units used by electric utilities and industrial complexes, with production workers represented in part by IBEW Local 2173. Acquired by MacLean Power Systems in November 2026, it also contributes to Virginia state political committees tracked by VPAP.",
+      "profile_sources": [
+        "https://www.vedp.org/press-release/2025-04/delta-star-lynchburg",
+        "https://www.deltastar.com/newsroom/a-maclean-power-systems-company/",
+        "https://www.vpap.org/committees/525430/the-virginia-forward-pac/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Delta Star is a direct recipient of state economic development subsidies and workforce incentives—including an $850,000 Commonwealth's Opportunity Fund grant in 2023 and a $2.3 million Opportunity Fund grant plus Virginia Talent Accelerator Program support in 2025—and its business depends on Virginia utility grid-modernization and energy policies."
+    },
+    {
+      "behind": "Steamfitters Local Union No. 602 (United Association of Journeymen and Apprentices of the Plumbing and Pipe Fitting Industry), headquartered in Capitol Heights, Maryland, representing HVAC, refrigeration, and process-piping workers across Washington, D.C., Maryland, and Northern Virginia.",
+      "funder_id": "funder-f1539501a4",
+      "gaps_or_uncertainty": "Exact bill numbers lobbied by Local 602 before the Virginia General Assembly were not found in public search summaries (recent bill-specific testimony found was in neighboring Maryland, though its Northern Virginia data-center political stance is documented).",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Steamfitters Union No 602",
+      "news": [
+        {
+          "date": "2026-08-30",
+          "headline": "Building Trade Unions Now Threatening to Withhold Support for Anti-Data Center Politicians",
+          "outlet": "Futurism",
+          "summary": "Reporting on an internal union memo viewed by The Wall Street Journal, Futurism detailed Steamfitters Local 602's warning that it will withhold political backing from politicians who oppose data-center construction across the D.C.-Maryland-Virginia region.",
+          "url": "https://futurism.com/artificial-intelligence/building-trade-workers-unions-data-center-politicians"
+        }
+      ],
+      "own_case": "Steamfitters Local 602 leadership, led by Business Manager Sidney Bonilla, argues that data-center construction is an existential source of union pipefitting jobs and apprenticeships in the region and has warned politicians that opposing data centers will cost them union political support.",
+      "own_case_url": "https://steamfitters-602.org/ULWSiteResources/ualocal602/Resources/file/News/A-Statement-To-The-Public-And-Our-Elected-Leaders-From-Steamfitters-UA-Local-602.pdf",
+      "profile": "Steamfitters UA Local 602 is a building-trades union representing more than 7,000 HVAC, refrigeration, and process-piping workers and apprentices across the D.C., Maryland, and Northern Virginia region, with Virginia training facilities in Manassas and Springfield. In Virginia state elections, it donates to legislative candidates and local party committees, primarily Democrats.",
+      "profile_sources": [
+        "https://steamfitters-602.org/ULWSiteResources/ualocal602/Resources/file/News/A-Statement-To-The-Public-And-Our-Elected-Leaders-From-Steamfitters-UA-Local-602.pdf",
+        "https://www.vpap.org/donors/144690-steamfitters-local-union-602/?party=rep",
+        "https://futurism.com/artificial-intelligence/building-trade-workers-unions-data-center-politicians"
+      ],
+      "public_debate": [
+        {
+          "point": "Construction industry reporting noted that Local 602's hardline 2026 memo against anti-data-center politicians places building trades directly at odds with local residents raising bipartisan concerns over power-grid strain, electricity costs, water use, and land use.",
+          "source_name": "Construction News Feed",
+          "source_type": "news-analysis",
+          "url": "https://constructionnewsfeed.com/a-steamfitters-union-just-told-politicians-oppose-data-centers-lose-our-support/"
+        },
+        {
+          "point": "Discussions on r/nova highlight that data-center cooling and piping projects drive high hourly wages and heavy overtime for Local 602 members while creating tension with local opposition to rapid data-center expansion in Northern Virginia.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/nova/comments/16xvtkb/steamfitters_lu_602_are_having_applications_next/"
+        }
+      ],
+      "va_stakes": "Local 602's core Virginia stakes center on Northern Virginia's data-center construction boom (\"Data Center Alley\"), project labor agreements (PLAs), apprenticeship pipelines, and state or local energy and zoning policies affecting data-center permitting and grid infrastructure."
+    },
+    {
+      "behind": "Christian & Barton, LLP, a Richmond, Virginia civil law and government-relations firm founded in 1926.",
+      "funder_id": "funder-1727d0d959",
+      "gaps_or_uncertainty": "VPAP lists Christian & Barton as a registered lobbying firm representing clients such as VCTA, and firm materials describe utility, data-center, and VCEA representation, but specific 2024-2026 General Assembly bill numbers or individual SCC docket numbers were not detailed in available public search summaries.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Christian & Barton",
+      "news": [],
+      "own_case": "Christian & Barton states that its public-utility and legislative attorneys advocate for reliable service, reasonable rates, and workable statutory and regulatory rules on behalf of large energy users, data centers, governmental purchasers, and telecommunications clients before the Virginia SCC and General Assembly.",
+      "own_case_url": "https://www.cblaw.com/public-utilities-and-regulation-energy-and-water",
+      "profile": "Christian & Barton, LLP is a Richmond-based law firm that operates a registered Virginia lobbying and regulatory practice alongside civil litigation and corporate counsel. Its attorneys represent corporate, telecommunications, and large energy-user clients before the Virginia General Assembly and state agencies.",
+      "profile_sources": [
+        "https://www.cblaw.com/public-utilities-and-regulation-energy-and-water",
+        "https://www.cblaw.com/legislative-advocacy",
+        "https://www.vpap.org/lobbying/firm/116648-christian-barton-llp/"
+      ],
+      "public_debate": [],
+      "va_stakes": "The firm's documented Virginia regulatory and legislative stakes lie in representing clients—including the Virginia Cable and Telecommunications Association (VCTA), industrial and governmental utility-consumer coalitions, and data-center developers—in Virginia State Corporation Commission (SCC) rate cases, Electric Service Agreements with Dominion Energy and Appalachian Power, Virginia Clean Economy Act rules, and General Assembly legislation."
+    },
+    {
+      "behind": "Federal hybrid political action committee (FEC ID C00864785) based in Kentucky and founded by Democratic Kentucky Governor Andy Beshear following his 2023 reelection; major reported donors include out-of-state contributors such as Pennsylvania investor Ashish Patel. The IRS 501(c)(3) nonprofit \"In This Together\" in Maine (EIN 83-3217448) is an unrelated organization.",
+      "funder_id": "funder-5a41794ee8",
+      "gaps_or_uncertainty": "The IRS 501(c)(3) registry lead in Maine is a false-positive match; Virginia campaign-finance reports show the PAC's $55,000 in 2024-26 giving alongside national reporting of a $40,000 contribution to Abigail Spanberger's gubernatorial campaign, while its remaining Virginia recipient breakdown was not fully itemized in search summaries.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "In This Together PAC",
+      "news": [
+        {
+          "date": "2026-04-22",
+          "headline": "Pennsylvania investor gives another $100K to Beshear PAC",
+          "outlet": "News From The States / Kentucky Lantern",
+          "summary": "Kentucky Lantern reported that Pennsylvania investor Ashish Patel, a major backer of Andy Beshear's In This Together PAC, also contributed over $130,000 to Abigail Spanberger's 2025 Virginia gubernatorial campaign while Beshear's PAC gave $40,000 to Spanberger.",
+          "url": "https://www.newsfromthestates.com/article/pennsylvania-investor-gives-another-100k-beshear-pac"
+        }
+      ],
+      "own_case": "In This Together PAC states that it supports Democratic candidates running in red and purple states and districts who reflect Gov. Andy Beshear's pragmatic, empathetic campaign approach.",
+      "own_case_url": "https://www.inthistogetherpac.com/",
+      "profile": "In This Together PAC is a Kentucky-based federal hybrid PAC (operating both contribution and non-contribution super PAC accounts) created by Gov. Andy Beshear to support Democratic candidates nationwide and fund his out-of-state political travel. It is unrelated to the Maine 501(c)(3) charity of the same name.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00864785/",
+        "https://www.inthistogetherpac.com/",
+        "https://www.newsfromthestates.com/article/pennsylvania-investor-gives-another-100k-beshear-pac"
+      ],
+      "public_debate": [
+        {
+          "point": "Kentucky Lantern reporting noted that In This Together PAC spent heavily on legal, compliance, and consulting overhead relative to early direct candidate donations, and scrutinized large contributions from low-profile donors.",
+          "source_name": "News From The States / Kentucky Lantern",
+          "source_type": "news-analysis",
+          "url": "https://www.newsfromthestates.com/article/beshears-pac-has-raised-493000-given-little-so-far-help-other-candidates"
+        },
+        {
+          "point": "Election Law Blog highlighted Gov. Beshear's pushback against proposed 2028 DNC primary rules restricting joint fundraising and super PAC or dark-money support, arguing such rules disadvantage sitting governors.",
+          "source_name": "Election Law Blog",
+          "source_type": "news-analysis",
+          "url": "https://electionlawblog.org/2026/beshear-calls-on-dnc-to-change-campaign-finance-pledge/"
+        }
+      ],
+      "va_stakes": "Documented Virginia activity consists of financial backing for Democratic candidates—including Abigail Spanberger's 2025 gubernatorial campaign ($40,000 reported) and federal candidate Eugene Vindman (VA-7)—with no specific Virginia legislative or regulatory policy stake documented beyond partisan electoral support."
+    },
+    {
+      "behind": "Amalgamated Transit Union Committee on Political Education (ATU-COPE), the political action committee of the international Amalgamated Transit Union (ATU), funded by voluntary member contributions and working alongside Virginia-area locals including ATU Local 689, Local 1177, and Local 1220.",
+      "funder_id": "funder-5b2f4963b2",
+      "gaps_or_uncertainty": "Both international ATU-COPE and regional locals such as ATU Local 689 are active in Virginia politics; public news coverage often cites ATU or Local 689 rather than the ATU-COPE PAC account by name.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "ATU COPE",
+      "news": [
+        {
+          "date": "2026-05-14",
+          "headline": "Democratic governor axes Virginia public sector collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Gov. Abigail Spanberger vetoed Senate Bill 378 / House Bill 1263, which would have extended collective bargaining rights to roughly 500,000 Virginia public-sector workers, prompting sharp condemnation from the Amalgamated Transit Union and allied labor groups.",
+          "url": "https://www.courthousenews.com/democratic-governor-axes-virginia-public-sector-collective-bargaining-bill/"
+        },
+        {
+          "date": "2026-11-05",
+          "headline": "Transit union more supportive of N. Va. bus consolidation than local leaders",
+          "outlet": "FFXnow",
+          "summary": "FFXnow reported that ATU Local 689 expressed conditional support for a DRPT-studied consolidation of Northern Virginia local bus systems, emphasizing that union representation and worker protections must be preserved.",
+          "url": "https://www.ffxnow.com/2026/11/05/transit-union-more-favorable-to-n-va-bus-consolidation-than-local-leaders/"
+        }
+      ],
+      "own_case": "ATU argues that Virginia transit workers need statutory public-sector collective bargaining rights, wage-and-benefit parity for privately contracted transit operators, and full state funding for WMATA and regional transit without cuts to worker pay or maintenance.",
+      "own_case_url": "https://www.atu.org/media/in-transit/our-future-is-being-decided-right-now-autonomous-vehicles-ai-and-surveillance/governor-spanberger-double-crosses-workers-with-veto-of-bargaining-rights-bill",
+      "profile": "ATU-COPE is the political action arm of the Amalgamated Transit Union, which represents public and contracted mass-transit operators, station managers, and maintenance workers across Northern Virginia (including WMATA and local bus systems), Richmond, and Hampton Roads. In Virginia, it backs pro-labor and pro-transit candidates through campaign contributions and endorsements.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/110954-amalgamated-transit-union/",
+        "https://www.atu.org/media/in-transit/our-future-is-being-decided-right-now-autonomous-vehicles-ai-and-surveillance/governor-spanberger-double-crosses-workers-with-veto-of-bargaining-rights-bill",
+        "https://www.ffxnow.com/2026/11/05/transit-union-more-favorable-to-n-va-bus-consolidation-than-local-leaders/"
+      ],
+      "public_debate": [
+        {
+          "point": "The Virginia Association of Counties (VACo) supported Gov. Spanberger's May 2026 veto of the public-sector collective bargaining bill (SB 378 / HB 1263), arguing the veto preserved local government budgetary and operational authority.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://www.vaco.org/county-connections/governor-spanberger-vetoes-collective-bargaining-legislation-following-widespread-local-government-concerns/"
+        },
+        {
+          "point": "Northern Virginia commuters on r/nova frequently debate ATU Local 689 transit strikes against private contractors such as Transdev and Keolis, weighing rider disruptions against operator pay, benefits, outsourcing disputes, and right-to-work restrictions.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/nova/comments/10l3s1v/loudon_county_transit_workers_are_on_strike_for_a/"
+        }
+      ],
+      "va_stakes": "ATU lobbies the Virginia General Assembly and state agencies on statewide public-sector collective bargaining legislation (including SB 378 / HB 1263 vetoed in 2026), wage-and-benefit parity for privately contracted transit workers, dedicated Virginia funding for WMATA and regional transit systems, and labor protections in Northern Virginia bus consolidation studies."
+    }
+  ]
+}

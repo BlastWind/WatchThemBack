@@ -1,0 +1,355 @@
+{
+  "batch": 8,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 122451,
+    "output_tokens": 36820,
+    "cache_read_tokens": 463657,
+    "total_tokens": 622928
+  },
+  "funders": [
+    {
+      "behind": "American Federation of State, County and Municipal Employees (AFSCME), the national public-sector labour union, through its political action committee PEOPLE (Public Employees Organized to Promote Legislative Equality).",
+      "funder_id": "funder-4bf742f462",
+      "gaps_or_uncertainty": "Virginia campaign finance disclosures list the donor as 'American Federation of State, County and Municipal Employees People,' corresponding to AFSCME's national PAC (AFSCME PEOPLE); exact itemized recipient breakdowns in Virginia beyond VPAP summaries were not directly fetched.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "American Federation of State, County and Municipal Employees People",
+      "news": [
+        {
+          "date": "2026-05-15",
+          "headline": "Labor leaders call collective bargaining veto a 'betrayal' by Virginia governor",
+          "outlet": "The Guardian",
+          "summary": "AFSCME President Lee Saunders and other labor leaders criticized Governor Abigail Spanberger's veto of Virginia's public-sector collective bargaining legislation as a broken campaign promise.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzdeMEjLpvkZBQEDg5vTV4-W6N-R0mDyEOLqVXSK74gQznX8Fv7OUHMT0yaJMmmscVkes82mHuuVOIjafKSbL8_xWa7F7yKq3b5SSvC5BEBhkX9jRlJbt0cP9_1ucbOcrUwKfdoAOZuJ49gFVE7D6waYXB7YrsULAt_-riQpgm-6PbMcdww4vAFO9tALracfSIpBORQmT-"
+        },
+        {
+          "date": "2026-05-14",
+          "headline": "Democratic governor axes Virginia public sector collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Governor Abigail Spanberger vetoed Senate Bill 378 and House Bill 1263 on May 14, 2026 after the General Assembly rejected her amendments to phase in public-sector collective bargaining.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdakk4_10m-35Ey7KymtnDqhSSCzIJf6eN4a1DXV9pdfKuWV9NRaHVR1ZpB1_erkDJ-keFnmS8-CSpXaplYuoI8j8NVt4PfW8-rxFUgAzflJsnOO1WZZoBEJnKjcL_9lfZgUNzAOPK9yrIFwTGiW51BrkNg8Y0QwOn1TiVG4vO9BgFzKoOaL4HX2nZbLlygT4hKrbDeys0gWeadbU5aJZB"
+        },
+        {
+          "date": "2026-05-14",
+          "headline": "UPDATED: Spanberger vetoes collective bargaining bills from Fairfax County lawmakers",
+          "outlet": "FFXnow",
+          "summary": "Local reporting detailed the veto of Northern Virginia lawmakers' collective bargaining bills (SB 378 and HB 1263) and the pushback from public-sector unions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENzXHoMCl1GWMb10IiaRegYgm8TpS8RAmXd6cRpvFzPV_sgsjES5TxEN6QKTUzEWlexQn2MFJs5yhJSyaIEMJbYlHwBbdlFl7_ccTtxYV_hzazHw-qjHXvry5UQ4vtDmaAXlkpiN5aH8S1ZEJ4JkHJYuVSxE3-hdwXNUuaJ_2xOBXf76sP7XslrrG2KfNDhGjcmBn9ZVio6F-eziP384q0mJi7zYPSer9XwIdjgNY="
+        },
+        {
+          "date": "2026-05-14",
+          "headline": "Spanberger will veto collective bargaining bill, future of cannabis legislation uncertain",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News reported on Governor Spanberger's decision to veto the statewide public-employee collective bargaining bill after legislators refused her substitute amendments.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHazhdWXB7zBkQoMY9B9qOzB2vuW1I43SMjfbpyT__o3hUdkdcP-vzck29H61J2vgodfMTKeg3fNVpuUs7zQwGHTzDW7JNEuuWZKvFBnJu3s_G6_AN1Q--WHPAAJmt0-lcJS8K31dJWuUH_m_y_3xjiSLNPGAGZA2QF2SnKfPxCrEdSA7uc6WBHM7Q019TS6_B6K5IujHhBY4ouqkcuFYPWa0P-d9M8l00umgNstIFqOEyG3Q=="
+        }
+      ],
+      "own_case": "AFSCME argues that Virginia's roughly 500,000 state and local public-service workers need statewide statutory collective bargaining rights rather than a local-opt-in framework that excludes state and higher-education workers.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjsVewNu0LDCAFvD_xKVFFixFOY7IaWjenopBAsPVrE_7gyysqQVClh8D6ePyVZ5XMoH__S3yz8zEzH0-LGNsX9dy4t7HYdCzY39ngqDGHc7yQ7gDVwwS9e-imtAloc3qTpdq--A==",
+      "profile": "AFSCME PEOPLE is the national political action committee of the American Federation of State, County and Municipal Employees, funded by voluntary union member contributions. In Virginia, AFSCME also registers as a lobbying client and represents local government employees in jurisdictions such as Alexandria and Arlington County.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnxvYauhhP0ZNkYFAx0dBGZYFL87QXDIGlV50FHDw9pX5Fl8es39d6CS_GnQX3NquJyaHNQHofzS4f_Bv5_bT3WQl8t7H8G6ivwLVMFS2wau4-8aLGR7mTur4BlAXG0Z-GG7eZnnr9fm08Z-MxTBi-Ftfoldm4SUZnPJaPUdjgeIb8xgECfUT_82zu1kDKhEA659QkLRix0f88WAU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZgvTUgWMxGskFw9phzIg6UOOLMyR7Xp6m6jfA-Ks-K8trGFTLsJaMCnFZnx7jVOAsMBi7GF54rnhPOYNmZi1t370v0074aGcjoXcd6Jlp11b72Olt54e-atdnJuDwPiieqaX4StLBVcbFuVQ5ofqwfISIMJdFj0bPz4_YMDjDFtP_1nqEIu7rUdm0_G7A47-MKA2XkHWrlXCV455bAhXzk3YPlqY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5KDKMA614UdD5AzJynfHhjcSib4tFBowxajgy6dvYPrw7hS2dQrZnZq82qT5EK1LhlsiuSgbTAQG-clo2l4zA-3DKBVxVnOSdT9JWqe9TtYGIrRmOsBW0yRR1DVc3FtkRE0ljLF4ACy4Dh55jK_hCaJ_Ompjv"
+      ],
+      "public_debate": [
+        {
+          "point": "VACo opposed statewide mandatory collective bargaining under SB 378, warning that a one-size-fits-all mandate would preempt local decision-making and impose heavy administrative and fiscal burdens on county budgets.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPy45R4FTH9jbC7_aLpvorfm8iV7Se8BsEAJ0Jspex1ailq0tQwbXu6Dm9FSPvJisFze8UHNdVvJLXr1dp522-5rtBp3H_F63hbeDun0yrtF6K9K6l9D50iqZYGDzkyn7oV5X3EVu3Am4_qOJeLnYrM1eeP9nMtIavDsP6y3gBKXLgRrU-mEsgPw5BVOqUcPeTZye89PpbnIe9vr409V8GCJ0XLFx9ZdlTBBpdviK7eGFiunMu9IoRKVUApY2Xk70khXob55PjwC1Ucw=="
+        },
+        {
+          "point": "The free-market think tank published a toolkit urging Virginia localities to reject public-sector collective bargaining ordinances, citing administrative costs and drops in state worker-freedom rankings.",
+          "source_name": "Thomas Jefferson Institute for Public Policy",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-z--FvG-X2tRDznw9slq_3yHXGYSSM3vublgU3SdbXnHFVdK-P6kJj5k1G5Dj5bMHIXnNdD-b2ECU85dIZe6D5ondOcNcfzKbIbIwxsfzuSDqz6y0UFHTwGIKDHvyeqtAToaxDmfFwsXj9syqFxaqcc3bDLfZ9ENh1chX-Zczb87EGgFAVt7mVuxU_d_fEsUBWuMpKB8zyJT1yPce4A=="
+        },
+        {
+          "point": "Commenters on r/Virginia debated Governor Spanberger's veto of SB 378, with labor-aligned residents criticizing the decision as a break with campaign commitments and others debating the fiscal logistics of statewide public-sector bargaining.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHrERVhkAQ4MxO_zwZR0AEBn96f0FZmvtjGae9JjKcOZHZlHyQhGKD8U9TI309reAeZnQgHuCOz4qUNXncBUbGtTGlyEJ4SbEiijtyTLK3c_xjLcS7SP_CJ47YALne62gfFL3HSCOOFDsrDWnVSlRNWC4X06TuzX19MnvNAgYa_LLsGPVViYwxYHS5-29RVVvs5omryMS5Zwn3nIENF5glFQaDmg=="
+        }
+      ],
+      "va_stakes": "AFSCME's central legislative priority before the Virginia General Assembly is repealing the state's statutory prohibition on public-sector collective bargaining, backing 2026 bills SB 378 and HB 1263 to cover roughly 500,000 state and local public employees under a Public Employee Relations Board, which Governor Abigail Spanberger vetoed on May 14, 2026."
+    },
+    {
+      "behind": "United Food and Commercial Workers (UFCW) International Union, via its separate segregated political action committee, the Active Ballot Club (filing in disclosures as Active Ballot General Fund / Active Ballot General Fund - Federal).",
+      "funder_id": "funder-6a0b9b89b2",
+      "gaps_or_uncertainty": "Virginia disclosures list the committee as 'Active Ballot General Fund' (also reported as 'Active Ballot General Fund - Federal'), the political fund of the UFCW Active Ballot Club; no standalone 2024–2026 Virginia news articles or Virginia-specific watchdog/forum discussions examining this fund's spending were located in searches.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Active Ballot General Fund",
+      "news": [],
+      "own_case": "UFCW and its Active Ballot Club state that they mobilize members and support candidates to raise Virginia's minimum wage, oppose right-to-work constitutional amendments, and secure organizing rights and labor peace agreements for retail and cannabis workers.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn08VMcaDTsoi1EIDlrJy7CoE5NntzSLT0OKdr7QIRPx5hUca8rn7dDqsYy1HaqDLAt-VxvUajOrYsiv1kBO1D9EBLWAZxV2FwQLwXmnLoL4mpt5Hlc29Xs5DwzEkF",
+      "profile": "Active Ballot General Fund is the political action fund of the United Food and Commercial Workers (UFCW) Active Ballot Club, representing grocery, retail, meatpacking, and cannabis workers including Virginia's UFCW Local 400. In the 2025 Virginia cycle, disclosures show it contributed heavily to Democratic legislative and statewide leaders including House Speaker Don Scott ($350,000) and Ghazala Hashmi ($50,000).",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFujvihNWftdb2iEaWYPNqeuKeZ_z05hggE-I13FvUpZQ5HkvADo6ZN9ICNcRfuKg1wRdbXuTpOqQWGtDkzcwqtPHjSg-0jpIlNvJQ5EyojNLPCSsIfIiW8rDtNrem1tjaW",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmchLCQQayUlRsp3J5HfKx7NyZrTmHC57rS1z2Fp-kyZZ3WEiyoQeNdQlGExRJdpmakaieruXi3VsNsCZAm9-PspTA4IMcbShATxccF6T1zyRMkNnoCZN1eytSJ1Nr16TmZA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-vhMq0vUqE-dcvXfA6CU_SeOvZNtPmhhLrjRP-McmcY-Kbw-i66RXdEsfKUEYqJGuLPjDs8HbsfjBtHN1ixdqvjUUVVwOfTY4R68-dklBNzJVrFJHwAgnJks="
+      ],
+      "public_debate": [],
+      "va_stakes": "Through UFCW Local 400 and legislative coalitions at the Virginia General Assembly, the union's documented policy stakes include accelerating state minimum wage increases (enacted via HB 1/SB 1 in 2026 to reach $15 by 2028), defeating constitutional right-to-work amendments, expanding paid sick leave, and requiring labor peace agreements in a commercial adult-use cannabis market."
+    },
+    {
+      "behind": "Founded in September 2023 by Reston-based real estate developer Comstock Holding Companies and primarily bankrolled by Comstock CEO Christopher Clemente ($895,000) and Comstock executive John Harrison ($47,500), alongside JK Moving & Storage ($100,000), James Davis of Davis Construction ($60,000), and The Barnycz Group ($50,000).",
+      "funder_id": "funder-756132b925",
+      "gaps_or_uncertainty": "Local reporting also tracks parallel spending by Comstock executives and allied groups such as Virginia Players Alliance alongside Building a Remarkable Virginia PAC; itemized post-veto 2026 totals were not independently audited.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "Building A Remarkable Virginia",
+      "news": [
+        {
+          "date": "2026-03-14",
+          "headline": "$3.5M Spent By Comstock Holdings To Advance Tysons Casino Bill",
+          "outlet": "Patch (McLean, VA)",
+          "summary": "Patch reported that Comstock Holdings, its executives, lobbyists, and the Building a Remarkable Virginia PAC spent over $3.5 million between 2023 and 2026 advancing Fairfax casino legislation.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0sljkaFYVdTFtoRWUVz_Cgd21DIdmyQfoqa7Y2Q7btTBOEiuXy3tIKDNc_kb2rRhFsckbct8rlqZJMOJVabML3kgl-wikkU4zXmGoP4xM3KApJvXPA4q_jCeMUKI4c88JMPT9HnpDBx8uQpVrZCTdYC2VRbdTRRF0FTVRFoTQSdO7AwV_T4GfJ94wnXkymw=="
+        },
+        {
+          "date": "2026-01-21",
+          "headline": "New VA Casino Bill Draws Criticism From Fairfax Leaders",
+          "outlet": "Patch (McLean, VA)",
+          "summary": "Coverage of the 2026 Fairfax casino bill detailed campaign contributions from Comstock and Building a Remarkable Virginia PAC alongside opposition from local officials.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqAXcgXA8tLdOy_AhRNONQ7Q4B0qV3JvEFCVTNHTodSCDJu0FTtjPDV7gah_SkckkOQLGKvacl88XwJxyqWIutigmPAeGoCY0WW-GbjwDo2_Q0AkRaFEqV-qqSaJsLAhGdOuTSgt6gDwvX0dkq3GmBoWE31XYJcKWx6UaQAVIFUES4ftFXCDfmHBE3X-oO4Xy5HJSyDLd3errbYMnPal0x"
+        },
+        {
+          "date": "2025-01-21",
+          "headline": "Ex-spies say suburban D.C. casino would put nation's secrets at risk",
+          "outlet": "The Washington Post",
+          "summary": "The Washington Post reported national-security objections raised by former intelligence officials to a Tysons casino while documenting political giving from Comstock and Building a Remarkable Virginia PAC to state legislators.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu56WsSiFff0h8b2Rh7z8dEPZOmPXQWJsnT8P5n3EUeu12RJL5j15TfIxrwZOlWrl43K3nredxJP-kBfXZxIc0NTVO9fpoz_3BjxlEsPSVAskpbU4tTNWLC2ijTjlY9gyjSNmz1FCeNVB9oGE1Et7UW6ODS7SyVmmX7EvSRLCJGLCpT_Cuy8gQy-G_4g=="
+        },
+        {
+          "date": "2025-01-14",
+          "headline": "Tysons Casino PAC Donates To VA Lt. Gov., Attorney General Campaigns",
+          "outlet": "Patch (Reston, VA)",
+          "summary": "Campaign finance filings showed Building a Remarkable Virginia PAC contributing to statewide campaigns for lieutenant governor and attorney general.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESF5QVr2XE9-AIfPMQE6VzecJ0bbXpokjla0-KmkEMx9TcnmDdtfPZmrTHkf_DfWbTextGUL5Qaqz9sgLTgMdD45nKgP_f7nytPJeIOhidaGwiDYy3EKNe7heiGOgU1ItUZzxXxwky4B0xOvtqu26G_gTjxUF9Bb7J59q0RC0AKsgMOBPPEZQ3OmvW1crWNYGDbg2TCB0="
+        }
+      ],
+      "own_case": "Building a Remarkable Virginia states that it backs bipartisan candidates supporting Virginia's development and construction industry, while Comstock argues a transit-oriented Tysons entertainment and casino district would bolster Fairfax County's commercial tax base and capture revenue going to Maryland.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIU6oscWn9WnOpyC1fKyjSxOJYF7vmua2_k7TEsu1BImDQ5mqGjTIhOja1GjZZdg5gyrlKUZxAbo8kvke7rXJQ165RcDi3cTGZNrehUsn8i9TVEKfOcxXW3v2nNG996v8a",
+      "profile": "Building a Remarkable Virginia (PAC-23-00073) is a Virginia political action committee formed by Comstock Holding Companies that describes itself as advocating for the state's real estate development and construction sector. In practice, it has served as a major campaign-finance vehicle for Comstock's push to build a mixed-use casino complex in Northern Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDUNqgW5stCqvUT2R_DFEDazj7MlZhyvZUqChCoSjfFVlk5EsYQKQPuPCLcE1A04TxjBEguwCedXTJJ2Kt1Rp-fIm_75z-lraHke-tHshzQr_AbpvwF5yAPqz-LPEjwytqQ9O-MDYPQNvUSiSGQhalkJmfpTBNHCNl4stqNnMaHg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu56WsSiFff0h8b2Rh7z8dEPZOmPXQWJsnT8P5n3EUeu12RJL5j15TfIxrwZOlWrl43K3nredxJP-kBfXZxIc0NTVO9fpoz_3BjxlEsPSVAskpbU4tTNWLC2ijTjlY9gyjSNmz1FCeNVB9oGE1Et7UW6ODS7SyVmmX7EvSRLCJGLCpT_Cuy8gQy-G_4g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUIS4bFqCfB1NzZ2s7ScaCasUs2ZucMicDnugmH-uP0BlOGETY9TUuVL3UFkV8ddp3DmtLhBOVnOv2rEWRgQffXXm-EUva02zja4fjtdNJ_dRuIU0TYJvaA5Blcdzp5qJn7bbk1PXsWWcb6WqnhOh-gPsXspW8an2cp6r6KlLQ6FiHLVZ4SD0qdZgyJhUJBFA_8g-8e5k="
+      ],
+      "public_debate": [
+        {
+          "point": "Fairfax County leaders and civic coalitions urged Governor Spanberger to veto SB 756, arguing that state authorization for a Tysons casino overrode local land-use authority and community opposition.",
+          "source_name": "Fairfax County leaders / Tysons Stakeholders Alliance (via Patch)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0c9rl82xk-8TzN7icETseLhyC9CfvclLUEZao-AlbV9RcHjrj4HCyKL1aDlTXzP9vhXVM4jdufdVt50xJU7HpxZsjPhW_cu1orbrjqr60r8QjLaQ3ex4AUx3IZ_YoAgBzj5t3gG5XU6WMeGG0VFLI9gMUHjKL0E2Ah0nQJFhkSBSxwY57Vryq4KPFMXs="
+        },
+        {
+          "point": "Northern Virginia residents on r/nova criticized state senators for advancing Tysons casino bills backed by Comstock's Building a Remarkable Virginia PAC despite local board resolutions opposing a casino, citing traffic and gambling concerns.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMtrnZcaUd3Szjqt-BQXwXebzGrJ0KQ0vRvta7QLXAVDKGXtWVYS2MGhLt5O0RBOMKPMa1JqtHtSpkDwCPNztuP6byyf0-SI6mHMREiHTkIx2bjOvoqzNbM-DuSiLa2OGuax7wza8oqtVzvE1uqZWtqqlGpmjgwslJJVB8LHqtcYoKu72i_cLEYzwvt3_02OFYLWWiPOk="
+        },
+        {
+          "point": "Reston and Fairfax County commenters tracked Comstock executives' donations to Building a Remarkable Virginia and debated earlier Reston/Silver Line casino proposals.",
+          "source_name": "r/Reston",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDQ88QsfPE6O-M8R5txl31LLm2P44dKWnjseu2u53TlAFxrz6nJJkNjd1KXz27_w6wMDU2veMKOuVB9alSrqdOl_vg5EhCXXhkcgvqW0l3ASohjo5n0UQrz5K2Efz0yAKIQiVUyMd-4-4A0EufE88-U_yqQt_C_5dq5FKhfFX-coFFT0YMl_tiOgjqfoC60lM="
+        }
+      ],
+      "va_stakes": "The PAC's primary documented Virginia stake is passing General Assembly legislation—most recently Senate Bill 756 in 2026—to authorize Fairfax County (targeting Comstock's Tysons holdings along the Silver Line) as a casino host locality subject to a referendum. Governor Abigail Spanberger vetoed SB 756 in April 2026, citing opposition from the Fairfax County Board of Supervisors."
+    },
+    {
+      "behind": "The Cordish Companies (via PPE Casino Resorts Petersburg, LLC and its Maryland Live! affiliate PPE Casino Resorts Maryland, LLC), in a joint venture with Bruce Smith Enterprise.",
+      "funder_id": "funder-e1a43ffec0",
+      "gaps_or_uncertainty": "Virginia campaign finance filings record the donor as 'PPE Casino Resort,' corresponding to The Cordish Companies' PPE Casino Resorts entities (PPE Casino Resorts Petersburg, LLC and PPE Casino Resorts Maryland, LLC; Peninsula Pacific Entertainment separately used a 'PPE' acronym in an earlier failed Richmond casino bid).",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "PPE Casino Resort",
+      "news": [
+        {
+          "date": "2026-01-16",
+          "headline": "PPE Casino Resorts Petersburg awarded Virginia licence",
+          "outlet": "InterGame",
+          "summary": "The Virginia Lottery Board approved a casino operator license for PPE Casino Resorts Petersburg LLC, clearing the temporary Live! Casino Virginia facility to open.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzfy4_PeC6kGf-FVq98dFYo1T0vk38P2OJQQ7GPQL2Vzy9vGd6e8AgOT4J5Vd4l-aXYByfv7_zjaNkZHZNsn2CQrUfNKtaR2z7Q853eRCTBYdrtbQ6VXLbj2gqeGMX_qgr_UgagNa6SuljHUyb2_1DCA8mU2QI32LL-nH8YXt_bLaw3eyPM29cKvayOcboDvlXt8dRRN1qfYpE47KvoNm_w14="
+        },
+        {
+          "date": "2026-10-12",
+          "headline": "Virginia's $600M Casino Resort in Petersburg Tops Off",
+          "outlet": "Casino.org",
+          "summary": "The Cordish Companies and Bruce Smith Enterprise topped off the 12-story hotel tower of the permanent Live! Casino & Hotel Virginia resort in Petersburg.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8GTYLXYzpr-6c8qtwDcdSHDQjjlfKuoisgFrhZdq-BJKNOMyorFXHrloGeOyON5rJyfg6y-8IdmpJxdVrxi2SR4b4HB8K11e1Wm1cZhIE57oAuoB4JZ3G3Mmp9DKD4xg814EiZe6r04BIWb4MMnd1Z8DiTDedlV8Qrp_Nc_XUBWsdTR1n-5m340C975-nLg0="
+        },
+        {
+          "date": "2024-11-05",
+          "headline": "Virginia: Petersburg voters approve $1.4B Cordish casino proposal",
+          "outlet": "CDC Gaming Reports",
+          "summary": "Petersburg voters approved the November 2024 local ballot referendum authorizing The Cordish Companies and Bruce Smith Enterprise to build a $1.4 billion casino resort.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsTts1awLfRFEjFQfLaP5s78HXCHHscPsJbR4yhNZCZ5P3K0IpbZNBBn1Nd0_MRcaFxBxxSe2DJxbOXWJVAYgswrG9ceulgNSVONlavhRZjIivI-pFjF0oQMYEK3k21Bv6TYX3_-zPXhAmXIaC3E5So5ssYWI9cQ6VlRKvgE9WNNT13bVcLXtrpCVPiA02H1XQqxaZuSXsUBNPlJ3455oZ3A=="
+        },
+        {
+          "date": "2025-02-26",
+          "headline": "Virginia: Petersburg’s $1.4 billion casino, resort another step closer to becoming a reality",
+          "outlet": "CDC Gaming Reports",
+          "summary": "Reporting covered pre-groundbreaking steps and state regulatory preparations for the Cordish/PPE Casino Resorts Petersburg project.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCCYOXG7hvdmLaOFjkFdoVBMHPDyqwpNX1DkreL2nAgkvita0DJC7LsKUuQ-1JlLn1eY3HT9Ev67VEUmr8mjQHBdTzApfAKaKIQby-kBsbGXa1t0JpxuFrO7oYBjtySvTgIhMrgGA2X2mBSZPhiRmiBuu0q8Z8VsNGIBz6co3DWMavp6WDALUqnoqcYGUjcxrTG6XG53VFWDmL7eKedM2UNGvyOcWgbDFm4w=="
+        }
+      ],
+      "own_case": "The Cordish Companies and Bruce Smith Enterprise state that Live! Casino & Hotel Virginia brings $1.4 billion in private investment, thousands of jobs, and substantial local gaming tax revenue to Petersburg.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHctukgGHe4gt82XDDHEWat7ABNJpfgqT2S1I4SsLWFywmGWDwUKFLeiUM5CUDaGcFM3JTDL1e3l92jUyBkmc8abiCim4lBvqV2KROBy8uoKmd9aLqGcyjK7PPOYxAhwnp5krJMQshXf58HgvdTrkGddza2dC8brdHUHJZkjcUL_ii1rO9KXQF6k0i_iPh4J6dwFwu7BiPeHwlGIqaV3iRbM-PP7zt1khtjc01VgO3VK-pWbTLbnKg2Xu0=",
+      "profile": "PPE Casino Resort corresponds to The Cordish Companies' gaming subsidiaries (PPE Casino Resorts Petersburg, LLC and PPE Casino Resorts Maryland, LLC), which partnered with Bruce Smith Enterprise to develop and operate Live! Casino & Hotel Virginia in Petersburg. The project opened a temporary 75,000-square-foot casino in January 2026 while constructing a permanent resort scheduled to open in late 2027.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGHFgdkeWRbMzRbSc3kP-GW16q3qfAAOlY_2yZbjXoFhdPkB-ga_wjAsn2LeABjPDCbyYaMDDBGzZWsq3GcsGHN0mUFtBT7WOfnJovAWV7NTofA1C0w7XwclPqpuPXmjUT9AYNsvcWu7TXkkQRruZOGislX4t1D6jX3175TK8DJtJKnQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5V0wPL5SjA_XWRtDsiL1YFLoBqKP1u5QB3mQhIzS4OocPWLWNnJPyanOydDIot4PQpvI3_HsEO1I_uqQh_dl6ratQOe5K5b32NBKx_cSimxQrZyBqf4c1iBpRjlUyIl3lNs3H6GTD_0J47acbuyJctp5RYt53vtoVSxwqC9p4h_igGvKBO4DjWfGsEleyOZmi",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEusKlGg7PAsO5aZfyM8hKFixLo-7R9-kV5zlTcSs1To-bmxKZmlcjpGSM51NgfcRw6tz6MQsLo8dBez7p8kPiLVB4aXFz1YxTx0i-6F45jaDNKNEdP8qaoQiG3eIWqkNlAN1nuukXzQElmM1nkbrD5I7zTm2ui"
+      ],
+      "public_debate": [
+        {
+          "point": "Open-government advocates criticized the Petersburg City Council's April 2024 decision to cancel its RFP and select Cordish immediately after a closed-door session without releasing the winning proposal details.",
+          "source_name": "Virginia Coalition for Open Government (via World Casino Directory)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqENw38lXPUDapxFKqQdBy1nuhmkt9r5_JD2C2JWPTDBpSgJr6gROk3Io5bcXluerODb5VkAzsfTanMZi3pLzsUb3YwfROWyv15KvN-Umhi5M1Ch3Gg9ccP2tir9wtSVMs-2szCavMxfI9UPpDPRuHLSn_ktUdI3WSXREfweD_joWsPmNQts7o3rXUW1ZqULXwsVGeaA-txXkgKuT5mtbezX2_7Q3Of-e5aeo45mvuxFNgeBeLaULZZvGFwbC-AbnOWwSbfssBnDpLFVIgpg=="
+        },
+        {
+          "point": "The hospitality union threatened Virginia FOIA litigation against Petersburg in May 2024, alleging the closed-session selection of Cordish violated state open-meetings and procurement transparency laws.",
+          "source_name": "UNITE HERE Local 25",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRQsObBsAR-myeF1CSdPiaWS_oL5YdPgMOvE1GF7UYBoUuKSdx97CNVyHosxzskf7m7SVmJYtuhxb25Lo9E6SmOW373FMmt7xnE-aSPFq2whkBuP0sPAO9czZlSvEztmf_ewP1PVt5TVRZvIg9QD1nXKBACML5i9gv73GpLK8AqrOositA0a6rwe-apjPTIOQapcfXs9-Q6ah8ZEUXWguarQnE"
+        },
+        {
+          "point": "Richmond-area commenters on r/rva debated the General Assembly's rapid shift to authorize a Petersburg casino after Richmond voters twice rejected casino referendums, raising concerns about closed-door selection and social impacts.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmKKO94FKGccMN0qy0269G6rHhBihrcHeNGvErPRUI_rG8aQhU8Qg8OVBzNeHNFITNRw5W0L46tUYlvgfoJNNFN5WW8W5KqfsqAfPknUMVTRv71x-3O-o7-os5Ir45tQWZ4SxtAVnllMznuufqQ1Luc0e6_ME="
+        }
+      ],
+      "va_stakes": "Its documented Virginia stakes were securing General Assembly passage of SB 628 in 2024 (replacing Richmond with Petersburg as an eligible casino host city), winning Petersburg City Council selection and the November 2024 local referendum, and obtaining Virginia Lottery Board casino operator and facility licensing in January 2026."
+    },
+    {
+      "behind": "Virginia Cable Telecommunications Association (VCTA, also operating publicly as the Broadband Association of Virginia), a trade association whose member companies include Charter Communications, Comcast, Breezeline, and Altice.",
+      "funder_id": "funder-9cb7f9b885",
+      "gaps_or_uncertainty": "Virginia disclosures list the committee as 'Virginia Cable Television PAC,' affiliated with the Virginia Cable Telecommunications Association (operating publicly as the Broadband Association of Virginia / Virginia Cable PAC). No Virginia-specific Reddit threads or watchdog audits focusing on this PAC's spending were located.",
+      "industry": "technology-media",
+      "kind": "association",
+      "name": "Virginia Cable Television PAC",
+      "news": [
+        {
+          "date": "2026-02-06",
+          "headline": "Comcast Wins in FCC's First Accelerated Pole Dispute Order",
+          "outlet": "Broadband Breakfast",
+          "summary": "Federal regulators ruled in favor of VCTA member Comcast against Appalachian Power, barring the utility from shifting full pole-replacement costs for pre-existing safety violations onto broadband attachers.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDT27MDGgxITWd2oL7RB8mUn8k2Y-E6V3f1_E94rhALTsPAFXhhL4cA-eucBc5dFu3LG21VSxTN-t0cS-vqc0N2hqpmA4q27ok6q1D-xeTZeFtnVbIcf9IU3ljwniDwvn_l4dDaGEFdraNsIhrGsJpdlhyC40mY0eZIWs9Rp48pitlH0tyX3hA620i5gcNKQ=="
+        },
+        {
+          "date": "2026-07-07",
+          "headline": "Comcast Files New Pole Complaint Against Virginia Utility",
+          "outlet": "Broadband Breakfast",
+          "summary": "Comcast filed a follow-up FCC complaint challenging Appalachian Power's policy requiring broadband attachers to pay at least 20 percent of full pole replacement costs in Virginia.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1TzYx0VZQg1GBXeJ0CqlY4Q5iwdEMslz4IZH7QctHVNUN0NBN8iblF9Ib88uojqjgybw-dsxMIcjeNJYkMo3b4Tnq3VsxK2naTBMiSne1CcdVV14OeB4LdQtKl0dRELxfyOoKSIj9A7FG1g8RrL2pmLLRV-ZbZQNF3W-vjQKCWgcyMy7mqEDs-dcmrMf5zg=="
+        },
+        {
+          "date": "2026-08-03",
+          "headline": "Virginia Moves Forward on BEAD Contracts",
+          "outlet": "Broadband Breakfast",
+          "summary": "Virginia's Office of Broadband advanced federal BEAD grant contracting with cable and fiber providers including Comcast to connect remaining unserved households.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDfmmi-9vwPBzylGGqQRvEtHNV9NAWZC9ILwR-w2qrwlP195ZDrJVPsksUh1gHtTQCfbYY3F1mpwtQbyh7VdhVOJd5hay5Kk_yba6ywu6nq25VI8A4ilIa-G-6JAM7sJB17peBkMcvK2HuRQiqunamj9MHMWs87Uja3WowqwE="
+        },
+        {
+          "date": "2025-11-19",
+          "headline": "Broadband expansion in Virginia can continue under federal program, Trump administration says",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News reported federal clearance allowing Virginia to proceed with its BEAD broadband deployment awards affecting cable and fiber internet providers.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3H7YB1evil4OgAD9qhf_gxTVBrEAKkrn-SxmfiV3z9O9Svs6j9ZGLOTEo_kD0ECDN-nmjEi_Do5WD8P4C3Kk2RnWoums9fNCFr7m0d59ob05uNwbh5ESoW_SbgdpcuYBIK9d47-XD1d69QE55yN2zV2HlLR_woHmwSFU5CCo_yzUHHlTE2HuMdu2L-TIfxShDuycDDt5lgCuufmLb4on4cNBwxxsg0h7fBzk_9Q0iCKe8qNx-S9Q6"
+        }
+      ],
+      "own_case": "VCTA President Ray LaMura and cable industry advocates argue that utility pole make-ready bottlenecks and charges for pre-existing utility code violations delay rural broadband expansion and raise deployment costs.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcL2ghZ-FPWg37DacPRrFJ01M66Tg9Eacy31a2RyYQ63mBjGcXB6MJIJr7zj7vI79Li8SMMo8Bz8XuhFS47EsN8WHbu5InyVpuaMtQ7guf5pDD4PvjrS8YmHu_RWTJEW7_xqG3GgmFc0ec5Vm6miuHmgaH7whKf35nJIsZIcrboDuzCFi0TQPmyiPo7wR7RUcpH9t29AcU2WiaajYr",
+      "profile": "Virginia Cable Television PAC (Virginia Cable PAC) is the political action committee of the Virginia Cable Telecommunications Association (VCTA), which represents cable and broadband providers in Richmond. VCTA lobbies through in-house staff and contract firm Kemper Consulting Inc. while contributing to legislators on commerce, telecommunications, and technology committees.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNWocCgGzEUfGSiUY5Au9tOMBf420zwS_Ty2ApIg_ndZvjj7O8T-ScPNFbw1-3Lt2FVw9Oo1vfDV7WVZUJfEtrJOPe_lvt3ObFiP5cQZ8JMTKVHapa-ekw84NHSF2_bhoYmWALGjvP-6bEMig=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc--Z9ZVuKyM9nPeQ1wemtR7x0P-hTYamtrqlsxyyYTZZ2ikvcYOUVBUEiq_0GbPTisRckrXR1AWW0nc6fWEh5J_9vCiuwCLcA_oV-HPVyeXZPGW35fokO-GXo6QFlXgjntgJa8pyzujTmFM3YcJgj5mZYp1s30g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJxq1D1sBSdCN2zrKlVXuv9DLeGp0ZdW175eAsrfQZjogbBV6ZHC_XseAGTZJeG9NZBoZkqyQ2oC1OyTWAKDNyCnUvtytw08MamORvL0p5ijjV_sDHcpT_h8hD1SxOaGnSNWQDuoQ="
+      ],
+      "public_debate": [
+        {
+          "point": "Cardinal News examined ongoing friction between electric utilities or cooperatives and attaching cable and broadband providers over who bears the cost and timeline responsibility for replacing aging rural utility poles.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlLJ2lifInC5BBzAo0p3EJFe9i6hXI7eJlfRWQoPHE8CsEScc91fwvQAva0KqUvQ-HBIIJXzdjhs9Njg19rhn-uimvhdV7ZdRcmoIoAfqQn6BHvIbzuDkmGUT1qQwCIl3r76Sb7Xkt3IOJkftuab10rgqUYIrls2Q_j7lShiOkY5G04jxXDf7_QnzBEEu1OhG-B44HfwUkcd87p5C5ULEkd2ThqiO_xWaP"
+        }
+      ],
+      "va_stakes": "VCTA's documented Virginia stakes focus on state and federal broadband funding programs (VATI, LECAP, and $1.48 billion in BEAD awards), franchise and tax rules, and utility pole attachment timelines and replacement cost-sharing—including 2024 Virginia Code § 56-466.1 reforms (SB 713/HB 800) and Comcast's 2025–2026 FCC pole complaints against Appalachian Power."
+    },
+    {
+      "behind": "Pace-O-Matic, Inc. (a Georgia-based electronic gaming manufacturer), operating in Virginia as Pace-O-Matic of Virginia, LLC (POM of Virginia) and marketing terminals under the brand Queen of Virginia Skill & Entertainment.",
+      "funder_id": "funder-dbf08267ca",
+      "gaps_or_uncertainty": "Virginia disclosures list the donor as 'POM OF Virginia,' corresponding to Pace-O-Matic of Virginia, LLC; cumulative spending totals across POM of Virginia, allied operator groups, and federal PAC transfers can differ across campaign-finance trackers.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "POM OF Virginia",
+      "news": [
+        {
+          "date": "2026-12-02",
+          "headline": "Insert loophole here: Problematic legal definition has allowed tens of thousands of 'skill games' to proliferate in Virginia",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News investigated how statutory loopholes and modified point-of-sale skill game terminals allowed tens of thousands of machines to continue operating across Virginia despite the state ban.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG__iXnVLbGh4vYhVFNbnOaZ_laZXldnclDFJW-EQpbOcxGxCQ5ryyYTgNwhFFw9yg2RAzMP8k_bGB9N-UufLPRgQLCVotyu3FTZzbXmTm72yuRQA2RFangSyWDXqGqyxoOhKiZqSH3Tg74VU6mi4o5VOMwWwobPEUjpQCqBEiw1XleMS-L3N94_lImwSvuQyri-MkIztv4R1wTv-ErlAm6-0T2cGqwuMcgPine8_ONCNKKiYEGLTA57inZgKlAyweFxq3bbiqRNlnSX0BB-hxARcvrQLA="
+        },
+        {
+          "date": "2026-03-24",
+          "headline": "Virginia Skill Game Lobby Funneled Millions to State Lawmakers",
+          "outlet": "Casino.org",
+          "summary": "Reporting detailed millions of dollars in campaign contributions and lobbying from skill-game operators including Pace-O-Matic ahead of the General Assembly's vote on SB 661.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf2OXmzZE7pfjv5WlrE03UkibmWbKd9u_lg-nz78NOvwlPjzNvUsAnYcmkqaryl1Ofu9qrITiwUVgidyUWR1Mmj0Hn7g11I0k07CqXMB89LOTLl7bV5agyRbZh7Z9lRLlKS14mV6cBotTg345CL0MXom1bOxckt2ldpNqgJw6e90BDkwFBkrGjnku_3gYY"
+        },
+        {
+          "date": "2025-08-08",
+          "headline": "'Skill game' operator was main source of funds to federal PAC that donated to Rouse's campaigns",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News traced funds from a skill-game operator through a federal PAC to Virginia Senator Aaron Rouse, chief sponsor of skill-game legalization legislation.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgT_1jA8T1YxMzFL_vG06IaXA8MW2maBATRe3Y9NW49NOnPUKWpSldHgSfBQhOodah4JHCBan-R-3L8_oYR_JshKpXmKHvBaCBfIjQF5pXxclNhZxhsZupdIRDBQqiwG5vyFoQpeJ37a0AznwBaB7xFjiBKdkl7LOZOZxLnLIs24-nT98lvZMmS9Fpy6WtyfBMC2MZ1JGYFkYrBjlEqQqg-njtKChJ6pOLWbx8lTpBckuSvXvKLrFS"
+        },
+        {
+          "date": "2025-04-25",
+          "headline": "Hanover County court delivers a victory for 'skill' games, but General Assembly may have to resolve their status (again)",
+          "outlet": "Cardinal News",
+          "summary": "A Hanover County court ruled in favor of revised skill-game machines tied to Pace-O-Matic's software model, leaving enforcement uneven across Virginia.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg5E9MWLOdAWkjmaZah4F4uF-IC28B7w6JvtjQHhBYL4Ae_NPsoQ1lhtIIz-Cpzk6hUwt8kYIzTEZ5jpdswWBN61KT4MQf084Zdx76JTcNENEdkxmKtTinTylfGWkjD-htn5F-vp6Ql4lX-cnAGB_lCrDdlkpX8KggJa5QUYR6m0B9a3C5-1G1lKwW7GACfAi2r7SFJPNZxkW6IMXUodf5HDpHTBdKhqFHepFTAu1JC2v2eOn0qknxU7sK1u04EOGwkNTUQb6LENEbM-hAa5M="
+        }
+      ],
+      "own_case": "Pace-O-Matic argues that its machines are games of skill rather than chance and that a regulated, taxed framework would curb illicit operators while preserving vital supplemental revenue for Virginia convenience stores, truck stops, and small businesses.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyanJT0Xt3X8jicYGFO9UkVAV4LdNH2U8095y88s_RezuI6baX3l-hTtOLSQGKkuMG3ZT7fnSvt118DkDy9WAQi2zeOgqDNtPvFsdJ",
+      "profile": "POM of Virginia (Pace-O-Matic of Virginia, LLC) is the Virginia affiliate of Pace-O-Matic, a developer and distributor of electronic 'skill game' terminals placed in convenience stores, truck stops, and restaurants. It has been one of Virginia's highest-spending corporate political donors and lobbying clients.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw2Vtvr7jy3pMvaxVod0cTtjpuVUcJ5z67p4qSWfJN9aI2Ts6EEvebNTuDFLzxlZ9RKvwqzZVAgetC3_pjrucRS_Fc8KF_rqXEASmqBERqgtXy9XDQm73xPsD5yb5--1EDEP7aUIhy8TmT",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAmIom9tdQayZjRku41njZbS-GIaLQFGfhdRigyjlaJp4rHAx_MrQONigxG_TnSNu-YArflnbh_MzYqTDMPqexXEolyzXQ_8kVQNcbZA8fIvmktEqeL1Qkd_lvWFAaKUNg0BK2e8MkZsaLI80G1Vo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOWPa3heL5uVGzU4swsudoYdBgQeWEVXeBRmjOPe5ApO5Cm1arMTKXAiPsdFWVsAmnGi0pBtRUlGbK02e90_iITfMQMROtwc5ZxTNSFm5AuJmKw1oi9_3619SVwW6eYOddXVqA0crP"
+      ],
+      "public_debate": [
+        {
+          "point": "The anti-gambling coalition opposed SB 661 and Pace-O-Matic's terminals, arguing that convenience-store skill games function as unregulated neighborhood slot machines concentrated in lower-income areas without local voter referendums.",
+          "source_name": "Virginians Against Neighborhood Slot Machines (VANSM)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC2vKiSHeAeKXapCH4IxXUs9RVaaS9yQNpk4pTp-Fw7-ZLBfOnNMv_1LQabApavGSJibQ8TN0PcwzD1xyK6GhOJtTlgXzkwtMHDS1upUG53jYinOkEEMbu6INoKntYP-A935PZ-nVHVSrGioXwgt64rpJ153gfIeR7j8Fu6UPTCwpMje8_R_VHzS54C1QiOdZ-Le4V12y9ZlCmKUHqFA=="
+        },
+        {
+          "point": "Reporting citing VPAP disclosures documented how Pace-O-Matic and rival gambling interests poured millions into state campaign contributions and retained former legislative leaders as lobbyists.",
+          "source_name": "WVTF / Virginia Public Radio",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuat_AXYZAydaUMe4cihmt30svdz-308tXke-j9msBmAZiBXf4ByEr8NA8knH1OlhKWBozTy1PcMZom2YirydyuAoxosF4kXYApPT8Pl_yrynQA2mIVk94Pzl2UfIFVg9eH_boUDEaFOjVU_t5oughzP9EQl3b3j7kOFJ6uPnxQcR8XgQgvrRQxPGYs1wx3R1ndA80rmqZvMtJPmFPaGX_O_xO8g=="
+        },
+        {
+          "point": "Commenters on r/Virginia and r/rva described Pace-O-Matic's revised skill games as predatory neighborhood slot machines exploiting statutory loopholes and questioned corporate lobbying claims that they mainly benefit small neighborhood stores.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMHH7JfNSsnXwX50AT3_OjSHBi1KuIHVIANoUeBWBmWo_kicE2YRqdiK67n6jZzrLKdrW4Gtb_gQv9qHVsFy-0unlDe9y3zUKfJ7e2MEQ6cm5iox-0Bf5BLQwdvR8mQlLtI9-mfeWbIutRpLBZ_T12tzxAvo2Chf7RaGWBzO9DohNhbDPFIFw5IOneof6sGnMQBzJehxCi"
+        }
+      ],
+      "va_stakes": "POM of Virginia's primary stake is legalizing and regulating electronic skill games in Virginia—most recently backing 2026 Senate Bill 661 to impose a 25% tax on gross profits and cap machines at 25,000 before Governor Abigail Spanberger vetoed it on April 13, 2026—while defending cashless point-of-sale QVS2 terminals in court against state and local enforcement."
+    }
+  ]
+}

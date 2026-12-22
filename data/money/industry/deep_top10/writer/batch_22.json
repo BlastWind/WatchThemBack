@@ -1,0 +1,199 @@
+{
+  "batch": 22,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 87362,
+    "output_tokens": 25171,
+    "cache_read_tokens": 340010,
+    "total_tokens": 452543
+  },
+  "funders": [
+    {
+      "behind": "Cozen O'Connor LLP (an Am Law 100 law firm headquartered in Philadelphia) and its bipartisan lobbying subsidiary Cozen O'Connor Public Strategies, whose Richmond office includes former Virginia Attorney General Jerry W. Kilgore. Its connected PAC (FEC C00312777) is funded by firm personnel and affiliates.",
+      "funder_id": "funder-891c4e0576",
+      "gaps_or_uncertainty": "The reported donor name includes a space (\"Cozen O' Connor\") and corresponds to Cozen O'Connor LLP and its connected PAC (FEC C00312777). Exact client-level lobbying fees and individual Virginia PAC donor lists were not retrieved from VPAP detail pages, and no standalone 2024–2026 Virginia news articles specifically covering its lobbying or PAC contributions appeared in search results.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Cozen O' Connor",
+      "news": [],
+      "own_case": "Cozen O'Connor Public Strategies states on its website that its bipartisan Richmond team advises clients on navigating Virginia's compressed General Assembly sessions, state agency rulemaking, and government procurement across regulated industries.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPN4YQb8v3IRvmbAEoSq05Jo3qCIkrB2ZGSNfrhInko6nCxB-_KR9B5N4SL8mvrbGHaxjgfS6cabta1EtMYwHwaqIYJ2ZtftjXgnRA-ckztxmt1Zh_nyb3r4zzPgP7GM6mCO885Q==",
+      "profile": "Cozen O'Connor is a national law firm that operates a Richmond legal and government-relations practice through Cozen O'Connor Public Strategies. In Virginia, the firm and its affiliated PAC contribute to state candidates, legislative caucus committees, and leadership PACs across both parties.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO0mKjQu0LQa8KMkvfNC6dyhGTRz3yEur8gqC2z7Cmii2-9YKi5ldUGlLJ8rdhhVkfogHjAph5KO-4JuOWLbSqppJhksVLHi3buV8nI0aQ8Nwn-aZOlewZuayuJctPwlbOqJbvMRvTS2locJSM",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJcwSxPtXZnPpClO8QJHAb719pzgZSIbq3Mp3UmwYGpocZR3rYqBoHev59o-voIqASviaKR_faMX_UHZkjTkY_Sxwr-21tNXJyAD7Fi5M9D4BCNf_32lnA-M4xWas1C9KkksVEbJg=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPN4YQb8v3IRvmbAEoSq05Jo3qCIkrB2ZGSNfrhInko6nCxB-_KR9B5N4SL8mvrbGHaxjgfS6cabta1EtMYwHwaqIYJ2ZtftjXgnRA-ckztxmt1Zh_nyb3r4zzPgP7GM6mCO885Q=="
+      ],
+      "public_debate": [],
+      "va_stakes": "Cozen O'Connor Public Strategies is registered to lobby the Virginia General Assembly and executive agencies on behalf of corporate and trade clients—including the American Petroleum Institute, Associated Builders & Contractors (Virginia Chapter), and Alliance for Pharmacy Compounding PAC—across energy, health care, education, gaming, cannabis, beverage alcohol regulation, and real estate."
+    },
+    {
+      "behind": "Affiliated local and national labor unions in Virginia—including AFSCME, AFT, SEIU, IBEW, IAFF, CWA, and the Virginia Education Association—whose member dues and voluntary Committee on Political Education (COPE) contributions fund the state federation and its PAC.",
+      "funder_id": "funder-c86566b1ae",
+      "gaps_or_uncertainty": "Exact itemized COPE PAC receipts and disbursements in Virginia campaign finance filings were not retrieved from VPAP, and exact publication day-of-month dates for the August 2025 WVTF and May 2026 Guardian articles were not printed in search summaries (the veto date was May 14, 2026).",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Virginia A.F.L. - C.I.O.",
+      "news": [
+        {
+          "date": "2025-08",
+          "headline": "Spanberger won't have a significant endorsement heading into the fall",
+          "outlet": "WVTF",
+          "summary": "The Virginia AFL-CIO declined to endorse Democratic gubernatorial nominee Abigail Spanberger at its August 2025 convention over her opposition to a full repeal of Virginia's right-to-work law.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWZeXb1bKzf_5UI3ycYCSItaVxpzykSWJWIRzk4aLDcpg_D-j-0pnC6bjhd65Tjs1jk-gZAobqq3Rvn_u18VC-EUSK5GCVq5h7wf6TXbSF5wqNcVpsvCMO_ipZzVAXafk-vPruIVlOrKXIX80wx1VYtAQImPkJvmwKh5zDLjNWL4k2hbAnnc6QQlMZLE2TyUJMOvNRjdYmKpu1SkJOXAM="
+        },
+        {
+          "date": "2026-05",
+          "headline": "Labor leaders call collective bargaining veto a 'betrayal' by Virginia governor",
+          "outlet": "The Guardian",
+          "summary": "After Gov. Abigail Spanberger vetoed public-sector collective bargaining legislation (HB 1263 / SB 378) in May 2026, the Virginia AFL-CIO and coalition unions publicly condemned the veto as a betrayal of campaign commitments.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkgg6CCmD6hQZGrtxG0sEiu0dZwunwXfamMElOHfIO1mbVI7jNEimofb4dD__FgynyYUp5bWtMheLFhpHD9ZbnndrMItSn1RXuNHmg50H1Z8B0KMYyXLCoL2PxPLVdxLC3iZ9R1zbSfVsPyWMrLl1ZVi4KIz_5zOkPMaMrLKyRotxUQB2kGK2Iq4Z-BgE4x32jQvDM_KE5"
+        }
+      ],
+      "own_case": "The Virginia AFL-CIO argues that repealing Virginia's right-to-work statute and enacting statewide public-sector collective bargaining rights are necessary to give teachers, firefighters, and state and local public employees an enforceable voice on pay and working conditions.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB4dzePTph1HWZnTKjyKi4TFOJoI2D1eO5fqe5hIQyRTc--wH69OCaA4w39AhGWROC3w3EkxbvAgf8ttLc25QV5OjzTO0213mkPvZWxrTJIK7wcsfjLJzbi7dTVZ6YRFZIF8bF8GegoQF1LhXsTC3T6Wjp_HN9_cSEnz_gFSMtU3dTp0MJkmxMgkYoB2tFo5xgma0-z9bh2P3X6Q==",
+      "profile": "The Virginia AFL-CIO is the state federation of labor unions representing private- and public-sector workers across the Commonwealth. Through its Committee on Political Education (COPE) PAC, it endorses candidates and contributes to General Assembly and statewide races.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7_K-mrtsYJPuksBuHSE8jnHMtypZZLcKGTQwXF9hyifctAEw1MNtckhE4YUPWfbMmN4qNzQlTqUpSg5er-ZcnNG5K_n-w6F4MgR0fSej0l5T9u0aNM-FVJn-iBAtgG1j82YVN",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlfmfhT8F8rFaN2_miW_TDq7H6IYmd3XCyEo9ziyi2WsvH_6XPBNROzRHSFsl6ngofTvf25270ESr4Iwn-6i6uetuc017OPIdLF1g7Vr0WPkeqw32g",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhFIEmwYBHux57841fmmeZsqnHaLs_hQCziN4Isb22GeZ0VYy_lzwJxbCMs-HCU5C2L4Bjg8cjIhYu7rw6NUDZaBphnX2-p5qDY6dYj7WkOGMO3yWSqGkL3yau8dIEZ2cmzWYcHcZHDjSz28nW7YJXuIKJk1PsM30FDdFLKFOnnT9EoRPZvOuewaJH"
+      ],
+      "public_debate": [
+        {
+          "point": "Users discussed the Virginia AFL-CIO's statement expressing \"deep disappointment\" over Abigail Spanberger's refusal to support repealing Virginia's right-to-work law.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRR4r62jVo-zwFfTh9jKsUaAeiN1IxG7NWLGNinjicA9UIz0JCpda7sF-ccW3GIuUHQ_ErFnC5Y9zIIn3SLRD0bqTCkIGRLV7_1zeDgp2UiYIfZLtqt8TLx7BDpFf44yJ5u7NpYls214nstFFcHI3zbSPDXxkjpmxbnZwfgcga_ATo_dTPY9bMI7RMCLlAzlpwfxt0sTNFZdJF"
+        },
+        {
+          "point": "Local government association praised Gov. Spanberger's veto of SB 378 / HB 1263 over fiscal and local-autonomy concerns raised by Virginia counties.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfB_v05S0ib0zBJAXUPz1Qv4G0JSuYDfr8cor4a4qEL_wCVjS-sQgdsZV3Cj4xU2fVb7WnR4Aq0p2GEX7cJymJOqV1TYacbuzgXnS0dhlLF2o4HpM5sQyYRuWKZY4s495pvm6_HWUpfV8hnozoiPBlTTpHGJCUn8DYrTQ1Gev9wOT01_ZiHQV6nXkr5ug7EhmormLUAGRwtRiKHLD2B3L0XTEsqBolG1jDb-iwf6vqeHfuZaLC43xX3rWsPdLaNcAIlCG1-gOJGMoykA=="
+        }
+      ],
+      "va_stakes": "Before the Virginia General Assembly, the Virginia AFL-CIO lobbies for statewide public-sector collective bargaining (including 2025 bills vetoed by Gov. Glenn Youngkin and 2026 bills HB 1263 / SB 378 vetoed by Gov. Abigail Spanberger), repeal of Virginia's right-to-work statute, prevailing wage standards, and workplace safety rules."
+    },
+    {
+      "behind": "Virginia Dental Association (VDA), the state professional association for dentists, whose member dentists make voluntary contributions through local VDA components to fund VADPAC (Virginia Dental Political Action Committee). Distinct from VADA PAC, the Virginia Auto & Truck Dealers Association PAC.",
+      "funder_id": "funder-1e8256db0c",
+      "gaps_or_uncertainty": "Similar acronyms exist in Virginia (\"VADPAC\" for the Virginia Dental Association PAC vs. \"VADA PAC\" for the Virginia Auto & Truck Dealers Association); VDA and VPAP records confirm VADPAC is the Virginia Dental Political Action Committee. No independent general-interest Virginia journalism specifically examining VADPAC's 2024–2026 spending appeared in search results beyond trade and association reporting.",
+      "industry": "health",
+      "kind": "association",
+      "name": "VADPAC",
+      "news": [
+        {
+          "date": "2024-09-19",
+          "headline": "2024 – Enacted Dental Benefit State Legislation",
+          "outlet": "ADA News",
+          "summary": "Documents Virginia's enactment of VDA-backed HB 1132 / SB 257 requiring dental insurers to file annual actual loss ratio reports with the State Corporation Commission.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz_ur7TvZmOpy3hceZOOqF9mI75OZpfCFhnV_dObjn_2N0evmDjGZpv81FYrlj1CphYDfekGgV-yHNGt1OVF0YkXxW7M8MXu-Jqo9W_hZ3UNY_ekx9q_92dfTjDsgdExtS0kBgodUoklvIxmOF7CusqYCQQlBQJ9DfSG2hg5ZMZcatmbFXjZYQ1bR6BbopIGj5IeS0c6ML21U20F9r3fNdDf7oM17uq48ynUpgIZdjgLlTApmy9FDcQ916qbULJqtA5xEY2yvz2cKdouWsADc13gKxA_xmL8OhJFQx9av6oJLd7aW04EArKuGgNg-k_pzWD6nJtjSdnIEdIRDDCbg3NwxnDQ=="
+        },
+        {
+          "date": "2026-04-14",
+          "headline": "Virginia governor signs ADA-supported workforce bills into law",
+          "outlet": "ADA News",
+          "summary": "Reports Virginia's enactment of VDA- and ADA-backed legislation (HB 1036 / SB 282) authorizing the Virginia Board of Dentistry to grant dental hygienist licenses to qualified internationally trained dentists.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHimFp7XOq15C7bEkLzEVU42dDLhS2A1PwLtGETFZINHYtY_tJuKiL7ui886SADIDbu7aR9bGbmABiRyXfg5ryNc0HjdLAJn3xC7gLRNktk3yXpDJLj2lelH7PzI6xbwLQeSbqoUttITjNtgOXGslf8Li6eaPvFG3PeuiVOkU9MniXzvfIF0X-wCQsaZtO73DlVVIw_zLTrwM6O6Mp2pprn"
+        }
+      ],
+      "own_case": "The Virginia Dental Association states that VADPAC pools voluntary member dentist contributions to support state lawmakers who protect oral health, expand the dental workforce, and strengthen dental insurance accountability.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq_U_z9Q2LhTyi4E8Vhj5x9PB9W0Ldb7dOarmQzZV3HUCKtRyRZxYkzYOEbLNoJx5wd6BpUKXrZWVTNWmFRvnXNFhnyO9yyJqfRL318RD3S4J3aF_cQQ==",
+      "profile": "VADPAC is the political action committee of the Virginia Dental Association, funded by voluntary contributions from dentists across the state. It contributes on a bipartisan basis to Virginia General Assembly candidates, particularly lawmakers on health, commerce, and finance committees.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq_U_z9Q2LhTyi4E8Vhj5x9PB9W0Ldb7dOarmQzZV3HUCKtRyRZxYkzYOEbLNoJx5wd6BpUKXrZWVTNWmFRvnXNFhnyO9yyJqfRL318RD3S4J3aF_cQQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQrUt1lruTebEyWn6PS48N8MWpwo3hoSUNts9gD4y3g2_5LfFHbN-mv14bGftIAP_G6qfsb47uLCnHkoQoTp2KJmaGX_HjcdftpNo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES2a7TALPtApY1FG3bW75RS0UOJeF5UkidiT2Y6lNRLVvxyRkZ8eW0e3eG_bEZ92OuehtqyYpGoH-SEuilH7AgZm6jRbmuQ7-Pcdy194u-qtva1kE8uMsSZFM8-qseQ6blnBikVPnQtA=="
+      ],
+      "public_debate": [],
+      "va_stakes": "Before the Virginia General Assembly, the VDA and VADPAC lobby for dental insurance loss-ratio reporting (2024's HB 1132 / SB 257), assignment-of-benefits and payer transparency rules, Medicaid dental funding, and workforce licensure expansion (2026's HB 1036 / SB 282 allowing internationally educated dentists to seek dental hygienist licenses)."
+    },
+    {
+      "behind": "Fantasy Sports Operator Coalition (also operating publicly as the Coalition for Fantasy Sports), a trade association representing and funded by daily fantasy sports and \"pick'em\" operators including PrizePicks, Underdog Fantasy, Sleeper, Betr, and Dabble.",
+      "funder_id": "funder-631ad225fc",
+      "gaps_or_uncertainty": "The reported name \"Fantasy Sports Coalition\" appears in Virginia disclosures as \"Fantasy Sports Operator Coalition\" (publicly \"Coalition for Fantasy Sports,\" alongside a related \"Fantasy Sports Alliance\"). Exact financial dues paid by individual member companies (PrizePicks, Underdog Fantasy, Sleeper, Betr, Dabble) are not itemized in public summaries.",
+      "industry": "gambling",
+      "kind": "association",
+      "name": "Fantasy Sports Coalition",
+      "news": [
+        {
+          "date": "2023-12-18",
+          "headline": "Coalition for Fantasy Sports disagrees with Virginia Attorney General's recent opinion",
+          "outlet": "Saturday Down South",
+          "summary": "Reports that the Coalition for Fantasy Sports pushed back against Virginia Attorney General Jason Miyares' advisory opinion classifying pick'em fantasy games as illegal sports betting, asserting its members remained legally licensed.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFokLwSbwMkn-Vakvj31GVwQMC6Nu6kgCg1JldAd8QLkRrtsFGbNsJZhkq03lZ0djf5XAFXrAJj_CkQtxmzl0Nlmwsip9TZq1UjtVGzlayNqfdWxIUtHUKWbA-n2k_qI7ybK-JtHY8BMeSXX-Q-XZDsuXHbc7rl71wxuNd1xvze3So84Ap-vnaz6cfQiM7-8nMZhLT6Ddy6sHbSi-hP8YK4WQsLKNS3rRkQBCepwBVczAaRIA0AAUnWtM0="
+        },
+        {
+          "date": "2026-04-15",
+          "headline": "Virginia Will Tax Daily Fantasy Contests 10 Years After Legalization",
+          "outlet": "Legal Sports Report",
+          "summary": "Reports Virginia's enactment of HB 145, imposing a 10% tax on daily fantasy contest operators, transferring oversight to the Virginia Lottery, and limiting contests to peer-to-peer formats rather than house-backed pick'em games.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBcvBKjMXM3YSxuLxK9vUmCsFXypZQZCh5vmw8YaZ3PknqI1q6FYfS1lEK-npUT30sEbPZkaYKMx00WmNtA05iRmCMqEYt78INr49vgusnU9NmCZKnQjTeEy4T8sOB6lf_wb5yOfsOU61EukkvD4Kz1fre_PTU156qQazE6A7H0rZluAUXMaUwYSL6jHHSlBR23wIfCDcyQDJ2X3_Ef8IXlSSszA=="
+        }
+      ],
+      "own_case": "The Coalition for Fantasy Sports contends that its licensed member platforms offer legal skill-based fantasy contests under Virginia's statutory framework and that non-binding attorney general opinions do not invalidate General Assembly licensing rules.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5sXlAtwFv2XdoTXqL3EUX-tgC_4H_U8swmeE-RnEdPi3y7n9jM9jJ0dXXzyEAg5Fp_xvHK21z7KEPL8d6Tfh9rdZYr5BEr6sI8aBRGBgYWaOo_N7vjHLNYe-9eH2RRjmp66w=",
+      "profile": "\"Fantasy Sports Coalition\" refers to the Fantasy Sports Operator Coalition (publicly the Coalition for Fantasy Sports), an industry group for daily fantasy and player-prop (\"pick'em\") platforms. In Virginia, it employs Richmond lobbyists and distributes bipartisan contributions to legislative leaders and key committee members.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtQzBbQ8WdrvqLOHHt92hJt7CW9N6kAXD_8GFrGREil4Zi6Ne2gVvN0lh8MKBNh3GvJdmylfMb3QI7mgotnh01IOXaR11xooT_IEQPqLrodfCaPJ9tlzzsrsXAZLjdOHMek41e0I7fPX41mPctOXWnRTNwC0tA-ieHRQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5sXlAtwFv2XdoTXqL3EUX-tgC_4H_U8swmeE-RnEdPi3y7n9jM9jJ0dXXzyEAg5Fp_xvHK21z7KEPL8d6Tfh9rdZYr5BEr6sI8aBRGBgYWaOo_N7vjHLNYe-9eH2RRjmp66w=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJp9KtUeCuQ_gxM0qfgcHhqwoMVvaET0U_Qx_i20A9zGx9m0N28jGRUSY5nEprH2gGdxZuqjg29spyPmus2YdB37hZlwHnrdX_9nGs7z5dktcBS43TK0WMQJxLqtaM-gD22y2YY_UNnt9D9mT0FEoWBH8kIGNoVez-cfp7QlZ-vZ38IOYLFvyH27gyZbY4pb-TxglzneGtDzu3oWHpTAajgN_K7A=="
+      ],
+      "public_debate": [
+        {
+          "point": "Analysis noted that Virginia Attorney General Jason Miyares' December 2023 opinion—issued in response to Del. Wren Williams—challenged pick'em fantasy operators' legality and foreshadowed legislative restrictions on against-the-house contests.",
+          "source_name": "Legal Sports Report",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT_v32XSuvV4id9Lu0uiKG3teG0yP6WLmPo9w8nmBqp4cRfmAEa24y-V4e-jouWLgtL2vEfWi4euGzu_xTDh_GQ8Dy7yNSD9lSOEdxJ6wVTklBmmQOYn6whnEW7pbr8ycG6QA0BuvpeBwCW48Wob5J7_35Oa3XZcmwvt8kLtmVqpvqZzIQbTbtceZjZhqG9RptFqXm5ef9Dbw="
+        }
+      ],
+      "va_stakes": "The coalition's Virginia stakes center on the legal status and taxation of player-prop \"pick'em\" fantasy contests following Attorney General Jason Miyares' December 2023 opinion calling them sports betting, and 2026 legislation (HB 145 / SB 129) shifting oversight to the Virginia Lottery, levying a 10% revenue tax, and restricting contests to peer-to-peer play."
+    },
+    {
+      "behind": "GOPAC, Inc. (an Arlington, Virginia-based national Republican 527 organization) and major aligned conservative committees and individual donors reported in FEC filings (FEC C00559740)—including GOPAC, Inc., Center for American Ideas, Palmetto Action, Protect and Serve PAC, and Patrick Alexander.",
+      "funder_id": "funder-a4e6614a23",
+      "gaps_or_uncertainty": "Although headquartered in Arlington, Virginia and active as a Virginia contributor ($117,000 in 2024–26), FEC totals aggregate national hybrid-PAC fundraising (~$66M), and no 2024–2026 Virginia journalism specifically examining GOPAC Election Fund's state-level disbursements appeared in search results.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Gopac Election Fund",
+      "news": [],
+      "own_case": "On its website, GOPAC Election Fund states that it raises funds and spends to elect endorsed Republican candidates to state and federal offices to build a conservative governing pipeline.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFewT__SJ6eQsfN_OpAqbeCoW078K_-P-SL-G3naRQjJtYXAXbYGV88NapIcc0ZvV5280J5qR1qAu82fGsVRQoPjUTtQ2AmC9niX0udD9zHsm8=",
+      "profile": "GOPAC Election Fund (FEC C00559740) is a national hybrid political action committee headquartered in Arlington, Virginia, affiliated with the Republican candidate-training group GOPAC, Inc. Raising and spending about $65–66 million in the 2025–2026 cycle, it backs Republican candidates through contributions and independent expenditures.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdJ5eiK_rnBxETaS_Vh5W3jIzgbEQZR7R--OMrIuvpSKr2T4Tk80EQoYyWHP9urO1wkp_e1EpV1Lngp6-nrpa_OpYoPIl14vH7NQf0oePpy3eIKyWOqRITGqSHsP7cvN7RPSI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx4NP1MMvsc7kXscpSe9TI0OZUSH4_QJK1TR0M05jd4vA2Pe33Esle1yVUZgNx6-Q6Ze-dcXdbhlMnq1zlW9u2mLiEf2uEReLGW0D7yNsYWDJkEY1v7mFfRGyM6KKHD-X1N3WWhQ5V6Z-PXsxwJ1gQSZHbhJA-",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWdhRlky3xfe5lOqxEFnRZl4Tjz8zIMGin_xKTaZCAFiYH7GFxAvEWUlo74W0G0s3wt8mnGqYUbUzUkZDEfbocV-jb_jytQcg9kjKTSJ3uzSt0hOS6iZaqnFuIk0Dfl0dBucrrpaYsXzJAFCFSy4wFUa8D1g=="
+      ],
+      "public_debate": [
+        {
+          "point": "Tracks transfers and receipts of GOPAC's affiliated 527 entity alongside its hybrid PAC political spending disclosures.",
+          "source_name": "ProPublica",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8o6rX8-BmI9d4R4lxLH4F5mhJZI2bGVekMUe6RNBnQMwnc1Gx0g3aDxp4UwsMwnSTfoQzD-svvqCulOFI_Phq9ng-V54urKZ2au4fP-kRfgkdzQV-TTRrEBbgB3LPomKWbwugKXgF45woK6Oej2Frag=="
+        }
+      ],
+      "va_stakes": "No specific Virginia legislative bill or regulatory policy stake is documented in public sources for GOPAC Election Fund; its Virginia activity centers on recruiting, training, and funding Republican state legislative and federal candidates."
+    },
+    {
+      "behind": "Reed Smith LLP, an international law firm with offices in Richmond and Tysons, Virginia, whose attorneys and government-relations professionals fund the firm's Virginia PAC. In January 2025, its Richmond state lobbying team spun off as Seven Hills Strategy Group LLC while maintaining a collaborative relationship with Reed Smith.",
+      "funder_id": "funder-e19d644b44",
+      "gaps_or_uncertainty": "Individual donor contributions into Reed Smith LLP PAC VA were not retrieved from VPAP detail pages. Following the January 2025 spin-off of Reed Smith's Richmond lobbying group into Seven Hills Strategy Group LLC, search results do not show how 2025–2026 PAC contributions and client lobbying coordination are divided between the two entities, and no standalone 2024–2026 journalism on the PAC was found.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Reed Smith LLP PAC VA",
+      "news": [],
+      "own_case": "Reed Smith states on its Virginia office pages that its Richmond and Tysons lawyers advise corporate, health care, technology, and government-contracting clients on regulatory compliance, commercial litigation, and Virginia employment and administrative law.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN9gmhvjZPNokDGXFEv9dClzVR2Ajq3HYMN8B51ir3SimozqEwczDnJZKM-ieSph_pQW_U8fLVg2hCJ6X2tViIJ2SmZhCunVIHjXJ58TlBETeFGybCGIFpOQNrgLq4bHaJdw==",
+      "profile": "Reed Smith LLP PAC VA is the Virginia political action committee connected to the international law firm Reed Smith LLP. Operating alongside the firm's Richmond and Tysons offices, it distributes bipartisan campaign contributions to Virginia General Assembly candidates, leadership PACs, and statewide campaigns.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeTluFYn2270rMoGOGm8ex7MuCDDIKg2YYlAzWQNu7m7iASK6XhC92fRLGTCwmjvGQsbwfe2U4ITNKdhKMNn7FWaBdmdQZQVFKxejITzmgauEutWm1BhTbql_nI6E-bb-gyKSnGMtz4ZGthw=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsY_pIJjTkMIlWNDZiJPF5tFqnU11aK2E6HKi6rR3LjJ1BYqZxkVQsN31RVqalQbQq5uEMcO-8GdOdX7-pdQ82t0Z2xLKTW3CNQyLPbRHyGODBcidLewwRIwNfba_xlbmRAMg1hJIrVQOutB2Ewv8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1tyR_LYWQr0mlNcFlDgYT7wjKgYu4P_rzqkE8EqygY3KZ0vVvBLDaWswXXqlKKmUR82YmM1ZhX-Gufs3YMP_ZFMkVkCb522sVPSWT1refcBP6mNPGTKXQgFKfMceMlHse9h5bEv-yMO6jxSGTlyy5iTr_9ja8Q5vGvRnWYgRF2n271SER4gBR6N61JRgbUSfkcIbU2Oc="
+      ],
+      "public_debate": [],
+      "va_stakes": "Through 2024, Reed Smith's Richmond lobbying practice represented major corporate and institutional clients before the Virginia General Assembly—including Microsoft Corp., the Pamunkey Indian Tribe, Virginia Chamber of Commerce, Plenty Unlimited Inc., Uber Technologies, Live Nation, and VISA USA—before its Richmond lobbyists spun off in January 2025 into Seven Hills Strategy Group LLC."
+    }
+  ]
+}

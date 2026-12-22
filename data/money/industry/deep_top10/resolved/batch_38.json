@@ -1,0 +1,268 @@
+{
+  "batch": 38,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 91158,
+    "output_tokens": 31799,
+    "cache_read_tokens": 340418,
+    "total_tokens": 463375
+  },
+  "funders": [
+    {
+      "behind": "Bloom Energy Corporation (NYSE: BE; misspelled \"Bloom Energy Coproration\" in Virginia filings), a publicly traded fuel-cell manufacturer headquartered in San Jose, California.",
+      "funder_id": "funder-ec764b4403",
+      "gaps_or_uncertainty": "Campaign finance filings misspell the company name as \"Bloom Energy Coproration.\" While Bloom Energy also provides power under on-site supply agreements, it is classified under manufacturing rather than energy-utilities because its core business is manufacturing fuel-cell and electrolyzer equipment. No 2024–2026 articles specifically naming Bloom Energy in mainstream Virginia newspapers (e.g., Virginia Mercury or Cardinal News) were returned in search.",
+      "industry": "manufacturing",
+      "kind": "business",
+      "name": "Bloom Energy Coproration",
+      "news": [
+        {
+          "date": "2026-10-02",
+          "headline": "Bloom Energy Stock Jumps as RBC Capital Highlights 5GW Virginia Policy Opportunity",
+          "outlet": "TradingView",
+          "summary": "Financial reporting noted that the October 2026 Virginia Energy Plan introduced a \"non-combustion gas resource\" category modeling up to 5 GW of deployment through 2035, highlighting potential demand for fuel-cell manufacturers such as Bloom Energy.",
+          "url": "https://fr.tradingview.com/news/benzinga:de27c1dfe094b:0-bloom-energy-stock-jumps-as-rbc-capital-highlights-5gw-virginia-policy-opportunity/"
+        },
+        {
+          "date": "2026-05-15",
+          "headline": "Federal Pacific Awarded Major Bloom Energy Contract Supporting AI Data Center Infrastructure",
+          "outlet": "Federal Pacific",
+          "summary": "Bristol, Virginia-based manufacturer Federal Pacific announced a multi-phase contract to supply switchgear and engineering services to Bloom Energy for AI data center power infrastructure.",
+          "url": "https://federalpacific.com/news/federal-pacific-awarded-major-bloom-energy-contract-supporting-ai-data-center-infrastructure/"
+        }
+      ],
+      "own_case": "Bloom Energy argues that its non-combustion solid-oxide fuel cells produce lower local air emissions, consume minimal water, operate quietly, and can be deployed behind the meter in 18 to 24 months to ease data-center grid connection delays in Northern Virginia.",
+      "own_case_url": "https://www.bloomenergy.com/blog/how-to-power-the-ai-economy-with-fuel-cells-while-supporting-local-communities/",
+      "profile": "Bloom Energy Corporation designs and manufactures solid-oxide fuel cell servers and hydrogen electrolyzers used for on-site, behind-the-meter power generation.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/454103-bloom-energy/",
+        "https://fr.tradingview.com/news/benzinga:de27c1dfe094b:0-bloom-energy-stock-jumps-as-rbc-capital-highlights-5gw-virginia-policy-opportunity/",
+        "https://federalpacific.com/news/federal-pacific-awarded-major-bloom-energy-contract-supporting-ai-data-center-infrastructure/"
+      ],
+      "public_debate": [
+        {
+          "point": "Forum users examining Fairfax County zoning filings for a proposed 60 MW T5 Data Centers campus in Chantilly noted that the behind-the-meter power design matched Bloom Energy fuel-cell blocks aimed at bypassing Dominion Energy grid connection queues.",
+          "source_name": "r/bloomenergycorp",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/bloomenergycorp/comments/1tel7dm/bloom_likely_provider_for_60mw_site_in_chantilly/"
+        },
+        {
+          "point": "Commenters discussed the 2026 Virginia Energy Plan's 5 GW non-combustion gas resource target as a state policy catalyst for on-site fuel-cell systems in Northern Virginia's grid-constrained data center market.",
+          "source_name": "r/bloomenergycorp",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/bloomenergycorp/comments/1wvz5k7/bloom_looking_to_work_with_virginia/"
+        }
+      ],
+      "va_stakes": "Bloom Energy retains registered Virginia lobbyists (Lindl Corp) on fuel-cell and hydrogen electrolyzer policy and markets behind-the-meter systems to Northern Virginia data centers facing utility interconnection backlogs; the October 2026 Virginia Energy Plan added a \"non-combustion gas resource\" category modeling up to 5 GW through 2035, and Bristol-based Federal Pacific won a switchgear contract from Bloom Energy in May 2026."
+    },
+    {
+      "behind": "Walmart Inc. (NYSE: WMT; formerly Wal-Mart Stores, Inc.), a publicly traded multinational retail corporation headquartered in Bentonville, Arkansas.",
+      "funder_id": "funder-2c3f6a2eae",
+      "gaps_or_uncertainty": "Recorded in Virginia campaign finance filings under the legacy corporate name \"walmart stores,inc\". Virginia lobbying registrations state its lobbying scope broadly as \"all matters affecting the retail industry,\" without itemizing individual General Assembly bills supported or opposed.",
+      "industry": "retail-hospitality",
+      "kind": "business",
+      "name": "walmart stores,inc",
+      "news": [
+        {
+          "date": "2025-11-26",
+          "headline": "Regulators approve Dominion Energy rate increase",
+          "outlet": "Cardinal News",
+          "summary": "Covered the Virginia State Corporation Commission's approval of a Dominion Energy biennial base rate increase and new large-load rate class in a proceeding where Walmart participated as a commercial ratepayer intervenor.",
+          "url": "https://cardinalnews.org/2025/11/26/regulators-approve-dominion-energy-rate-increase/"
+        },
+        {
+          "date": "2025-07-08",
+          "headline": "New Va. law protecting reproductive health data prompts Walmart's online data collection pop-ups",
+          "outlet": "Henrico Citizen (Virginia Mercury)",
+          "summary": "Reported that Virginia's Senate Bill 754 restricting collection and sharing of reproductive and sexual health data without consent led Walmart.com to display consent pop-ups to Virginia shoppers.",
+          "url": "https://www.henricocitizen.com/new-va-law-protecting-reproductive-health-data-prompts-walmarts-online-data-collection-pop-ups/"
+        },
+        {
+          "date": "2024-11-21",
+          "headline": "Va. regulators OK smaller rate hike for Appalachian Power",
+          "outlet": "Cardinal News",
+          "summary": "Reported on the State Corporation Commission's final order reducing Appalachian Power's requested rate hike following a proceeding involving Walmart, the Attorney General's Office, and industrial ratepayers.",
+          "url": "https://cardinalnews.org/2024/11/21/va-regulators-ok-smaller-rate-hike-for-appalachian-power/"
+        },
+        {
+          "date": "2024-08-16",
+          "headline": "Appalachian Power rate request meets opposition ahead of public hearing",
+          "outlet": "Cardinal News",
+          "summary": "Detailed State Corporation Commission testimony filed by an attorney representing Walmart arguing that Appalachian Power's proposed rate increase would burden retail operations and consumer prices.",
+          "url": "https://cardinalnews.org/2024/08/16/appalachian-power-rate-request-meets-opposition-ahead-of-public-hearing/"
+        }
+      ],
+      "own_case": "In State Corporation Commission filings, Walmart argues that utility rate increases raise store operating costs and consumer prices, while its retail lobbying focuses broadly on retail operating rules and organized retail crime statutes.",
+      "own_case_url": "https://cardinalnews.org/2024/08/16/appalachian-power-rate-request-meets-opposition-ahead-of-public-hearing/",
+      "profile": "Walmart Inc. is a multinational big-box retail, grocery, and pharmacy company operating retail stores, Sam's Club warehouses, and distribution facilities across Virginia.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/149657-walmart-stores-inc/",
+        "https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/2024-State-Lobbying-Expenditures.pdf",
+        "https://cardinalnews.org/2025/11/26/regulators-approve-dominion-energy-rate-increase/"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia Reddit users criticized Walmart's SB 754 reproductive-health data pop-up as a take-it-or-leave-it checkout barrier, while privacy commenters explained that the Virginia law bans sharing such data without explicit user consent.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1lpv6ea/just_seen_when_logging_into_walmart_a_discloser/"
+        },
+        {
+          "point": "Users on r/privacy debated whether Walmart's Virginia consent banner protected sensitive health searches under state law or pressured customers into accepting tracking to buy products online.",
+          "source_name": "r/privacy",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/privacy/comments/1lscs0r/wtf_did_i_miss_the_passing_of_a_recent_law_this/"
+        }
+      ],
+      "va_stakes": "Walmart retains Virginia lobbyists (Old Dominion Public Affairs) on retail industry policy, intervenes in State Corporation Commission rate cases for Dominion Energy and Appalachian Power as a major commercial electricity buyer, and adjusts operations for state statutes including organized retail theft penalties (§ 18.2-103.1) and the SB 754 reproductive-health privacy law."
+    },
+    {
+      "behind": "Virginia Land Title Association (VLTA; misspelled \"Associaton\" in filings), a state trade association of title insurance agencies, underwriters, examiners, and settlement agents operating the VLTA PAC.",
+      "funder_id": "funder-ea1b5d6bcb",
+      "gaps_or_uncertainty": "Campaign finance filings misspell the organization's name as \"Virginia Land Title Associaton.\" No dated 2024–2026 mainstream Virginia newspaper articles naming VLTA directly were returned by search, though legislative and state agency records document its participation in the 2025 Deed Fraud Study and 2026 HB 163 / SB 316 reforms.",
+      "industry": "real-estate",
+      "kind": "association",
+      "name": "Virginia Land Title Associaton",
+      "news": [],
+      "own_case": "VLTA states that its PAC builds working relationships with Virginia General Assembly members to educate lawmakers on property rights, consumer protection, and title insurance, and supports anti-deed-fraud safeguards for settlements and notaries.",
+      "own_case_url": "https://www.vlta.org/vlta-pac",
+      "profile": "The Virginia Land Title Association is a trade group representing land title and real estate settlement professionals in Virginia that operates a political action committee to support General Assembly candidates.",
+      "profile_sources": [
+        "https://www.vlta.org/vlta-pac",
+        "https://www.vpap.org/lobbying/client/148182-va-land-title-assn/",
+        "https://lis.virginia.gov/bill-details/20251/SB1270/text/SB1270S1"
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters in Virginia real estate threads noted that standard owner's title insurance covers pre-existing title defects rather than post-purchase deed forgery, advising owners to use free circuit-court alert programs like VA Deed Alert.",
+          "source_name": "r/RealEstate",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/RealEstate/comments/1mfk4ca/how_can_homeowners_protect_themselves_from_deed/"
+        },
+        {
+          "point": "Local Virginia residents discussed enrolling in circuit-court deed notification services such as Chesterfield's VA Deed Alert to catch unauthorized land-record filings early.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/1s9izm9/richmond_court_clerk_asks_property_owners_to_sign/"
+        }
+      ],
+      "va_stakes": "VLTA lobbies Virginia lawmakers on land title and escrow regulation and served on the state technical advisory group under 2025 legislation (SB 1270 / HB 2396) whose Deed Fraud Study led to 2026 companion laws HB 163 and SB 316 requiring settlement agents to exercise \"ordinary care\" in verifying seller identities, mandating five-year notary journals, and requiring free clerk property-alert systems."
+    },
+    {
+      "behind": "The Curo Group (registered in Virginia filings as Curo Group / Curo Group of Virginia LLC), a St. Louis, Missouri-based distributed gaming company led by CEO Jeff Hewitt (with executive/donor Rob Dolrenry) whose strategic assets J&J Gaming agreed to acquire in July 2025. Distinct from the unrelated payday lender CURO Group Holdings Corp.",
+      "funder_id": "funder-28880b7b78",
+      "gaps_or_uncertainty": "Disambiguation warning: Virginia lobbying and donor records for \"Curo Group\" / \"Curo Group of Virginia LLC\" trace to The Curo Group (St. Louis, MO distributed gaming company led by Jeff Hewitt and Rob Dolrenry, acquired by J&J Gaming in July 2025), NOT the unrelated consumer lender CURO Group Holdings Corp. (Speedy Cash). Lobbying disclosures describe its issue only as \"convenience store logistics and distribution,\" and no Virginia journalism directly naming Curo Group in state skill-game debates was found.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Curo Group",
+      "news": [
+        {
+          "date": "2025-07-18",
+          "headline": "J&J Gaming Enters into Agreement to Acquire Strategic Assets of The Curo Group",
+          "outlet": "J&J Gaming",
+          "summary": "National distributed gaming operator J&J Gaming announced a definitive agreement to acquire the strategic assets and operations of St. Louis-based The Curo Group.",
+          "url": "https://www.jjgaming.com/2025/07/18/jj-gaming-enters-into-agreement-to-acquire-strategic-assets-of-the-curo-group/"
+        }
+      ],
+      "own_case": "In convenience-store industry forums, Curo Group executives such as Rob Dolrenry have advocated for regulated video gaming terminals in convenience stores and truck stops as a structured revenue stream for retail operators.",
+      "own_case_url": "https://www.sigma.org/education/",
+      "profile": "The Curo Group is a St. Louis-based distributed gaming and amusement-terminal supplier that manages video gaming machines and retail solutions for convenience stores and truck stops.",
+      "profile_sources": [
+        "https://www.smartbusinessdealmakers.com/st-louis/event-2020/speakers/jeff-hewitt/",
+        "https://www.vpap.org/lobbying/client/367272-curo-group/",
+        "https://www.jjgaming.com/2025/07/18/jj-gaming-enters-into-agreement-to-acquire-strategic-assets-of-the-curo-group/"
+      ],
+      "public_debate": [],
+      "va_stakes": "Curo Group retains Virginia lobbyist Steven Hammond Jr. (Hammond Group Consulting LLC) on \"convenience store logistics and distribution in Virginia,\" intersecting with General Assembly regulation and bans surrounding convenience-store skill games."
+    },
+    {
+      "behind": "Democratic leadership PAC (PAC-24-00050) affiliated with Del. Luke E. Torian, Chair of the Virginia House Appropriations Committee; top donors include Dominion Energy Inc. PAC ($1,185,000), lottery vendor Intralot Inc. ($100,000), The Cedrus Group LLC ($60,000), Creative Government Solutions LLC ($45,000), and skill-game operator POM of Virginia ($40,000).",
+      "funder_id": "funder-4a26c4ca4b",
+      "gaps_or_uncertainty": "While one search summary mentioned Speaker Don Scott alongside Del. Luke Torian in discussing Democratic leadership fundraising broadly, official Virginia filings and VPAP identify Leaders for an Equitable Tomorrow PAC (PAC-24-00050) specifically with Del. Luke Torian. Standalone investigative articles devoted solely to this PAC are limited beyond campaign-finance roundups.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Leaders for an Equitable Tomorrow PAC",
+      "news": [
+        {
+          "date": "2026-09-16",
+          "headline": "A look at money raised by potential statewide candidates",
+          "outlet": "Virginia Scope",
+          "summary": "Reported campaign fundraising totals for major Virginia political committees, including Del. Luke Torian's Leaders for an Equitable Tomorrow PAC and its funding from Dominion Energy.",
+          "url": "https://www.virginiascope.com/a-look-at-money-raised-by-potential-2025-statewide-candidates/"
+        }
+      ],
+      "own_case": "Del. Luke Torian's leadership committee operates as a fundraising vehicle to support Democratic legislative candidates and build Democratic majorities in the Virginia General Assembly.",
+      "own_case_url": "https://delegatetorian.com/media/press/",
+      "profile": "Leaders for an Equitable Tomorrow PAC is a Virginia Democratic leadership political action committee founded in 2024 and affiliated with House Appropriations Chair Del. Luke Torian.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/516467/leaders-for-an-equitable-tomorrow-pac/",
+        "https://cfreports.elections.virginia.gov/Committee/Index/19662ac0-4de4-40ef-ac59-49f84c4cf0c9",
+        "https://www.purchasingpolicy.org/entity/5c5659a7-da29-4f17-a473-b4c6a67f2a39"
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog group Clean Virginia criticizes regulated utility monopoly Dominion Energy's donations to legislative leadership PACs and tracks lawmakers who decline utility campaign contributions.",
+          "source_name": "Clean Virginia",
+          "source_type": "watchdog",
+          "url": "https://www.cleanvirginia.org/the-list/"
+        },
+        {
+          "point": "Campaign-finance trackers highlighted that Dominion Energy is by far the largest contributor to Del. Luke Torian's Leaders for an Equitable Tomorrow PAC, alongside lottery and skill-game interests.",
+          "source_name": "Purchasing Policy (VPAP data analysis)",
+          "source_type": "news-analysis",
+          "url": "https://www.purchasingpolicy.org/entity/5c5659a7-da29-4f17-a473-b4c6a67f2a39"
+        }
+      ],
+      "va_stakes": "The PAC channels major contributions from state-regulated industries—led by Dominion Energy ($1.185 million), Virginia Lottery vendor Intralot ($100,000), and skill-game operator POM of Virginia ($40,000)—to Virginia Democratic candidates while Del. Torian chairs the House Appropriations Committee handling budget, utility, and gaming legislation."
+    },
+    {
+      "behind": "Federal nonconnected PAC (FEC ID: C00879031, registered May 15, 2024 in Blacksburg, Virginia), directed by former Blacksburg Town Councilman Liam Watson with treasurer Kristi Glass. Distinct from Sen. Mitch McConnell's federal Bluegrass Committee (C00235655) and C00760348.",
+      "funder_id": "funder-5bfbe7e9ab",
+      "gaps_or_uncertainty": "Registry disambiguation: FEC C00235655 (Sen. Mitch McConnell's Bluegrass Committee) and C00760348 (Making Investments Toward Conservative Heroes PAC) are unrelated; the Virginia funder is FEC C00879031 (Bluegrass PAC, Blacksburg, VA). Itemized top individual donors to C00879031 were not returned in search summaries. Technically registered as a nonconnected federal PAC rather than an official party committee, though it exclusively funds Democratic candidates.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Bluegrass PAC",
+      "news": [
+        {
+          "date": "2026-04-30",
+          "headline": "Former Blacksburg Councilman sentenced for felony election fraud",
+          "outlet": "WSLS 10",
+          "summary": "Reported that former Blacksburg Town Councilman Liam Watson—who served as director of Bluegrass PAC—was sentenced to two years of unsupervised probation following his conviction on election fraud charges.",
+          "url": "https://www.wsls.com/news/local/2026/04/30/blacksburg-councilman-convicted-of-election-fraud-sentenced/"
+        },
+        {
+          "date": "2025-12-16",
+          "headline": "Blacksburg Councilman found guilty on election fraud charges Tuesday",
+          "outlet": "WSLS 10",
+          "summary": "Reported that a Montgomery County jury convicted Blacksburg Town Councilman Liam Watson on two counts of election fraud and one count of illegal voting stemming from the November 2023 election.",
+          "url": "https://www.wsls.com/video/news/2025/12/16/guilty-verdict-reached-in-blacksburg-election-fraud-case/"
+        },
+        {
+          "date": "2025-06-05",
+          "headline": "“It Blows My Mind That There's No Opposition”: When ICE Allies Run Unchallenged",
+          "outlet": "Bolts",
+          "summary": "Quoted Bluegrass PAC director Liam Watson on the challenges of recruiting Democratic candidates to run in uncontested rural Virginia local and sheriff races.",
+          "url": "https://boltsmag.org/sheriff-elections-virginia-2025/"
+        }
+      ],
+      "own_case": "Bluegrass PAC and rural Virginia Democratic organizers argue that building local infrastructure and funding down-ballot Democrats is necessary to contest heavily Republican rural districts and prevent unopposed races.",
+      "own_case_url": "https://floydvadems.org/event/bluegrass-and-bbq/",
+      "profile": "Bluegrass PAC is a Blacksburg, Virginia-based political action committee formed in May 2024 to recruit, organize, and fund rural and down-ballot Democratic candidates in Virginia.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00879031/",
+        "https://www.vpap.org/donors/496567-bluegrass-pac/",
+        "https://boltsmag.org/sheriff-elections-virginia-2025/"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia Reddit threads discussed the felony election fraud conviction, council resignation, and probation sentencing of Blacksburg councilman and Bluegrass PAC director Liam Watson.",
+          "source_name": "r/blacksburg",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/blacksburg/comments/1sxzpby/former_blacksburg_council_member_sentenced_to/"
+        }
+      ],
+      "va_stakes": "Bluegrass PAC contributes to Virginia General Assembly, local school board, and statewide Democratic campaigns—including Aaron Rouse for Lieutenant Governor and Jay Jones for Attorney General—to support rural Democratic organizing; its director Liam Watson resigned from Blacksburg Town Council after his December 2025 felony election-fraud conviction."
+    }
+  ]
+}

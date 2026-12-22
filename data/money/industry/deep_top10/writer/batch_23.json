@@ -1,0 +1,218 @@
+{
+  "batch": 23,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 85245,
+    "output_tokens": 25995,
+    "cache_read_tokens": 208169,
+    "total_tokens": 319409
+  },
+  "funders": [
+    {
+      "behind": "Virginia Association of Health Plans (VAHP), the state trade association representing health maintenance organizations and commercial and Medicaid managed care insurers operating in Virginia (including Anthem HealthKeepers, Sentara Health Plans, and Aetna Better Health of Virginia).",
+      "funder_id": "funder-5dc89c1c3e",
+      "gaps_or_uncertainty": "The campaign-finance filing name contains a spelling typo (\"Heath\" instead of \"Health\" for the Virginia Association of Health Plans). Individual member insurer contribution shares inside VAHP PAC were not retrieved in this search.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Virginia Association of Heath Plans PAC",
+      "news": [
+        {
+          "date": "2025-09-02",
+          "headline": "Virginia might have to pay $234 million a year to preserve enhanced insurance premium tax credits; without them, consumers will see costs rise",
+          "outlet": "Cardinal News",
+          "summary": "Quotes VAHP Executive Director Doug Gray on state regulators requiring insurers to file marketplace rates both with and without expiring federal ACA premium tax credits.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFaCAHZXJc9q5-qVUVApBd3WrRwI1g0V60DWwBPFPbj1A-SLFStlC8FqKeeMKTR2FPhO_49Ei8xANKadwHek_KYnzbGLD5xlWAXjuxcnK3JgySuxLLK22k-pYO2wDYbYIsgDOiDhtxdxpBdDKF_myoaIKXR8yFFd60tsoMGw-nH_yxowBX_B2ermRX5jS-rpY9FORL3LzGVTHtofhKp-gkP0FZrj5tVA9BwfJ3nnaX1cGL4C-EH8hTHm3AgjZEWeIg1K3baRSyRJd6Q8VSkNirOyVGjzevgw9ap0Dg0i_tPQeR3w=="
+        },
+        {
+          "date": "2025-11-03",
+          "headline": "Virginians face coverage woes",
+          "outlet": "InsuranceNewsNet",
+          "summary": "Reports VAHP Executive Director Doug Gray's assessment that rising Virginia individual-market premiums reflect higher medical utilization, sicker risk pools, and carrier exits such as Aetna's withdrawal.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEagD0YxjDJfxaI5BW7y9hXRH6b1gJmdFUnW8l4XcHktvyyQGdljaRF1ncD1CNi2wLVj4EgqyO3uNwliyaXOd6LYrwBbWBlSmT1LRDpLVh_GaALkih9dgUat9kC6DvYanf-AL3aVe2nwF0wk0KT76zvjr2un2QN2tv0"
+        }
+      ],
+      "own_case": "VAHP argues that preserving Medicaid managed care administration of pharmacy benefits (\"carve-in\") coordinates care, controls costs, and maintains state budget predictability better than shifting to a single state-contracted PBM.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHM98EZmv_1Q1xsPMbFJiCBzyWjYNtx5hdzuxlhxfp3HgEuV64lSCJkAAbptP8cOFhgt5gWQtHlQPVX1VAi0wsjD06vWbK1NDB-NvSzmKSy0Cwj54wu3rhSxCpF0g=",
+      "profile": "State-level political action committee of the Virginia Association of Health Plans (VAHP), a Richmond-based trade group representing health insurers and managed care organizations in Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZD5KhFJCjIlCcmCqyqfWwncaA6_8bzz7vR1OHqKfJwEj1r_EVOHoHtjQyRjC5zA2SxewkAl0Ls5TDKouEqQV55S4Ii-y6tSGJQ-9gayWDrJ5Cuys=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyKTTxcVxKfh9PK7FJ-OXATa4pvwcjM4IcZJAR-faprx4an4vUfPr9KDDa3unkC59yNsIdNfsSOgNRCw62vL6AXPNxxvRZ9_iJ7S84O5OzMP2_49Ta5iu9U7jtMsF3",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhhmGK6fbb2antyZ8W-HSr-gNf7qKfVUYt_GLoFlvzjejNr9MvqkpBmjwuwYn1wqB9dCveJrGBhzod7DHJVHE5R8ZT6tiQ9D07bqJXn4vRbNgD1fTa5f6yDNXju6A="
+      ],
+      "public_debate": [
+        {
+          "point": "Independent pharmacy advocates such as NCPA argue that Medicaid managed care plans and their PBMs use opaque spread pricing and low reimbursement rates that squeeze independent community pharmacies in Virginia.",
+          "source_name": "National Community Pharmacists Association",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlTZaRso8W8vcXvK3WdM7eF-zPU_JAJb1qs8LehtOnSxcdVvNmWq6EiL_VFXhu3tIemsgEM6RPaZ3xFfEfnrs1ptwzExYjHeN0lujpnl75qKFYW3_WyEPaLK8zOx1HbDfrKUkLaJNn6dJS52gRsCnGj3btDO68BKnE7dtyg-_ZIIgbTA=="
+        },
+        {
+          "point": "Cardinal News reporting on General Assembly Medicaid PBM bills notes bipartisan legislative scrutiny of managed care drug pricing and administrative fees under Virginia's Cardinal Care program.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJu8zzSKqKc3bL9_B1GEsIT9Cwxt3HN3q3I3lxb0Mhn7EGb_YyMU9IkndJ87Vb7qp5zlolY_n3d_7WVgZ0oFyA3nNfDIZWkgcU-PaWum6KOp_xW64ERW9plLGW7noWJwTkVdJuu1kkhJHLu_3GY6QjgGRnG6R3HsGu4I8mHPxcdVnrxt2ya2uS7Jdx0EYM2TpXQYoEUlINd3XvAxGJ9kIfzSlfNXmjxLb2uzA2lDQ0fQcy"
+        }
+      ],
+      "va_stakes": "VAHP lobbies the Virginia General Assembly and the State Corporation Commission's Bureau of Insurance on insurance mandates, mental health parity and coverage denials (such as 2025's HB 2738), prior authorization rules, ACA marketplace subsidies, and Cardinal Care Medicaid managed care and pharmacy benefit management contracts."
+    },
+    {
+      "behind": "Waste Management, Inc. (WM), a publicly traded North American waste-hauling, recycling, and landfill corporation operating in the Commonwealth through subsidiaries such as Waste Management of Virginia, Inc.",
+      "funder_id": "funder-c0b418179b",
+      "gaps_or_uncertainty": "The FEC registry lead (Waste Management Employees Better Government Fund, C00119008) is the company's separate federal employee PAC, whereas state campaign giving appears under the corporate name Waste Management Inc. and Virginia lobbying is registered under Waste Management of Virginia, Inc. Note that high-profile 2024–2026 Virginia coverage of the bankrupt Shoosmith Landfill in Chesterfield County concerns an unrelated private operator, not Waste Management Inc.",
+      "industry": "business-professional",
+      "kind": "business",
+      "name": "Waste Management Inc.",
+      "news": [
+        {
+          "date": "2024-06-22",
+          "headline": "Where will Richmond-area trash go 20 years from now?",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Examines regional disposal planning and remaining capacity at Waste Management's Charles City County Landfill as Richmond-area jurisdictions weigh long-term waste contracts.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkJDOKltCkeLDuFkHVVxZldNtuE6mQCklaQrML-1SbZDA6zuM2FPeKI5nb0OONXB3y5QI84h3VlKUqfdJXMHazD4h4U_MW4A39NkZuOjV85bfWd5uUHPk069Z94aoapQ2oYvscweTBWiuoiPkloKZ_xrzcZQpGfybs2CZxxTbbvNE-M5VWcqxCQw_9GQ1aHxQ-SLAD-ZmoDzzStQ=="
+        },
+        {
+          "date": "2024-06-21",
+          "headline": "Charles City Landfill",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Documents operations, methane gas extraction infrastructure, and an estimated 20 years of remaining lifespan at the Charles City County Landfill operated by Waste Management.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYda8mpXRZYn1BDzyEbqpAR6wZqfVUKj2q8KoZ_sSK3dvIYBfTotkVunqkNKbbI3BEY95CMEQwkk5d6eVO43o_53TK8d43s9wQurzk2zTbq1Gy3P9C06MFEXUMGuRlI55AgrrjKXSjtrBYoVLSUt3R25UYtRMTnCKDO9MbdKZH"
+        }
+      ],
+      "own_case": "Waste Management states in its public policy platform that it favors market-based recycling policies, clean-fleet and landfill-gas-to-energy incentives, and structured regulations for emerging waste streams like batteries and PFAS.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwzvOqD5MVPMf6eZjMpUnTlIIBtWFT3NHrBbO3LryGRMD9uuY-GOC_xWrYS9gs4F8hcsd0kKQZuMHqKRpd0CxmOOxk_t3P4NlQTQTB43rGQ49ADgD0Lk7KGCz998lFrym35IpG13ZPvi09LW2r6k6UtTlA2cL0VdZ1Rtm7gpReuA==",
+      "profile": "Waste Management, Inc. is a major solid waste collection, recycling, and landfill operator that owns and manages multiple regional disposal facilities across Virginia, including King George, Charles City, Maplewood (Amelia), and Atlantic Waste (Sussex) landfills.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUyBOalI8qxgwWP0mlp5cNZ3dPgTkbShP1JVBuQD1ASrR66Ms5KQCbhH2yLgASxNK23clK84xBCAwXQf59xyPwuEIa5zu1d1A1gQv50gC43flpTeFfizQNy0uwplrmiheEefMcxhX1DBCXEmWDF8Z0eZ_kSUeTU1pScJo9gJpbMWh1tQXYMaY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLLPgPNoO-o591gFba6gw9NmgyYH4ySrV8g07Wbw2HrA4NFygCQl8r6HhtC0vHq74hlRYdv_MVugmji47e73oeServQaZTFjcNXC8GcgMzlXdI0wmdXLqEoSx_UbhBfov0BWT4k7nqKESYcuV3yg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRSKVVe46cT6e6oIIvDJON5Wh-gtSEqgCi2A50x4wrDbqO_9cHVvUA8TJZVjfAzMH7sxHaNnFjniL8xjKulF61AgUR7-7-63i2S2K9IG5T83vgEt3gFYNalXAS0S07z-5MMe6yID0aBRGC8cBeezf45zD2OnpNbp1VrIT3B45-R38EzvM2vA6waLPEg72Y2woQS2Mx5DIUOdtG073_ljg="
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters on r/Virginia criticize Virginia's status as a major importer of out-of-state municipal waste, pointing to rail and truck hauling into large private regional landfills operated by companies including Waste Management.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS6nGj0MWcAXl7aUQzhsMntmk0jsWaw4xWz7jWqeT3Nc4EyqA34IcmLTEkMPMPl9DTj5mwmj9ybBFEjjW7PPIIEV7jOtdqJjZnaidjiLkHwMmexPcHUql8STnOFFDbvFNlZwpAgwe20MiyTtru_qXBpbzBfUQ58w9Z3txI-hmspRMWV6V-8mDXRFUAFf30a1hCKvGWZ0dUvapW0Q=="
+        }
+      ],
+      "va_stakes": "Waste Management of Virginia, Inc. retains registered lobbyists before the Virginia General Assembly on solid waste hauling, recycling, and landfilling regulations, and faces ongoing oversight from the Virginia DEQ and Waste Management Board during the 2025–2026 statewide solid waste plan overhaul and site-level cell, gas, and wastewater permitting."
+    },
+    {
+      "behind": "DoorDash, Inc., a publicly traded San Francisco-based delivery-app and local commerce technology company.",
+      "funder_id": "funder-93b8866421",
+      "gaps_or_uncertainty": "Direct Virginia corporate political donations (tracked by VPAP) are distinct from DoorDash's federal employee PAC (DASHPAC, C00820167). No traditional 2024–2026 Virginia news articles specifically covering DoorDash's General Assembly lobbying were found in search results.",
+      "industry": "technology-media",
+      "kind": "business",
+      "name": "Doordash Inc",
+      "news": [],
+      "own_case": "DoorDash publicly supported Virginia HB 734 (2024), arguing that company-funded portable benefit accounts would expand healthcare and retirement savings for app-based drivers while preserving independent contractor flexibility.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOAjO_9GOhJ3MzdEJOwGeDFanQpNsOvbI6YHT0deUD7pyudyfI0H7u9guKWoKl7C1zSieUCUonoCGsaOzF_39iDqdGI_Ra98NK3E8nT3gDFiJPIA-gqqTMP8UEcoP5qm7h5D8DdR7KyZcOJ6vN33UWa1jXxRrV",
+      "profile": "DoorDash, Inc. operates an app-based food, grocery, and alcohol delivery marketplace connecting consumers, restaurants, and independent courier drivers (\"Dashers\") across Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGEWtAfTIaaTeVOi26e3jNGfTI1yTvyyJdu_snaAjrxpYQKKW0YQlwJSvvXsfBDdWryMEmerXRmYgUck_MerYXq16vJSPWX77G8bL7MRz0fX4AnQlWae8m80XiyJ9rfdTNmNESEKTw",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW51UcqZFNaXb2xJeUvGM6mMcCOKnW0ACisf2u7X9gn5OCtmX-l7bJByV-VtlYCUezn8o46LduFAKZc2AnB0BlLuDUuJFjFdpPulPzIZ50c2rBBBrxXSrJlkpVHrKWFFNE9PA2Iet5fIGQYBzWOmdg",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKGah9kmDCGDSZO1Pa4FVS_mtmpIzVEd7TNjePFWShmejjKJRVu4gT-UkV7i-kfXRpoFcKE7j0K6JOgQEC8AXcfuG2YxQUZh6vPpm6loVFVKNLCKepUAiSEIS-0Mzv0KJiQ2tSy_fr60bZXFkjTGLhK1lRvvv_"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia drivers on Reddit report that despite strict Virginia ABC training requirements (RADD certification) for alcohol delivery, app glitches occasionally dispatch alcohol orders to uncertified couriers, creating state compliance risks.",
+          "source_name": "r/doordash_drivers (Virginia compliance discussion)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk1gFfwXOkDrz5oAUXpYGx4Zgv-40HNqnY0wuIsumYjMgVj57J9xzBU6SB3LCxL0ebK7I6so7YnANbdhLOvwEt4GO2W9aB-ncXWMAWAEFpJ_y6IytqCs-bbzUGCRbYqfu1JHKQok1XvBsDcOcOXnHvGsTcWkO9cGhCHhmq5HeqS1At"
+        }
+      ],
+      "va_stakes": "DoorDash lobbies the Virginia General Assembly on consumer fee-transparency legislation under the Virginia Consumer Protection Act (including 2024's HB 1320), portable benefits and independent-contractor classification rules for app-based delivery drivers (such as 2024's HB 734), and Virginia ABC third-party alcohol delivery regulations."
+    },
+    {
+      "behind": "Virginia Credit Union League (VACUL) — which consolidated into The League of Credit Unions & Affiliates — funded by voluntary contributions from credit union executives, employees, and member credit unions in Virginia (such as Bayport Credit Union, UVA Community Credit Union, and ValleyStar Credit Union).",
+      "funder_id": "funder-db9e31512a",
+      "gaps_or_uncertainty": "Campaign-finance databases track the committee under multiple names (\"Virginia CU PAC\", \"VACUPAC\", and VPAP's \"Va Credit Union League\"), and the parent association consolidated into the multi-state League of Credit Unions & Affiliates. No independent 2024–2026 Virginia news articles or public forum debates specifically covering the PAC were found.",
+      "industry": "finance-insurance",
+      "kind": "association",
+      "name": "Virginia CU PAC",
+      "news": [],
+      "own_case": "The League of Credit Unions & Affiliates advocates before the Virginia General Assembly to let public entities bank with credit unions, protect payment interchange fee structures, support affordable housing, and increase funding for the Virginia CDFI Fund.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8zJnEozIW7hruGSZ-FYeUDzP5Z4-fGEX9C6f-RSHN9gDCH2OYEmxe_if7PWTy8MGuYpK-xCzmJlF2NzK3bjiXdCXzKHISBjnXeU3wEkAe4EvNpSakqVS7vRctL2sqemwsOzrSXMSR4T6G2KxqSP38OEHFjhV18G_QLZDx2bBPScfUmG2Ksi_PM5wt1mvZn4apfgej5yfS_9ups88LfA8Ctw-HUQ-T22hksybCVxM=",
+      "profile": "State political action committee of the Virginia Credit Union League (now part of The League of Credit Unions & Affiliates), pooling contributions from Virginia credit unions and their staff to support state legislative and statewide candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNeu5ICpaa8BbI8aBtzqxcjBhuh4otczVKmPaBTi-ZxoeUHZgzaVQUAGJorfoC_gqjUgA2-PtUBbCS9QbAT_kyUW2XragrZyYLv5dK1BLuTRcDchtU5hK4VuU0jLbeVq_6cP7KHkrXZk5vpdKvPFi-dH1xEQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVExUIyZEw_kM8erAuMrBzkksQZRdvDkAv9tiSPcD20_g3hmSuPoITQGJhNov6GisuaanDm44803kGqt147RH-rT0LBXYOdGq9_DyYfUyc1vzSQcoNszhI6lry3PRG2BJBPv-s9XBcE1gHWBr4tG3s-Jcdqrklt9nZNXiI4qM5Tq9-8cnAsSBJr9mf0MfewiFcGHhfSob8M0dsDLD1wyU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZzMkvSZC8QDWE2f6mLckazdItaP8dXWVvLFJCRd5eryJPDG4c0cO9obc4fJ0MBlsjzeCleo8V6RIRofnldOQRMqtp-oIv8s771W6ZZg1921ilW8MStZnbxrrKKeVb5tZ_J55LdTc="
+      ],
+      "public_debate": [],
+      "va_stakes": "Virginia CU PAC backs the legislative agenda of the Virginia Credit Union League before the Virginia General Assembly and State Corporation Commission on credit union lending and tax rules, public entity deposit access, consumer debt collection and garnishment bills, interchange fee rules, and out-of-state credit union oversight (such as 2026's HB 902)."
+    },
+    {
+      "behind": "Visa Inc., the publicly traded global electronic payment card network corporation (operating in Virginia lobbying disclosures as VISA USA Inc.).",
+      "funder_id": "funder-7c00a4bd96",
+      "gaps_or_uncertainty": "Direct Virginia campaign giving from Visa Inc. is separate from its federal employee PAC (C00365122). Searches for \"Visa\" in Virginia news predominantly return unrelated immigration-visa articles, and no standalone 2024–2026 Virginia news coverage of Visa Inc.'s General Assembly lobbying or SB 774 was found.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "Visa Inc.",
+      "news": [],
+      "own_case": "In national interchange policy and litigation debates, Visa has maintained that its network pricing and proposed merchant settlements preserve payment security, wide card acceptance, and consumer card rewards.",
+      "own_case_url": "",
+      "profile": "Visa Inc. operates one of the world's largest electronic payment and credit/debit card networks, connecting consumers, merchants, and financial institutions and maintaining a corporate and lobbying presence in Northern Virginia and Richmond.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9_g0Z6u1GvrFjLZ5la88Kba6YgBSGIGmWLT3eZT2c6TZNSf9ZxUpjpSqckSXambHDxUvHi4JL7wXvTYYUuhcL5L0ZekMV-R8dy7uogsxfPVvUAEChg4gjMt8rHLxdlI-AWfP2H96ePNDTcfnCAzc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYKsuNchEwjgMRviONmU6yTTc02yO1PK8Iw5sYx2k54uixyKpBrUI3zs8fX7xKZrblF9_IXWrXWoJ1dNlK8hbeTglZ3UccfHs-HxxSJNw53uyPZ_nE8cRjm_3RCpMqmSpD7Qk0Lnrk",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEksc4QQFyt_2mrMNNnGjIqPxrX3aSyJKr_i-MaO-h5bGraOYmDg_oMUOBMH3oCzxJLSoK65l5K-kuATxDcj33BQEoKkjgxSBFBe6IuIMHoVZ_HsI73XLk8IVVOGy7UDSdRz8-36y4HytG-eOsyKXN6_eUV5TY1Jw9YmoWAmQYu6Pbq0C3QmIBmHBWAwpiKRzji40NrjuC_SDHIEcrynRKgCfFeP94E2w6N7NFWzyX-hzG_aFKFVCgDUyROSbyzqMEaRLFhXgNywZynUELy8D_a-lA7eJrSPB_7CdXzJgBxcaU="
+      ],
+      "public_debate": [
+        {
+          "point": "Merchant advocacy groups including the Merchants Payments Coalition and Alexandria-based NACS argue that Visa's swipe fees inflate retail costs and that Visa's 2026 antitrust settlement terms fail to curb network fee increases.",
+          "source_name": "Merchants Payments Coalition",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsqhddlig8P-pfTExCPCIDRRs7YiRtglUUt9kajs1ogQAMPUmkoCac1Daml49tN0W6cgGvQBgCFhfsI2LgFXH8uh9kTITtP9zToSMMTLH7CextMhHOYSG7YyKH0ASCpM2l0II4MslJTdb4_ydj--kWj1Tx47I1YD4Kqg3xmJpSAzSVJmOZ_mMZ6x8KpKNi6aPTrFaJ6-mmA0IigVn_qePIrSEfh8AhR18i1VQmZA=="
+        },
+        {
+          "point": "Users on r/Virginia debate the legality and fairness of merchants, utilities, and local government offices passing card-processing surcharges onto consumers amid Virginia's SB 1212 fee-disclosure law and federal debit surcharge rules.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBRS2LjWBy7zrzC24TFB7Uo7MD4-o2YpVbgTOB8EdZXnDk_s-qFh8oprbfjO8J5qYy4a4A_4vj1Ak3tVg9Xahp4wHq7FOqiRLJvGqq8TVGMbROV0DDRSLSbCcueVQdW_4W-lybrYkZRkSUbBJY4mg59ilALgpJJOFyN8oNpjY01b5OIEeWwdjddI95UzSLMNIUcUk_0IF889CM6-U="
+        }
+      ],
+      "va_stakes": "VISA USA Inc. registers lobbyists in Virginia on all issues relating to electronic payments, intersecting with General Assembly proposals such as 2026's SB 774 (to bar payment card networks from charging interchange fees on state sales taxes, killed in committee) and 2025's SB 1212 (surcharge and fee-transparency mandates)."
+    },
+    {
+      "behind": "Transurban Limited, a publicly traded Australian toll-road operator (ASX: TCL) conducting Virginia operations and lobbying through Transurban (USA) Inc.",
+      "funder_id": "funder-89c5bbfd2e",
+      "gaps_or_uncertainty": "Toll-road concessionaires are not explicitly listed in the industry taxonomy; \"transport-automotive\" is used rather than \"construction\" because Transurban operates and collects tolls on the express lanes under P3 contracts rather than acting as a road-building contractor.",
+      "industry": "transport-automotive",
+      "kind": "business",
+      "name": "Transurban Limited",
+      "news": [
+        {
+          "date": "2025-11-22",
+          "headline": "Virginia opens new Beltway express lanes, but link to Maryland in limbo",
+          "outlet": "The Washington Post",
+          "summary": "Covers the early opening of Transurban and VDOT's 2.5-mile I-495 Express Lanes Northern Extension (495 NEXT) to McLean while cross-Potomac expansion into Maryland remains stalled.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3GC91_D4ER2Ly-QA6-LG2_3MW2w48BUlmsKzR5YWw0vZFaN7q5lW2vOgFfP5AWAqMKjJnOAux4lj5tbqQvFHdLLloxWVvPpJRWdpA2mTVvu-Nc02KUCS_uq-MEAlkDPhwWi9oWDHzyaiZCP-YN0SfXbctEbmatUWLhu6n7E3KYmGoIR0q0LNErO95RRbVL3042634PuXK"
+        }
+      ],
+      "own_case": "Transurban argues that its public-private partnerships with VDOT deliver congestion relief on Northern Virginia highways without upfront taxpayer funding while contributing toll revenues to regional transit through NVTC's Commuter Choice Program.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElaKd7T9NFcjAoK9bpyHLyOhJOHi7D6fcj8i4__xKNBwdpHt4X3P4lWS3w1067tqnPuaKnlLIgqC9FAFtdVcnjqwjvuwZHmnRkrpQXjRjIfnUcQmCxKF03EqLh0LPya0B35BWg-uqQWbfmzuAvaQQm1IDUk94GRUWLPIRVOoFAk0xx_t3Y",
+      "profile": "Transurban Limited is an Australian multinational toll-road developer and operator that manages Northern Virginia's dynamically priced I-95, I-395, and I-495 Express Lanes under multi-decade public-private partnership concessions with the state.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb_9hAd3uFl583r22rNc86sH6vnT8tPiZ85NXO9WzjvShsSL2eGvkjZFViXO8W_o4OKjW553WValOP-dIPs2BnxSHoWK9UPeoYFMmF7030gm_og1MMM5xLrZlFzrRoLqczhUEqrdxvKEXjev0K4QUl3u0IL10=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk6tpHzfOgVH_CdJuARbwM6W1UzAsVLKc_sAnsf53lGtBA8YfsvLjuXXUzLmUH3ey3rJgFyF-DFKMGCp4cmZYbbvYynpey1YkmPBsmaUlsHxKTiyd2QFjSA4NulhlWNHHxaQyQ",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERt6UzsX4haQe5ZGFD0mV0Mgo9IRpuTzu2cM6Xdo_OgiF-403SWERggKbtqRE9OxU3GrOfgFKU8TNk5lqrDJBmWoq0IBgsublU24_YaTOe4gsGOxumpKbfqcD3CEhBHswbATA="
+      ],
+      "public_debate": [
+        {
+          "point": "Regional transit and smart-growth groups including the Coalition for Smarter Growth have opposed Transurban-led I-495 highway expansions under Virginia's PPTA, calling for public transit investment, transparency, and stricter environmental review instead of private toll lanes.",
+          "source_name": "Coalition for Smarter Growth",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETfujvVJ_Et5dpqemjViUa52C2FIFrycipstlPFsM9qUsWOxGrxeKfzUAPOm_EgfD_eYoDHlk2RFlBe--0D6nSMmdRNci9oNMhxYdT2CgQd1WyZnBRA5u3422TdXN-MDkTVYCQOcaBUR7a8ym3_-qc_sXaaibHh7D1LTwBcS006q4t1zGf4iZNpg=="
+        },
+        {
+          "point": "Northern Virginia commuters on r/nova criticize Transurban's surge toll rates, private profits under decades-long public-highway concessions, and $100 administrative penalties routed to collection agency NCC for missed or misread E-ZPass tolls.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfN3f0OoKiZdhP3w6C5eJ6HPxvnOqM3Pj0tb1RdWmeUbttIyqlTBeC6jAfgLw2uu4gEg2u_Y2jDo_DJqKN22TtENgw1pd1SBMDnCdkDnIjaFDAhIGg1YzrYeNQJPoNGMJuhN3HOBD2REo8ez39mpi_VHzuqL4GFMTLzPhKLxKbhQ=="
+        }
+      ],
+      "va_stakes": "Transurban lobbies the Virginia General Assembly and partners with VDOT under the Public-Private Transportation Act on express-lane concessions, automated toll enforcement, and corridor expansions including the 495 NEXT northern extension (opened November 2025) and the proposed I-95 Express Lanes bi-directional conversion and southern extension."
+    }
+  ]
+}

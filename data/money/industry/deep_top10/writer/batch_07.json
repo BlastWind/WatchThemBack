@@ -1,0 +1,294 @@
+{
+  "batch": 7,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 80140,
+    "output_tokens": 32649,
+    "cache_read_tokens": 244000,
+    "total_tokens": 356789
+  },
+  "funders": [
+    {
+      "behind": "HCA Healthcare (Nashville-based for-profit hospital operator) and its Virginia hospital subsidiaries, including CJW Medical Center (Chippenham and Johnston-Willis), Henrico Doctors' Hospital - Parham, LewisGale Medical Center, and Reston Hospital Center.",
+      "funder_id": "funder-cff88de829",
+      "gaps_or_uncertainty": "No standalone investigative news articles focused specifically on HCA for Good Government's PAC disbursements in 2024–2026; regional reporting centers on HCA Virginia's COPN hospital expansion battles.",
+      "industry": "health",
+      "kind": "business",
+      "name": "Hca For Good Government",
+      "news": [
+        {
+          "date": "2026-03-18",
+          "headline": "Virginia OKs new hospitals, expansions for HCA, Bon Secours, VCU Health",
+          "outlet": "Becker's Hospital Review",
+          "summary": "Reported State Health Commissioner Dr. Cameron Webb's March 2026 conditional approval of HCA Virginia's $260 million Magnolia Hospital COPN alongside competing projects from VCU Health and Bon Secours.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcVqQop5X0IGnOAAvl4jmRQGmR8DKkZIeNzGuzD1Wf6AVN4FIvKkdiH3g-aXKAh82HmCeyKBkpWDFv6C_meDEIHEyvw0YKnI0nfhTfQb0MWiu7Y4TJRhp_OKwGP4unlo2jW450e2vKR6T4IlGsx50RzsxoAiwNPgN1jorkk7knkNF9HwMVKwEf2IM38iCOi9NX4yYcP3688hU82Jg2yDHtjsmV7_PgPz8="
+        },
+        {
+          "date": "2025-10-22",
+          "headline": "VCU Health, Bon Secours hospital projects get thumbs up. HCA's is opposed.",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Detailed Virginia Department of Health staff opposition to HCA's proposed 60-bed Moseley hospital while backing competing Chesterfield County projects from VCU Health and Bon Secours.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWrJFGph7dE4OJUlOnOS2ThFgrLXejAY93siRL1sVWcd0b_wkXfEk1O-z1_P0nBBQyFh06qUFLq8BfTOF-PcqSxiFpWR_Ehk_2xOuuv_qG5ztskkgb2bci3LnKswaoAfV0U4xXP5kt6Ka3JlybA_Ld8nEwLsO_aOWJ-RsdEdSo8sYZbrwrLYhGJQdclQuxJVVlVQMdf40rmKaKHQ=="
+        },
+        {
+          "date": "2025-10-22",
+          "headline": "State endorses Chesterfield hospital plans from Bon Secours, VCU Health; gives thumbs-down to HCA",
+          "outlet": "Richmond BizSense",
+          "summary": "Covered Virginia Department of Health staff recommendations opposing HCA's Magnolia Hospital COPN application in western Chesterfield County in favor of rival systems.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6T13KWP0Z0c_PA3N6jm0qoP1b5LjXoz1m9j63915IFLiXqIt_0LBaDOmkzHbhjpzIoDlyfzfg0J358J3hohfgu16JhqZ-hMR3-KIIogkV22iXc2QUxWOGk72SSjQ92UIr0uvFLqUQPoPsM8q2Ns4Rt7TQ_ru5_d7137SxEwYm5bn9WFIiocLMZMvASEmxzddSGnc7Om7Qk-V6lWNkrn6ey6OdbiYHEykC9QAYM802JrrontoZthXbwM7otjbO"
+        },
+        {
+          "date": "2025-08-01",
+          "headline": "HCA planning $260M Magnolia Hospital near Hull Street and Otterdale roads in Chesterfield",
+          "outlet": "Richmond BizSense",
+          "summary": "Reported HCA Virginia's formal COPN filing for a $260 million, 60-bed acute-care hospital in western Chesterfield County.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMcPwVpHB8Ez3_eiafducHlyjkg_A2TD-py3n-c-jtqIFngBgNWnjKSp-lJQOaKKKj08H7uAWX6wVSxbhVxPUBmCTyZx12xMTAJJqn9ZvDbtTnaKrv9rS7Pp3ODA4Zo3IxXjOTtaAGNpzTBD0MHPZN1C11BEt2MTCguMijtAZJgBFFSChkKQutjlK9JP0ztX4PjAJTc8Q6yduCaOv9_loE4DvovqIRctwnSsX1U1KLXAuQaQYpSVA="
+        }
+      ],
+      "own_case": "HCA Healthcare states that its Good Government Group and PAC educate employees on healthcare policy and participate in state politics to support hospital infrastructure investments and patient access in growing communities.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDE9PL8ScLoAjR6eIEFEiNNR80IE5aXHNuc7BT-aZI5e45cR3HZ9GQ5KvCTo4ekA30-qHmuq0guHKmkiS2c7_5upTkY-AR5q0E0mnan0Rl9Vm1Bz7uLJnGFrqH9Q==",
+      "profile": "HCA for Good Government (VA PAC-12-00569) is the Virginia state political action committee affiliated with HCA Healthcare and its HCA Virginia Health System hospitals. Its reported Virginia donors are predominantly HCA-owned hospitals across Central, Northern, and Southwest Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxEntZ2MmCNTVfaqiteygHs0ethvy42YNVqeOVccqrJimQwqIyj1qw4DOl3vw6RVtdI3lz_7HhVyg-J818hcwAO0-pfzUeSn3lbi8gDp7GSyfDsIeqPWP6teOXL6B9cY9xxN6mtn1wz9mIRFAp-T0ViyJetaVc9nBF8QTH8i2u",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDE9PL8ScLoAjR6eIEFEiNNR80IE5aXHNuc7BT-aZI5e45cR3HZ9GQ5KvCTo4ekA30-qHmuq0guHKmkiS2c7_5upTkY-AR5q0E0mnan0Rl9Vm1Bz7uLJnGFrqH9Q==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcVqQop5X0IGnOAAvl4jmRQGmR8DKkZIeNzGuzD1Wf6AVN4FIvKkdiH3g-aXKAh82HmCeyKBkpWDFv6C_meDEIHEyvw0YKnI0nfhTfQb0MWiu7Y4TJRhp_OKwGP4unlo2jW450e2vKR6T4IlGsx50RzsxoAiwNPgN1jorkk7knkNF9HwMVKwEf2IM38iCOi9NX4yYcP3688hU82Jg2yDHtjsmV7_PgPz8="
+      ],
+      "public_debate": [
+        {
+          "point": "Competing health system Bon Secours appealed the March 2026 COPN approval of HCA's Magnolia Hospital and VCU Health's Chesterfield project, arguing multiple new facilities in the same corridor risk service duplication and strain the regional healthcare workforce.",
+          "source_name": "Becker's Hospital Review",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFySvFBuELa9nRoOAPb20dwdgAP7BxYNLURQDp-rz1Ni6a6sFJ9TqxuUwqdGSGA_seok0tz30rytZa87QToGQI8dmX7E1rTKzdn4KMyGWnWKunlANGf8nlzLnXf81N8GsWnw9ENLRZGfnrusMKDTTCBVIo2MtmkCIXhPx6wua0sc8HXHUOOiJNI695P4_WEKVCREyjUU80="
+        },
+        {
+          "point": "Free-market watchdog Institute for Justice criticizes Virginia's COPN law—under which HCA and rival incumbent hospital systems compete for approvals—as a barrier that restricts independent healthcare entrants and patient choice.",
+          "source_name": "Institute for Justice",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpL-ciavz4y9ILNjROD_-ywvngaJ1J4lZ7J_6s9mKH-0JZUkkcIBuT_m-8NwumsJjOhNTkG06UxOjIhFXASO5iwkTvVTmcWGo5w0xr5GNjVQsV"
+        }
+      ],
+      "va_stakes": "HCA Virginia has direct regulatory and legislative stakes in Virginia's Certificate of Public Need (COPN) program governing hospital and imaging approvals, as well as General Assembly healthcare appropriations, hospital staffing rules, and medical malpractice limits. Most visibly, HCA applied in 2025 (VA-8831) to build the $260 million, 60-bed Magnolia Hospital in Chesterfield County, which State Health Commissioner Dr. Cameron Webb conditionally approved in March 2026 despite earlier VDH staff opposition and subsequent appeals by Bon Secours."
+    },
+    {
+      "behind": "Home Builders Association of Virginia (HBAV), an IRS 501(c)(6) statewide trade association (EIN 54-0681477) of residential builders, land developers, remodelers, and industry suppliers.",
+      "funder_id": "funder-f8767c4ea5",
+      "gaps_or_uncertainty": "Verified that the IRS 501(c)(6) lead for Home Builders Association of Virginia corresponds to HBAV Build-PAC. No standalone investigative journalism on Build-PAC's individual candidate disbursements appeared in 2024–2026 searches beyond HBAV's policy lobbying coverage.",
+      "industry": "real-estate",
+      "kind": "association",
+      "name": "Home Builders Association of Virginia PAC (HBAV Build-PAC)",
+      "news": [
+        {
+          "date": "2026-02-11",
+          "headline": "Virginia Democrats celebrate a handful of housing affordability bills clearing the House of Delegates",
+          "outlet": "WHRO",
+          "summary": "Quoted HBAV lobbyist Andrew Clark in support of housing-near-jobs bills (SB 454 / HB 816) aimed at streamlining local rezoning and site-plan approvals.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8CcjdybxXdGIxuUxdKnalSAq7pzcdhehmriNM8WfsfDIseerYpPqnDR8IscOBrJKvRc-9qwYMtRZmUmokHCi1xnY3PK2Hwnl0gKGvagBqtNOxRQzeojbM3wikXTO9ZcsvFokqvy5l-MeQANejamRqMI3snZZB3DCKjdNzQX_LjdGY7bJOfHqP6n_T9pC-wJKsRW8D4nPSXP0zwcp8t74CPrg8fd0x1sk4dKpniJqsFsJBtl_NHnyAzBRrhBj-68Mlx_sgYfpMjaDQ376cjctu"
+        },
+        {
+          "date": "2025-09-10",
+          "headline": "Home Builders Association praises Virginia legislative changes, looks to 2026 to address housing demands",
+          "outlet": "WHRO",
+          "summary": "Covered HBAV testimony before the Virginia Housing Commission praising 2025 tax-credit and grant bills while urging further 2026 legislative action on zoning delays and utility hookup fees.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPxu84Vj7L7TlSUyB8kf4uKuo2NhGqUMC4BfhsTjPWGlo8GnLV5bdi9tBzD6c_ISx_La7g-Thvzqdfe6SfTj5lVDfNFDUkZDcLmDtgxhETwJuHj1rsALwCHNVHprZf-c8TrfTIwsvXtKQ7sRDJYTx2lsphO2AlG3iQKQnzpgektA6qTPteHDjgSYhStLBFLtLTMIa35TNekw0XMw0eaghZqTcvAU7vvFov4lRnV7fquLqAtP3rSJIP2FNMpHbx"
+        }
+      ],
+      "own_case": "HBAV argues that restrictive local zoning, slow permitting timelines, cash proffers, and rising utility connection fees drive up construction costs and constrain Virginia's housing supply.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3S_I7Iozda6xX-q3ByvlXBXLqXkIborny0IeEdwC9OrUOLFnXorpwOAtd5NDVt_E2IDJS6mR9YYYsZfbOEMJnPhs0qTteljodqeA54sAv",
+      "profile": "HBAV Build-PAC is the state political action committee of the Home Builders Association of Virginia, pooling voluntary contributions from member builders, developers, and trade partners to back state and local candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOYrXPjKojvLf_QDIFkzw3ErbaOIaXMllYX-hMAQxgp_6GkCM2V6ez_GCSKzGI9QKTGFHbZ1dWlqiijU1VKw2OAnTzfVgNarwcsr05DmSO",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8CcjdybxXdGIxuUxdKnalSAq7pzcdhehmriNM8WfsfDIseerYpPqnDR8IscOBrJKvRc-9qwYMtRZmUmokHCi1xnY3PK2Hwnl0gKGvagBqtNOxRQzeojbM3wikXTO9ZcsvFokqvy5l-MeQANejamRqMI3snZZB3DCKjdNzQX_LjdGY7bJOfHqP6n_T9pC-wJKsRW8D4nPSXP0zwcp8t74CPrg8fd0x1sk4dKpniJqsFsJBtl_NHnyAzBRrhBj-68Mlx_sgYfpMjaDQ376cjctu",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPxu84Vj7L7TlSUyB8kf4uKuo2NhGqUMC4BfhsTjPWGlo8GnLV5bdi9tBzD6c_ISx_La7g-Thvzqdfe6SfTj5lVDfNFDUkZDcLmDtgxhETwJuHj1rsALwCHNVHprZf-c8TrfTIwsvXtKQ7sRDJYTx2lsphO2AlG3iQKQnzpgektA6qTPteHDjgSYhStLBFLtLTMIa35TNekw0XMw0eaghZqTcvAU7vvFov4lRnV7fquLqAtP3rSJIP2FNMpHbx"
+      ],
+      "public_debate": [
+        {
+          "point": "Policy analysis notes that uniform cash proffers levied in Virginia rezonings add disproportionate per-unit costs to smaller, entry-level homes.",
+          "source_name": "HousingForward Virginia",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM_TlEYtSygr171O1yjaB2q9urMq6k7RQM040q7jK2ZUjZtX53178GJrHtQrJvFUCca4npeaszxvGudBe7pMqWGAs2nXgUm71w7Sp3ZQTT-YMcjAzMzdLG5kcL-brq0Bf-DitJN_vsuQ=="
+        },
+        {
+          "point": "Commenters in Virginia Reddit zoning discussions debate whether streamlining state development rules helps relieve housing shortages or primarily benefits large residential developers.",
+          "source_name": "Reddit (r/Virginia)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWgVBrK7PL61H0UxgK1WwZMLX0ba1qLi1p74b99oJf7N8twgxXow6ifns1ELwADmYYlPI7l2kBRGp-go61qYvvA1gKa8Asnz-Nt45xX3sxId16VoRnMPT6-lJY0fLvuUHJEFJs5XFguX-16iWBS-Mv-TVhsfuF9OhVKhL1phuWBF5GAt-z6bkAuj2GJq_AYeJx5cRziaRQ"
+        }
+      ],
+      "va_stakes": "HBAV lobbies the Virginia General Assembly and the Virginia Housing Commission on land-use, zoning, and development-cost rules, including 2026 bills to streamline rezoning and site-plan approvals (such as SB 454 and HB 816), limit cash proffers and utility hookup fees, and expand housing-supply tools like low-income housing tax credits and economic development authority grants."
+    },
+    {
+      "behind": "Eastern Atlantic States Regional Council of Carpenters (EASRCC), a mid-Atlantic affiliate of the United Brotherhood of Carpenters and Joiners of America representing union carpenters, millwrights, and pile drivers in Virginia.",
+      "funder_id": "funder-3af8848402",
+      "gaps_or_uncertainty": "Aside from ALXnow's June 2024 local fundraising article, 2024–2026 reporting on EASRCC's Virginia endorsements (such as Abigail Spanberger on Sept. 3, 2025) and data-center PLA advocacy comes primarily from the union's own releases and VPAP/DOL filings rather than independent news coverage or public-debate threads.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Greater VA Carpenter PEC",
+      "news": [
+        {
+          "date": "2024-06-13",
+          "headline": "Gaskins leads in Alexandria mayoral campaign fundraising, O'Connell tops City Council candidates",
+          "outlet": "ALXnow",
+          "summary": "Reported that Greater VA Carpenters PEC contributed $10,000 to Alexandria mayoral candidate Alyia Gaskins ahead of the June 2024 primary.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfxceOSNcnWUWJQIrmO_ic59bptjLmK5bUNPH9ITefvmb_hwHAtwW2re4BLeoAbdXFT6A1KdMg_gQapt-8Ud2TZNHTQZy4ftrUhX-Tjf9U8TN5x3O-wzWabMHApFAPywlldk4rqDUctsexyRbknn1qKJQcxSxWsPrs68kdGqU4pCCtFIpt0tE-dRBowM2X1j7dSVl3mbi3PdZ_Lz3_42rFeQT36CTHOWzUEFaCB9QE9w-li2WB7hU="
+        }
+      ],
+      "own_case": "EASRCC states that union political participation and project labor agreements advance prevailing wages, local hiring, registered apprenticeships, and enforcement against wage theft and worker misclassification in Virginia.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjMwsrY3helzM304z1r4L9GVDQKIqbLGsPTcB-Mz5v05v3edM13SHDCrwAcM3hr-Ljnkpzlv8QyEH5FQckBm2yaasdt7O0A3MtLgIbXS12Qmf-Lm-9blWxl_7ngQsVBDFlOa8rVgVD4C-AIST0Gvg8CSCd0_Dc3KNblTSFILrYT15kfV6g0AdvxFtWmI1z9rBJK_O8",
+      "profile": "Greater VA Carpenters PEC is a Virginia-registered union political education committee based in Ashland/Richmond, Virginia, pooling voluntary member contributions to support statewide, General Assembly, and municipal candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGea_EPYKKn6cMeoTEfDrDAz1jgwVGmMx0n8PyjuyFGyjXIzWSjtmc-QHwnv9JTofDXYBCm5hiGX_7xjfrzyxYTkXABjnShirUsElkcDf6txqLIBvi3BOVqDA-OsV3RYnQraeGNKjJ1RI3qNnLOb5Wn5Tcb_mBBr-L5Ss-5xMUpYfbverTTKDA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyGeUBkYN00cRki-4wl7M3oBXEQ892EBrOMSzDDP1z_BFgLAl1isVgQbtp5z1n9ANPqmH9oxE-8AkLFiGTwe8cFSRaa3lxPXdRqH6-o68HvUMINK-vj9PeBpxAI7RTCgFajtoBiiBfYBHM4YYpL4KHxewVu6iQKn0U_dEfzis=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFS0qYOVWdDzR2JUwD045TkPjOYWYy0Jls6I5S-9dmkcSXzS5iAnkYagwNnjAZTdJ8ytKe4b-dKm2QQEAX0-GDN28B7S1ho6gWVbYYPKk_t5atXoeoUHVbzi6xPnvqRj18ms55f6e8OA=="
+      ],
+      "public_debate": [],
+      "va_stakes": "EASRCC lobbies Virginia state lawmakers and county boards on prevailing-wage standards, project labor agreements and local-hire provisions on major commercial and data-center projects (such as the 1500 Gateway campus in Fredericksburg), registered apprenticeship funding, and contractor wage-theft liability rules."
+    },
+    {
+      "behind": "Amazon.com, Inc., through its operating subsidiary Amazon.com Services LLC and cloud-computing division Amazon Web Services (AWS).",
+      "funder_id": "funder-08f1f4413c",
+      "gaps_or_uncertainty": "State campaign-finance filings spell the entity 'Amazon.com Service LLC' (without the final 's' on Services), matching Amazon.com Services LLC / AWS; internal splits between retail and AWS lobbying budgets in Virginia are not broken out in public summaries.",
+      "industry": "technology-media",
+      "kind": "business",
+      "name": "Amazon.com Service LLC",
+      "news": [
+        {
+          "date": "2026-06-12",
+          "headline": "Interparty split on data center tax policy threatens Virginia government shutdown",
+          "outlet": "Courthouse News Service",
+          "summary": "Reported the June 2026 budget standoff between Virginia House and Senate Democrats over data-center tax breaks and industry lobbying.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnWZJ3iO_WYlcWXtVI3_IuqvhFdfmGjm2QegGTWTYGM12bSxe5riaWHFM4pmJKt0oD3YLWz0PocxefKPKE67Tu0ffTqlpWOtSHKIbG4JGHs3cVyYDEUReeyFy_uWrgdKUoczQCGN3LPOHx4TZJnuugd3xpBcJ6SyWioYzi3AZcm-n7y2sy7e_A2TprM_PzVPz9RV5LQt2wmKGKuJx-E1hOxaRnwB9cAg=="
+        },
+        {
+          "date": "2026-05-01",
+          "headline": "Virginia's data center tax break is costing the state more than a billion a year — and lawmakers are fighting over what to do about it",
+          "outlet": "WUSA9",
+          "summary": "Detailed a Good Jobs First report finding Virginia's data-center sales tax exemption cost nearly $1.94 billion in annual foregone revenue affecting Loudoun, Fairfax, and Prince William schools.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETV_aPAaU2E4hf631h3z7xf09LZKLfnDCGnyPCySEMrx4Y9ixQeAxY8GL1rV5VH16XUiLZV_C1pjcPSN9kGkigVDTdOezYopnc9_uvTKhFR7LKF52Gn3NaBEUP-LMbcVV6Z13GffoHwHk7W23KumZficT7JwuVuBwXtiapF5617x6mV6o8WpcQ7wNLzDwO_rBta-M4o2sNblL_v65Dyq7OCgseLA72xzC6W9EgZ6e65N4wLILLX-7fiAizdw54lPF6joPZzAsyBgYqlYTvR94DHqxzj0nu-km9wQ87SWIYP7qahYWLOPrVhcKLwYDM2A1xRUjgFqJ-"
+        },
+        {
+          "date": "2026-03-11",
+          "headline": "Virginia has a data center boon. Officials debate whether it's time to scrap its tax breaks",
+          "outlet": "Associated Press",
+          "summary": "Examined the 2026 General Assembly debate between lawmakers seeking to repeal or condition data-center tax incentives over rising electric bills and industry and labor allies defending them.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYCnGbw1r3s5p9UzoUo_kB0I9nZbs4KMpv0GJq-4W_ipsGtuK7lIOyTvVVReiPLnHlYWhBTgo_8KlezYegB3E4acNSeLAvgWDLBEkDorJRbrdtOxDlBycsa-ZkJwFJ-cV8IxHnzwJGWtvlVAB7eqG4zC-5X_0phASRphsnFEs3mU0AvhPzUkUrKMhTWrnw41Qh-eKicZYr_pQX3t_J49SRcIm59BLqy-4BbQmcnaI-UhvqSoNbbowIFS_0uAr3jkaSGRec-w=="
+        },
+        {
+          "date": "2026-02-18",
+          "headline": "Virginia House Passes Data Center Tax Exemption, With Conditions",
+          "outlet": "Inside Climate News",
+          "summary": "Covered House legislation tying renewal of Virginia's data-center sales tax exemption to stricter carbon-reduction and energy-efficiency standards.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeCSG8ULNZjq-e4atDerfpR6f78LbWyKjLoEN3XYiFz3DH9ecOpHgKjdTSIQWPajA1rULJyuVBJOc9F7apguNmCo72vlxYJTxN2RSJmTM-G5ReGtfQ9xbTA2IAAYEtrnHT7ZU_KyfA2AGpqEddugT5adgh7roKQnb9BGrE74OvPKIkC-L_"
+        }
+      ],
+      "own_case": "Amazon and data-center industry advocates argue that Virginia's sales tax exemption provides predictability for multibillion-dollar capital investments, job creation, and state and local tax revenues.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVwK-XRCJAaC_Y9l5UbGjf5fb8pAq8obnPN8pxgRqFtUqhIpeaTIlb1ddMgleDAJLe9TSyGXz37wb4LkcMjuO0LHBWTN_u82RwOaClICcUatjgRI_aZ0wFBBW8bPMF9N_z5r89eXbU2GLQXD5YWXV0E_YX9ZTK17amaepLgapPJCkLNPeTIk95837m2NQnq7Do6Z2la8KrTSDQr_tSDm2cekDr3dfDEr4xJwip-uWXhqz-bWnt6UFEb6cL--aI",
+      "profile": "Amazon.com Services LLC is the primary U.S. retail, logistics, and corporate operating subsidiary of Amazon.com, Inc., which operates its HQ2 headquarters in Arlington and major AWS data-center campuses across Northern and Central Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6-yK0eidUMla8UgrbCTDC7UAt5gXMfF1Gp7OXzkMCkcR0JqmkSwEU5JZK6TnxKxNpaX5zuON4w1GD87B_6dcXYdmtXYHgzfqInmkF28boAUr8aZGsKdmpWsXKdBTzTAY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-_Rp2aPXRI5ajzev0bCNw-m2IHSS4pIe8BRa4IKH7Mw3FywUeE6FTDwzSFy4mtoIjsDJ9U0okSQO7ee1PL1lUbywjjEJ61UdmHTdaIl-aWdq4SGSeqj0f9ELua0FdeWuYhL_ZsjQ9WJlLzAntxSCkRMFU3iC91yBrdbUzg66ZBDHxY7zkDMm5oOjREMPdMeNjzlSZDNvCk3R4_9ji2oyWRL7nZaIcMHesrRKFVF4YwDtcp55EgxaeWyuqxxbfjun0hHLc3FKE6RU9AlnFFmP6NQzvYbOcxEuQ",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHImG1vvb674teyG_kXmDVkp9usZzLCrhOmRZGPlUlsZflM-al1ouf4ik-42aVTP3xMwDPmab-7FBzMMFFeUeGqPOJf9t0o0hEHT68hwabRxMecwriLwXy_fqrwt0_bOCFuCxjn6MsxCY7Hi49lbgIcJgKD-Sn6AV_0cU_sAIo00Pf1etPY79Y85ZC6q6vekeO2qHOmRQ=="
+      ],
+      "public_debate": [
+        {
+          "point": "Good Jobs First estimated the data-center sales tax exemption cost Virginia nearly $1.94 billion annually and criticized Executive Order 22 ('VA LEAD') for leaving the exemption untouched.",
+          "source_name": "Good Jobs First",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLTQvqsM6VcttErSK-bazRanKN_XKrplWl7mfECP4Ar3_XUZG2gKrX1sdcRZpJ1-X_yAvFIkIA_373jtrDtBdgVpXL471Xns5H0DWQpPM9eTiZOzadRE31223_75OmTmB9Dm18rb8Xxr0qSjPXIh45MwMwx6RT7c4ScESucb-sUGUj3t5qFaW4zSE="
+        },
+        {
+          "point": "The Piedmont Environmental Council called for a statewide moratorium on new data-center approvals, citing grid strain, higher residential electric bills, water consumption, and diesel backup-generator emissions.",
+          "source_name": "Piedmont Environmental Council",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWFa_BszpSOeKa4MtJD6k25otm-pXiosv3Cqmt5oGCY0dk1C8JXaaRlD7OPYJhoMeKV94OtT_4D2kU8fRjdFh23-K4X6I1i82RJBn1myXNwRiFhdwejqbiuuletuRSOKI9hjJS_VgmJNLOffx8A1liEyp28nTnqiEDJCjdHRVSacGiGnuZl-MKTRd9oXGBk5QYuayevLRAXsEz5HuO4eidoWVr9RfGdDeTUAtGCIZB0RoCaDwHGG10ODhPbnPDBUmfKV5Vcg=="
+        },
+        {
+          "point": "Northern Virginia residents on r/nova debate the tradeoff between county commercial tax revenue and rising residential utility rates, industrial noise, and land clearing around data-center campuses.",
+          "source_name": "Reddit (r/nova)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH0T2T3u0fG9kOUl59gKmh6mHkzbK8zlyOghpztOrTrI3YIfpeiWXJpV5EqOEHJIVnZGC7SIx2KbamXl3g22cp7TwbHw5QgqewyjJHLCbMYt8sANPPHq_rgXTvVr37FBNi1U38yBmm6O_ysGA4PrwA_LRJkURwXCqit4bXDg-CTAH6A-_AFccLAuE6DhhcJ415vb4="
+        }
+      ],
+      "va_stakes": "Amazon lobbies the Virginia General Assembly, State Corporation Commission, and DEQ on preserving Virginia's data-center retail sales and use tax exemption (extended to 2035 alongside the 2026 budget compromise HB 30 imposing a $0.011/kWh electricity consumption tax capped at $600 million per year), utility rate-allocation rules (HB 2101 / SB 960), water and energy reporting, backup-generator permits, and local zoning limits."
+    },
+    {
+      "behind": "Virginia Trial Lawyers Association (VTLA), a statewide association of plaintiff-side trial attorneys operating the Virginia Trial Lawyers Political Action Committee (VTL PAC) funded by member lawyers including its PAC Patriot Program.",
+      "funder_id": "funder-62fbe6457c",
+      "gaps_or_uncertainty": "Virginia campaign-finance filings abbreviate the committee as 'VA Trial Lawyers' (corresponding to VTLA's VTL PAC). No independent reporting broke down VTL PAC's specific 2024–2026 candidate disbursements beyond VTLA's General Assembly lobbying.",
+      "industry": "law-lobbying",
+      "kind": "association",
+      "name": "VA Trial Lawyers",
+      "news": [
+        {
+          "date": "2026-03-04",
+          "headline": "Bill would increase cap on medical malpractice awards from $2.7M to $6M",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Reported the 2026 General Assembly proposal backed by trial lawyers to raise Virginia's medical malpractice damages cap from $2.7 million to $6 million.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2LYpsCEuulOBvor68kKhyaVXoJsL7IQx1PZq5BtM8Xy6AQ0hlC61ZuSPAuNkjequ04ygu-N0xE4VlEktMyH2J9FCEhKdOPw3odEQj6bsESkzMRFrFM3Yh6R1Ic87Y8hc2UiSRVnjPJiKs-mPOi1swAQUYi-GyTPuMI8SIp9DrPOV2yKR9pMhpWtB-7ju30B20rvt65k3M0DgwucI_zSK_dfP7"
+        },
+        {
+          "date": "2026-04-13",
+          "headline": "Virginia Weighing Possible Increases to Medical Malpractice Cap",
+          "outlet": "Wilson Elser",
+          "summary": "Reviewed VTLA and Medical Society of Virginia negotiations on SB 536 and the enacted compromise leaving the malpractice cap unchanged while mandating claims data disclosures.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6gHOH9NJNFC8aDVI_i1J3CNs04MmJ9iPcVkvnILlea6N2C7U94kSJG3WG0Jua-mvpWcIZx5QrBfOOSdMvL1_JQxLyMtHa1xOtK1jI62a7NOvufwHXtSCEu-0sOgs-YJmaeWblRPz1J6nEtgmNabiG5OIvJgHOxISDlbM03fK2mqytoDA="
+        },
+        {
+          "date": "2026-03-03",
+          "headline": "New Bill Threatens to Double Virginia Medical Liability Cap to $6 Million",
+          "outlet": "MPL Association",
+          "summary": "Covered the March 2026 framework between the Medical Society of Virginia and VTLA behind SB 536's proposed medical liability cap increase.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETz8BcoqDLKsrLPoQ1clv_RRxjQZ_rKdvs2VWo6CwpeTU9KcW-wCk_XjlRSKs2ERH_T-355aJ_T-BVJuGc7_4WwLjtZTyL3Ao-IatKMD66Tjx-X5aERrNNxvyFUNtu3XeXjKzEMPhrZR-e7KNA6BKOYTZ5ePVrdRZSVsrE4S87gP06PxLE0zkgbHLdu7hluxtCgjF8RDTgxwCo4yMifmF4oTPx8VvOLTHSw0Enaoo26ioo5THi"
+        }
+      ],
+      "own_case": "VTLA medical-malpractice committee advocates argued on SB 536 that Virginia's cap—originating at $750,000 in 1976—has fallen far behind inflation and shortchanges catastrophically injured patients needing lifetime care.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdyBTat2uqQXJpYN8ocT-ASoca7_s4rz17zSBbxwz1S7ry7fPpzIaDytI98ZeSSvASXbB9ZIhktVH7XwmLCLHBqBtHRh9zSlHm_xamZUe0WItQ4MWDlgN3_KDgnNuXld1LatH9Ir3nTanj5YYwZTEdJhK9HUXQCd4SwpHN_k0IMkUa_KoE4UX7DNh3EzVcsKbOASforUKAz2-WHyY0vf7B",
+      "profile": "VA Trial Lawyers (VTL PAC) is the state political action committee of the Virginia Trial Lawyers Association, pooling contributions from plaintiff attorneys to donate to Virginia General Assembly candidates of both parties.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwETOGVVD6mSXKxQEAdAcEpRWuiTjItzn6-RoG9731_7KJIvAT4PWrWvFui9ZwoLZJBK7WSw0Q4_aok6tTfIRoQxJXRZXpAkMvoKHhOSxr4SQfdVeaj_UvKD5HSJorhKu4MZFTg6y8odMVGR7ySRWQT1aUzdxMSv13r4-VIgPT",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQr_Uu66UjNvm8D8CG_cIVuCC5FflO0eaAvMHFDrNKVK-dR3A15drVvDgNqX1hkHf1pUw1Zjhb2Q5Hs2Q0MhsfJIBNmiw7Kzc2zC5ikXS2ZYjVq-CfsqxU4rNDh6oQlucnkCGCpdoJ7y5bCB_9i7KFu6nuUCrWew==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2LYpsCEuulOBvor68kKhyaVXoJsL7IQx1PZq5BtM8Xy6AQ0hlC61ZuSPAuNkjequ04ygu-N0xE4VlEktMyH2J9FCEhKdOPw3odEQj6bsESkzMRFrFM3Yh6R1Ic87Y8hc2UiSRVnjPJiKs-mPOi1swAQUYi-GyTPuMI8SIp9DrPOV2yKR9pMhpWtB-7ju30B20rvt65k3M0DgwucI_zSK_dfP7"
+      ],
+      "public_debate": [
+        {
+          "point": "ATRA criticized the late-session SB 536 substitute as 'legislative whiplash' driven by the trial bar and warned higher caps would raise liability premiums and reduce patient access.",
+          "source_name": "American Tort Reform Association",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ1RDgwW3Yozt177QxjzGVYBa30v8GwgNCJR3QcNqmQaAQ52jbi27iJHxtbN6LZTwTZN-LDRqU8uHn2rASTTxeeRbtPLsRqL0FV7h6vp_VNpUFcKpQUsuAySa2AD2k_Sc8oNqrTiussUznZ14FrDDVPMkf"
+        },
+        {
+          "point": "Medical liability insurers, hospitals, and volunteer clinics opposed doubling the malpractice cap under SB 536, warning of higher premiums and physician shortages in high-risk and rural specialties.",
+          "source_name": "The Doctors Company",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC6bh-d2NCUaahArsgEGKdfy8JSryKusN5wxM1AEivntcuSfetl9NBwts7q8gwFK1DbE-YXnMfNaijyfMWrIKCPY67Dt79GdFWQwoTo6OHVszDSIbWTRFxdqRUNNMxg31UdD3UKDwVuVxpqXDqAAfyCFeGGIyRTqza3w512jy-C8f2pFLXLeLSlIFdAeUVfD8dPU5fSmzckTyn5drNceUOyNueLZ2l7B8Gi2bmH2qK-sZxfHN5yNOLGoujWExb1KynqBiF1GFZijg2WrruyzrSMk-HJiocwv1ixHfB2BHjTg=="
+        },
+        {
+          "point": "ATRF's 2026–2027 'Judicial Hellholes' report gave Virginia a Dishonorable Mention over plaintiffs' attorneys bringing healthcare claims under the Virginia Consumer Protection Act outside traditional malpractice caps.",
+          "source_name": "Times-News / American Tort Reform Foundation",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjHIMBiuxScSorJug0tPGt9n-PQTevUY3HD8goP5I6WB3L0JxC1QsoMdyh04LrKUKdQI-cmoNiTa0vmjtVr3ML0XX28bw79sxIqVpPtmAVwZZ8kMNKSMEo4Bow5OdBBNdNQyvbysrNrDofmGH0m1f9XzRVH9Seg0pm-JNDeIJG_vc8PsaTIoCBoq2DhCOuTrUJ"
+        }
+      ],
+      "va_stakes": "VTLA lobbies the Virginia General Assembly on civil tort liability, medical malpractice rules, auto insurance, workers' compensation, and consumer-protection claims—most prominently pushing in 2026 via SB 536 to raise Virginia's medical malpractice damages cap from $2.7 million toward $6 million and extend the statute of limitations before lawmakers replaced the cap hike with mandatory malpractice claims data reporting."
+    },
+    {
+      "behind": "EMILYs List, a Washington, D.C.-based national political organization funded by individual donors nationwide, operating federal PAC C00193433, affiliated super PACs, and 501(c)(4) affiliate EMILYs List Action (EIN 46-1067490).",
+      "funder_id": "funder-5015951e2f",
+      "gaps_or_uncertainty": "Verified that FEC C00193433 and IRS 501(c)(4) EMILYs List Action (46-1067490) correspond to EMILYs List. While EMILYs List published Nov. 4, 2025 announcements on its Virginia wins and was mentioned briefly in Virginia Scope (2024-05-20) and The 19th (2025-11-05), searches found no standalone 2024–2026 Virginia news features or Virginia-specific watchdog/forum threads examining EMILYs List's state-level spending.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "EMILYS List",
+      "news": [],
+      "own_case": "EMILYs List states that electing pro-choice Democratic women—including Governor Abigail Spanberger, Lieutenant Governor Ghazala Hashmi, and its 2025 House of Delegates slate—builds state governing majorities to defend reproductive freedom.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqRQ8RhyIVNspyFFsz_oH4RY1tDQeJh0EzREspwL6UAEXORUviF_yCZnqplC60vnptTAUi-oiUipSYgW5OCNo_vUWWaWfxx7KK7P_Lzg4Fa3fT2YnHs9wxbNGT5tkn5C-6on-EVz2ENOPtyQ_pl2QRqitzj7dsfXiWoAssvej1WcjjotLXx1XvgHtyk1-tJ2cPoTtDx__KMkyMq_mpfmqBtJfWF1C3",
+      "profile": "EMILYs List is a national political action committee and advocacy organization that recruits, trains, and finances Democratic women candidates who support abortion rights for federal, state, and local offices.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqMRhGg7Oa1pBeGq9sWOD1JHCKKQT1_pY98-jlOMWejQaAy9B1YCJVWz40v78wgwa46Zptkuwa3LD9pUAHuhpJusNcVz7PUI8b7YsHs1WQIQLVqlPIJZTrWyvfnbtMbFogKFz2NiCN-g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGojorysZU_PuoVWWUTETlEiJxOUWYjbFqQF_xFT7z5mD49XMoZatW3VLbx5VmezDnKu8RlZdTp-AElWS4rhfiPKgZKAG9egE5Cc14pAdlHu8M_1LbrzcXcIu5cHUCBGrANiqH8Pj2gPxwgl88Hrb03fDURFSJgufhjuCrsCU7e",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHNq0DoKOvqYdEoUE2gwtpdLzbMvW2jBMLQ2RfycQKCG-I1YBGVDPDuduyP-ZsVbHW_MI8wt-QiDk2ec2OEem-XmqwyIqtrtExnovX1BjaUJo2-Lq5n5xA2-2799LOuZUSL2-KRs_cH-nXhdk="
+      ],
+      "public_debate": [],
+      "va_stakes": "In Virginia's 2025 election cycle, EMILYs List backed Democratic gubernatorial winner Abigail Spanberger, lieutenant governor winner Ghazala Hashmi, and 10 women candidates who flipped House of Delegates seats, targeting Democratic state control to advance reproductive-rights protections in the General Assembly."
+    }
+  ]
+}

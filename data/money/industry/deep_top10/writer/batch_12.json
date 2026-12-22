@@ -1,0 +1,337 @@
+{
+  "batch": 12,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 106669,
+    "output_tokens": 35822,
+    "cache_read_tokens": 314671,
+    "total_tokens": 457162
+  },
+  "funders": [
+    {
+      "behind": "Nashville, Tennessee-based conservative 501(c)(4) organization led by Peter Bisbee (former executive director of the Republican Attorneys General Association) and linked to conservative legal networks associated with Leonard Leo; its underlying individual and corporate donors are not publicly disclosed under 501(c)(4) rules.",
+      "funder_id": "funder-a3e9d8a527",
+      "gaps_or_uncertainty": "As a 501(c)(4), First Principles Action does not publicly disclose its donors. The Kentucky 501(c)(3) charity FIRST PRINCIPLES INC (EIN 61-1233366, NTEE A33Z, arts/publishing) in the registry lead is an unrelated false positive. Public search results did not independently verify the Virginia committee ID PAC-14-00403 listed in the prompt against the Nashville 501(c)(4) founded around 2024-2025.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "First Principles Action",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO",
+          "summary": "WHRO reported that First Principles Action was among major out-of-state donors in Virginia's 2025 statewide elections, including contributing $250,000 to Attorney General Jason Miyares's reelection effort.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzkKBtvomvChnWFZ7eCzf8XY8vhopJd5EbNcZQjDVR-06yZXE028467k5l6PuZ1cXvaYQSIuzZb5fBqOe0Pgw66BkgOcPTqBPcpKXgp-nZ5cyGfvyMn_fMJ-8dP6JIznEpKCz-INC7YD1nTYUL-Ffor5maiCxy32iOTx8KJhsyzlri866PTZxh-pNwi2v64xOP1gB06PuzDsFHVumrX9Gm8HqeaY8="
+        },
+        {
+          "date": "2025-09-19",
+          "headline": "Republican AG Group Cuts Ties with Leonard Leo, Brings in $10.1 Million in First Half of 2025",
+          "outlet": "EXPOSEDbyCMD",
+          "summary": "Investigative reporting documented ties between former RAGA executive director Peter Bisbee's First Principles Action and Leonard Leo-linked conservative dark-money networks funding state attorney general races.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq-gDYEeNQKXsK0-gs1HxPL8UA9jCFWjn7Ejnqnw1q5IXBZ250Zx4BW8aDN6pJgxAdLa0KzDMXDB0euM6d5OCmEyLI968TXBl0WRr2Ru4FKuplWdaLWiAf2Q04BbXQbvZLU7YO0p9QLE0a7lWZnb0z5ogd5PE2PISn2UjDkWGNpIApkk7NMO27vc43ALPpsItPlowygCJVfc36QPhwQ57g5cEsJryNbDmM4w0Sm3hqb6RkoiW1-F2KTSUB"
+        },
+        {
+          "date": "2025-08-07",
+          "headline": "First Principles Action gives Katherine Robertson $1 million in AG race — 'Restrained in her approach to liability issues'",
+          "outlet": "1819 News",
+          "summary": "Reporting on First Principles Action's $1 million contribution in Alabama's attorney general race noted its focus on conservative legal policy and business liability issues.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyEs6ur82v9R0P1n5HXaTDmUBM_UlynS4STBIYw8AqXFfEWzh4FK2J0BSu1tbg-6aOMrR8EEHfsLawwll_tfskbLycC6IGAawR80ofBrhZ0sP2xXTOQVlbMI-BLFVGk_dB2_PE2sVNO14HG-rA089D1wA0kPhhMA388Ze1N4DyUHy6gKK2XZtIGvgVcygIrp6O1PVV-PgaiV-65a9Ii16wj2RPEO-_9ENpPTiqs0sa2snicefbD8uln4m79UX6QMKmgiuefA5_qwd2yA=="
+        },
+        {
+          "date": "2025-11-10",
+          "headline": "More dark money for Robertson in AG's race",
+          "outlet": "Alabama Political Reporter",
+          "summary": "Coverage detailed how First Principles Action, led by Peter Bisbee and tied to federal First Principles PAC, channeled undisclosed 501(c)(4) funds into state attorney general contests.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6l1THkLdVouf7Zqj5E8tiF-InbTPRcG27NuF7zmTgq53mIJJGXAhMeN8g7G1i0uFA08_5ce0JB8Z89MF1VLzm3hdKh0AsJdBFGVsyK4-0I7cVkz-fRJuq4SMdyLMhrtMZvITh6hFlG9hq_HHFSFtCaJOlyl5k8mbWlZ8LTcxKGu5xqh-n"
+        }
+      ],
+      "own_case": "Supporters and recipient campaigns describe First Principles Action-backed candidates as disciplined constitutionalists restrained on civil liability and focused on law-and-order enforcement, though First Principles Action itself does not publish a detailed Virginia policy platform.",
+      "own_case_url": "",
+      "profile": "First Principles Action, Inc. is a Nashville-based conservative 501(c)(4) advocacy group (affiliated with federal PAC First Principles PAC, C00893537) that channels undisclosed funds into state attorney general and conservative state-level elections.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrdDEAfF0gEkxZJGlsucyno0gqootiflWHoDT8PaxC39o_5FF1FGzr8Xr4g_SdjWrn2ycj_e1O0L858PA6KHcBJ5_w83LkQHdUaMzZ9IVFzXcJJQDhT_QemJQj",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQqL-llyDrWVhfhRPD1rCTfuKiZZ3ep_MOKUtyn39wAg5UU5LXeEazlpHePUeB5mIElx10HMispmP8-90jm69AhQVD_9FmGONgCok0u5J-CFBoSDuWVQZK3v2hRx4XpPh-tBMPBm4aLSr_zQNQHrn5Y97dcvyZA2PDQf4YFvlNpC8KxBdYeazI_8_uwwPQkQCsymB_-D3oCC0oo_E-ZUm17PZWgyk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn4-hFBoiohxBEoYvvdzpjYCibHwf1uDEWNJxbg7MdLFxdkXJAJDva853mdN_MUOlwzvIatFDoNqUPhYymHc7g0ne4vN1iq-HfGInHzX_-rIa87YUlri0vV0uUqscbGKKRhjHiv8_-ecxzUMe9Bkfoh7M7NFfG4pyE9-R6EG38AWrL0CmAgLBQjVFFXu1AFuyALKqtVFk="
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdogs such as Alliance for Justice describe First Principles Action as a 501(c)(4) \"dark money\" vehicle led by former RAGA director Peter Bisbee within a Nashville suite shared with other conservative funding groups to influence state legal races without disclosing donors.",
+          "source_name": "Alliance for Justice",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrdDEAfF0gEkxZJGlsucyno0gqootiflWHoDT8PaxC39o_5FF1FGzr8Xr4g_SdjWrn2ycj_e1O0L858PA6KHcBJ5_w83LkQHdUaMzZ9IVFzXcJJQDhT_QemJQj"
+        },
+        {
+          "point": "WHRO campaign finance reporting cited First Principles Action's $250,000 gift to Jason Miyares as part of heavy out-of-state spending driving Virginia's roughly $150 million 2025 statewide elections.",
+          "source_name": "WHRO",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQqL-llyDrWVhfhRPD1rCTfuKiZZ3ep_MOKUtyn39wAg5UU5LXeEazlpHePUeB5mIElx10HMispmP8-90jm69AhQVD_9FmGONgCok0u5J-CFBoSDuWVQZK3v2hRx4XpPh-tBMPBm4aLSr_zQNQHrn5Y97dcvyZA2PDQf4YFvlNpC8KxBdYeazI_8_uwwPQkQCsymB_-D3oCC0oo_E-ZUm17PZWgyk="
+        }
+      ],
+      "va_stakes": "Public disclosures and WHRO reporting document $250,000 in contributions from First Principles Action to Virginia Attorney General Jason Miyares's 2025 campaign and support for conservative Virginia PACs, reflecting broader conservative legal and law-enforcement priorities rather than a specific General Assembly industry bill."
+    },
+    {
+      "behind": "Leadership PAC of Virginia House Delegate Dan Helmer (Fairfax Station / Clifton, VA), former Campaigns Chair of the Virginia House Democratic Caucus; its federal filings aggregate individual and ActBlue contributions, while Helmer's broader political committees have drawn major support from Clean Virginia Fund, Win Virginia, labor unions (IBEW PAC, Mid-Atlantic Laborers' Political Education Fund, NOVA Area Labor Federation), and individual donors.",
+      "funder_id": "funder-5d4245d22a",
+      "gaps_or_uncertainty": "Full itemized Schedule A donor rankings specific to FEC IDs C00764274 (terminated 2020 hybrid PAC) and C00890939 (active 2025-2026 PAC) were not available in full through web summaries, so top corporate or industry donors directly inside Secure Progress itself (as distinct from Helmer's Delegate committees on VPAP) are only partially verified.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "SECURE PROGRESS",
+      "news": [
+        {
+          "date": "2026-12-11",
+          "headline": "Dan Helmer Joins Fairfax County Chairman's Race With Backing From Spanberger",
+          "outlet": "VPAP / VaNews",
+          "summary": "Virginia political roundups reported Delegate Dan Helmer's entry into the race for Fairfax County Board of Supervisors Chairman with endorsements from Governor Abigail Spanberger and local labor unions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuv-PYTohoPe5QOSDbgVa4wNFTQEnaeLzXJoREt_gGz4NdgUGxORwHB4yQqKt1QxR5qaTTTs-lqzgZVq8G5Sa1RPrfRfixBuYiG2zZo23BUKdQ9aV5RGA1GkB7XxmNtQUcqo8m-ECk0yPU1UI9sKoSHsB61ueGowOOk8EQgdO-2vo="
+        },
+        {
+          "date": "2026-02-24",
+          "headline": "How secure is Dan Helmer's promotion to Congress if redistricting takes place?",
+          "outlet": "State Navigate / Virginia Scope",
+          "summary": "Analysis examined how proposed 2026 Virginia congressional redistricting maps drew a Northern Virginia district anchored around Delegate Dan Helmer's home base before courts struck the maps down.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-7YX7QHZJJbnHEsBSie9iDKt289v3Jy7l0Cys5vctyqJEC8zlWs7XVV2SJRMUKbwSqUzEOcj0pbJWo5G4hSssYuRHbNBbQoM2rpRrLBR3rQzcqLJ2dXfEr7vuPedHY_35I1tY3YladX4wDJD89oW0l1wFIoCPZXj3HAWlK0mLvJJMWTWeV2Bs9aLHTRqvZekVK9oexnXVNRZevIyIm2TvXLARFeBB85L7"
+        },
+        {
+          "date": "2024-05-15",
+          "headline": "Opinion | The Post's choices in Northern Virginia's U.S. House primaries",
+          "outlet": "The Washington Post",
+          "summary": "The Washington Post profiled Dan Helmer's background as an Army veteran and Virginia House Democratic Caucus campaign chair during the crowded 2024 Democratic primary for Virginia's 10th Congressional District.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ57-7X5lU6VsznLtdYOyK9DmU06D0cxlRNZl3P7rJtU79N1H3Zp-AI_sEn7dFYJayADoe6JUJlF_rbELLCeZ5c7nV_JiD44CJvjqZfGDbJ3Fw7f_4R0nH3Zw4Kwcm136lZ2EsBnM07LJElTYWRO9XGXQyPqL-fH_KzRgamPl6mPBVVahfeyHM3fW52vgK3gwSeeqhQ5Q="
+        }
+      ],
+      "own_case": "Secure Progress states that it uses research-backed campaigning and voter contact to elect Democrats in competitive Virginia districts, protect abortion access, and address gun violence.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmpSbVxQ2afrVFke_eKBGgogLnG_P5sY9djFg9ig_RkaDvRnKf9PzkGKYhayVxoVeFrrxVLcIrXuD3Go747q6el4gYxnePLfPOXFS_P36EsDgNnw0D",
+      "profile": "Secure Progress is a federal and state leadership political action committee founded by Virginia Delegate Dan Helmer that raises and distributes funds for Democratic candidates and legislative campaign infrastructure in Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmpSbVxQ2afrVFke_eKBGgogLnG_P5sY9djFg9ig_RkaDvRnKf9PzkGKYhayVxoVeFrrxVLcIrXuD3Go747q6el4gYxnePLfPOXFS_P36EsDgNnw0D",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcIu50rLCqPhTXI98UCsRq3PeTMOBmJwNKyscW96jzdE3qYPTw6uedEHLorxUdU6U9Lp4CWmXcjfX6Xn-9IuLJ0dGZdy14QA09J2oQwNvfvF4HUcVdBk6zPrQ0l5em7P7mML20YQ53XIASsXyvPrB6P97BfEk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFAH0BQoLAwcHvaf_h0aY5xznDtFOTWXvFRpeJxfEy_G1p9OeQQEVbRKqC5wEbDN6TOMSLsBSET336kissLS8v9YZXOdRCQPsCXXfvuxBaNenWmiqf5Qza9IU6uE4_BPJv6mFPpLhbJkAjUPJXF3L3"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia Scope reported that redistricting critics accused Helmer of helping shape a 2026 mid-decade congressional map customized around his Northern Virginia base before the Virginia Supreme Court voided the map.",
+          "source_name": "Virginia Scope",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb9hUbVDr_i38CPcL00ZfvDCHFHRQRQFbb4MjpKAbivIKF4WbGs22tkHP8FMbvdIu3CdukYcg8MLq0S78FHdlEm7dpAo0qEhpy1k3SO8rLyaCCjwl3ziL_2iaTqpzEZzHviylTTCol8UaAUlEikj3cB0P1b2EoZ_86bW9nHv31MoFm9wknOdeg8DkFs3w="
+        },
+        {
+          "point": "The Washington Post reported on pre-primary harassment allegations raised by Loudoun County Democratic Committee members during Helmer's 2024 congressional race and his subsequent $15 million defamation lawsuit denying the claims as a political smear.",
+          "source_name": "The Washington Post",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHB4OaLq1g5DGpckYbUpnSubtj894WEufXiNVv8CBHYaJ3M8Dof6CkZsFz6IqX5xUbgQpXtUazM4p0I9esmm0gwsYAwjYSbN7VdVX27tv5PrtjhAZzpeNCJ8YznNniQAA0slmJFFc9bV4GtQdRh3FpNM8qtWltJwWObYxN3QjBIFXGvs3zc32zf9OSl8DZRDuSnhah"
+        }
+      ],
+      "va_stakes": "VPAP records show Secure Progress has directed over $587,000 to the Virginia House Democratic Caucus plus tens of thousands to individual Democratic General Assembly and statewide candidates, advancing Democratic caucus control and legislative priorities rather than a single corporate regulatory interest, while Helmer's broader committees receive substantial backing from Clean Virginia Fund and labor unions."
+    },
+    {
+      "behind": "Illinois-based distributed video gaming terminal and amusement machine operator (operating as J&J Ventures Gaming / J&J Gaming), majority-owned by global investment firm Oaktree Capital Management.",
+      "funder_id": "funder-9830f32133",
+      "gaps_or_uncertainty": "Direct news reporting naming J&J Ventures Gaming in Virginia concentrated around the 2024 General Assembly skill-games debate; its specific 2025-2026 Virginia campaign recipients beyond general VPAP lobbying records were not detailed in web search summaries.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "J and J Ventures Gaming LLC",
+      "news": [
+        {
+          "date": "2024-02-01",
+          "headline": "Virginia considers a major expansion of gambling by legalizing 'skill games'",
+          "outlet": "13NewsNow (Associated Press)",
+          "summary": "Associated Press reporting detailed how out-of-state gaming terminal operator J&J Ventures Gaming backed Senator Jeremy McPike's 2024 bill to legalize, tax, and regulate electronic skill games under Virginia Lottery oversight.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOFXNSiKrUTi4Xg6xtwHcgiL6BJDj0XOXOPfi4C7sv0ooSd1bzJ0eXLdiNqRdP0jkMHA8jJf3Xr97F-d-DlY5lCQVrCbdJ4O9yipwMNLljZ-X3_37yJR-FdOkm6P9jDGLXO0X-Acd6J1f_n_HjLh0L6Bs7Z1XnSD1KsBC_gmCsW2l0YYcjvOyoWq8lHW14srtrnVMrky7r7-fF37o6MX70u46pnEpSOkkGcVdVHfic3YZZUR9djiVFKN_LJDzHqKZQwZDME27gi7tAmLW3iLRE5upMjQPbGGI="
+        }
+      ],
+      "own_case": "J&J Ventures Gaming's general counsel Matt Hortenstine has publicly argued that Virginia should adopt a tightly regulated, state-monitored skill-game market with third-party oversight, age verification, and tax revenue rather than leaving gray-market machines unchecked or creating monopolies.",
+      "own_case_url": "",
+      "profile": "J and J Ventures Gaming LLC (J&J Gaming) is an Illinois-based route operator of video gaming terminals and amusement devices across multiple states that lobbies and contributes in Virginia around distributed gaming policy.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiazxcPk9AMh1OPmlRHfnh6mqh8-2c11RMS0mqh78M5dO8wtMc09CSQCMjwfNPu1BYmiO3kDqQD2CJBctH7g75LdSPfyh41KljBUHy-SAbweJxGM-zbw8LMIJqnZxQ-f1Npt4N4lkd4-wjO9DBflNHFW6jsx7i7APqHHTznXo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoCTjYYa5w5g6oFpcrWEHFdWYV5VxUA7xn_qSC7Dfbjr3YWTSGuzGYlBI99wNJTrnSGlNhEPtHoCFxITXLOIS7HL77POz4QKU_iz0tuaUOqKHV52PbMo57SLmh88BLM8Ro0BI3yN2hQFHxxHfKIddMe_xnwTBNVnGqy0I=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGnWpxDSVLDQhlLcI6-YSoBvFcf5nbkhu1LGDXhbwIrFUsPm9gl-yQfg24PeBV0psfjTxL2LP5cm9u_rYxIOfnrl272l1Un_3w5oKLzAcIesuUw6Gy-kS-Ws8dJw3QRzS7pZV-W7Wdr8nKpkZSS1aHWvbnb88="
+      ],
+      "public_debate": [
+        {
+          "point": "In Virginia skill-game threads on r/Virginia and r/rva, local commenters frequently criticize convenience-store skill games as unregulated, predatory neighborhood slot machines while debating small retailers' reliance on the machines and persistent legal loopholes.",
+          "source_name": "r/Virginia & r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq5jzoPyYGbe2IE5JssEe-8x3rNfMUkd6cc-2vEAX3yt_tkvWnzh6S8WdY34pSj-PqqomTq_REhNi_BB9RohLx_8wdoQOVzfS3ito51xos9R0j1MPBbJTOGoLppPjBE2Yfsxfa-9bkeQbt7ngXg4xaQbnaHP30Xu23i44MyABI2qljAby-6RJWNdT_uYDoV9eVoG8Tuxmx"
+        },
+        {
+          "point": "WVTF reporting noted ongoing clashes in Richmond among out-of-state terminal operators like J&J Ventures, skill-game manufacturer Pace-O-Matic, casino companies, and law enforcement and anti-gambling opponents warning about addiction and enforcement risks.",
+          "source_name": "WVTF",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_7B-xE878VMKd31q2t3Gro1THE808DJQ6rNdnD9FwillasBm1hwi7G4jsMeskhfZY1DRQ4PgKhmvl2He06UNyNOYllwgUCtWpJweeFPcQNtPEzpT-qfNleNXhJCx3rRNHt09nniuJo4uR3PzCP6_brFUj703udAD7-Lpn-fTCleuKHIkzrZNWqdAldF8Gn8lKtDsv48sMFZPfJuHd2V8oJfRdmTg="
+        }
+      ],
+      "va_stakes": "J and J Ventures Gaming has retained Richmond lobbyists (including Broad Street Group and Vogel Group) and supported Virginia General Assembly legislation to legalize, tax, and regulate electronic skill games under Virginia Lottery Board oversight so route operators can legally place terminals in Virginia retail venues."
+    },
+    {
+      "behind": "Virginia-based 501(c)(4) social welfare advocacy organization (EIN 85-1257540) led by Co-Executive Directors Rhena Hicks and Ryan O'Toole; under 501(c)(4) rules its individual donors are not publicly disclosed, though watchdogs and reporting note funding ties to progressive nonprofit hubs such as the Sixteen Thirty Fund.",
+      "funder_id": "funder-342bbd72af",
+      "gaps_or_uncertainty": "Because Freedom Virginia Inc. is a 501(c)(4) nonprofit, its underlying donors are not publicly itemized; the exact share of funding from Sixteen Thirty Fund versus other institutional or individual backers was not verified in search summaries. Although flagged as a PAC in the donor table, IRS records classify it as a 501(c)(4) social welfare group that also makes political contributions.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Freedom Virginia Inc.",
+      "news": [
+        {
+          "date": "2026-10-19",
+          "headline": "Freedom Virginia: APCo wants more from rural Virginia. What are they getting back?",
+          "outlet": "Cardinal News",
+          "summary": "Freedom Virginia Co-Executive Director Rhena Hicks argued in Cardinal News that Appalachian Power's proposed rate increases burden rural Virginia ratepayers without delivering promised rural infrastructure benefits.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfFJMLBtvHAaw_m3zqshQIs_KTbRVVfDISV-NGuBqztpfMi2rwEJEKQ6Z_tv4xPC47PVKnNOnu5Gr9Bna7BeXd0aq2CSUPSTcl49fUjBJhTF98P7wXxKFf5fVX7QKEdPWe5osPElLDI5SlAHZ94rT--xW8qoNW91XOzZhuC4vYcEfht4L5Bnacmuf_fTV3dWQ2XmWxZgLPhoMgqOa_OLqbU1PxTQFyhP3s3w=="
+        },
+        {
+          "date": "2026-05-19",
+          "headline": "Governor vetoes legislation to create prescription drug board",
+          "outlet": "Cardinal News",
+          "summary": "Cardinal News covered Freedom Virginia's push for a Prescription Drug Affordability Board and its response to executive veto battles over drug-pricing legislation.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwlSx31s3a1xUrm7CIA-S26j8rs70R2UM6bi5Mo5kpTVrB4hMqq_FAh08qdah29l2MAGd7TnVyJ9lQqIKjrUVxxXTYtCd_2miayBVlDVsNEw_s9gFeiVlUv1T4zv0L-jVvvc4Mt0UEaUmVjkLjCtE8-f9WFXU1UfuLiBvzfo-LNcfFubKNVgbm7stSqAF5b28RPs_b5ElnQQ=="
+        },
+        {
+          "date": "2026-02-14",
+          "headline": "Column: Prioritize hardworking Virginians over corporations",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Freedom Virginia Co-Executive Director Ryan O'Toole argued in a Richmond Times-Dispatch column for corporate tax fairness and family affordability measures in the General Assembly budget.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELmzjldsh0IT-3fo-YxwsAq9Bh-kWikLFE-2DQpEFP0bWS2O9q2ZONbocco8HyOHRpaziZlehflx5jf96QWJPJQaPweMG0wwzq1BTELJIhHlBy_Ax1M-Gjoux09GX1mH9uV_EJg8Lv9aaDMPxeZhds8Ncr6DVy9KrHEWXnQynAI27hPgv4ZrXsP-A8"
+        },
+        {
+          "date": "2026-01-08",
+          "headline": "Affordability advocate: Virginia government faces 'highly solvable problems' in 2026",
+          "outlet": "The Virginia Independent",
+          "summary": "An interview with Freedom Virginia leadership outlined the group's 2026 General Assembly agenda on paid family leave, prescription drug costs, housing, and consumer fee protections.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOz-jMAjCua4dbhP_9D9hK46yQsrTT4kT6bzEb8z6GQwFtKDB_AfvRTDRISU2dlqZ_HqE14cj_iqX06V2inuxPEKWreSF0YuMqySuKXyTzn4OvQyf_DVNJZKIfs45mAA-wvaBuCUokz8fKB-mBUbMJrJqecHYXMhR-ozlXxBKpbKDhCU6yLQ34227QWNyucr7zqwQx2MWVLlDI7dfqrJq18CJAIAx3jO2WKuTXKUELGGTOhLY="
+        }
+      ],
+      "own_case": "Freedom Virginia argues that Virginia lawmakers should lower household costs through paid family and medical leave, prescription drug upper payment limits, utility oversight, and consumer fee rules while closing corporate tax exemptions instead of relying on skill games.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk1CgaFQ-HSrsqcVcOceMsG8gYuIrJJM1GIHMZIfJPzuK0kUCpENgKl-oy9DB_1IVhF84_jXhRYbDGBs-6g515VJ31bI2tX3-F6K4f3pE8C5KG82PO",
+      "profile": "Freedom Virginia Inc. is a left-of-center Virginia 501(c)(4) advocacy and lobbying organization founded around 2020 that campaigns on economic security, family affordability, and consumer protection and contributes to aligned state political committees.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnWI8wvpokKz6jgf4Si0UXneWgWjWmLtbSPwIv2I82hC9uGFBmxBfQamIpG7H9RKaqP9UqnY5YUdTuvjbQ9iK4U9GvF9bcb801fInE7m-hzgvQKNqlA5m3yizEYNfvnX8KVktv7iuYR0tpul68sEPLmxCGaELz7ftmDA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtnuK02szQZ6H3W9gMnHAisr5KZ1DaS-3UnZrAtJEHAtFZUJluBRc6BSumD6jkFmuV6dxwlb5fNRHP0hHZC26_SNLUXKFykZjfhoF5VwnX0rsC9U33IOxVzJeSdJ38YKEUZBdUFhNsMv2d",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbKqCwnqcsRcRx8DX-Y7nh-zPq9PfoqdJMNS6rMOnLe7bQbpE2qtoAITdmpacHh9l8yMWZPIEy7YvdDJw5--zlH7LN91-LEH_adBrc2cihpF8W8Ooj8TyKkgtTpugIJZ-vNXfGyq-Wcz5hPLPeu1zMVg=="
+      ],
+      "public_debate": [
+        {
+          "point": "InfluenceWatch characterizes Freedom Virginia as a left-of-center dark-money-backed advocacy group aligned with labor unions such as SEIU Virginia Local 512 whose annual scorecards overwhelmingly reward Democratic lawmakers and oppose corporate tax cuts.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbKqCwnqcsRcRx8DX-Y7nh-zPq9PfoqdJMNS6rMOnLe7bQbpE2qtoAITdmpacHh9l8yMWZPIEy7YvdDJw5--zlH7LN91-LEH_adBrc2cihpF8W8Ooj8TyKkgtTpugIJZ-vNXfGyq-Wcz5hPLPeu1zMVg=="
+        },
+        {
+          "point": "In an October 2026 Cardinal News op-ed, Freedom Virginia Co-Executive Director Rhena Hicks challenged Appalachian Power rate hike proposals before state regulators, questioning what rural communities receive in return.",
+          "source_name": "Cardinal News",
+          "source_type": "op-ed",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfFJMLBtvHAaw_m3zqshQIs_KTbRVVfDISV-NGuBqztpfMi2rwEJEKQ6Z_tv4xPC47PVKnNOnu5Gr9Bna7BeXd0aq2CSUPSTcl49fUjBJhTF98P7wXxKFf5fVX7QKEdPWe5osPElLDI5SlAHZ94rT--xW8qoNW91XOzZhuC4vYcEfht4L5Bnacmuf_fTV3dWQ2XmWxZgLPhoMgqOa_OLqbU1PxTQFyhP3s3w=="
+        }
+      ],
+      "va_stakes": "Freedom Virginia lobbies the Virginia General Assembly and State Corporation Commission on Paid Family and Medical Leave, a Prescription Drug Affordability Board, \"Click to Cancel\" subscription rules, tax policy, opposing skill-game reliance, and opposing Appalachian Power rate increases, while donating to Democratic PACs and inaugural committees."
+    },
+    {
+      "behind": "Political action committee of the Virginia Dental Association (VDA), funded by voluntary contributions from member dentists and local dental societies (including top 2024-2026 donors Harshit Aggarwal, Southside Dental Society, Peter Cocolis, Cynthia Southern, and Niels Oestervemb).",
+      "funder_id": "funder-c58d43d344",
+      "gaps_or_uncertainty": "Full candidate-by-candidate disbursement totals for VDA PAC in 2024-2026 were not retrieved from VPAP, though its top contributors and legislative agenda are well documented.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Virginia Dental Political Action Committee (PAC 12-00253)",
+      "news": [
+        {
+          "date": "2026-02-02",
+          "headline": "Dentists say these Virginia bills will expand access. Hygienists say they risk patient harm.",
+          "outlet": "WHRO",
+          "summary": "WHRO reported on the clash between the Virginia Dental Association and dental hygienist organizations over VDA-backed SB 178 and HB 970 allowing certified dental assistants to perform supragingival scaling.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWYe_nhPUdDrDGIitXm3QoY40YH90hczd_oYxueXqJMbQDJA0ysP1x3OtoTAdObopPjpIyuK96DthOC6llh0di7pYrtyOJ49NkTn1sZpq6kgLkfPYHJbozlPSZZOZIX72tj71_kVBy7Fr1KctWLbwCwjZWFa7598RiAVSnc77BJWqmB_DnqUJ5NowAy78RIFRC3p9wnS4ILOCvlhUz3kXJAYm-NeV5nYytfNQZrMXDtLyeMOUNYKp1"
+        },
+        {
+          "date": "2025-08-09",
+          "headline": "There's a dental hygienist shortage in Virginia. And it won't end anytime soon.",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "The Richmond Times-Dispatch examined Virginia's structural dental hygienist shortage, training bottlenecks, and growing patient waitlists cited by VDA leadership in seeking legislative workforce changes.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkxjtv3eITyzdByqou1yZaGVJ7d0tN3HQhi7ApoyYQ0t5AVmR2DQpE9J789qVduBXOo8SD-TTRwFqN3bUrxOk5xKMf2K6YcpunthFurV4t8SSlo5YzfRLhv7eb37GRZe8889DluTsXEu6rs7GAFWTzFtdvl_58VAyEZKSdEBtRN3Xd-orTqCmKtLehKr1ykuLB_pY7ZQUOeIi-pfY="
+        }
+      ],
+      "own_case": "The Virginia Dental Association argues that allowing experienced dental assistants to receive certification for supragingival scaling and licensing qualified foreign-trained dentists as hygienists safely eases hygienist shortages and expands care access, especially in rural and Medicaid-served communities.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTaB4QjI5g42zRdcQg3A0mpePv4tq4x0GM_Qxf-BN295vSSw0B0zZNM8PefoQA_hScMNqIWE297G9396MBl6XptVYGysUOrsxlWL-c2UgWWjwRbldeCbtGlx31NAck7UaBya5z9PNU4A==",
+      "profile": "Virginia Dental Political Action Committee (VDA PAC, PAC-12-00253) is the bipartisan state political action arm of the Virginia Dental Association, representing Virginia dentists in General Assembly elections and healthcare regulation.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbroZYIQ2l_bcHKprOW8hqoGbpBtPunjD_rlU9ALSTZSKdS7dTFvJoHtaOPjLaU-pBGqazkcT64dMh4PZ35fuSbh_Q1w2Kn9E0PWZBzlDM9aiH0dYw",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwcHGXmAVmd30qhlIgk_GIUkyrjlQ3YyS796L6F2MejU0wnj9I-6UoegbD365-FDaaCz-WXvphBjQmDykkPW4Zyc5hGKJvnencBu0z-7Uyw3U7kYZJBVr-u613Gp7q4sfmxbCAlgcX4xahk4Af",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWYe_nhPUdDrDGIitXm3QoY40YH90hczd_oYxueXqJMbQDJA0ysP1x3OtoTAdObopPjpIyuK96DthOC6llh0di7pYrtyOJ49NkTn1sZpq6kgLkfPYHJbozlPSZZOZIX72tj71_kVBy7Fr1KctWLbwCwjZWFa7598RiAVSnc77BJWqmB_DnqUJ5NowAy78RIFRC3p9wnS4ILOCvlhUz3kXJAYm-NeV5nYytfNQZrMXDtLyeMOUNYKp1"
+      ],
+      "public_debate": [
+        {
+          "point": "The Virginia Dental Hygienists' Association and American Dental Hygienists' Association strongly opposed VDA-backed SB 178 and HB 970, calling dental assistant scaling \"risky shortcuts\" that bypass two-year accredited hygiene training and risk patient safety.",
+          "source_name": "Becker's Dental Review",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj3_81PVHuoBnSULw1H2OjWceANt2GEFFsiCsj80yTb5y6YOJNFX0zhIfQ0CdV8EydxuRoKwKyu014C_dc3rc8UIqmwGv4gfJPJJhYFfMTKQkWp-yk4By5SQY1C9UG2oArDq-eMI6_vc5V3P5ruXhjZBMFLANKwf8nTQTOWyd64s-gq3ag46SUlakTI3QVNpAkCfaXWfiNlTj7ZGsu9gjTFjYZM3wJV6Qv"
+        },
+        {
+          "point": "In state budget debates covered by the Richmond Times-Dispatch, dental advocates including VDA figures joined Virginia Health Catalyst and Delta Dental in opposing a proposed $2,000 annual cap on adult Medicaid dental benefits.",
+          "source_name": "Richmond Times-Dispatch",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0kKPTxdDelHOVF5jdnJUYM4S4cRdh67k6JyHzPvAm-Bvp6R-GwAMyXWrWiLU-tPfC2XhNKce9I_jjCusjsAz84_cZ2X6Ph7JV5MgCWiVKPhuKNHCIqalPZu5-2Rk0jPR3sSpRb3JQTxJGfRAY4iPzLHSetXX3olj1cBP5f8DblAs7es4JJxlSDUo="
+        }
+      ],
+      "va_stakes": "VDA and VDA PAC lobby the Virginia General Assembly on dental workforce and practice laws—successfully backing 2026 bills for dental assistant scaling certification (SB 178 / HB 970) and foreign-trained dentist hygiene licensure (SB 282 / HB 1036), supporting the 2024 interstate Dentist and Dental Hygienist Compact, defending adult Medicaid dental benefits, and opposing higher malpractice liability caps."
+    },
+    {
+      "behind": "Wholly owned operating and services subsidiary of Capital One Financial Corporation (NYSE: COF), a publicly traded bank holding company headquartered in McLean (Tysons), Virginia, with major campuses in Tysons and Goochland County (West Creek, Richmond region).",
+      "funder_id": "funder-ec447107a0",
+      "gaps_or_uncertainty": "Capital One's public political disclosures summarize Virginia lobbying and caucus contributions broadly, while bill-specific lobbying stances taken by Capital One Service, LLC inside General Assembly committees are less publicly detailed than its federal regulatory and consumer-litigation coverage.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "Capital One Service, LLC",
+      "news": [
+        {
+          "date": "2026-07-01",
+          "headline": "Capital One executive named head of VCU's board",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Steven DeLuca, Capital One Financial's vice president and head of state and local government affairs, was elected rector of the Virginia Commonwealth University Board of Visitors.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlz8ijO9GKlMmSi3tz1CwgUQCEDXNvuiEcPo17qVgWkiqeE2MAuJAZD8cOysoAzEquRPmum5nqqwtsfebGnVqmWBgmwkUz9F1cAxZEpbzZGc6hHDWR9VWrcBxbcDoR6piup3tHKPq9rACnBCBz5W_RIzjmuyN2YuGTmydu_2qZsvaC20Zo-YJIUJgkUTFZGagj0nZI58igoH3JSvvQKzynzw=="
+        },
+        {
+          "date": "2026-04-23",
+          "headline": "Judge approves $425 million Capital One settlement. Here's what customers should know.",
+          "outlet": "CBS News",
+          "summary": "A federal judge in the Eastern District of Virginia approved a $425 million settlement resolving class-action claims over interest rates paid to Capital One 360 Savings customers.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9II_GuQofV78w0kGA39yMhb9K6PNdBmHWJKsIql_HeDjy-Bu2uFK5oyRtwM4TBInrZD4LCzifp-gkLDqx0K53mesE1OzcjZXE5Nxieq7v13IBMwqvm20nLwxrxMuflm1c0H_p4KMDt6ZR9dTYeWI1zZLIXt6ZmU0cAwnR-Z12VrHsNf4kpFv4h9Idc8SCSjS1mA=="
+        },
+        {
+          "date": "2024-08-01",
+          "headline": "Virginia lawmakers hail Capital One amid merger review",
+          "outlet": "Punchbowl News",
+          "summary": "Virginia Senators Mark Warner and Tim Kaine joined bipartisan state delegation members in writing federal regulators to highlight Capital One's Virginia economic footprint during review of its $35.3 billion Discover acquisition.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWp2yciwbm8m2Zhzr0beQvHV3MRW1x_XUhDoLkXrSv_nS4G_nbpv6n4vU6KPVxJB01lbVBV5w-t7BNCaup58naXr2rt2MB1Tsgkd3P82CmzGgFBwBGJ9wfPTc2KqMcT1n-kguZ7jERCXftVS2-F9152NPxoDbzRuuVziPkzesMdg-1uwjBlN_OjKc="
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "Patrick Crotty on Capital One and Forced Arbitration",
+          "outlet": "Corporate Crime Reporter",
+          "summary": "Reporting highlighted criticism of Capital One's late-2026 retail banking forced arbitration clause and class-action waiver requiring mailed written opt-outs to a Richmond, Virginia address.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_In63DsgPn3TjQYgIolQJQCM8xj9b2x8FtD92j8WWsYC8HWwTULtRv8wfRKd_HFfHZEUbij2NAfwG12DiJItWBh04ValsLQLU8RmN4D5X_-rDKaUxpA8ts-_7CDO_GDSXMd3jcwDAThweCyxpAKNoCFOJAfBrL4TtwEe-vQp33zFOVZE9K9n0NcjTmRUVSoee0URfY9Fw0e9Fsg=="
+        }
+      ],
+      "own_case": "Capital One states that its Government and Policy Affairs Group engages across party lines to support economic growth, sound banking policy, and competitive financial services while emphasizing its role as a major Virginia employer.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWZD4CCpNxiR89x16z1qVDLttOsDaZQkrwGpxOxYHBeSAEEGNSjLA5uP-jq6hsgIR8D0IK5j9rFT13wNvkzKcVhqz5zwZfWhjw-B_PNm0T_DJRFau84upgcURUzc5hhCxaGf1DagSitGvsyKV-BD6V1QsZT-DKqNh-T3_KgjrhraUlLbBGoQ==",
+      "profile": "Capital One Service, LLC is the corporate services subsidiary of McLean-based Capital One Financial Corporation, one of Virginia's largest private employers and a major national bank and credit card issuer.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWZD4CCpNxiR89x16z1qVDLttOsDaZQkrwGpxOxYHBeSAEEGNSjLA5uP-jq6hsgIR8D0IK5j9rFT13wNvkzKcVhqz5zwZfWhjw-B_PNm0T_DJRFau84upgcURUzc5hhCxaGf1DagSitGvsyKV-BD6V1QsZT-DKqNh-T3_KgjrhraUlLbBGoQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWp2yciwbm8m2Zhzr0beQvHV3MRW1x_XUhDoLkXrSv_nS4G_nbpv6n4vU6KPVxJB01lbVBV5w-t7BNCaup58naXr2rt2MB1Tsgkd3P82CmzGgFBwBGJ9wfPTc2KqMcT1n-kguZ7jERCXftVS2-F9152NPxoDbzRuuVziPkzesMdg-1uwjBlN_OjKc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdQ9tnIKKto-8QFhHSjAlFV0dIU8ntI6KYlURmoKKkKvwUtNBwoGBj_iomldLr9fxVUE6VYvBVykCpQu8FTtu4vlLRSsQ9Z6il1NP-vu0or1a3Wq-UrG7S-Ad9YtvTFJfap1HzbXc5jRKdxqaMZf-SFR7ZLH7OsykO9e9HzvLLEzSKyxe60e79zZqVLeUl4SEvIoeWPQCfS3XyvfpHXzfd9aVzwLaZXQrFdy3ANs_tfVGin9V1rMyCdMs="
+      ],
+      "public_debate": [
+        {
+          "point": "The National Consumer Law Center criticized Capital One's late-2026 forced arbitration and class-action waiver for retail bank accounts, noting customers lack an online opt-out and must mail written notices within 30 days to a Richmond, Virginia P.O. Box.",
+          "source_name": "National Consumer Law Center",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz5iF-H7AqZrHtpQsuhDdcpB2vW2P_Z7Nad4NaZ5T-StGp3KDaqNGw1CGtONIldlGdYlmY3AS1K88tH1-7fQAD3Sj83oOAxk6rK799I9ZOGkrJV7dRLF6u4tDEydMtZW5ROLZVvl-gGwu9eOfOmt0BO6dCwHcjASCsi2zOv2V_X9M5f7SLZw4wpHsSP1dyT1_ABdRNIon-nJvnXBV7Dyg="
+        },
+        {
+          "point": "Northern Virginia residents on r/nova have debated Capital One's Tysons campus expansion and return-to-office mandate, including traffic congestion on peak weekdays and company plans for a roughly 1,000-space parking structure near the Silver Line.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9si6Lv26B9B0y7SM0gt6KDcNNsE_JQQXJg_WR0PDKndJgWxz7FScL6RZ-LEjmHrjBJfOYSqvxqwD_yXZI_I8SjwmoQlgUFM0r4uIF7Com7TDVM3OhQ_N0UVmcyezinoLjqTsppI4-l1u07JUudCRw_2yalKKRn9I8_AJkM14_1tqNN0drIvkq8LNRtCZ7BB03JAzf"
+        }
+      ],
+      "va_stakes": "Capital One maintains registered Virginia lobbyists monitoring state banking, corporate tax, consumer credit, and bank-account garnishment laws (including 2026 HB 601 / SB 301), while Virginia's congressional delegation cited its McLean and Richmond footprint when backing its $35.3 billion Discover acquisition."
+    }
+  ]
+}

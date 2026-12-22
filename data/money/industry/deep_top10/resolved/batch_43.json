@@ -1,0 +1,222 @@
+{
+  "batch": 43,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 95039,
+    "output_tokens": 27396,
+    "cache_read_tokens": 244577,
+    "total_tokens": 367012
+  },
+  "funders": [
+    {
+      "behind": "Swedish Match North America LLC, a wholly owned subsidiary of Philip Morris International (PMI), which acquired Swedish Match in late 2022; operates a federal PAC (Swedish Match North America LLC PAC) and Virginia lobbying/political giving tied to its Richmond presence.",
+      "funder_id": "funder-d5d264a15b",
+      "gaps_or_uncertainty": "Itemized 2024–2026 Virginia General Assembly bill-level lobbying disclosures and the exact split between corporate and PAC disbursements in Virginia were not retrieved beyond VPAP registration and federal/state summaries.",
+      "industry": "tobacco-cannabis",
+      "kind": "business",
+      "name": "Swedish Match",
+      "news": [
+        {
+          "date": "2026-02-04",
+          "headline": "PMI to close Richmond office, cut 135 positions at that site",
+          "outlet": "CSP Daily News",
+          "summary": "Philip Morris International announced the closure of Swedish Match's Richmond, Virginia office and the elimination of 135 positions following its acquisition of the oral nicotine pouch maker.",
+          "url": "https://www.cspdailynews.com/tobacco/pmi-close-richmond-office-cut-135-positions-site"
+        },
+        {
+          "date": "2026-06-30",
+          "headline": "FDA Authorizes Modified Risk Claims for ZYN Nicotine Pouches",
+          "outlet": "U.S. Food and Drug Administration",
+          "summary": "The FDA granted modified risk tobacco product orders to Swedish Match USA for 20 ZYN nicotine pouch products, allowing claims of reduced risk of smoking-related diseases compared to cigarettes.",
+          "url": "https://www.fda.gov/tobacco-products/ctp-newsroom/fda-authorizes-20-zyn-nicotine-pouches-be-marketed-specific-modified-risk-claim"
+        }
+      ],
+      "own_case": "Swedish Match and parent Philip Morris International maintain that smoke-free oral nicotine pouches such as ZYN offer adult tobacco users a lower-risk alternative to combustible cigarettes and should be regulated and taxed distinctly from cigarettes.",
+      "own_case_url": "",
+      "profile": "Swedish Match is a tobacco and oral nicotine manufacturer best known for ZYN nicotine pouches and smokeless tobacco products, operating in the U.S. as a subsidiary of Philip Morris International. Its North American corporate presence has been anchored in Richmond, Virginia.",
+      "profile_sources": [
+        "https://www.pmi.com/media-center/press-releases/press-details/?newsId=27856",
+        "https://www.vpap.org/committees/145307/swedish-match/",
+        "https://lis.virginia.gov/bill-details/20261/HB1449/text/HB1449"
+      ],
+      "public_debate": [
+        {
+          "point": "Truth Initiative and allied public health groups oppose flavored oral nicotine pouches like ZYN in regulatory comments and lawsuits, arguing they appeal to youth and drive nicotine addiction.",
+          "source_name": "Truth Initiative",
+          "source_type": "watchdog",
+          "url": "https://truthinitiative.org/press/press-release/public-health-groups-pediatricians-and-parents-sue-fda-over-policy-allowing"
+        },
+        {
+          "point": "Action on Smoking and Health reports that Philip Morris International's acquisition of Swedish Match has driven an expansion of state-level lobbying over oral nicotine pouch definitions, flavor bans, and taxation.",
+          "source_name": "Action on Smoking and Health (ASH)",
+          "source_type": "watchdog",
+          "url": "https://ash.org/tobacco-money/"
+        }
+      ],
+      "va_stakes": "Registered as a Virginia lobbying client, Swedish Match and parent PMI engage on Virginia General Assembly legislation governing tax definitions and local tax authority for tobacco and alternative nicotine products (such as HB 1449 and HB 1572) as well as Virginia ABC retail tobacco permitting rules."
+    },
+    {
+      "behind": "Quantum Leap Research, LLC, a privately held defense contractor under the Quantum Leap corporate platform (backed by a strategic investment from private equity firm The Carlyle Group), founded and led by CEO and president James E. \"Jim\" Miller.",
+      "funder_id": "funder-fd87d0b8ec",
+      "gaps_or_uncertainty": "No Virginia state lobbying registration or specific General Assembly bill focus was found in public sources; public reporting does not document any direct state procurement contracts alongside its federal DoD awards.",
+      "industry": "defense-contracting",
+      "kind": "business",
+      "name": "Quantum Leap Research",
+      "news": [
+        {
+          "date": "2026-06-02",
+          "headline": "Virginia Tech board elects Miller as new rector",
+          "outlet": "Cardinal News",
+          "summary": "The Virginia Tech Board of Visitors unanimously elected Quantum Leap Research founder and CEO Jim Miller as board rector for 2026–27 following board leadership changes under Gov. Abigail Spanberger.",
+          "url": "https://cardinalnews.org/2026/06/02/virginia-tech-board-elects-miller-as-new-rector/"
+        },
+        {
+          "date": "2026-11-09",
+          "headline": "Quantum Leap's 2026 Growth and National Security Leadership Earn Four Major Industry Recognitions",
+          "outlet": "Morningstar (PR Newswire)",
+          "summary": "Leesburg-based Quantum Leap Research was named Government Contractor of the Year ($25M–$75M) at the 2026 Greater Washington Government Contractor Awards.",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261109dc92748/quantum-leaps-2026-growth-and-national-security-leadership-earn-four-major-industry-recognitions"
+        }
+      ],
+      "own_case": "Quantum Leap Research states that it bridges private-sector technology innovation and public-sector national security needs across space, cyber, and maritime missions, while CEO Jim Miller has framed his Virginia Tech Board of Visitors leadership around advancing university research.",
+      "own_case_url": "https://www.ql-research.com/domains",
+      "profile": "Headquartered in Leesburg, Virginia, Quantum Leap Research is a defense and national security contractor developing applied research, prototyping, and technical capabilities across space, cyber, and maritime domains, primarily for the U.S. Department of Defense.",
+      "profile_sources": [
+        "https://www.quantumleap.com/",
+        "https://www.highergov.com/awardee/quantum-leap-research-llc-162174258/",
+        "https://www.transparencyusa.org/va/contributors?cycle=2025-election-cycle&page=6&type=entities"
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific Virginia General Assembly legislation or state procurement contract is documented in public sources for Quantum Leap Research; the firm and CEO Jim Miller have contributed to Virginia statewide and federal campaigns, and Miller was appointed by Gov. Glenn Youngkin to the Virginia Tech Board of Visitors in July 2024 and elected board rector in June 2026."
+    },
+    {
+      "behind": "Statewide trade association of private and nonprofit residential behavioral health, psychiatric, and substance-use treatment providers operating facilities in Virginia (VARTP).",
+      "funder_id": "funder-ff43d37f09",
+      "gaps_or_uncertainty": "VARTP's full member list, specific 2024–2026 bill-by-bill lobbying positions, and direct journalistic coverage in Virginia news outlets were not found in public search results.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Virginia Association of Residential Treatment Providers",
+      "news": [],
+      "own_case": "VARTP states that it unites residential treatment programs to strengthen Virginia's behavioral health system through coordinated, solutions-focused legislative advocacy and practical support for providers.",
+      "own_case_url": "https://vartp.org/",
+      "profile": "The Virginia Association of Residential Treatment Providers (VARTP) is a statewide trade association representing residential behavioral health and substance-use treatment programs in Virginia. It coordinates legislative advocacy, regulatory engagement, and provider collaboration across the Commonwealth.",
+      "profile_sources": [
+        "https://vartp.org/",
+        "https://www.vpap.org/lobbying/lobbyist/437613-carter-tennyson-whitelow/",
+        "https://vamedicaid.dmas.virginia.gov/bulletin/behavioral-health-services-redesign-implementation-dates"
+      ],
+      "public_debate": [
+        {
+          "point": "JLARC evaluations of Virginia's psychiatric system have urged lawmakers and DBHDS to re-evaluate youth and intensive residential care networks, including developing stronger private psychiatric hospital, crisis stabilization, and PRTF networks to relieve state facilities.",
+          "source_name": "Virginia Joint Legislative Audit and Review Commission (JLARC)",
+          "source_type": "watchdog",
+          "url": "https://jlarc.virginia.gov/pdfs/reports/Rpt584.pdf"
+        }
+      ],
+      "va_stakes": "Registered as a Virginia lobbying client and active contributor to General Assembly legislators and caucuses, VARTP lobbies on Virginia Medicaid (DMAS) reimbursement rates and managed care structures for Psychiatric Residential Treatment Facilities and Addiction and Recovery Treatment Services, DBHDS facility licensing rules (12VAC35-105), and state budget funding for residential care capacity and behavioral health redesign."
+    },
+    {
+      "behind": "Virginia Society of Certified Public Accountants Political Action Committee (VSCPA PAC), the state PAC of the Virginia Society of Certified Public Accountants, funded by member CPAs across Virginia.",
+      "funder_id": "funder-04dc6a4e03",
+      "gaps_or_uncertainty": "Specific 2024–2026 itemized dollar amounts contributed by VSCPA PAC to individual legislators were not retrieved beyond its VPAP profile and stated contribution criteria.",
+      "industry": "finance-insurance",
+      "kind": "association",
+      "name": "VA Society of CPAs",
+      "news": [
+        {
+          "date": "2025-02-18",
+          "headline": "Virginia becomes second state to pass new CPA pathways legislation",
+          "outlet": "CFO Dive",
+          "summary": "The Virginia General Assembly unanimously passed VSCPA-backed HB 2042 and SB 1042, making Virginia the second state to enact an alternative CPA licensure pathway beyond the 150-credit-hour rule.",
+          "url": "https://www.cfodive.com/news/virginia-becomes-second-state-new-cpa-pathways-legislation-accountant-accounting/740247/"
+        },
+        {
+          "date": "2025-03-03",
+          "headline": "Virginia Lawmakers Pass Legislation Introduced at the Request of the VSCPA to Support More Pathways to Become a CPA",
+          "outlet": "Virginia Society of Certified Public Accountants",
+          "summary": "The VSCPA announced General Assembly passage of its priority legislation establishing a bachelor's degree plus two years of experience pathway to CPA licensure and streamlining out-of-state practice mobility.",
+          "url": "https://www.vscpa.com/news/a0b48aef-93be-48e0-b8f7-00fc75228a8b:virginia-lawmakers-pass-legislation-introduced-at-the-request-of-the-vscpa-to-support-more-pathways-to-become-a-cpa"
+        }
+      ],
+      "own_case": "The VSCPA argues that alternative CPA licensure pathways address accounting workforce shortages without lowering professional standards, and that rolling federal tax conformity and permanent Pass-Through Entity Tax rules provide predictability while opposing sales taxes on professional services.",
+      "own_case_url": "https://www.vscpa.com/vscpa-pac",
+      "profile": "Founded in 1981 as the political arm of the Virginia Society of Certified Public Accountants, the VSCPA PAC supports Virginia state legislative and local candidates aligned with the accounting profession based on committee assignments, business scorecards, and member recommendations.",
+      "profile_sources": [
+        "https://www.vscpa.com/vscpa-pac",
+        "https://www.vpap.org/lobbying/client/148750-va-society-of-certified-public-accountants/",
+        "https://lis.virginia.gov/bill-details/20251/SB1042"
+      ],
+      "public_debate": [
+        {
+          "point": "Fiscal analysts at The Commonwealth Institute examine Virginia's pause in rolling federal tax conformity around major federal tax bills (H.R. 1), highlighting the state revenue costs of automatically conforming to federal tax breaks.",
+          "source_name": "The Commonwealth Institute for Fiscal Analysis",
+          "source_type": "watchdog",
+          "url": "https://thecommonwealthinstitute.org/tci_research/virginia-tax-conformity-debate-time-to-reexamine/"
+        }
+      ],
+      "va_stakes": "VSCPA and its PAC lobby the Virginia General Assembly on CPA licensure and title rules (passing 2025's HB 2042/SB 1042 creating an alternative licensure pathway effective Jan. 1, 2026, and 2026's HB 870/SB 605 establishing Inactive and Emeritus statuses), preserving an independent Virginia Board of Accountancy, making the Pass-Through Entity Tax (PTET) permanent, maintaining rolling income tax conformity, and opposing sales taxes on professional services."
+    },
+    {
+      "behind": "Deloitte Consulting LLP (the consulting arm of Deloitte LLP, part of the Deloitte Touche Tohmatsu Limited network), operating a Government & Public Services hub in Arlington, Virginia, alongside the affiliated Deloitte Political Action Committee.",
+      "funder_id": "funder-45865ba018",
+      "gaps_or_uncertainty": "KFF Health News and Fortune noted that current Virginia Medicaid eligibility contract totals and change orders were omitted from public comparisons; whether the batch PAC flag reflects Deloitte's federal PAC or state-level corporate/entity disbursements (such as the Spanberger Inaugural Committee) is not disambiguated in the batch list. Primary industry uses law-lobbying ('management consultants') for Deloitte Consulting LLP, though its Arlington hub heavily serves government IT contracting.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Deloitte Consulting",
+      "news": [
+        {
+          "date": "2024-06-24",
+          "headline": "Medicaid for Millions in America Hinges on Deloitte-Run Systems Plagued by Errors",
+          "outlet": "KFF Health News",
+          "summary": "KFF Health News investigated Deloitte-built state Medicaid eligibility systems—including Virginia's long-standing system, for which current contract figures were omitted—documenting software errors affecting enrollees nationwide.",
+          "url": "https://kffhealthnews.org/health-industry/medicaid-deloitte-run-eligibility-systems-plagued-by-errors/"
+        }
+      ],
+      "own_case": "Deloitte maintains that its public-sector teams work as implementation partners helping state agencies modernize legacy eligibility, health, and workforce systems under state policy frameworks.",
+      "own_case_url": "",
+      "profile": "Deloitte Consulting LLP is the management and technology consulting arm of Deloitte, with a major Government & Public Services hub in Arlington, Virginia. It provides IT systems integration, implementation, and advisory services to commercial clients and federal and state government agencies.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/280644-deloitte-consulting/",
+        "https://www.vpap.org/donors/280644-deloitte-consulting/",
+        "https://rga.lis.virginia.gov/Published/2017/RD629"
+      ],
+      "public_debate": [
+        {
+          "point": "Reporting on Deloitte's Medicaid eligibility contracts across roughly 25 states noted that exact current contract figures and change-order data for Virginia were uniquely omitted or restricted compared to other states.",
+          "source_name": "Fortune",
+          "source_type": "news-analysis",
+          "url": "https://fortune.com/2024/09/05/deloitte-medicaid-systems-cost-eligibility/"
+        }
+      ],
+      "va_stakes": "Registered as a Virginia lobbying client (via Hancock Daniel & Johnson PC) and donor to state committees including $25,000 to the Spanberger Inaugural Committee and $5,000 to United for Virginia's Future PAC, Deloitte Consulting holds major Virginia state IT and public-sector contracts—including building DSS's Virginia Case Management System (VaCMS), serving as Integrated Services Solution contractor for DMAS's Medicaid Enterprise System, operating under VITA statewide IT contracts, and providing Virginia Employment Commission call-center support."
+    },
+    {
+      "behind": "K-VA-T Food Stores, Inc., a privately held, family- and employee-owned regional supermarket chain headquartered in Abingdon, Virginia, operating Food City stores and affiliated with the K-VA-T Food Stores Inc. FoodPAC.",
+      "funder_id": "funder-8957655708",
+      "gaps_or_uncertainty": "No registered Virginia lobbying filings or itemized 2024–2026 campaign disbursements beyond Del. Israel O'Quinn and federal FoodPAC filings were retrieved in detail; specific company positions on Virginia grocery tax or retail bills were not documented in retrieved public statements.",
+      "industry": "retail-hospitality",
+      "kind": "business",
+      "name": "K-VA-T Food Stores, Inc.",
+      "news": [
+        {
+          "date": "2024-12-23",
+          "headline": "Food City Agrees to $8.5 Million Settlement Over Opioid Distribution Claims",
+          "outlet": "WBIR (DOJ announcement)",
+          "summary": "K-VA-T Food Stores (Food City) agreed to pay $8.488 million to the federal government and $78,621 split between Virginia and Kentucky Medicaid programs to resolve False Claims Act allegations over pharmacy opioid dispensing.",
+          "url": "https://www.wbir.com/article/news/national/food-city-settlement-over-opioid-accusations/51-23f2f536-751c-4ae3-b6dd-33b5bf67cd68"
+        }
+      ],
+      "own_case": "K-VA-T Food Stores has not published a dedicated Virginia legislative advocacy platform in retrieved sources, though company executive and Del. Israel O'Quinn frames his dual role around Southwest Virginia economic development and energy/commerce policy.",
+      "own_case_url": "",
+      "profile": "K-VA-T Food Stores, Inc. is a privately held grocery and pharmacy retailer operating Food City supermarkets across Southwest Virginia, Tennessee, Kentucky, Georgia, and Alabama from its headquarters in Abingdon, Virginia.",
+      "profile_sources": [
+        "https://www.foodcity.com/community/news/1385/?backpgnum=1",
+        "https://www.vpap.org/candidates/37531/top_donors/",
+        "https://www.justice.gov/archives/opa/pr/food-city-agrees-pay-over-8m-settle-false-claims-act-allegations-related-opioid-dispensing"
+      ],
+      "public_debate": [],
+      "va_stakes": "K-VA-T is closely tied to Southwest Virginia's legislative delegation—contributing tens of thousands of dollars cumulatively (including $10,000 in the 2025 cycle) to Del. Israel O'Quinn (R-44th), who serves as Deputy House Republican Leader on the Commerce and Energy and Rules committees while working full-time as K-VA-T's Director of Strategic Initiatives—and holds retail and pharmacy regulatory stakes in Virginia's 1% grocery sales tax and controlled-substance dispensing compliance (paying part of a $78,621 VA/KY Medicaid share in a Dec. 2024 federal False Claims Act settlement)."
+    }
+  ]
+}

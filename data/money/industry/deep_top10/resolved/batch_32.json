@@ -1,0 +1,280 @@
+{
+  "batch": 32,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 88171,
+    "output_tokens": 25875,
+    "cache_read_tokens": 328520,
+    "total_tokens": 442566
+  },
+  "funders": [
+    {
+      "behind": "Associated Distributors, LLC (established in 2006) is the Virginia operating subsidiary of Breakthru Beverage Group, a privately held North American alcohol wholesaler formed in 2015 by the merger of Wirtz Beverage Group (Wirtz family) and Charmer Sunbelt Group (co-chaired by Charles 'Charlie' Merinoff).",
+      "funder_id": "funder-3e4cc6cba6",
+      "gaps_or_uncertainty": "Breakthru Beverage Group is privately held by the Wirtz and Merinoff families; exact ownership shares of the Virginia LLC and specific 2025-2026 General Assembly bill positions taken directly by Breakthru (separate from trade associations such as the Virginia Spirits Association and Virginia Beer Wholesalers Association) were not detailed in public news coverage.",
+      "industry": "alcohol",
+      "kind": "business",
+      "name": "Associated Distributers, LLC DBA Breakthru Beverage Virginia",
+      "news": [
+        {
+          "date": "2024-04-29",
+          "headline": "Virginia Gov. Glenn Youngkin names Dale Farino to lead state ABC Authority",
+          "outlet": "Augusta Free Press",
+          "summary": "Governor Glenn Youngkin appointed Dale Farino, a former Breakthru Beverage Virginia executive, to lead the state-run Virginia Alcoholic Beverage Control Authority.",
+          "url": "https://augustafreepress.com/news/virginia-gov-glenn-youngkin-names-dale-farino-to-lead-state-abc-authority/"
+        }
+      ],
+      "own_case": "Breakthru Beverage Virginia and allied spirits and beer wholesale groups state that Virginia's three-tier distribution model and strict ABC compliance rules support an orderly, regulated beverage market across retail and hospitality accounts.",
+      "own_case_url": "https://www.breakthrubev.com/locations/virginia",
+      "profile": "Associated Distributors, LLC, doing business as Breakthru Beverage Virginia, is a wholesale distributor of wine, beer, spirits, and non-alcoholic beverages operating facilities in Roanoke, Sandston, and Virginia Beach. Its leadership has been active in state industry groups, including Breakthru Beverage Virginia executive Bob Kovalcheck serving as Board President of the Virginia Spirits Association.",
+      "profile_sources": [
+        "https://www.vpap.org/lobbying/client/112192-breakthru-beverage-virginia/",
+        "https://www.vpap.org/lobbying/client/112192-breakthru-beverage-virginia/",
+        "https://drinks-intel.com/news/breakthru-beverage-group-founder-rocky-wirtz-dies/"
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters examining Virginia ABC governance questioned leadership transitions between major industry wholesalers like Breakthru Beverage Virginia and top posts at the state-run alcohol authority.",
+          "source_name": "Substack commentary on Virginia ABC",
+          "source_type": "news-analysis",
+          "url": "https://stevenunlimited.substack.com/p/americas-regulatory-crisis-virginia"
+        }
+      ],
+      "va_stakes": "According to VPAP lobbying disclosures, Associated Distributors/Breakthru Beverage Virginia tracks General Assembly legislation affecting Virginia Alcoholic Beverage Control (ABC) statutes, alcohol taxation, wine and beer franchise laws, and three-tier distribution rules. Because Virginia is a control state where Virginia ABC runs wholesale and retail sales of distilled spirits, Breakthru distributes wine and beer in the open tiers while brokering spirits with the state authority."
+    },
+    {
+      "behind": "Troutman Pepper Hamilton Sanders LLP (formed by the 2020 merger of Troutman Sanders and Pepper Hamilton, and later merged with Locke Lord to form Troutman Pepper Locke) is a corporate law firm whose affiliated federal PAC (FEC C00311142, now Troutman Pepper Locke LLP Political Action Committee, Inc.) and lobbying arm Troutman Strategies are funded by firm partners and personnel.",
+      "funder_id": "funder-0bf3a84edf",
+      "gaps_or_uncertainty": "The FEC registry lead (C00311142) is verified and corresponds to the firm's federal PAC, renamed Troutman Pepper Locke LLP Political Action Committee, Inc. after its merger with Locke Lord. Aside from Loudoun County's February 2024 contract clarification and VPAP lobbying disclosures, 2024-2026 Virginia news coverage largely referenced the firm in pro bono litigation rather than state lobbying disputes.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Troutman Pepper Hamilton Sanders LLP",
+      "news": [],
+      "own_case": "Troutman Strategies states that it represents corporate, municipal, and association clients before Virginia's executive and legislative branches and advises organizations on PAC governance, compliance, and campaign-finance law.",
+      "own_case_url": "https://troutmanstrategies.com/services/political-pac-strategy/",
+      "profile": "A large corporate law and public-affairs firm with Virginia offices in Richmond and Virginia Beach. Its registered Virginia lobbyists (including Evans Poston, Brooks M. Smith, Shannon R. Varner, Karin T. Addison, Clark H. Lewis, and Elizabeth Parker) represent regulated companies, trade associations, and local governments in state policy matters.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00311142/",
+        "https://www.vpap.org/lobbying/firm/146682-troutman-pepper-locke/",
+        "https://www.vpap.org/donors/146682-troutman-pepper-locke/"
+      ],
+      "public_debate": [
+        {
+          "point": "In a February 2024 thread discussing reports on Loudoun County hiring lobbyists around General Assembly travel transparency bills (SB 549 and HB 710), commenters noted that Troutman Pepper Strategies had been retained for years for routine county legislative advocacy rather than solely to target those bills.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/nova/comments/1aphbgp/loudoun_county_hires_lobbyists_to_kill_travel/"
+        },
+        {
+          "point": "Loudoun County issued a public clarification in February 2024 detailing Troutman Pepper Strategies' ongoing state legislative monitoring contract covering General Assembly bills including SB 549 and HB 710.",
+          "source_name": "Loudoun County government",
+          "source_type": "public-comment",
+          "url": "https://www.loudoun.gov/m/newsflash/home/detail/8923"
+        }
+      ],
+      "va_stakes": "VPAP lobbying disclosures show Troutman Pepper Locke/Strategies representing energy cooperatives (Old Dominion Electric Cooperative, Virginia-Maryland-Delaware Association of Electric Cooperatives), gaming and fantasy operators (Pace-O-Matic, Underdog Fantasy), tech and industrial groups (Anthropic, Virginia Manufacturers Association), healthcare/insurance entities (PCMA, Aflac, Fidelity National Title), and localities (Loudoun County, James City County) before the General Assembly, while contributing to Virginia leadership PACs and inaugural committees."
+    },
+    {
+      "behind": "ACE Development Company, LLC is a corporate subsidiary and special-purpose project development entity of The AES Corporation (headquartered in Arlington, Virginia) and its renewable energy arm, AES Clean Energy / AES Renewable Holdings LLC (including assets formerly associated with sPower).",
+      "funder_id": "funder-a6206fd979",
+      "gaps_or_uncertainty": "Virginia campaign contributions appear under ACE Development Company LLC c/o AES Renewable Holdings LLC; public reporting and regulatory records focus on parent The AES Corporation and AES Clean Energy rather than detailing which individual Virginia installations sit inside ACE Development Company LLC.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "ACE Development Company LLC c/o AES Renewable Holdings LLC",
+      "news": [
+        {
+          "date": "2026-04-28",
+          "headline": "Virginia's new law blocks counties from banning solar",
+          "outlet": "Canary Media",
+          "summary": "Reports on 2026 Virginia legislation barring counties from imposing blanket bans on utility-scale solar farms amid rising data-center electricity demand.",
+          "url": "https://www.canarymedia.com/articles/solar/virginia-blocks-counties-from-banning-solar"
+        },
+        {
+          "date": "2026-01-30",
+          "headline": "Bills to stop blanket local bans on solar advance in General Assembly",
+          "outlet": "Cardinal News",
+          "summary": "Covers 2026 General Assembly legislation aimed at curbing rural county bans on utility-scale solar development in Virginia.",
+          "url": "https://cardinalnews.org/2026/01/30/bill-to-stop-blanket-local-bans-on-solar-advances-in-general-assembly/"
+        },
+        {
+          "date": "2025-08-14",
+          "headline": "'Something's gotta give:' Virginia is struggling to balance energy needs with local tensions over solar development",
+          "outlet": "WHRO",
+          "summary": "Examines tensions between Virginia's rising data-center electricity demand and rural local pushback against utility-scale solar projects.",
+          "url": "https://www.whro.org/environment/2025-08-14/somethings-gotta-give-virginia-is-struggling-to-balance-energy-needs-with-local-tensions-over-solar-development"
+        },
+        {
+          "date": "2024-09-01",
+          "headline": "Once controversial Spotsylvania solar facility running smooth after four years online",
+          "outlet": "Fredericksburg Free Lance-Star",
+          "summary": "Reviews the operational track record and local community impact of AES's 500-MW Spotsylvania Solar Energy Center four years after launch.",
+          "url": "https://fredericksburg.com/news/local/once-controversial-spotsylvania-solar-facility-running-smooth-after-four-years-online/article_5166a402-663b-11ef-9bbf-7b0c31a79b58.html"
+        }
+      ],
+      "own_case": "AES states that its Virginia utility-scale solar and battery storage installations supply reliable, hourly 24/7 carbon-free power to major corporate data-center loads while advancing state clean-energy goals.",
+      "own_case_url": "https://www.aes.com/energy-insights/aes-accelerating-future-energy-us",
+      "profile": "A project-development holding subsidiary used by Arlington-based power company The AES Corporation to acquire, finance, and construct utility-scale solar, wind, and energy storage installations across multiple U.S. states, including Virginia.",
+      "profile_sources": [
+        "https://www.sec.gov/Archives/edgar/data/874761/000087476125000029/aes1231202410-kaexhibit211.htm",
+        "https://www.aes.com/sustainability-impact/people-communities/virginia",
+        "https://www.newsfromthestates.com/article/general-assembly-nixes-bills-required-data-centers-get-scc-certificate"
+      ],
+      "public_debate": [
+        {
+          "point": "The Piedmont Environmental Council warned that surging electricity demand from Virginia data centers and related energy buildouts risks raising electric bills for residential and low-income ratepayers.",
+          "source_name": "Piedmont Environmental Council",
+          "source_type": "watchdog",
+          "url": "https://www.pecva.org/region/regional-state-national-region/virginias-energy-plan-helps-data-centers-not-virginians/"
+        },
+        {
+          "point": "Rural Virginia commenters on Reddit debated state limits on county solar bans, arguing rural farmland and forests are converted to power distant Northern Virginia data centers and raising stormwater runoff concerns.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHse0NsumRvYMMvLOcUEi6ln8nkpQqmEf9ty3--7WwP-Xwbvg5LdfLJWVltEKeoyFnUyqFV1HSf0W2ifm8ZXOYfJB2DDLHJUeUPz3MI7RTfo7UL03ZkfuBA349QY0AJT7_0UUlg3q-Km0zwjAWnKFIkslayOpt9XtEHl3uiRWNVlMm4ENmbWUSyhOj45tXHgbgql5L40y3"
+        },
+        {
+          "point": "Local opposition group Protect Spotsylvania! challenged the 500-MW Spotsylvania Solar project over woodland clearing, environmental impacts, and proximity to Civil War sites.",
+          "source_name": "EJAtlas",
+          "source_type": "news-analysis",
+          "url": "https://ejatlas.org/print/spotsylvania-solar-energy-center-500-mw-pv-virginia-usa"
+        }
+      ],
+      "va_stakes": "AES develops and operates major Virginia solar and storage projects (including Spotsylvania Solar, Cavalier Solar, Sycamore Cross Solar, Fitch Solar in Fauquier County, and Great Creek Solar) serving corporate tech data centers such as Google and Microsoft under State Corporation Commission (SCC) grid rules and the Virginia Clean Economy Act. Its Virginia policy stakes include General Assembly laws restricting county solar bans, local siting approvals, SCC interconnection rules, and data-center power cost allocation."
+    },
+    {
+      "behind": "Privately held Virginia beer wholesaler led by majority owner and president Kenny Wheeler and minority owner and chief strategy officer Scott Heinz (who chairs the Virginia Beer Wholesalers Association Board of Directors). It is a top corporate donor to the Virginia Beer Wholesalers Association (VBWA) PAC.",
+      "funder_id": "funder-3a045cb945",
+      "gaps_or_uncertainty": "Campaign finance filings spell the entity 'Virginia Eagle Distributing Comapany LLC' (typo for 'Company'). No 2024-2026 mainstream news articles specifically profiling Virginia Eagle Distributing's own Virginia political activity were found; its state policy positions are documented primarily via the Virginia Beer Wholesalers Association, where co-owner Scott Heinz serves as board chair.",
+      "industry": "alcohol",
+      "kind": "business",
+      "name": "Virginia Eagle Distributing Comapany LLC",
+      "news": [],
+      "own_case": "Virginia Eagle Distributing and the Virginia Beer Wholesalers Association argue that Virginia's three-tier distribution system and Beer Franchise Act protect independent local wholesalers, regulatory compliance, and clear distinctions between malt beverages and spirits-based ready-to-drink products.",
+      "own_case_url": "https://vbwa.org/a-strong-and-unified-voice-in-a-changing-regulated-marketplace/",
+      "profile": "An independent Virginia beverage wholesaler and one of the largest Anheuser-Busch distributors in the United States, also distributing craft and regional beer brands across multiple regions of Virginia.",
+      "profile_sources": [
+        "https://www.vaeagle.com/our-team/",
+        "https://vbwa.org/heinz-hines-lead-vbwa-into-the-future-on-associations-first-ever-female-majority-board/",
+        "https://www.transparencyusa.org/va/committee/virginia-beer-wholesalers-association-pac-pac-12-00191-pac"
+      ],
+      "public_debate": [
+        {
+          "point": "The Virginia Craft Brewers Guild has pushed back against strict Virginia Beer Franchise Act rules that lock small breweries into rigid wholesaler contracts, backing the state-administered Virginia Beer Distribution Company as a limited distribution alternative.",
+          "source_name": "Virginia Craft Brewers Guild",
+          "source_type": "public-comment",
+          "url": "https://www.virginiacraftbrewers.org/advocacy/"
+        }
+      ],
+      "va_stakes": "Through direct contributions and the VBWA PAC, Virginia Eagle Distributing has stakes in Virginia General Assembly bills affecting the three-tier alcohol system and the Virginia Beer Franchise Act (Code of Virginia Title 4.1, Chapter 5, governing exclusive territories and wholesaler termination protections), as well as crossover ready-to-drink beverage rules and funding for the state-run Virginia Beer Distribution Company self-distribution platform."
+    },
+    {
+      "behind": "Officially registered with the Virginia Department of Elections as the Home Builders Association of Richmond, Builders PAC—the political arm of the Home Builders Association of Richmond (HBAR), whose member residential builders and developers include firms such as Main Street Homes, Boone Homes, Style Craft Homes, and H.H. Hunt Communities (working alongside HBAV's BuildPAC).",
+      "funder_id": "funder-5add9fe288",
+      "gaps_or_uncertainty": "Itemized 2024-2026 donor totals inside Richmond BUILD PAC were not retrieved directly from Virginia Department of Elections COMET filings; sponsor affiliation and member homebuilders are documented via Virginia Department of Elections, Transparency USA, Polity, and HBAV/VPAP records.",
+      "industry": "real-estate",
+      "kind": "association",
+      "name": "Richmond BUILD PAC",
+      "news": [
+        {
+          "date": "2026-04-16",
+          "headline": "Latest homebuilding numbers hide dip in rezonings for new lots, trade group says",
+          "outlet": "Richmond BizSense",
+          "summary": "Reports HBAR leadership's warning that steady homebuilding figures conceal a drop in newly rezoned residential lots across the Richmond region.",
+          "url": "https://richmondbizsense.com/2026/04/16/latest-homebuilding-numbers-hide-dip-in-rezonings-for-new-lots-trade-group-says/"
+        },
+        {
+          "date": "2025-03-13",
+          "headline": "Homebuilding numbers hold steady, sale totals edge up in latest annual rankings",
+          "outlet": "Richmond BizSense",
+          "summary": "Covers HBAR's annual builder rankings and residential construction output across the Greater Richmond market.",
+          "url": "https://richmondbizsense.com/2025/03/13/homebuilding-numbers-hold-steady-sale-totals-edge-up-in-latest-annual-rankings/"
+        }
+      ],
+      "own_case": "HBAR and HBAV argue that Virginia's housing affordability crisis stems from insufficient housing supply and urge state and local officials to speed up permitting and rezonings, reduce utility hookup fees, and favor financial incentives over mandatory inclusionary zoning quotas.",
+      "own_case_url": "https://hbav.com/news/2025-general-assembly-session-housing-policy-highlights/",
+      "profile": "A Central Virginia residential homebuilding and land-development trade association PAC that contributes on a bipartisan basis to Virginia General Assembly legislators and local municipal and county supervisor candidates in the Richmond metropolitan area.",
+      "profile_sources": [
+        "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/d98f1c13-c57d-e111-9bed-984be103f032/pdf/cfreports",
+        "https://www.transparencyusa.org/va/committee/home-builders-association-of-richmond-builders-pac-pac-12-00383-pac/contributors",
+        "https://www.polityus.org/donors/org-richmond-build-pac"
+      ],
+      "public_debate": [
+        {
+          "point": "In Richmond's Code Refresh zoning overhaul debate, housing coalitions criticized dropping by-right duplex rules as a setback for affordability while neighborhood preservation groups welcomed scaling back single-family upzoning.",
+          "source_name": "The Richmonder",
+          "source_type": "news-analysis",
+          "url": "https://www.richmonder.org/avula-administration-drops-duplex-proposal-in-third-draft-of-code-refresh/"
+        },
+        {
+          "point": "Commenters on r/rva debated the removal of broad by-right duplex provisions from Richmond's Code Refresh, arguing over whether stricter zoning leaves attached-housing development too slow and expensive.",
+          "source_name": "r/rva",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/rva/comments/1wy86xf/current_draft_richmonds_code_refresh_leaves_out/"
+        }
+      ],
+      "va_stakes": "HBAR and allied state association HBAV lobby Greater Richmond localities (Richmond City, Chesterfield, Henrico, Hanover) and the Virginia General Assembly on zoning code updates (including Richmond's Code Refresh and duplex/ADU density rules), rezoning and lot-approval timelines, local utility hookup and impact fees, mandatory inclusionary zoning mandates, and state housing tax credits and trades workforce funding."
+    },
+    {
+      "behind": "Privately held commercial amusement and electronic skill-game operator based in Camp Hill, Pennsylvania, led by owner/executive Matt Pascal, which places and services Pace-O-Matic-powered skill-game terminals in Virginia retail locations.",
+      "funder_id": "funder-395c7336cd",
+      "gaps_or_uncertainty": "While campaign disclosures document Republic Amusements' Virginia political donations and partnership with Pace-O-Matic, 2024-2026 Virginia reporting on skill games largely centered on Pace-O-Matic and industry coalitions rather than Republic Amusements individually; national news naming Republic Amusements in 2026 focused on Pennsylvania layoffs and Texas campaign contributions.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "Republic Amusements, LLC",
+      "news": [
+        {
+          "date": "2026-10-19",
+          "headline": "Republic Amusements to lay off 81 following Pennsylvania skill games ban",
+          "outlet": "Vending Times",
+          "summary": "Reports that Republic Amusements filed notice to lay off 81 employees in Pennsylvania after state enforcement against skill-game machines forced terminal removals.",
+          "url": "https://www.vendingtimes.com/news/republic-amusements-to-lay-off-81-following-pennsylvania-skill-games-ban/"
+        },
+        {
+          "date": "2026-12-02",
+          "headline": "Insert loophole here: Problematic legal definition has allowed tens of thousands of 'skill games' to proliferate in Virginia",
+          "outlet": "Cardinal News",
+          "summary": "Details how a statutory loophole in Virginia has allowed tens of thousands of electronic skill-game terminals to keep operating across retail stores despite executive vetoes.",
+          "url": "https://cardinalnews.org/2026/12/02/insert-loophole-here-problematic-legal-definition-has-allowed-tens-of-thousands-of-skill-games-to-proliferate-in-virginia/"
+        },
+        {
+          "date": "2026-05-04",
+          "headline": "Spanberger vetoed a bill to legalize skill games, yet thousands remain in operation",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Covers the aftermath of Governor Abigail Spanberger's April 2026 veto of skill-game legalization legislation while thousands of machines continued operating in Virginia.",
+          "url": "https://richmond.com/article_ecd36926-da4b-4271-b0e6-b026a9e3ced3.html"
+        },
+        {
+          "date": "2026-03-19",
+          "headline": "Fate of skill games in Virginia lies with Governor Spanberger's decision on new bill",
+          "outlet": "13News Now",
+          "summary": "Outlines the 2026 General Assembly bill passed to regulate and tax electronic skill games before its April 2026 gubernatorial veto.",
+          "url": "https://www.13newsnow.com/article/news/local/virginia/virginia-skill-games-law-restaurant-spanberger/291-7fca593a-70a3-410c-b0ff-225103b0f3df"
+        }
+      ],
+      "own_case": "Republic Amusements and Pace-O-Matic argue that their electronic skill games are legally distinct from casino slot machines because player input and visual recognition affect outcomes, and that shared terminal revenue helps small Virginia convenience stores and restaurants survive.",
+      "own_case_url": "https://republicamusements.com/skill-games-explained",
+      "profile": "A commercial operator and distributor of electronic skill-game terminals and amusement machines placed in convenience stores, truck stops, bars, and restaurants across Virginia, Pennsylvania, and other states, operating machines powered by Pace-O-Matic software.",
+      "profile_sources": [
+        "https://republicamusements.com/",
+        "https://www.vpap.org/committees/324698/pace-o-matic/",
+        "https://republicamusements.com/"
+      ],
+      "public_debate": [
+        {
+          "point": "In Virginia Reddit threads on skill games, critics describe the machines as predatory, unregulated slot-like gambling targeting lower-income neighborhoods, while supporters point to revenue lifeline claims for small convenience stores.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1bilfcp/industryfriendly_va_skill_games_bill_could_get/"
+        },
+        {
+          "point": "Cardinal News reporting argued that a statutory definition loophole allowed tens of thousands of skill-game terminals to remain operating across Virginia despite executive vetoes.",
+          "source_name": "Cardinal News",
+          "source_type": "news-analysis",
+          "url": "https://cardinalnews.org/2026/12/02/insert-loophole-here-problematic-legal-definition-has-allowed-tens-of-thousands-of-skill-games-to-proliferate-in-virginia/"
+        }
+      ],
+      "va_stakes": "Republic Amusements has direct commercial stakes in Virginia General Assembly bills and gubernatorial vetoes (including 2024 SB 212 and 2026 skill-game legalization legislation vetoed by Governor Abigail Spanberger) determining whether electronic skill-game terminals in convenience stores and restaurants are banned as illegal gambling or licensed, taxed, and regulated under the Virginia Lottery or Virginia ABC."
+    }
+  ]
+}

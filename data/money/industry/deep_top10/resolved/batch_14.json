@@ -1,0 +1,255 @@
+{
+  "batch": 14,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 98646,
+    "output_tokens": 31787,
+    "cache_read_tokens": 288461,
+    "total_tokens": 418894
+  },
+  "funders": [
+    {
+      "behind": "Virginia Professional Fire Fighters (VPFF), the Virginia state affiliate of the International Association of Fire Fighters (IAFF), funded by union members through its Committee on Political Education (COPE) PAC.",
+      "funder_id": "funder-f6f1556c1e",
+      "gaps_or_uncertainty": "Campaign finance records truncate the committee name to 'Virginia Professional Firefighters Cope Fun' for the Virginia Professional Fire Fighters COPE (Committee on Political Education) Fund.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "Virginia Professional Firefighters Cope Fun",
+      "news": [
+        {
+          "date": "2026-08",
+          "headline": "Firefighters union censures Spanberger over collective bargaining",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Delegates at the International Association of Fire Fighters convention voted unanimously to censure Governor Abigail Spanberger over her veto of public-sector collective bargaining legislation backed by the Virginia Professional Fire Fighters.",
+          "url": "https://richmond.com/news/state-regional/government-politics/article_4388423b-d2c3-4beb-9d95-e5358a022c5f.html"
+        },
+        {
+          "date": "2026-05",
+          "headline": "Spanberger vetoes Virginia public-sector collective bargaining bills amid firefighter union backlash",
+          "outlet": "Courthouse News Service",
+          "summary": "Governor Abigail Spanberger vetoed General Assembly collective bargaining legislation in May 2026 after lawmakers rejected her amendments, drawing criticism from Virginia Professional Fire Fighters leaders who called the veto an act of betrayal.",
+          "url": "https://www.courthousenews.com/democratic-governor-axes-virginia-public-sector-collective-bargaining-bill/"
+        },
+        {
+          "date": "2026-07",
+          "headline": "Virginia launches $2 million annual firefighter cancer screening grant program",
+          "outlet": "Henrico Citizen",
+          "summary": "Reporting on the state budget's $2 million annual grant initiative championed by Virginia Professional Fire Fighters to subsidize early-detection cancer screenings for career firefighters starting July 2026.",
+          "url": "https://www.henricocitizen.com/virginia-to-fund-cancer-screening-program-for-firefighters/"
+        }
+      ],
+      "own_case": "The Virginia Professional Fire Fighters argues that career firefighters, paramedics, and emergency dispatchers need statutory collective bargaining rights, expanded cancer and PTSD workers' compensation presumptions, state-funded cancer screenings, and safer work-hour rules to protect first responders.",
+      "own_case_url": "https://www.vpff.org/wp-content/uploads/2026/11/2027-Legis-Priorities.pdf",
+      "profile": "The Virginia Professional Fire Fighters COPE Fund is the state political action committee of the Virginia Professional Fire Fighters, a labor union affiliated with the International Association of Fire Fighters (IAFF) representing career firefighters, EMS personnel, and 911 dispatchers across Virginia.",
+      "profile_sources": [
+        "https://www.vpff.org/wp-content/uploads/2026/11/2027-Legis-Priorities.pdf",
+        "https://richmond.com/news/state-regional/government-politics/article_4388423b-d2c3-4beb-9d95-e5358a022c5f.html",
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/july-releases/name-1121791-en.html"
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters on r/Virginia debated Governor Spanberger's May 2026 veto of public-sector collective bargaining legislation for firefighters and teachers and the IAFF's unanimous August 2026 vote to censure her.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1vmv27s/virginia_professional_firefighters_and_the/"
+        }
+      ],
+      "va_stakes": "Before the Virginia General Assembly, VPFF lobbies on public-sector collective bargaining legislation (including 2026 bills HB 1263 and SB 378), workers' compensation presumptive occupational illness coverage (cancer and PTSD), state-funded firefighter cancer-screening grants ($2 million annually enacted in 2026), and protections against excessive weekly work hours."
+    },
+    {
+      "behind": "Richmond-based commercial real estate development LLC affiliated with Riverstone Properties, LLC and Goodwin Family Holdings (associated with the family of Richmond investor and philanthropist William H. Goodwin Jr., owners of The Riverstone Group and Kiawah Island Golf Resort).",
+      "funder_id": "funder-fb4c92d0eb",
+      "gaps_or_uncertainty": "Public records tie Haulover Creek Development Company, LLC to Riverstone Properties and Goodwin Family Holdings and document its major Virginia political giving (including $200,000 to Spirit of Virginia PAC in 2023 and 2024-2026 contributions), but no public reporting found documents specific Virginia legislation or state regulatory proceedings sought by the LLC, and no 2024-2026 news articles dedicated to the company were found.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "Haulover Creek Development Co, LLC",
+      "news": [],
+      "own_case": "No public policy statement by Haulover Creek Development Company, LLC on Virginia legislation or regulation was found.",
+      "own_case_url": "",
+      "profile": "Haulover Creek Development Company, LLC is a Richmond, Virginia-registered real estate development firm affiliated with Riverstone Properties and Goodwin Family Holdings.",
+      "profile_sources": [
+        "https://www.vpap.org/donors/128443-haulover-creek-development-co/",
+        "https://www.washingtonpost.com/dc-md-va/2023/04/18/virginia-youngkin-campaign-finance-elections/",
+        "https://cms2.revize.com/revize/kiawahisland/Document%20Center/Agendas%20&%20Minutes/Planning%20Commission/2021/Andell-West-Conceptual-Program-Brief.pdf"
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific Virginia General Assembly bills or state regulatory proceedings involving Haulover Creek Development Company, LLC are documented in public reporting. Its recorded Virginia political footprint consists of major corporate campaign contributions—including $200,000 to Governor Glenn Youngkin's Spirit of Virginia PAC in 2023 and donations to Attorney General Jason Miyares and state legislative committees—while affiliated entities have pursued large mixed-use land developments such as Andell West near Kiawah Island, South Carolina."
+    },
+    {
+      "behind": "Virginia Natural Gas, Inc., a regulated natural gas distribution utility serving southeastern Virginia (Hampton Roads) and wholly owned by Southern Company Gas (a subsidiary of Southern Company). 'Virginia National Gas PAC' in the donor record appears to be a filing spelling variant of Virginia Natural Gas PAC.",
+      "funder_id": "funder-709d639b16",
+      "gaps_or_uncertainty": "The donor name appears as 'Virginia National Gas PAC' in the dataset; public campaign finance and corporate records identify the active Virginia utility committee as 'Virginia Natural Gas PAC' (affiliated with Virginia Natural Gas / Southern Company Gas), indicating 'National' is a filing spelling variant or typo.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Virginia National Gas PAC",
+      "news": [
+        {
+          "date": "2026-03-04",
+          "headline": "Chesapeake natural gas compressor station approved by state agency, 7 months after city approval",
+          "outlet": "13News Now",
+          "summary": "The Virginia State Corporation Commission issued a final order on March 4, 2026 approving Virginia Natural Gas's $90 million Chesapeake electric compressor station despite resident opposition.",
+          "url": "https://www.13newsnow.com/article/news/local/mycity/chesapeake/chesapeake-natural-gas-compressor-station-approved-by-state-agency-7-months-after-city-approval/291-47932a75-7c56-4b92-8290-ab631dea7cfe"
+        },
+        {
+          "date": "2025-08-15",
+          "headline": "Chesapeake residents continue to fight proposed natural gas facility",
+          "outlet": "WHRO",
+          "summary": "More than 100 Chesapeake residents and community representatives urged the State Corporation Commission to reject Virginia Natural Gas's proposed compressor station at an August 2025 public witness hearing.",
+          "url": "https://www.whro.org/environment/2025-08-15/chesapeake-residents-continue-to-fight-proposed-natural-gas-facility"
+        },
+        {
+          "date": "2025-07-15",
+          "headline": "Chesapeake approves compressor station rezoning despite community backlash",
+          "outlet": "13News Now",
+          "summary": "The Chesapeake City Council voted 6-3 on July 15, 2025 to approve rezoning for Virginia Natural Gas's compressor station near Crestwood and Eva Gardens following resident protests.",
+          "url": "https://www.13newsnow.com/article/news/local/mycity/chesapeake/chesapeake-approves-natural-gas-compressor-station-rezoning/291-2c1adbd2-59ba-49c6-a61d-4f03390c7312"
+        }
+      ],
+      "own_case": "Virginia Natural Gas argues that its SAVE Act pipeline replacements, rate filings, and the Chesapeake compressor station are necessary to maintain system pressure, severe-weather reliability, and federally mandated safety compliance for its growing Hampton Roads customer base.",
+      "own_case_url": "https://www.virginianaturalgas.com/content/dam/southern-co-gas/virginianaturalgas/docs/company/work-in-your-neighborhood/vng-chesapeake-project-factsheet.pdf",
+      "profile": "Corporate and employee political action committee of Virginia Natural Gas, a regulated natural gas utility serving Hampton Roads and surrounding Virginia regions as a subsidiary of Southern Company Gas and Southern Company.",
+      "profile_sources": [
+        "https://www.southerncompanygas.com/news.html",
+        "https://www.vpap.org/donors/148251-va-natural-gas/",
+        "https://www.virginianaturalgas.com/business/pricing-and-rate-plans.html"
+      ],
+      "public_debate": [
+        {
+          "point": "SELC, Appalachian Voices, New Virginia Majority, and Virginia Organizing opposed VNG's 2025 rate-hike request before the SCC, arguing steep delivery-charge increases disproportionately burden low-income and marginalized communities under the Virginia Environmental Justice Act and criticizing the December 2025 settlement for lacking low-income safeguards.",
+          "source_name": "Southern Environmental Law Center",
+          "source_type": "watchdog",
+          "url": "https://www.selc.org/press-release/virginia-natural-gas-rate-hike-approved-despite-disproportionate-harm-to-low-income-ratepayers/"
+        },
+        {
+          "point": "More than 100 Chesapeake residents and local NAACP representatives opposed the Chesapeake compressor station at an August 2025 SCC public witness hearing, citing disproportionate air, noise, and groundwater pollution risks near Crestwood and Eva Gardens.",
+          "source_name": "WHRO (SCC public witness hearing)",
+          "source_type": "public-comment",
+          "url": "https://www.whro.org/environment/2025-08-15/chesapeake-residents-continue-to-fight-proposed-natural-gas-facility"
+        }
+      ],
+      "va_stakes": "Regulated by the Virginia State Corporation Commission (SCC), Virginia Natural Gas has direct stakes in SCC base rate cases (including a December 2025 rate settlement with refunds and an August 2026 rate increase filing), annual pipeline-replacement riders under Virginia's SAVE Act (such as PUR-2026-00157), and SCC siting approvals such as its $90 million Chesapeake compressor station approved in March 2026."
+    },
+    {
+      "behind": "GOPAC, Inc. (a national Republican 527 political organization) and its federal hybrid PAC, GOPAC Election Fund, headquartered in Arlington, Virginia. Documented major corporate donors in the 2025-2026 cycle include regulated electric utilities and tech firms—among them Virginia-based Dominion Energy alongside Duke Energy and NextEra Energy—contributing roughly $950,000 combined.",
+      "funder_id": "funder-77ed517457",
+      "gaps_or_uncertainty": "Virginia disclosures list the committee as 'GOPAC'; across federal and state filings, GOPAC operates through GOPAC, Inc. (527), GOPAC Election Fund (hybrid PAC), and an older Virginia state committee (GOPAC Va, reported inactive after the mid-2010s). Classified as party-candidate as a Republican candidate-training and election organization, with its major corporate utility funders documented above.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "GOPAC",
+      "news": [
+        {
+          "date": "2026-08",
+          "headline": "How utility and tech firms 'educate' regulators with big donations, secret retreats",
+          "outlet": "The Washington Post",
+          "summary": "Investigation examining how GOPAC's Regulators Roundtable, funded by utilities including Dominion Energy, Duke Energy, and NextEra alongside tech firms, hosted closed-door retreats and campaign training for state utility commissioners.",
+          "url": "https://www.washingtonpost.com/business/2026/08/10/how-utility-tech-firms-educate-regulators-with-big-donations-secret-retreats/"
+        }
+      ],
+      "own_case": "GOPAC states that it trains and supports Republican state and local leaders, and defends its Regulators Roundtable as an educational forum giving state utility commissioners broader industry perspectives on energy reliability and innovation.",
+      "own_case_url": "https://www.gopac.org/",
+      "profile": "GOPAC is an Arlington, Virginia-based national Republican 527 political organization and federal hybrid PAC (GOPAC Election Fund) that recruits, trains, and funds Republican state and local candidates.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00559740/",
+        "https://www.washingtonpost.com/business/2026/08/10/how-utility-tech-firms-educate-regulators-with-big-donations-secret-retreats/",
+        "https://energyandpolicy.org/regulators-roundtable-gopac-utility-commissioner-influence-network/"
+      ],
+      "public_debate": [
+        {
+          "point": "Using public records requests, the utility watchdog Energy and Policy Institute documented how GOPAC launched the Regulators Roundtable in January 2025 to grant $50,000-level corporate 'investors' private access to state utility regulators and fund commissioner travel.",
+          "source_name": "Energy and Policy Institute",
+          "source_type": "watchdog",
+          "url": "https://energyandpolicy.org/regulators-roundtable-gopac-utility-commissioner-influence-network/"
+        }
+      ],
+      "va_stakes": "GOPAC contributes to Virginia Republican committees and candidates from its Arlington, Virginia headquarters and launched the Regulators Roundtable in January 2025 to connect Republican state utility commissioners with corporate donors—including Virginia's dominant utility Dominion Energy, which faces major grid, transmission, and data-center-driven regulatory approvals before state authorities."
+    },
+    {
+      "behind": "Verizon Communications Inc., acting through its shared-services subsidiary Verizon Corporate Resources Group LLC (truncated in the filing label as 'Verizon (Verizon Group Resources LLC') alongside Verizon Virginia entities and employee PACs.",
+      "funder_id": "funder-8af4f7317d",
+      "gaps_or_uncertainty": "The donor string 'Verizon (Verizon Group Resources LLC' is truncated and reordered in Virginia campaign finance records; SEC filings identify the subsidiary as 'Verizon Corporate Resources Group LLC' under Verizon Communications Inc., while Virginia filings also record contributions under Verizon Virginia Inc. and Verizon employee PACs.",
+      "industry": "technology-media",
+      "kind": "business",
+      "name": "Verizon (Verizon Group Resources LLC",
+      "news": [
+        {
+          "date": "2026-04",
+          "headline": "Virginia Enacts Law to Streamline Wireless Infrastructure Upgrades as Verizon Secures $100M BEAD Grant",
+          "outlet": "Broadband Breakfast",
+          "summary": "Governor Abigail Spanberger signed House Bill 277 into law in April 2026 (effective July 1, 2026) barring localities from denying non-substantial modifications to wireless support structures sought by carriers including Verizon.",
+          "url": "https://broadbandbreakfast.com/virginia-enacts-law-to-streamline-wireless-infrastructure-upgrades/"
+        },
+        {
+          "date": "2025-12",
+          "headline": "Virginia BEAD provisional broadband award allocations include Verizon fiber expansion",
+          "outlet": "Telecompetitor",
+          "summary": "Virginia's BEAD broadband award allocations recommended Verizon Virginia LLC for $100 million in subgrants to build fiber-to-the-premise service to 4,645 unserved locations across the state.",
+          "url": "https://www.telecompetitor.com/fiber-looks-strong-as-virginia-sends-bead-list-for-approval-awardee-rankings/"
+        }
+      ],
+      "own_case": "Verizon and telecom industry advocates argue that streamlined local wireless permitting under HB 277 and BEAD broadband subgrants accelerate network upgrades, close cellular dead zones near schools and for emergency responders, and expand fiber internet to unserved Virginia communities.",
+      "own_case_url": "https://www.verizon.com/about/sites/default/files/2025-Midyear-Political-Engagement-Report.pdf",
+      "profile": "Corporate and PAC political contributions attributed to Verizon Communications Inc. via its shared-services subsidiary Verizon Corporate Resources Group LLC (truncated in Virginia records) and affiliated Verizon Virginia entities.",
+      "profile_sources": [
+        "https://www.sec.gov/Archives/edgar/data/1175215/000119312510055158/d10k.htm",
+        "https://www.vpap.org/vendors/149095-verizon/",
+        "https://broadbandbreakfast.com/virginia-enacts-law-to-streamline-wireless-infrastructure-upgrades/"
+      ],
+      "public_debate": [
+        {
+          "point": "Commenters on r/nova and r/Virginia criticized localized ISP duopolies between Verizon FiOS and Comcast, incomplete fiber deployment in older cities such as Alexandria, and state legislative battles over municipal broadband restrictions.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/nova/comments/1bl5ip0/woohoo_fios_why_did_it_take_so_long_break_the/"
+        }
+      ],
+      "va_stakes": "Verizon lobbies the Virginia General Assembly and engages state agencies on wireless siting rules (backing 2026's HB 277 limiting local denials of minor cell-tower modifications), state-administered federal BEAD broadband subgrants ($100 million awarded to Verizon Virginia LLC through DHCD), utility pole-attachment rules, and telecom right-of-way policy."
+    },
+    {
+      "behind": "Green Thumb Industries Inc. (GTI), a Chicago-based multi-state cannabis company that operates Virginia's southwestern medical cannabis cultivation facility and RISE dispensaries (acquired via Dharma Pharmaceuticals), donating through its Delaware-registered subsidiary Vision Management Services, LLC.",
+      "funder_id": "funder-15f34383d7",
+      "gaps_or_uncertainty": "Virginia campaign finance databases including VPAP classify Vision Management Services under 'Rental/Property Management,' which obscures its ownership; SEC filings and investigative reporting confirm Vision Management Services, LLC is a corporate subsidiary of cannabis operator Green Thumb Industries (GTI). Specific Virginia lobbying spending by Vision Management itself was not separated from GTI's broader state footprint.",
+      "industry": "tobacco-cannabis",
+      "kind": "business",
+      "name": "Vision Management",
+      "news": [
+        {
+          "date": "2026-06",
+          "headline": "Vision Management Services contributes $2.5 million alongside major cannabis operators to super PAC",
+          "outlet": "Marijuana Moment",
+          "summary": "Federal disclosures in June 2026 showed Green Thumb Industries subsidiary Vision Management Services LLC contributed $2.5 million—part of $11.5 million from major cannabis firms—to the Trump-aligned America First Agriculture Action super PAC.",
+          "url": "https://www.marijuanamoment.net/marijuana-companies-donated-11-5-million-to-trump-linked-pac-last-month-new-campaign-finance-records-show/"
+        }
+      ],
+      "own_case": "Green Thumb Industries and existing Virginia medical cannabis processors argue for allowing licensed medical operators to transition into Virginia's adult-use retail market alongside patient-protection plans and state licensing fees.",
+      "own_case_url": "https://investors.gtigrows.com/node/11046/pdf",
+      "profile": "Vision Management (Vision Management Services, LLC) is a corporate management and operating subsidiary of Green Thumb Industries (GTI), a major U.S. multi-state cannabis operator holding one of Virginia's exclusive regional medical cannabis licenses under the RISE dispensary brand.",
+      "profile_sources": [
+        "https://www.sec.gov/Archives/edgar/data/1795139/000119312526343396/gtbif-20260810.htm",
+        "https://www.vpap.org/candidates/302383/donor/407453/",
+        "https://www.marijuanamoment.net/marijuana-companies-donated-11-5-million-to-trump-linked-pac-last-month-new-campaign-finance-records-show/"
+      ],
+      "public_debate": [
+        {
+          "point": "Campaign finance tracker F Minus highlighted that Vision Management Services, LLC is a corporate vehicle for multi-state cannabis operator Green Thumb Industries despite being labeled under Rental/Property Management in state disclosure databases such as VPAP.",
+          "source_name": "F Minus",
+          "source_type": "watchdog",
+          "url": "https://fminus.org/clients/vision-management-services-llc-fka-green-thumb-industries-inc/"
+        },
+        {
+          "point": "WHRO reporting on Virginia's 2026 adult-use cannabis retail compromise noted disputes over balancing incumbent multi-state operators like Green Thumb Industries against small businesses and social-equity applicants via five-store anti-monopoly caps.",
+          "source_name": "WHRO",
+          "source_type": "news-analysis",
+          "url": "https://www.whro.org/business-growth/2025-12-02/a-new-proposal-for-a-retail-cannabis-market-in-virginia-aims-to-prioritize-small-businesses-and-economic-justice"
+        },
+        {
+          "point": "Participants on r/Virginia debated proposals from Virginia's Joint Commission on the Future of Cannabis Sales and legislative frameworks determining how existing medical dispensary chains and new retail applicants enter the adult-use market.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1pbwjyh/bill_to_legalize_marijuana_sales_in_virginia_in/"
+        }
+      ],
+      "va_stakes": "As one of Virginia's select vertically integrated medical cannabis pharmaceutical processors (operating RISE dispensaries and a Low Moor cultivation facility), Green Thumb Industries has direct stakes in Virginia's 2026 budget compromise (HB 30) launching an adult-use cannabis retail market on July 1, 2027—including $10 million conversion framework rules, five-store retail caps, and licensing criteria."
+    }
+  ]
+}

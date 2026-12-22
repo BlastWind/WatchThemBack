@@ -1,0 +1,226 @@
+{
+  "batch": 33,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 94310,
+    "output_tokens": 31431,
+    "cache_read_tokens": 362353,
+    "total_tokens": 488094
+  },
+  "funders": [
+    {
+      "behind": "Nonconnected federal hybrid PAC registered with the FEC as SP25 (C00884874, formed July 30, 2024, Washington, D.C.; treasurer Jim Henry) with a non-contribution (Super PAC) account. The second registry lead (Help Democrats Win, C00947796) is a separate D.C. hybrid PAC registered in April 2026 and is not confirmed to be the same committee.",
+      "funder_id": "funder-6049247961",
+      "gaps_or_uncertainty": "Itemized individual donors behind SP25 (C00884874) and the specific Virginia state-level recipients of its $70,000 in 2024-2026 contributions were not surfaced in search results (only federal contributions such as Rep. Eugene Vindman in VA-07). The secondary FEC registry lead (Help Democrats Win, C00947796) registered in April 2026 and could not be verified as an alias of SP25.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "Stop Project 2025",
+      "news": [],
+      "own_case": "In federal campaign disclosures, SP25 states that it raises and spends funds to oppose the Heritage Foundation's Project 2025 proposals and elect Democratic candidates; no Virginia-specific policy statement page was found.",
+      "own_case_url": "",
+      "profile": "Stop Project 2025 (registered with the FEC as SP25) is a Washington, D.C.-based nonconnected hybrid political action committee formed in July 2024 to oppose the conservative Project 2025 policy blueprint and support Democratic candidates and aligned ballot initiatives. Across the 2025-2026 election cycle, it reported roughly $2.99 million in receipts and $3.34 million in disbursements.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT3XmhtqnU1u7lpM_mmVqTvZvPMTHsLAviybGvodP3bplYl7VkkSZWn55q94OKGLPJZFWtjqcIY1WGIIBXAWGaSlcQKBNSkat6t-cDGj0-0UfzhGmjyYbGAkwiV13PL7H-UK4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBSnFnsolEjJ05VwVn4QWnwKRsISgcJLfyOdkBN9KCldlzpU2P-PSFFOXJAFnntDFtnmlSO3_sPbvSkAgRHKlaf4ujOWBRDoZIUrFdZgzW4d5oOoqlHFYY9ba8-8m1N_V6PlW4jgw25fquJWdONPqZ1c6ywYF5d6ZdrOb-NE4Xrg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Ag-pCnx5syfjpV5LAQnQqllGuFkcK4jS8wqIa_pGMaBqLUO-Dhdj4pqqZmaEA-Zy5klef_Yo_--IuEe-O9IN-6CQ5hw2QHkNxr0DPKmIcewJ56kNJcFm5cQFeumwRCxUI2Rh"
+      ],
+      "public_debate": [],
+      "va_stakes": "Federal filings document SP25 contributing to Virginia congressional candidate Eugene Vindman (D-VA-07), while Virginia Democrats—including Gov. Abigail Spanberger's 2025 campaign—highlighted opposition to Project 2025 civil-service reclassification plans affecting Northern Virginia's federal workforce; no specific Virginia General Assembly bill or state regulatory stake is documented for SP25 itself in public sources."
+    },
+    {
+      "behind": "Privately held skilled nursing and rehabilitation operator founded in Roanoke in 1972 and led by chairman W. Heywood Fralin and the Fralin family, operating through affiliated partnerships (such as MFA I-IV LPs) and management entities. The IRS 501(c)(9) registry lead (EIN 206675477) matches an employee benefit trust (VEBA), not the for-profit operating corporation.",
+      "funder_id": "funder-73d830e150",
+      "gaps_or_uncertainty": "The IRS 501(c)(9) registry lead refers to an employee benefit trust rather than the for-profit corporate operator, Medical Facilities of America, Inc. Publicly available summaries do not detail exact Fralin family equity splits or isolate MFA's individual General Assembly lobbying positions from those of the trade group VHCA-VCAL.",
+      "industry": "health",
+      "kind": "business",
+      "name": "Medical Facilities of America, Inc",
+      "news": [
+        {
+          "date": "2026-12-03",
+          "headline": "Medical Facilities of America announces up to $35 million nursing workforce investment",
+          "outlet": "Henrico Citizen",
+          "summary": "Roanoke-based Medical Facilities of America announced a $30 million nurse retention bonus program and $5 million training fund across its Virginia and North Carolina skilled nursing facilities.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl9ZNheaIl_qdRbmLGooB2Owj0FMH6hIucaYUdl97v_SsawcnVJK1eHGOrihowFM-lIRAgOZs-nls-oBzEV_uaQxzRLXwThl06QykJsVqIic5RZzUJ4jVXVAmQ5k9ak9A1b_K3xcZ2LO1--R9BC0KfGNdVCGDeBSNHpsFGbQVpQ4-bceLvo5Wkt5dhEVLSFhrr96SSmxmuFEINgxJPTMhCgvx_NJQeFil5KOg="
+        },
+        {
+          "date": "2026-12-02",
+          "headline": "As States Push Minimum Staffing Standards, One Regional Operator Invests $35M into Workforce Program",
+          "outlet": "Skilled Nursing News",
+          "summary": "MFA launched its $35 million workforce retention and education program following divestments of several Central Virginia nursing homes and ahead of proposed state minimum nursing staffing mandates.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7B4NS4y7GiX3M2a9nSEv6sCwCvKQ7-SlSqGnwSWjpPrPfis4uAS7RU1BAc3CeDFJqmAuTF3oQOS1uu9w-XpePce9spWY7UxGP0x3mQXdLRQllHiQBn2CqQJlv4ZzM1gwkeVWNg6k8QU5gMvtF2Z5RTv9FhDOYgMATX6WPPaRGk4DTEaHA9F0hSOJ571txiddU-KCj_hSu7rHlsQ2L3yEIQHz7yXk-plYphzRI8Kl0HZbAMYx--HhKCYrHUVenme_H"
+        }
+      ],
+      "own_case": "MFA states that its up-to-$35 million workforce retention bonus and nurse education program invests directly in recruiting and training CNAs, LPNs, and RNs to address sector-wide staffing shortages and meet evolving care standards.",
+      "own_case_url": "",
+      "profile": "Medical Facilities of America, Inc. (MFA) is a Roanoke-based private operator of skilled nursing and rehabilitation facilities across Virginia and North Carolina. After divesting several lower-rated Central Virginia properties, the company continues to operate regional nursing and rehabilitation centers in both states.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrnZ09JJcbBxkmr5ywNO5ot3-WtPzlIEY1fYfwYeI_15isqRAiSUCSoIJ6SL0RC3GW4Yp6y_dq_tPwSD8U51-iDoqO3OwnJVFD25roNpxX",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTZgdHTqSQtkZjrOZQX5vYEr4iuVh-0jTEjmZay5uT1-s6JniRcOJBPSZzhKsyuM2s7_e4wgogU2u_Tv8og6FQXX6Kt6pJ7gsV4aOG0VlKnWxV93An3gBUv1wA7B5sbcmDilKhhIYuougPIhrXrSvhUg5Xvxa25_J58QzyHwEg_Rs=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7B4NS4y7GiX3M2a9nSEv6sCwCvKQ7-SlSqGnwSWjpPrPfis4uAS7RU1BAc3CeDFJqmAuTF3oQOS1uu9w-XpePce9spWY7UxGP0x3mQXdLRQllHiQBn2CqQJlv4ZzM1gwkeVWNg6k8QU5gMvtF2Z5RTv9FhDOYgMATX6WPPaRGk4DTEaHA9F0hSOJ571txiddU-KCj_hSu7rHlsQ2L3yEIQHz7yXk-plYphzRI8Kl0HZbAMYx--HhKCYrHUVenme_H"
+      ],
+      "public_debate": [
+        {
+          "point": "Summarizes Virginia Department of Medical Assistance Services cost reviews flagging related-party management fees and rents across MFA-affiliated nursing facilities as raising questions about how Medicaid funds reach direct patient care.",
+          "source_name": "Jeff Downey Law (DMAS Cost Review Summary)",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDMjHY3KbRlScfejAZzIanHJnBzZ3kvpMvt8bxTX7PA5avUpRaPbEYSKzs8GAM54FCd7bCdSvuAmzFy38EAABu9kFuPAkeNQPakvAK7Oa6q-2MfKkjz4LZMrcrOtLiXE38yeIQWoBziPbLZNbgRmkU3e-9SqZ4_bZMn469NBR8XFODHaXKNhdEDx2gzV9mrD0U3v3MyVhp9A=="
+        },
+        {
+          "point": "Tracks federal and Virginia Department of Health inspection deficiency records across nursing home operators, including facilities currently or formerly affiliated with MFA.",
+          "source_name": "ProPublica Nursing Home Inspect",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEjbzvN7TQxPfJSiYb2GVH2BwHcy0q-ZtwIbDUieMK1BQfWpEtnftv_YnbBnG2u0_QWw2a4w4EU2JdmvmTdq14dAO1jW6gThaworsq3-8Z0_lMTZIRUHs7RTF91FS_RkGryCMkELLtJUwCVWM="
+        },
+        {
+          "point": "Local commenters sharing warnings about Medicaid-accepting Northern Virginia nursing homes note that several local facilities operate under corporate chains including Medical Facilities of America.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAaNCrlXkyTXkkuLh3L9lJwnQjutNz-H1uoPxhTqVcbcTYe3ikdrUaeoVJpw4ZDq_J5gommMKy-bWs7bs1igHiC7vft1tt12DSakuD7IEWEMxqa31AFhK7N6klosQKCb3NxyOgJa9UmjI_btVpYmCGXESL9qRyzuO1bSfpcUjnA70hDCDMeSH9ILMWt3cLDbjr9uVE"
+        }
+      ],
+      "va_stakes": "MFA's documented Virginia stakes center on Medicaid reimbursement rates set by the General Assembly and DMAS, Certificate of Public Need (COPN) limits on nursing home beds, state inspection oversight, and proposed phased-in minimum nursing-home staffing mandates studied by the Joint Commission on Health Care; long-term care operators coordinate on these bills through the Virginia Health Care Association-Virginia Center for Assisted Living (VHCA-VCAL)."
+    },
+    {
+      "behind": "National 501(c)(6) trade association (PhRMA, IRS EIN 530241211, Washington, D.C.) representing brand-name biopharmaceutical manufacturers, alongside its connected federal PAC, the PhRMA Better Government Committee (C00021972).",
+      "funder_id": "funder-91266cb0f8",
+      "gaps_or_uncertainty": "Campaign finance and lobbying trackers frequently aggregate PhRMA's spending alongside individual member drugmakers, so separating PhRMA's own Virginia lobbying outlays from individual pharmaceutical companies requires itemized state lobbyist filings.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Pharmaceutical Research & Manufacturers Of America",
+      "news": [
+        {
+          "date": "2026-05-19",
+          "headline": "Governor vetoes legislation to create prescription drug board",
+          "outlet": "Cardinal News",
+          "summary": "Gov. Abigail Spanberger vetoed legislation to create a Prescription Drug Affordability Board in Virginia, a decision publicly praised by PhRMA senior director Will May.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdmLPJG9vxrgvfOAxdiDSKfsE6tbKrRavar5hyCl-c8KP_h8uYPsqqaA-DEv7nUPikzD6FxCpLL_uvMWnJFwhSrTMkVsIV8hel3nn6BF11or6BqD7QNOIXkBPCp6Yit3MJ7G6YVeyzc9-pCBkPruEfvkZtpTAza-tLXjr6YsVBAzdKiq7Lzu0yt8rcRPBDEfpRc0hmn9_rfg=="
+        },
+        {
+          "date": "2026-05-19",
+          "headline": "Spanberger vetoes prescription drug affordability board legislation",
+          "outlet": "Virginia Scope",
+          "summary": "Coverage of Gov. Abigail Spanberger's veto of the General Assembly's Prescription Drug Affordability Board bill and PhRMA's statement backing the veto while urging scrutiny of supply-chain middlemen.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTfw5s1r3umertmD8ZqY7sCg-KKv8nZAkWS7aB2VrQ3oZjHiGmxwg9owaYZOABvrY7OsB9x0_I0Hoci46PvIINvSm0pu7x-IU4cxpC9ZCr6T1XL7YX9ZuX3HEA0PM0O2xJ8nsJl5JemDpouH5SE62M1aWR-y_QAZWj48jmWlcgFbS4db1AkuM5dM26Ij2ocYsVDdESFAUDow=="
+        },
+        {
+          "date": "2025-02-19",
+          "headline": "Drugmakers fighting hard in Virginia to keep control of medicine prices",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Reported that pharmaceutical companies and trade groups including PhRMA sharply increased Virginia lobbying spending in 2024 to oppose General Assembly legislation establishing a Prescription Drug Affordability Board.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMBXvoPf-2KSxXWULZUSLZz6uxHHgHvQJSanCrvbmwAqXthgzqGKO2r7yAaLsq3kbxboJ25StbhdhTTCW9Ay7YOFinu3YndSF_6Gk_DEW_R-yw6QgDNcvDYZJJ7W6vK9pcIK7OJxQzrT0sU-IyDbPWMacwq8gm4141iICvH9DoZw8G-7lL8fIyQZa6BI0Xc62skd8bp_NdyLHdaCc="
+        }
+      ],
+      "own_case": "PhRMA argues that Virginia Prescription Drug Affordability Board proposals impose government price controls that risk restricting patient access and biotech investment while failing to address pharmacy benefit managers (PBMs) and insurers that determine out-of-pocket costs.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6uet1UyybxqQCR_tW0-1TCe3ftb-4lZhhJ_Ll0CwmXwIy7XVw4h6hiYJ-KiM2rIf_Zt8dNPmSdnwM-LwxXNC6-rzM73UCD_9zOivliqdp-lAM8zIRF_qkO2I0xGGaQkTWMEpVZDFDVSTfxMkdi9cLzrd-Jfc8P1riRp1fKt56vp18",
+      "profile": "Pharmaceutical Research and Manufacturers of America (PhRMA) is the primary U.S. trade association representing brand-name pharmaceutical and biotechnology manufacturers. It conducts state and federal lobbying and political spending on prescription drug pricing, reimbursement, and health insurance policy.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6uet1UyybxqQCR_tW0-1TCe3ftb-4lZhhJ_Ll0CwmXwIy7XVw4h6hiYJ-KiM2rIf_Zt8dNPmSdnwM-LwxXNC6-rzM73UCD_9zOivliqdp-lAM8zIRF_qkO2I0xGGaQkTWMEpVZDFDVSTfxMkdi9cLzrd-Jfc8P1riRp1fKt56vp18",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdmLPJG9vxrgvfOAxdiDSKfsE6tbKrRavar5hyCl-c8KP_h8uYPsqqaA-DEv7nUPikzD6FxCpLL_uvMWnJFwhSrTMkVsIV8hel3nn6BF11or6BqD7QNOIXkBPCp6Yit3MJ7G6YVeyzc9-pCBkPruEfvkZtpTAza-tLXjr6YsVBAzdKiq7Lzu0yt8rcRPBDEfpRc0hmn9_rfg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMBXvoPf-2KSxXWULZUSLZz6uxHHgHvQJSanCrvbmwAqXthgzqGKO2r7yAaLsq3kbxboJ25StbhdhTTCW9Ay7YOFinu3YndSF_6Gk_DEW_R-yw6QgDNcvDYZJJ7W6vK9pcIK7OJxQzrT0sU-IyDbPWMacwq8gm4141iICvH9DoZw8G-7lL8fIyQZa6BI0Xc62skd8bp_NdyLHdaCc="
+      ],
+      "public_debate": [
+        {
+          "point": "Freedom Virginia launched a public lobbying tracker highlighting that pharmaceutical companies and industry groups doubled Virginia lobbying spending in 2024 to oppose the Prescription Drug Affordability Board.",
+          "source_name": "Freedom Virginia",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzcKQBNuiGmnEgRdKl0IcMnmcBhLcWlQXFMnya0FmuKj-iCxGSO8G4wix_RBNzfp-kPzSQkf-tmrBYPIiYL5Lyd7iivMogQgJ0xzlCc0r1-dO6hBVnm9dVC_fQgMkd-6iitiw_9l5Vw6LMA1Wgo29LiVbSwqeMjXO3kegUx3NtfHAsEY8EOA9o3_ZTa9memufPiRrNmIsT97mUvWf9AVweTML9u0LBs0Zc_2Y_S2xNbFfsT11u5G4OVQFo6g=="
+        },
+        {
+          "point": "Commenters on r/Virginia criticized PhRMA's lobbying expenditures opposing state prescription drug affordability bills and price-cap review boards.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJdvKTqGryKIsRZYf_dS5b2DbALxloRDe7d96Lb-LbIwRRJtukDcUiwlPi96DC15S74TJGjluyBtTVdFNim_fG_VUQbWIqc1nByBmeK9L8KIsaHA0BYj4WgT5YI40glMY5V3fRjWSKar5MmpUtwtmXL3jwvCXOmS2OoDkNfnJUp-_A7cTAgsRY4Yer7YgfOxgPMCg80mhG"
+        }
+      ],
+      "va_stakes": "In Virginia, PhRMA's primary documented legislative stake is opposing General Assembly proposals to establish a Prescription Drug Affordability Board (PDAB) empowered to set upper payment limits on high-cost drugs (including 2024-2026 bills such as HB 1724, HB 483, and SB 271, vetoed by Govs. Youngkin and Spanberger), while advocating instead for PBM rebate transparency and pass-through reforms."
+    },
+    {
+      "behind": "SidePrize LLC, doing business as PrizePicks, an Atlanta-based daily fantasy sports operator co-founded in 2015 by Adam Wexler; European lottery and gaming operator Allwyn International acquired a ~62.3% majority stake in a deal announced September 2025 and closed January 16, 2026.",
+      "funder_id": "funder-16cb9d71f7",
+      "gaps_or_uncertainty": "Public summaries confirm PrizePicks retains Virginia lobbyists including McGuireWoods and operates in Virginia for users 21+, but specific 2025-2026 General Assembly bill positions or itemized Virginia campaign recipients were not detailed in returned news summaries.",
+      "industry": "gambling",
+      "kind": "business",
+      "name": "SIDEPRIZE LLC/DBA PRIZEPICKS",
+      "news": [
+        {
+          "date": "2023-12-18",
+          "headline": "Virginia Attorney General Latest To Suggest Pick'Em Is Illegal",
+          "outlet": "SportsHandle",
+          "summary": "Reported on Virginia Attorney General Jason Miyares's advisory opinion concluding that house-backed daily fantasy \"pick'em\" contests offered by operators such as PrizePicks constitute regulated sports betting rather than fantasy contests under state law.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdxDZQyVKlQu06K-9MlTZV6bzoiSKUXcnwx7FRUXuf0RIdInMT7k66GuF3tMSBvavMhaDvmptWJAoCGouTodiWTEYh2erVAhPtYdhATJPxQZKAyDE7xz8-3MGEm6S9wdzdYKlZVg1f0Eln0O2-jI_X5hfGnn-T6C5j7Gd2HY4N58EWOqgm3dtE"
+        }
+      ],
+      "own_case": "PrizePicks and the Coalition for Fantasy Sports argue that daily fantasy pick'em contests remain protected under Virginia's 2016 Fantasy Contests Act and that the Attorney General's non-binding December 2023 advisory opinion does not override the General Assembly's statutory licensing framework.",
+      "own_case_url": "",
+      "profile": "SidePrize LLC, doing business as PrizePicks, is a major U.S. daily fantasy sports operator specializing in \"pick'em\" over/under player-projection contests. Majority-owned by European gaming group Allwyn International since January 2026, PrizePicks maintains registered lobbyists in Virginia, including McGuireWoods.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkbjbgs6TZ0cGQzdyshlOEByAWb51VZ0-BWH9TdZ1OPVB2SM_DVqyvTp-gawbZvWBSccAeGtw1YaAl4AKlVrkgtIIS_SZxC2fVG1dDhwrWG2USBBBkowUPe1yDsM8mnYFHYlo89SpEn9PP3B0QsBoT26urGr4hXInQ-dT_tiof_XkZhEt02lqbvXv-f1uh5CEEI-Y3xTvOLQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSfo9EXbE2o6ONk7iH4RH-sZy-CNzIWRq9jffPZa2WNzPFJgVZnvxC4K9sD5hFxrqComB83-0pffz_GVWtCIVYi0OKVjMQdDSGnJ0nua7nayLHpwK0hcLg8p6-Zd5C2ahR7YNxl_kFndQRNl0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdxDZQyVKlQu06K-9MlTZV6bzoiSKUXcnwx7FRUXuf0RIdInMT7k66GuF3tMSBvavMhaDvmptWJAoCGouTodiWTEYh2erVAhPtYdhATJPxQZKAyDE7xz8-3MGEm6S9wdzdYKlZVg1f0Eln0O2-jI_X5hfGnn-T6C5j7Gd2HY4N58EWOqgm3dtE"
+      ],
+      "public_debate": [
+        {
+          "point": "Analyzes Virginia Attorney General Jason Miyares's December 2023 opinion (requested by Del. Wren Williams) finding that against-the-house pick'em contests meet Virginia's definition of sports betting rather than peer-to-peer fantasy sports.",
+          "source_name": "Legal Sports Report",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVGY5X1aSNAsEOV2OtjLzJwk6AUjck2ORrO1rMJOgbJyCjvM5Sx4tSDErwpA2qpi4Iuq_-j8Z2EQBvXAI0vSkjYEiG8FJ_rZYcg6ADW2CBfeNmxH8u1mNIgCzjc3qJpJukNIZGcAH2uYnu0CZzhEP3w9HzCVuhWSWkqzRsSYqQWZMXs5Af48GDeptb0Ue2OxDr2t2TsIFJ0ws="
+        }
+      ],
+      "va_stakes": "PrizePicks' documented Virginia regulatory stake is preserving legal permission and Virginia Lottery oversight for its player-prop pick'em contests after Attorney General Jason Miyares's December 2023 advisory opinion classified against-the-house pick'em contests as sports betting rather than traditional fantasy contests under Virginia's Fantasy Contests Act."
+    },
+    {
+      "behind": "Climate Cabinet PAC (FEC ID C00735183, Washington, D.C.) is the federal hybrid PAC of Climate Cabinet, founded and led by executive director Caroline Spears, alongside its 501(c)(4) arm (Climate Cabinet Action) and 501(c)(3) arm (Climate Cabinet Education); it is funded by individual and organizational donors to its hybrid PAC accounts rather than a single corporate parent.",
+      "funder_id": "funder-cbf4d8c603",
+      "gaps_or_uncertainty": "Itemized top individual donors to Climate Cabinet PAC (C00735183) and the exact breakdown of its $68,500 in Virginia contributions by recipient were not surfaced in search summaries; no Virginia subreddit threads discussing Climate Cabinet were found.",
+      "industry": "environment-energy-policy",
+      "kind": "cause group",
+      "name": "Climate Cabinet",
+      "news": [
+        {
+          "date": "2025-12-04",
+          "headline": "Inside the climate group working everywhere but DC: 'You can still have huge wins'",
+          "outlet": "The Guardian",
+          "summary": "Profiled Climate Cabinet's data-driven electoral and legislative work backing down-ballot pro-climate candidates across priority battleground states including Virginia.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIbpgGbtJKcsKzNBJoC0qcVs92GuOr10d_JTq-f0NXAWJ3lJtf0YgjTn1lBV7VVrH1l1fmhvETSydXcoTAhqV51N4_nI1HyAmJpNVMjYD2pyouEbIjFh1MLWag7Jecv85HYAMKdG_TqNmJuAWmD6w4ZmChndHofVuZmDc2YyI5cw_-ST1I4OuhCg=="
+        }
+      ],
+      "own_case": "Climate Cabinet argues that state legislatures and local offices hold decisive authority over utility regulation, clean-energy mandates, and data-center grid impacts, and that backing down-ballot pro-climate candidates protects consumer affordability and emissions targets.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEUWRSUKryW_I1UK9p6l4nL7yV_OGotZjNbU2NWXUvExnJu5dWeF8-G5MXbTlm2esLC-rf8UUhJN8pVynAwPeriUa1OhamPltTIyc_D_Ll_aZrScFSnGSHMUM=",
+      "profile": "Climate Cabinet PAC is a data-driven political action committee that backs down-ballot state legislative and local candidates on climate and clean-energy policy. Operating alongside Climate Cabinet Action and Climate Cabinet Education, it designates Virginia as a priority state.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt3klwnDMMg-2VUJ9bK8FUN17Ch0-zmE9iic2yaREEBfgN48HObKz2p3vAMdDL0NN4nZ86P96bX7PHcQOg7v1DKAFRfPhVh4jPcADZPXjn_LB89EAdIfwUltCxQRk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEUWRSUKryW_I1UK9p6l4nL7yV_OGotZjNbU2NWXUvExnJu5dWeF8-G5MXbTlm2esLC-rf8UUhJN8pVynAwPeriUa1OhamPltTIyc_D_Ll_aZrScFSnGSHMUM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWud28QI1vHJuDYb2vgAud4oHE-CtUCgfq_B3qx_pSZxu6lNFN_uzT8cT1Ay4rEZqF_TZ6f6NNdxJRbE0gC3gn3LmBoIAhb82lpbEyXkZWMEpwXod8GHD0VgB0EV13qSQV6wjiavqsN3JrhVGHZyWsrw=="
+      ],
+      "public_debate": [
+        {
+          "point": "Profiles Climate Cabinet Action and its PACs as left-of-center political advocacy entities channeling data-targeted campaign funds into Democratic state legislative races.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3skhYsBFc3J8kLG-IgXxLGbKSK0PyQqHK8p1G4KPKpTvmaw8k7z25wXkj2H0D8SZwxzlXmQIGEBnNwHBE2EdAVBZfocn3rXeCr6h0BauNByf3GMiPDOe29SgJHfi9YHZXNNpV4ODBM3sv33r4frREFMcAO-UbkSJoUnQ="
+        }
+      ],
+      "va_stakes": "In Virginia, Climate Cabinet PAC endorses and funds Democratic General Assembly candidates (such as Michael Feggans, Josh Thomas, Lily Franklin, Nadarius Clark, and May Nivar) to defend the Virginia Clean Economy Act (VCEA), maintain participation in the Regional Greenhouse Gas Initiative (RGGI), and advance legislation on data-center grid cost allocation and climate risk insurance (including HB 2348)."
+    },
+    {
+      "behind": "State political action committee (VA committee PAC-13-00518, known as ECVPAC) of the American Council of Engineering Companies of Virginia (ACEC Virginia), funded by member engineering firms and executives—led in 2024-2026 Virginia disclosures by Koontz Bryant Johnson Williams ($10,438), Schnabel Engineering ($10,189), KCI Technologies, Inc. ($9,952), Collins Engineers, Inc. ($9,850), and DJG, Inc. ($9,269)—and annual golf tournament fundraisers.",
+      "funder_id": "funder-848158f3ff",
+      "gaps_or_uncertainty": "Independent journalism and public watchdog commentary specifically examining ECVPAC's General Assembly donations or legislative bills were not found outside ACEC Virginia's own legislative updates and VPAP campaign finance records.",
+      "industry": "construction",
+      "kind": "association",
+      "name": "Engineering Companies of Virginia Political Action Committee",
+      "news": [],
+      "own_case": "ACEC Virginia states that ECVPAC supports Virginia lawmakers who back infrastructure investment, Qualifications-Based Selection in public contracting, and streamlined DPOR professional licensing for consulting engineering firms.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDVq8AyM8qPzhu8xwGTdKCFwTt4nJqu3VlsmthfFNU8vv--MWfiynPz1wfmRnvU8RBgV6etlLOHXfNLVOUQxARpOCSmiZATV9z7IOSmDfJIvEaAkd33XQnOZK7Ng==",
+      "profile": "Engineering Companies of Virginia Political Action Committee (ECVPAC) is the state political action committee of the American Council of Engineering Companies of Virginia (ACEC Virginia), the trade association representing private consulting engineering firms in the commonwealth. It pools contributions from member firms and executives to donate to Virginia state candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDVq8AyM8qPzhu8xwGTdKCFwTt4nJqu3VlsmthfFNU8vv--MWfiynPz1wfmRnvU8RBgV6etlLOHXfNLVOUQxARpOCSmiZATV9z7IOSmDfJIvEaAkd33XQnOZK7Ng==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnTkvQhzjd8LmUi60dsGQtiFAlPH4cxzWE-R5L5uxZg6dP1UUvXH0sLPigS8t1fQle05tNd6IP9FmqmjTTYVI4EJllWXI6Kjgd8kP16K6hguy8CAPgDptuSWbFXtwBP8k=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcxl61F1CMGe2SvhEoh6lAN7Z080bdLZA5sL1Ug0RaTjnRnGIvjL8NRLCJdRHKncjL4zGh7l-R-2nAOAAmlH9YPCKA66MZR053a10RdIQ5lJguXAJlHxdEf_3P3Wrc8WGhpP_gRq1qpdM2jJrB22Sm0GhRk87pvHffg9xUT_JPOML1t63RaOS2rSiBIWJqOknx05I="
+      ],
+      "public_debate": [],
+      "va_stakes": "ECVPAC and ACEC Virginia lobby the Virginia General Assembly on state transportation and infrastructure procurement (including VDOT and Virginia Passenger Rail Authority contract limits and Qualifications-Based Selection), DPOR board regulations, recognition of geologists as professional-service providers, environmental permitting, and opposing broad corporate tax proposals."
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "batch": 28,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 95872,
+    "output_tokens": 32554,
+    "cache_read_tokens": 383934,
+    "total_tokens": 512360
+  },
+  "funders": [
+    {
+      "behind": "Wholly-owned corporate subsidiary and guarantor of Smithfield Foods, Inc., the Smithfield, Virginia-based pork processor and food company. Smithfield Foods listed shares on Nasdaq in January 2025 but remains majority-owned (roughly 87%) by Hong Kong-based, Chinese-backed WH Group.",
+      "funder_id": "funder-d77be56992",
+      "gaps_or_uncertainty": "Virginia lobbying disclosures and public reporting appear under parent Smithfield Foods, Inc. rather than subsidiary Smithfield Support Services Corporation. No specific Virginia General Assembly bill targeting Smithfield's state operations in 2024–2026 was identified beyond ceremonial 90th-anniversary resolutions; major lobbying scrutiny centers on federal Farm Bill and foreign farmland ownership policy.",
+      "industry": "agriculture-food",
+      "kind": "business",
+      "name": "Smithfield Support Services Corporation",
+      "news": [
+        {
+          "date": "2026-12-08",
+          "headline": "Smithfield Foods to pay $225,000 to settle age discrimination lawsuit",
+          "outlet": "13News Now (WVEC)",
+          "summary": "Virginia-headquartered Smithfield Foods agreed to a $225,000 settlement with the EEOC in December 2026 to resolve a federal age discrimination lawsuit over the termination of a longtime employee.",
+          "url": "https://www.13newsnow.com/article/money/business/smithfield-foods-to-pay-225000-settle-age-discrimination-lawsuit-eeoc/291-dea2d5f5-2e9e-436f-a579-f1297b88f4ba"
+        }
+      ],
+      "own_case": "Smithfield Foods and Virginia legislative commendations highlight its 90-year role in Virginia's livestock and grain economy, charitable hunger-relief donations, and adherence to science-based animal welfare and federal agricultural frameworks.",
+      "own_case_url": "https://investors.smithfieldfoods.com/news-events/press-releases/detail/1434/smithfield-foods-reports-record-fiscal-2025-results",
+      "profile": "Smithfield Support Services Corporation is an administrative and operational subsidiary of Smithfield Foods, Inc., appearing as a subsidiary guarantor in SEC debt and credit filings rather than operating as an independent public-facing brand. Corporate political contributions and lobbying in Virginia and federally flow alongside parent Smithfield Foods' major pork processing and agribusiness operations.",
+      "profile_sources": [
+        "https://www.sec.gov/Archives/edgar/data/91388/000162828025000470/exhibit42-sx1.htm",
+        "https://investors.smithfieldfoods.com/news-events/press-releases/detail/1392/smithfield-foods-announces-pricing-of-initial-public-offering",
+        "https://lis.virginia.gov/bill-details/20262/SR2076/text/SR2076ER"
+      ],
+      "public_debate": [
+        {
+          "point": "A 2026 watchdog report ('Pork, Pesticides, and the CCP') and federal complaint scrutinized Smithfield Foods and majority owner WH Group over $26 million in combined lobbying and political spending and initial omissions of foreign-entity interests on Farm Bill and farmland-ownership lobbying disclosures.",
+          "source_name": "Center for Responsible Food Business (via Morningstar)",
+          "source_type": "watchdog",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261022ne79208/crfb-report-china-owned-smithfield-and-syngenta-spent-26-million-plus-on-lobbying-and-political-donations"
+        },
+        {
+          "point": "Virginia commenters on r/Virginia criticized Smithfield Foods' closure of its historic smokehouse for traditional long-cured 'Genuine Smithfield Hams,' viewing it as a loss of heritage Virginia food production.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/19ewwio/end_of_an_era_smithfield_foods_discontinues/"
+        }
+      ],
+      "va_stakes": "Headquartered in Smithfield, Virginia, parent company Smithfield Foods holds major stakes in Virginia livestock, grain markets, workforce/immigration policy, and state corporate recognition—receiving formal commendation from the Virginia General Assembly in 2026 Special Session I (HR 2197 and SR 2076) on its 90th anniversary. Federally, Smithfield lobbies on the Farm Bill, animal welfare preemption, and proposals restricting foreign ownership of U.S. agricultural land given WH Group's majority stake."
+    },
+    {
+      "behind": "Corporate shared-services affiliate of the Virginia Hospital & Healthcare Association (VHHA), originally founded in 1980 as VHHA Shared Services and operating under the trade name VHHA Solutions. Net revenues generated from its vendor and operational partnerships are reinvested into VHHA's operations and legislative advocacy on behalf of Virginia hospitals and health systems.",
+      "funder_id": "funder-502226ef29",
+      "gaps_or_uncertainty": "Virginia lobbying and press coverage refer to the parent trade association VHHA and its member hospitals rather than the subsidiary name Virginia Hospital Shared Services (VHHA Solutions).",
+      "industry": "health",
+      "kind": "association",
+      "name": "Virginia Hospital Shared Services",
+      "news": [
+        {
+          "date": "2026-12-10",
+          "headline": "Spanberger leading effort to help Virginians saddled by medical debt",
+          "outlet": "Augusta Free Press",
+          "summary": "Reports on Virginia policy proposals to relieve resident medical debt and expand pricing transparency following a 2026 Stanford/GWU study finding Virginia hospitals and providers filed 1.15 million debt lawsuits from 2010 to 2024.",
+          "url": "https://augustafreepress.com/news/spanberger-leading-effort-to-help-virginians-saddled-by-medical-debt/"
+        }
+      ],
+      "own_case": "VHHA argues that preserving Virginia's Certificate of Public Need framework and protecting Medicaid reimbursement are essential to maintaining hospital financial stability, rural healthcare access, and charity care, while highlighting hospitals' $68.8 billion economic impact and $4.5 billion in annual community benefits.",
+      "own_case_url": "https://www.vhha.com/community-benefit/",
+      "profile": "Virginia Hospital Shared Services Corporation (doing business as VHHA Solutions) is the business-services and corporate-network subsidiary of the Virginia Hospital & Healthcare Association (VHHA). Alongside connecting member hospitals with vetted vendors, it serves as an active corporate contributor in Virginia state campaign finance while VHHA leads statewide hospital lobbying.",
+      "profile_sources": [
+        "https://www.vhha.com/solutions/",
+        "https://vhha.com/pressroom/across-virginia-broad-community-business-support-for-copn-reforms-that-preserve-vital-health-care-program/",
+        "https://www.vpap.org/lobbying/client/148140-va-hospital-healthcare-assn/"
+      ],
+      "public_debate": [
+        {
+          "point": "A March 2026 study documented 1.15 million medical debt lawsuits and over 403,000 garnishment filings by Virginia hospitals and providers between 2010 and 2024, criticizing nonprofit health systems for aggressive collections and opaque pricing despite low charity-care spending ratios.",
+          "source_name": "Stanford University / George Washington University / PatientRightsAdvocate.org",
+          "source_type": "watchdog",
+          "url": "https://med.stanford.edu/cerc/in-the-media/research-data/medical-debt-ecosystem.html"
+        },
+        {
+          "point": "Physician groups and free-market critics argue Virginia's COPN law restricts healthcare competition, protects hospital monopolies, and raises out-of-pocket costs for patients.",
+          "source_name": "Medical Society of Virginia",
+          "source_type": "news-analysis",
+          "url": "https://www.msv.org/advocacy/issues/certificate-public-need-copn/"
+        }
+      ],
+      "va_stakes": "Through parent VHHA, Virginia's hospital sector lobbies the General Assembly and state regulators to defend Virginia's Certificate of Public Need (COPN) law against repeal, protect Medicaid hospital funding and reimbursement rates, manage behavioral health and temporary detention order (TDO) mandates, and resist strict state staffing or medical-debt billing restrictions."
+    },
+    {
+      "behind": "Virginia Optometric Association (VOA), the statewide professional trade association representing licensed Doctors of Optometry in Virginia, operating politically through the Virginia Optometric Political Action Committee (VOPAC) and Legal Legislative Fund.",
+      "funder_id": "funder-e40fcedef8",
+      "gaps_or_uncertainty": "No independent mainstream Virginia newspaper articles (2024–2026) specifically covering VOA's PAC or the 2026 Schedule VI dispensing bill surfaced in search; coverage is primarily from optometry trade press and Virginia Board of Optometry regulatory notices.",
+      "industry": "health",
+      "kind": "association",
+      "name": "VA Optometric Assn",
+      "news": [
+        {
+          "date": "2026-04-21",
+          "headline": "Virginia Optometrists Gain Authorization to Sell and Dispense Schedule VI Controlled Substances Directly to Patients",
+          "outlet": "American Optometric Association (AOA)",
+          "summary": "Reports that Virginia enacted legislation taking effect July 1, 2026 authorizing TPA-certified optometrists to sell and dispense Schedule VI controlled substances directly to their patients, following VOA advocacy.",
+          "url": "https://www.aoa.org/news/advocacy/state-advocacy/virginia-expands-access-to-patient-care-with-new-dispensing-law"
+        }
+      ],
+      "own_case": "VOA and the American Optometric Association argue that expanding optometric laser and medication-dispensing authority improves patient access, continuity of care, and convenience—particularly in rural and underserved areas of Virginia.",
+      "own_case_url": "https://www.aoa.org/news/advocacy/state-advocacy/virginia-scope-advancement",
+      "profile": "The Virginia Optometric Association (VOA) is the professional association for Virginia optometrists, advocating for optometry practices in Richmond through its PAC (VOPAC) and legislative fund.",
+      "profile_sources": [
+        "https://www.thevoa.org/contribute-to-vopac-llf",
+        "https://www.aoa.org/news/advocacy/state-advocacy/virginia-expands-access-to-patient-care-with-new-dispensing-law",
+        "https://register.dls.virginia.gov/details.aspx?id=11513"
+      ],
+      "public_debate": [
+        {
+          "point": "Medical physician groups including the Medical Society of Virginia and ophthalmologists oppose expanding non-physician surgical and scope privileges, citing concerns over surgical training thresholds and patient safety.",
+          "source_name": "Medical Society of Virginia / American Academy of Ophthalmology",
+          "source_type": "news-analysis",
+          "url": "https://www.msv.org/blog/news/poll-majority-of-virginians-only-want-eye-surgeon-to-perform-eye-surgery/"
+        },
+        {
+          "point": "Public rulemaking under 18VAC105-20 (comment deadline October 2024, rules effective May 2025) drew scrutiny over proctoring, examination, and adverse-outcome reporting standards for optometrist laser certification.",
+          "source_name": "Virginia Regulatory Town Hall (Board of Optometry)",
+          "source_type": "public-comment",
+          "url": "https://register.dls.virginia.gov/details.aspx?id=11218"
+        }
+      ],
+      "va_stakes": "VOA lobbies the Virginia General Assembly and the Virginia Board of Optometry to expand optometric scope of practice—most recently winning 2026 legislation (effective July 1, 2026) allowing TPA-certified optometrists to sell and dispense Schedule VI controlled substances directly to patients, following the May 2025 regulatory implementation of 2022 legislation (HB 213/SB 375) permitting certified optometrists to perform office-based laser eye procedures."
+    },
+    {
+      "behind": "Political action committee of the Old Dominion Highway Contractors Association (ODHCA), a Charlottesville-based trade association chartered in 1997 representing Virginia highway contractors and material suppliers; funded primarily by Virginia paving and road-building companies including S.L. Williamson Company, Whitehurst Paving Company, Adams Construction Company, Chemung Contracting Corporation, and Virginia Paving Company.",
+      "funder_id": "funder-f44e1f762e",
+      "gaps_or_uncertainty": "No 2024–2026 mainstream news articles or public forum/watchdog items specifically naming Old Dominion Highway PAC (PAC-12-00143) or ODHCA were found in search, so news and public_debate are left empty rather than padded with generic VDOT funding or non-ODHCA PLA stories.",
+      "industry": "construction",
+      "kind": "association",
+      "name": "Old Dominion Highway PAC (PAC-12-00143)",
+      "news": [],
+      "own_case": "ODHCA states that it advocates for predictable VDOT highway construction and maintenance funding, competitive bidding under the Virginia Public Procurement Act, and avoiding restrictive Project Labor Agreements on transportation projects.",
+      "own_case_url": "https://www.odhca.com/",
+      "profile": "Old Dominion Highway PAC (PAC-12-00143) is the state political action committee of the Old Dominion Highway Contractors Association (ODHCA), which represents heavy highway contractors and paving firms across Virginia and retains Richmond lobbying firm Vectre Corp.",
+      "profile_sources": [
+        "https://www.odhca.com/about-the-highway-contractors-association-virginia/",
+        "https://www.vpap.org/lobbying/client/137581-old-dominion-highway-contractors-assn/bills/?year=2022",
+        "https://lis.virginia.gov/bill-details/20261/HB499/text/HB499"
+      ],
+      "public_debate": [],
+      "va_stakes": "ODHCA lobbies the Virginia General Assembly and collaborates with VDOT on Transportation Trust Fund protections, Virginia Public Procurement Act rules, opposing mandatory Project Labor Agreements (PLAs) on transportation projects, VDOT asphalt mix and reclaimed asphalt pavement (RAP) standards (e.g., HB 499 work group), and highway work-zone safety."
+    },
+    {
+      "behind": "Virginia Retail Federation (VRF), a joint statewide government-affairs coalition formed by Retail Alliance and InUnison (formerly the Richmond Retail Merchants Association) representing Virginia retail and service businesses.",
+      "funder_id": "funder-7a4ad7a40f",
+      "gaps_or_uncertainty": "No watchdog reports or Virginia Reddit threads specifically targeting Virginia Retail Federation were found in search.",
+      "industry": "retail-hospitality",
+      "kind": "association",
+      "name": "Va Retail Federation",
+      "news": [
+        {
+          "date": "2025-01-16",
+          "headline": "Minimum Wage Hike Clears Hurdle in House Committee",
+          "outlet": "Royal Examiner",
+          "summary": "Covers a Virginia House committee advancing a $15 minimum wage bill over testimony in opposition from business groups including the Virginia Retail Federation.",
+          "url": "https://royalexaminer.com/minimum-wage-hike-clears-hurdle-in-house-committee/"
+        }
+      ],
+      "own_case": "VRF argues that accelerated minimum wage hikes, paid leave mandates, and repealing right-to-work protections squeeze thin retail profit margins and reduce Virginia's economic competitiveness, while tougher organized retail crime penalties protect storefronts.",
+      "own_case_url": "https://virginiaretailfederation.com/project/action-alert-right-to-work-paid-leave/",
+      "profile": "The Virginia Retail Federation is the political action committee and lobbying coalition for Virginia retailers, coordinating legislative advocacy in Richmond on behalf of local and national retail businesses.",
+      "profile_sources": [
+        "https://members.retailalliance.com/events/-legislative-review-and-outlook-202627",
+        "https://www.vpap.org/lobbying/client/141095-va-retail-federation/",
+        "https://virginiaretailfederation.com/project/general-assembly-update-opening-day/"
+      ],
+      "public_debate": [
+        {
+          "point": "Reporting on Virginia's minimum wage debate reflects sharp legislative divisions between Democratic sponsors pushing scheduled $15 wage floors and retail/business coalitions including VRF warning of labor-cost burdens on small employers.",
+          "source_name": "Royal Examiner",
+          "source_type": "news-analysis",
+          "url": "https://royalexaminer.com/minimum-wage-hike-clears-hurdle-in-house-committee/"
+        }
+      ],
+      "va_stakes": "VRF lobbies the Virginia General Assembly against accelerated $15/hour minimum wage bills, mandatory paid family/sick leave, repeal of Virginia's right-to-work law, and statewide single-use plastic bag bans, while supporting tougher Organized Retail Crime and gift-card fraud penalties and tracking retail licensing rules for skill games, ABC delivery, and cannabis."
+    },
+    {
+      "behind": "Employee-funded federal and state political action committee (FEC ID C00102152) jointly affiliated with Washington Gas Light Company (natural gas distributor serving Northern Virginia, Maryland, and Washington, D.C.) and SEMCO Energy (Michigan), both utility subsidiaries of Calgary-based AltaGas Ltd.",
+      "funder_id": "funder-9309c5eb15",
+      "gaps_or_uncertainty": "FEC registry lead C00102152 verified as Washington Gas Light Company/SEMCO Energy Employee PAC under parent AltaGas Ltd. Some environmental watchdog proceedings cited regionally (Sierra Club/Earthjustice) occurred before Maryland and D.C. regulators alongside Virginia SCC SAVE/WNA oversight.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "Washington Gas Light Company/SEMCO Energy Employee Political Action Committee",
+      "news": [
+        {
+          "date": "2025-07-26",
+          "headline": "Washington Gas customers in Virginia to see a surcharge this summer",
+          "outlet": "The Washington Post",
+          "summary": "Reports that Washington Gas implemented temporary Weather Normalization Adjustment surcharges on Northern Virginia customers from August through October 2025 after a warmer winter left revenues roughly $19 million below its SCC-approved target.",
+          "url": "https://www.washingtonpost.com/dc-md-va/2025/07/26/washington-gas-surcharge-northern-virginia/"
+        }
+      ],
+      "own_case": "Washington Gas argues that its SCC-approved SAVE pipeline replacement investments improve system safety and reduce methane leaks, while natural gas offers price stability and a hedge against Northern Virginia electric grid congestion driven by data centers.",
+      "own_case_url": "https://www.washingtongas.com/media-center/the-dmv-power-crunch-protecting-your-projects-from-grid-strain-rising-electric-rates-and-code-shifts",
+      "profile": "The Washington Gas Light Company/SEMCO Energy Employee PAC (FEC C00102152) is the corporate-affiliated employee PAC for AltaGas Ltd.'s U.S. regulated natural gas utilities, Washington Gas and SEMCO Energy.",
+      "profile_sources": [
+        "https://docquery.fec.gov/pdf/457/202609199904436457/202609199904436457.pdf",
+        "https://www.altagas.ca/sites/default/files/inline-files/2025%20Annual%20Report-FINAL.pdf",
+        "https://docs.publicnow.com/viewDoc.aspx?filename=78450\\EXT\\F3E01EC6AE39A1350F74A7DD383F75FE1FCD1CB7_F5C921C5BA90612A634359B0B3F00A4AF65A267B.PDF"
+      ],
+      "public_debate": [
+        {
+          "point": "Northern Virginia ratepayers on r/nova criticized Washington Gas's late-summer Weather Normalization Adjustment surcharges, questioning why customers pay extra for milder winter weather and debating switching to electric heat pumps.",
+          "source_name": "r/nova",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/nova/comments/1m77tzr/washington_gas_adding_new_fees/"
+        },
+        {
+          "point": "Climate and ratepayer advocates oppose large gas pipeline replacement riders and utility spending on fossil-fuel infrastructure, arguing they drive up monthly bills and conflict with building electrification and climate goals.",
+          "source_name": "Chesapeake Climate Action Network (CCAN Action Fund)",
+          "source_type": "watchdog",
+          "url": "https://ccanactionfund.org/washington-gas-lobbies-congress-to-undermine-dc-energy-efficiency-standards-seeks-pipeline-bailout/"
+        },
+        {
+          "point": "Environmental watchdogs have challenged Washington Gas regionally over pipeline replacement spending and misleading 'clean' or 'sustainable' gas marketing claims in bill inserts.",
+          "source_name": "Sierra Club / Earthjustice",
+          "source_type": "watchdog",
+          "url": "https://earthjustice.org/press/2025/maryland-public-service-commission-rules-washington-gas-light-misled-customers-about-impacts-of-gas"
+        }
+      ],
+      "va_stakes": "In Virginia, Washington Gas is regulated by the State Corporation Commission (SCC) on gas distribution rates, Weather Normalization Adjustment (WNA) surcharges/credits, and multi-hundred-million-dollar SAVE Act accelerated pipeline replacement riders; before the General Assembly and regulators, it engages on building electrification, methane rules, and promoting gas to offset Northern Virginia electric grid constraints from data centers."
+    }
+  ]
+}

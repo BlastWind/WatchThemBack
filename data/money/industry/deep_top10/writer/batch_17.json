@@ -1,0 +1,247 @@
+{
+  "batch": 17,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 83384,
+    "output_tokens": 27425,
+    "cache_read_tokens": 273025,
+    "total_tokens": 383834
+  },
+  "funders": [
+    {
+      "behind": "Founded in 1996, privately owned and led by President and CEO Scott Wray in Petersburg/North Dinwiddie, Virginia.",
+      "funder_id": "funder-0155d47326",
+      "gaps_or_uncertainty": "No 2023–2026 Virginia news coverage or registered General Assembly lobbying record was found for Elite Contracting Group or Scott Wray; itemized recipients of its $175,000 in 2024–2026 Virginia contributions were not detailed in search results beyond prior regional/GOP giving, and its revenue split between government and commercial contracts is not publicly disclosed.",
+      "industry": "construction",
+      "kind": "business",
+      "name": "Elite Contracting Group",
+      "news": [],
+      "own_case": "No public policy advocacy statement or legislative position page was found for Elite Contracting Group.",
+      "own_case_url": "",
+      "profile": "Elite Contracting Group is a privately owned Virginia-based electrical, physical security, and critical-infrastructure contracting firm headquartered in Petersburg/North Dinwiddie with regional offices across the state. It operates as a Virginia-certified SWaM (Small, Women-owned, and Minority-owned) contractor serving government and commercial clients.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG37A85zpHpFjGxzcOIab92MkcTw0ChOZ05fqpGcXD15bhYsPMbg1btWwydxWQaOL3JhHVMktVmLD6TLJ6csdlE2o2rmL143LKF6nLEvGbu20Ep3wWMxVQbTUSR0PahKIg=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw_5KVbZWpf0WAtOIyo9B7R4jH4jJAvTqhc0GuaPvpu58MZXn05nOX218RaMPyOFTVukEz-FRSX3PUFuVB98Y_AyzHm6DN-QiZf7PzoFk3rtcNPY1WWNZ4UeaYajsmRX0q_PeHY1k6bl8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0cC3_ob3dPS_eiU-qZdV670DfHCSTPrj85e6lnfuyw7CT7vZKbBjQ3ogqPta8fak_ZTsakBj1BffpgRgdFQ-G9KE8nDPG-aDIZkRQ-mbfbhgSCdESPVdYY4lXdPVCMNsBrAcojwk6knaje3TSHjQTfjxvpDpwFtagJWBx"
+      ],
+      "public_debate": [],
+      "va_stakes": "Public procurement records show Elite Contracting Group holds Virginia state and local contracts, including a November 2026 Virginia Department of General Services award for security and access systems, and campaign finance trackers document prior contributions from the firm and Wray to regional Republican legislative campaigns (such as Del. Kim Taylor) and Gov. Glenn Youngkin's Spirit of Virginia PAC. No specific Virginia General Assembly bill or state regulatory dispute involving the company is documented in public reporting."
+    },
+    {
+      "behind": "Affiliated with Goodwin Family Holdings and Riverstone Properties, LLC, the Richmond-based holding and real estate group led by Virginia billionaire businessman William H. \"Bill\" Goodwin Jr.",
+      "funder_id": "funder-26f923911e",
+      "gaps_or_uncertainty": "Documented real estate project records for Haulover Creek Development Co. center on coastal South Carolina (the Andell West development near Kiawah Island) rather than Virginia, and public sources do not document specific Virginia legislative bills or state regulatory matters tied to its Virginia political donations.",
+      "industry": "real-estate",
+      "kind": "business",
+      "name": "Haulover Creek Developments Co., LLC",
+      "news": [
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia statewide races draw big national, out-of-state donors – again",
+          "outlet": "WHRO",
+          "summary": "Public media reporting on major corporate and outside contributors in Virginia's 2025 statewide races highlighted $175,000 in campaign donations from Haulover Creek Development Co.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3G-GK73EOKuQRGWbKBe-bl5-Xs1QJ7etZj42FWjvfBB4ikRS4SfKtX9mEuk-2e_BcB7H98Gtmmh2CYthu5nJBl4Z5UfGBklykf1qoX25GT1MeIoEqqicnihRfV4FjUMR8qVEwy7TWNamwjOgOqP0sniH2WWz5lWs0m5d0Saz8axLypaulP0lCJTdQc1lbKy4GWK5itVWJ-9hdkGYfCaJKHN36sA=="
+        }
+      ],
+      "own_case": "No public Virginia policy advocacy statement or legislative position page exists for Haulover Creek Development Co., LLC.",
+      "own_case_url": "",
+      "profile": "Haulover Creek Development Co., LLC is a Richmond, Virginia-registered real estate development and land-holding company affiliated with Riverstone Properties and Goodwin Family Holdings. While its known development projects are located in South Carolina, the company has repeatedly served as a major corporate donor in Virginia state elections.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJOhMs3CloEtwm6Rke59Ei5tYI8jZkXF3AbjZ9LTy9_Y1qPpivn1gAwj99qDMhTCIwadazZ5p-2gPVfHUbjS0k5XSv54PqTxHky790cjoGYKseD1pV053u2a71mjpJ1xZDAuFTQ27Saba_fsCklLQcJVvtgg1Evg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFotncFVOKcbC3GMjeCflxIbj8CkPTTnM3kMEf1odQitZ5lRU0w0fXv0QjutkTf-rak9smYJM_RcH1KZ4bZpAoNLWDxAupEXAL03L6IBMPZIEoZTC4bUzmLQQQJ3FgQ8pwuFTO6R-6i0rrFR8lkN9HMsEp69gUPuakWA66UiKABBATLq8KLGDq57YPms0Dj3gOxQNk1Gu1lPOQVfBfF3ilCYqtV11uXJPW6li9SdHuI9OSjAcgYZPeNyUrLTzYAVZjZd8hA1vjvC-g0V-BRpw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3G-GK73EOKuQRGWbKBe-bl5-Xs1QJ7etZj42FWjvfBB4ikRS4SfKtX9mEuk-2e_BcB7H98Gtmmh2CYthu5nJBl4Z5UfGBklykf1qoX25GT1MeIoEqqicnihRfV4FjUMR8qVEwy7TWNamwjOgOqP0sniH2WWz5lWs0m5d0Saz8axLypaulP0lCJTdQc1lbKy4GWK5itVWJ-9hdkGYfCaJKHN36sA=="
+      ],
+      "public_debate": [],
+      "va_stakes": "Campaign finance disclosures and WHRO reporting document Haulover Creek Development Co. contributing hundreds of thousands of dollars to Republican statewide and legislative candidates in Virginia, including $275,000 to Gov. Glenn Youngkin, $205,000 to Attorney General Jason Miyares, and $175,000 tracked during 2025 statewide cycles involving candidates such as Winsome Earle-Sears. No specific Virginia General Assembly bill, Virginia land-use dispute, or state lobbying registration by the LLC is documented in public sources."
+    },
+    {
+      "behind": "Conservative 501(c)(4) nonprofit (IRS EIN 83-1575590) founded and led by Chairman and CEO John Tillman (former CEO of the Illinois Policy Institute); most individual donors are undisclosed, though Form 990 filings show institutional grants from Restoration of America and leaked fundraising memos reported by The Washington Post showed solicitations to conservative donors such as Warren Stephens.",
+      "funder_id": "funder-372825de02",
+      "gaps_or_uncertainty": "Because American Culture Project is a 501(c)(4) organization, most of its individual donors are not publicly disclosed. Additionally, its Virginia digital project \"Virginia Works\" (virginiaworks.org) shares a name with Virginia's unrelated state workforce agency (the Department of Workforce Development and Advancement / Virginia Works).",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "American Culture Project",
+      "news": [
+        {
+          "date": "2025-10-21",
+          "headline": "$250K Spent On Political Advertising In Delegate's Race Via Unassociated Groups",
+          "outlet": "Fredericksburg Patch",
+          "summary": "Local reporting on outside spending in Virginia's 2025 House District 65 race noted a $10,000 contribution from the American Culture Project backing candidate Sean Steinway.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp5JLVuipxJ5zxPvlC-rW90aNvtHNcSm8NfpYelV7dWVccMWdKFAMrnztBV8Qi9971ETmRGPTGdZYXI1iVl1-TCV4IfDUFSRZnC-vjPg4ovE7mFgjknkADVc85bNyKz7dPH9DK4fmIYYZrgN6LQ0W0Bcd80yzReSIWvKMh8XQkDLcWRQV-3Y0khFTfuitbmywMtdu_byPT-CBPngunYVP3jRPG"
+        },
+        {
+          "date": "2025-07-01",
+          "headline": "Republicans Won't Flip Virginia Red Without the Permanent Campaign Model",
+          "outlet": "Bacon's Rebellion",
+          "summary": "Covers American Culture Project chairman John Tillman's argument that Virginia Republicans need year-round voter mobilization and permanent campaign infrastructure ahead of the 2025 and 2026 elections.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQrGC5_-JzxWE6uMd9BZ8gq66pOf0NsRSKqETUx5evgvHYF-SloI91V7zGIjKHoBGY19XhM2jWoxI5xWjQov6KqcWfoBMWWOoYbk4g0h_7MpPp0RZ_ltMsvF7o8VLf79YyQQPaqTbrTna1XAg-gbRyWdRTbrd604A6miYj-J6z9g7_ZQU-CFxfqgTZkqZafmu4cw4ccw=="
+        }
+      ],
+      "own_case": "American Culture Project and its Virginia Works project state that they aim to engage independent \"persuadable middle\" voters in Virginia around economic opportunity, education policy, and limited-government principles outside traditional partisan media.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAhw9ujqDals454um2cF6oTV15N7tHfzoKAWt8rXTx6oN5HUxb9oN2iaBnpvEu34IZvRBpzNEjKxS96qT31InXSzvYawd9dg1uxTL-XLPk2tnN6Vwang==",
+      "profile": "American Culture Project (EIN 83-1575590) is a Chicago-based conservative 501(c)(4) advocacy organization led by John Tillman that runs state-level digital outreach campaigns aimed at centrist and independent voters. In Virginia, it operates the Virginia Works platform (virginiaworks.org) and contributes to state legislative campaigns.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqZSxOsKt6ocrysHOnYfslEVeCtVbsI2saGWPsYVdlpWGIgbySpJkJ1oDMUE1wVWAdhaHwL5z-QIkG0eNP-cWgLR8ipEUrqkg8HYHNX7DcUyitVjTVHTwIO_2QYy2epOK43sSAOaNED7zpMPAAWWXLwLMUW_Rd6zU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrip3HYeEhh7nfzuBC5ooFHeGqK3QslMogAwJ-sPsZsL9_IZfLLZdTIh6mFnY586xhij7iYjeddRRC55SN0sL3hsFu1mwUfGmaqv66b0G6EZ7nTUOhFoVWUgG6HKVgOPdlxjoBo_sq8x_6C4TeJAUuIxYF1ipt-tQkl4vQtqfGO4idr6aeepyArlfx4aUKI74vDIKcODhk7kVb_mf8m6lQrcWAK79bXvi7QWBmjr9Dt3m8y4az62imBc5wh8nLkKM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzvdm_3MtiRwbSLQnAyl4GIls8uhO5ARS_OhWQMfRh5qPUWFKH15ATY5COw9i63L6TTxmARofgUcRyLr6em8njsA6NV68xbCV5ta8hbHWpvocPEoxXZZF5WXd9eZdZ2F7OIMcdCMn2urSzQnGWkJDnOSGl3nbw-x7CF2hAGw=="
+      ],
+      "public_debate": [
+        {
+          "point": "Investigative reporting on leaked fundraising memos described ACP's state digital sites as a stealth \"persuasion machine\" using benign-looking local content to collect voter data before pivoting to partisan mobilization.",
+          "source_name": "The Washington Post",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrip3HYeEhh7nfzuBC5ooFHeGqK3QslMogAwJ-sPsZsL9_IZfLLZdTIh6mFnY586xhij7iYjeddRRC55SN0sL3hsFu1mwUfGmaqv66b0G6EZ7nTUOhFoVWUgG6HKVgOPdlxjoBo_sq8x_6C4TeJAUuIxYF1ipt-tQkl4vQtqfGO4idr6aeepyArlfx4aUKI74vDIKcODhk7kVb_mf8m6lQrcWAK79bXvi7QWBmjr9Dt3m8y4az62imBc5wh8nLkKM="
+        },
+        {
+          "point": "Watchdog profiling documents that ACP operates Virginia Works and sibling state fronts to target centrist voters with free-market messaging while shielding its 501(c)(4) individual donors from disclosure.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzvdm_3MtiRwbSLQnAyl4GIls8uhO5ARS_OhWQMfRh5qPUWFKH15ATY5COw9i63L6TTxmARofgUcRyLr6em8njsA6NV68xbCV5ta8hbHWpvocPEoxXZZF5WXd9eZdZ2F7OIMcdCMn2urSzQnGWkJDnOSGl3nbw-x7CF2hAGw=="
+        },
+        {
+          "point": "Tracks ACP as a conservative 501(c)(4) dark-money group founded by John Tillman that does not disclose its donors while funding state-level electoral campaigns.",
+          "source_name": "SourceWatch",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJT-uACoPS48Lac9XIFsJH-TsqH3hVcjiA9_b9_TUVxl1jPbQMRssTqOmnYvFu2HjptUr-UEKOzHDwoax_AkrKINEUak7410Loo05qRWMfu6o5UHfXWkl3TfQcZV6i2pRKheJqg1Elv19hZyDO1Pj25vbjIA=="
+        }
+      ],
+      "va_stakes": "Campaign finance filings and local reporting show American Culture Project has contributed directly to Republican candidates for the Virginia House of Delegates and Senate—including 2023 legislative races and a $10,000 donation in 2025's House District 65 race—rather than employing registered Richmond lobbyists on specific bills. Its Virginia Works site and Tillman's commentary focus on broader state economic, education, and Republican voter-mobilization strategy."
+    },
+    {
+      "behind": "Operating subsidiary of Reyes Beverage Group (a division of family-owned Reyes Holdings), one of the largest U.S. wholesale beer and beverage distributors.",
+      "funder_id": "funder-4516a00469",
+      "gaps_or_uncertainty": "Public reporting and lobbying records typically group Premium Distributors of Virginia with the Virginia Beer Wholesalers Association or parent Reyes Beverage Group; exact 2024–2026 Virginia candidate recipients for the $174,000 total were not itemized in search results beyond prior bipartisan giving to legislative caucuses and leadership PACs.",
+      "industry": "alcohol",
+      "kind": "business",
+      "name": "Premium Distributors Of VA LLC",
+      "news": [
+        {
+          "date": "2026-06-01",
+          "headline": "Reyes Adds 38M Cases as RNDC Deal Now Complete in 11 Markets",
+          "outlet": "Brewbound",
+          "summary": "Trade reporting notes Reyes Beverage Group (parent of Premium Distributors of Virginia) completed its acquisition of Republic National Distributing Company's operations in 11 markets, including Virginia, expanding into wine and spirits distribution.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiua9GsNJwHqTiP6nsQbX5esI2wnBdy0APATA3grFi129pf3QpaBS2Ng2HWeyimMA1bAf_m1-Oc6-nCMFRxU_0dI8ouTtdFHiwByoC7CryPMpB-RsGbA-kfRACL3L5Ee7MGbi7VKs1c_NNMfkLCUDu9QtBFExsXkOBYMdYtYmxy1UlRMjvGyvbo8CZHXrZI98IUQ=="
+        },
+        {
+          "date": "2026-03-20",
+          "headline": "News Alert: Reyes Comes To Terms With RNDC On 11-Market Purchase",
+          "outlet": "Shanken News Daily",
+          "summary": "Reports on the agreement by Reyes Beverage Group to acquire Republic National Distributing Company's wholesale distribution assets across 11 markets including Virginia.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZj5EnjLIkSiKKGJVrCOmeGRNDL0if5VHSCXnzsRNSqrM35hxVL0ZqBWXb0vV5Cp4SNkJQq2r-Givgii4bJK5zsnWURaiyR4-Dh_z8Pu2jsa0JCiqMQqiAm1J7DcmsYOmLw7jeBSUK8guBTOr5x9vy2lEK6RuX774gou6JmJfcU_q_op1CjTYNiCo1eWhcKad1q-DfHf59DmHrfEo9w-99l0EIJEQ28AA="
+        },
+        {
+          "date": "2026-01-13",
+          "headline": "In Middle-Tier Mega-Deal, RNDC Says Reyes Will Buy It in Seven Markets (Developing)",
+          "outlet": "VinePair",
+          "summary": "Details the initial announcement that Reyes Beverage Group would acquire Republic National Distributing Company's middle-tier alcohol distribution business in key markets including Virginia.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEGT1zB0_2shwbY--kIeFCUDNmEggrA464lRiacR8K7Yi-tD6RsjSZmkPA2C1xzulRDjz1KJvKVL6Wfk07iLe9T6mC3rh_zmdj0FLCvaULcKw64oTwXTs4q0AUk68pQTGPtRcIROeoOapzYfPh-qYkzs5eeRQH1A=="
+        }
+      ],
+      "own_case": "Through the Virginia Beer Wholesalers Association, Premium Distributors and fellow wholesalers argue that Virginia's three-tier alcohol distribution system safeguards product quality, ensures reliable state tax collection, and supports consumer choice across thousands of beverage brands.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyWVrAl5C0B6C7snJ7HlIYWhQ-E_uisyWEphZv7SSG1jaQSAL7uR4mv4oCB21GA85KmTI4tHnVyMrutPtJHTOxx4ijZ-GC4YO3NsYUqT5aeWGU1OOpcamBkmuUttAVA3N2duRysj3e5cfwuS04z09BGSWTR4vq",
+      "profile": "Premium Distributors of Virginia, LLC is a major wholesale beer and beverage distributor operating distribution facilities in Chantilly and Richmond, Virginia. It is a subsidiary of the family-owned Reyes Beverage Group.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs8KT0btlxP0PXzLM4zf_WLKJki3zkfat0FjNQdHGHa9oV688_0IiVu6VZ8TcVrfvd4ISv_3pBhCnMzY9sD-Q4AJXNwm2IMjRLNlxqkb-mRlzTxIjDaB7FaA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5_MOwRHSYXocMXEiWhxB3ZSSvhvdwZnSJNqpWRxzg2poirteUh7kUbKWVL2T4l0aE4k9-JmFHoU1tKmUTBOkEibtncHTbiKGdvPq1AoZ6DecdscoubLmYRnLEkf0U3xaRwwRDxZGcxaz4BYopUp1HBU9Uu8l3Y9koQcQW4ePPb_r3sxqERA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiua9GsNJwHqTiP6nsQbX5esI2wnBdy0APATA3grFi129pf3QpaBS2Ng2HWeyimMA1bAf_m1-Oc6-nCMFRxU_0dI8ouTtdFHiwByoC7CryPMpB-RsGbA-kfRACL3L5Ee7MGbi7VKs1c_NNMfkLCUDu9QtBFExsXkOBYMdYtYmxy1UlRMjvGyvbo8CZHXrZI98IUQ=="
+      ],
+      "public_debate": [
+        {
+          "point": "Investigative reporting examined how large alcohol wholesalers, including Reyes Beverage Group, deploy state political contributions and trade associations to defend state three-tier franchise laws against brewers and direct-to-consumer challengers.",
+          "source_name": "Center for Public Integrity",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQziowv3vshhmu41kgcj8xfrBNEOnwf3IoG7rZwX2DeEW2sspimwiRtycMAX81QiZJ0q7e5BTxFUaeIYZ8pWTewRgbGv0s2jAKA0dSs-83KN4fpVQD3XFioA6AmMyKfaqiyGkAAU1zjvPVrWPufud4bBQlFHCOZrlutxYZVzIwAAx6uyXnhU0tkfGv3QF6xURlLp-K-9wLy4JlLqnX5-P8ICQwiTAKDKtSbCa7AygVn65Rxg=="
+        }
+      ],
+      "va_stakes": "Through corporate contributions and its leadership role on the Virginia Beer Wholesalers Association board (including executive PH McLaughlin), Premium Distributors lobbies the General Assembly to preserve Virginia's three-tier alcohol distribution system, shape Alcoholic Beverage Control (ABC) rules (such as HB 384 on point-of-sale displays), and track the rollout of the state-run Virginia Beer Distribution Company and potential retail cannabis distribution rules. Parent Reyes Beverage Group also expanded its Virginia footprint in 2026 by acquiring RNDC's wine and spirits operations in Virginia and 10 other markets."
+    },
+    {
+      "behind": "Political action committee (PAC-12-00145) of the Medical Society of Virginia (501(c)(6) professional association), bankrolled primarily by Virginia physician groups, specialty societies, and MSV's own subsidiary, including top donors Privia Medical Group ($135,000), Medical Society of Virginia Insurance Agency ($100,000), The Virginia Society of Rheumatologists ($80,000), Mid-Atlantic Women's Care, PLC ($71,550), and Virginia Physicians for Women ($68,250).",
+      "funder_id": "funder-78927a8b6e",
+      "gaps_or_uncertainty": "Individual candidate recipients of MSVPAC's $167,000 in 2024–2026 contributions were not itemized in search summaries beyond VPAP's general profile and top donor list, and several 2026 SB 536 accounts came from medical and legal industry briefings rather than daily Virginia newspapers.",
+      "industry": "health",
+      "kind": "association",
+      "name": "The Medical Society Of Virginia PAC",
+      "news": [
+        {
+          "date": "2026-05-20",
+          "headline": "An Update on Virginia's Medical Malpractice Reporting Bill",
+          "outlet": "Wilson Elser",
+          "summary": "Legal analysis details how SB 536—after a mid-session proposal to raise Virginia's medical malpractice cap to $6 million was stripped amid opposition from physician and hospital groups—was enacted solely as an insurer and hospital claims-reporting requirement taking effect July 1, 2026.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW5PQ5pf8CgTMy0ZdQFMvB12LZHC0dg0bE2o23S8hVbJQS__RZdbLerYwFSjUIy0bTMbi_30GWXLjnASrgwpX6uLW25gPxFg9bQIJ8vujFNbuDcSfMRc5qgKxYI6nxW5hMpzkWeh4S6mFs3onEDb8j04H0BV2APO6MYwMF5i3q2OSgBhkVhOkfNPyN1S0335415oCCgeOVUg=="
+        },
+        {
+          "date": "2026-03-03",
+          "headline": "New Bill Threatens to Double Virginia Medical Liability Cap to $6 Million",
+          "outlet": "MPL Association",
+          "summary": "Reports on the emergency legislative push by Virginia medical groups and liability coalitions opposing the 2026 House substitute to SB 536 that sought to double Virginia's medical malpractice cap to $6 million.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUENF-9pcPNNoTLCqws9u9CHjxk6TzNxvO4ZQQFqtavGcdUaWRuBzGVZWOuqNqKo8C7acINR6KAUdrN5v-8WsVqMwC063aGFGnmf4u4J6YwPQXowaP_Hb1aAq-7kCIVez6IgBNMA71xxYgaOBHpQASH4A-QqV8R7dwzV_vfSie0LP140KNGWDmECd50APwNxZ_LFsDI3apuhSo9VCHhH2l96NXeVvcK8j_nECTT0j1efsLGo-B"
+        },
+        {
+          "date": "2025-11-03",
+          "headline": "Costs are rising and doctors are leaving Virginia",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Guest column by MSV President Dr. Joel Bundy arguing that declining reimbursements, administrative burdens, and rising practice costs are straining independent Virginia physicians and worsening doctor shortages.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq5GldX4NlBYjZ2_BJJmJrIxmMykvwGRUYz6BSLG9dlbVKoLwxjBOYMrfYIFyJIf9WNqrVGqBQH7ISy5ah3x7UvwHX3s9h3eoQvXGV6Cw3fdJOUfCeIPpiOztFYRhobG_hPL1-YaTsW1wC0bsEFJz5jFoyeZdjVGlxfsLX4nsz0ihE9vNxPu9ikCIO"
+        }
+      ],
+      "own_case": "The Medical Society of Virginia argues that preserving Virginia's medical malpractice cap, curbing insurer prior-authorization delays, and maintaining physician-led care teams prevent liability insurance spikes and protect patient access, especially at rural and independent practices.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3v3Xbd041WIbTJXUP-foNnREFBICVRekXmKn_23KoBttfHEGSs4fq_FIPOm-0hFBSHYjzS0CXm3FjCjUnxmD3acV0o9tQDUQPfECotZjaujf_Q1FZPMZuLnVoZkWgFHAfsJtp6YNy4O3lAR7uQkd-6XleGUTEx5ExgXhESKUcNkYjtRNtJx6rUnsxnnmjS8Z4XjPv3fjfIk6df8-n07w=",
+      "profile": "The Medical Society of Virginia PAC (PAC-12-00145) is the state political action committee of the Medical Society of Virginia, the statewide professional association representing physicians, physician assistants, and medical students. Funded by medical practices, specialty societies, and MSV's insurance subsidiary, it supports Virginia legislative candidates across both parties.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDUCAPEPj9989r9sayQsYgYdnu_6VhYGEOq9nQ1zeRJMff0u3qedpYSQIcidmn0XJ6oxNrKCYSyttLN0b59p7GEJrd3z0rFVqyJ3yKqKPHp3Q0Qf8OGA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ0NWHop-gd_iQGIdhRgPrKtVm5GaD3gz8HGpETLH3-AjZsthL82YZMuoxNeTgMPSw2YIQJ64Vtb67jVPMdx4w8e8VjIsk-ZYzVTnSaQOCRP4EH03KmA3s5J890aYRQmwyHc_Z5WXX2X_87ry0GhE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFTzT8olzNv_DHJlpaxuBdY7dqkNNziCV8mDICtBXVowV9E85a29QmrzF4ttkBkLukVGOHtNl8mVto_VFsqBp1qKjgVjAw0v2f81MsCV5iB7tY_jQ5H5pkVRwIRkiWbmhGyMNOMBhWxvkKBCK9j-aiRcMcTLMIKI4="
+      ],
+      "public_debate": [
+        {
+          "point": "Tort-reform advocates joined MSV in opposing the March 2026 SB 536 House substitute, warning that raising Virginia's medical malpractice cap to $6 million would threaten independent practices and free clinics.",
+          "source_name": "American Tort Reform Association (ATRA)",
+          "source_type": "op-ed",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpEhJfxdVWzH7rpWfeQvpG8bAlUQCU0GpikIMiBqPTYFQzPQeDE8jzbH-eoo0AXl37mak7805H4FSkMzxyuRom0wticlhGfvt8zMDQwRaBcB7s-8wcHDsAfeDdR_cXEzvYOXj543RCw8tOY7bhXX-8NxeaGg=="
+        },
+        {
+          "point": "Physicians on Reddit debate Virginia malpractice cap proposals, warning that raising caps could increase defensive medicine and malpractice premiums, while legal and patient advocates counter that statutory caps restrict recovery for victims of severe negligence.",
+          "source_name": "Reddit (r/medicine)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ84UGectmi30eaZLyKJpkw67Cb0bPBkqpLFZ487xhQuejZ7EVM70x6TP-8GF9Y3gF6N8DZdS1R9xZGqlmZ-obiQhIefCOZ9J1XGBgOTCEZwAcFuCdsbYxrqftP1yGQulVve_BeXRVZC9wwYB2wAtb9Z-O4Mz5tcPqCWOzu0oMucOSZdlcD4TlNY-TNbELciOVR18="
+        },
+        {
+          "point": "Reddit threads on Virginia healthcare legislation discuss MSV-backed bills regulating insurer controls and practice conditions.",
+          "source_name": "Reddit",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELr9uQK3b6qnJDoq6h4UIdAHYsxtDWBX8iDifWuTwhRjg6ADPlUshz7Bwwb1Ifmv7gplDWqssj8Lz60ZFf8UXDatzxDyB4uKIavOodgXbu76pvvfRFhaUBOA03QXF2q2wz-zJ39giV9btZIeLDyNQXaYh3qAfvXegXCUaCYA389rsUJI-j_XMN4YzcRdzU76weLFWOVlBj"
+        }
+      ],
+      "va_stakes": "MSV and MSVPAC lobby heavily before the Virginia General Assembly to protect Virginia's statutory medical malpractice damages cap (opposing 2026 SB 536's proposed $6 million cap jump and SB 99's carve-out for young children), curb insurer prior-authorization and downcoding practices, expand expedited Certificate of Public Need (COPN) reviews for psychiatric projects, mandate hospital workplace-violence reporting, defend physician-led scope-of-practice rules, and weigh in on Prescription Drug Affordability Board (PDAB) bills."
+    },
+    {
+      "behind": "Richmond-headquartered plaintiffs' personal injury law firm officially named Allen, Allen, Allen & Allen, founded in 1910 and owned/led across generations by shareholders including Allen family members (with shareholder Derrick L. Walker serving as 2025–2026 president of the Virginia Trial Lawyers Association).",
+      "funder_id": "funder-8404209be7",
+      "gaps_or_uncertainty": "Campaign finance filings list the donor as \"Allen, Allen, & Allen,\" corresponding to Allen, Allen, Allen & Allen. Itemized 2024–2026 Virginia candidate recipients, direct firm-level (as opposed to VTLA) lobbying disclosures, 2024–2026 investigative news coverage of the firm's political giving, and public policy debate on local forums were not found in search results.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Allen, Allen, & Allen",
+      "news": [
+        {
+          "date": "2025-01-21",
+          "headline": "Allen & Allen Donates $5,000 to Support Fredericksburg's Legal Aid Works",
+          "outlet": "FXBG Advance",
+          "summary": "Local news reported that Allen, Allen, Allen & Allen contributed $5,000 to support civil legal-aid services through Fredericksburg's Legal Aid Works.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3qFadMp2Kj2BlBstC7E1xZcowjbRY_zPiSMsvOg6tQz1hSHokSedIdkZqK82OjGxuzWTFHi7R98CAB_nTvxS8w1zx31y85Czm7fbMNMRiLEnBiQxgrSe6nXIkCmdJwLpFJATs4udu4tfXvs8CyFCodCeI40X2xLG4un8="
+        }
+      ],
+      "own_case": "Through its leadership roles in the Virginia Trial Lawyers Association, Allen, Allen, Allen & Allen attorneys advocate for preserving civil remedies for injured plaintiffs and opposing restrictive caps on medical malpractice and wrongful death damages.",
+      "own_case_url": "",
+      "profile": "Allen, Allen, Allen & Allen is a Virginia plaintiffs' personal injury law firm founded in 1910 and headquartered in Richmond, representing clients in motor vehicle, wrongful death, medical malpractice, and mass-tort litigation. It is a long-standing bipartisan political donor in Virginia state elections.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUtAi87fKiCTM6DRg8ck4JX4RnAVxA--YTNL7bKj33thj1SmkS1_vFnW1mlK-aHRKDQiMpqxdeCQpJaRd3yzcuC_ddHHa68wOKOyuVnzcdczkac2ZHU4WwJg0poyfqcKEWwgQiyNRFUm8Q1af-eU1NVA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN8Xl_YVc3R0RazBJCp_iSE2wjxRWYJWoIsItFXn4qprduQKDsPFX9hYPhhjuh4cLQYOCEvwGbVpgkaA0eEefRDsr2GlKeGca5GuCWNEfT2-LZGH1rtovz4aOviSuG6Q3px7ZWgkaGlygrZp-K0t0F-kV0iPvdcbuRD_gM",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3McRA0IDwdTSQW-lGypIjFJyhMqecYPzee7YYnixsXVybAsQ4fDdBlEJIGSepg29luQljYCXQgJikde-k5__gmspN-9f1zuwg8h5HK0ADB2BzvXqqRY2gQMeP4frmPTHHVOsJ0rR4pXE69rouymbaSIb9PJWPyEMfdBh--Fct_Rx9nLDtFEPXOwlV4w=="
+      ],
+      "public_debate": [],
+      "va_stakes": "Campaign finance records document substantial bipartisan donations from the firm to Virginia House and Senate legislative leaders across both parties, and its attorneys hold senior legislative-advocacy roles in the Virginia Trial Lawyers Association (VTLA)—including shareholder Derrick L. Walker as 2025–2026 VTLA president and the late shareholder Malcolm \"Mic\" McConnell III as longtime chair of VTLA's Medical Malpractice Legislative Subcommittee—whose General Assembly stakes center on tort liability, wrongful death recovery rules, and medical malpractice damage caps (debated in 2026 SB 536)."
+    }
+  ]
+}

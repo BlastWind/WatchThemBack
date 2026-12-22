@@ -1,0 +1,284 @@
+{
+  "batch": 4,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 193547,
+    "output_tokens": 24526,
+    "cache_read_tokens": 500046,
+    "total_tokens": 718119
+  },
+  "funders": [
+    {
+      "behind": "Leadership PAC (PAC-21-00092) established by Republican former Virginia Lieutenant Governor Winsome Earle-Sears. Top documented contributors include her campaign committee Winsome For Governor ($324,000), Uline co-founder Elizabeth A. Uihlein ($250,000 in 2024-25 cycle filings), Texas businesswoman and philanthropist Melinda Hildebrand ($240,000), Lynchburg-based University Education Services owned by Lynchburg City School Board chair Atul Gupta ($200,000), Virginia developer Chris Langley ($200,000), and former Celgene CEO Robert J. Hugin ($160,000).",
+      "funder_id": "funder-7e1eed6d49",
+      "gaps_or_uncertainty": "Donor totals vary across filing windows (e.g., $200,000 from University Education Services in 2024-26 totals vs. $50,000-$100,000 in earlier snapshots). No specific Virginia legislative bills or state regulatory proceedings were found tied specifically to Melinda Hildebrand, Chris Langley, or Robert Hugin beyond their campaign contributions.",
+      "industry": "party-candidate",
+      "kind": "party or candidate group",
+      "name": "Winsome Political Action Committee",
+      "news": [
+        {
+          "date": "2025-07-28",
+          "headline": "Big Donors Already Making Mark on New Jersey and Virginia’s 2025 Governors’ Elections",
+          "outlet": "Brennan Center for Justice",
+          "summary": "Reports that Illinois megadonor Elizabeth Uihlein contributed $250,000 to Winsome PAC, which transferred funds into Winsome Earle-Sears' 2025 Virginia gubernatorial campaign.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYevEpqBJBsyIKgLxxRu_vQsqMilxHbgOCrFW0RqF6ZYxGXFRqlNeGaWCFgT2NHW1IT5kmalTJri5sy-B1wLvbEbxE1pgbG5AkD2m9Wt8xalb3gqOzo4Whe8j4zxGJ1Ez9J9OAO0Tgi5JbKhD9NvAP6cofGXuK2EVfw7UUkDwzHkpyL_ZrA2FWmNTzND_06U4TF-3kN_Jm07-lozuMRI4yjbaZHEkDWgR18EkxteuwKTdP5Ko="
+        },
+        {
+          "date": "2025-06-10",
+          "headline": "Nazi cosplayer Richard Iott supports GOP nominee for Virginia gov.",
+          "outlet": "The Forward",
+          "summary": "Discloses that campaign finance filings showed former Ohio congressional candidate Richard Iott made small recurring donations to Winsome PAC during the 2025 gubernatorial cycle.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwNU6et_qDk6C2QfD_JBPpSAeHhIgx-mqulhaBsuJOcxtAqSGLBs8XnwRHRM7j64Eiv1ifwglgDfLXDd6FRJvuxd_S-ybRSFvDMPz9xgXlFWjuvF2uMYBW6dZrKOlg6-eca960Mb-E3lNfwo_WPcDHGwgymiZ2E2mSnvgzSV0zHdIRDeUO1EOSxDvAgh3qAPfS"
+        },
+        {
+          "date": "2024-07-02",
+          "headline": "Lynchburg school board member just appointed for third term has given thousands to city council campaigns",
+          "outlet": "Cardinal News",
+          "summary": "Details political giving by Lynchburg City School Board chair Atul Gupta and his company University Education Services, including an initial $50,000 contribution to Winsome PAC.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUXWg3zMCXn6GAXR4WLLePeWx8hHmhRJiz-CO0pE2bmSTWnDBFGD5qjWVFyYiOiAOEaya7vjFR7_37BykydBVphwSVxmxVqqUhaaRZitp-hCDcSjY_fY85GybmE6zHxdbTvd9YBQl1Gg=="
+        }
+      ],
+      "own_case": "Winsome PAC states that it promotes civic engagement, leadership development, education, and mentorship to prepare conservative candidates and campaign workers across Virginia.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9oNMwHOYtxpDqVupcFChdsPGUkSKu25VME9n489L1Dn7GEPaF8r_wYurjw7k-MrcPyt2P09CznGyL4Eh-QRJ3-E80HIyFe_N_zjcM62G4kw==",
+      "profile": "Winsome Political Action Committee (Winsome PAC, VA ID PAC-21-00092) is a Virginia leadership PAC established by Republican former Lieutenant Governor Winsome Earle-Sears. Alongside candidate-training activities, it served as a major fundraising and transfer vehicle for Earle-Sears' 2025 gubernatorial bid and allied conservative committees.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYevEpqBJBsyIKgLxxRu_vQsqMilxHbgOCrFW0RqF6ZYxGXFRqlNeGaWCFgT2NHW1IT5kmalTJri5sy-B1wLvbEbxE1pgbG5AkD2m9Wt8xalb3gqOzo4Whe8j4zxGJ1Ez9J9OAO0Tgi5JbKhD9NvAP6cofGXuK2EVfw7UUkDwzHkpyL_ZrA2FWmNTzND_06U4TF-3kN_Jm07-lozuMRI4yjbaZHEkDWgR18EkxteuwKTdP5Ko=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUXWg3zMCXn6GAXR4WLLePeWx8hHmhRJiz-CO0pE2bmSTWnDBFGD5qjWVFyYiOiAOEaya7vjFR7_37BykydBVphwSVxmxVqqUhaaRZitp-hCDcSjY_fY85GybmE6zHxdbTvd9YBQl1Gg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx9yRjzWoLNFY8ZWMChh0igMNLcTjYC-R421DdGkB9W5YkSSGL1W7b90fl9erxafVqeabONxYsya3etEf4YA2crrI_3Y8AwHOPSIV_XKdylXKcARk3LAYFr52ZKhOKqGmNPy8xXqa6og=="
+      ],
+      "public_debate": [
+        {
+          "point": "Analysts note that Virginia's absence of contribution limits allowed out-of-state megadonors such as Elizabeth Uihlein to route six-figure donations through leadership PACs like Winsome PAC into the 2025 governor's race.",
+          "source_name": "Brennan Center for Justice",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYevEpqBJBsyIKgLxxRu_vQsqMilxHbgOCrFW0RqF6ZYxGXFRqlNeGaWCFgT2NHW1IT5kmalTJri5sy-B1wLvbEbxE1pgbG5AkD2m9Wt8xalb3gqOzo4Whe8j4zxGJ1Ez9J9OAO0Tgi5JbKhD9NvAP6cofGXuK2EVfw7UUkDwzHkpyL_ZrA2FWmNTzND_06U4TF-3kN_Jm07-lozuMRI4yjbaZHEkDWgR18EkxteuwKTdP5Ko="
+        },
+        {
+          "point": "Reporting scrutinized Winsome PAC's donor vetting after state filings revealed recurring contributions from former Ohio congressional candidate Richard Iott, who faced backlash over past Nazi reenactments.",
+          "source_name": "The Forward",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwNU6et_qDk6C2QfD_JBPpSAeHhIgx-mqulhaBsuJOcxtAqSGLBs8XnwRHRM7j64Eiv1ifwglgDfLXDd6FRJvuxd_S-ybRSFvDMPz9xgXlFWjuvF2uMYBW6dZrKOlg6-eca960Mb-E3lNfwo_WPcDHGwgymiZ2E2mSnvgzSV0zHdIRDeUO1EOSxDvAgh3qAPfS"
+        }
+      ],
+      "va_stakes": "Winsome PAC operated as a major campaign-finance vehicle backing Earle-Sears' 2025 gubernatorial platform and allied Republican candidates in Virginia's uncapped contribution system, drawing six-figure checks from out-of-state megadonors, Virginia real-estate developer Chris Langley, and Lynchburg education business owner Atul Gupta."
+    },
+    {
+      "behind": "Registered with the Virginia State Board of Elections as VA Operators for Skill (PAC-22-00034; \"Operations\" in the dataset name is a typographical variant). Campaign finance and VPAP records link it to electronic skill-game operators, distributors, and manufacturer Pace-O-Matic (which operates in Virginia through Queen of Virginia Skill & Entertainment) as well as affiliated operators such as East Coast Amusements.",
+      "funder_id": "funder-7d8feef476",
+      "gaps_or_uncertainty": "Name discrepancy: Virginia Department of Elections records list the committee as \"VA Operators for Skill\" (PAC-22-00034) rather than \"VA Operations for Skill.\" Exact individual donor totals into the PAC for 2024-26 were not itemized in available search summaries beyond its ties to Pace-O-Matic, Queen of Virginia, and East Coast Amusements.",
+      "industry": "gambling",
+      "kind": "association",
+      "name": "VA Operations for Skill",
+      "news": [
+        {
+          "date": "2026-04-10",
+          "headline": "Spanberger vetoes skill gaming legalization, citing lack of oversight and community risks",
+          "outlet": "13News Now",
+          "summary": "Reports that Gov. Abigail Spanberger vetoed General Assembly legislation to legalize and tax electronic skill games, citing the lack of a unified independent gaming regulator and concentration in lower-income communities.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPTy4FcOdTy2WkolKTMFdoI-JkRNfAAMQrufhOzdVPrxNfVQdm5cbV4sGH95UHOa0ai6MMT2GQa3-vCXABy4PevY5T4moY4fVgywYf9BkqPy7KrAzg87apPEp6j3pg1CAVLUHzgTlmrrgmDzfh_eyXbtcvvgsLxIliK8cZZVonF1UViCRxL385lxAaE8-h09k302XANeik6xIWXUv0ZXkGRAk9mazxpEhqfY-hdawqxXnU0ry6El9lQoKxjaGhw19c-seM9gGbaGUAqgPD2vq9u3LjOlV16dhzqICcXqPE4-b5-d0lSVbnO15WBmnh"
+        },
+        {
+          "date": "2024-11-19",
+          "headline": "Skill game company sues Virginia AG, Henrico prosecutor, claiming 'ongoing harassment' from officials who say machines are banned",
+          "outlet": "Richmonder",
+          "summary": "Covers the lawsuit by Pace-O-Matic distributor Queen of Virginia Skill and Entertainment and a franchisee challenging Attorney General Jason Miyares' enforcement against clerk-activated skill game terminals.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExxI_5aukT78gFf4rOoFtfaNb1keUrWTUyyU0zmc1xi0W3lnnPye2I8D2Eb9k7kqV4xQEp_HxKZEcliqbfToKk4A4j1_OWK1vL162yFUpv7brRLHMlBWiKfKR6uBe_FOMObh0yYeG9xE3v4AogPVIck8KxwUiSLfeRv3qFmA6CfT1jlVabigVMHpvVKrJSb2-Xcw_g6fgVytqjdgYl"
+        }
+      ],
+      "own_case": "Skill-game industry coalitions such as Virginia Skill Games and Pace-O-Matic argue that regulated, taxed electronic skill games provide a vital revenue stream for Virginia convenience stores, restaurants, truck stops, and local small businesses.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEH0U-mzoxqxiIkaQREQKowv3XJuThrVWqnb9JuGD8bv8YDCOIIfu-RLOPE5dgLodmXTY9Yubu_blFbVo2QuzZntGRb-3cihVKRDOkxZt36Xi7",
+      "profile": "VA Operators for Skill (registered as PAC-22-00034; listed as \"VA Operations for Skill\" in raw data) is a Virginia political action committee backed by electronic skill-game manufacturers, distributors, and operators tied to Pace-O-Matic and Queen of Virginia. It donates across party lines to Virginia lawmakers and leadership committees.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBu8AbVZJBtRgszCl8Iz3rGv9tvwZKdklfawquFYMk5tbEfbBV9w1ov6X3SuGDwTPRAS7CCZ9oGapliLLJYhaMrD5T28AkTDXpXguyXYE7vH5A0oyI8bPFCnuv08VJ-p2fbTd7VYyJTsBTTXKz2OVzpxZPvwp4ztJrDGpi5DMadh8meG2MKndJo45m13wI9-G0jEo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH0NdEfi5snknyaagP19jJjco__hNGAxaudP_3HVQCxWIY4BRkSwc2xH98PlbPR_p0rfAIpGk9-kl5dZJdPGGh5bkIgGfQoH89lE1IAfoNt7euZyAfo5PTEq7FnLlT_XmCmlIg-j8xdTsD",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExxI_5aukT78gFf4rOoFtfaNb1keUrWTUyyU0zmc1xi0W3lnnPye2I8D2Eb9k7kqV4xQEp_HxKZEcliqbfToKk4A4j1_OWK1vL162yFUpv7brRLHMlBWiKfKR6uBe_FOMObh0yYeG9xE3v4AogPVIck8KxwUiSLfeRv3qFmA6CfT1jlVabigVMHpvVKrJSb2-Xcw_g6fgVytqjdgYl"
+      ],
+      "public_debate": [
+        {
+          "point": "In vetoing the 2026 legalization bill, Gov. Abigail Spanberger stated that Virginia lacked a single independent gaming regulator, cited heavy machine concentration in lower-income and minority communities, and objected to rewarding operators who bypassed state law.",
+          "source_name": "Office of the Governor of Virginia",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEw4W9saE4QudI32ro8bkJSPSNfnvSODzL35R80jMCBGx_psBrmQoNcEq-5ccyal5-O_KIfPHCqX_SqqBfmFnw9t3JsGyic7Ml2qVa3lQvdKfQxnDW7_BcQFKKovPEmExbBzUqXV2DFB4VUum2k1kIzwiCpmYU2puEouzjnNeZ8hP4owYaDlKk38lvFkrfB-VoX76_43gQ"
+        },
+        {
+          "point": "Virginia forum commenters criticize skill-game machines as predatory gambling targeting lower-income neighborhoods and question clerk-activation workarounds, while acknowledging store owners' claims that machines supplement retail revenue.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7jQ7O2_wjvKWnlm5mlqBGBNfgniFHTxExR_StxV2H9hiX3uEPheybTcKV-XBkcIdcPEB-oG1_miuWA9njjo5Ws28nFllNXmBSfMqtk-u5FXPArUuCb5RA3nQpj1srI6vkVyf9OpeT2mRV3cylLbfAklZXvc3nkHcTGONdAyIhaKhzsIwjLklDNboyn64sjVBU2Czgekl4"
+        }
+      ],
+      "va_stakes": "Its documented Virginia stake is legalizing, regulating, and taxing electronic skill games in convenience stores and restaurants after the 2020 state ban (upheld by the Virginia Supreme Court in 2023), contesting Attorney General enforcement against modified clerk-activated terminals, and advancing legalization bills such as SB 661 and HB 1272 (vetoed by Gov. Spanberger in April 2026)."
+    },
+    {
+      "behind": "National Committee on Political Education (COPE) PAC of the Service Employees International Union (SEIU, FEC C00004036), funded by union member political contributions. In Virginia it operates alongside the SEIU Virginia State Council, SEIU Virginia 512 (public and home care workers), and 32BJ SEIU (building service, security, and airport workers).",
+      "funder_id": "funder-5597ef728e",
+      "gaps_or_uncertainty": "The FEC registry lists both SEIU COPE (C00004036) and Local 32BJ SEIU American Dream Political Action Fund (C00355289); the reported funder name matches C00004036 specifically, while state lobbying in Richmond is conducted through the SEIU Virginia State Council and SEIU Virginia 512.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+      "news": [
+        {
+          "date": "2026-05-14",
+          "headline": "Democratic governor axes Virginia public sector collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Reports that Gov. Abigail Spanberger vetoed HB 1263 and SB 378 after the General Assembly rejected her phase-in amendments, prompting sharp criticism from SEIU and allied public-sector unions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBOnpdkIDw1eNG5iJh5sAIUxSf4cKS2bJsLCN9ElV4H1e_yxLCze5ccIt5Di9gdl0qCxxSVJ54_nupNzxFIMZKro_98AXnsidkrHf5TqizTfBcCt6nAIfQrQgizUMXc85mdzS2yvcQ7Uk40sWPUmf4pRKHDqGvn6x9W1CYbLT52UArReBequtf4MjZ8kAJCDjfffRBd1qVhXRrTUlQWK7o"
+        },
+        {
+          "date": "2026-04-17",
+          "headline": "Changes to Virginia labor bill could gut worker rights, unions warn",
+          "outlet": "Courthouse News Service",
+          "summary": "Details opposition from SEIU and partner unions to gubernatorial amendments that would have delayed local-government collective bargaining until 2030 and altered oversight board rules.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjulgpQXEJVNls71Nzuo2KenBfT6XFEoIWZ_91XwoxkSjqkWtPKAJuws2PANKew37cvqkhngwQaNt7y13BKdEDhl1o8_G1M4a0F8Ulrjvt71N6Cz2qcc3F1Xux0g7DOFmla9_bggM4Ir-8RqDzyGN7T_EKmjxCU75ifkdZ9Y0lGEC-6aQGOPgyu6vBlDKo1cXKUa4h"
+        },
+        {
+          "date": "2026-03-04",
+          "headline": "Home care and campus workers fight for inclusion in Virginia collective bargaining bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Covers advocacy by home care and higher-education workers, including SEIU members, to be included in Virginia's comprehensive public-sector collective bargaining legislation.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGCO-soV4Diq1Sxs7Su_Tjk1DCZ5uvn1qPklVrriVmyJGG9q8bZ94uN_i-791H1Fhjn0hZf9hLBBWitRVpczovlXMvqVFmZUBIAbEBknUi6S-9sDhAeZ5mYRsTYlehZY0yfzCRH7hEmQG7wAA7z3ZJp-r-W3bJAmqk5YZX0wr2-YSqb5jTXQk6yOzSGqReKjqXQQSiqFYkVRf58obCnu4vyNRRsP7LxYX_IZSWLA=="
+        }
+      ],
+      "own_case": "SEIU Virginia 512 and the SEIU Virginia State Council argue that public-sector, home-care, and service workers need statewide collective bargaining rights, higher minimum wages, and displaced-worker protections to address poverty pay and staffing shortages.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEYKkHaHW-laySr1-FxTv1V_NXry5hqbVSmqtp3FQmZSi-PZHCzPDHjvfZ9pWEkcUc59PiC-LW3KcVK02-Fmr7OCv3f1-eCL6mkSpFXz-Fyr_vAU6YpxXJJ4IXPOLRrHXktyOkkB-dtaYWt9I=",
+      "profile": "SEIU COPE is the federal and multi-state political action committee of the Service Employees International Union (FEC C00004036), representing public-sector, healthcare, home-care, and property-service workers. In Virginia, it directs campaign funds to Democratic statewide and legislative candidates alongside lobbying by SEIU Virginia 512, 32BJ SEIU, and the SEIU Virginia State Council.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5_DReUo9Oh_Vs6vCideWjr2DJrbUnke0k1foM-eUO8BmghzEeFttiBMRW10W-ZscgXwJjRYv0mPj0wUm7qNiT5Zby7tuixrVnYslClqIXTnWt1xKF1QtQmw7z6Wi1MpiASSC1XHtoc0Ksg4-9PB90dh6CisNPrVKBS6B2FCA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBOnpdkIDw1eNG5iJh5sAIUxSf4cKS2bJsLCN9ElV4H1e_yxLCze5ccIt5Di9gdl0qCxxSVJ54_nupNzxFIMZKro_98AXnsidkrHf5TqizTfBcCt6nAIfQrQgizUMXc85mdzS2yvcQ7Uk40sWPUmf4pRKHDqGvn6x9W1CYbLT52UArReBequtf4MjZ8kAJCDjfffRBd1qVhXRrTUlQWK7o",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEYKkHaHW-laySr1-FxTv1V_NXry5hqbVSmqtp3FQmZSi-PZHCzPDHjvfZ9pWEkcUc59PiC-LW3KcVK02-Fmr7OCv3f1-eCL6mkSpFXz-Fyr_vAU6YpxXJJ4IXPOLRrHXktyOkkB-dtaYWt9I="
+      ],
+      "public_debate": [
+        {
+          "point": "The Virginia Association of Counties praised Gov. Spanberger's May 2026 veto of HB 1263 and SB 378, warning that a mandatory statewide collective bargaining framework would strain local budgets and override county autonomy.",
+          "source_name": "Virginia Association of Counties (VACo)",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHspfcxQ69QF-a4QoYDNrGA99CCDR148UC9bd37PYG21P_IYEiL0vqXR7FBZvbV10r-ECqi2KVtsxHV7D2uF5VmBbHlm4Fr2bHa5Qib9FwLH0LktqlMmOt1L501nptk1RLLRtnWjo9fN3IBpRwqoPujLqhysnXj4AZ94_W7GxexNB6C5r_8H5LuQYRHn7pPITkj8mPXKgMCxVGgYfafueKgiKMHqx_6cGX66EZFIMGOnAfdkWQN3IGGEjPsHYgXSMOq7Ic6glxNK-BfWQ=="
+        },
+        {
+          "point": "SEIU and partner unions publicly condemned the May 2026 collective bargaining veto as a reversal of campaign promises made to labor backers during the 2025 election.",
+          "source_name": "Courthouse News Service",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBOnpdkIDw1eNG5iJh5sAIUxSf4cKS2bJsLCN9ElV4H1e_yxLCze5ccIt5Di9gdl0qCxxSVJ54_nupNzxFIMZKro_98AXnsidkrHf5TqizTfBcCt6nAIfQrQgizUMXc85mdzS2yvcQ7Uk40sWPUmf4pRKHDqGvn6x9W1CYbLT52UArReBequtf4MjZ8kAJCDjfffRBd1qVhXRrTUlQWK7o"
+        }
+      ],
+      "va_stakes": "Its primary documented stakes before the Virginia General Assembly are repealing Virginia's prohibition on public-sector collective bargaining (including HB 1263 and SB 378, vetoed by Gov. Spanberger in May 2026), explicitly covering home-care workers, raising the minimum wage, expanding displaced-worker retention laws for building and airport staff, and relaxing Dillon Rule limits on local labor standards."
+    },
+    {
+      "behind": "Political action committee of Virginia REALTORS (the state trade association of licensed real estate professionals, affiliated with the National Association of Realtors), funded by voluntary contributions from individual Virginia realtors and brokers. (\"Virignia\" in the dataset name is a typographical variant of \"Virginia\".)",
+      "funder_id": "funder-cabe46b0af",
+      "gaps_or_uncertainty": "The reported committee name contains a typo (\"Virignia\" for \"Virginia\"). Public reporting covers Virginia REALTORS' legislative positions extensively, while independent news articles specifically profiling RPAC's 2024-26 candidate-level disbursements were sparse in search results.",
+      "industry": "real-estate",
+      "kind": "association",
+      "name": "Realtors Political Action Committee of Virignia",
+      "news": [
+        {
+          "date": "2025-12-19",
+          "headline": "Spanberger introduces proposals aimed at affordable health care, energy and housing",
+          "outlet": "Cardinal News",
+          "summary": "Highlights Virginia Realtors spokesperson Mary Lawson's response to incoming housing supply proposals as lawmakers target Virginia's housing deficit.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiEi0l633I-ikRLiSMsE5GZUninwe_NE6yo6Yx18Mzl3KDPqFTUwrZS87_-oCcy_Ltxjl5SsKOtXLdqTeumwGRHQqFGe8VHdohOIYv6k_f5JXFBSTx8U-uThm8qi7r_l4hyBU1OyoIdwPtFyOC6nXY1AoApRUZHihqgXCNVXfc8VQF0KbutLn_3s-QNGqBNxQ7VmglAhn9nVjx0X9DZI57Yex_Q2RMRU7In3fe9w=="
+        },
+        {
+          "date": "2025-12-26",
+          "headline": "Virginia needs more housing, but what kind and where?",
+          "outlet": "Cardinal News",
+          "summary": "Examines Virginia's structural housing shortage and state-versus-local land-use policy debates ahead of the 2026 General Assembly session.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG70e545ubAnAZbBm5s_CBdmJhop6dOvy8LkMj5qV7sbgSFiQR_NZX_IBzKJQ8OUH-6b1hQmMFNcxJdX3xp-TltpRgoHSXmW33exSbrpWWKEe06gvuarmOo-AbeNwud1-FB9VkxXEa752spdZuIrkYP3mGNxGXnbI7HVAnP33yTATHIe9aTmURwmcDjx-tV"
+        }
+      ],
+      "own_case": "Virginia REALTORS argues that addressing housing affordability requires boosting housing supply through local zoning updates and permitting reform, while opposing rent control on the grounds that price caps deter new construction and maintenance.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH77ktvwHSqDSzM8Q5FvOS-1pckA-0BL4v4-B8Mg3c_bCvL9sNlQGZ0Q12tUAVf1Cw_HUjOPhsgi4TztWKKghj2NTKvx7PzOEM8jJBLidPcYqIbU0Qce9vZj5-TXaaCxYF0vxCMozLEoRbqGvO_QnfSkRvfpbMx-KuaZBm43VdrMbFaYjV3BbZaXeiTjTT7Fuz0QW6HSQjR",
+      "profile": "The Realtors Political Action Committee of Virginia (RPAC of Virginia) is the state PAC of Virginia REALTORS, the trade association representing Virginia real estate agents and brokers. It distributes bipartisan campaign contributions to General Assembly and local candidates alongside year-round lobbying in Richmond.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN-c7lIRbbH2MTbk0_6cLUbiaa3ZVkQM43ZJfh9vqgKKfg-oNsd2ErdwVYcL_jocSB0mhA1-YVk3pZM6WsteI3Ab9EL-biRdrh_qIK3D1c85huA-LowxoeM4NeWiOqE0F6IVIRA9xNv5citrMmVkkfjoqnvo7cIqXCeg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlPtGh4hTA1yHjjtQWxEJ_CQWOI-AKSBlon7TQOfoph7VqOT_jHNH2Lj5cCdfsCvmcfKLdJz5-q6u7BQaZCkbIxXrc8EdhEyzvSG0oJc2X2GDfFAp50zo1qXkFafZG8SIuVDEJbM0cU0dOrvJi6FWh03llAfMT4MLZuP8UjoMKsYxwcSpG5ybktRAAMclxmMSWLdfOHCcz9VT84w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiEi0l633I-ikRLiSMsE5GZUninwe_NE6yo6Yx18Mzl3KDPqFTUwrZS87_-oCcy_Ltxjl5SsKOtXLdqTeumwGRHQqFGe8VHdohOIYv6k_f5JXFBSTx8U-uThm8qi7r_l4hyBU1OyoIdwPtFyOC6nXY1AoApRUZHihqgXCNVXfc8VQF0KbutLn_3s-QNGqBNxQ7VmglAhn9nVjx0X9DZI57Yex_Q2RMRU7In3fe9w=="
+      ],
+      "public_debate": [
+        {
+          "point": "Tenant-protection proponents backed 2026 bills (HB 278 / SB 355) to let localities cap annual rent increases at 3% and create rent boards; after opposition from Virginia REALTORS and home builders stalled passage, lawmakers referred rent stabilization to the Virginia Housing Commission for study.",
+          "source_name": "Home Builders Association of Virginia / Renting Richmond",
+          "source_type": "public-comment",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGewMKdVJrPQ-N4Jc0U-87-j84vkd0h-9hJ08h572G-SzHhnxaqIMYlO6r3NVRil6_5IBHz58Hj5-KHH2S1SgIIhs2v79aTUpxoJwimjLDauzUCzFx587g_YNivUBJEGo-bJX2CkNbej9sfd0bBYI9EVs2Gog=="
+        }
+      ],
+      "va_stakes": "Its documented legislative stakes in Richmond include defeating local-option rent control bills (HB 278 / SB 355 in 2026), streamlining DPOR real estate licensing (HB 613), passing buyer-agency written agreement rules, deed-fraud prevention (HB 163 / SB 316), roof-age homeowners insurance protections (HB 677 / SB 402), septic-inspection rules (HB 1178 / SB 401), and local workforce housing grants (HB 164 / SB 328)."
+    },
+    {
+      "behind": "Washington, D.C.-based 501(c)(4) social welfare and advocacy organization founded in 2017 by CREDO Mobile co-founder Michael Kieschnick (President/Secretary), with Zack Malitz as Treasurer and Becky Bond as Director. Under IRS 501(c)(4) rules, its underlying individual or institutional donors are not publicly disclosed on Form 990.",
+      "funder_id": "funder-968cd53ee1",
+      "gaps_or_uncertainty": "Because Green Advocacy Project is organized as a 501(c)(4) nonprofit, its underlying donors are not publicly itemized in IRS Form 990 filings. Direct Virginia lobbying registrations (if any) were not found; its documented Virginia footprint is primarily direct campaign contributions to Democratic candidates and committees.",
+      "industry": "environment-energy-policy",
+      "kind": "cause group",
+      "name": "Green Advocacy Project",
+      "news": [
+        {
+          "date": "2025-09-16",
+          "headline": "Candidates for 41st House District discuss political violence, the Clean Economy Act and data centers at candidate forum",
+          "outlet": "Cardinal News",
+          "summary": "Notes that Green Advocacy Project was a top campaign donor backing Democrat Lily Franklin in the 41st House District race amid debate over the Virginia Clean Economy Act, distributed solar, and data centers.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO6kPCeVYEYKkG0KF59ZeJ7pzPoiXoVrjwNxv_szrpTT7CiKPgEljdLH_jbM_rGdcRlpvI92znctOT5-5tE466ylh-wkWd4xY1Tqcs5DxvEXqdqkvQBgrYR0wB9ZkeSawiW8XBe17rkTfxHxDKknziMyYgoemGUkLEYwUqFq5nBXIx65vXbZt3A8tm3wkK02fMkoIJHqU8qxDPlz6S3E63A6EnKQWSMapYuwT61Gj-hAJHkW46ezOUK30MB-b3QyP7qmy_LDyJ1DVG-vvGmlVlmWS8"
+        }
+      ],
+      "own_case": "Green Advocacy Project states that it works to accelerate the transition away from fossil fuels toward renewable energy, energy efficiency, and local climate action through grants and electoral support.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNJM8CgFWyvj2UvbzFlehXu3oSd81gCzhErS8dmkpW_dKsblL-pHtez9l_tQF8YkSj3sPtTzASKD56zh4zDz4SuxfHF1Ep1IXjcZCPBORx9atIrUAJeAVOVb7fJ1y__N1eAA==",
+      "profile": "Green Advocacy Project is an out-of-state 501(c)(4) environmental advocacy organization and grantmaker founded in 2017 by Michael Kieschnick. In Virginia, it acts as a campaign contributor backing Democratic candidates for statewide office and the General Assembly.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERUAhp5uurNLXkAn3pL-7QTF1233Obo98y7R8YkRvrIfs4IYIbCPzu5S5p8YNjyvPGyXMyFyLTCEbnCAVIbh7NhU5EWrFGPTS-B2nZbHoR5GQ3zwcZUzoLAwHCTFPh5eOau8kZYQ98pN8c0AcmsEuzuBDGketRRLs=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO6kPCeVYEYKkG0KF59ZeJ7pzPoiXoVrjwNxv_szrpTT7CiKPgEljdLH_jbM_rGdcRlpvI92znctOT5-5tE466ylh-wkWd4xY1Tqcs5DxvEXqdqkvQBgrYR0wB9ZkeSawiW8XBe17rkTfxHxDKknziMyYgoemGUkLEYwUqFq5nBXIx65vXbZt3A8tm3wkK02fMkoIJHqU8qxDPlz6S3E63A6EnKQWSMapYuwT61Gj-hAJHkW46ezOUK30MB-b3QyP7qmy_LDyJ1DVG-vvGmlVlmWS8",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6TJn1_cdsKN1o_hg7yfDjGwK7AMoyf8cD_zZusGT5XEXnK7FyC5C0auE2ruUp9tLrxPkEkPiCQpZgLgoXsAzKRJ93-WYz8IV51zwFwDJJXrSC86jEFXusGXcIL7gs644s1hnuGwb1j3fpQiCp53uKkzMScGVFrpgIgMMAGE0="
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog profile describes Green Advocacy Project as an out-of-state 501(c)(4) vehicle in Michael Kieschnick's network (alongside CREDO-linked and Carbon Advocacy Project initiatives) channeling funds into state and local races to advance rapid decarbonization.",
+          "source_name": "InfluenceWatch",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtZxDocLI71TEP1YHSwn0h-VcZOhVYgjUZ6uKpOz0SCOLbxFjqXRO9ZT6x3QZ7XyLZJZtFy-Y_G-RtKAnTWx56y5OqD9QgfUyNDA7mdMPG2G2bMKBGFoRwPdIa1XEIUiNsn2ad2U3IKUBLBd61votYB6lyJ_p2cQ=="
+        }
+      ],
+      "va_stakes": "Through campaign contributions to Virginia Democratic candidates—including Jay Jones, Ghazala Hashmi, Danica Roem, Joshua Cole, Russet Perry, and Lily Franklin—it backs lawmakers aligned with defending the Virginia Clean Economy Act, expanding distributed solar, and reducing fossil-fuel generation."
+    },
+    {
+      "behind": "National progressive veterans political action committee VoteVets PAC (FEC C00418897, registered in Oregon) and its affiliated VoteVets Action Fund, funded by individual small-dollar and major donors nationwide.",
+      "funder_id": "funder-70beadaf1a",
+      "gaps_or_uncertainty": "VoteVets operates through both its connected federal PAC (C00418897) and the VoteVets Action Fund 501(c)(4)/independent-expenditure arm; Virginia campaign finance totals reflect direct PAC contributions while independent media buys in the 2025 governor's race exceeded $1 million. No specific Virginia state legislative lobbying registration was documented.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "VoteVets",
+      "news": [
+        {
+          "date": "2025-08-19",
+          "headline": "Progressive veterans group seeks to boost Spanberger in Virginia governor's race with $500,000 ad campaign",
+          "outlet": "CNN",
+          "summary": "Reports that VoteVets Action Fund launched a $500,000 broadcast, digital, and audio ad campaign featuring Virginia veterans targeting Republican nominee Winsome Earle-Sears on cost-of-living issues.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUe3KJQ-PoIzSbhsiYDY_jB9U2RKvlLb6gVzv7TXL3aTIHlomP2bFdlhmlkNdrYhUFJ7wDVQMpk6HZXgjUe3j_m7u10o9vWznKa0do1bBwmhj4yyQV-YZyfIvxsAi_n2rXFFEFBFfPIuG0M4W8Hs1yJBwiAaeqJlIjEaDTaElfnAHarQ=="
+        },
+        {
+          "date": "2025-04-17",
+          "headline": "Virginia Democrats reap fundraising gains as they center campaigns around Elon Musk",
+          "outlet": "Associated Press",
+          "summary": "Notes strong 2025 fundraising for Abigail Spanberger's gubernatorial campaign, which included a record $500,000 direct contribution from VoteVets PAC.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrmYXQfCKlSsuMqbuIPF9Tu1hTD86D0SjkxmAcZzWrZEKcBGPJSjvBDF_yWHHtnXntZaN6sZje-49KFd32VK_NWjpb_8reJ3W7P6kZDmbqPPVn0lU6DnWs3mgDc2G6VE2CqGytY5Sc18ATeCXYVAZWxFlM3dMpNZwmspG-gaZv8cHxCkkp_9a79TG3euRxKXLU56ErfipvWQXojdE="
+        }
+      ],
+      "own_case": "VoteVets argues that electing Democratic veterans and national-security leaders such as Abigail Spanberger protects Virginia military families and veterans from higher living costs, tariffs, and federal workforce cuts.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEX1_MYEyedkf_zdg_PmVIcdUM866GUsePijevlqqNUXG97ZI4Up5dH97ATflOCw4rAJKnFqlyYQXVq4Em8Lk_X3evNwMaW68jUXYfDnoy5YUFL8M34yZihS7FSGgHkPiQNVUJJem1gkbk7yHY8LoMdQHwFxqyxZ82_3pQwolDT1Q=",
+      "profile": "VoteVets (FEC C00418897) is a national progressive political action committee and advocacy organization representing military veterans and their families. In Virginia, it endorses and heavily funds Democratic candidates with national-security or veteran backgrounds, most notably in statewide and federal contests.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUe3KJQ-PoIzSbhsiYDY_jB9U2RKvlLb6gVzv7TXL3aTIHlomP2bFdlhmlkNdrYhUFJ7wDVQMpk6HZXgjUe3j_m7u10o9vWznKa0do1bBwmhj4yyQV-YZyfIvxsAi_n2rXFFEFBFfPIuG0M4W8Hs1yJBwiAaeqJlIjEaDTaElfnAHarQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEX1_MYEyedkf_zdg_PmVIcdUM866GUsePijevlqqNUXG97ZI4Up5dH97ATflOCw4rAJKnFqlyYQXVq4Em8Lk_X3evNwMaW68jUXYfDnoy5YUFL8M34yZihS7FSGgHkPiQNVUJJem1gkbk7yHY8LoMdQHwFxqyxZ82_3pQwolDT1Q=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrmYXQfCKlSsuMqbuIPF9Tu1hTD86D0SjkxmAcZzWrZEKcBGPJSjvBDF_yWHHtnXntZaN6sZje-49KFd32VK_NWjpb_8reJ3W7P6kZDmbqPPVn0lU6DnWs3mgDc2G6VE2CqGytY5Sc18ATeCXYVAZWxFlM3dMpNZwmspG-gaZv8cHxCkkp_9a79TG3euRxKXLU56ErfipvWQXojdE="
+      ],
+      "public_debate": [
+        {
+          "point": "Campaign-finance watchdogs note that Virginia's lack of contribution limits allowed national outside PACs—highlighted by VoteVets' record $500,000 direct check to Spanberger—to play an unusually large direct-funding role in the 2025 gubernatorial race.",
+          "source_name": "Brennan Center for Justice",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnUCWwWvCoiUf-OHJ7be1OlWmY0IXfUU9MlbX5Swk1CjVwKTyyHYQhDlOKAbJQ3ulgNRgEt2ldXOCh3o_ibG7XzQhgkyASxLj3qBO_dpz5sP535CvnZKg0s7Gh5e2aYh19HuqBc9j2oFiaaQHFVrpLpcTv0_SUe1XMrMOKQGuO5mjJh_R3s1YHdLSUmGCgeblh_Y39YDW7srEr0OJUojAzqBJa14bAxFXai7J2g7KyN_7lNZs="
+        }
+      ],
+      "va_stakes": "VoteVets' documented Virginia stake is electoral rather than regulatory: it made a $500,000 direct PAC contribution and spent over $1 million on independent ads to elect Gov. Abigail Spanberger in 2025, appealing to Virginia's large military and veteran population on federal-job, tariff, and cost-of-living issues."
+    }
+  ]
+}

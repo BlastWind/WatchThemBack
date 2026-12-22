@@ -1,0 +1,278 @@
+{
+  "batch": 15,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 86409,
+    "output_tokens": 30800,
+    "cache_read_tokens": 195103,
+    "total_tokens": 312312
+  },
+  "funders": [
+    {
+      "behind": "Federal hybrid PAC (FEC ID C00708255) founded by Christine Bachman (growing out of Virginia Matters PAC), whose primary documented funding source for its 2025 Virginia disbursements was skill-game developer Pace-O-Matic, its affiliate POM of Virginia, and executives including co-founder Karmin Pace and CEO Paul Goldean.",
+      "funder_id": "funder-72a81339e9",
+      "gaps_or_uncertainty": "While the PAC was originally founded in 2019 to provide digital campaign support to Democratic state legislative candidates nationwide, non-Virginia donor breakdowns beyond FEC/Cardinal News reporting on its 2025 Pace-O-Matic funding were not audited here.",
+      "industry": "gambling",
+      "kind": "cause group",
+      "name": "Our States Matter PAC",
+      "news": [
+        {
+          "date": "2025-08-08",
+          "headline": "'Skill game' operator was main source of funds to federal PAC that donated to Rouse's campaigns",
+          "outlet": "Cardinal News",
+          "summary": "Investigative reporting documented that Pace-O-Matic and its executives supplied roughly $135,000 to Our States Matter PAC, which disbursed $195,000 to state Sen. Aaron Rouse's Virginia Senate and lieutenant governor campaigns while federal-state filing lags obscured the funding source until after the primary.",
+          "url": "https://cardinalnews.org/2025/08/08/skill-game-operator-was-main-source-of-funds-to-federal-pac-that-donated-to-rouses-campaigns/"
+        }
+      ],
+      "own_case": "Our States Matter states publicly that it supports Democratic and progressive state legislative candidates with turnkey digital video production, messaging, and ad distribution to win state chambers.",
+      "own_case_url": "https://ourstatesmatter.org/",
+      "profile": "Our States Matter PAC is a federally registered hybrid political action committee that began by providing digital campaign media to Democratic state legislative candidates. In Virginia's 2025 election cycle, it served as a pass-through committee channeling skill-game industry funds into state campaigns.",
+      "profile_sources": [
+        "https://www.fec.gov/data/committee/C00708255/",
+        "https://cardinalnews.org/2025/08/08/skill-game-operator-was-main-source-of-funds-to-federal-pac-that-donated-to-rouses-campaigns/",
+        "https://opengovva.org/transparency-news-8-8-25/"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia Coalition for Open Government highlighted how Pace-O-Matic routed roughly $135,000 through the federal PAC to Sen. Aaron Rouse's committees, noting that federal-state reporting calendar differences delayed public visibility during Virginia's off-year primary.",
+          "source_name": "Virginia Coalition for Open Government",
+          "source_type": "watchdog",
+          "url": "https://opengovva.org/transparency-news-8-8-25/"
+        },
+        {
+          "point": "Reddit commenters in Virginia political threads scrutinized Sen. Aaron Rouse's receipt of campaign funds from the Pace-O-Matic-backed PAC alongside his sponsorship of SB 212 to legalize and tax electronic skill games.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1l89uc5/looking_at_the_lt_gov_spot_who_has_a_favorite_and/"
+        }
+      ],
+      "va_stakes": "Its documented Virginia activity centers on disbursing roughly $195,000 to state Sen. Aaron Rouse's Senate and lieutenant governor campaigns after receiving roughly $135,000 from Pace-O-Matic and its executives; Rouse has been a lead sponsor of legislation (such as SB 212) to legalize and tax skill games in Virginia."
+    },
+    {
+      "behind": "Sentara Health, a nonprofit integrated hospital and healthcare system headquartered in Hampton Roads/Norfolk, Virginia, operating its insurance division Sentara Health Plans (formerly Optima Health) and underwriting affiliate Sentara Health Insurance Company, which issues Sentara Plus PPO plans.",
+      "funder_id": "funder-c1ca60013e",
+      "gaps_or_uncertainty": "Virginia campaign disclosures record 'Sentara Health Plus,' whereas Sentara's insurance division rebranded from Optima Health to Sentara Health Plans and markets PPO products under 'Sentara Plus' (issued by Sentara Health Insurance Company); it is treated here as part of the Sentara Health / Sentara Health Plans enterprise.",
+      "industry": "health",
+      "kind": "business",
+      "name": "Sentara Health Plus",
+      "news": [
+        {
+          "date": "2026-12-08",
+          "headline": "With $175M in disputed payments, Sentara set to go out of network with Anthem BCBS",
+          "outlet": "Becker's Payer Issues",
+          "summary": "Sentara Health moved toward terminating its Anthem Blue Cross Blue Shield contracts in Virginia amid a $175 million payment dispute affecting commercial, Medicare, and Medicaid enrollees.",
+          "url": "https://www.beckerspayer.com/contracting/with-175m-in-disputed-payments-sentara-set-to-go-out-of-network-with-anthem-bcbs/"
+        },
+        {
+          "date": "2026-10-05",
+          "headline": "Sentara, Anthem end negotiations over Medicare Advantage, Medicaid plans without a deal",
+          "outlet": "13News Now",
+          "summary": "Contract talks between Sentara Health and Anthem over Medicare Advantage and Medicaid plans in Virginia ended without an agreement, threatening in-network access for patients.",
+          "url": "https://www.13newsnow.com/article/news/health/sentara-anthem-end-negotiations-over-medicare-advantage-medicaid-plans-without-a-deal/291-2661d844-7fb4-4164-9b80-b37ba3bae738"
+        },
+        {
+          "date": "2026-08-11",
+          "headline": "Sentara Health Plans beats lawsuit over 82% ACA rate increase",
+          "outlet": "Becker's Payer Issues",
+          "summary": "A federal judge dismissed with prejudice a False Claims Act whistleblower suit alleging Sentara/Optima inflated 2018 Virginia ACA premiums, holding that the filed-rate doctrine barred challenges to rates approved twice by Virginia regulators.",
+          "url": "https://www.beckerspayer.com/legal/sentara-health-plans-beats-lawsuit-over-82-aca-rate-increase/"
+        },
+        {
+          "date": "2026-07-31",
+          "headline": "Sentara announces end to some Medicaid and Medicare plans",
+          "outlet": "13News Now",
+          "summary": "Sentara Health Plans announced the discontinuation of certain Medicare Advantage and Medicaid plan offerings in Virginia, citing federal reimbursement cuts and rising medical cost pressures.",
+          "url": "https://www.13newsnow.com/video/news/local/sentara-announces-end-to-some-medicaid-and-medicare-plans/291-a852af73-120d-4e74-b280-d2e8fdc8daad"
+        }
+      ],
+      "own_case": "Sentara Health publicly argues that statutory measures such as the 2026 Protect Healthcare Workers Act and adequate Medicaid and commercial insurer reimbursements are necessary to protect hospital staff, retain healthcare capacity, and sustain insurance offerings across Virginia.",
+      "own_case_url": "https://www.sentara.com/en/about-sentara/news/articles/governor-signs-hospital-weapons-ban-sentara",
+      "profile": "Sentara Health Plus refers to the PPO health-plan product line and insurance arm under Sentara Health Plans, the health insurance division of Sentara Health, one of Virginia's largest nonprofit hospital systems and Cardinal Care Medicaid managed care contractors.",
+      "profile_sources": [
+        "https://www.sentara.com/en/about-sentara/about-us/sentara-health-plans",
+        "https://www.vpap.org/lobbying/client/489907-sentara-health-plans/bills/?year=2022",
+        "https://www.sentara.com/en/about-sentara/news/articles/governor-signs-hospital-weapons-ban-sentara"
+      ],
+      "public_debate": [
+        {
+          "point": "Watchdog reporting by Checks and Balances Project criticized Virginia's 19-category Certificate of Public Need (COPN) system for shielding incumbent hospital networks, including Sentara, from competition while managing regional expansions.",
+          "source_name": "Checks and Balances Project",
+          "source_type": "watchdog",
+          "url": "https://checksandbalancesproject.org/virginia-copn-process-needs-a-road-map/"
+        },
+        {
+          "point": "Virginia Redditors in regional threads expressed frustration over Sentara's contract standoff with Anthem Blue Cross Blue Shield, worrying that corporate reimbursement disputes put patients at risk of losing in-network hospital and specialist care.",
+          "source_name": "r/waynesboro",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/waynesboro/comments/1vd8dfd/headsup_if_you_use_anthem_health_insurance/"
+        },
+        {
+          "point": "Commenters in Virginia subreddits criticized Sentara's regional hospital acquisitions, such as Halifax Regional, alleging reduced local specialty care and heightened consolidation across rural and regional markets.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1mxsj34/just_passing_along_the_information_on_the/"
+        }
+      ],
+      "va_stakes": "Sentara Health and Sentara Health Plans lobby the Virginia General Assembly and DMAS on Cardinal Care Medicaid managed care contracts and rates, Certificate of Public Need (COPN) project reviews and reforms (such as SB 239), 340B drug pricing (SB 278), SCC insurance rate oversight, and the 2026 Protect Healthcare Workers Act (HB 229 / SB 173) criminalizing weapons in hospitals."
+    },
+    {
+      "behind": "New York-based 501(c)(4) social welfare organization (EIN 86-2644677) affiliated with The Next 50 PAC (FEC ID C00716423), chaired by Zak Malamed and led by executive director Zach Wahls from January 2024 to April 2025; as a 501(c)(4), its individual donors are not publicly disclosed, though the broader network draws support from progressive and tech-sector philanthropic networks.",
+      "funder_id": "funder-baaea0ed15",
+      "gaps_or_uncertainty": "Because The Next 50 Action is a 501(c)(4) nonprofit, its underlying donors are not disclosed in IRS Form 990 filings; no 2024–2026 Virginia news articles or civic forum threads specifically analyzing its Virginia spending were found.",
+      "industry": "multi-issue",
+      "kind": "cause group",
+      "name": "The Next 50 Action",
+      "news": [],
+      "own_case": "The Next 50 argues publicly that investing early in younger, diverse, and pragmatic Democratic candidates helps overcome traditional fundraising barriers and build a next-generation governing bench in states like Virginia.",
+      "own_case_url": "https://thenext50.us/candidates/",
+      "profile": "The Next 50 Action is the 501(c)(4) arm of The Next 50, a progressive political network that recruits, trains, and funds younger Democratic candidates in competitive local, state, and federal races.",
+      "profile_sources": [
+        "https://projects.propublica.org/nonprofits/organizations/862644677",
+        "https://www.fec.gov/data/committee/C00716423/",
+        "https://cfreports.elections.virginia.gov/Committee/Index/7dbf2af0-7555-4b07-a2b6-d750372c6f57"
+      ],
+      "public_debate": [],
+      "va_stakes": "No specific Virginia business or regulatory stake is documented; its recorded Virginia activity consists of candidate endorsements and campaign contributions, including Virginia State Board of Elections filings for The Next 50 Action supporting Jay Jones's Attorney General campaign and PAC support for Abigail Spanberger and House of Delegates candidates Michael Feggans, Lily Franklin, and Kimberly Pope Adams."
+    },
+    {
+      "behind": "Genworth Financial, Inc., a publicly traded insurance holding company headquartered in Henrico County, Virginia; GNA Corporation (later renamed Genworth North America Corporation) is its intermediate holding-company subsidiary.",
+      "funder_id": "funder-2ab30acfc2",
+      "gaps_or_uncertainty": "Virginia disclosure records link 'Genworth Financial' with 'GNA Corporation,' its intermediate holding subsidiary (later Genworth North America Corporation); separate entity-level contribution splits between parent and subsidiary were not audited beyond VPAP aggregates.",
+      "industry": "finance-insurance",
+      "kind": "business",
+      "name": "Genworth Financial GNA Corporation",
+      "news": [
+        {
+          "date": "2026-11-20",
+          "headline": "Genworth's CareScout Unit Stops Writing New Long-Term Care Insurance",
+          "outlet": "Coverager",
+          "summary": "Henrico-based Genworth Financial's CareScout subsidiary announced it would stop writing new standalone long-term care insurance policies to focus on capital-light aging-care services.",
+          "url": "https://coverager.com/carescout-to-end-new-insurance-sales/"
+        },
+        {
+          "date": "2025-10-30",
+          "headline": "Virginia Statewide Races Draw Big National, Out-of-State Donors – Again",
+          "outlet": "WHRO",
+          "summary": "Reporting on 2025 Virginia campaign finance disclosures highlighted Henrico-based Genworth Financial among major Virginia corporate donors giving to statewide candidates and party committees.",
+          "url": "https://www.whro.org/virginia-center-for-investigative-journalism/2025-10-30/virginia-election-campaign-finance"
+        }
+      ],
+      "own_case": "Genworth states in corporate filings that its multi-year long-term care rate actions are actuarially required to support claims reserves on legacy closed-block policies while offering policyholders reduced-benefit alternatives to manage premium increases.",
+      "own_case_url": "https://investor.genworth.com/news-events/press-releases/detail/1060/genworth-financial-announces-second-quarter-2026-results",
+      "profile": "Genworth Financial (including its intermediate holding subsidiary GNA Corporation) is a Henrico County, Virginia-based insurance company focused on managing legacy long-term care (LTC) insurance blocks, aging-care services via CareScout, and mortgage insurance via Enact Holdings.",
+      "profile_sources": [
+        "https://www.sec.gov/Archives/edgar/data/1823529/000162828021007627/exhibit104-gmhisx1exhibits.htm",
+        "https://www.vpap.org/lobbying/client/126709-genworth-financial/",
+        "https://employers.varetire.org/media/shared/pdf/er-manual-cov-group-voluntary-ltc-insurance.pdf"
+      ],
+      "public_debate": [
+        {
+          "point": "Virginia State Corporation Commission (SCC) Bureau of Insurance rate-filing records and public-comment channels document ongoing regulatory scrutiny and policyholder pushback over Genworth's repeated closed-block LTC premium hikes.",
+          "source_name": "LongTermCareDesk / Virginia SCC public-comment record",
+          "source_type": "public-comment",
+          "url": "https://longtermcaredesk.com/rate-tracker/genworth/"
+        },
+        {
+          "point": "Legal analysis of Haney v. Genworth Life Insurance Co. in Virginia federal court noted consumer-protection challenges over Genworth's rate-increase disclosures and settlement options encouraging benefit reductions.",
+          "source_name": "Isaac Wiles legal analysis",
+          "source_type": "watchdog",
+          "url": "https://www.isaacwiles.com/blog/what-the-genworth-long-term-care-insurance-settlement-means-to-you/"
+        },
+        {
+          "point": "Redditors in r/Retirement and r/AgingParents frequently criticize Genworth's compounding multi-year LTC premium hikes and debate whether aging policyholders are being priced out into reduced benefits.",
+          "source_name": "r/FinancialPlanning",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/FinancialPlanning/comments/16m7ete/ltc_long_term_care_genworth_settlement_offers/"
+        }
+      ],
+      "va_stakes": "Genworth's Virginia-domiciled insurance subsidiaries are regulated by the Virginia SCC Bureau of Insurance, where it seeks recurring multi-year rate increases on legacy long-term care policies and administers Virginia's Voluntary Group Long-Term Care Insurance Program; VPAP records also document lobbying on insurance and corporate issues and contributions to Virginia leadership committees and inaugural funds."
+    },
+    {
+      "behind": "Trade association funded by member non-alcoholic beverage bottlers and distributors operating in Virginia, including Coca-Cola Bottling Co. Consolidated, Pepsi-Cola Bottling Co. of Central Virginia, Pepsi Bottling Group, and Dr Pepper of Staunton.",
+      "funder_id": "funder-c30b7df578",
+      "gaps_or_uncertainty": "No 2024–2026 Virginia news articles profiling the Virginia Beverage Association by name were found; cited news covers Virginia's SNAP sweetened-beverage restriction affecting its members' products, and exact member-bottler dues breakdowns were not audited beyond VPAP summaries.",
+      "industry": "alcohol",
+      "kind": "association",
+      "name": "VA BEVERAGE ASSOCIATION",
+      "news": [
+        {
+          "date": "2025-12-11",
+          "headline": "Soda will no longer be covered under SNAP in Virginia starting as soon as Spring 2026",
+          "outlet": "13News Now",
+          "summary": "Virginia received federal waiver approval to bar SNAP recipients from purchasing carbonated sweetened beverages—including regular and diet sodas—affecting beverage sales statewide ahead of a 2026 rollout.",
+          "url": "https://www.13newsnow.com/video/news/local/virginia/soda-will-no-longer-be-covered-under-snap-in-virginia-starting-as-soon-as-spring-2026/291-2774f614-5609-4087-967d-c30ad850d2b4"
+        },
+        {
+          "date": "2025-12-13",
+          "headline": "Virginia to remove 'sweetened beverages' from SNAP in April 2026",
+          "outlet": "NewsNation",
+          "summary": "Reporting detailed Virginia's USDA-approved pilot policy restricting SNAP purchases of carbonated sweetened beverages while leaving juices, milk, tea, and sports drinks eligible.",
+          "url": "https://www.newsnationnow.com/us-news/southeast/virginia-to-remove-sweetened-beverages-snap-april-2026/"
+        }
+      ],
+      "own_case": "The Virginia Beverage Association opposes mandatory container deposit laws ('bottle bills'), arguing instead for expanded municipal curbside recycling infrastructure and local litter-prevention initiatives.",
+      "own_case_url": "https://www.vabeverage.org/",
+      "profile": "The Virginia Beverage Association is a state trade association and registered lobbying client representing non-alcoholic beverage producers, bottlers, and distributors in Virginia.",
+      "profile_sources": [
+        "https://www.vpap.org/committees/147528/va-beverage-assn/",
+        "https://www.vpap.org/lobbying/client/147528-va-beverage-assn/",
+        "https://www.vabeverage.org/"
+      ],
+      "public_debate": [
+        {
+          "point": "During Virginia Plastic Waste Prevention Advisory Council proceedings, beverage industry representatives registered opposition to state bottle-deposit mandates, citing logistical and cost burdens for distributors and retailers.",
+          "source_name": "Virginia Plastic Waste Prevention Advisory Council",
+          "source_type": "public-comment",
+          "url": "https://commonwealthcalendar.virginia.gov/File/Index/61647"
+        },
+        {
+          "point": "Advocates with the Virginia Bottle Bill Organization counter beverage-industry opposition by pushing for a 10-cent container deposit system to raise recycling rates and cut roadside beverage litter.",
+          "source_name": "Virginia Bottle Bill Organization",
+          "source_type": "watchdog",
+          "url": "https://www.vabottlebill.org/proposed-virginia-bottle-bill-legislation/"
+        },
+        {
+          "point": "Commenters on r/Virginia debated Virginia's SNAP ban on carbonated sweetened beverages, dividing between supporters of nutrition limits and critics who argued the policy stigmatizes low-income shoppers.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://www.reddit.com/r/Virginia/comments/1pl9cpg/snap_recipients_what_impact_does_worsening/"
+        }
+      ],
+      "va_stakes": "The VBA lobbies the Virginia General Assembly and state advisory bodies against mandatory bottle-deposit ('bottle bill') legislation, advocates for curbside recycling alternatives, and tracks beverage taxation and nutrition/retail regulations such as Virginia's November 2026 SNAP sweetened-beverage restriction."
+    },
+    {
+      "behind": "American HealthCare, LLC, a Roanoke, Virginia-based skilled nursing management company led by President/CEO Tommy East, CFO Robbie Dalton, and COO Brad Dalton, which manages 16 Heritage Hall facilities in Virginia (the Blacksburg facility's operating entity is Blacksburg Life Care, LLC).",
+      "funder_id": "funder-88697e3d21",
+      "gaps_or_uncertainty": "No 2024–2026 Virginia news articles specifically investigating American HealthCare, LLC or Heritage Hall-Blacksburg were found (recent high-profile Virginia nursing home criminal cases involved unrelated chains); ultimate private equity or individual ownership behind Roanoke-based American HealthCare, LLC beyond its named executives was not publicly documented in the sources reviewed.",
+      "industry": "health",
+      "kind": "business",
+      "name": "American HealthCare, LLC DBA Heritage Hall-Blacksburg",
+      "news": [],
+      "own_case": "American HealthCare and Virginia skilled-nursing operators argue through industry advocacy that state minimum staffing mandates cannot be met amid chronic CNA shortages without recurring Medicaid base-rate funding increases, inflation adjustments, and operational flexibility.",
+      "own_case_url": "",
+      "profile": "American HealthCare, LLC (doing business as Heritage Hall-Blacksburg) is a for-profit skilled nursing and rehabilitation operator managing 16 Heritage Hall senior-care facilities across Virginia.",
+      "profile_sources": [
+        "https://www.heritage-hall.org/about",
+        "https://www.vpap.org/lobbying/client/111164-american-healthcare-llc/",
+        "https://www.medicare.gov/care-compare/details/nursing-home/495356/view-all",
+        "https://law.co/app/cases/5762216/american-healthcare-l-l-c-v-department-of-medical-assistance-services-and-gregg-"
+      ],
+      "public_debate": [
+        {
+          "point": "A Virginia eldercare reform petition on Change.org specifically cited American HealthCare, LLC and its Heritage Hall chain alongside its state lobbying presence while alleging chronic short-staffing and care failures across corporate-run Virginia nursing homes.",
+          "source_name": "Change.org Virginia eldercare petition",
+          "source_type": "public-comment",
+          "url": "https://www.change.org/p/revoke-harrisonburg-health-and-rehabilitation-s-license-to-operate-protect-our-elderly/u/33411261"
+        },
+        {
+          "point": "Long Term Care Community Coalition (LTCCC) quarterly staffing data reports highlight chronic understaffing across Virginia skilled-nursing facilities participating in Medicare and Medicaid.",
+          "source_name": "Long Term Care Community Coalition (LTCCC)",
+          "source_type": "watchdog",
+          "url": "https://nursinghome411.org/alert-staffing-q4-2025/"
+        }
+      ],
+      "va_stakes": "American HealthCare, LLC retains in-house and contract lobbyists in Richmond on skilled-nursing, long-term care, and Medicaid reimbursement rules—including 2026 General Assembly debates over minimum direct-care staffing standards (HB 605, converted to a Joint Commission on Health Care study) and nursing-home licensure/change-of-ownership requirements (HB 717)—and previously litigated Medicaid provider-liability cost reimbursements against Virginia DMAS."
+    }
+  ]
+}

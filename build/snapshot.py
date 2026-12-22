@@ -45,6 +45,8 @@ TABLES = {
     "news_mention": "SELECT * FROM news_mention",
 }
 PRIVATE = re.compile(r"zip|address|phone|email|city|street", re.I)
+# Tables that may legitimately have 0 rows (2026 bills have no Code-section links published yet).
+ALLOW_EMPTY = {"bill_law"}
 RAW = {  # the raw files the database was built from, by checksum only (never published)
     "us-va": ["data/samples/06_bill_text/2026_csv/*.csv", "data/samples/08_rosters/2026_csv/*.csv",
               "data/samples/03_committee_votes/2026_csv/*.csv", "data/samples/01_contributions/raw/202[456]_*/*.csv",
@@ -70,7 +72,7 @@ def make(gov, date):
         cols = [c[0] for c in cur.description]
         assert not [c for c in cols if PRIVATE.search(c)], (name, cols)
         rows = cur.fetchall()
-        assert rows, f"{name} is empty"
+        assert rows or name in ALLOW_EMPTY, f"{name} is empty"
         buf = io.StringIO()
         w = csv.writer(buf, lineterminator="\n")
         w.writerow(cols)

@@ -1,0 +1,261 @@
+{
+  "batch": 9,
+  "model": "flash",
+  "attempt": 1,
+  "tokens": {
+    "input_tokens": 92672,
+    "output_tokens": 32966,
+    "cache_read_tokens": 373121,
+    "total_tokens": 498759
+  },
+  "funders": [
+    {
+      "behind": "The Virginia Bankers Association (VBA), the statewide commercial and community banking trade association (which combined with the Maryland Bankers Association in July 2024 to form the Mid-Atlantic Bankers Association while retaining VBA's state advocacy arm). Its PAC (VBA BankPAC) is funded by voluntary contributions from member banks, executives, and employees, with major corporate contributors historically including Atlantic Union Bank, TowneBank, Citizens and Farmers Bank, Skyline National Bank, Carter Bank, and Virginia National Bank.",
+      "funder_id": "funder-31531902cd",
+      "gaps_or_uncertainty": "Exact 2024-2026 itemized candidate recipients and donor totals from VPAP or Virginia Department of Elections COMET filings were not directly retrieved in search snippets. No independent Virginia journalism articles specifically profiling VA Bankers Association State PAC's political spending or Virginia-specific watchdog/forum criticisms were surfaced (only VBA's own press summaries and legislative bulletins).",
+      "industry": "finance-insurance",
+      "kind": "association",
+      "name": "VA Bankers Association State PAC",
+      "news": [],
+      "own_case": "The Virginia Bankers Association argues that traditional commercial and community banks bear heavy tax and compliance duties—including the Virginia Bank Franchise Tax—and urges lawmakers to strengthen check-fraud and mail-theft protections while denying tax-exempt credit unions comparable advantages in public deposits and bank acquisitions.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwuuiItMuP4o4gY3s5P1EgYGwF24Op1iO2L_JVos-kn-zxwCUyh37jJwl2Xny02B6KHZ5GN73iVp2LQgPOyIaW4VY35OZmx6yu6V7LYbS9GAmxaf8HbmiwsFJnU7cgpZIUoEIEZw==",
+      "profile": "VA Bankers Association State PAC (VBA BankPAC) is the state political action committee of the Virginia Bankers Association, the trade association for commercial and community banks operating in Virginia. It pools voluntary contributions from member banks and bankers to donate across party lines to General Assembly candidates, party caucuses, and committee leaders.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHydjWWlQzmKe82P6AEP2Fajv_8h1qXBaG2Bp0bDK94c8OdAjSMI6nYmA1NIURXMgXziKDhUodU3f_D_6OdJyET9K1PKBAIzHQbNfdbJdmXMnNivdIUcB7RM6I=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF36Jy9zryB7h4_nF2vHBTcM6ZkcBknihfre7eqOhn9_Yee9mUBtgM6NzCRpyD6jdhGvX9CnK3eEjdpUefmLWBClJLje48ZuJcVAtsbzkcFJkdtYIPTB9RxWge5Wi6blvN4DIAj4pwMoDW9l94aFAne3jWUd_G_aC-6_-vxJzxY0oeKjOQFHWKbsslVZs1cwTD2DZA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEmAbV4b3k0Jv01QPNyULPdesxdny7Yj_c6_kyCfKLFNqHJ4lyMpUhODbT8i9DbSfFA8rqouiyTBHOkTTSrVeZ8DsDTrbcypQQdj2NGUrNJa8FIWYHDJPtjP9iUXxH82WQGm3eCmYdVodLy03lXcNtHtHvtQ=="
+      ],
+      "public_debate": [],
+      "va_stakes": "Before the Virginia General Assembly and state regulators, the VBA lobbies on bank franchise tax electronic-filing modernization (Form 64), felony mail-theft and check-fraud laws (2025 HB 1715 / SB 939), financial-records subpoena protections (2025 HB 2565 / SB 1010), electronic fund transfer fraud work groups (2026 HB 190), crypto-kiosk oversight, AI/blockchain monitoring before the Joint Commission on Technology and Science, and limiting credit union expansion into municipal deposits."
+    },
+    {
+      "behind": "American Electric Power (AEP), the Columbus, Ohio-based investor-owned electric utility holding company, and its Virginia operating subsidiary Appalachian Power (APCo), which serves customers across Western and Southwestern Virginia. Its affiliated employee-funded PAC (FEC ID C00096842) and corporate/state political channels operate alongside direct corporate utility donations permitted under Virginia law.",
+      "funder_id": "funder-ec3d4857c4",
+      "gaps_or_uncertainty": "AEP operates both a federal employee PAC (FEC ID C00096842) and Virginia state PAC/corporate giving through Appalachian Power; exact Virginia-only itemized donor/recipient breakdowns for the $344,100 state PAC figure were not directly retrieved from VPAP or COMET text.",
+      "industry": "energy-utilities",
+      "kind": "business",
+      "name": "American Electric Power Company - VA Committee for Responsible Government",
+      "news": [
+        {
+          "date": "2025-02-04",
+          "headline": "Legislation aimed at lowering Appalachian Power bills moves forward",
+          "outlet": "Cardinal News",
+          "summary": "Reports on bipartisan Virginia General Assembly bills authorizing Appalachian Power to securitize legacy West Virginia coal-plant and severe storm-recovery costs.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEupBLaBxqUE1AiTs3wSFwTKzGhEBBHYTi52gLkjY9X-JTR-0wPv3EUvpLDZoeojDrDEBorDlaJsFijxyJSa3sz7s0qYS5dHFSgXV-O-L7CfTvck8933K8X50gSDahtXfzY-fKrxcfDRsf_ycIOodXCuUc45O8zWINb5kyz_X053doOt8oz3XcB58d-VlKlSVArW_wpKsw9BLncoV8Cug=="
+        },
+        {
+          "date": "2025-11-25",
+          "headline": "Regulators OK Appalachian Power bill increase to cover renewable energy costs",
+          "outlet": "Cardinal News",
+          "summary": "Covers Virginia State Corporation Commission approval of a $4.36 monthly residential bill increase to fund Appalachian Power solar, wind, and battery storage projects under the Virginia Clean Economy Act.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDZiOnGMtf6isCLe06yL0KqekBg_RY7s2Zr45AIZ_ctLP7hLvUavHTHu0EcQEIH6w8BPjHmscyisiGXtsJ_u5_lC_RvssF1cwvag2BjmGOBhsONoxEDvQvlZAl37YPiNvvhM160wL74nfEeWko6yomA8u_gsvM7-AwqKjlPxhIhljtec_cjUaCpp8YynlxeeaWkx2Q1sdbq7xof4j4WZ6FuPIgAXGjRLs="
+        },
+        {
+          "date": "2026-05-29",
+          "headline": "Appalachian Power seeks rate increase",
+          "outlet": "Cardinal News",
+          "summary": "Details Appalachian Power's biennial base rate review requesting a $9.10 monthly residential increase, partly offset by newly authorized securitization financing.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcDW_Xac3CPCKXQnIzlBjPdMk2IocrT77B6IqcDI3Aiz8o9ZAr24_8yciDXLSuWW8w1RTsE5V2oR1uD7zbR0g-ZSEUBcK9pqDULaylVAqVgmz4OoqsBXsDduEiOYiaEo8UDbvbbMlntWUFRSl0TXrCFqYVcarJ1JH7MeznMNv7uA=="
+        },
+        {
+          "date": "2026-10-21",
+          "headline": "APCo compromise would freeze residential rates for a year",
+          "outlet": "Cardinal News",
+          "summary": "Reports on an October 2026 settlement among Appalachian Power, SCC staff, and consumer representatives to hold residential base rates flat for one year starting March 2027.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPYqB0RJHgR9kQoMbSpNmROpAr6H1Grh3r9rx87bTTbiU8zTv9iKwrFxTZsHfbP2CREeaGc_TprPk3W2ie6s0G3d8bYGf8ZdANUwWK7HO4AbfhsdoY2NCoe4SnsIRxdmlVE2ypDluhWy7VbujQ6oDyVr5Y5IsY8OL6Cw9gB0-qU4dryQF10BzMhqzBzPuxiP3xJ-c1"
+        }
+      ],
+      "own_case": "AEP and Appalachian Power state that political participation supports reliable grid investment and contend that 2025 securitization financing and the October 2026 SCC rate settlement moderate immediate customer bill increases while recovering storm, coal-plant, and clean-energy compliance costs.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO03GEmaZleBvnhlXSUP1At0Ebq024NAT1vS4WhbmJBEJqQBkKRIqJ5FwvpUfJbzob9zUejbIO0oMGZoBV3Te2l6XNbJt2e3eL-K7BKMnBI4LIa4YSTXs8IL21KXuFoamWxQc2EfeONF-Op_LugmFvDIllj8trRcg=",
+      "profile": "American Electric Power Company - VA Committee for Responsible Government is the Virginia political action committee affiliated with investor-owned electric utility American Electric Power (AEP) and its Virginia subsidiary Appalachian Power (APCo). It channels contributions to Virginia legislative caucuses, leadership PACs, and General Assembly candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTyBdLpAexIcyw16EIg9RLS0lmGo2A6EKkQNip4jenKtWLHZVLLaIsbAK6T3g0Q21DwPA3SPpmzEuXqDG9XMZAyxJ3PxZd_ulk77rx0AUT5xhqrnJwcw0Ce9Kg9eJ7nEhj01OqZvSGbRg1_qEqOMlqwWbpEOfShnYa4ZQDhVXxjG0coOXEwFcguCNhfNck_GBZQ0NEvfW1",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX468z4utOEYT7xGI84hRXLOdjpDbBhQ7f65zMaDtFwgKZFvy6sIZt5qKjDDr2mdzzhGdN1WBXwQDjNBpdB6cw2tT9P1bGGVGx8Sxg_Pz2SJJwglBoAEX-Sjflt1dPfrVerByLCtE75175YgHFz8ssxwVzwxqG-rE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXAdu2V_WWMmraYkfaxWo2jDiuprAWwDJ0C1GaZ4Av6jD8Q7P6LoSNhiBmr0YbNvZyvplilDtdDjVxUz_xiOD58IG43mhoWYpwbnosSG-_LbBSB69jaR5YkJqhMtCFWu95w7WIjBpZbmziHkctfVE17sm1ZCHDzEVFyx0dU_rSVWB7aNXumxpSOLt-CfyW8WLz9ux4FBCtO4l1tnqI"
+      ],
+      "public_debate": [
+        {
+          "point": "Argues that regulated monopolies like Appalachian Power and Dominion Energy use revenue from captive ratepayers to fund political campaigns and lobbies to ban utility campaign contributions and block recovery of lobbying or trade-association dues in rates.",
+          "source_name": "Clean Virginia",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlOpFioh2mjiXg9SaSgskSD_33Z9I1lNkpUuDo5eQL1fex9M53-5xaJWIaUu1iDtXK1FKtOrxKGbPNDLQapReS_Ds_sn6mqp-nZkNh4Qxp5oV_CTEDBkMlGBiUITGA4bgE9cGRXoql0lJmzFVmGAUrnsSnapoKE37wKWMbJ_boPn0eukleqzRef6csxaH2WTxLK2M7OcITIWDmxWz6lUFWCHTBmErSSLwm96coLH-KOdWMpRVJX3q1ud_5gKuhf-8AzYkkfqhIRdiz0MhyJKCQzo3Li-nI8w=="
+        },
+        {
+          "point": "Highlights Appalachian Power and Dominion Energy political spending under Virginia's uncapped campaign-finance rules and urges restrictions on regulated monopoly donations to General Assembly candidates.",
+          "source_name": "Virginia Conservation Network",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAYX4eKNZHLGhuOJ5tTI_wcxTFUIgq1L9jIVO5JvZKFzFL6pfUsPG3u3Z7uRdzFiTU-7nMkQmh0NFoHNarIycvuEqNLjUq0Q5ueZvIhyDdl8wP52cAGoE6i-Z9rD3lM421uB4cRFxBIdQqbMFrfM6PaK59J80lrVmXCBnCuBI6e7K2NITSSzwqdBk="
+        },
+        {
+          "point": "Ratepayers criticize Appalachian Power bill increases, rising variable rider fees, and proposals affecting residential net-metering solar customers.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_HjXfWkU4AiLPT_xvJl71vlM70_-eBJojXcCFB_jY6gPZskkCOnOGLepL4YYogHkhDtWMqnqQun0rN7gzBf2atJgA4Xt1JXN9W9xpMIdeBjFb3oLNkw1hVis66oQYSOOXIN5gN_a5Yq7DHR8M2Xt0xZTTg6BaYVkX9Z33I2LSJSyy1JRifOoVde3cbaLQB1COLNVggifHynU="
+        }
+      ],
+      "va_stakes": "AEP and Appalachian Power are regulated by the Virginia State Corporation Commission (SCC) and General Assembly on biennial base-rate reviews, fuel and storm-recovery riders, Virginia Clean Economy Act renewable/storage mandates, small modular nuclear reactor (SMR) evaluations, data-center grid load, and 2025 securitization legislation (HB 2621) enabling APCo to bond $1.2 billion in coal-plant and $141+ million in storm-recovery expenses."
+    },
+    {
+      "behind": "The Virginia Health Care Association–Virginia Center for Assisted Living (VHCA-VCAL), the trade group representing Virginia's nursing centers, skilled nursing facilities, and assisted living communities. Its PAC (VHCA PAC, tracked on VPAP as Va Health Care Assn) is funded by member nursing-facility operators, corporate long-term care providers, vendors, and executives.",
+      "funder_id": "funder-9f5a1ea658",
+      "gaps_or_uncertainty": "The prompt's filing string \"Virginia Healthcare Assoc PAC\" lacks a COMET committee ID and omits the space in \"Health Care\". While VPAP and state lobbying context align it with the Virginia Health Care Association (VHCA PAC, nursing homes), there is minor naming similarity to the Virginia Hospital & Healthcare Association (VHHA / HosPAC, hospitals), which could not be definitively disambiguated without COMET committee-ID lookup. Exact 2024-2026 itemized receipts/disbursements were not retrieved.",
+      "industry": "health",
+      "kind": "association",
+      "name": "Virginia Healthcare Assoc PAC",
+      "news": [
+        {
+          "date": "2025-09",
+          "headline": "Virginia nursing homes sue Youngkin over Medicaid veto",
+          "outlet": "13News Now",
+          "summary": "Reports that more than 180 nursing homes represented by VHCA-VCAL petitioned the Virginia Supreme Court challenging Gov. Glenn Youngkin's budget veto affecting Medicaid reimbursement rates.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf1LfAKCJDXnCktk7G0X8Z0s_sybh_Vw0N2B90wxtfY1HLnybrlLgt8zwBYnWKZl0cqrmlzqtPOGZkl4t829nSIsmR5fmjA_Ohz0ukiM8NQj3wONTuOTSea05YS-eUjegzYcpxRZn1bsmaFhb49c2EqfTCFWVuBpc3q9K8r4oX5EC6_n4Aq8hHxXdO1l7-72aReefusig1I_mdh1EGzYkKbx1hjzGQ2xnyu0xtoajsGNgvB1Ao8TqKKH-QOeclL3XJEe8="
+        },
+        {
+          "date": "2025-09",
+          "headline": "Nursing homes suing Youngkin, calling his budget veto 'unconstitutional'",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Covers the VHCA-VCAL-backed Supreme Court challenge arguing the governor unconstitutionally severed a Medicaid nursing-facility funding condition from its appropriation.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7AnqF_bMrYLK5DoqTiH-tHbgT90A9-PiKnz3a9QbLJ_HoMkkSeKgU59XFL29tRGqGDx009vBoy8hHOJv3CfL11hSQpPnMijkQpwMaEWq_QOciuDrP7RSpFbPCclzagXgoSdQqiLtrucoXIVuip7_oYkO9zVFQDms9OZm8woOKU-lJiP4EBwTB6MLXruf_9dqOSMktEMK-UPC7T7Ynzr26XWuM"
+        }
+      ],
+      "own_case": "VHCA-VCAL argues that with roughly 90% of surveyed Virginia nursing homes reporting Certified Nurse Aide vacancies, enforceable minimum staffing mandates like 2026 HB 605 are unworkable unless paired with recurring Medicaid base-rate increases, inflation adjustments, and safe-harbor protections.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsL1uowGljKfktMzhHjRNx8nmfFIOAs5azdEvPfaqr_3FFtm0X-8ruuLdCQrmHmSWhXGiVLsscAdCdTUa-yspvbo9imMxVV38Jwj0lzKNUAOuBVTMRXZ8xHsk=",
+      "profile": "Virginia Healthcare Assoc PAC (matching the Virginia Health Care Association's VHCA PAC) is the state political action committee representing Virginia's nursing home and assisted living providers. It collects voluntary contributions from long-term care operators, corporate facilities, and individuals to support General Assembly and statewide candidates.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeW1W7yCajzBhAFxmL1jFf1gS39Cqk98SDzbeaeZuFblDSXfv8uv-tqmBvN_Agobmrh1J9e6-FiBpFEkwT6zkNh1cMOOVWlfs0yTT3HKJep-3p-FSNyxvpbSL4n50=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_Ry_2oyCCPBGXQt1L9P3Bvp9HGRezqy4DgT7uLek6c4uVVEd1ATGnr5WJ9Tzr-S3t06K7lWmgZEjzCKzduPCoSC8zH8xMaAQtg6ZtoPn-N-MtKLhGnlurOZx_EPyok252AbWHpzrceNo6cSmbN74tGmo5KcAs",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF6ZTCWy-2za9XsrwfD5V3SLqi_uc_dP7ZhHwoXla36esZXauO-c0xkLesrdEoV7jOwVbTAhviNMDPi_yWXbbgpX9S_1dSr-13kk9nvq6qVxUzruWPYCst6fD7_2xIFvTaByArlwvgpzzlL97xCOzVHQ=="
+      ],
+      "public_debate": [
+        {
+          "point": "Examines rising political contributions from Virginia nursing-home PACs (noting VHCA PAC alongside out-of-state-funded Organizing for Virginia Seniors) against state inspection backlogs, care-quality concerns, and elder-abuse cases.",
+          "source_name": "Bacon's Rebellion",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOW7_R2Aqj-iWmKGIiwiVp__R8BZ7IDUJyNLatKJP6Gpz23HHUcAgLE5YWCztrfk-lRZZG7tEt5v96yUhOSNQQZDNPrzOaI4XbSNKlUY_Kh2XXLxakPz__LR3wrbb9BtU50c98o4ibfw39oF7TSJA8nMquqyBbe0kMrRt79LjgjWEPnd5kQsUYz-4G4oOnMEOZVEGaiOyFSbhTO5BNSRzlMA=="
+        },
+        {
+          "point": "Commenters highlight systemic strains in Virginia nursing homes, citing severe facility staffing shortages, state regulatory inspection backlogs, and Medicaid funding gaps.",
+          "source_name": "r/Virginia",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeeAnHvIJNTUS-SEgi8FFUXL96szkSy1AX3v6nz6pnluXYcTdPn6GVjnmZzabBG1ss4eTpZrxYSWteERl8PGsVAe5J9M7V3Asr8-XO8BsK1sFA7Ko2ho-rfxef-ohTkmQCkq5zmutlqR4ko9EjRMqAOdzuJufGibs87BVJbcxV8pndK2AK6t8S7iRltpjliS5ZfYvB_Wn_f0fJBhI="
+        }
+      ],
+      "va_stakes": "VHCA-VCAL lobbies the Virginia General Assembly and Department of Medical Assistance Services (DMAS) on Medicaid nursing-facility per-diem rates, rate-rebasing delays, Value-Based Purchasing funding, opposition to rigid minimum nurse-staffing mandates (such as 2026 HB 605), Department of Health inspection staffing, and Certificate of Public Need (COPN) facility rules; in September 2025, over 180 VHCA-VCAL-represented nursing homes sued Gov. Youngkin over a Medicaid rate veto."
+    },
+    {
+      "behind": "The International Brotherhood of Electrical Workers (IBEW), an IRS 501(c)(5) labor union representing electrical workers across utilities, construction, and manufacturing, including Virginia locals such as Local 26 (Northern Virginia) and Local 666 (Richmond). Registered federally as International Brotherhood of Electrical Workers PAC (FEC ID C00027342), the Voluntary Fund relies on voluntary member contributions rather than mandatory union dues.",
+      "funder_id": "funder-aca221b7b8",
+      "gaps_or_uncertainty": "Because IBEW PAC Voluntary Fund (FEC ID C00027342) operates nationally, the $337,500 Virginia total represents a subset of its disbursements; exact 2024-2026 Virginia recipient-by-recipient figures from VPAP or COMET were not directly retrieved in search snippets.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "IBEW PAC VOLUNTARY FUND",
+      "news": [
+        {
+          "date": "2026-02-27",
+          "headline": "Proposal to eliminate data center tax break creates strange bedfellows in Virginia",
+          "outlet": "WVTF",
+          "summary": "Reports on IBEW Local 26 members testifying before the Virginia General Assembly alongside tech-industry advocates to preserve state data-center tax exemptions, arguing repeal would jeopardize union electrical jobs.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1vBzuesPZKoXMdkGJCiQQJUbOVDg0B-RLohX1GNtKVfjG6wTqdEKQ17_fpFnrfyY5QUY_8WNpg6LPglyq8d44Y4M0EHy7YEptkzfXiRd0dpGAtMy1d4Xr_khmKolO8Se9adF_MY-J4-SPcUil9qFVIjUP0P7lW2hAq8Z4UMQBpT0t8MhclrSBHUwnbdjTZL4d5eczauS7nmUuQRPC-5WEg7d6q-5P28ueby5UDQ=="
+        },
+        {
+          "date": "2026-05-14",
+          "headline": "Democratic Governor Axes Virginia Public Sector Collective Bargaining Bill",
+          "outlet": "Courthouse News Service",
+          "summary": "Covers the gubernatorial veto of Virginia's 2026 public-sector collective bargaining legislation backed by Virginia labor unions.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhy8rsczpSk0U82HjBZuNj9SpXKL-0F8I7lcpY09WFoO8eruenMEjaBZaPW3sGcVPldPubOPuN9t46bnfjqp3j0nj_iQtSwKtZQOVQME7rsRaTVMZCuje2ebwfKzgxFu3GxosPT0I61ygepxrUXMXHuTACJSNTjxaLOq1OoZtPs99z2YT-Gt2SXtBBJ8wMrkXJbgMXLM7L8Mt1ntkp5Wyj"
+        }
+      ],
+      "own_case": "IBEW argues that preserving Virginia data-center tax incentives and expanding clean-energy projects sustains high-wage union jobs and apprenticeship pipelines—citing Local 26's growth to 28 million work hours—while advocating for prevailing-wage, apprenticeship, and collective-bargaining laws.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQqijezfJ7Iaa9nEtXA7RN5n62GSlxKxblPAmCZsIaAshmO_K0d5RFac3FrYrqmPHy8krfP7IGTjbYXtXZVxRNm5XGbApBEl0GAF5Cxdqy-fqdRX10q-lIJKQ37ztVYxnekxJxkL7yNj3saZhyyBO9yKaz5xEPFl3ii3VwIQ==",
+      "profile": "IBEW PAC Voluntary Fund is the separate segregated political action committee of the International Brotherhood of Electrical Workers (FEC ID C00027342). Funded by voluntary member payroll check-offs, it contributes to pro-labor candidates, party caucuses, and state legislative campaigns in Virginia and federally.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzpN1S_Qjc8YZ-Yg42wo7PcVyOrNRgs6uEDM6WtPVn0oLoh_zEyo_x3LUxpjDyYt18E7wPD-C_aIYhvsMiIqCYk1vgdSzVNySHofdibdwLR53Uz_mUL9zE-oDL5eEzywHqkbk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6UWMIpNDYUCb3Mpp2y_jxMpA3hcZ4DkKYTP8trr_kPK1Bd681cRMSran0-028MVnLs6BHxqNpvmRI7514tGlxiCA5FM9FRMkmyCQhwn3X_fhIhC4rcW_zx3lxUrModEOvgwhwiMKIwgeQ4HsGELVyV0Raerr-4DWroavaWd2-5HE1EVgjzxlRRTyoHuYKLUhzFFIHseJfEu-5EWljt9BQnHYlHtIr_x9bt5hW6vN7f10an1ryORSZkQnHQdxYKKH7l4QdQY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE13U6YTtuN8UDpbVd_k9Eni8oYAYZlmJlfxeH3xmENMwtmACwvFu8hbW4EzJSZdKh499Xcsvsou5VyT4eggGG5HlDFE9ZhYjCxof0YqzEipra0HJZUYAt-9E8n55zBsm2v8VysB36pvsBYqbL3NCsShXIucHe62qYBfOQxXqGzA=="
+      ],
+      "public_debate": [
+        {
+          "point": "Examines the unusual alliance between IBEW union electricians and the data-center industry opposing General Assembly proposals to eliminate data-center tax breaks aimed at easing taxpayer and grid-cost pressures.",
+          "source_name": "WVTF",
+          "source_type": "news-analysis",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQMsTkNO2md6U-mFoOQWAlI1-4llu2zkm9wfPExt9BBQGByZYNFX0UUHyWoo-kYPUgEH-oagTEgYcJb9p7lU_stx499zOBpHolSSe4p9bXT2O6MmUO4z07w8ce-yFnkrwImD6ub96HmUnE8h0Y9-8G4LtAJCe5lPKskpGo6OHaknH5Cb4iov8EPKWLwUCD1QQm8BwpI1mCNVQqSo2zPJomccjAmHJmkgj0gwyt4w=="
+        },
+        {
+          "point": "Virginia Reddit users discuss IBEW Local 666 and Local 26 apprenticeship pay, data-center electrical work, and General Assembly collective-bargaining debates.",
+          "source_name": "Reddit (Virginia)",
+          "source_type": "reddit-forum",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0RBRM6Vo3LaQR33SQnFc4TApoTHRLKe8q2mWon6wY5h721lAeXQuRPRLy6YcUKkI9NGxyNNTviN72wLhsR9XY0IluggVQ_-g3H7EscqhLHhkPDS3M3JuMwwQI-NO8cxREg5tnlbf3UX2pwBsrnGzHgVQzQfbue2ONj_GeNDPFhAQaz2Y6JnhbugqO90LOsC82upwUyQ=="
+        }
+      ],
+      "va_stakes": "IBEW and its Virginia locals lobby the General Assembly to preserve state sales-and-use tax exemptions for data centers, require prevailing wages and registered apprenticeships on solar facilities of 5+ MW (2026 SB 758), expand public-sector collective bargaining (2026 HB 1263 / SB 378), and protect project labor agreements under Virginia's Right-to-Work law."
+    },
+    {
+      "behind": "Hunton Andrews Kurth LLP (entered in the filing data with a typo as \"Hunton Andrews Kuth LLP\"), an international corporate law and government-relations firm headquartered in Richmond, Virginia (formed by the 2018 merger of Hunton & Williams and Andrews Kurth). Its Virginia political spending consists of direct firm contributions (legal in Virginia) and partner/lobbyist giving.",
+      "funder_id": "funder-9fa09b4e9b",
+      "gaps_or_uncertainty": "Funder name in the source record has a spelling error (\"Hunton Andrews Kuth LLP\" for Hunton Andrews Kurth LLP). No 2024-2026 independent news articles centering specifically on Hunton Andrews Kurth's Virginia political donations were surfaced (only a 2018 Washington Post feature on its lobbying role and a November 2025 firm announcement regarding transition appointments); complete itemized 2024-2026 recipient totals beyond individual filings such as the House Republican Campaign Committee were not retrieved.",
+      "industry": "law-lobbying",
+      "kind": "business",
+      "name": "Hunton Andrews Kuth LLP",
+      "news": [
+        {
+          "date": "2018-07-26",
+          "headline": "Virginia lobbyist defends a client in unexpected way: by saying no to politicians",
+          "outlet": "The Washington Post",
+          "summary": "Profiles Hunton Andrews Kurth's role as longtime Richmond legal and lobbying counsel for Dominion Energy and how its team navigated General Assembly politics.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ1E4KPl2fE_ffLdUrXd0-p1PFW9a44yx_9cG5acvliQRdfuYkXDSwlkTb2ldxMPwldKBmLCeak4UnXBAU66QlbfaDBsG9xX_Z9rxYBsT8X5BkaoRTbDD_UnuFkEQTm9MZpgYzWhf_HZChmKQbgSnhUxcypYzDjpvGLi6Vah5OS-uNrMINv52wTS7jXOwdijEoHsW9Kc0ZrGCG6DCD-AmWkx_AxLLBvljWkONaPZJfc3cVGHqBu_cEVxjwpaHN5XQ--vRe7EXZ6dp_VJQG-uBGK5QZbLsuH1vuF9ihOxfoylyTg1kCGaklSel9b5npb50WX2V5hqYoPQ=="
+        }
+      ],
+      "own_case": "Hunton Andrews Kurth states that its Richmond state government-relations practice draws on legislative and executive-branch experience to advise corporate, utility, and municipal clients on Virginia budget, energy, health-care, transportation, and regulatory policy.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVZ3jyhUjTtR0pTMaH2Kqz5j_3A30e09_Vn9w9SGNYUgL527I2xtTh1n_uh1CQv955k6In2n-GL5K-s5ufQIrmGmCoQhYXc_u7Fe7zH-uD9vjeu3bp78krDes_NU_cY61oQrYrLcEZq_lK9JrpqBBlyX9PlXZUWgU8uXqVcJw4QYiVALnT",
+      "profile": "Hunton Andrews Kurth LLP (spelled \"Hunton Andrews Kuth LLP\" in the dataset) is a major Richmond-headquartered law and lobbying firm. It makes bipartisan direct campaign contributions to Virginia legislative caucuses, leadership PACs, and state candidates while representing corporate and utility clients in Richmond.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9nyliwtZMPZI4i9FN5zUDkHWI7Ar2mSM8AXjpAY1b1GsK6mxnN31fKRhjvd4JG98a67YkW9l133dFw3I4BC4bFIwGLtjSpSrFQiXUCUiGGWv-N6iZf4oNpL0ZF4E1UP-AZcTFokUr6UyXqHdAQ_tfxCg72qM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXFdHDiseGEHcwmwR7V4kYjkxwVifa7_Ivbz9K-ZqnmbwqbWTq9iqyGDwPaPlN3SeNdhLR6gRCT9Fbh1mBOaWjcZP1dQMsr4onaxRFKBg4lpMEeKiUE0zE9OaKIOGbQImM3-c-Fu6yYEvh6MsUq9GPr-gQqygAaxPDH7IHz5aTEOHaCiGNPANm7er9fKh1uEL4s3U=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkK3GH9jlYD4P1TS37edUbHVWsdm0_E_zHx4ldeHoC-J24WyTjDFpHhric3AQTApFynx8RFjeLL9aDHGWvT1gP6hwQrNhsUOJsOGsI8oGOQKKj6uQPf9oJ_vhUx6stnd-oDI9_ErTyBTsnLBTydrbN1QHNJz9XT1WZH-zptOZjI5S7tqsMfMYKkfROE_TiZhFnEU091wOrUrLjE6aGydg4Uz0="
+      ],
+      "public_debate": [
+        {
+          "point": "Identifies Hunton Andrews Kurth (and predecessor Hunton & Williams) as principal legal and lobbying counsel for Virginia electric monopolies Dominion Energy and Appalachian Power, critiquing utility influence over Virginia energy legislation and regulation.",
+          "source_name": "Clean Virginia",
+          "source_type": "watchdog",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3urURhe7bXtZmPI1btHNy720x3jAi8foEjfj3zULH2pH6PYLziyIqjMC2Bf8OzwVXEQzTMBiTXbKytAxlOwfiVWPHgReE1ik6Pxx97QoRTQMA0NECCKpbA-VxGDbXdLu3bUs0Qy0NFAWuze3o4tMrOWX1MtJmtr9gCZyvKejYppQRvt2mVDpuUUt05fULrDAgNyR2lE7g610DEqp2adVQNDp0bcpCV1Yh6OW_bvAC0vE5Nk1aCVnMsZxYxEQRq7y4tYj7IL1Uu8JZOXP825D9Qg=="
+        }
+      ],
+      "va_stakes": "Hunton Andrews Kurth is registered in Virginia as lobbying and regulatory counsel before the General Assembly and State Corporation Commission for major corporate, utility, municipal, and industry clients—historically including Dominion Energy and Appalachian Power—spanning energy, health care, financial services, transportation, and state budget policy; state filings show 2025 cycle donations including $15,000 blocks to the House Republican Campaign Committee, and three firm professionals were appointed to Gov.-elect Abigail Spanberger's transition committee in November 2025."
+    },
+    {
+      "behind": "United Food and Commercial Workers (UFCW) Local 400, a Landover, Maryland-headquartered labor union representing tens of thousands of grocery, retail, food-processing, and cannabis workers across the Mid-Atlantic and Virginia (including workers at Kroger, Giant, Safeway, Shoppers, and Boar's Head facilities in Jarratt and Petersburg). \"ABC\" stands for its Active Ballot Club, funded by voluntary member contributions (Virginia committee ID PAC-17-00135).",
+      "funder_id": "funder-0ee4964d20",
+      "gaps_or_uncertainty": "Exact 2024-2026 itemized Virginia candidate recipients for PAC-17-00135 ($315,000) were not directly retrieved from COMET or VPAP text; no independent watchdog or Virginia civic-forum commentary specifically targeting UFCW Local 400 ABC PAC's campaign spending was surfaced.",
+      "industry": "labour-unions",
+      "kind": "union",
+      "name": "UFCW LOCAL 400 ABC PAC",
+      "news": [
+        {
+          "date": "2025-02-03",
+          "headline": "Union Kitchen settles with workers over wage theft claims",
+          "outlet": "The Washington Post",
+          "summary": "Reports on a settlement exceeding $133,000 backed by UFCW Local 400 for employees at the D.C./Virginia grocery-and-cafe chain over illegally withheld tips.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9PmbvDTD1Ty96LcyyOEIRNQjrHzA0vKEvsagpimxy2ag61BZvunufutpuBljSvL5EYmBVliH8ehWLVs2f8GsB6AG51cTwov5lq73Tt4EQCorKg0dkzgjBqiHn0fnuK3R9FswB5X8eWak5ssYgogqRDX6YO1pu_KNdVPQ_yf94EvR3yIqGmFvGq0Y="
+        },
+        {
+          "date": "2026-11",
+          "headline": "Kroger workers in Chester seek vote to remove union",
+          "outlet": "Richmond Times-Dispatch",
+          "summary": "Covers a decertification petition by a Chester, Virginia Kroger worker seeking to remove UFCW Local 400 amid union efforts to consolidate stores into a regional bargaining unit.",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBjajqWZyePIzk6XQ_M6mkjfIHcT5OSNFH5xFFBB3DVfAnHUzqPnC2cSZJqwlmn9AHtgEsMrylmtBsU3rnYVKnDGe1aPaPM6_Oyzvo9_XQHEo_RYeijP5YwqN1NYovHVIJP7TN3rp1rO-4gi-Oa91Bg7_K14tHhyZoxzOCACrDINLNHpXckaAahdi1G_aiNSiD-X5WHw3r6mjZ-A=="
+        }
+      ],
+      "own_case": "UFCW Local 400 argues that strong statutory labor standards—including Labor Peace Agreements in Virginia's retail cannabis framework, higher minimum wages, and union contracts—protect frontline retail, grocery, and food-processing workers' pay, benefits, and workplace safety.",
+      "own_case_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4kQdwZekvSXoFaGUQGONiVsv4nAH7-I4Dn6Jy05LG56d0dBM7fg7_sHBXCq5NYd5QiYATY3rEaJ6R-aQ-exQUSsWZnbCkF9eNpZJsEkR9EjNMLFhykMqt9c4=",
+      "profile": "UFCW Local 400 ABC PAC (Virginia committee ID PAC-17-00135) is the state political action committee of United Food and Commercial Workers Local 400. Funded by voluntary member contributions to its Active Ballot Club, it supports pro-labor, predominantly Democratic General Assembly and statewide candidates in Virginia.",
+      "profile_sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHajCcpf8ytZqpMef_FVt5zwGWouT06KpnCwErW5PlflAAVIwYTD5YPN3sIYclg9vGCktgcAEBKcw3i0fV_2xBd6jZ9P4o3LWv3kg9Fph_YHjm0UBXTvDsaMQuI-_puOVi67TQFkAkKnR2bYCqenwG4MpbhwQxSHl7pR_-ncNrVajr6HUqC_dBmIRCASSoOzJ_y_5azrUZMAHLN7Uzg3beyD0R4arIOBmMXWLqm",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLhDv9Py3iGigWBsod6GyLwCJjViXYomgjHaxQEAykseYzCvQuUMhSJLVScbp1ZYyjTKn_z3S79LHVzE_T0kYLEk8kyfZouzfmmZr0P39J-rIgB0_R4hAYBO-tf_ESK3nwto1OgKvN6ERIe9tuxQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH19htanzjcHq1YArP745ZJLamdyamAyzCf4vhRHeh3ydav4KeaDu9UPgpX27dUPgzlF4OwLvAgvV4PM8k8bBNpRAgxeua0BMvSlWbrSZH1lGLXRz_ngunUOqFcUO9UIsAyI1MS42msKXuvCJOAv-uOdHb37AtR805AqjM4RPWURHFyx9S8ng=="
+      ],
+      "public_debate": [],
+      "va_stakes": "UFCW Local 400 tracks and lobbies Virginia General Assembly policy on retail cannabis licensing and Labor Peace Agreements (before the Joint Commission and Cannabis Control Authority framework through 2026), minimum-wage increases (including 2024 vetoed acceleration bills and scheduled escalations toward $15/hour), unemployment insurance rules for labor disputes (such as 2026 SB 433), and labor protections affecting unionized Virginia grocery stores and food-processing plants such as Boar's Head in Jarratt and Petersburg."
+    }
+  ]
+}
