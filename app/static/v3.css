@@ -374,14 +374,20 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
   .pair { grid-template-columns: 1fr; } .pair .btn { justify-self: start; }
 }
 /* ---- New Money: bubbles of donors, every politician beside them ---- */
-.money, .nfoot { --even: #e4e7eb; --glow: #e8a200; }
+.money, .nfoot { --even: #c9aef0; --lean-D: #8fb4f5; --lean-R: #f29c98; --glow: #e8a200; }
 .money { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); height: calc(100dvh - 56px); min-height: 620px; } .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 340px; }
 .nhead { grid-column: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding: 14px 20px 10px; } .nhead > div:first-child { flex: 1 1 260px; min-width: 0; } .nhead h1 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; } .nhead .namebox { flex: 0 1 240px; }
 .ndonors { grid-area: 2 / 1; margin: 0; overflow: hidden auto; } .nfield { position: relative; margin: 16px; }
 .nbubble { position: absolute; left: 0; top: 0; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; color: var(--ink); line-height: 1.15; text-align: center; transition: opacity 0.2s, box-shadow 0.2s; }
 .nbubble > span { width: 84%; max-height: 82%; overflow: hidden; } .nbubble b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-weight: 600; } .nbubble small { display: block; font-size: 0.85em; white-space: nowrap; } .nbubble b { overflow-wrap: anywhere; } .nbubble.small > span { width: 92%; } .nbubble.small b { font-weight: 500; } .nbubble.small.glow b { -webkit-line-clamp: 2; } .nbubble.small:not(.glow) small { display: none; }
 .nbubble.closes { background: var(--panel); box-shadow: inset 0 0 0 1px var(--line-2); } .nbubble.closes > span { position: absolute; top: 7px; left: 50%; translate: -50% 0; width: 56%; max-height: none; font-size: 12px; line-height: 18px; } .nbubble.closes b { display: block; text-overflow: ellipsis; white-space: nowrap; } .nbubble.closes small { display: none; }
-.nbubble.adds, .nbubble.rest { box-shadow: inset 0 0 0 1px var(--ink-3); } .nbubble.adds b, .nbubble.rest b { font-weight: 500; }
+/* A kind of donor has a second ring inside its edge and a plus; one donor is a plain disc; "more" is dashed. */
+.nbubble small { color: inherit; } .nbubble.opens.small > span { width: 82%; }
+.nbubble i { display: block; font-size: 0.78em; font-style: normal; white-space: nowrap; } .nbubble i:empty { display: none; }
+.nbubble.opens::before { content: ''; position: absolute; inset: 4px; border: 2px solid var(--panel); border-radius: 50%; pointer-events: none; }
+.nbubble:is(.opens, .closes)::after { content: '+' / ''; position: absolute; bottom: -4px; left: 50%; translate: -50% 0; width: 18px; height: 18px; border-radius: 50%; background: var(--ink); color: var(--panel); font: 600 14px/17px var(--sans); } .nbubble.closes::after { content: '−' / ''; }
+.nbubble.adds { outline: 1.5px dashed var(--ink-2); outline-offset: -3px; background: none !important; }
+.nbubble.rest { box-shadow: inset 0 0 0 1px var(--ink-3); } .nbubble.adds b, .nbubble.rest b { font-weight: 500; }
 /* !important: the fade-in of a new bubble leaves its own opacity behind */ .nfield.aimed .nbubble:not(.closes, .me, .held, .glow) { opacity: 0.38 !important; } 
 .nbubble.me { box-shadow: 0 0 0 2px var(--canvas), 0 0 0 4px var(--ink); z-index: 1; } .nbubble.closes.me { z-index: 0; box-shadow: inset 0 0 0 2px var(--ink); } .nbubble.glow { box-shadow: 0 0 0 2px var(--glow), 0 0 20px 7px color-mix(in srgb, var(--glow) var(--g), transparent); z-index: 1; } .nbubble.closes.glow { z-index: 0; }
 .npeople { grid-area: 1 / 2 / 3 / 3; display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: 12px 20px 8px; border-left: 1px solid var(--line); background: var(--panel); }
@@ -390,10 +396,11 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .nface { display: grid; justify-items: center; align-content: start; width: var(--cell, 46px); height: calc(var(--cell, 46px) + 14px); padding: 2px 0 0; border: 0; background: none; color: var(--ink-2); } .nface .face { width: calc(var(--cell, 46px) - 8px); height: auto; aspect-ratio: 1; font-size: calc(var(--cell, 46px) / 4.4); box-shadow: 0 0 0 2px var(--ring); transition: opacity 0.2s, filter 0.2s; } .nface small { max-width: 100%; margin-top: 3px; overflow: hidden; font-size: 10px; line-height: 12px; text-overflow: ellipsis; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bare .nface { height: var(--cell); } .bare .nface .face { width: calc(var(--cell) - 5px); box-shadow: 0 0 0 1.5px var(--ring); } .bare .nface small { display: none; }
 .nwall.aimed .nface:not(.lit) .face { opacity: 0.22; filter: grayscale(1); } .nwall.aimed .nface:not(.lit) small { opacity: 0.45; } .nface:hover, .nface:focus-visible { z-index: 2; } .nface[aria-pressed=true] .face { box-shadow: 0 0 0 2px var(--ring), 0 0 0 5px var(--glow); }
-.nfoot { padding: 10px 20px 14px; border-top: 1px solid var(--line); display: grid; gap: 6px; } .nfoot .sub { max-width: 130ch; font-size: 12px; } .nfoot .wkey { white-space: normal; } .wkey .nglow { width: 12px; height: 12px; margin: 0 6px 0 4px; border-radius: 50%; background: var(--even); box-shadow: 0 0 0 1.5px var(--glow), 0 0 8px 2px var(--glow); }
+.nfoot { padding: 10px 20px 14px; border-top: 1px solid var(--line); display: grid; gap: 6px; } .nfoot .sub { max-width: 130ch; font-size: 12px; } .nfoot .wkey { margin: 0; padding: 0; white-space: normal; } .wkey :is(.nkind, .ngroup) { flex: none; width: 18px; height: 18px; border-radius: 50%; background: var(--even); } .wkey .nkind { box-shadow: inset 0 0 0 2px var(--even), inset 0 0 0 4px var(--panel); } .wkey .ngroup { margin-left: 16px; }
+.wkey .nglow { width: 12px; height: 12px; margin: 0 6px 0 4px; border-radius: 50%; background: var(--even); box-shadow: 0 0 0 1.5px var(--glow), 0 0 8px 2px var(--glow); }
 .money > .panel { grid-area: 1 / 3 / 3 / 4; position: relative; overflow-wrap: anywhere; } .money > .panel[hidden] { display: none; } .panel:focus { outline: none; } .money .close { position: sticky; top: 0; z-index: 2; display: block; width: 36px; height: 36px; margin: 0 0 0 auto; background: var(--panel); }
 .acts { display: flex; flex-wrap: wrap; gap: 8px; } .inout { display: flex; gap: 24px; color: var(--ink-2); } .inout b { font-size: 20px; color: var(--ink); }
-@media (prefers-color-scheme: dark) { .money, .nfoot { --even: #2b323b; --glow: #ffc53d; } }
+@media (prefers-color-scheme: dark) { .money, .nfoot { --even: #67509a; --lean-D: #3a6bab; --lean-R: #a34a4f; --glow: #ffc53d; } }
 @media (max-width: 1240px) { .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .money > .panel { position: fixed; inset: 56px 0 0 auto; z-index: 25; width: 340px; box-shadow: var(--shadow); } }
 @media (max-width: 900px) {
   /* The faces stay on screen while the donors scroll beneath them, so a tap on a donor shows its effect. */
@@ -401,16 +408,16 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
   .npeople { position: sticky; top: 0; z-index: 5; order: 1; padding: 8px 12px; border: 0; border-block: 1px solid var(--line); } .nbar { gap: 10px; } .nabout { height: 92px; font-size: 13px; } .nsort > span { display: none; } .nwall { flex: none; overflow: visible; }
   .nwall section { display: grid; grid-template-columns: 62px minmax(0, 1fr); padding-bottom: 5px; } .nwall h2 { height: auto; padding: 2px 0 0; font-size: 10px; line-height: 12px; } .nwall h2 span { display: block; font-weight: 500; }
   .ndonors { order: 2; overflow: visible; min-height: 420px; }
-  .money > .panel { inset: auto 0 0; width: auto; max-height: 75dvh; padding-top: 14px; border: 1px solid var(--line-2); border-radius: 14px 14px 0 0; }
+  .money > .panel { inset: auto 0 0; width: auto; max-height: 42dvh; padding-top: 14px; border: 1px solid var(--line-2); border-radius: 14px 14px 0 0; }
 }
 /* ---- Who funds whom: blocks, arcs, map ---- */
-.wpage { --even: #e4e7eb; display: flex; flex-direction: column; min-height: max(660px, calc(100dvh - 56px)); }
-@media (prefers-color-scheme: dark) { .wpage { --even: #2b323b; } }
+.wpage { --even: #c9aef0; --lean-D: #8fb4f5; --lean-R: #f29c98; display: flex; flex-direction: column; min-height: max(660px, calc(100dvh - 56px)); }
+@media (prefers-color-scheme: dark) { .wpage { --even: #67509a; --lean-D: #3a6bab; --lean-R: #a34a4f; } }
 .wtop { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 10px 32px; padding: 14px 24px 12px; } .wtop > div:first-child { flex: 1 1 420px; min-width: 0; }
 .wtop h1 { margin-top: 6px; font-size: clamp(22px, 2.4vw, 32px); line-height: 1.15; font-weight: 600; letter-spacing: -0.025em; text-wrap: balance; } .answer { margin-top: 4px; font-size: 15px; color: var(--ink-2); max-width: 90ch; }
 .wtools { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; } .wtools .namebox { width: 260px; } .wviews { display: flex; gap: 6px; } .wviews [aria-current] { background: var(--ink); border-color: var(--ink); color: var(--panel); }
 .wfoot { display: flex; align-items: center; gap: 8px 24px; min-height: 40px; padding: 6px 24px; border-top: 1px solid var(--line); background: var(--panel); } .wtip { flex: 1; min-width: 0; font-weight: 500; }
-.wkey { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); white-space: nowrap; } .wkey i { width: 96px; height: 10px; border-radius: 3px; background: linear-gradient(to right in oklab, color-mix(in oklab, var(--R) 48%, var(--even)), var(--even), color-mix(in oklab, var(--D) 48%, var(--even))); }
+.wkey { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); white-space: nowrap; } .wkey i { width: 96px; height: 10px; border-radius: 3px; background: linear-gradient(to right in oklab, var(--lean-R), var(--even), var(--lean-D)); }
 .wnote { padding: 10px 24px 14px; border-top: 1px solid var(--line); } .wnote .sub { max-width: 130ch; font-size: 12px; } .wnote .source { max-width: 130ch; }
 .wblocks { position: relative; flex: 1; min-height: 420px; margin: 0 24px 8px; overflow: hidden; }
 .wtile, .wkind { position: absolute; overflow: hidden; color: var(--ink); } .wtile { border-radius: 3px; line-height: 1.2; } .wtile:hover, .wkind:hover { text-decoration: none; } a.wtile:hover, a.wtile:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; border-radius: 3px; }

@@ -653,6 +653,7 @@ Decided since (the user, 2026-12-20):
     Candidates who lost go in a different view (the user, later that day); today that is the Politicians page. People who ran for the legislature and hold no seat, and local candidates, are left out of it.
   - 2026-12-22, Who funds whom (the user: "I would like you to try these, new tab please"): New Money was found clunky, so a second trial tab opens on blocks sized by dollars, shows one name at a time on two arcs, and maps politicians by shared donors. The older money tabs stay until the user picks.
   - 2026-12-22, New Money rebuilt to the user's design: no lines or Sankey; donors are bubbles that open from kind to donor; every politician always shown, sorted by default by what the pointed-at donor gave them (or by name); the bubbles it paid glow; "show more" at every level of donors, never for politicians; a motion library for the moves (the user asked for one, so Motion is a dependency).
+  - 2026-12-22, New Money (the user): party colour runs red to purple to blue, never grey in the middle; a kind of donor must look different from one donor (inner ring and a plus); clicking a donor or a politician opens the profile at once.
   - Two raters for each of the next runs: spending categories, industry list and PAC labels, re-checking the 240
     funder merges made from names alone, and shown names for the 828 individual donors.
   - Sites approved: law.lis.virginia.gov and eight news sites (Virginia Mercury, Cardinal News, VPM, Richmond

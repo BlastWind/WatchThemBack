@@ -145,8 +145,8 @@ const loadMotion = (): Promise<typeof MotionLib | null> => motion ??= new Promis
   tag.onload = () => done((globalThis as unknown as { Motion?: typeof MotionLib }).Motion || null); tag.onerror = () => { motion = null; done(null); };
   document.head.append(tag);
 });
-/** Blue the more went to Democrats, red the more went to Republicans, grey for an even split. */
-export const tint = (toD: Dollars, all: Dollars): string => { const t = all ? 2 * toD / all - 1 : 0; return `color-mix(in oklab, var(${t > 0 ? '--D' : '--R'}) ${(48 * Math.abs(t)).toFixed(0)}%, var(--even))`; };
+/** Blue the more went to Democrats, red the more went to Republicans, purple for an even split. */
+export const tint = (toD: Dollars, all: Dollars): string => { const t = all ? 2 * toD / all - 1 : 0; return `color-mix(in oklab, var(${t > 0 ? '--lean-D' : '--lean-R'}) ${(100 * Math.abs(t)).toFixed(0)}%, var(--even))`; };
 export const surname = (p: Person): string => p.name.replace(/,.*$/, '').split(' ').at(-1)!;
 
 export async function money(arg: string): Promise<View> {
@@ -249,9 +249,11 @@ export async function money(arg: string): Promise<View> {
     if (b?.does === 'opens') { opened.set(kind, FIRST); pin = key; }
     else if (b?.does === 'closes') { opened.delete(kind); if (pin === key || !seenPinned()) pin = ''; }
     else if (b?.does === 'adds') { if (kind) opened.set(kind, opened.get(kind)! + MORE); else shownKinds += MORE; }
-    else pin = key === pin ? '' : key;
+    else pin = key;
     if (b && b.does !== 'pins') draw();
     settle();
+    const e = b && b.does !== 'pins' ? null : focusOf(pin).entity; // a group or a politician opens its profile at once; a kind opens its bubble
+    if (pin && e) profile(e); else if (!b || b.does !== 'adds') { turn++; panel.hidden = true; }
     status.textContent = b?.does === 'adds' ? 'More names shown.' : b?.does === 'opens' ? b.name + ' opened.' : pin ? about.firstElementChild!.textContent! : '';
   }
   const seenPinned = (): boolean => !pin.startsWith('d:') || !!givers.get(pin.slice(2)) && seenIn()(givers.get(pin.slice(2))!) === pin;
@@ -278,14 +280,14 @@ export async function money(arg: string): Promise<View> {
     circles = placed.circles; drawn = new Map(flat_.map(b => [b.key, b])); field.style.height = placed.height + 'px';
     for (const [key, el] of [...elements]) if (!drawn.has(key)) { elements.delete(key); el.inert = true; if (lib && !still.matches) lib.animate(el, { opacity: 0, scale: 0.4 }, { duration: 0.18 }).then(() => el.remove()); else el.remove(); }
     for (const b of flat_) {
-      const had = elements.get(b.key), el = had || h('button', { type: 'button', 'data-key': b.key, onclick: () => choose(b.key) }, h('span', null, h('b', null, ''), h('small', { class: 'mono' }, '')));
+      const had = elements.get(b.key), el = had || h('button', { type: 'button', 'data-key': b.key, onclick: () => choose(b.key) }, h('span', null, h('b', null, ''), h('small', { class: 'mono' }, ''), h('i', null, '')));
       const c = circles.get(b.key)!, start = before.get(holder.get(b.key) || '') || c, to = { x: c.x - c.r, y: c.y - c.r, width: 2 * c.r, height: 2 * c.r };
       elements.set(b.key, el);
       el.className = 'nbubble ' + b.does + (b.key === kindKey(REST) ? ' rest' : '') + (c.r < 34 ? ' small' : '');
       el.title = label(b); el.setAttribute('aria-label', label(b)); if (b.does === 'opens' || b.does === 'closes') el.setAttribute('aria-expanded', String(b.does === 'closes'));
-      el.querySelector('b')!.textContent = b.name;
+      el.querySelector('b')!.textContent = b.name; el.querySelector('i')!.textContent = b.does === 'opens' && c.r >= 40 ? plural(b.group.length, 'donor') : '';
       el.style.background = b.does === 'closes' ? '' : tint(sums(new Map([...b.to].filter(([id]) => person.get(id)?.party === 'D'))), b.amount);
-      el.style.fontSize = Math.max(8, Math.min(20, Math.max(10, c.r / 4.6), 1.8 * c.r / (0.62 * Math.max(...b.name.split(/[\s-]+/).map(w => w.length))))).toFixed(1) + 'px';
+      el.style.fontSize = Math.max(b.does === 'opens' ? 7.5 : 8, Math.min(20, Math.max(10, c.r / 4.6), 1.8 * (c.r - (b.does === 'opens' ? 6 : 0)) / (0.62 * Math.max(...b.name.split(/[\s-]+/).map(w => w.length))))).toFixed(1) + 'px';
       if (!lib || still.matches || !before.size) Object.assign(el.style, { transform: `translate(${to.x}px, ${to.y}px)`, width: to.width + 'px', height: to.height + 'px' });
       if (lib && before.size && !still.matches) lib.animate(el, had ? to : { x: [start.x - 6, to.x], y: [start.y - 6, to.y], width: [12, to.width], height: [12, to.height], opacity: [0, 1] }, spring);
       else if (lib) lib.animate(el, to, { duration: 0 });
@@ -306,6 +308,8 @@ export async function money(arg: string): Promise<View> {
   async function profile(e: Entity): Promise<void> {
     const mine = ++turn;
     panel.hidden = false;
+    const people = wall.parentElement!;
+    if (matchMedia('(max-width: 900px)').matches && people.getBoundingClientRect().top > 0) scrollTo({ top: scrollY + people.getBoundingClientRect().top, behavior: still.matches ? 'auto' : 'smooth' }); // a phone's sheet covers the lower half, so the faces go to the top
     panel.replaceChildren(closer(), h('p', { class: 'sub' }, 'Loading…'));
     const open = (to: Entity): void => { reveal(idOf(to)); profile(to); };
     const view = await (e.tag === 'member' ? memberProfile(e.m, net!, '', open) : e.tag === 'statewide' ? statewideProfile(e.p, net!, '', open, personOf) : e.tag === 'name' ? nameProfile(e.id, e.name, net!, '', open, personOf) : Promise.resolve(industryProfile(e, g, wide))).catch((): Kid => h('p', null, 'The profile could not be loaded. Close this and try again.'));
@@ -317,7 +321,7 @@ export async function money(arg: string): Promise<View> {
 
   const keyAt = (e: Event): Key => (e.target as Element).closest<HTMLElement>('[data-key]')?.dataset.key || '';
   const body = h('div', { class: 'money' }, h('header', { class: 'nhead' }, h('div', null, h('h1', { tabindex: -1 }, 'New Money'), h('p', { class: 'sub' }, 'Donors, and everyone in office they gave to. Open a kind of donor to see who is in it.')),
-      nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (n && !reveal(n.id)) { choose(''); profile({ tag: 'name', id: n.id, name: n.name }); } })),
+      nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (!n) return; if (reveal(n.id)) profile(focusOf(pin).entity!); else { choose(''); profile({ tag: 'name', id: n.id, name: n.name }); } })),
     donors, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, about, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter)), wall), panel, status);
   for (const pane of [field, wall]) {
     pane.addEventListener('pointerover', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet) aim(keyAt(e)); });
@@ -341,6 +345,6 @@ export async function money(arg: string): Promise<View> {
     if (missing) about.prepend(h('p', null, 'That name has no place on this page, so here is everyone.'));
   });
   watch.observe(donors); watch.observe(wall); // not the page: a profile opening beside them changes only these
-  return { title: 'New Money', wide: true, body: h('div', null, body, h('div', { class: 'nfoot' }, h('p', { class: 'wkey' }, h('span', null, 'Money went to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats')), h('p', { class: 'wkey' }, h('i', { class: 'nglow', 'aria-hidden': 'true' }), h('span', null, 'Was paid by, or gave to, what you point at; brighter is more')),
+  return { title: 'New Money', wide: true, body: h('div', null, body, h('div', { class: 'nfoot' }, h('p', { class: 'wkey' }, h('i', { class: 'nkind', 'aria-hidden': 'true' }), h('span', null, 'A kind of donor: click to open it'), h('i', { class: 'ngroup', 'aria-hidden': 'true' }), h('span', null, 'One donor: click for its profile')), h('p', { class: 'wkey' }, h('span', null, 'Money went to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats')), h('p', { class: 'wkey' }, h('i', { class: 'nglow', 'aria-hidden': 'true' }), h('span', null, 'Was paid by, or gave to, what you point at; brighter is more')),
     h('p', { class: 'sub' }, 'A bubble’s area is its dollars; the smallest are drawn larger so they can be read and tapped. Named donors are those among some politician’s 25 largest. Some groups are counted together with their own PAC. Payments between bubbles are counted where two names total ' + usd(net.graph.floor) + ' or more. ' + NOTE + ' Kinds are what each group openly is, set by AI raters and mostly not checked by a person. Only people who won their seat are shown; ', link(govHref('politicians'), 'the others are here'), '.'), sourcePayments(net.graph))) };
 }
