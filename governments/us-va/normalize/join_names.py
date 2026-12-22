@@ -6,6 +6,7 @@
     python3 -I governments/us-va/normalize/join_names.py items      what the raters read -> items.csv, blind.csv (raters/raters.py prep)
     python3 -I governments/us-va/normalize/join_names.py settle     rulings to the ledger, the rest to the decision page
     python3 -I governments/us-va/normalize/join_names.py closed     committees that were closed or idle when the gifts were made -> closed.csv, and the open questions say so
+    python3 -I governments/us-va/normalize/join_names.py apply      the user's answers on the decision page -> the ledger and the families
 Reads the filings and app/trackva.db; writes no table. The method and its weak points: data/money/join_names/METHOD.md.
 """
 import csv, json, os, sqlite3, sys
@@ -419,6 +420,70 @@ def families_from(kin, rows):
     return list({(x["id_a"], x["id_b"]): x for x in out}.values())
 
 
+def place(ties, same, member):
+    """{id: family}, for new ties [(a, b, family to make if there is none)]. A group that hangs together with a member of a family joins
+    that one. same: pairs in force; member: {id: family} in force. Fails if a tie would chain two families."""
+    root = components(list(same) + [(a, b) for a, b, _ in ties] + [(i, f) for i, f in member.items()])
+    fams = defaultdict(set)
+    for f in member.values():
+        fams[root[f]].add(f)
+    for a, _, _ in ties:
+        assert len(fams[root[a]]) < 2, f"{a} would chain two families: {fams[root[a]]}"
+    out = {}
+    for a, b, made in ties:
+        fam = next(iter(fams[root[a]]), None) or made
+        fams[root[a]].add(fam)
+        out |= {a: fam, b: fam}
+    return out
+
+
+assert place([("a", "c", "f1"), ("d", "c", "f2")], [("a", "a2")], {}) == {"a": "f1", "c": "f1", "d": "f1"}
+assert place([("a", "c", "new")], [("a", "a2")], {"a2": "old"}) == {"a": "old", "c": "old"}
+
+
+def apply():
+    answers = json.loads((DECIDE / "answers.json").read_text())
+    q = {i["id"]: i for i in json.loads((DECIDE / "queues/1-names.json").read_text())["items"]}
+    held, src = LG.load(LG.path(W)), "data/decide/2026-12-22-names/answers.json "
+    rows, ties, about, names = [], [], {}, {}
+    for k, v in answers.items():
+        if not k.startswith("join_") or not v.get("value"):
+            continue
+        a, b = k.removeprefix("join_").split("_", 1)
+        line = {x["k"]: x["v"] for x in q[k]["lines"]}
+        # say truthfully who decided: a click, the agent's suggestion taken, or the user's rule
+        who = "user took the agent's suggestion" if v["note"].startswith("took the agent") else "follows from the user's rule" if v["note"].startswith("follows from") else "Claude, asked by the user to decide" if v["note"].startswith("decided by Claude") else "user"
+        basis = f"{v['value']} ({who}, decision page, {TODAY}): {q[k]['lines'][0]['v']} / {q[k]['lines'][1]['v']}. {v['note']}"[:600]
+        kind = "committee" if b.startswith("va-cf-") else "funder"
+        if v["value"] == "related":
+            ties.append((a, b, "fam-" + L.name_hash("family", a)))
+            names[ties[-1][2]] = next(o["sub"] for o in q[k]["options"] if o["value"] == "related").split("\u201c")[1].rstrip("\u201d")
+            about |= {a: (who, basis, k), b: (who, basis, k)}
+        else:
+            rows.append({"entity": kind, "relation": v["value"], "id_a": a, "id_b": b, "decided_by": who, "basis": basis, "source": src + k})
+    same = [(x["id_a"], x["id_b"]) for e in ("funder", "committee") for x in LG.current(held + [{"n": "", **x} for x in rows], e).values() if x["relation"] == "same"]
+    member, reg = LG.families(held), json.loads(N.FAMILIES.read_text())
+    known, new = {f["id"]: f for f in reg["families"]}, place(ties, same, member)
+    for i, fam in new.items():
+        if fam not in known:
+            known[fam] = {"id": fam, "name": names[fam], "status": "in use, name not yet seen by the user", "decided_by": "a rater's wording", "source": src + about[i][2]}
+            reg["families"].append(known[fam])
+        if member.get(i) != fam:
+            rows.append({"entity": "committee" if i.startswith("va-cf-") else "funder", "relation": "related", "id_a": i, "id_b": fam, "decided_by": about[i][0], "basis": about[i][1], "source": src + about[i][2]})
+    if answers.get("rule_family_names", {}).get("value") == "use":
+        seen = next(x["v"] for x in q["rule_family_names"]["lines"] if x["k"] == "Names").split("; ")
+        for f in reg["families"]:
+            if f["name"] in seen:
+                f["status"], f["decided_by"] = "approved", "user accepted a rater's wording"
+    trial = held + [{"n": "", "detail": "", **x} for x in rows]
+    for e in ("funder", "committee"):
+        LG.groups(trial, e)  # fails, before anything is written, on a "different" pair that "same" rulings join
+    LG.families(trial)
+    n = record(rows)
+    N.FAMILIES.write_text(json.dumps(reg, indent=1, ensure_ascii=False) + "\n")
+    print(n, "new rulings:", dict(Counter((x["relation"], x["decided_by"]) for x in rows)), "|", len(reg["families"]), "families")
+
+
 def questions(ask, answers):
     usd = lambda x: f"${float(x):,.0f}"
     reg = json.loads(N.FAMILIES.read_text())["families"]
@@ -460,4 +525,4 @@ def questions(ask, answers):
 
 
 if __name__ == "__main__" and len(sys.argv) > 1:  # with no command, only the checks above run
-    {f.__name__: f for f in (evidence, queries, urls, items, closed, settle)}[sys.argv[1]]()
+    {f.__name__: f for f in (evidence, queries, urls, items, closed, settle, apply)}[sys.argv[1]]()

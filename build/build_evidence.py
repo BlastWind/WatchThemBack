@@ -3,7 +3,7 @@
 Reads data/evidence/<government>/{funders,members}/published.json (raters/verify.py writes them: only claims whose quote
 code found in a page we opened and the checker accepted) -> app/static/data/<government>/evidence.json.
 """
-import json, sys
+import csv, json, sys
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
@@ -18,10 +18,27 @@ def page(funders, members):
 assert page({"f": {"who": [1], "money": [2], "did": [3]}}, {}) == {"funders": {"f": {"who": [1, 2], "did": [3]}}, "members": {}}
 
 
+def add(d, rows, texts):
+    """Claims read off a page outside a rater run (added.csv), put first. A quote must be on the saved page when we have it."""
+    for r in rows:
+        assert r["quote"] and (r["url"] not in texts or r["quote"] in texts[r["url"]]), f"quote not on the page: {r['url']}"
+        if r["kind"] == "members":
+            d["members"].setdefault(r["id"], []).insert(0, {k: r[k] for k in ("date", "outlet", "headline", "url", "about")} | {"summary": r["text"]})
+            d["members"][r["id"]].sort(key=lambda a: a["date"], reverse=True)
+        else:
+            d["funders"][r["id"]].setdefault(r["blank"], []).insert(0, {k: r[k] for k in ("text", "url", "outlet", "date")})
+    return d
+
+
 def main():
     gov = sys.argv[1] if len(sys.argv) > 1 else "us-va"
     read = lambda kind: json.loads((W / "data/evidence" / gov / kind / "published.json").read_text(encoding="utf-8"))
-    d = page(read("funders"), read("members"))
+    E, funders = W / "data/evidence" / gov, read("funders")
+    rows = lambda p: list(csv.DictReader(p.open(encoding="utf-8", newline=""))) if p.exists() else []
+    old = {(r["id"], r["text"]) for r in rows(E / "funders/out_of_date.csv")}  # totals the filings no longer show (evidence_inputs.py recheck)
+    d = page({k: {b: [c for c in v if (k, c["text"]) not in old] if isinstance(v, list) else v for b, v in f.items()} for k, f in funders.items()}, read("members"))
+    saved = {r["url"]: E / "pages/text" / r["file"] for r in rows(E / "pages/index.csv") if r["file"]}
+    d = add(d, rows(E / "added.csv"), {u: p.read_text(encoding="utf-8") for u, p in saved.items() if p.exists()})
     items = [c for f in d["funders"].values() for v in f.values() if isinstance(v, list) for c in v] + [a for v in d["members"].values() for a in v]
     assert all(c["url"].startswith(("https://", "http://")) for c in items), "a claim without a web address"
     (W / "app/static/data" / gov / "evidence.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")

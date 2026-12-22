@@ -250,7 +250,28 @@ def members(con):
     print(len(rows), "members;", sum(1 for r in rows if news[r["id"]]), "with an article already found")
 
 
+TOTALS = re.compile(r"(Gave \$|To .+ \(.+\): \$|Besides that, )")
+
+
+def recheck(con):
+    """Published claims quoting a total of the state's record that merges or splits have since changed -> funders/out_of_date.csv,
+    which build/build_evidence.py leaves off the site. The claims file itself stays as it was made."""
+    claims = [c for c in csv.DictReader(open(OUT / "funders/claims.csv", encoding="utf-8", newline="")) if c["status"] == "published" and TOTALS.match(c["quote"])]
+    spell = defaultdict(set)
+    for fid, name in con.execute("SELECT id, name FROM names WHERE kind = 'funder'"):
+        spell[fid].add(name)
+    ask = {c["id"] for c in claims}
+    gifts = all_gifts({L.norm_org(n): fid for fid in ask for n in spell[fid]})
+    now = {fid: "\n".join(recipient_lines(gifts.get(fid, []), {L.norm_org(n) for n in spell[fid]})) for fid in ask}
+    line = lambda q: " ".join(q.split(" | ")[0].split()).rstrip(". ")
+    old = [c for c in claims if line(c["quote"]) not in " ".join(now[c["id"]].split())]
+    write_csv(OUT / "funders/out_of_date.csv", ["id", "text", "quote"], [{k: c[k] for k in ("id", "text", "quote")} for c in old])
+    print(len(old), "of", len(claims), "claims quote a total that has changed, about", len({c["id"] for c in old}), "funders")
+
+
 if __name__ == "__main__":
     con = sqlite3.connect(f"file:{M.DB}?mode=ro", uri=True)
+    if sys.argv[1:] == ["recheck"]:
+        sys.exit(recheck(con))
     funders(con)
     members(con)

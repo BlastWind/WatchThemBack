@@ -30,7 +30,7 @@ def face_value(tags, rows):
     """The tags with every group judged at face value replaced, or taken away where no label was settled."""
     judged = {r["funder_id"] for r in rows}
     return {k: t for k, t in tags.items() if k not in judged} | {
-        r["funder_id"]: {"funder_id": r["funder_id"], "industry": r["industry"], "kind": r["kind"], "behind": r["what"], "decided_by": "two raters agreeing",
+        r["funder_id"]: {"funder_id": r["funder_id"], "industry": r["industry"], "kind": r["kind"], "behind": r["what"], "decided_by": r.get("decided_by") or "two raters agreeing",
                          "basis": "data/money/industry/face_2026-12-22/labels.csv", "source": r["source"]} for r in rows if r["status"] == "applied"}
 
 

@@ -24,7 +24,9 @@ Donor-to-donor pairs that differ by more than an abbreviation, and pairs under $
 runs against the database as it was before the merges; run later, it lists fewer pairs.
 
 Not yet consistent: for 41 family members (a group and its PAC), a merge ruled before families existed still counts both under one
-funder. Their funder page says so; Money paths keeps the two apart. Undoing those merges is the user's ruling.
+funder. Their funder page says so; Money paths keeps the two apart. Asked by the user to decide (2026-12-22), Claude tried to undo
+those merges in the ledger and left them: in 32 of 34 groups one donor id already holds both "X" and "X PAC", because `norm_org`
+drops the word PAC. Parting them means keeping PAC in the donor key, which changes donor ids across the site.
 
 ## Closed or idle committees (the user, 2026-12-22)
 
@@ -34,3 +36,10 @@ gifts, so the pair is never merged. It rules out "same" only: a closed committee
 ("Nick for Roanoke" and "Nick Hagen for Roanoke"). Found 2026-12-22: 9 of 222 pairs (`closed.csv`), none of them merged;
 the 5 still open say so on the decision page and no longer offer "same". Weak point: gifts are dated by the receiving
 committees, and the span is that of the donor's whole group of spellings.
+
+## The open pairs, decided by Claude (2026-12-22)
+
+The user asked Claude to decide what was left open. `join_names.py apply` reads the answers, notes included, into the ledger; those rows say
+"Claude, asked by the user to decide", never "user". Of 49 open pairs, 14 are the same (a typing slip, a middle initial, an office added,
+or at least half the gifts in the committee's own reports), 18 related, 1 different; 16 stay apart because the filings and pages leave
+them open. No second reader checked these.

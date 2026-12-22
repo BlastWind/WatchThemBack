@@ -40,7 +40,14 @@
     "date": "2023-07-11"
    }
   ],
-  "other_side": [],
+  "other_side": [
+   {
+    "text": "Its critic, the Thomas Jefferson Institute for Public Policy, says some of its proposals are industry rent-seeking.",
+    "url": "https://www.thomasjeffersoninst.org/behind-the-rallies-slogans-and-rhetoric-clean-virginia-pushes-its-energy-agenda-with-voters/",
+    "outlet": "Thomas Jefferson Institute",
+    "date": "2025-10-19"
+   }
+  ],
   "own_case": [
    {
     "text": "Clean Virginia urges lawmakers to modernize utility regulation and invest in fuel-free power to cut bills in southwestern Virginia, its November 2025 release says.",
@@ -495,7 +502,14 @@
    }
   ],
   "dispute": [],
-  "other_side": [],
+  "other_side": [
+   {
+    "text": "RAGA's executive director, Adam Piper, said DAGA stayed silent for five days about Jay Jones's texts.",
+    "url": "https://www.legalnewsline.com/state-ags-and-supreme-courts/dem-gop-ag-groups-trade-barbs-about-abhorrent-jones-texts/article_1f46cbb9-aca6-4a35-9a6f-de703c4f3864.html",
+    "outlet": "Legal Newsline",
+    "date": "2025-10-08"
+   }
+  ],
   "own_case": [
    {
     "text": "DAGA's June 2025 statement said Jay Jones is a committed public servant who has always put his constituents and their rights first.",
@@ -820,7 +834,14 @@
    }
   ],
   "dispute": [],
-  "other_side": [],
+  "other_side": [
+   {
+    "text": "New Lines Magazine reports that some progressive commentators criticized the PAC's Mississippi ad about China as racist and xenophobic.",
+    "url": "https://newlinesmag.com/running-notes/why-are-some-democrats-attacking-republicans-for-being-too-soft-on-china/",
+    "outlet": "New Lines Magazine",
+    "date": "2026-10-30"
+   }
+  ],
   "own_case": [
    {
     "text": "On its website, Government That Works PAC says it is committed to supporting leaders with the independence to break with their own party.",
@@ -933,7 +954,14 @@
     "date": "2025-05-06"
    }
   ],
-  "other_side": [],
+  "other_side": [
+   {
+    "text": "Republican lieutenant governor nominee John Reid said Youngkin called him on the PAC's behalf to suggest he step out of the race.",
+    "url": "https://tippinsights.com/can-virginia-gop-overcome-controversy-to-maintain-control-in-november/",
+    "outlet": "Tippinsights",
+    "date": "2025-05-06"
+   }
+  ],
   "own_case": [
    {
     "text": "In a sworn affidavit, Moran said he was simply communicating advice to Reid to step out of the race out of concern for the candidate.",
@@ -1197,6 +1225,12 @@
    }
   ],
   "money": [
+   {
+    "text": "InfluenceWatch says its VoteVets Action Fund arm has been characterized as a dark-money group because it did not disclose its donors.",
+    "url": "https://www.influencewatch.org/non-profit/votevets-action-fund/",
+    "outlet": "Influence Watch",
+    "date": "2026-07-13"
+   },
    {
     "text": "The FEC committee page for VoteVets lists $13,173,745.07 in total individual contributions.",
     "url": "https://www.fec.gov/data/committee/C00418897/",
@@ -1533,7 +1567,14 @@
    }
   ],
   "dispute": [],
-  "other_side": [],
+  "other_side": [
+   {
+    "text": "InfluenceWatch says the Strategic Victory Fund does not disclose its donors and has been labeled 'dark money'.",
+    "url": "https://www.influencewatch.org/political-party/the-strategic-victory-fund/",
+    "outlet": "Influence Watch",
+    "date": "2026-04-27"
+   }
+  ],
   "own_case": [
    {
     "text": "The fund's website says that since its founding in 2017 it has mobilized resources in a range of states.",
@@ -2113,7 +2154,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "After the governor vetoed the two bills on 2026-05-14, AFSCME's president publicly accused her of breaking a campaign promise on collective bargaining.",
+    "url": "https://afscme.org/press/releases/gov-spanberger-has-broken-the-promise-she-made-to-virginia/",
+    "outlet": "AFSCME",
+    "date": "2026-05-14"
+   }
+  ],
   "other_side": [
    {
     "text": "Virginia Republicans welcomed the veto and warned that the government would pass the cost of collective bargaining on to taxpayers.",
@@ -2470,6 +2518,12 @@
   "dispute": [
    {
     "text": "Appalachian Power has a proposed settlement of its 2026 rate request, under which residential base rates would not rise next year, pending SCC approval.",
+    "url": "https://virginiafreepress.com/appalachian-power-company-stakeholders-agree-on-no-increase-in-base-rates/",
+    "outlet": "Virginia Free Press",
+    "date": "2026-10-19"
+   },
+   {
+    "text": "Still to be litigated at the SCC: allegations that Appalachian Power overpaid another arm of its parent, American Electric Power, for Ohio Valley power.",
     "url": "https://virginiafreepress.com/appalachian-power-company-stakeholders-agree-on-no-increase-in-base-rates/",
     "outlet": "Virginia Free Press",
     "date": "2026-10-19"
@@ -2965,7 +3019,14 @@
     "date": "2026-07-02"
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "Settled in 2020: its Virginia shipbuilding division agreed to a $3.5 million deal with the federal contract watchdog over claims of race bias in craftwork hiring.",
+    "url": "https://www.law360.com/articles/1320770/shipbuilder-settles-ofccp-race-bias-probe-for-3-5m",
+    "outlet": "Law360",
+    "date": "2020-10-19"
+   }
+  ],
   "other_side": [
    {
     "text": "Project On Government Oversight, a defense watchdog, says Huntington Ingalls is among the main beneficiaries of the Pentagon's $1.5 trillion budget request.",
@@ -3315,7 +3376,14 @@
     "date": "2026-04-27"
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "Freedom Virginia said Gov. Spanberger 'sold out to Big Pharma' in a statement on the day she vetoed the prescription drug board bill.",
+    "url": "https://cardinalnews.org/2026/05/19/governor-vetoes-legislation-to-create-prescription-drug-board/",
+    "outlet": "Cardinal News",
+    "date": "2026-05-19"
+   }
+  ],
   "other_side": [
    {
     "text": "Gov. Abigail Spanberger, who vetoed the 2026 board bill, said such boards are expensive and ineffective.",
@@ -3330,6 +3398,12 @@
     "url": "https://freedomva.org/freedom-virginia-2026-affordability-scorecard/",
     "outlet": "Freedom Virginia - Working Towards a Better Virginia",
     "date": "2026-07-09"
+   },
+   {
+    "text": "Freedom Virginia said in a statement that Gov. Spanberger sold out to 'Big Pharma' and abandoned hard-working Virginians.",
+    "url": "https://cardinalnews.org/2026/05/19/governor-vetoes-legislation-to-create-prescription-drug-board/",
+    "outlet": "Cardinal News",
+    "date": "2026-05-19"
    }
   ],
   "industry": "multi-issue",
@@ -3456,7 +3530,14 @@
     "date": "2026-04-04"
    }
   ],
-  "own_case": [],
+  "own_case": [
+   {
+    "text": "Capital One denies any wrongdoing in the 360 Savings case, CBS News reports.",
+    "url": "https://www.cbsnews.com/news/capital-one-settlement-425-million-claim-how-much-will-you-get/",
+    "outlet": "CBS News",
+    "date": "2026-04-23"
+   }
+  ],
   "industry": "finance-insurance",
   "checked_by": "one writer and one blind checker (Haiku); every quote found by code in the saved page",
   "date": "2026-12-22"
@@ -3591,7 +3672,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "Strauss Borrelli PLLC, a law firm, says it is investigating PMI US Corporate Services Inc. over a potential mass layoff in Richmond, Virginia.",
+    "url": "https://straussborrelli.com/2026/02/03/philip-morris-international-warn-act-investigation/",
+    "outlet": "Strauss Borrelli PLLC -",
+    "date": "2026-02-03"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -3714,7 +3802,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "A former case manager alleged sexual harassment and discrimination at the firm, according to a 2009 ABA Journal report.",
+    "url": "https://www.abajournal.com/news/article/bias_complaint_against_williams_mullen_alleges_cucumber_prank",
+    "outlet": "ABA Journal",
+    "date": "2009-11-12"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -3878,6 +3973,12 @@
     "url": "https://www.whro.org/environment/2025-08-15/chesapeake-residents-continue-to-fight-proposed-natural-gas-facility",
     "outlet": "WHRO",
     "date": "2025-08-15"
+   },
+   {
+    "text": "An attorney for the Southern Environmental Law Center said the rate increase is flatly inconsistent with the Environmental Justice Act.",
+    "url": "https://www.selc.org/press-release/virginia-natural-gas-rate-hike-approved-despite-disproportionate-harm-to-low-income-ratepayers/",
+    "outlet": "Southern Environmental Law Center",
+    "date": "2025-12-19"
    }
   ],
   "own_case": [
@@ -4113,7 +4214,14 @@
    }
   ],
   "dispute": [],
-  "other_side": [],
+  "other_side": [
+   {
+    "text": "Checks and Balances Project, an investigative watchdog blog, said in 2021 that Sentara used the certificate-of-need process to try to stop a rival opening a heart surgery center.",
+    "url": "https://checksandbalancesproject.org/virginia-copn-process-needs-a-road-map/",
+    "outlet": "Checks and Balances Project",
+    "date": "2021-03-31"
+   }
+  ],
   "own_case": [
    {
     "text": "Sentara's chief executive, Dennis Matheis, says the goal of the hospital weapons law is to protect patients, visitors and colleagues from violence.",
@@ -4269,8 +4377,22 @@
     "date": ""
    }
   ],
-  "dispute": [],
-  "other_side": [],
+  "dispute": [
+   {
+    "text": "In 2012 a Virginia court reversed the Medicaid agency's final decision against American Healthcare, L.L.C., a nursing-home chain, and sent the case back for reimbursement.",
+    "url": "https://law.co/app/cases/5762216/american-healthcare-l-l-c-v-department-of-medical-assistance-services-and-gregg-",
+    "outlet": "American Healthcare, L.L.C. v. Department of Medical Assistance Services and Gregg A. Pane, Director",
+    "date": "2012-01-09"
+   }
+  ],
+  "other_side": [
+   {
+    "text": "Victoria Jackson, a CNA and long-term care advocate, says the three lobbyists on nursing home policy, one for American HealthCare, are advocating for impunity, not residents.",
+    "url": "https://www.change.org/p/revoke-harrisonburg-health-and-rehabilitation-s-license-to-operate-protect-our-elderly/u/33411261",
+    "outlet": "Change.org",
+    "date": "2025-04-08"
+   }
+  ],
   "own_case": [
    {
     "text": "Nursing News reports that American Healthcare's COO, Brad Dalton, supports a staffing standard with provider support.",
@@ -4385,6 +4507,12 @@
     "url": "https://cardinalnews.org/2026/02/11/tech-briefs-fcc-rules-for-comcast-against-appalachian-power-in-broadband-related-utility-pole-dispute/",
     "outlet": "Cardinal News",
     "date": "2026-02-11"
+   },
+   {
+    "text": "Comcast has since filed a second FCC complaint, reported in July 2026, saying Appalachian Power (APCO) kept imposing charges that conflict with the February ruling.",
+    "url": "https://www.fierce-network.com/broadband/comcast-att-duke-it-out-utilities-over-pole-attachments",
+    "outlet": "Fierce Network",
+    "date": "2026-07-15"
    }
   ],
   "other_side": [
@@ -4822,7 +4950,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "In February 2020 Anheuser-Busch Companies, LLC filed a federal complaint against four railroads, according to the court docket.",
+    "url": "https://www.pacermonitor.com/public/case/32125002/AnheuserBusch,_LLC_et_al_v_BNSF_Railway_Company_et_al",
+    "outlet": "PacerMonitor",
+    "date": "2020-02-01"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -4998,7 +5133,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "A Washington complaint alleged the PAC failed to timely and accurately report legal expenses.",
+    "url": "https://pdc.wa.gov/rules-enforcement/enforcement/enforcement-cases/170918",
+    "outlet": "Jane Fonda Climate PAC: Alleged violation of RCW 42.17A.235 and .240 for failure to timely and accurately report legal expenses. (EY25 APR25)",
+    "date": ""
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -5242,7 +5384,14 @@
   "date": "2026-12-22"
  },
  "funder-edd95830e9": {
-  "who": [],
+  "who": [
+   {
+    "text": "The Virginia Sheriffs’ Association is led by executive director John Jones, according to a 2024 Cardinal News report.",
+    "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/",
+    "outlet": "Cardinal News",
+    "date": "2024-03-21"
+   }
+  ],
   "money": [
    {
     "text": "The association paid $316,000 into its own political action committee, separate from its gifts to other committees, per the state record.",
@@ -5251,7 +5400,20 @@
     "date": ""
    }
   ],
-  "stake": [],
+  "stake": [
+   {
+    "text": "In 2024 the Virginia Sheriffs’ Association asked Gov. Youngkin to specifically veto two proposals.",
+    "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/",
+    "outlet": "Cardinal News",
+    "date": "2024-03-21"
+   },
+   {
+    "text": "In 2024 HB 161 would have protected prison or jail inmates from conviction for drug or alcohol possession when they sought overdose treatment.",
+    "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/",
+    "outlet": "Cardinal News",
+    "date": "2024-03-21"
+   }
+  ],
   "did": [
    {
     "text": "The state's record shows the association gave $209,550 in 341 gifts to 160 committees from 2024 to 2026.",
@@ -5267,8 +5429,28 @@
    }
   ],
   "dispute": [],
-  "other_side": [],
-  "own_case": [],
+  "other_side": [
+   {
+    "text": "In a 2024 email, Chris Kaiser, policy director of the ACLU of Virginia, questioned whether the sheriffs’ association was serious about public safety.",
+    "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/",
+    "outlet": "Cardinal News",
+    "date": "2024-03-21"
+   }
+  ],
+  "own_case": [
+   {
+    "text": "Jones said in 2024 that the association supported the governor's vetoes and represents sheriffs across the state.",
+    "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/",
+    "outlet": "Cardinal News",
+    "date": "2024-03-21"
+   },
+   {
+    "text": "Jones said some of the vetoed bills would have made it more difficult for sheriffs to do their jobs.",
+    "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/",
+    "outlet": "Cardinal News",
+    "date": "2024-03-21"
+   }
+  ],
   "industry": "business-professional",
   "checked_by": "one writer and one blind checker (Haiku); every quote found by code in the saved page",
   "date": "2026-12-22"
@@ -5346,7 +5528,14 @@
    }
   ],
   "dispute": [],
-  "other_side": [],
+  "other_side": [
+   {
+    "text": "Bon Secours Mercy Health, a hospital system, alleges in its 2023 lawsuit that Anthem delayed and denied reimbursement.",
+    "url": "https://www.healthcaredive.com/news/bon-secours-anthem-bcbs-lawsuit-unpaid-claims/692109/",
+    "outlet": "Healthcare Dive",
+    "date": "2023-08-29"
+   }
+  ],
   "own_case": [
    {
     "text": "Elevance Health describes itself as a health company dedicated to improving health outcomes, lowering costs and simplifying experiences.",
@@ -5533,7 +5722,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "The Chesapeake Bay Foundation accused the Reedville firms, Omega Protein and Ocean Harvesters, of political pressure to keep state menhaden research funding out of the budget.",
+    "url": "https://www.nationalfisherman.com/lawmakers-approve-funding-of-menhaden-study",
+    "outlet": "National Fisherman",
+    "date": "2026-06-30"
+   }
+  ],
   "other_side": [
    {
     "text": "Its opponents, environmental groups and sportfishers, believe its purse seine nets remove too many menhaden and hurt species such as striped bass and osprey.",
@@ -5761,7 +5957,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "The Government Accountability Project claimed that McGuireWoods billed the U.S. Agency for Global Media $1.625 million after a no-bid contract to investigate the Open Technology Fund.",
+    "url": "https://en.wikipedia.org/wiki/McGuireWoods",
+    "outlet": "Wikimedia Foundation, Inc.",
+    "date": "2007-07-26"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -5955,7 +6158,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "After the governor's veto, the Virginia AFL-CIO publicly called it a devastating betrayal of public employees.",
+    "url": "https://va-aflcio.org/news/virginia-afl-cio-statement-governor-spanbergers-veto-collective-bargaining",
+    "outlet": "Virginia AFL-CIO",
+    "date": "2026-05-14"
+   }
+  ],
   "other_side": [
    {
     "text": "Reason magazine, which praised the veto, says the veto saves taxpayers from a steep bill, for now.",
@@ -6319,7 +6529,20 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "New York City's mayor announced a $131.5 million settlement with DoorDash in September 2026, which the city said resolved systematic violations of its delivery worker laws.",
+    "url": "https://en.wikipedia.org/wiki/DoorDash",
+    "outlet": "Wikimedia Foundation, Inc.",
+    "date": "2015-06-21"
+   },
+   {
+    "text": "Wikipedia says DoorDash has been sued for or held legally liable for withholding tips, misclassifying workers, withholding sick time and illegally selling personal data.",
+    "url": "https://en.wikipedia.org/wiki/DoorDash",
+    "outlet": "Wikimedia Foundation, Inc.",
+    "date": "2015-06-21"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -6398,7 +6621,14 @@
     "date": "2026-11-16"
    }
   ],
-  "other_side": [],
+  "other_side": [
+   {
+    "text": "The Merchants Payments Coalition, a merchant group, says that if the settlement is approved, Visa and Mastercard's price-fixing will be protected for years.",
+    "url": "https://merchantspaymentscoalition.com/more-1000-merchants-urge-judge-reject-flawed-visamastercard-swipe-fee-settlement",
+    "outlet": "Merchants Payments Coalition",
+    "date": "2026-11-16"
+   }
+  ],
   "own_case": [
    {
     "text": "A Visa document says its interchange reimbursement fees balance and grow the payment system for all participants.",
@@ -6456,7 +6686,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "Settled: a 2015 drivers' class action over Express Lanes tolls and fees, with Transurban agreeing to pay no more than $1,350,000 to class members.",
+    "url": "https://cases.justia.com/federal/district-courts/virginia/vaedce/1:2015cv00494/317803/108/0.pdf",
+    "outlet": "cases.justia.com",
+    "date": ""
+   }
+  ],
   "other_side": [
    {
     "text": "In 2012, Stewart Schwartz of the Coalition for Smarter Growth said he was unhappy with the state's deal giving Transurban the toll revenues for 75 years.",
@@ -6528,8 +6765,22 @@
     "date": ""
    }
   ],
-  "dispute": [],
-  "other_side": [],
+  "dispute": [
+   {
+    "text": "NRDC says the West Virginia Attorney General opened an investigation of it and other groups on the stated ground that they may have committed consumer fraud.",
+    "url": "https://cleantechnica.com/2026/11/02/they-are-trying-to-silence-us/",
+    "outlet": "CleanTechnica",
+    "date": "2026-11-02"
+   }
+  ],
+  "other_side": [
+   {
+    "text": "In a letter of inquiry, the House Natural Resources Committee called NRDC one of the most active litigating environmental nonprofit organizations driving the exploitation of statutory fee-shifting provisions.",
+    "url": "https://cleantechnica.com/2026/11/02/they-are-trying-to-silence-us/",
+    "outlet": "CleanTechnica",
+    "date": "2026-11-02"
+   }
+  ],
   "own_case": [
    {
     "text": "In December 2025 NRDC cited an independent Synapse Energy Economics analysis that found state steps could cut average Virginia household power bills 18 percent by 2030.",
@@ -6587,6 +6838,12 @@
    }
   ],
   "dispute": [
+   {
+    "text": "Consumer groups say the CFPB labeled Enova a repeat offender in 2023, after finding it kept illegal conduct going after a 2019 order.",
+    "url": "https://www.nclc.org/fed-urged-to-reject-bank-application-that-would-greenlight-enovas-100-apr-loans-nationwide/",
+    "outlet": "National Consumer Law Center",
+    "date": "2026-04-23"
+   },
    {
     "text": "On September 14, 2026, Enova withdrew its applications to federal bank regulators to acquire Grasshopper Bancorp.",
     "url": "https://ir.enova.com/2026-09-14-Enova-Withdraws-Bank-Regulatory-Applications",
@@ -7486,7 +7743,14 @@
   ],
   "dispute": [],
   "other_side": [],
-  "own_case": [],
+  "own_case": [
+   {
+    "text": "CVS said on its website that the July 2026 FTC settlement eliminates the need for ongoing litigation and investigations.",
+    "url": "https://www.healthcaredive.com/news/cvs-caremark-ftc-settlement-insulin-suit/825224/",
+    "outlet": "Healthcare Dive",
+    "date": "2026-07-14"
+   }
+  ],
   "industry": "health",
   "checked_by": "one writer and one blind checker (Haiku); every quote found by code in the saved page",
   "date": "2026-12-22"
@@ -7548,7 +7812,20 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "The EEOC sued Smithfield Foods in 2024 over alleged age discrimination against a 59-year-old employee who had worked there over 10 years.",
+    "url": "https://www.employmentlawhandbook.com/claims-and-penalties/eeoc-lawsuits-and-settlements-may-16-to-31-2024/",
+    "outlet": "ELH / HR4Sight",
+    "date": "2024-06-03"
+   },
+   {
+    "text": "Smithfield Foods struck a deal to end an EEOC suit alleging it fired a senior sales employee during a reduction-in-force, per a Law360 report.",
+    "url": "https://www.law360.com/employment-authority/articles/2559135/smithfield-foods-to-pay-225k-in-eeoc-age-bias-suit",
+    "outlet": "Law360 Employment Authority",
+    "date": "2026-11-24"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -7977,6 +8254,12 @@
     "url": "https://cardinalnews.org/2025/07/01/saslaw-is-back-and-he-has-a-new-pac/",
     "outlet": "Cardinal News",
     "date": "2025-07-01"
+   },
+   {
+    "text": "The Virginia Forward PAC's seed money came from court-ordered restitution, paid after a former treasurer of Saslaw's campaign embezzled $653,000.",
+    "url": "https://cardinalnews.org/2025/07/01/saslaw-is-back-and-he-has-a-new-pac/",
+    "outlet": "Cardinal News",
+    "date": "2025-07-01"
    }
   ],
   "stake": [
@@ -8402,7 +8685,14 @@
     "date": "2025-02-25"
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "Former candidate Susanna Gibson says the caucus threatened to withdraw support for her 2023 campaign if she spoke publicly.",
+    "url": "https://www.virginiascope.com/gibson-says-virginia-house-democrats-threatened-to-pull-campaign-support-if-she-broke-her-silence-in-2023/",
+    "outlet": "Virginia Scope",
+    "date": "2026-12-10"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -8885,7 +9175,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "A federal lawsuit against Virginia Eagle Distributing Company ended on December 8, 2025, when the parties filed to dismiss it with prejudice.",
+    "url": "https://www.pacermonitor.com/public/case/56344132/Doe_v_Virginia_Eagle_Distributing_Company,_LLC",
+    "outlet": "PacerMonitor",
+    "date": "2024-12-30"
+   }
+  ],
   "other_side": [],
   "own_case": [],
   "industry": "alcohol",
@@ -9153,7 +9450,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "PrizePicks says it stopped its single-player game in West Virginia after a 2022 state cease-and-desist letter alleged it violated sports betting law.",
+    "url": "https://ago.wv.gov/media/37570/download?inline",
+    "outlet": "ago.wv.gov",
+    "date": ""
+   }
+  ],
   "other_side": [
    {
     "text": "Virginia's attorney general, Jason Miyares, said in a December 2023 opinion that pick'em contests against the house are de facto gambling.",
@@ -9572,7 +9876,20 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "A court filing is captioned Addison v. CNX Gas Company LLC, a lawsuit naming the company.",
+    "url": "https://cases.justia.com/federal/district-courts/virginia/vawdce/1:2010cv00065/79086/233/0.pdf",
+    "outlet": "cases.justia.com",
+    "date": ""
+   },
+   {
+    "text": "In that case, the federal court's order certified the action as a class action.",
+    "url": "https://cases.justia.com/federal/district-courts/virginia/vawdce/1:2010cv00065/79086/233/0.pdf",
+    "outlet": "cases.justia.com",
+    "date": ""
+   }
+  ],
   "other_side": [],
   "own_case": [],
   "industry": "energy-utilities",
@@ -10205,7 +10522,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "The Amalgamated Transit Union's international president said Governor Spanberger stabbed the union in the back.",
+    "url": "https://www.atu.org/media/press/2026/governor-spanberger-double-crosses-workers-with-veto-of-bargaining-rights-bill",
+    "outlet": "Amalgamated Transit Union",
+    "date": "2026-05-19"
+   }
+  ],
   "other_side": [
    {
     "text": "Reason Magazine opined that the governor's veto saves taxpayers from a steep bill, for now.",
@@ -10271,7 +10595,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "The class action over the 2018 IPO settled for $3 million in 2024.",
+    "url": "https://legalclarity.org/bloom-energy-lawsuit-securities-fraud-settlement-rulings/",
+    "outlet": "LegalClarity",
+    "date": "2026-06-26"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -10471,8 +10802,22 @@
     "date": ""
    }
   ],
-  "dispute": [],
-  "other_side": [],
+  "dispute": [
+   {
+    "text": "AT&T agreed to pay $59 million to settle a multistate claim, led by New York's attorney general, that it failed to protect customers' data in two breaches, in December 2026.",
+    "url": "https://theiowagazette.com/article/963260737-attorney-general-james-secures-59-million-from-at-t-for-failing-to-protect-customers-from-two-major-data-breaches",
+    "outlet": "theiowagazette.com",
+    "date": "2026-12-17"
+   }
+  ],
+  "other_side": [
+   {
+    "text": "New York's attorney general and the coalition say AT&T claimed until 2024 that the stolen data did not come from its network.",
+    "url": "https://theiowagazette.com/article/963260737-attorney-general-james-secures-59-million-from-at-t-for-failing-to-protect-customers-from-two-major-data-breaches",
+    "outlet": "theiowagazette.com",
+    "date": "2026-12-17"
+   }
+  ],
   "own_case": [],
   "industry": "technology-media",
   "checked_by": "one writer and one blind checker (Haiku); every quote found by code in the saved page",
@@ -10562,7 +10907,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "After the veto, CWA publicly said Governor Abigail Spanberger had broken faith with working people.",
+    "url": "https://cwa-union.org/news/releases/cwa-statement-spanbergers-broken-promises-working-virginians",
+    "outlet": "Communications Workers of America",
+    "date": "2026-05-14"
+   }
+  ],
   "other_side": [
    {
     "text": "Reason magazine said the governor's veto of the collective bargaining bill saves taxpayers from a steep bill, for now.",
@@ -10706,6 +11058,12 @@
   "money": [],
   "stake": [
    {
+    "text": "This committee is named for Senator Louise Lucas, who chairs the Senate Finance and Appropriations Committee, which handles the state budget and tax policy.",
+    "url": "https://www.justice.gov/opa/pr/virginia-state-senator-indicted-leading-criminal-marijuana-distribution-enterprise",
+    "outlet": "justice.gov",
+    "date": "2026-10-22"
+   },
+   {
     "text": "Senate Finance and Appropriations, which Lucas chairs, is the committee through which all budget-impact legislation must flow.",
     "url": "https://kaer.news/louise-lucas-virginia-indicted-marijuana",
     "outlet": "Kaer News",
@@ -10720,13 +11078,33 @@
     "date": ""
    }
   ],
-  "dispute": [],
-  "other_side": [],
+  "dispute": [
+   {
+    "text": "A federal indictment unsealed on October 22, 2026, charges Sen. L. Louise Lucas with leading a marijuana racketeering conspiracy.",
+    "url": "https://rixnews.com/en/news/virginia-senator-louise-lucas-indicted",
+    "outlet": "RIX News",
+    "date": "2026-10-22"
+   }
+  ],
+  "other_side": [
+   {
+    "text": "FBI Director Kash Patel says Louise Lucas allegedly abused her Senate position to put her own financial interests first.",
+    "url": "https://www.justice.gov/opa/pr/virginia-state-senator-indicted-leading-criminal-marijuana-distribution-enterprise",
+    "outlet": "justice.gov",
+    "date": "2026-10-22"
+   }
+  ],
   "own_case": [
    {
     "text": "Lucas says the FBI, the Justice Department and the federal government have been used against an 82-year-old great-grandmother, meaning her.",
     "url": "https://kaer.news/louise-lucas-virginia-indicted-marijuana",
     "outlet": "Kaer News",
+    "date": "2026-10-22"
+   },
+   {
+    "text": "Lucas says in a statement on X that she will not be intimidated, bullied or back down.",
+    "url": "https://rixnews.com/en/news/virginia-senator-louise-lucas-indicted",
+    "outlet": "RIX News",
     "date": "2026-10-22"
    }
   ],
@@ -11430,7 +11808,14 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "The Virginia Public Sector Labor Coalition, which AFT belongs to, said Gov. Spanberger betrayed public service workers by vetoing collective bargaining legislation.",
+    "url": "https://www.aft.org/press-release/gov-spanberger-betrays-more-half-million-public-service-workers-vetoing-historic",
+    "outlet": "American Federation of Teachers",
+    "date": "2026-05-14"
+   }
+  ],
   "other_side": [
    {
     "text": "Reason magazine says the veto saves taxpayers from a steep bill, for now.",
@@ -11744,8 +12129,22 @@
     "date": ""
    }
   ],
-  "dispute": [],
-  "other_side": [],
+  "dispute": [
+   {
+    "text": "The Federal Trade Commission confirmed receiving a complaint about Deloitte and did not comment further.",
+    "url": "https://kffhealthnews.org/health-industry/medicaid-deloitte-run-eligibility-systems-plagued-by-errors/",
+    "outlet": "KFF Health News",
+    "date": "2024-06-24"
+   }
+  ],
+  "other_side": [
+   {
+    "text": "The National Health Law Program, a nonprofit, alleges Deloitte's systems have ongoing, nationwide errors and unfair and deceptive trade practices.",
+    "url": "https://fortune.com/2024/09/05/deloitte-medicaid-systems-cost-eligibility/",
+    "outlet": "Fortune",
+    "date": "2024-09-05"
+   }
+  ],
   "own_case": [
    {
     "text": "Deloitte's national human services head, Kenneth Smith, said states own Medicaid eligibility technology.",
@@ -11783,8 +12182,28 @@
     "date": ""
    }
   ],
-  "dispute": [],
-  "other_side": [],
+  "dispute": [
+   {
+    "text": "Food City reached a settlement with the federal government over its dispensing of opioids, in December 2024.",
+    "url": "https://www.wdef.com/food-city-to-pay-over-8m-to-settle-opioid-dispensing-claims/",
+    "outlet": "WDEF",
+    "date": "2024-12-24"
+   },
+   {
+    "text": "The Justice Department said the grocer would pay over $8 million over False Claims Act charges.",
+    "url": "https://www.wdef.com/food-city-to-pay-over-8m-to-settle-opioid-dispensing-claims/",
+    "outlet": "WDEF",
+    "date": "2024-12-24"
+   }
+  ],
+  "other_side": [
+   {
+    "text": "Federal prosecutors allege Food City knowingly gave customers opioids without a valid prescription at 24 or more locations.",
+    "url": "https://www.wdef.com/food-city-to-pay-over-8m-to-settle-opioid-dispensing-claims/",
+    "outlet": "WDEF",
+    "date": "2024-12-24"
+   }
+  ],
   "own_case": [],
   "industry": "retail-hospitality",
   "checked_by": "one writer and one blind checker (Haiku); every quote found by code in the saved page",
@@ -11884,7 +12303,14 @@
   "date": "2026-12-22"
  },
  "funder-3bd05f8acb": {
-  "who": [],
+  "who": [
+   {
+    "text": "Holcomb Law, P.C., a Hampton Roads law firm founded by Wayne E. Holcomb, handles family law, criminal defense and personal injury cases.",
+    "url": "https://profiles.superlawyers.com/virginia/newport-news/lawyer/wayne-e-holcomb/36e2fba8-a418-4142-9b6d-1640bbb017e3.html",
+    "outlet": "SuperLawyers.com",
+    "date": ""
+   }
+  ],
   "money": [],
   "stake": [],
   "did": [
@@ -12177,7 +12603,14 @@
   "date": "2026-12-22"
  },
  "funder-52858515a3": {
-  "who": [],
+  "who": [
+   {
+    "text": "An Iowa ethics complaint describes The Next 50 as a network of federal PACs, including a hybrid super PAC and 501(c)(4) groups.",
+    "url": "https://www.bleedingheartland.com/static/media/2026/05/Wahls-Ethics-Complaint.pdf",
+    "outlet": "bleedingheartland.com",
+    "date": ""
+   }
+  ],
   "money": [
    {
     "text": "Federal filings show The Next 50 PAC reported $955,346.27 in total individual contributions.",
@@ -12201,7 +12634,20 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "An Iowa ethics complaint centered on Zach Wahls's role as executive director of The Next 50 Network from January 2024 to April 2025.",
+    "url": "https://www.thegazette.com/news/state/iowa-ethics-committee-unanimously-dismisses-complaint-against-zach-wahls/article_95cc2ee8-e12a-4b7f-ade4-4edb49515d29.html",
+    "outlet": "The Gazette",
+    "date": "2026-05-22"
+   },
+   {
+    "text": "A bipartisan legislative ethics committee unanimously dismissed a complaint against Zach Wahls.",
+    "url": "https://www.thegazette.com/news/state/iowa-ethics-committee-unanimously-dismisses-complaint-against-zach-wahls/article_95cc2ee8-e12a-4b7f-ade4-4edb49515d29.html",
+    "outlet": "The Gazette",
+    "date": "2026-05-22"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {
@@ -12590,7 +13036,20 @@
     "date": ""
    }
   ],
-  "dispute": [],
+  "dispute": [
+   {
+    "text": "In 2019 Acadia agreed to pay $17 million to resolve laboratory rebilling allegations in a CRC Health fraud case.",
+    "url": "https://whistleblowerjustice.net/crc-health-acadia-s-west-virginia-treatment-centers-fraud-case/",
+    "outlet": "WJN",
+    "date": "2026-10-23"
+   },
+   {
+    "text": "In September 2024 Acadia agreed to pay $19.85 million to settle allegations of improper billing, the Justice Department said.",
+    "url": "https://en.wikipedia.org/wiki/Acadia_Healthcare",
+    "outlet": "Wikimedia Foundation, Inc.",
+    "date": "2016-12-23"
+   }
+  ],
   "other_side": [],
   "own_case": [
    {

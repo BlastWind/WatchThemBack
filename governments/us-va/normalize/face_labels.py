@@ -131,7 +131,12 @@ def apply():
         found = proof(r, index)
         rows.append({"funder_id": r["id"], "name": names[r["id"]]["name"], "status": (s := fate(r, found)), "industry": r["r1_industry"] if s == "applied" else "",
                      "kind": r["r1_kind"] if r["r1_kind"] == r["r2_kind"] else "", "what": r["r1_what"], "source": found[0] if found else "", "quote": found[1] if found else "",
-                     "why_judged": names[r["id"]]["why"], "earlier_label": before.get(r["id"], ""), "r1_industry": r["r1_industry"], "r2_industry": r["r2_industry"], "r2_what": r["r2_what"], "your_judgment": ""})
+                     "why_judged": names[r["id"]]["why"], "earlier_label": before.get(r["id"], ""), "r1_industry": r["r1_industry"], "r2_industry": r["r2_industry"], "r2_what": r["r2_what"], "your_judgment": "", "decided_by": "two raters agreeing" if s == "applied" else ""})
+    mine = {r["funder_id"]: r for r in read(D / "claude.csv")} if (D / "claude.csv").exists() else {}
+    for r in rows:  # splits the user left to Claude: still only with a quote from a page we opened
+        if (c := mine.get(r["funder_id"])) and r["status"] != "applied":
+            assert not quote_found(c["quote"], page_text(c["source"], index, W / SPEC["pages"])), f"quote not on the page: {c['name']}"
+            r |= {"status": "applied"} | {k: c[k] for k in ("industry", "source", "quote", "decided_by")}
     write(D / "labels.csv", list(rows[0]), rows)
     label = {i["id"]: i["name"] for i in json.loads(E.REGISTRY.read_text())["industries"]} | {"unclear": "Unclear"}
     choices = lambda r: [x for x in dict.fromkeys([r["r1_industry"], r["r2_industry"], r["earlier_label"]]) if x and x != "unclear"]

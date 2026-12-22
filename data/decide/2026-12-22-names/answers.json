@@ -1,0 +1,377 @@
+{
+ "rule_family_names": {
+  "value": "use",
+  "note": "",
+  "at": "2026-12-22T16:15:34.017Z"
+ },
+ "rule_group_and_its_pac": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-22T16:15:53.991Z"
+ },
+ "join_funder-e6c0c1a94a_funder-a4ca04e735": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-22T16:15:56.905Z"
+ },
+ "join_funder-c9c9b0cb1e_va-cf-RC-26-00003": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-22T16:16:43.456Z"
+ },
+ "join_funder-84a4c4f4f8_va-cf-PAC-18-00239": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-22T16:16:48.129Z"
+ },
+ "join_funder-af132f4efa_va-cf-PAC-12-00399": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-22T16:16:39.626Z"
+ },
+ "join_funder-dcee259820_va-cf-PAC-12-00732": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-22T16:17:02.330Z"
+ },
+ "join_funder-73a39285d6_va-cf-PAC-23-00072": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-22T16:17:11.183Z"
+ },
+ "join_funder-f0003093ba_va-cf-PAC-12-00255": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-22T16:17:14.973Z"
+ },
+ "join_funder-050280f299_va-cf-CC-23-00761": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-22T16:18:23.654Z"
+ },
+ "join_funder-342bbd72af_va-cf-PAC-21-00062": {
+  "value": "different",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.558Z"
+ },
+ "join_funder-342bbd72af_va-cf-PAC-24-00039": {
+  "value": "different",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.564Z"
+ },
+ "join_funder-ad6b4f42f2_va-cf-PAC-12-00361": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.566Z"
+ },
+ "join_funder-24f728a73e_va-cf-PAC-12-00191": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.568Z"
+ },
+ "join_funder-59e625a7bf_va-cf-CC-25-00066": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.571Z"
+ },
+ "join_funder-ca473e9760_va-cf-PAC-12-00152": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.573Z"
+ },
+ "join_funder-4a26c4ca4b_va-cf-PAC-24-00050": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.575Z"
+ },
+ "join_funder-829c1e17ba_va-cf-PAC-12-00199": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.577Z"
+ },
+ "join_funder-4e5d2567fb_va-cf-PAC-17-00135": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.579Z"
+ },
+ "join_funder-fed6266196_va-cf-PAC-25-00048": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.581Z"
+ },
+ "join_funder-ad9dce54a7_va-cf-CC-21-00057": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.583Z"
+ },
+ "join_funder-2b440e63f2_va-cf-CC-22-00177": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.585Z"
+ },
+ "join_funder-3c89709006_va-cf-PAC-12-00399": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\") (raters said same; money passed between the names, so related)",
+  "at": "2026-12-22T17:23:07.587Z"
+ },
+ "join_funder-9a5fab1cea_va-cf-PAC-25-00075": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.589Z"
+ },
+ "join_funder-d0a9d10561_va-cf-CC-23-00195": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.591Z"
+ },
+ "join_funder-3de6b3a36e_va-cf-PAC-12-00747": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.592Z"
+ },
+ "join_funder-f025e990f2_va-cf-CC-22-00150": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.593Z"
+ },
+ "join_funder-811294564b_va-cf-PAC-12-00252": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.595Z"
+ },
+ "join_funder-be052c7b44_va-cf-CC-22-00099": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.596Z"
+ },
+ "join_funder-3501592fc4_va-cf-PAC-12-00637": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.598Z"
+ },
+ "join_funder-3c8a0897fb_va-cf-PAC-12-00056": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\") (raters said same; money passed between the names, so related)",
+  "at": "2026-12-22T17:23:07.599Z"
+ },
+ "join_funder-2f78ba33e6_va-cf-PAC-22-00023": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.601Z"
+ },
+ "join_funder-91ba56b1eb_va-cf-PAC-19-00328": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.602Z"
+ },
+ "join_funder-c54647e8d3_va-cf-PP-23-00004": {
+  "value": "same",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.604Z"
+ },
+ "join_funder-df8b8322da_va-cf-PAC-12-00543": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.606Z"
+ },
+ "join_funder-3738269a9b_va-cf-PAC-12-00093": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\") (raters said same; money passed between the names, so related)",
+  "at": "2026-12-22T17:23:07.607Z"
+ },
+ "join_funder-4580f23937_va-cf-CC-13-00560": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.609Z"
+ },
+ "join_funder-1ec03d6da1_va-cf-PAC-15-00878": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.611Z"
+ },
+ "join_funder-cee81db4d1_va-cf-PAC-12-00071": {
+  "value": "related",
+  "note": "follows from the user's rule: a group and its own PAC are related",
+  "at": "2026-12-22T17:23:07.612Z"
+ },
+ "join_funder-283914f22b_va-cf-CC-19-00211": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.613Z"
+ },
+ "join_funder-272823007a_va-cf-PAC-22-00091": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\") (raters said same; money passed between the names, so related)",
+  "at": "2026-12-22T17:23:07.615Z"
+ },
+ "join_funder-6adff2667e_va-cf-CC-18-00537": {
+  "value": "related",
+  "note": "took the agent's suggestion (the user, in chat 2026-12-22: \"use your suggestions\")",
+  "at": "2026-12-22T17:23:07.616Z"
+ },
+ "join_funder-657a78657a_va-cf-PAC-12-00255": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): both openly Planned Parenthood",
+  "at": "2026-12-22T17:26:32.246Z"
+ },
+ "join_funder-a6247b8ac1_va-cf-PAC-25-00079": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): only an apostrophe differs",
+  "at": "2026-12-22T17:26:32.252Z"
+ },
+ "join_funder-a9733c9f7f_va-cf-PAC-12-00543": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the committee's own name, 6 of 10 gifts in its reports",
+  "at": "2026-12-22T17:26:32.254Z"
+ },
+ "join_funder-b0f5ee854b_va-cf-PAC-12-00245": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): one paid the other $100,000",
+  "at": "2026-12-22T17:26:32.256Z"
+ },
+ "join_funder-cbe1c7bace_va-cf-PAC-18-00239": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): Clean Virginia and its fund, as the user ruled for that pair",
+  "at": "2026-12-22T17:26:32.258Z"
+ },
+ "join_funder-7415552631_va-cf-PAC-19-01031": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the same chamber, a non-federal account",
+  "at": "2026-12-22T17:26:32.259Z"
+ },
+ "join_funder-28863feb15_va-cf-CC-23-00059": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): only the office is added; $39,400 of $54,200 in its reports",
+  "at": "2026-12-22T17:26:32.261Z"
+ },
+ "join_funder-47847d43bb_va-cf-PAC-12-00199": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the wine wholesalers and their PAC",
+  "at": "2026-12-22T17:26:32.263Z"
+ },
+ "join_funder-bd4e3e33bc_va-cf-CC-12-00548": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): only a middle initial differs",
+  "at": "2026-12-22T17:26:32.264Z"
+ },
+ "join_funder-fbd536de82_va-cf-PAC-13-00140": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): named as that PAC's state fund",
+  "at": "2026-12-22T17:26:32.266Z"
+ },
+ "join_funder-b8c3f2cadd_va-cf-PAC-12-00637": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the travel association and its committee; 16 of 27 gifts in its reports",
+  "at": "2026-12-22T17:26:32.267Z"
+ },
+ "join_funder-f74f52c089_va-cf-PAC-12-00482": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the chamber and its PAC",
+  "at": "2026-12-22T17:26:32.269Z"
+ },
+ "join_funder-8ebd978bcc_va-cf-PAC-12-00152": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): HosPAC is the association PAC's label; 3 of 4 gifts in its reports",
+  "at": "2026-12-22T17:26:32.271Z"
+ },
+ "join_funder-25b404ca0f_va-cf-CC-23-00140": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): one person: Emily Brewer is now Emily Jordan (jordanforvirginia.com/emilys_story, ballotpedia.org/Emily_Jordan)",
+  "at": "2026-12-22T17:26:32.272Z"
+ },
+ "join_funder-8643a60041_va-cf-CC-23-00138": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): all 4 gifts are in its reports",
+  "at": "2026-12-22T17:26:32.274Z"
+ },
+ "join_funder-c2272b2a0b_va-cf-CC-12-00286": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): 3 of 4 gifts, $12,000 of $12,250, are in its reports",
+  "at": "2026-12-22T17:26:32.275Z"
+ },
+ "join_funder-79273ee6aa_va-cf-PAC-22-00034": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): one word (of, for); 2 of 4 gifts in its reports",
+  "at": "2026-12-22T17:26:32.276Z"
+ },
+ "join_funder-65eb928f8b_va-cf-PAC-23-00027": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the committee paid this name $100",
+  "at": "2026-12-22T17:26:32.278Z"
+ },
+ "join_funder-6597a11afe_va-cf-CC-21-00184": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): its only gift is in its reports",
+  "at": "2026-12-22T17:26:32.279Z"
+ },
+ "join_funder-b08a7c9096_va-cf-PAC-12-00063": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the same company, two committee names",
+  "at": "2026-12-22T17:26:32.281Z"
+ },
+ "join_funder-c9231eeb67_va-cf-CC-23-00416": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): one candidate, two committee names",
+  "at": "2026-12-22T17:26:32.282Z"
+ },
+ "join_funder-6ad2c3837e_va-cf-OSPC-19-00001": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the non-federal arm of the same group",
+  "at": "2026-12-22T17:26:32.284Z"
+ },
+ "join_funder-a111aa7108_va-cf-PAC-12-00383": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the state federation and a local member, on the federation's page",
+  "at": "2026-12-22T17:26:32.285Z"
+ },
+ "join_funder-cbe88db47c_va-cf-PP-12-00587": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the committee and its state election account, which it paid",
+  "at": "2026-12-22T17:26:32.287Z"
+ },
+ "join_funder-34dddbc8ff_va-cf-PAC-12-00152": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): HOSPAC is the association PAC's label; 1 of 2 gifts in its reports",
+  "at": "2026-12-22T17:26:32.288Z"
+ },
+ "join_funder-ff59857591_va-cf-PAC-12-00560": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): a cut-off form of the same name",
+  "at": "2026-12-22T17:26:32.289Z"
+ },
+ "join_funder-e509907758_va-cf-CC-25-00373": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): only the office is added; 1 of 2 gifts in its reports",
+  "at": "2026-12-22T17:26:32.291Z"
+ },
+ "join_funder-91ba56b1eb_va-cf-PAC-25-00056": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): a PAC of the same name gave it $100,000",
+  "at": "2026-12-22T17:26:32.292Z"
+ },
+ "join_funder-ac0d686f72_va-cf-CC-23-00831": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the same words in another order; 5 of 10 gifts in its reports",
+  "at": "2026-12-22T17:26:32.294Z"
+ },
+ "join_funder-7237615f4c_va-cf-CC-23-02436": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the first name is added; 1 of 2 gifts in its reports",
+  "at": "2026-12-22T17:26:32.295Z"
+ },
+ "join_funder-e6b3e27a4b_va-cf-PAC-12-00543": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): the company's committee",
+  "at": "2026-12-22T17:26:32.297Z"
+ },
+ "join_funder-10aae45c39_va-cf-PAC-12-01483": {
+  "value": "different",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): only common words shared; a homebuilder and a PAC",
+  "at": "2026-12-22T17:26:32.298Z"
+ },
+ "join_funder-d3c3ee01c0_va-cf-PAC-12-00255": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-22 (\"just make a decision for he open ones\"): both openly Planned Parenthood",
+  "at": "2026-12-22T17:26:32.299Z"
+ }
+}
