@@ -1,0 +1,8 @@
+{"entities": [
+{"id": "funder-958e77c83d", "claims": [], "missing": {"dispute": "The only conflict on the pages is a 2018 press exchange with Dominion Energy, with no outcome given, so the blank stays empty."}},
+{"id": "funder-e1a43ffec0", "claims": [], "missing": {"dispute": "The pages show a union group preparing a lawsuit against the city over the no-bid pick, not a dispute PPE itself was in, and no outcome is given."}},
+{"id": "funder-342bbd72af", "claims": [
+{"blank": "dispute", "text": "SB 957, a 2023 bill to create a Prescription Drug Affordability Board, failed in the House; Freedom Virginia ran an ad criticizing Sen. Siobhan Dunnavant for voting against it.", "url": "https://www.influencewatch.org/non-profit/freedom-virginia/", "quote": "In April 2023, Freedom Virginia launched an advertisement criticizing state Senator Siobhan Dunnavant (R-Henrico) for voting against Senate Bill 957, which would establish a Prescription Drug Affordability Board. SB 957 passed the Senate but failed in the House of Delegates.", "draft": 0, "allegation": false},
+{"blank": "dispute", "text": "In May 2026 Freedom Virginia, a left-leaning lobbying group, said Gov. Abigail Spanberger had sold out to Big Pharma and abandoned hard working Virginians.", "url": "https://cardinalnews.org/2026/05/19/governor-vetoes-legislation-to-create-prescription-drug-board/", "quote": "Freedom Virginia, a left-leaning lobbying group, said in a statement Tuesday that Spanberger “sold out to ‘Big Pharma’ and abandoned hard working Virginians.”", "draft": 0, "allegation": true}
+], "missing": {}}
+]}

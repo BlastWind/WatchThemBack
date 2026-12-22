@@ -1,0 +1,21 @@
+{
+ "name": "evidence-us-va-reading-trial",
+ "date": "2026-12-22",
+ "place": "Virginia",
+ "base": "data/evidence/us-va/funders/method/spec.json",
+ "out": "data/evidence/us-va/reading_trial",
+ "method": "data/evidence/us-va/reading_trial/method",
+ "dollars": "data/money/industry/funders.csv",
+ "sections": [
+  "stake",
+  "dispute"
+ ],
+ "both_empty": 20,
+ "one_empty": 10,
+ "chars": 40000,
+ "batch": {
+  "write": 3,
+  "check": 4
+ },
+ "raters": "one writer and one blind checker, both Haiku"
+}

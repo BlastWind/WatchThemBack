@@ -1,0 +1,6 @@
+{
+ "name": "evidence-us-va-reading-trial-check",
+ "out": "data/evidence/us-va/reading_trial/check",
+ "tools": "Read,Write",
+ "ext": "json"
+}

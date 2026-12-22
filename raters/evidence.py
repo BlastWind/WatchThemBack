@@ -143,6 +143,41 @@ def passages(text, terms, cap):
     return "\n".join(out)
 
 
+def pieces(text, size=700):
+    """The text in pieces of about `size` characters: short lines (a PDF's) joined, long paragraphs cut after a sentence."""
+    out = [""]
+    for part in (s for p in text.splitlines() if p.strip() for s in (re.split(r"(?<=[.!?]) ", p.strip()) if len(p) > size else [p.strip()])):
+        if out[-1] and len(out[-1]) + len(part) > size:
+            out.append("")
+        out[-1] += ("\n" if out[-1] else "") + part
+    return out if out[0] else []
+
+
+def best_passages(texts, terms, words, cap, must=()):
+    """{address: passages} of whole pages under one cap: each page's opening, then across all pages the pieces that show the
+    entity's name with one of `words` (a pattern), before those with only one of the two. Pieces holding a `must` text come first.
+    passages() reads from the top and stops at its cap, so what stands late in a long page is never seen."""
+    name = re.compile(r"(?<!\w)(" + "|".join(map(re.escape, terms)) + r")(?!\w)", re.I) if terms else re.compile("$^")
+    word, flat, ranked, cut = re.compile(words, re.I), lambda t: " ".join(t.split()), [], {}
+    for u, text in texts.items():
+        cut[u] = pieces(text)
+        named = [bool(name.search(p)) for p in cut[u]]
+        for i, p in enumerate(cut[u]):
+            near = any(named[max(0, i - 1):i + 2])
+            hit = len({m.group(0).lower() for m in word.finditer(p)})
+            # a quote may run over the end of a piece, so it is looked for in this piece and the next
+            held = any(flat(m)[:60] in flat(" ".join(cut[u][i:i + 2])) for m in must)
+            rank = 100 * held + 50 * (i == 0) + 10 * (named[i] and hit > 0) + 6 * (near and hit > 0) + 3 * named[i] + min(hit, 3) * near
+            if rank:
+                ranked.append((-rank, u, i))
+    kept, size = {u: set() for u in texts}, 0
+    for _, u, i in sorted(ranked, key=lambda r: r[0]):
+        if size + len(cut[u][i]) <= cap:
+            kept[u].add(i)
+            size += len(cut[u][i])
+    return {u: "\n".join(("[...]\n" if i and i - 1 not in on else "") + cut[u][i] for i in sorted(on)) for u, on in kept.items() if on}
+
+
 def show_page(run, url, terms, cap):
     r = run.index[url]
     text = (W / run.spec["pages"] / "text" / r["file"]).read_text(encoding="utf-8")

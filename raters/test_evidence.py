@@ -97,6 +97,15 @@ def test_search_log():
     assert S.names_it({"title": "", "url": "https://sportsbettingalliance.org/va/", "snippet": ""}, "Sports Betting Alliance")
 
 
+def test_best_passages():
+    page = "Opening line.\n" + "\n".join(f"Filler number {n} about nothing much at all, long enough to matter here." for n in range(200)) + "\nAcme opposes the bill on permits.\n" + "Later filler text. " * 300
+    assert "opposes the bill" not in E.passages(page, ["Filler", "Acme"], 6000)
+    got = E.best_passages({"u": page, "v": "Nothing here.\n" + "x y. " * 400}, ["Acme"], r"\bbill\b", 2500)
+    assert "Acme opposes the bill" in got["u"] and got["u"].startswith("Opening line.") and "[...]" in got["u"] and sum(map(len, got.values())) < 2700
+    assert "Acmeville" not in E.best_passages({"u": "a. " * 400 + "\nAcmeville bill."}, ["Acme"], "bill", 800)["u"]  # a name is a whole word
+    assert "y" * 50 in E.best_passages({"u": "a. " * 900 + "\n" + "y" * 80}, ["Acme"], "bill", 1500, ["y" * 80])["u"]
+
+
 def test_no_contacts():
     said = '{"preview": "Call 1-804-698-1063 or a.b@house.virginia.gov, 9900 Clinton Road", "url": "https://x.org/804-698-10634/2025-11-04", "t": "2025 Virginia Supreme Court"}'
     assert S.no_contacts(said) == '{"preview": "Call [contact removed] or [contact removed], [contact removed]", "url": "https://x.org/804-698-10634/2025-11-04", "t": "2025 Virginia Supreme Court"}'

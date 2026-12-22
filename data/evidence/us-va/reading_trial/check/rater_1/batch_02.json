@@ -1,0 +1,16 @@
+{"entities": [
+{"id": "funder-5fd2c76f0f", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Searched all opened pages for a contradiction of the HB 2383/SB 1402 compromise. The VACo page (2025-02-04) says both bills passed their originating chambers and that Airbnb agreed to the reporting. No page says the bills failed or were withdrawn. The 2022 Airbnb newsroom page and the BNBCalc guides do not conflict."}},
+{"id": "funder-f08f5bceec", "claims": [
+{"n": 1, "supported": "partly", "why": "The penalty is against Republic Services of Pennsylvania LLC, a subsidiary. The filings name Republic Services and Awin Management, not this entity, and no page ties Awin Management to the penalty.", "allegation": true},
+{"n": 2, "supported": "yes", "why": "", "allegation": true}
+], "main": {"n": 1, "stands": "weakened", "why": "Searched for a contradiction of the $9.2M penalty. Nothing disproves it; the Public Justice release confirms the ruling and amount. But the penalty is on Republic Services of Pennsylvania LLC, a subsidiary, and no opened page ties Awin Management to it. The 2021 DOJ judgment and the Virginia court records are unrelated namesakes."}},
+{"id": "funder-87d4b05df2", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": true}
+], "main": {"n": 1, "stands": "yes", "why": "Searched for a contradiction of the settlement claim. The Hearty Soul page (2025) says AT&T denies wrongdoing, which matches the word 'allegations'. Its $177M class-action settlement is a different settlement from the $59M state AG settlement, not a contradiction. No page says the settlement did not happen."}},
+{"id": "funder-09bdfb0483", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Searched for a contradiction of the $6.5M October 2025 contribution. The WHRO article reports the RAGA Action Fund put $6.5M into Miyares's campaign in October. The RAGA press release (2025-10-10) describes related transfers, which are consistent. The Wikipedia page shows Jones won, which does not undercut that RAGA backed Miyares in the race."}}
+]}
