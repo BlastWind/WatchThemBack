@@ -96,7 +96,7 @@ function blocks(w: World, only: string): View {
 interface Focus { id: string; name: string; note: string; entity: Entity; flow: 'in' | 'out'; one: Spot[]; two: (shown: Spot[]) => { spots: Spot[]; links: [near: NodeId, far: NodeId, amount: Dollars][] }; behind: Spot[]; person?: Person }
 const kindName = (w: World, id: NodeId): string => {
   const n = w.net.graph.nodes[w.net.byId.get(id) ?? -1], by = w.g.industry?.[n?.funder_id || id] || w.g.industry?.[id];
-  return w.personOf(id) ? 'Politicians' : by && w.g.industries?.[by] ? w.g.industries[by] : !n ? 'Kind not known to us' : n.kind === 'person' ? 'People' : n.ctype === 'candidate' ? 'Other candidates’ committees' : n.kind === 'committee' ? 'Political committees' : 'Kind not known to us';
+  return w.personOf(id) ? 'Politicians' : by && w.g.industries?.[by] ? w.g.industries[by] : !n ? 'Unlabelled' : n.kind === 'person' ? 'People' : n.ctype === 'candidate' ? 'Other candidates’ committees' : n.kind === 'committee' ? 'Political committees' : 'Unlabelled';
 };
 const together = (spots: Spot[]): Spot[] => [...spots.reduce((m, s) => { const had = m.get(s.id); return m.set(s.id, had ? { ...had, amount: had.amount + s.amount } : s); }, new Map<NodeId, Spot>()).values()];
 

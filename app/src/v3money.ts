@@ -29,7 +29,7 @@ const since = (): string => 'since ' + db.site.period.from.slice(0, 4);
 
 // ---- the donors by industry ----
 const OTHER: Record<string, [IndustryId, string]> = { individual: ['people', 'People'], 'political committee': ['committees', 'Political committees'] };
-const NONE: [IndustryId, string] = ['none', 'Not labelled by us'];
+const NONE: [IndustryId, string] = ['none', 'Unlabelled'];
 export const industryOf = (g: GiftsDTO, f: Donor): [IndustryId, string] => { const id = g.industry?.[f[0]]; return id && g.industries?.[id] ? [id, g.industries[id]] : OTHER[f[2]] || NONE; };
 export const statewideOf = (g: GiftsDTO): Statewide[] => (g.statewide || []).filter(([, , , , runs]) => runs.some(x => x[2] === 'won')).map(([id, name, party, raised, runs, acts]) => ({ id, name, party: party === 'D' || party === 'R' ? party : 'I', body: 'Statewide', raised, runs, acts }));
 export const giftsOf = (g: GiftsDTO, wide: Statewide[], f: Donor): [Person, Dollars][] => [
