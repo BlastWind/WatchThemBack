@@ -124,7 +124,7 @@ const industryProfile = (e: { id: IndustryId; name: string }, g: GiftsDTO, wide:
 interface Giver { id: NodeId; name: string; kind: IndustryId; kindName: string; to: Map<MemberId, Dollars>; paid: Map<NodeId, Dollars>; beyond: { name: string; amount: Dollars }[] }
 interface Kind { id: IndustryId; name: string; amount: Dollars; to: Map<MemberId, Dollars>; givers: Giver[]; small?: Map<MemberId, Dollars>; donors: number }
 /** What pointing at something means: money to politicians, and money between it and other bubbles. */
-interface Focus { name: string; text: string; faces: Map<MemberId, Dollars> | null; bubbles: Map<Key, Dollars>; word: 'got' | 'gave'; entity: Entity | null }
+interface Focus { name: string; text: string; faces: Map<MemberId, Dollars> | null; bubbles: Map<Key, Dollars>; word: 'Received' | 'Gave'; entity: Entity | null }
 type Order = 'money' | 'name';
 
 const kindKey = (id: IndustryId): Key => 'k:' + id, giverKey = (id: NodeId): Key => 'd:' + id, faceKey = (id: MemberId): Key => 'p:' + id, moreKey = (kind = ''): Key => 'more:' + kind;
@@ -189,7 +189,8 @@ export async function money(arg: string): Promise<View> {
   };
 
   // -- the elements --
-  const field = h('div', { class: 'nfield' }), donors = h('section', { class: 'ndonors', 'aria-label': 'Donors' }, field);
+  const flow = h('div', { class: 'nflow', 'aria-hidden': 'true' }), tags = h('div', { class: 'nflow ntags', 'aria-hidden': 'true' }), // both lie over every bubble
+     field = h('div', { class: 'nfield' }), donors = h('section', { class: 'ndonors', 'aria-label': 'Donors' }, field);
   const about = h('div', { class: 'nabout' }), status = h('p', { class: 'hide', role: 'status' }), panel = h('aside', { class: 'panel', 'aria-label': 'Profile', tabindex: -1, hidden: true });
   const cells = new Map(people.map(p => [p.id, h('button', { type: 'button', class: 'nface p' + p.party, 'data-key': faceKey(p.id), 'aria-pressed': 'false', onclick: () => choose(faceKey(p.id)) }, portrait(p), h('small', null, ''))]));
   const parties = [...new Set(people.map(p => p.party))].sort();
@@ -206,14 +207,14 @@ export async function money(arg: string): Promise<View> {
     if (p) {
       const from = [...givers.values()].filter(d => d.to.has(p.id)), gave = addUp([...from.map((d): [Key, Dollars] => [at(d), d.to.get(p.id)!]), ...(small?.has(p.id) ? [[opened.has(PEOPLE) ? SMALL_KEY : kindsShown().some(k => k.id === PEOPLE) ? kindKey(PEOPLE) : moreKey(), small.get(p.id)!] as [Key, Dollars]] : [])]);
       const best = from.sort((x, y) => y.to.get(p.id)! - x.to.get(p.id)!)[0];
-      return { name: nameOf(p), text: `raised ${usdK(p.raised || 0)}. ` + (best ? `Largest donor: ${best.name}, ${usdK(best.to.get(p.id)!)}. The glowing bubbles gave to them.` : 'None of the named donors gave to them.'), faces: null, bubbles: gave, word: 'gave', entity: entityFor(p) };
+      return { name: nameOf(p), text: `raised ${usdK(p.raised || 0)}. ` + (best ? `Largest donor: ${best.name}, ${usdK(best.to.get(p.id)!)}. The bubbles marked Gave paid them.` : 'None of the named donors gave to them.'), faces: null, bubbles: gave, word: 'Gave', entity: entityFor(p) };
     }
-    if (!b) return { name: 'Everyone', text: `raised ${usdK(sums(raised))} ${since()}. Point at a donor to see who it paid.`, faces: null, bubbles: new Map(), word: 'got', entity: null };
+    if (!b) return { name: 'Everyone', text: `raised ${usdK(sums(raised))} ${since()}. Point at a donor to see who it paid.`, faces: null, bubbles: new Map(), word: 'Received', entity: null };
     const own = new Set(b.group.map(d => d.id)), paid = addUp(b.group.flatMap(d => [...d.paid]).filter(([to]) => !own.has(to)).map(([to, x]): [Key, Dollars] => [at(givers.get(to)!), x]));
     paid.delete(key);
     const one = b.group.length === 1 && key.startsWith('d:') ? b.group[0] : null, off = one?.beyond || [];
-    return { name: b.name, faces: b.to, bubbles: paid, word: 'got', entity: one ? { tag: 'name', id: one.id, name: one.name } : key.startsWith('k:') ? { tag: 'industry', id, name: b.name } : null,
-      text: `gave ${usdK(b.amount)} to ${plural(b.to.size, 'politician')}.` + (key === SMALL_KEY ? ` They are ${num(g.small!.people)} people who each gave less than ${usd(g.small!.under)}.` : '') + (paid.size ? ` ${one ? 'It' : 'They'} also paid the glowing bubbles ${usdK(sums(paid))}.` : '') + (off.length ? ` ${paid.size ? 'And' : 'It also paid'} ${plural(off.length, 'name')} not shown here, most to ${off[0].name}, ${usdK(off[0].amount)}.` : '') };
+    return { name: b.name, faces: b.to, bubbles: paid, word: 'Received', entity: one ? { tag: 'name', id: one.id, name: one.name } : key.startsWith('k:') ? { tag: 'industry', id, name: b.name } : null,
+      text: `gave ${usdK(b.amount)} to ${plural(b.to.size, 'politician')}.` + (key === SMALL_KEY ? ` They are ${num(g.small!.people)} people who each gave less than ${usd(g.small!.under)}.` : '') + (paid.size ? ` ${one ? 'It' : 'They'} also paid the bubbles marked Received, ${usdK(sums(paid))} in all.` : '') + (off.length ? ` ${paid.size ? 'And' : 'It also paid'} ${plural(off.length, 'name')} not shown here, most to ${off[0].name}, ${usdK(off[0].amount)}.` : '') };
   };
   const byRank = (amounts: Map<MemberId, Dollars>) => (a: Person, b: Person): number => (order === 'money' ? (amounts.get(b.id) || 0) - (amounts.get(a.id) || 0) || (raised.get(b.id) || 0) - (raised.get(a.id) || 0) : 0) || surname(a).localeCompare(surname(b)) || a.name.localeCompare(b.name);
   /** Everything that depends on what is pointed at: order, amounts and dimming of the faces, the glow, the words. */
@@ -222,7 +223,7 @@ export async function money(arg: string): Promise<View> {
     wall.classList.toggle('aimed', !!f.faces || !!me);
     for (const [id, el] of cells) {
       const p = person.get(id)!, x = amounts.get(id) || 0;
-      el.classList.toggle('lit', me ? id === me : x > 0); el.setAttribute('aria-pressed', String(pin === faceKey(id)));
+      el.classList.toggle('lit', me ? id === me : x > 0); el.classList.toggle('me', id === me); el.setAttribute('aria-pressed', String(pin === faceKey(id)));
       const text = !f.faces && order === 'name' ? surname(p) : x ? usdK(x) : f.faces ? '–' : 'no total';
       el.lastElementChild!.textContent = text; el.title = `${nameOf(p)} (${p.party}): ${f.faces ? (x ? usdK(x) + ' from ' + f.name : 'nothing found from ' + f.name) : x ? usdK(x) + ' raised' : 'no total'}`; el.setAttribute('aria-label', el.title);
     }
@@ -232,11 +233,34 @@ export async function money(arg: string): Promise<View> {
     for (const [k, el] of elements) {
       const b = drawn.get(k), x = f.bubbles.get(k);
       if (!b) continue; // on its way out
-      el.classList.toggle('glow', x != null); if (x != null) el.style.setProperty('--g', (15 + 85 * Math.sqrt(x / strongest)).toFixed(0) + '%'); el.classList.toggle('me', k === key); el.classList.toggle('held', held.has(k)); if (b.does === 'pins') el.setAttribute('aria-pressed', String(k === pin));
-      el.querySelector('small')!.textContent = x == null ? usdK(b.amount) : f.word + ' ' + usdK(x);
+      el.classList.toggle('glow', x != null); el.classList.toggle('gave', x != null && f.word === 'Gave'); if (x != null) el.style.setProperty('--g', (15 + 85 * Math.sqrt(x / strongest)).toFixed(0) + '%'); el.classList.toggle('me', k === key); el.classList.toggle('held', held.has(k)); if (b.does === 'pins') el.setAttribute('aria-pressed', String(k === pin));
+      el.querySelector('small')!.textContent = usdK(b.amount);
     }
     about.replaceChildren(h('p', null, h('b', null, f.name), ' ', f.text), h('div', { class: 'acts' }, f.entity && key === pin ? h('button', { type: 'button', class: 'btn primary', onclick: () => profile(f.entity!) }, 'Profile') : null, pin && key === pin ? h('button', { type: 'button', class: 'btn', onclick: () => choose('') }, 'Clear') : null));
-    arrange(amounts);
+    tags.replaceChildren(...[...drawn].flatMap(([k, b]) => {
+      const x = f.bubbles.get(k), c = circles.get(k)!;
+      return k !== key && x == null ? [] : [h('b', { class: 'ntag' + (k === key || f.word === 'Gave' ? ' out' : ''), style: `left:${Math.min(field.clientWidth - 40, Math.max(40, c.x))}px;top:${c.y - c.r - (b.does === 'closes' ? 14 : 9)}px` }, k === key ? 'Giving' : f.word + ' ' + usdK(x!))];
+    }));
+    arrange(amounts); stream(f.word === 'Received' ? key : '', f.bubbles);
+  }
+  let streaming: { key: Key; at: Map<Key, Circle> } = { key: '', at: circles }, stops: { stop(): void }[] = [];
+  /** Dots moving from the giver into each bubble it paid, so the direction is seen and not only read. Largest payments only; none when the reader prefers less motion. */
+  function stream(key: Key, paid: Map<Key, Dollars>): void {
+    if (streaming.key === key && streaming.at === circles) return;
+    streaming = { key, at: circles };
+    stops.forEach(s => s.stop()); stops = []; flow.replaceChildren();
+    const a = circles.get(key), most = Math.max(0, ...paid.values());
+    if (!a || !lib || still.matches) return;
+    for (const [to, x] of [...paid].sort((p, q) => q[1] - p[1]).slice(0, 12)) {
+      const b = circles.get(to), far = b ? Math.hypot(b.x - a.x, b.y - a.y) : 0;
+      if (!b || !far) continue;
+      const [ux, uy] = [(b.x - a.x) / far, (b.y - a.y) / far], wide = 5 + 5 * Math.sqrt(x / most), start = Math.min(a.r * 0.6, far), end = Math.max(start, far - b.r * 0.35), at = (d: number, o: number, u: number): number => o + u * d - wide / 2;
+      for (let i = 0; i < 3; i++) {
+        const dot = h('i', { style: `width:${wide.toFixed(1)}px;height:${wide.toFixed(1)}px;opacity:0` });
+        flow.append(dot);
+        stops.push(lib.animate(dot, { x: [at(start, a.x, ux), at(end, b.x - ux * far, ux)], y: [at(start, a.y, uy), at(end, b.y - uy * far, uy)], opacity: [0, 1, 1, 0] }, { duration: 1.5, delay: i * 0.5, repeat: Infinity, ease: 'easeInOut' }));
+      }
+    }
   }
   const spring = { type: 'spring', bounce: 0.12, duration: 0.55 } as const;
   /** Faces in their new order, each sliding from where it is now to its new place. */
@@ -304,7 +328,7 @@ export async function money(arg: string): Promise<View> {
       else if (lib) lib.animate(el, to, { duration: 0 });
     }
     // An opened bubble comes before what it holds, so the page reads in order and the names lie on top.
-    field.replaceChildren(...flat_.map(b => elements.get(b.key)!), ...[...field.children].filter(el => (el as HTMLElement).inert));
+    field.replaceChildren(...flat_.map(b => elements.get(b.key)!), ...[...field.children].filter(el => (el as HTMLElement).inert), flow, tags);
     quiet = performance.now() + 500; // bubbles sliding under a still pointer are not being pointed at
     if (holds) elements.get(holds)?.focus({ preventScroll: true });
   }
@@ -345,6 +369,7 @@ export async function money(arg: string): Promise<View> {
   let seen = '';
   const watch = new ResizeObserver(() => {
     const now = [donors.clientWidth, donors.clientHeight, wall.clientWidth, matchMedia('(max-width: 900px)').matches ? '' : wall.clientHeight].join();
+    if (!donors.clientWidth) stream('', new Map()); // the page was left: nothing keeps moving
     if (!donors.clientWidth || now === seen) return;
     const first = !seen;
     seen = now; size();
@@ -356,6 +381,6 @@ export async function money(arg: string): Promise<View> {
     if (missing) about.prepend(h('p', null, 'That name has no place on this page, so here is everyone.'));
   });
   watch.observe(donors); watch.observe(wall); // not the page: a profile opening beside them changes only these
-  return { title: 'New Money', wide: true, body: h('div', null, body, h('div', { class: 'nfoot' }, h('p', { class: 'wkey' }, h('i', { class: 'nkind', 'aria-hidden': 'true' }), h('span', null, 'A kind of donor: click to open it'), h('i', { class: 'ngroup', 'aria-hidden': 'true' }), h('span', null, 'One donor: click for its profile')), h('p', { class: 'wkey' }, h('span', null, 'Money went to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats')), h('p', { class: 'wkey' }, h('i', { class: 'nglow', 'aria-hidden': 'true' }), h('span', null, 'Was paid by, or gave to, what you point at; brighter is more')),
+  return { title: 'New Money', wide: true, body: h('div', null, body, h('div', { class: 'nfoot' }, h('p', { class: 'wkey' }, h('i', { class: 'nkind', 'aria-hidden': 'true' }), h('span', null, 'A kind of donor: click to open it'), h('i', { class: 'ngroup', 'aria-hidden': 'true' }), h('span', null, 'One donor: click for its profile')), h('p', { class: 'wkey' }, h('span', null, 'Money went to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats')), h('p', { class: 'wkey' }, h('b', { class: 'ntag out' }, 'Giving'), h('span', null, 'money going out'), h('b', { class: 'ntag' }, 'Received'), h('span', null, 'money coming in; a brighter glow is more')),
     h('p', { class: 'sub' }, 'A bubble’s area is its dollars; the smallest are drawn larger so they can be read and tapped. ' + smallNote(g) + ' Some groups are counted together with their own PAC. Payments between bubbles are counted where two names total ' + usd(net.graph.floor) + ' or more. ' + NOTE + ' Kinds are what each group openly is, set by AI raters and mostly not checked by a person. Only people who won their seat are shown; ', link(govHref('politicians'), 'the others are here'), '.'), sourcePayments(net.graph))) };
 }
