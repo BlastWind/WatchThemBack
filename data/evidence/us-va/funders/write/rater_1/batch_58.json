@@ -1,0 +1,45 @@
+{"entities": [
+{"id": "funder-91d99fb120", "kind": "business", "industry": "technology-media",
+ "claims": [
+  {"blank": "who", "text": "This group's name refers to Vantage Data Centers, which develops and operates data centers on five continents.", "url": "https://www.digitalbridge.com/news/2024-06-13-vantage-data-centers-completes-92-billion-equity-investment-led-by-digitalbridge-and-silver-lake", "quote": "Developing and operating across five continents in North America, EMEA and Asia Pacific, Vantage has evolved data center design in innovative ways", "allegation": false},
+  {"blank": "money", "text": "Vantage Data Centers, the company behind this group, completed a $9.2 billion equity investment in June 2024 led by DigitalBridge Group.", "url": "https://www.digitalbridge.com/news/2024-06-13-vantage-data-centers-completes-92-billion-equity-investment-led-by-digitalbridge-and-silver-lake", "quote": "Vantage Data Centers, a leading global provider of hyperscale data center campuses, has completed a $9.2 billion equity investment led by investment vehicles managed by DigitalBridge Group, Inc.", "allegation": false},
+  {"blank": "stake", "text": "Vantage Data Centers, the company behind this group, won Loudoun County approval in March 2023 to build an 800,000-square-foot campus in Sterling.", "url": "https://www.pecva.org/region/loudoun/sterling-air-quality-study-event/", "quote": "In March 2023, Vantage Data Centers got approval from Loudoun’s Board of Supervisors to build an 800,000-square-foot data center campus in Sterling.", "allegation": false},
+  {"blank": "did", "text": "From 2024 to 2026 this group gave $191,750 in 128 gifts to 77 committees, according to Virginia's campaign finance records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $191,750 in 128 gifts to 77 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recorded recipient was VA Digital Infrastructure PAC, which received $100,000 in two gifts between December 2024 and December 2025.", "url": "https://cfreports.elections.virginia.gov/Report/Index/438719", "quote": "To VA Digital Infrastructure PAC (Political Action Committee): $100,000 in 2 gifts, 2024-12-31 to 2025-12-12", "allegation": false},
+  {"blank": "dispute", "text": "Loudoun County later changed its data center rules to require a special exception for power generation facilities, after Vantage's 2023 turbine change drew public criticism.", "url": "https://www.pecva.org/region/loudoun/sterling-air-quality-study-event/", "quote": "Since then, Loudoun has updated its data center definition to exclude associated utility infrastructure and require a special exception for power generation facilities.", "allegation": false},
+  {"blank": "other_side", "text": "Its opponents, the Piedmont Environmental Council, released a 2026 analysis estimating $53 million to $99 million a year in health damages from Vantage's on-site power in Loudoun County.", "url": "https://www.pecva.org/resources/press/press-release-new-study-finds-on-site-power-at-virginia-data-center-could-result-in-53-million-99-million-in-annual-health-damages/", "quote": "emissions from the Vantage Data Center’s permitted on-site power system in Loudoun County could result in $53 million–$99 million per year in health-related damages", "allegation": false}
+ ],
+ "missing": {"own_case": "The opened pages hold no statement of Vantage's own on Virginia policy; the unchecked note on its case was not verified."},
+ "followups": [{"blank": "own_case", "query": "Vantage Data Centers Virginia policy position statement", "why": "own_case is empty; need the company's own stated position on Virginia tax or permit rules."}]
+},
+{"id": "funder-277f0208bb", "kind": "business", "industry": "gambling",
+ "claims": [
+  {"blank": "who", "text": "In a 2022 release, Arrow International, Inc. said it is the world's largest manufacturer of charitable and social gaming products, including paper and electronic pull tabs.", "url": "https://www.prweb.com/releases/arrow-international-inc-becomes-only-ohio-manufacturer-to-receive-electronic-instant-bingo-endorsement-from-the-state-857941405.html", "quote": "the world's largest manufacturer of charitable and social gaming products, including paper and electronic pull tabs", "allegation": false},
+  {"blank": "money", "text": "Platinum Equity's website lists Arrow International among the companies in its portfolio.", "url": "https://www.platinumequity.com/our-company/arrow-international/", "quote": "Explore the full Platinum Equity portfolio of companies by transaction type, industry, location or ownership status.", "allegation": false},
+  {"blank": "stake", "text": "Virginia's agriculture department (VDACS) lists Arrow International, Inc. as a licensed electronic pull-tab manufacturer, with its permit expiring May 31, 2027.", "url": "https://www.vdacs.virginia.gov/charitable-gaming-registered-suppliers.shtml", "quote": "Arrow International, Inc. | 9900 Clinton Road Brooklyn, OH 44144 | 216-961-3500 | 5/31/27", "allegation": false},
+  {"blank": "did", "text": "In September 2021 Arrow International told a Virginia legislative study panel that it supports stronger eligibility criteria for charitable gaming suppliers.", "url": "https://hodspeak.house.virginia.gov/meetings/10255/public_comments", "quote": "We support legislation or policies that enhance the existing regulatory framework by strengthening the eligibility criteria for manufacturers and suppliers of charitable gaming supplies", "allegation": false},
+  {"blank": "did", "text": "From 2024 to 2026 this group gave $100,750 in 98 gifts to 64 committees, according to Virginia's campaign finance records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $100,750 in 98 gifts to 64 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "own_case", "text": "Arrow says its charitable gaming solutions help raise more than $1.5 billion a year for charities.", "url": "https://www.arrowinternational.com/", "quote": "Arrow partners with community-based organizations to deliver innovative charitable gaming solutions that help raise more than $1.5 billion annually for their causes.", "allegation": false}
+ ],
+ "missing": {
+  "dispute": "No lawsuit, investigation or public fight naming Arrow International was in the pages opened; the skill-game veto coverage does not name it.",
+  "other_side": "No opponent of Arrow International was named in the pages opened."
+ },
+ "followups": [{"blank": "dispute", "query": "Arrow International Virginia charitable gaming enforcement complaint", "why": "dispute is empty; checks whether any Virginia regulator or court acted against Arrow."}]
+},
+{"id": "funder-655d70efbd", "kind": "cause group", "industry": "multi-issue",
+ "claims": [
+  {"blank": "who", "text": "Greater Than, a women's giving group, was launched in June 2019 in Washington, D.C., by longtime friends Meredith McNeill and Margot Phillips.", "url": "https://www.greaterthanpac.org/whoweare", "quote": "Founded by longtime friends Meredith McNeill and Margot Phillips, Greater Than launched in June 2019 in Washington, DC.", "allegation": false},
+  {"blank": "money", "text": "Its FEC committee page reports $219,533 in total receipts, all of it from individual contributions.", "url": "https://www.fec.gov/data/committee/C00709485/", "quote": "Total individual contributions | $219,533.00", "allegation": false},
+  {"blank": "did", "text": "From 2024 to 2026 Greater Than gave $83,565 in 16 gifts to 14 Virginia committees, according to state campaign finance records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $83,565 in 16 gifts to 14 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recorded gift was $15,000 to Friends of Stacey Carroll, a candidate committee, on September 9, 2025.", "url": "https://cfreports.elections.virginia.gov/Report/Index/461426", "quote": "To Friends of Stacey Carroll (Candidate Campaign Committee): $15,000 in 1 gifts, 2025-09-09 to 2025-09-09", "allegation": false},
+  {"blank": "own_case", "text": "Greater Than says its members decide together which races and candidates to back, pooling money for larger investments.", "url": "https://www.greaterthanpac.org/", "quote": "Members decide together which races and candidates to support, combining their resources to make larger, more strategic investments than they could on their own.", "allegation": false}
+ ],
+ "missing": {
+  "stake": "No bill, rule, licence or tax tied to Greater Than was in the pages opened; its stated aim is electing candidates.",
+  "dispute": "No lawsuit, investigation or public fight naming Greater Than was in the pages opened.",
+  "other_side": "No opponent of Greater Than was named in the pages opened."
+ },
+ "followups": [{"blank": "stake", "query": "Greater Than PAC Virginia General Assembly position", "why": "stake is empty; checks whether the group took any position on a Virginia bill or rule."}]
+}
+]}

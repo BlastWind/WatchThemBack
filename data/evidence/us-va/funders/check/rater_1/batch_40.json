@@ -1,0 +1,49 @@
+{"entities": [
+{"id": "funder-04b9087b78",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Searched all pages for a denial of the PAC registration. Ballotpedia (Apr 21, 2026) names NDRC - VA among the committees registered as a PAC for the amendment. Daily Signal reports in-kind gifts, which do not contradict it."},
+ "kind": "cause group",
+ "industry": "elections-representation",
+ "industry_why": "Its stated issue is redistricting, how congressional districts are drawn; it is not a party or candidate committee.",
+ "missing": ["The court ruling that struck down the amendment in May 2026 (seen only in search previews)", "The Daily Signal's report of a $150,000 House Democratic Caucus gift, which the state record does not show", "Republican critics' view of the new maps, such as former Governor Youngkin's (State Navigate)"]},
+{"id": "funder-ad01f3378a",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "Searched all pages for a denial of the opposition to the veto. The joint VEA and NEA statement of May 15, 2026 calls the veto a profound disappointment and says they are not deterred; no page contradicts it."},
+ "kind": "union",
+ "industry": "labour-unions",
+ "industry_why": "A political fund of the NEA, a labour union; a union's PAC takes the union's industry.",
+ "missing": ["Spanberger's reasons for the veto and her stated support for bargaining (Reason, May 2026)", "The bill's cost estimates, about $50 million a year to the state (Reason)", "No page ties the 2025 gifts to the 2026 bill"]},
+{"id": "funder-edd95830e9",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Searched all pages for a contrary account of the 2024 veto requests. Cardinal News (Mar 21, 2024) quotes Jones that the association requested two specific vetoes; no opened page contradicts it."},
+ "kind": "association",
+ "industry": "business-professional",
+ "industry_why": "An association of elected sheriffs, which is an association of public officials; not a union or law-enforcement advocacy group.",
+ "missing": ["Sponsor Del. Seibold's reply to the association's objection to HB 161 (search preview only)", "The association's stance on the 2026 HB 1441 ICE law that sheriffs are suspending (Bolts, Dec 2026)", "Most of its 160 recipients; the record lists only 20 of them"]}
+]}

@@ -1,0 +1,23 @@
+{"entities": [
+{"id": "va-member-S0080", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches in place; it is a columnist's aside about the district's past farming, not a claim about Marsden's conduct."}, "missing": ["outcomes of his 2026 DJJ bills", "whether the parole-study bill was enacted", "his 2026 session record"]},
+{"id": "va-member-S0082", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote says 'at least one' bill each session; the sentence drops 'at least' but keeps the same meaning."}, "missing": ["2026 session outcomes of his animal bills", "his lead counsel role in Santolla v. Katz", "his 2026 special session votes"]},
+{"id": "va-member-S0085", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches the Blade's report of his announcement; the resignation and Feb. 18 date are stated plainly."}, "missing": ["his cannabis and transit legislation record", "the special election to fill his seat", "his 2026 Senate record"]},
+{"id": "va-member-S0088", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": true}
+], "main": {"n": 2, "stands": "yes", "why": "Quote matches; the sentence attributes the accusations to prosecutors and does not imply Lucas is proven guilty."}, "missing": ["Lucas's response to the resolution", "whether SR 173 advanced in committee", "status of the federal case"]},
+{"id": "va-member-S0096", "claims": [
+{"n": 1, "supported": "no", "why": "Reprints MOAA's announcement and DeSteph's own statement, with no independent reporting; reads as a press release.", "allegation": false},
+{"n": 2, "supported": "partly", "why": "2019 piece from an advocacy-leaning outlet; the personal-profit inference is stated as fact, with no DeSteph response or ethics finding shown.", "allegation": true}
+], "main": {"n": 1, "stands": "no", "why": "Only source is a reprinted award announcement; the award is not shown by independent journalism on this page."}, "missing": ["independent coverage of the MOAA award", "DeSteph's response to the stock and donation claims", "any ethics or disclosure review", "coverage of his 2026 gas-tax bill"]}
+]}

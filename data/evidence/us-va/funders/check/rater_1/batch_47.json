@@ -1,0 +1,27 @@
+{"entities": [
+{"id": "funder-5dc89c1c3e", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "'Trade group' is not on the page; the quote shows only that Gray is the association's executive director.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Searched the pages and previews for a reversal or later support for the opposition; none found. The page says the association opposes the legislation."}, "kind": "association", "industry": "health", "industry_why": "Trade association of Medicaid managed care health plans, which are health insurers; the PAC takes the health industry.", "missing": ["The association's stated reasons: the Dec 31, 2025 deadline and up to $17 million in administrative cost, both on its page", "What became of HB 2610 and SB 875 after the amendments that moved the deadline to July 2026, and whether the association's stance changed", "Whether any gift relates to these bills: $6,000 to Del. Mark Sickles, who chairs the committee that delayed the bill; no page links them"]},
+{"id": "funder-c0b418179b", "claims": [
+{"n": 1, "supported": "partly", "why": "Quote gives 2018 as when the landfill stopped accepting waste, not when WM took ownership; the Fairfax link comes from surrounding text.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "No page disproves it. The quote names the Fairfax County Park Authority, and the page says the park was expected to open in 2027. Only one page supports it."}, "kind": "business", "industry": "business-professional", "industry_why": "Waste company running landfills; no listed industry fits waste disposal, so it falls under businesses that fit no other entry.", "missing": ["The county's reasons for not owning the site (methane and waste risk) and the company's view of its park duty and 2027 opening", "The company's position on Virginia's draft solid waste plan (landfill capacity, packaging EPR), which could affect its business", "Its other Virginia landfill and permit record, including the open Rainwater CDD landfill the page mentions"]},
+{"id": "funder-93b8866421", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": true},
+{"n": 6, "supported": "yes", "why": "", "allegation": true},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "DoorDash's own January 2024 release applauds HB 734 and describes the match; no page shows a reversal. HB 734's final fate is not in the evidence."}, "kind": "business", "industry": "technology-media", "industry_why": "Wikipedia calls it an online food ordering and delivery company; an internet platform, so technology-media.", "missing": ["DoorDash's fuller response to the NYC settlement; it called the underpayment a mistake, and no other reply is shown", "What became of HB 734, and DoorDash's position on HB 1320 (2026, unemployment benefits), which the state record names without explanation", "Wikipedia carries a conflict-of-interest banner; no court, city or registry record was opened"]}
+]}

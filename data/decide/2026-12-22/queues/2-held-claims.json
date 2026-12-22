@@ -1,7 +1,7 @@
 {
  "order": 2,
- "title": "Claims that may allege a crime or misconduct",
- "about": "Each passed the quote check and the blind checker, but it may say that a named person or group did something criminal or improper. Anything left unanswered stays unpublished.",
+ "title": "Claims held for you",
+ "about": "Each passed the quote check and the blind checker, but it may say that a named person or group did something criminal or improper, or it rests on a court docket that may be about another group of the same name. Anything left unanswered stays unpublished.",
  "stack": true,
  "items": [
   {
@@ -21,6 +21,2421 @@
      "v": "Some ideas, however, are industry rent-seeking",
      "num": "Thomas Jefferson Institute 2025-10-19",
      "url": "https://www.thomasjeffersoninst.org/behind-the-rallies-slogans-and-rhetoric-clean-virginia-pushes-its-energy-agenda-with-voters/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-7e2259761a_1ca29afc",
+   "lines": [
+    {
+     "k": "About",
+     "v": "DAGA PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "RAGA's executive director, Adam Piper, said DAGA stayed silent for five days about Jay Jones's texts.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "RAGA Executive Director Adam Piper said October 8 that DAGA remained silent for five days about Jones’ “violent, graphic and reprehensible text messages.”",
+     "num": "Legal Newsline 2025-10-08",
+     "url": "https://www.legalnewsline.com/state-ags-and-supreme-courts/dem-gop-ag-groups-trade-barbs-about-abhorrent-jones-texts/article_1f46cbb9-aca6-4a35-9a6f-de703c4f3864.html"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-2c95fea188_119d3128",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Government That Works PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "New Lines Magazine reports that some progressive commentators criticized the PAC's Mississippi ad about China as racist and xenophobic.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "Frowned upon by some progressive commentators as racist and xenophobic",
+     "num": "New Lines Magazine 2026-10-30",
+     "url": "https://newlinesmag.com/running-notes/why-are-some-democrats-attacking-republicans-for-being-too-soft-on-china/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-34ff40ac34_10e52918",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Spirit Of Virginia PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Republican lieutenant governor nominee John Reid said Youngkin called him on the PAC's behalf to suggest he step out of the race.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "Youngkin had called him that morning on behalf of his political action committee to suggest that he step out of the race",
+     "num": "Tippinsights 2025-05-06",
+     "url": "https://tippinsights.com/can-virginia-gop-overcome-controversy-to-maintain-control-in-november/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-70beadaf1a_ad331db1",
+   "lines": [
+    {
+     "k": "About",
+     "v": "VoteVets (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "InfluenceWatch says its VoteVets Action Fund arm has been characterized as a dark-money group because it did not disclose its donors.",
+     "num": "money"
+    },
+    {
+     "k": "The quote",
+     "v": "VoteVets Action Fund has been characterized as a “dark money” group due to its failure to disclose donors.",
+     "num": "Influence Watch 2026-07-13",
+     "url": "https://www.influencewatch.org/non-profit/votevets-action-fund/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-588903e1c4_57590819",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Strategic Victory Fund (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "InfluenceWatch says the Strategic Victory Fund does not disclose its donors and has been labeled 'dark money'.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "The Strategic Victory Fund does not disclose its donors and has been labeled a “dark money” organization.",
+     "num": "Influence Watch 2026-04-27",
+     "url": "https://www.influencewatch.org/political-party/the-strategic-victory-fund/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-4bf742f462_a31a5ca8",
+   "lines": [
+    {
+     "k": "About",
+     "v": "American Federation of State, County and Municipal Employees People (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "After the governor vetoed the two bills on 2026-05-14, AFSCME's president publicly accused her of breaking a campaign promise on collective bargaining.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Governor Spanberger campaigned on the promise to end this historic injustice. But she has broken that promise by vetoing legislation",
+     "num": "AFSCME 2026-05-14",
+     "url": "https://afscme.org/press/releases/gov-spanberger-has-broken-the-promise-she-made-to-virginia/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-ec3d4857c4_b351b2ea",
+   "lines": [
+    {
+     "k": "About",
+     "v": "American Electric Power Company - VA Committee for Responsible Government (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Still to be litigated at the SCC: allegations that Appalachian Power overpaid another arm of its parent, American Electric Power, for Ohio Valley power.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "One of those will be allegations that Appalachian Power paid too much to another arm of the parent American Electric Power for power generated in the Ohio Valley.",
+     "num": "Virginia Free Press 2026-10-19",
+     "url": "https://virginiafreepress.com/appalachian-power-company-stakeholders-agree-on-no-increase-in-base-rates/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-0c33b2b62e_616eec42",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Huntington Ingalls Industries Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Settled in 2020: its Virginia shipbuilding division agreed to a $3.5 million deal with the federal contract watchdog over claims of race bias in craftwork hiring.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "has reached a $3.5 million deal with the federal government's contract watchdog to resolve claims that it discriminated against Black applicants in hiring for numerous craftwork jobs",
+     "num": "Law360 2020-10-19",
+     "url": "https://www.law360.com/articles/1320770/shipbuilder-settles-ofccp-race-bias-probe-for-3-5m"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-342bbd72af_9fec69e9",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Freedom Virginia Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Freedom Virginia said in a statement that Gov. Spanberger sold out to 'Big Pharma' and abandoned hard-working Virginians.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "sold out to ‘Big Pharma’ and abandoned hard working Virginians",
+     "num": "Cardinal News 2026-05-19",
+     "url": "https://cardinalnews.org/2026/05/19/governor-vetoes-legislation-to-create-prescription-drug-board/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-342bbd72af_6487097d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Freedom Virginia Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Freedom Virginia said Gov. Spanberger 'sold out to Big Pharma' in a statement on the day she vetoed the prescription drug board bill.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "sold out to ‘Big Pharma’ and abandoned hard working Virginians",
+     "num": "Cardinal News 2026-05-19",
+     "url": "https://cardinalnews.org/2026/05/19/governor-vetoes-legislation-to-create-prescription-drug-board/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-ec447107a0_5a28bdd8",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Capital One Service, LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Capital One denies any wrongdoing in the 360 Savings case, CBS News reports.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "The case, in which Capital One denies any wrongdoing, involves two types of savings accounts offered by the financial services giant.",
+     "num": "CBS News 2026-04-23",
+     "url": "https://www.cbsnews.com/news/capital-one-settlement-425-million-claim-how-much-will-you-get/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-15568fc36e_7f2c6fb2",
+   "lines": [
+    {
+     "k": "About",
+     "v": "PMI US Corporation Services (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Strauss Borrelli PLLC, a law firm, says it is investigating PMI US Corporate Services Inc. over a potential mass layoff in Richmond, Virginia.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Strauss Borrelli PLLC, a leading class action law firm, is investigating PMI US Corporate Services Inc dba Philip Morris International U.S. (“Philip Morris”) regarding its recent potential mass layoff in Richmond, Virginia.",
+     "num": "Strauss Borrelli PLLC - 2026-02-03",
+     "url": "https://straussborrelli.com/2026/02/03/philip-morris-international-warn-act-investigation/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-dc85ac86e7_2cd02121",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Williams, Mullen, Clark & Dobbins (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "A former case manager alleged sexual harassment and discrimination at the firm, according to a 2009 ABA Journal report.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "A former case manager for the Richmond, Va.-based Williams Mullen law firm has filed a sexual harassment and discrimination complaint that claims she was subjected to derogatory remarks and a prank involving a cucumber.",
+     "num": "ABA Journal 2009-11-12",
+     "url": "https://www.abajournal.com/news/article/bias_complaint_against_williams_mullen_alleges_cucumber_prank"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-709d639b16_d796b16e",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia National Gas PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "An attorney for the Southern Environmental Law Center said the rate increase is flatly inconsistent with the Environmental Justice Act.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "That’s flatly inconsistent with the Environmental Justice Act.",
+     "num": "Southern Environmental Law Center 2025-12-19",
+     "url": "https://www.selc.org/press-release/virginia-natural-gas-rate-hike-approved-despite-disproportionate-harm-to-low-income-ratepayers/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-c1ca60013e_c462c9b0",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Sentara Health Plus (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Checks and Balances Project, an investigative watchdog blog, said in 2021 that Sentara used the certificate-of-need process to try to stop a rival opening a heart surgery center.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "Sentara Healthcare used the convoluted COPN system to attempt to stop a rival from opening an open-heart surgery center",
+     "num": "Checks and Balances Project 2021-03-31",
+     "url": "https://checksandbalancesproject.org/virginia-copn-process-needs-a-road-map/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-88697e3d21_225fc0b5",
+   "lines": [
+    {
+     "k": "About",
+     "v": "American HealthCare, LLC DBA Heritage Hall-Blacksburg (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In 2012 a Virginia court reversed the Medicaid agency's final decision against American Healthcare, L.L.C., a nursing-home chain, and sent the case back for reimbursement.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "the Court, for the reasons stated reverses the Final Agency Decision and remands the matter to the Department of Medical Assistance Services with instructions to process the proper reimbursement allowance.",
+     "num": "American Healthcare, L.L.C. v. Department of Medical Assistance Services and Gregg A. Pane, Director 2012-01-09",
+     "url": "https://law.co/app/cases/5762216/american-healthcare-l-l-c-v-department-of-medical-assistance-services-and-gregg-"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-88697e3d21_5e232d63",
+   "lines": [
+    {
+     "k": "About",
+     "v": "American HealthCare, LLC DBA Heritage Hall-Blacksburg (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Victoria Jackson, a CNA and long-term care advocate, says the three lobbyists on nursing home policy, one for American HealthCare, are advocating for impunity, not residents.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "These lobbyists are not advocating for residents. They are advocating for impunity.",
+     "num": "Change.org 2025-04-08",
+     "url": "https://www.change.org/p/revoke-harrisonburg-health-and-rehabilitation-s-license-to-operate-protect-our-elderly/u/33411261"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-b5d2661fed_f06da011",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Comcast Financial Agency Corporartion (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Comcast has since filed a second FCC complaint, reported in July 2026, saying Appalachian Power (APCO) kept imposing charges that conflict with the February ruling.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "APCo has continued to impose charges inconsistent with the ruling. Hence, Comcast has recently filed a second complaint with the FCC asking the Commission to enforce the order it issued five months ago.",
+     "num": "Fierce Network 2026-07-15",
+     "url": "https://www.fierce-network.com/broadband/comcast-att-duke-it-out-utilities-over-pole-attachments"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-0155d47326_72b261a4",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Elite Contracting Group (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Elite Contracting Group Inc. faced a 2021 personal injury suit, dismissed with prejudice in March 2022.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "ORDERED that this action is hereby DISMISSED WITH PREJUDICE, with the concurrence of the defendant",
+     "num": "PacerMonitor 2021-03-18",
+     "url": "https://www.pacermonitor.com/public/case/39083080/Milazzo_v_Elite_Contracting_Group_Inc"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-9056d83413_ba054c06",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Anheuser-Busch Companies, LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In February 2020 Anheuser-Busch Companies, LLC filed a federal complaint against four railroads, according to the court docket.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "COMPLAINT against defendant BNSF Railway Company, CSX Transportation, Inc., Norfolk Southern Railway Company, Union Pacific Railroad Company",
+     "num": "PacerMonitor 2020-02-01",
+     "url": "https://www.pacermonitor.com/public/case/32125002/AnheuserBusch,_LLC_et_al_v_BNSF_Railway_Company_et_al"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-94eccc1069_aa157d04",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Jane Fonda Climate PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "A Washington complaint alleged the PAC failed to timely and accurately report legal expenses.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "The complaint alleged a violation of RCW 42.17A.235 and .240 by failing to timely and accurately report legal expenses.",
+     "num": "Jane Fonda Climate PAC: Alleged violation of RCW 42.17A.235 and .240 for failure to timely and accurately report legal expenses. (EY25 APR25) ",
+     "url": "https://pdc.wa.gov/rules-enforcement/enforcement/enforcement-cases/170918"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-edd95830e9_3bf10fea",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sherrif Association (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Virginia Sheriffs’ Association is led by executive director John Jones, according to a 2024 Cardinal News report.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "John Jones, the executive director of the Virginia Sheriffs’ Association, said that his group was",
+     "num": "Cardinal News 2024-03-21",
+     "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-edd95830e9_a04431f5",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sherrif Association (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In 2024 the Virginia Sheriffs’ Association asked Gov. Youngkin to specifically veto two proposals.",
+     "num": "stake"
+    },
+    {
+     "k": "The quote",
+     "v": "it had requested that Youngkin specifically veto two proposals",
+     "num": "Cardinal News 2024-03-21",
+     "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-edd95830e9_8c76ccdf",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sherrif Association (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In 2024 HB 161 would have protected prison or jail inmates from conviction for drug or alcohol possession when they sought overdose treatment.",
+     "num": "stake"
+    },
+    {
+     "k": "The quote",
+     "v": "The first, HB 161, sponsored by Del. Holly Seibold, D-Fairfax County, would have protected prison or jail inmates from being convicted of possessing, buying or selling alcohol or drugs if the inmates seek emergency treatment for an overdose for themselves or others.",
+     "num": "Cardinal News 2024-03-21",
+     "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-edd95830e9_c797d004",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sherrif Association (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In a 2024 email, Chris Kaiser, policy director of the ACLU of Virginia, questioned whether the sheriffs’ association was serious about public safety.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "If Governor Youngkin — or the Virginia Sheriffs’ Association — were serious about public safety, he wouldn’t make it harder for people to come forward when they need help",
+     "num": "Cardinal News 2024-03-21",
+     "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-edd95830e9_82cfa999",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sherrif Association (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Jones said in 2024 that the association supported the governor's vetoes and represents sheriffs across the state.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "We supported the vetoes, and we represent the law enforcement and the sheriffs across the state, I think that speaks for itself.",
+     "num": "Cardinal News 2024-03-21",
+     "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-edd95830e9_ad48bf3d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Sherrif Association (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Jones said some of the vetoed bills would have made it more difficult for sheriffs to do their jobs.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "Some of those bills would have made it more difficult for sheriffs to do their jobs",
+     "num": "Cardinal News 2024-03-21",
+     "url": "https://cardinalnews.org/2024/03/21/youngkin-signs-36-more-bills-but-vetoes-22-criminal-justice-measures/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-089995c916_71d740eb",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Elevance Health, INC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Bon Secours Mercy Health, a hospital system, alleges in its 2023 lawsuit that Anthem delayed and denied reimbursement.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "The new lawsuit alleges Anthem has delayed and denied reimbursement, including through measures like downcoding emergency room claims",
+     "num": "Healthcare Dive 2023-08-29",
+     "url": "https://www.healthcaredive.com/news/bon-secours-anthem-bcbs-lawsuit-unpaid-claims/692109/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-abc21a363c_1c3965ea",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Omega Protien (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Chesapeake Bay Foundation accused the Reedville firms, Omega Protein and Ocean Harvesters, of political pressure to keep state menhaden research funding out of the budget.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "CBF accused the Reedville firms of using “political pressure” to persuade legislators not to approve research funding in the state budget.",
+     "num": "National Fisherman 2026-06-30",
+     "url": "https://www.nationalfisherman.com/lawmakers-approve-funding-of-menhaden-study"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-4cb267304a_e6517373",
+   "lines": [
+    {
+     "k": "About",
+     "v": "McGuirewoods LLP (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Government Accountability Project claimed that McGuireWoods billed the U.S. Agency for Global Media $1.625 million after a no-bid contract to investigate the Open Technology Fund.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "claimed McGuireWoods had billed USAGM $1.625 million at an average rate of $320 an hour after receiving a no-bid contract to investigate OTF as well as Voice of America employees.",
+     "num": "Wikimedia Foundation, Inc. 2007-07-26",
+     "url": "https://en.wikipedia.org/wiki/McGuireWoods"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-c86566b1ae_06874fc8",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia A.F.L. - C.I.O. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "After the governor's veto, the Virginia AFL-CIO publicly called it a devastating betrayal of public employees.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "This veto is a devastating betrayal to the hundreds of thousands of public employees who have spent years",
+     "num": "Virginia AFL-CIO 2026-05-14",
+     "url": "https://va-aflcio.org/news/virginia-afl-cio-statement-governor-spanbergers-veto-collective-bargaining"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-93b8866421_3d3e8dbe",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Doordash Inc (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "New York City's mayor announced a $131.5 million settlement with DoorDash in September 2026, which the city said resolved systematic violations of its delivery worker laws.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "NYC Mayor Zohran Mamdani announced a record $131.5 million settlement with DoorDash on September 22, 2026, resolving what the city called systematic violations of its delivery worker laws that affected about 260,000 workers.",
+     "num": "Wikimedia Foundation, Inc. 2015-06-21",
+     "url": "https://en.wikipedia.org/wiki/DoorDash"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-93b8866421_bb566953",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Doordash Inc (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Wikipedia says DoorDash has been sued for or held legally liable for withholding tips, misclassifying workers, withholding sick time and illegally selling personal data.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "DoorDash has been sued for or held legally liable for withholding tips, reducing tip transparency, antitrust price manipulation, listing restaurants without permission, misclassifying workers, withholding sick time, and illegally selling personal data.",
+     "num": "Wikimedia Foundation, Inc. 2015-06-21",
+     "url": "https://en.wikipedia.org/wiki/DoorDash"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-7c00a4bd96_58ca13e1",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Visa Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Merchants Payments Coalition, a merchant group, says that if the settlement is approved, Visa and Mastercard's price-fixing will be protected for years.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "If this flawed settlement is approved, Visa and Mastercard’s price-fixing will be protected for years to come.",
+     "num": "Merchants Payments Coalition 2026-11-16",
+     "url": "https://merchantspaymentscoalition.com/more-1000-merchants-urge-judge-reject-flawed-visamastercard-swipe-fee-settlement"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-89c5bbfd2e_40f3a58d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Transurban Limited (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Settled: a 2015 drivers' class action over Express Lanes tolls and fees, with Transurban agreeing to pay no more than $1,350,000 to class members.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Transurban will not pay more than $1,350,000 collectively to Class Members; thus, payments will be reduced",
+     "num": "cases.justia.com ",
+     "url": "https://cases.justia.com/federal/district-courts/virginia/vaedce/1:2015cv00494/317803/108/0.pdf"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-af072a192c_18306934",
+   "lines": [
+    {
+     "k": "About",
+     "v": "NRDC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "NRDC says the West Virginia Attorney General opened an investigation of it and other groups on the stated ground that they may have committed consumer fraud.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "The Attorney General of West Virginia recently initiated an investigation of NRDC and a handful of other groups on the stated ground that we may have committed consumer fraud.",
+     "num": "CleanTechnica 2026-11-02",
+     "url": "https://cleantechnica.com/2026/11/02/they-are-trying-to-silence-us/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-af072a192c_bedd0e58",
+   "lines": [
+    {
+     "k": "About",
+     "v": "NRDC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In a letter of inquiry, the House Natural Resources Committee called NRDC one of the most active litigating environmental nonprofit organizations driving the exploitation of statutory fee-shifting provisions.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "It calls NRDC “one of the most active litigating environmental nonprofit organizations driving the exploitation of statutory fee–shifting provisions.”",
+     "num": "CleanTechnica 2026-11-02",
+     "url": "https://cleantechnica.com/2026/11/02/they-are-trying-to-silence-us/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-6e78a45333_7ec465eb",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Enova, Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Consumer groups say the CFPB labeled Enova a repeat offender in 2023, after finding it kept illegal conduct going after a 2019 order.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "In 2023, the Consumer Financial Protection Bureau (CFPB) labeled Enova a “repeat offender,” after finding it had continued illegal behavior after an order was issued against it in 2019.",
+     "num": "National Consumer Law Center 2026-04-23",
+     "url": "https://www.nclc.org/fed-urged-to-reject-bank-application-that-would-greenlight-enovas-100-apr-loans-nationwide/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-22ab61f814_67b2a8c9",
+   "lines": [
+    {
+     "k": "About",
+     "v": "CVS Health Corporate Office (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "CVS said on its website that the July 2026 FTC settlement eliminates the need for ongoing litigation and investigations.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "eliminates the need for ongoing litigation and investigations and allows CVS Caremark to remain focused on delivering more value for American consumers and employers",
+     "num": "Healthcare Dive 2026-07-14",
+     "url": "https://www.healthcaredive.com/news/cvs-caremark-ftc-settlement-insulin-suit/825224/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-d77be56992_dff3eaf4",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Smithfield Support Services Corporation (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The EEOC sued Smithfield Foods in 2024 over alleged age discrimination against a 59-year-old employee who had worked there over 10 years.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "According to the lawsuit, the employee worked for Smithfield Foods for over 10 years before she was fired at the age of 59.",
+     "num": "ELH / HR4Sight 2024-06-03",
+     "url": "https://www.employmentlawhandbook.com/claims-and-penalties/eeoc-lawsuits-and-settlements-may-16-to-31-2024/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-d77be56992_4e50c936",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Smithfield Support Services Corporation (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Smithfield Foods struck a deal to end an EEOC suit alleging it fired a senior sales employee during a reduction-in-force, per a Law360 report.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Smithfield Foods has struck a deal to end a U.S. Equal Employment Opportunity Commission suit alleging the meat processor fired a senior sales employee during a reduction-in-force",
+     "num": "Law360 Employment Authority 2026-11-24",
+     "url": "https://www.law360.com/employment-authority/articles/2559135/smithfield-foods-to-pay-225k-in-eeoc-age-bias-suit"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-80e460cfee_a52791ce",
+   "lines": [
+    {
+     "k": "About",
+     "v": "The Virginia Foward PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Virginia Forward PAC's seed money came from court-ordered restitution, paid after a former treasurer of Saslaw's campaign embezzled $653,000.",
+     "num": "money"
+    },
+    {
+     "k": "The quote",
+     "v": "Seed money for the Virginia Forward PAC came from court-ordered restitution in the case of a former campaign treasurer who embezzled $653,000",
+     "num": "Cardinal News 2025-07-01",
+     "url": "https://cardinalnews.org/2025/07/01/saslaw-is-back-and-he-has-a-new-pac/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-bdb74d4bf9_997c4071",
+   "lines": [
+    {
+     "k": "About",
+     "v": "VHDC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Former candidate Susanna Gibson says the caucus threatened to withdraw support for her 2023 campaign if she spoke publicly.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Former Democratic House of Delegates candidate Susanna Gibson said Thursday that the Virginia House Democratic Caucus threatened to withdraw its support for her 2023 campaign if she spoke publicly about the controversy surrounding her candidacy.",
+     "num": "Virginia Scope 2026-12-10",
+     "url": "https://www.virginiascope.com/gibson-says-virginia-house-democrats-threatened-to-pull-campaign-support-if-she-broke-her-silence-in-2023/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-3a045cb945_2ce607a4",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Virginia Eagle Distributing Comapany LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "A federal lawsuit against Virginia Eagle Distributing Company ended on December 8, 2025, when the parties filed to dismiss it with prejudice.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "On December 8, 2025, the Parties filed a Stipulation of Dismissal With Prejudice",
+     "num": "PacerMonitor 2024-12-30",
+     "url": "https://www.pacermonitor.com/public/case/56344132/Doe_v_Virginia_Eagle_Distributing_Company,_LLC"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-16cb9d71f7_9ee69387",
+   "lines": [
+    {
+     "k": "About",
+     "v": "SIDEPRIZE LLC/DBA PRIZEPICKS (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "PrizePicks says it stopped its single-player game in West Virginia after a 2022 state cease-and-desist letter alleged it violated sports betting law.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "operation \"in violation of\" West Virginia Code § 29-22D-20(a). PrizePicks says it then stopped",
+     "num": "ago.wv.gov ",
+     "url": "https://ago.wv.gov/media/37570/download?inline"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-608eda99f5_22563a30",
+   "lines": [
+    {
+     "k": "About",
+     "v": "CNX Gas Company (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "A court filing is captioned Addison v. CNX Gas Company LLC, a lawsuit naming the company.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Addison v. CNX Gas Company LLC et al Doc. 233",
+     "num": "cases.justia.com ",
+     "url": "https://cases.justia.com/federal/district-courts/virginia/vawdce/1:2010cv00065/79086/233/0.pdf"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-608eda99f5_01510880",
+   "lines": [
+    {
+     "k": "About",
+     "v": "CNX Gas Company (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In that case, the federal court's order certified the action as a class action.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "action is hereby certified as a class action pursuant to Rules 23(a), 23(b)(2), and",
+     "num": "cases.justia.com ",
+     "url": "https://cases.justia.com/federal/district-courts/virginia/vawdce/1:2010cv00065/79086/233/0.pdf"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-5b2f4963b2_a2599a62",
+   "lines": [
+    {
+     "k": "About",
+     "v": "ATU COPE (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Amalgamated Transit Union's international president said Governor Spanberger stabbed the union in the back.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "history will reflect that Governor Spanberger stabbed us in the back",
+     "num": "Amalgamated Transit Union 2026-05-19",
+     "url": "https://www.atu.org/media/press/2026/governor-spanberger-double-crosses-workers-with-veto-of-bargaining-rights-bill"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-ec764b4403_99dee4f8",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Bloom Energy Coproration (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The class action over the 2018 IPO settled for $3 million in 2024.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "The case, formally known as Hunt v. Bloom Energy Corp., settled for $3 million in 2024",
+     "num": "LegalClarity 2026-06-26",
+     "url": "https://legalclarity.org/bloom-energy-lawsuit-securities-fraud-settlement-rulings/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-87d4b05df2_74756f21",
+   "lines": [
+    {
+     "k": "About",
+     "v": "AT & T (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "AT&T agreed to pay $59 million to settle a multistate claim, led by New York's attorney general, that it failed to protect customers' data in two breaches, in December 2026.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "securing $59 million from AT&T, Inc. (AT&T) to settle allegations that AT&T failed to protect",
+     "num": "theiowagazette.com 2026-12-17",
+     "url": "https://theiowagazette.com/article/963260737-attorney-general-james-secures-59-million-from-at-t-for-failing-to-protect-customers-from-two-major-data-breaches"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-87d4b05df2_51e4371d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "AT & T (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "New York's attorney general and the coalition say AT&T claimed until 2024 that the stolen data did not come from its network.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "Until 2024, AT&T claimed that the data did not come from its network, which meant the company failed to provide timely notice of the breach to impacted consumers.",
+     "num": "theiowagazette.com 2026-12-17",
+     "url": "https://theiowagazette.com/article/963260737-attorney-general-james-secures-59-million-from-at-t-for-failing-to-protect-customers-from-two-major-data-breaches"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-7415552631_8f9cd4e1",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Prince William Chamber PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Sources told Potomac Local News that Prince William Chamber CEO Robert Sweeney's January 2026 departure followed a completed outside leadership investigation.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Multiple independent sources say Sweeney’s departure follows a completed leadership investigation conducted by outside legal experts.",
+     "num": "Potomac Local News 2026-01-12",
+     "url": "https://www.potomaclocal.com/2026/01/12/prince-william-chamber-ceo-robert-sweeney-to-depart-after-leadership-investigation/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-8cd83b2a11_01948cf5",
+   "lines": [
+    {
+     "k": "About",
+     "v": "CWA-COPE PCC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "After the veto, CWA publicly said Governor Abigail Spanberger had broken faith with working people.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Governor Spanberger has broken faith with working people across the Commonwealth, turning her back on 500,000 Virginians working in public service.",
+     "num": "Communications Workers of America 2026-05-14",
+     "url": "https://cwa-union.org/news/releases/cwa-statement-spanbergers-broken-promises-working-virginians"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-050280f299_d9518d9b",
+   "lines": [
+    {
+     "k": "About",
+     "v": "L LOUISE LUCAS CAMPAIGN (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "This committee is named for Senator Louise Lucas, who chairs the Senate Finance and Appropriations Committee, which handles the state budget and tax policy.",
+     "num": "stake"
+    },
+    {
+     "k": "The quote",
+     "v": "and is currently the Chairman of the Senate Finance and Appropriations Committee, which handles the state budget, tax policy, and state expenditures",
+     "num": "justice.gov 2026-10-22",
+     "url": "https://www.justice.gov/opa/pr/virginia-state-senator-indicted-leading-criminal-marijuana-distribution-enterprise"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-050280f299_e6e16b95",
+   "lines": [
+    {
+     "k": "About",
+     "v": "L LOUISE LUCAS CAMPAIGN (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "A federal indictment unsealed on October 22, 2026, charges Sen. L. Louise Lucas with leading a marijuana racketeering conspiracy.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "A federal indictment unsealed on Thursday charges Virginia state Sen. L. Louise Lucas with leading a marijuana racketeering conspiracy",
+     "num": "RIX News 2026-10-22",
+     "url": "https://rixnews.com/en/news/virginia-senator-louise-lucas-indicted"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-050280f299_e76d38c7",
+   "lines": [
+    {
+     "k": "About",
+     "v": "L LOUISE LUCAS CAMPAIGN (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "FBI Director Kash Patel says Louise Lucas allegedly abused her Senate position to put her own financial interests first.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "Louise Lucas allegedly abused her position of public trust as a 30-year Virginia State Senator to put her own financial interests ahead of the people she represents",
+     "num": "justice.gov 2026-10-22",
+     "url": "https://www.justice.gov/opa/pr/virginia-state-senator-indicted-leading-criminal-marijuana-distribution-enterprise"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-050280f299_c4974d77",
+   "lines": [
+    {
+     "k": "About",
+     "v": "L LOUISE LUCAS CAMPAIGN (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Lucas says in a statement on X that she will not be intimidated, bullied or back down.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "I will not be intimidated. I will not be bullied. And I will not back down.",
+     "num": "RIX News 2026-10-22",
+     "url": "https://rixnews.com/en/news/virginia-senator-louise-lucas-indicted"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-95759d6ba1_df8acc0e",
+   "lines": [
+    {
+     "k": "About",
+     "v": "AFT COPE (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Virginia Public Sector Labor Coalition, which AFT belongs to, said Gov. Spanberger betrayed public service workers by vetoing collective bargaining legislation.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Gov. Spanberger Betrays More Than Half a Million Public Service Workers By Vetoing Historic Collective Bargaining Legislation",
+     "num": "American Federation of Teachers 2026-05-14",
+     "url": "https://www.aft.org/press-release/gov-spanberger-betrays-more-half-million-public-service-workers-vetoing-historic"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-45865ba018_16eec2b0",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Deloitte Consulting (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Federal Trade Commission confirmed receiving a complaint about Deloitte and did not comment further.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "FTC spokesperson Juliana Gruenwald Henderson confirmed receipt of the complaint but did not comment further.",
+     "num": "KFF Health News 2024-06-24",
+     "url": "https://kffhealthnews.org/health-industry/medicaid-deloitte-run-eligibility-systems-plagued-by-errors/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-45865ba018_f5f91d45",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Deloitte Consulting (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The National Health Law Program, a nonprofit, alleges Deloitte's systems have ongoing, nationwide errors and unfair and deceptive trade practices.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "filed a complaint urging the Federal Trade Commission to investigate Deloitte, alleging “ongoing and nationwide” errors and “unfair and deceptive trade practices.”",
+     "num": "Fortune 2024-09-05",
+     "url": "https://fortune.com/2024/09/05/deloitte-medicaid-systems-cost-eligibility/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-8957655708_12e76ab9",
+   "lines": [
+    {
+     "k": "About",
+     "v": "K-VA-T Food Stores, Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Food City reached a settlement with the federal government over its dispensing of opioids, in December 2024.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Food City has reached a settlement with the federal government related to their dispensing of opioids.",
+     "num": "WDEF 2024-12-24",
+     "url": "https://www.wdef.com/food-city-to-pay-over-8m-to-settle-opioid-dispensing-claims/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-8957655708_e7f1952c",
+   "lines": [
+    {
+     "k": "About",
+     "v": "K-VA-T Food Stores, Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Justice Department said the grocer would pay over $8 million over False Claims Act charges.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "The Department of Justice (DOJ) announced that the grocer will pay over $8 million over charges from the DOJ that they violated the False Claims Act.",
+     "num": "WDEF 2024-12-24",
+     "url": "https://www.wdef.com/food-city-to-pay-over-8m-to-settle-opioid-dispensing-claims/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-8957655708_37fbfbbd",
+   "lines": [
+    {
+     "k": "About",
+     "v": "K-VA-T Food Stores, Inc. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Federal prosecutors allege Food City knowingly gave customers opioids without a valid prescription at 24 or more locations.",
+     "num": "other_side"
+    },
+    {
+     "k": "The quote",
+     "v": "In the settlement, prosecutors allege that Food City knowingly gave customers opioids without a valid prescription in at least 24 different locations.",
+     "num": "WDEF 2024-12-24",
+     "url": "https://www.wdef.com/food-city-to-pay-over-8m-to-settle-opioid-dispensing-claims/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-3bd05f8acb_921648d4",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Holcomb Law (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "Holcomb Law, P.C., a Hampton Roads law firm founded by Wayne E. Holcomb, handles family law, criminal defense and personal injury cases.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "Wayne E. Holcomb is the founder of Holcomb Law, P.C., with offices in Yorktown, Newport News, Hampton, and Virginia Beach, Virginia, where he represents clients in divorce and family law, criminal/traffic defense and personal injury law.",
+     "num": "SuperLawyers.com ",
+     "url": "https://profiles.superlawyers.com/virginia/newport-news/lawyer/wayne-e-holcomb/36e2fba8-a418-4142-9b6d-1640bbb017e3.html"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-52858515a3_7f42f6bd",
+   "lines": [
+    {
+     "k": "About",
+     "v": "The Next 50 (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "An Iowa ethics complaint describes The Next 50 as a network of federal PACs, including a hybrid super PAC and 501(c)(4) groups.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "The Next 50 is a network of federal PACs, including a hybrid SuperPAC and 501(c)4s.",
+     "num": "bleedingheartland.com ",
+     "url": "https://www.bleedingheartland.com/static/media/2026/05/Wahls-Ethics-Complaint.pdf"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-52858515a3_eda7ba09",
+   "lines": [
+    {
+     "k": "About",
+     "v": "The Next 50 (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "An Iowa ethics complaint centered on Zach Wahls's role as executive director of The Next 50 Network from January 2024 to April 2025.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "The complaint centered on Wahls’ role as executive director of The Next 50 Network from January 2024 through April 2025",
+     "num": "The Gazette 2026-05-22",
+     "url": "https://www.thegazette.com/news/state/iowa-ethics-committee-unanimously-dismisses-complaint-against-zach-wahls/article_95cc2ee8-e12a-4b7f-ade4-4edb49515d29.html"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-52858515a3_398ae21b",
+   "lines": [
+    {
+     "k": "About",
+     "v": "The Next 50 (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "A bipartisan legislative ethics committee unanimously dismissed a complaint against Zach Wahls.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "A bipartisan legislative ethics committee unanimously dismissed a complaint against Zach Wahls on Friday",
+     "num": "The Gazette 2026-05-22",
+     "url": "https://www.thegazette.com/news/state/iowa-ethics-committee-unanimously-dismisses-complaint-against-zach-wahls/article_95cc2ee8-e12a-4b7f-ade4-4edb49515d29.html"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-b7b64ad639_e295342e",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Acadia Healthcare Company Inc PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In 2019 Acadia agreed to pay $17 million to resolve laboratory rebilling allegations in a CRC Health fraud case.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Acadia agreed to pay $17 million to resolve laboratory rebilling allegations in the CRC Health fraud case involving Acadia",
+     "num": "WJN 2026-10-23",
+     "url": "https://whistleblowerjustice.net/crc-health-acadia-s-west-virginia-treatment-centers-fraud-case/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_funder-b7b64ad639_60636f43",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Acadia Healthcare Company Inc PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "The claim",
+     "v": "In September 2024 Acadia agreed to pay $19.85 million to settle allegations of improper billing, the Justice Department said.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Acadia Healthcare to pay $19.85 million to settle allegations of improper billing, DOJ says",
+     "num": "Wikimedia Foundation, Inc. 2016-12-23",
+     "url": "https://en.wikipedia.org/wiki/Acadia_Healthcare"
     },
     {
      "k": "The checker",
@@ -91,6 +2506,321 @@
      "v": "Virginia Sen. Louise Lucas said Monday she has no plans to resign as she publicly addressed the federal charges against her for the first time on camera since being indicted last week.",
      "num": "CBS 6 News Richmond WTVR 2026-10-26",
      "url": "https://www.wtvr.com/news/local-news/louise-lucas-vows-not-to-resign-oct-26-2026"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-H0231_1d62312a",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Tony O. Wilt (member of the Virginia House of Delegates, R, district 34)"
+    },
+    {
+     "k": "The claim",
+     "v": "Cardinal News examines a challenger's charge that Wilt benefited from his 2019 I-81 funding vote and says the bill does not appear to have benefited his company.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "One thing that does set Payton’s campaign apart, though, is a line of attack that essentially accuses Wilt of being on the take.",
+     "num": "Cardinal News 2025-10-02",
+     "url": "https://cardinalnews.org/2025/10/02/the-shenandoah-valley-spawns-a-rare-competitive-race-and-charges-that-an-incumbent-used-his-office-to-help-himself-but-did-he/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-H0266_35bb6905",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Sam Rasoul (member of the Virginia House of Delegates, D, district 38)"
+    },
+    {
+     "k": "The claim",
+     "v": "Jewish groups called for Rasoul to resign as Education Committee chair, accusing him of antisemitic rhetoric.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Del. Rasoul uses his position and platform to regularly spew vitriol toward the Jewish people",
+     "num": "Jewish Insider 2025-12-11",
+     "url": "https://jewishinsider.com/2025/12/sam-rasoul-virginia-washington-jewish-groups-resign/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-H0362_4f976a0d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Thomas A. Garrett, Jr. (member of the Virginia House of Delegates, R, district 56)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that in 2018 rumors circulated that Garrett had misused his congressional staff for personal matters, which he disputed.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "In 2018, rumors circulated that he had misused his Congressional staff for personal matters – claims which he disputed – and in May of that year, he admitted his issues with alcohol and announced he would not seek reelection.",
+     "num": "Authory 2023-02-01",
+     "url": "https://authory.com/HeatherMichon/Candidates-for-the-Republican-nomination-for-56th-District-House-seat-make-their-case-ababc9c587f03426e8156f50850c3d6e3"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-H0364_379027de",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Timothy P. Griffin (member of the Virginia House of Delegates, R, district 53)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports Griffin was removed from two House committees after a subcommittee exchange, with Democrats calling his conduct disrespectful.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "said that Griffin was “completely inappropriate” and “completely out of order.”",
+     "num": "Cardinal News 2026-02-10",
+     "url": "https://cardinalnews.org/2026/02/10/griffin-booted-from-committees-democrats-say-he-disrespected-subcommittee-chair/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-H0369_f014b21c",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Hillary Pugh Kent (member of the Virginia House of Delegates, R, district 67)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Delegate Hillary Pugh Kent sponsored HB 928, which increases penalties for harassing watermen.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "The bill, sponsored by Delegate Hillary Pugh Kent of the state’s 67th District on Virginia’s Northern Neck, increases penalties for harassing watermen",
+     "num": "US Harbors 2024-03-27",
+     "url": "https://www.usharbors.com/2024/03/virginia-lawmakers-move-to-protect-commercial-fishermen-from-harassment-at-sea/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-H0380_826a7583",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Atoosa R. Reaser (member of the Virginia House of Delegates, D, district 27)"
+    },
+    {
+     "k": "The claim",
+     "v": "A court filing by a parents' group accused Reaser, then Loudoun school board vice chair, of limiting speakers' First Amendment rights.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Thursday’s filing in the Loudoun County Circuit Court accuses Reaser of limiting the First Amendment rights of speakers at those meetings by limiting who could speak and for how long.",
+     "num": "DCist 2021-11-19",
+     "url": "https://dcist.com/story/21/11/19/loudoun-county-school-board-third-petition-fight-for-schools/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-S0068_eb235b23",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Mark D. Obenshain (member of the Virginia Senate, R, district 2)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Sen. Mark Obenshain nominated Todd Gilbert for a new judgeship without the local bar association's input.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "State Sen. Mark Obenshain, R-Rockingham County, has found himself at odds with his local bar association after he nominated former House of Delegates Speaker Todd Gilbert for a newly created judgeship in the 26th Judicial District, without the bar’s input.",
+     "num": "Cardinal News 2026-04-03",
+     "url": "https://cardinalnews.org/2026/04/03/bar-association-says-newly-created-judgeship-was-filled-without-its-input/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-S0088_86913f0a",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Bryce E. Reeves (member of the Virginia Senate, R, district 28)"
+    },
+    {
+     "k": "The claim",
+     "v": "WHRO, reprinting the Virginia Mercury, reports Reeves asked the Senate to investigate Sen. Louise Lucas and consider expelling her after federal prosecutors accused her of using her legislative influence to benefit a cannabis business.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Republican state Sen. Bryce Reeves of Spotsylvania wants the Virginia Senate to investigate Democratic Sen. Louise Lucas of Portsmouth and consider expelling her after federal prosecutors accused her of using her legislative influence to benefit a cannabis business she co-owns.",
+     "num": "WHRO 2026-11-06",
+     "url": "https://www.whro.org/virginia-government/2026-11-06/gop-lawmaker-seeks-senate-investigation-possible-expulsion-of-sen-louise-lucas"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  },
+  {
+   "id": "ev_va-member-S0099_0ee6671c",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Glen H. Sturtevant, Jr. (member of the Virginia Senate, R, district 12)"
+    },
+    {
+     "k": "The claim",
+     "v": "Reports that Sturtevant proposed a bill on nursing home doctor visits after a CBS 6 investigation into a patient's time in a rehabilitation facility.",
+     "num": "news"
+    },
+    {
+     "k": "The quote",
+     "v": "Sturtevant proposed the bill following a CBS 6 investigation that highlighted two daughters who said their mother was in a skilled rehabilitation facility for 20 days",
+     "num": "CBS 6 News Richmond WTVR 2026-02-06",
+     "url": "https://www.wtvr.com/news/local-news/nursing-home-doc-oversight-feb-6-2026"
     },
     {
      "k": "The checker",

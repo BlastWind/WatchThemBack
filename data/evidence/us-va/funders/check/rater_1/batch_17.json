@@ -1,0 +1,43 @@
+{"entities": [
+{"id": "funder-4bf742f462",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "partly", "why": "The quote shows AFSCME's call for a worker voice; the veto of both bills and its date are not in the quote.", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": true},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Checked the state record and all opened pages. The veto of SB 378 and HB 1263 on 2026-05-14 is confirmed by the state record and the release; nothing contradicts AFSCME's stated aim."},
+ "kind": "union",
+ "industry": "labour-unions",
+ "industry_why": "A union's PAC takes its parent's industry. AFSCME is a public-sector labour union.",
+ "missing": ["The governor's stated reasons for the veto, including her request for amendments, which the opened pages report", "The party split of the $663,500 given to 91 committees", "AFSCME People's national outside-group giving on the contributions.fyi page, which the claims omit"]},
+{"id": "funder-6a0b9b89b2",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "The state record gives two gifts totaling $400,000, and no opened page shows other Virginia gifts by this fund. The UFCW federal committee pages are a different filer."},
+ "kind": "union",
+ "industry": "labour-unions",
+ "industry_why": "A union's PAC takes its parent's industry. The name suggests UFCW's Active Ballot Club, but no page confirms this Virginia filer belongs to UFCW.",
+ "missing": ["Which union runs this fund; the pages describe UFCW's federal Active Ballot Club, not this Virginia filing", "The party or caucus of the two recipients, and what the $350,000 gift was for", "Any statement from the fund or its union about the gifts"]},
+{"id": "funder-756132b925",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "partly", "why": "The quote shows $105,000 in two gifts to this committee; the sentence calls it the largest single gift.", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "Checked the state record and opened pages. Nothing contradicts the PAC's stated aim; its largest givers are developers and builders, which fits that aim."},
+ "kind": "association",
+ "industry": "real-estate",
+ "industry_why": "Stated industry is development and construction. Two of its top five givers are Comstock, a developer, which gave the most.",
+ "missing": ["No opened page ties this PAC to the SB 756 casino bill, and the claims do not say whether it backed or opposed it", "The governor's and Fairfax Board of Supervisors' reasons for vetoing SB 756, which the opened pages report", "Comstock's own position: it denied casino plans for Reston and Herndon, which the claims omit"]}
+]}

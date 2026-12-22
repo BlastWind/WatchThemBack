@@ -1,0 +1,105 @@
+{"entities": [
+{"id": "funder-7415552631", "names": ["Prince William Chamber of Commerce"], "queries": [
+{"blank": "stake", "query": "Prince William Chamber of Commerce data center zoning Virginia"},
+{"blank": "dispute", "query": "Prince William Chamber of Commerce Virginia leadership investigation"}
+]},
+{"id": "funder-8cd83b2a11", "names": ["Communications Workers of America", "United Campus Workers of Virginia"], "queries": [
+{"blank": "stake", "query": "Communications Workers of America Virginia collective bargaining bill"},
+{"blank": "dispute", "query": "Communications Workers of America Spanberger veto collective bargaining"}
+]},
+{"id": "funder-0c38a8cb60", "names": ["MGM Resorts International", "MGM National Harbor"], "queries": [
+{"blank": "stake", "query": "MGM Resorts Virginia Tysons casino bill"},
+{"blank": "dispute", "query": "MGM Resorts Virginia casino lobbying veto"}
+]},
+{"id": "funder-a9d6b1a8af", "names": ["Northern Virginia Electric Cooperative", "NOVEC"], "queries": [
+{"blank": "stake", "query": "NOVEC Virginia data center substation Diamond Hill"},
+{"blank": "dispute", "query": "NOVEC Diamond Hill substation opposition Virginia"}
+]},
+{"id": "funder-050280f299", "names": ["Louise Lucas"], "queries": [
+{"blank": "stake", "query": "Louise Lucas Virginia Senate Finance budget gaming"},
+{"blank": "dispute", "query": "Louise Lucas indictment legal defense Virginia"}
+]},
+{"id": "funder-a7358fed8e", "names": ["SMART Transportation Division", "SMART-TD"], "queries": [
+{"blank": "stake", "query": "SMART Transportation Division Virginia two-person crew bill"},
+{"blank": "dispute", "query": "SMART-TD Virginia two-person crew railroad opposition"}
+]},
+{"id": "funder-a06cdf449e", "names": ["Delta Dental of Virginia", "Delta Dental Plan of Virginia"], "queries": [
+{"blank": "stake", "query": "Delta Dental of Virginia insurance bill"},
+{"blank": "dispute", "query": "Delta Dental of Virginia loss ratio dispute"}
+]},
+{"id": "funder-91455ef284", "names": ["Vote Save America", "Crooked Media"], "queries": [
+{"blank": "stake", "query": "Vote Save America Virginia House of Delegates donations"},
+{"blank": "dispute", "query": "Vote Save America Virginia campaign spending criticism"}
+]},
+{"id": "funder-206552757b", "names": ["Bipartisan Network", "Bipartisan Network LLC"], "queries": [
+{"blank": "stake", "query": "Bipartisan Network Virginia Spanberger inaugural committee"},
+{"blank": "dispute", "query": "Bipartisan Network Virginia PAC criticism"},
+{"blank": "who", "query": "Bipartisan Network donors John Arnold Virginia"}
+]},
+{"id": "funder-bc45c7649f", "names": ["Live Casino Petersburg", "Cordish Companies"], "queries": [
+{"blank": "stake", "query": "Live Casino Petersburg Virginia casino lottery board"},
+{"blank": "dispute", "query": "Cordish Petersburg casino selection lawsuit Virginia"}
+]},
+{"id": "funder-ec416c5e50", "names": ["Energy Transfer", "Energy DELTA Lab"], "queries": [
+{"blank": "stake", "query": "Energy Transfer Wise County land Virginia"},
+{"blank": "dispute", "query": "Energy Transfer Virginia Beach terminal opposition"}
+]},
+{"id": "funder-0c432c3bfd", "names": ["Cigna Group", "Express Scripts"], "queries": [
+{"blank": "stake", "query": "Cigna Virginia pharmacy benefit HB 830"},
+{"blank": "dispute", "query": "Cigna Virginia SCC reimbursement order"}
+]},
+{"id": "funder-241425a768", "names": ["SMART union", "Sheet Metal Air Rail Transportation"], "queries": [
+{"blank": "stake", "query": "SMART union Virginia two-person crew law"},
+{"blank": "dispute", "query": "SMART union Virginia crew bill veto"}
+]},
+{"id": "funder-3464fc1b42", "names": ["Crow Holdings", "Harlan Crow"], "queries": [
+{"blank": "stake", "query": "Crow Holdings Northern Virginia real estate zoning"},
+{"blank": "dispute", "query": "Harlan Crow Virginia Earle-Sears donation criticism"}
+]},
+{"id": "funder-34ad9f5f6b", "names": ["Guarantee Trust Life"], "queries": [
+{"blank": "stake", "query": "Guarantee Trust Life Virginia insurance regulation"},
+{"blank": "dispute", "query": "Guarantee Trust Life FTC lawsuit Virginia"}
+]},
+{"id": "funder-3e4eccba35", "names": ["M.C. Dean", "Dean Extreme Steel"], "queries": [
+{"blank": "stake", "query": "M.C. Dean Virginia Caroline County incentives"},
+{"blank": "dispute", "query": "M.C. Dean Virginia lawsuit opposition"}
+]},
+{"id": "funder-70d40591c2", "names": ["International Association of Fire Fighters", "Virginia Professional Fire Fighters"], "queries": [
+{"blank": "stake", "query": "Virginia Professional Fire Fighters collective bargaining bill"},
+{"blank": "dispute", "query": "International Association of Fire Fighters Virginia Spanberger censure"}
+]},
+{"id": "funder-81bd5f8a60", "names": ["Allan Myers", "Allan Myers VA"], "queries": [
+{"blank": "stake", "query": "Allan Myers Virginia VDOT contracts transportation funding"},
+{"blank": "dispute", "query": "Allan Myers Virginia lawsuit asphalt plant"}
+]},
+{"id": "funder-90440e87ad", "names": ["Hurst Group", "Hurst Group Mississippi"], "queries": [
+{"blank": "stake", "query": "Hurst Group Virginia attorney general Miyares"},
+{"blank": "dispute", "query": "Hurst Group Republican Attorneys General Association Virginia"},
+{"blank": "who", "query": "Hurst Group LLC owners Mississippi Virginia"}
+]},
+{"id": "funder-95759d6ba1", "names": ["American Federation of Teachers", "AFT Virginia"], "queries": [
+{"blank": "stake", "query": "American Federation of Teachers Virginia collective bargaining bill"},
+{"blank": "dispute", "query": "American Federation of Teachers Spanberger veto Virginia"}
+]},
+{"id": "funder-b5577cb649", "names": ["AES Corporation", "AES Clean Energy"], "queries": [
+{"blank": "stake", "query": "AES Clean Energy Virginia solar siting SCC"},
+{"blank": "dispute", "query": "AES Sycamore Cross Solar Virginia Supreme Court"},
+{"blank": "who", "query": "AES Distribution Energy Virginia subsidiary"}
+]},
+{"id": "funder-b55e82da3c", "names": ["AFSCME", "American Federation of State, County and Municipal Employees"], "queries": [
+{"blank": "stake", "query": "AFSCME Virginia collective bargaining bill"},
+{"blank": "dispute", "query": "AFSCME Virginia Spanberger veto backlash"}
+]},
+{"id": "funder-d5d264a15b", "names": ["Swedish Match", "ZYN"], "queries": [
+{"blank": "stake", "query": "Swedish Match Virginia nicotine pouch tax HB 1449"},
+{"blank": "dispute", "query": "ZYN nicotine pouches Virginia public health opposition"}
+]},
+{"id": "funder-ff43d37f09", "names": ["Virginia Association of Residential Treatment Providers", "VARTP"], "queries": [
+{"blank": "stake", "query": "VARTP Virginia Medicaid residential treatment rates"},
+{"blank": "dispute", "query": "VARTP Virginia residential treatment JLARC psychiatric"}
+]},
+{"id": "funder-04dc6a4e03", "names": ["Virginia Society of Certified Public Accountants", "VSCPA"], "queries": [
+{"blank": "stake", "query": "Virginia Society of Certified Public Accountants licensure bill"},
+{"blank": "dispute", "query": "VSCPA Virginia sales tax professional services opposition"}
+]}
+]}

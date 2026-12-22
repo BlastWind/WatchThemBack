@@ -1,0 +1,21 @@
+{"entities": [
+{"id": "va-member-H0295", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Convirs-Fowler defended her cyberflashing bill at a Senate Judiciary hearing, which the committee then killed.", "url": "https://www.courthousenews.com/virginia-senate-committee-kills-cyber-flashing-bill/", "quote": "Convirs-Fowler defended the effort during a hearing of the state Senate Judiciary Committee hearing, saying the bill came from constituents who had been victimized by unwanted sexual photos sent via email, text or even during video-streamed events.", "allegation": false},
+{"blank": "news", "about": "mentioned", "text": "Reports Convirs-Fowler's proposed Virginia Beach charter change, which she says would increase representation, amid a wider debate over at-large voting.", "url": "https://www.wvtf.org/news/2025-02-12/bills-could-change-at-large-representation-in", "quote": "Delegate Kelly Convirs-Fowler has a charter change she says would increase representation.", "allegation": false}
+], "missing": {}, "followups": []},
+{"id": "va-member-H0297", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Guzmán, a former Democratic delegate, is the Democratic nominee for House District 22 and interviews her on costs and Medicaid.", "url": "https://virginiaindependentnews.com/elections/elizabeth-guzman-ian-lovejoy-november-4-house-delegates-district-22/", "quote": "Elizabeth Guzmán, a social worker and former Democratic member of the Virginia House of Delegates, is the Democratic nominee in House of Delegates District 22, facing first-term incumbent Republican Del. Ian Lovejoy in the Nov. 4 general election.", "allegation": false}
+], "missing": {"news": "Only one opened article holds up. The Tennessee Star page is a tag archive of excerpts, and the other opened pages are a press release, a Latino group profile and a union post."}, "followups": [
+{"blank": "news", "query": "Delegate Elizabeth Guzman Prince William House District 22", "why": "Should find news on her 2025-2026 bills, such as the immigration-enforcement limits or HB 496 data center water reporting, rather than other people named Guzman."}
+]},
+{"id": "va-member-H0301", "claims": [
+{"blank": "news", "about": "mentioned", "text": "Reports Reid carried an unsuccessful autonomous vehicle bill last year; lawmakers are weighing new legislation on the topic.", "url": "https://www.wvtf.org/news/2026-12-17/legislators-will-try-again-with-legislation-to-allow-autonomous-vehicle-legislatio", "quote": "Delegate David Reid is a Democrat from Loudoun County who carried an unsuccessful bill on this last year.", "allegation": false}
+], "missing": {"news": "Only one opened article holds up. The Cardinal News pieces are an opinion column by Reid and a book column, the PEC and Virginia FREE pages are advocacy posts, and the Williams Mullen item is a law firm summary."}, "followups": [
+{"blank": "news", "query": "Delegate David Reid Loudoun House District 28 bill", "why": "Should find 2025-2026 news on his bills, such as HB 1738 on military suicide data or HB 1122 on vested rights, rather than other people named David Reid."}
+]},
+{"id": "va-member-H0305", "claims": [
+{"blank": "news", "about": "subject", "text": "Profiles Tran, a Fairfax Democrat and former refugee, as she runs for reelection while balancing work and a young family.", "url": "https://vadogwood.com/2021/10/06/the-women-running-for-virginia-kathy-tran/", "quote": "Running for her first reelection in the 42nd district, Tran is well aware of the challenges families of Fairfax (and Virginia) face while balancing work with running a family.", "allegation": false}
+], "missing": {"news": "Only one opened article holds up. The topic page does not name her in its stories, and the other opened pages are a campaign site, a partisan blog, advocacy statements and an NGO feature."}, "followups": [
+{"blank": "news", "query": "Delegate Kathy Tran Fairfax House District 18", "why": "Should find 2025-2026 news on her bills or the 2026 budget dispute, rather than other people named Kathy Tran."}
+]}
+]}

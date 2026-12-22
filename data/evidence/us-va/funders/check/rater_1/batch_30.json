@@ -1,0 +1,26 @@
+{"entities": [
+{"id": "funder-77ed517457", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Money went to GOPAC Inc., a 527 GOPAC operates, not the filer named in the state record; no Virginia tie is shown.", "allegation": false},
+{"n": 4, "supported": "partly", "why": "Gift went to GOPAC's 527 arm, not the filer named in the state record; the sentence does not tie it to the Virginia gifts.", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "partly", "why": "'Utility watchdog' label is not in the quote; another opened page calls EPI an environmental watchdog.", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked opened pages for a different founding date or purpose; EPI, Alaska News and the Florida Press describe a Republican political group; none contradicts 1978 or the training role."}, "kind": "party or candidate group", "industry": "party-candidate", "industry_why": "Republican down-ballot training group that backs Republican legislators and candidates; a party-aligned group, so no industry.", "missing": ["Any GOPAC or Regulators Roundtable response to the records (none in the file)", "Whether any utility money reached the Virginia gifts (no link is shown)", "The Roundtable's stated educational purpose and the regulators' view that no official actions occur"]},
+{"id": "funder-8af4f7317d", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Looked for anything showing the PACs do not back candidates; the state record lists Verizon PAC and club names giving to candidates; nothing contradicts it."}, "kind": "business", "industry": "technology-media", "industry_why": "Telephone, wireless and broadband company; its PACs take the industry of its parent.", "missing": ["Whether Verizon lobbied on or took a position on HB277 (not shown in the filings here)", "Objections from local governments and residents to limits on local say over wireless sites", "Verizon's response to the Virginia giving totals (none in the file)"]},
+{"id": "funder-15f34383d7", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Looked for contrary giving totals; the state record gives $280,000 in 90 gifts, as claimed, and no opened page disputes it."}, "kind": "business", "industry": "tobacco-cannabis", "industry_why": "Medical and adult-use cannabis producer and retailer (RISE stores); the lobbying profile and Virginia cannabis pages confirm it.", "missing": ["Whether any gift was tied to cannabis bills, such as the vetoed retail bill or the 2027 deal (no link shown)", "The company's or Vision Management's response to the giving and lobbying (none in the file)", "The debate over whether draft rules give existing medical permit holders a head start in the retail market"]}
+]}

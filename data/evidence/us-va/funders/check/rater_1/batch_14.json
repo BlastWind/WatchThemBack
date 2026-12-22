@@ -1,0 +1,31 @@
+{"entities": [
+{"id": "funder-f258b21d6f", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Searched all pages and the state record. The AFT is named as a coalition member in the statement's authorization line; no page contradicts it."}, "kind": "union", "industry": "labour-unions", "industry_why": "Political committee of a teachers' union; takes the union's industry, labour unions.", "missing": ["Spanberger's stated reason for the veto and her public position that she backs collective bargaining", "Whether the $500,000 gift has any link to the bill or veto; the record gives no purpose", "The committee's giving beyond this one gift, and the AFT's views on the other side of the veto"]},
+{"id": "funder-c8d1277db9", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "Quote is from a 2022 article about the earlier Future Now Fund name; the sentence gives no date or earlier name.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "No stake claim, so claim 1 checked. InfluenceWatch and Capital Research both name the same three founders and the Future Now Fund origin; no page contradicts them."}, "kind": "cause group", "industry": "multi-issue", "industry_why": "Super PAC and advocacy arm backing state legislative candidates on many policy goals; no single issue.", "missing": ["The PAC's own response to the 'dark money' characterization and its donor disclosure", "How the Comcast ad dispute ended: the ad stayed on air, and the Republican side's letter argued its case", "The 501(c)(4) arm's donors, which the claims cite only from 2022 reporting"]},
+{"id": "funder-7d7305bb03", "claims": [
+{"n": 1, "supported": "partly", "why": "Quote shows only that the tribe brought Boyd in; nothing opened says the PAC is named for Boyd. The naming is from the filing name only.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Searched all pages. WHRO (2024-10-09, 2024-10-30) and the Boyd newsroom agree that Boyd took about 80% or a majority stake; no page contradicts it. Boyd Gaming is also the PAC's largest giver in the record."}, "kind": "business", "industry": "gambling", "industry_why": "Committee of Boyd Gaming, a casino operator that owns most of the Norfolk casino developer; takes the parent's industry.", "missing": ["The Pamunkey Tribe's role and ownership share, and the tribe's own view", "Councilwoman McClellan's no vote and smoking objections, and the 2020 referendum that authorized the casino", "The PAC's own response to the smoking criticism and the purpose of its gifts"]}
+]}

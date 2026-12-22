@@ -1,0 +1,52 @@
+{"entities": [
+{"id": "funder-4512007542", "kind": "business", "industry": "energy-utilities",
+ "claims": [
+  {"blank": "who", "text": "Reworld Waste LLC runs the Covanta Fairfax waste-to-energy plant in Lorton, Virginia, which burns household trash to generate electricity.", "url": "https://www.reworldwaste.com/news-and-resources/newsroom/covanta-fairfax-completes-installation-of-state-of-art-technology-to-reduce-low-nox-emissions", "quote": "combusting it at high temperatures and generating steam for renewable electricity production", "allegation": false},
+  {"blank": "money", "text": "Covanta Holding Corporation agreed in 2021 to be bought by EQT Infrastructure for $20.25 a share, as announced on Reworld's website.", "url": "https://www.reworldwaste.com/news-and-resources/newsroom/eqt-infrastructure-to-acquire-covanta-holding-corporation-a-global-leader-in-waste-to-energy-solutions-for-20.25-per-share", "quote": "whereby EQT will acquire all shares of Covanta common stock for $20.25 per share", "allegation": false},
+  {"blank": "stake", "text": "A November 2024 Falls Church staff brief says Reworld was pursuing legislation in the next General Assembly session to exempt its waste-to-energy plant from state carbon rules.", "url": "https://www.fallschurchva.gov/DocumentCenter/View/21738/Waste-to-Energy-Position-Issue-Brief-11-7-2024", "quote": "General Assembly session that would exempt them per the proposed language below", "allegation": false},
+  {"blank": "did", "text": "State records show Reworld Waste LLC gave $88,500 in 59 gifts to 37 Virginia committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $88,500 in 59 gifts to 37 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recorded gift was $25,000 to the Abigail Spanberger Inaugural Committee on January 13, 2026.", "url": "https://cfreports.elections.virginia.gov/Report/Index/483312", "quote": "To Abigail Spanberger Inaugural Committee (Inaugural Committee): $25,000 in 1 gifts, 2026-01-13 to 2026-01-13", "allegation": false},
+  {"blank": "other_side", "text": "Its opponents, described as environmental groups in a Falls Church staff brief, cite the carbon produced by this type of facility.", "url": "https://www.fallschurchva.gov/DocumentCenter/View/21738/Waste-to-Energy-Position-Issue-Brief-11-7-2024", "quote": "Environmental groups also cite concerns about the carbon production from this type of facility.", "allegation": false},
+  {"blank": "own_case", "text": "Reworld's own 2022 release says its Covanta Fairfax plant keeps waste out of landfills and reduces greenhouse gas emissions by 1,208,000 tons of carbon dioxide.", "url": "https://www.reworldwaste.com/news-and-resources/newsroom/covanta-fairfax-completes-installation-of-state-of-art-technology-to-reduce-low-nox-emissions", "quote": "Through its mission of keeping waste out of landfills, Covanta Fairfax reduces greenhouse gas emissions by 1,208,000 tons of carbon dioxide", "allegation": false}
+ ],
+ "missing": {"dispute": "No lawsuit, investigation or settlement appears in the saved pages; the Sierra Club item is an unopened 2020 blog about waste-to-energy generally."},
+ "followups": [
+  {"blank": "dispute", "query": "Reworld Lorton incinerator lawsuit enforcement Virginia", "why": "dispute blank; checks for a lawsuit, settlement or enforcement against Reworld's Virginia plants, the Lorton one in particular."}
+ ]
+},
+{"id": "funder-e3200e7911", "kind": "business", "industry": "tobacco-cannabis",
+ "claims": [
+  {"blank": "who", "text": "RAI Services Company says it coordinates regulatory compliance for the subsidiaries of Reynolds American Inc., including R.J. Reynolds Vapor Company.", "url": "https://www.reynoldsamerican.com/news/reynolds-submits-comment-on-fda-draft-guidance-for-flavored-ends/", "quote": "RAIS coordinates regulatory compliance for the subsidiary companies of Reynolds American Inc. (RAI), including R.J. Reynolds Tobacco Company; American Snuff Company, LLC; Santa Fe Natural Tobacco Company, Inc.; R.J. Reynolds Vapor Company; and Modoral Brands Inc.", "allegation": false},
+  {"blank": "money", "text": "Sen. Tim Kaine's office says Reynolds American, whose subsidiaries RAI Services coordinates compliance for, gave $5 million to a super PAC aligned with the President before a May 2026 lunch.", "url": "https://www.kaine.senate.gov/press-releases/kaine-presses-hhs-inspector-general-on-enforcement-of-unapproved-tobacco-products", "quote": "The lunch meeting was preceded by a $5 million contribution by Reynolds American to a super PAC aligned with the President", "allegation": false},
+  {"blank": "did", "text": "State records show RAI Services Company gave $127,000 in 41 gifts to 31 Virginia committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $127,000 in 41 gifts to 31 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recorded gift was $50,000 to the Abigail Spanberger Inaugural Committee on December 16, 2025.", "url": "https://cfreports.elections.virginia.gov/Report/Index/483312", "quote": "To Abigail Spanberger Inaugural Committee (Inaugural Committee): $50,000 in 1 gifts, 2025-12-16 to 2025-12-16", "allegation": false},
+  {"blank": "other_side", "text": "Its critics, including U.S. Senator Tim Kaine (D-VA), say a change in FDA enforcement policy could have a substantial negative impact on public health.", "url": "https://www.kaine.senate.gov/press-releases/kaine-presses-hhs-inspector-general-on-enforcement-of-unapproved-tobacco-products", "quote": "This change in enforcement policy could have a substantial negative impact on public health", "allegation": false},
+  {"blank": "own_case", "text": "RAI Services Company argues in a 2026 comment to the FDA that protecting youth requires enforcement against illicit products, not restrictions on American products.", "url": "https://www.reynoldsamerican.com/news/reynolds-submits-comment-on-fda-draft-guidance-for-flavored-ends/", "quote": "The path to protecting youth is enforcement against illicit products—not severely restricting American products", "allegation": false}
+ ],
+ "missing": {
+  "stake": "No opened page ties this group to a Virginia bill, rule or contract; the Virginia items are unchecked notes or search previews, and the FDA matters are federal.",
+  "dispute": "No lawsuit or investigation of this group appears in the opened pages; the Kaine letter asks for a review of FDA enforcement, not of this group."
+ },
+ "followups": [
+  {"blank": "stake", "query": "RAI Services Company Virginia lobbyists Trafford Kerr", "why": "stake blank; unchecked notes name lobbyists The Trafford Group and Kerr Government Strategies, and the Virginia bills they lobby on would fill it."}
+ ]
+},
+{"id": "funder-d7c920d86c", "kind": "business", "industry": "health",
+ "claims": [
+  {"blank": "who", "text": "Humana Inc. is a health company that runs insurance services and CenterWell health care services, according to its own press release.", "url": "https://policy.humana.com/news-and-resources/news-press/2025/humana-launches-medicaid-plan-in", "quote": "Through our Humana insurance services, and our CenterWell health care services", "allegation": false},
+  {"blank": "money", "text": "FEC records list $1,357,353.06 in individual contributions to the Humana Inc. Political Action Committee.", "url": "https://www.fec.gov/data/committee/C00271007/", "quote": "Total individual contributions | $1,357,353.06", "allegation": false},
+  {"blank": "stake", "text": "Humana is one of five plan administrators that Virginia's Medicaid program, Cardinal Care, selected in a statewide procurement, giving Humana state Medicaid business.", "url": "https://policy.humana.com/news-and-resources/news-press/2025/humana-launches-medicaid-plan-in", "quote": "Humana is one of five plan administrators Cardinal Care selected as part of a statewide Medicaid managed care procurement issued last year", "allegation": false},
+  {"blank": "stake", "text": "A May 2025 state Medicaid bulletin says Humana Healthy Horizons of Virginia would join Cardinal Care as a managed care organization starting July 1, 2025.", "url": "https://vamedicaid.dmas.virginia.gov/bulletin/july-1-2025-implementation-new-cardinal-care-managed-care-contract", "quote": "New MCO: Humana Healthy Horizons of Virginia will join CCMC as an MCO starting July 1, 2025.", "allegation": false},
+  {"blank": "did", "text": "State records show Humana, Inc. Political Action Committee gave $134,250 in 83 gifts to 59 Virginia committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $134,250 in 83 gifts to 59 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recorded gift was $25,000 to the Abigail Spanberger Inaugural Committee on January 8, 2026.", "url": "https://cfreports.elections.virginia.gov/Report/Index/483312", "quote": "To Abigail Spanberger Inaugural Committee (Inaugural Committee): $25,000 in 1 gifts, 2026-01-08 to 2026-01-08", "allegation": false},
+  {"blank": "own_case", "text": "Humana Healthy Horizons president John Barger says its Cardinal Care coverage offers innovative solutions to improve health outcomes for Medicaid members.", "url": "https://policy.humana.com/news-and-resources/news-press/2025/humana-launches-medicaid-plan-in", "quote": "By providing Medicaid coverage under Cardinal Care, we have the opportunity to deliver innovative solutions to meet complex needs, improve health outcomes and enhance quality of life", "allegation": false}
+ ],
+ "missing": {
+  "other_side": "No opened page names an opponent of Humana's Virginia Medicaid or Medicare business; the JLARC item is an unopened lead about Medicaid oversight generally.",
+  "dispute": "No lawsuit, investigation or settlement involving this group appears in the opened pages; the JLARC and Bon Secours items are unchecked leads."
+ },
+ "followups": [
+  {"blank": "other_side", "query": "JLARC Cardinal Care Humana Healthy Horizons criticism", "why": "other_side and dispute blanks; the unchecked notes name a JLARC scrutiny of Medicaid managed care, and we need whether it criticizes Humana."}
+ ]
+}
+]}

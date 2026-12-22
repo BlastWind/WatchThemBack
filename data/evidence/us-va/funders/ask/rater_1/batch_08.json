@@ -1,0 +1,78 @@
+{"entities": [
+{"id": "funder-c7752116b1", "names": ["Virginia Equine Alliance", "VEPAC"], "queries": [
+  {"blank": "stake", "query": "Virginia Equine Alliance historical horse racing bill"},
+  {"blank": "dispute", "query": "Virginia Equine Alliance Virginia Gaming Commission opposition"}]},
+{"id": "funder-1ba31fc015", "names": ["Virginia Education Association", "VEA Fund"], "queries": [
+  {"blank": "stake", "query": "Virginia Education Association collective bargaining bill Spanberger"},
+  {"blank": "dispute", "query": "Virginia Education Association Spanberger veto collective bargaining"}]},
+{"id": "funder-0fb07d0cfb", "names": ["Virginia Apartment Management Association", "VAMA"], "queries": [
+  {"blank": "stake", "query": "Virginia Apartment Management Association rent control bill"},
+  {"blank": "dispute", "query": "Virginia Apartment Management Association eviction lawsuit Richmond"}]},
+{"id": "funder-4c508be701", "names": ["Patria PAC"], "queries": [
+  {"blank": "stake", "query": "Patria PAC Virginia Dominion Energy legislation"},
+  {"blank": "dispute", "query": "Patria PAC Virginia campaign finance complaint"}]},
+{"id": "funder-2f78ba33e6", "names": ["CP&O LLC", "Norfolk International Terminals"], "queries": [
+  {"blank": "stake", "query": "Norfolk International Terminals Virginia Port Authority stevedoring license"},
+  {"blank": "dispute", "query": "Norfolk International Terminals Virginia labor dispute"}]},
+{"id": "funder-ad5f645588", "names": ["VAMMHA", "Virginia Manufactured and Modular Housing Association"], "queries": [
+  {"blank": "stake", "query": "VAMMHA Virginia manufactured housing zoning bill"},
+  {"blank": "dispute", "query": "Virginia Manufactured and Modular Housing Association opposition zoning"}]},
+{"id": "funder-78027c548e", "names": ["Banilla Games", "SNR Amusements"], "queries": [
+  {"blank": "stake", "query": "Banilla Games Virginia skill games legalization bill"},
+  {"blank": "dispute", "query": "Banilla Games Virginia skill games Spanberger veto"}]},
+{"id": "funder-22ab61f814", "names": ["CVS Health", "CVS Caremark"], "queries": [
+  {"blank": "stake", "query": "CVS Caremark Virginia pharmacy benefit manager bill"},
+  {"blank": "dispute", "query": "CVS Caremark Virginia insulin lawsuit Miyares"}]},
+{"id": "funder-a18397e361", "names": ["Kelly Guzzo", "Team CAG"], "queries": [
+  {"blank": "stake", "query": "Kelly Guzzo Virginia consumer lending legislation"},
+  {"blank": "dispute", "query": "Kelly Guzzo Virginia lawsuit consumer protection"},
+  {"blank": "who", "query": "Team CAG LLC Fairfax Virginia owners"}]},
+{"id": "funder-d77be56992", "names": ["Smithfield Foods"], "queries": [
+  {"blank": "stake", "query": "Smithfield Foods Virginia legislation livestock farmland"},
+  {"blank": "dispute", "query": "Smithfield Foods Virginia lawsuit settlement EEOC"}]},
+{"id": "funder-502226ef29", "names": ["VHHA", "Virginia Hospital and Healthcare Association"], "queries": [
+  {"blank": "stake", "query": "Virginia Hospital and Healthcare Association certificate of public need repeal"},
+  {"blank": "dispute", "query": "Virginia Hospital and Healthcare Association medical debt lawsuits"}]},
+{"id": "funder-e40fcedef8", "names": ["Virginia Optometric Association", "VOPAC"], "queries": [
+  {"blank": "stake", "query": "Virginia Optometric Association optometrists scope of practice bill"},
+  {"blank": "dispute", "query": "Virginia Optometric Association Medical Society of Virginia opposition"}]},
+{"id": "funder-f44e1f762e", "names": ["Old Dominion Highway Contractors Association", "ODHCA"], "queries": [
+  {"blank": "stake", "query": "Old Dominion Highway Contractors Virginia project labor agreements"},
+  {"blank": "dispute", "query": "Old Dominion Highway Contractors Virginia lawsuit opposition"}]},
+{"id": "funder-7a4ad7a40f", "names": ["Virginia Retail Federation", "InUnison"], "queries": [
+  {"blank": "stake", "query": "Virginia Retail Federation minimum wage bill General Assembly"},
+  {"blank": "dispute", "query": "Virginia Retail Federation opposition plastic bag ban"}]},
+{"id": "funder-9309c5eb15", "names": ["Washington Gas", "SEMCO Energy"], "queries": [
+  {"blank": "stake", "query": "Washington Gas Virginia SCC rate case pipeline"},
+  {"blank": "dispute", "query": "Washington Gas Virginia surcharge complaint ratepayers"}]},
+{"id": "funder-91d99fb120", "names": ["Vantage Data Centers", "Vantage Sterling campus"], "queries": [
+  {"blank": "stake", "query": "Vantage Data Centers Virginia data center tax exemption"},
+  {"blank": "dispute", "query": "Vantage Data Centers Sterling Virginia turbines air permit"}]},
+{"id": "funder-277f0208bb", "names": ["Arrow International", "Platinum Equity"], "queries": [
+  {"blank": "stake", "query": "Arrow International Virginia electronic pull-tab charitable gaming"},
+  {"blank": "dispute", "query": "Arrow International Virginia charitable gaming dispute"}]},
+{"id": "funder-655d70efbd", "names": ["Greater Than PAC", "Greater Than women donors"], "queries": [
+  {"blank": "stake", "query": "Greater Than PAC Virginia House of Delegates candidates"},
+  {"blank": "dispute", "query": "Greater Than PAC Virginia election spending opposition"}]},
+{"id": "funder-80e460cfee", "names": ["Virginia Forward PAC", "Dick Saslaw"], "queries": [
+  {"blank": "stake", "query": "Virginia Forward PAC Saslaw Virginia Senate races"},
+  {"blank": "dispute", "query": "Saslaw Virginia Forward PAC Dominion criticism Clean Virginia"}]},
+{"id": "funder-d91871e533", "names": ["Williams Companies", "Transco pipeline"], "queries": [
+  {"blank": "stake", "query": "Transco Power Express pipeline Virginia permit"},
+  {"blank": "dispute", "query": "Williams Transco Virginia penalty Pittsylvania County"}]},
+{"id": "funder-626f00265f", "names": ["Win Virginia", "WinVA"], "queries": [
+  {"blank": "stake", "query": "Win Virginia Democratic majorities General Assembly"},
+  {"blank": "dispute", "query": "Win Virginia Perriello Virginia donors criticism"}]},
+{"id": "funder-5fd2c76f0f", "names": ["Airbnb", "Airbnb Virginia"], "queries": [
+  {"blank": "stake", "query": "Airbnb Virginia short-term rental bill General Assembly"},
+  {"blank": "dispute", "query": "Airbnb Virginia short-term rental registry opposition"}]},
+{"id": "funder-5056ae115a", "names": ["Northern Virginia Building Industry Association", "NVBIA"], "queries": [
+  {"blank": "stake", "query": "NVBIA Virginia housing bill accessory dwelling units"},
+  {"blank": "dispute", "query": "Northern Virginia Building Industry Association impact fees opposition"}]},
+{"id": "funder-46227187ff", "names": ["All Points Broadband", "Searchlight Capital"], "queries": [
+  {"blank": "stake", "query": "All Points Broadband Virginia VATI broadband grant"},
+  {"blank": "dispute", "query": "All Points Broadband Culpeper contract terminated Virginia"}]},
+{"id": "funder-0efdbead91", "names": ["Tenaska Virginia", "Expedition Generating Station"], "queries": [
+  {"blank": "stake", "query": "Tenaska Expedition Generating Station Virginia SCC permit"},
+  {"blank": "dispute", "query": "Tenaska Fluvanna County gas plant Virginia lawsuit"}]}
+]}

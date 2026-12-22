@@ -1,0 +1,27 @@
+{"entities": [
+{"id": "va-member-S0062", "claims": [
+{"n": 1, "supported": "partly", "why": "Article is about the solar bill; Deeds is one quoted sponsor, so 'subject' overstates his role. 'Mentioned' fits better.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "The article centers on the solar bill, and Deeds is one quoted sponsor; the 'subject' label overstates his role, though the quote itself is accurate."}, "missing": ["his 2025 Senate solar bill and what became of it", "his Medicaid or budget votes in 2025-2026", "his mental health legislation after the 2013 attack"]},
+
+{"id": "va-member-S0067", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "The WHRO/Virginia Mercury page states the bill and its Senate sponsor; the sentence does not claim the bill passed or was enacted."}, "missing": ["outcome of 2025 SB 740 after Youngkin's veto", "coverage of her 2026 SB 22 medical bias training bill"]},
+
+{"id": "va-member-S0068", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": true},
+{"n": 2, "supported": "no", "why": "Reads as the senator's own press release: quotes from him and Del. Campbell, legislator biography, no reporter byline, on a site with a news header.", "allegation": false}
+], "main": {"n": 2, "stands": "no", "why": "The text is the senator's office release, not independent reporting of the bill's passage, so it cannot support a 'reports' sentence."}, "missing": ["independent coverage of the Line of Duty Act bill's passage", "the Gilbert judgeship response from the Senate or courts committee", "2026 medical malpractice damages cap bill coverage"]},
+
+{"id": "va-member-S0069", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The page quotes him as a plaintiff praising the ruling; 'mentioned' fits the article, which is about the court decision."}, "missing": ["his 2026 budget positions as Senate Republican leader", "coverage of his role as lead plaintiff beyond the ruling day", "his sponsored bills or votes in the 2026 session"]},
+
+{"id": "va-member-S0078", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Accurate and neutral, but it omits the page's central dispute: conservationists say the solar project breaks the farm's conservation easement and that DCR approved it under pressure."}, "missing": ["the DCR easement amendment decision and any review by the new administration", "Stuart's King George zoning vote and county attorney role", "outcome of the 2026 SB 386 sludge PFAS bill"]}
+]}

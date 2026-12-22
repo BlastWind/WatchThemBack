@@ -1,0 +1,42 @@
+{"entities": [
+{"id": "funder-4490db96c4",
+"claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "partly", "why": "The quote shows only the $67,500 and 5 gifts; 'largest recipient' rests on other record lines that are not quoted.", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false}
+],
+"main": {"n": 1, "stands": "yes", "why": "Looked for anything contradicting the company's own description. The pages agree it began as Cavalier Vending and operates amusement machines; nothing disputes it."},
+"kind": "business",
+"industry": "gambling",
+"industry_why": "Places and services skill-game machines under revenue-sharing deals; skill-game operators fall under gambling.",
+"missing": ["The legal dispute over whether its skill games are legal: the Hanover ruling for Queen of Virginia 2 versus the state's and localities' view that most are banned", "The 2026 veto: the governor tied skill games to poorer communities, and the company's response is not shown", "Its ties to Pace-O-Matic: its site lists Pace-o-Matic as a brand it deals in, and the Richmonder calls Queen of Virginia Pace-O-Matic's affiliate"]
+},
+{"id": "funder-5651028c83",
+"claims": [
+{"n": 1, "supported": "partly", "why": "The press release's date line reads July 17, 2016; its title and header say 2017.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "partly", "why": "Cardinal News reports LMP gave $5,641,384 to the House Democratic Caucus, far above this record's $2.25M total; the gap is unexplained.", "allegation": false},
+{"n": 5, "supported": "partly", "why": "Cardinal News reports $5,641,384 from LMP to the House Democratic Caucus, more than the $2,075,000 this record shows; the gap is unexplained.", "allegation": false},
+{"n": 6, "supported": "partly", "why": "The quote is a 2016 or 2017 DLCC release about DLCC's own recruiting, not LMP's; 'is recruiting' is stated as current.", "allegation": false}
+],
+"main": {"n": 3, "stands": "yes", "why": "Looked for anything contradicting the national-PAC description. The DLCC and FEC pages fit it, and no page disputes it."},
+"kind": "party or candidate group",
+"industry": "party-candidate",
+"industry_why": "Independent-expenditure arm of the Democratic Legislative Campaign Committee, a party committee for legislators.",
+"missing": ["What the $2.08M to the House Democratic Caucus funded, and whether it reached the targeted races", "Why the record and Cardinal's $5.64M differ, and whether gifts after September 2025 are missing from this record", "FEC shows $0 in independent expenditures and $2.2M in other disbursements; where that federal money went is not shown"]
+},
+{"id": "funder-58244d7795",
+"claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+],
+"main": {"n": 1, "stands": "yes", "why": "Looked for contrary evidence; none. The 2020 Carroll Foy gifts and 2018 Pennsylvania gifts are other years or other committee names and do not contradict it."},
+"kind": "union",
+"industry": "labour-unions",
+"industry_why": "A carpenters' union political committee; union PACs carry the labour-unions industry.",
+"missing": ["The union's own reason for backing Spanberger, and its position on prevailing-wage and project-labour rules", "Whether the separately named Greater VA Carpenters PEC, seen only in a search preview, is the same or a related committee", "Its wider giving: 2020 Carroll Foy gifts through a Pennsylvania affiliate appear in the evidence but not in this record"]
+}
+]}

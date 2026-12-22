@@ -1,0 +1,29 @@
+{"entities": [
+{"id": "funder-f0163a3078", "kind": "business", "industry": "transport-automotive",
+"claims": [
+{"blank": "who", "text": "Enterprise Holdings, Inc. / Enterprise Mobility Political Action Committee is a political committee listed by the Federal Election Commission under that name.", "url": "https://www.fec.gov/data/committee/C00219642/", "quote": "ENTERPRISE HOLDINGS, INC. / ENTERPRISE MOBILITY POLITICAL ACTION COMMITTEE", "allegation": false},
+{"blank": "did", "text": "The state's record shows this PAC gave $62,000 in 77 gifts to 53 committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $62,000 in 77 gifts to 53 committees, 2024 to 2026, every committee type.", "allegation": false},
+{"blank": "money", "text": "The PAC's FEC profile reports $3,519,068.25 in total federal receipts for the committee.", "url": "https://www.fec.gov/data/committee/C00219642/", "quote": "Browse receipts| Total receipts | $3,519,068.25", "allegation": false}
+],
+"missing": {"stake": "No saved page or state record shows a Virginia bill, tax or permit this PAC's company wants; the first pass names one, unchecked.", "dispute": "No lawsuit, investigation or settlement appears in the saved pages.", "other_side": "No opponent of this PAC is named in the saved pages.", "own_case": "No statement by the group about its own case appears in the saved pages."},
+"followups": [{"blank": "stake", "query": "Enterprise Mobility Virginia motor vehicle rental tax legislation", "why": "Stake blank is empty; the first pass names the Motor Vehicle Rental Tax and car-sharing tax bills, not yet checked."}]},
+
+{"id": "funder-b0f5ee854b", "kind": "business", "industry": "health",
+"claims": [
+{"blank": "who", "text": "A watchdog page says Lifepoint Health, a hospital company, is owned by private equity firm Apollo Global Management.", "url": "https://pestakeholder.org/news/apollo-lifepoint-joint-venture-hospitals/", "quote": "Lifepoint Health, owned by private equity firm Apollo Global Management, is one of the largest rural and nonurban hospital companies in the US", "allegation": false},
+{"blank": "did", "text": "The state's record shows this PAC gave $182,500 in 53 gifts to 35 committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $182,500 in 53 gifts to 35 committees, 2024 to 2026, every committee type.", "allegation": false},
+{"blank": "money", "text": "The PAC carries the name of Lifepoint Health, which a January 2025 trade article says Apollo owns 97% of.", "url": "https://www.chiefhealthcareexecutive.com/view/hospitals-and-private-equity-scathing-senate-report-shows-concerns-cross-party-lines", "quote": "Apollo owns 97% of Lifepoint Health, a for-profit system based in Brentwood, Tenn.", "allegation": false}
+],
+"missing": {"stake": "No saved page or state record shows a Virginia government decision this PAC's company stands to gain or lose; the first pass names COPN and Medicaid stakes, unchecked.", "dispute": "The Senate investigation and Iowa hospital failures concern the parent company's facilities; the saved pages do not tie this PAC to them.", "other_side": "No opponent of this PAC is named in the saved pages; the critics found concern the parent's hospitals.", "own_case": "The company website's statements are general and do not state this PAC's own case."},
+"followups": [{"blank": "stake", "query": "Lifepoint Virginia General Assembly bill certificate of public need", "why": "Stake blank is empty; the first pass names COPN and Medicaid stakes in Virginia, not yet checked against a bill."}]},
+
+{"id": "funder-608eda99f5", "kind": "business", "industry": "energy-utilities",
+"claims": [
+{"blank": "who", "text": "A Virginia Gas and Oil Board order describes CNX Gas Company LLC as an operator in Virginia that has met the board's requirements.", "url": "https://energy.virginia.gov/BoardDockets/VGOB_2525/2525_Pooling-Original.pdf", "quote": "CNX Gas Company LLC is an operator in the Commonwealth of Virginia, and has satisfied the Board's requirements for", "allegation": false},
+{"blank": "stake", "text": "A Virginia Gas and Oil Board pooling order names CNX Gas Company LLC as the authorized unit operator to drill and operate a unit.", "url": "https://energy.virginia.gov/BoardDockets/VGOB_2525/2525_Pooling-Original.pdf", "quote": "CNX Gas Company LLC (hereafter \"Unit Operator\" ) is designated as the Unit Operator authorized to drill and operate the", "allegation": false},
+{"blank": "did", "text": "The state's record shows this company gave $173,000 in 38 gifts to 23 Virginia committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $173,000 in 38 gifts to 23 committees, 2024 to 2026, every committee type.", "allegation": false},
+{"blank": "own_case", "text": "CNX's website says its political contributions and lobbying aim to unlock economic and environmental value for its owners and stakeholders in Appalachia.", "url": "https://www.cnx.com/about-us/governance/industry-advocacy-and-trade-associations/", "quote": "CNX’s political contributions and lobbying efforts prioritize transparency and aim to unlock economic and environmental value for our company’s owners and stakeholders throughout Appalachia.", "allegation": false}
+],
+"missing": {"money": "The saved pages do not show who pays for this company itself; the governance page describes the employee PAC of CNX Resources.", "dispute": "No lawsuit or settlement appears in the saved pages; the first pass names coalbed methane royalty class actions, unchecked.", "other_side": "No opponent of this company is named in the saved pages."},
+"followups": [{"blank": "dispute", "query": "CNX Gas coalbed methane royalty class action Virginia", "why": "Dispute blank is empty; the first pass names coalbed methane royalty class actions against CNX, not yet checked."}]}
+]}

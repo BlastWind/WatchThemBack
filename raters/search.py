@@ -24,6 +24,15 @@ PACE, JITTER, DRY, TIMEOUT = 3.0, 3.0, 4, 60
 OPTIONS = {"max_results": 10, "engines": ["startpage", "yandex", "yahoo", "google"]}
 
 
+CONTACT = re.compile(r"[\w.+-]+@[\w-]+(\.[a-z]{2,})+|(?<![\d/=_-])(\(\d{3}\) ?|\d{3}[-. ])\d{3}[-. ]\d{4}(?![\d-])"
+                     r"|\b\d{2,5} (?!Virginia |Supreme |General |House |Senate )([A-Z][a-z]+ ){1,3}(Street|Road|Avenue|Drive|Lane|Court|Boulevard|Suite|St\.|Rd\.?|Ave\.?|Dr\.|Ln\.?|Blvd\.?)(?!\w)")
+
+
+def no_contacts(text):
+    """Emails, phone numbers and street addresses stay out of the log, which is in git (AGENTS.md)."""
+    return CONTACT.sub("[contact removed]", text)
+
+
 def read_log(path):
     return [json.loads(x) for x in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
 
@@ -86,7 +95,7 @@ async def main(queries_csv, log_path):
                 reply = {"error": repr(e)[:200]}
             line = entry(q, reply, datetime.date.today().isoformat())
             with open(log_path, "a", encoding="utf-8") as f:
-                f.write(json.dumps(line, ensure_ascii=False) + "\n")
+                f.write(no_contacts(json.dumps(line, ensure_ascii=False)) + "\n")
             print(f"{n}/{len(left)} {q['entity']} [{q['blank']}] {len(line['results'])} kept, {len(line['dropped'])} dropped {line['error']}", flush=True)
             dry = 0 if line["results"] or line["dropped"] else dry + 1
             if dry == DRY:

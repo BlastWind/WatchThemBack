@@ -3,5 +3,598 @@
  "title": "Industries the two raters split on",
  "about": "Unanswered ones show no industry from this run.",
  "stack": true,
- "items": []
+ "items": [
+  {
+   "id": "evind_funder-d596cad252",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "A Safer Virginia PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Party and candidate groups"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Energy and utilities",
+     "num": "Republican PAC whose stated focus is safety; a VCU analyst says Dominion Energy pays for it. Front groups take their payer's industry."
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-9745003e2b",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Moving Mountains (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Party and candidate groups"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Unclear",
+     "num": "Name does not say what it is; givers include Cumberland Development's Richard Gilliam, Dominion, gaming groups and a leadership PAC; no single payer shown."
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-c8d1277db9",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "PAC for America's Future (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Party and candidate groups"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Multi-issue and other causes",
+     "num": "Super PAC and advocacy arm backing state legislative candidates on many policy goals; no single issue."
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-6a0b9b89b2",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Active Ballot General Fund (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Unclear"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Labour unions",
+     "num": "A union's PAC takes its parent's industry. The name suggests UFCW's Active Ballot Club, but no page confirms this Virginia filer belongs to UFCW."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-69c6683ae3",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "VA Digital Infrastructure (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Unclear"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Technology, telecom and media",
+     "num": "Funded mainly by data-centre firms and Amazon; data centres sit under technology-media. No page names a parent company."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-a3e9d8a527",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "First Principles Action (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Multi-issue and other causes"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Unclear",
+     "num": "Nonprofit political spender with no stated issue in the pages; no source settles what it does or who funds it."
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-15f34383d7",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Vision Management (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Unclear"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Tobacco and cannabis",
+     "num": "Medical and adult-use cannabis producer and retailer (RISE stores); the lobbying profile and Virginia cannabis pages confirm it."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "tobacco-cannabis",
+     "label": "Tobacco and cannabis"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-36ae7ee86f",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Strong Start, PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Unclear"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Multi-issue and other causes",
+     "num": "Child-care advocacy PAC; its largest giver is Children's Equity Fund, an early-childhood policy group with no entry of its own."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-26f923911e",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Haulover Creek Developments Co., LLC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Real estate"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Unclear",
+     "num": "Only the name 'Developments Co., LLC' hints at a business; no opened page says what it does, so it could be real estate or something else."
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-1ce7c10ead",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "United Company (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Business and professional groups"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Energy and utilities",
+     "num": "Described as diversified, focus listed as energy first; began in coal and holds coal, oil and gas interests; casino is also a major holding."
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-4eb2286678",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "WIN VA (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Multi-issue and other causes"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Party and candidate groups",
+     "num": "InfluenceWatch calls it a Democratic Party aligned PAC that backs Democratic candidates and funds the caucuses."
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-1e8256db0c",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "VADPAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Unclear"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Health care",
+     "num": "A political committee of dentists tied to a dental association; dental practitioners fall under health."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-5f71ae5d93",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "University Education Services (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Business and professional groups"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Technology, telecom and media",
+     "num": "Described as providing customer service software platforms to colleges; the source is second-hand, as the article notes the website lists no clients."
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-4c508be701",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Patria Pac (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Party and candidate groups"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Unclear",
+     "num": "The name does not say what Patria is. Its largest givers are Dominion and AEP PACs, but no opened page shows Patria is their vehicle."
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-626f00265f",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "WinVA (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Multi-issue and other causes"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Party and candidate groups",
+     "num": "Democratic Party-aligned PAC funding legislative caucuses and candidates; party groups get no industry."
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-5056ae115a",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Nova Build PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Unclear"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Real estate",
+     "num": "PAC of the Northern Virginia Building Industry Association, a homebuilders' group; home builders fall under real estate."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-7477ac08d5",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Moldovan American PAC (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Unclear"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Multi-issue and other causes",
+     "num": "Name marks it as a PAC for one background (Moldovan Americans), so multi-issue; no opened page describes its stated aims."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-ec764b4403",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Bloom Energy Coproration (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Manufacturing and industry"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Energy and utilities",
+     "num": "Fuel-cell maker selling onsite electricity to data centers and utilities; a power generator of any fuel, so energy-utilities."
+    }
+   ],
+   "options": [
+    {
+     "value": "manufacturing",
+     "label": "Manufacturing and industry"
+    },
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-3464fc1b42",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Crow Family Branch Partnership (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Unclear"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Real estate",
+     "num": "Family limited partnership holding 25-50% of Crow Holdings Capital, a real estate investment firm that also develops property."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    }
+   ]
+  },
+  {
+   "id": "evind_funder-34ad9f5f6b",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Guarantee Trust Life Insurance Co. (gave to politicians in Virginia, 2024 to 2026)"
+    },
+    {
+     "k": "Writer",
+     "v": "Finance and insurance"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Health care",
+     "num": "Mutual life insurer whose larger lines are hospital indemnity and cancer health policies, plus Medicare supplement; health insurer."
+    }
+   ],
+   "options": [
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
 }

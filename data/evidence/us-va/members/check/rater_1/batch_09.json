@@ -1,0 +1,20 @@
+{"entities": [
+{"id": "va-member-H0322", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Courthouse News quotes Speaker Scott's disappointment with the ruling; the article is about the court decision, with Scott as a mentioned speaker."}, "missing": ["outcome of the redistricting effort after the court ruling", "his role as Speaker in the 2026 budget negotiations", "his statements on data center tax exemptions"]},
+{"id": "va-member-H0323", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "WHRO quotes Simonds directly on ending parking minimums; the report is plainly about her proposal."}, "missing": ["local government opposition to limits on parking minimums", "outcome of her parking-minimum bill, which was folded into another bill (HB 262)", "results of her other 2026 session bills"]},
+{"id": "va-member-H0325", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Cardinal News states the workforce record as fact without attribution; the background matches the member's own bio pages and the article's quote is direct."}, "missing": ["2026 session bills and votes", "committee and caucus leadership roles", "certified 2025 election result"]},
+{"id": "va-member-H0327", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The quote field is only the attribution tag; the substance sits in the preceding quoted lines on the VPM page, which support the sentence."}, "missing": ["outcome of the redistricting amendment after the Supreme Court ruling", "2026 session results, including HB661 failing in the Senate", "2025 re-election result"]},
+{"id": "va-member-H0328", "claims": [
+{"n": 1, "supported": "partly", "why": "2023 race preview; present tense 'is seeking' presents an old campaign as current.", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Only a 2023 preview was opened; the sentence states a 2023 campaign as current status."}, "missing": ["2025 re-election result", "2026 session bills and votes", "committee and caucus leadership roles"]}
+]}

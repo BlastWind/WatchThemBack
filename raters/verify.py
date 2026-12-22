@@ -5,7 +5,9 @@ A claim is published only if all of these hold, in this order (the first that fa
      search preview is "unpublished: preview only";
   2. its quote is in the saved text word for word (white space and typographic quotes and dashes aside);
   3. the blind checker read it and says the quote supports it ("yes"), and the main claim survived the checker;
-  4. it alleges no crime or misconduct: such a claim is HELD for the user, whatever the raters said.
+  4. it speaks of the group, not of our own search ("no outcome is shown", "in the pages opened");
+  5. it alleges no crime or misconduct, and does not rest on a bare court docket, where a matching name is no proof that
+     it is the same group: such a claim is HELD for the user, whatever the raters said.
 An industry is published only when the writer and the checker chose the same one and it is in the registry.
 Writes <out>/claims.csv (every claim and what became of it), <out>/published.json, and three sections of the decision
 page: held claims, a 30-claim hand check, industries the two raters split on. The user's answers there are read back.
@@ -28,6 +30,8 @@ GLYPHS = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201b": "'", "\u201c": '
 ALLEGES = re.compile(r"\b(indict\w*|felon\w*|fraud\w*|brib\w+|embezzl\w+|launder\w*|misconduct|convict\w*|arrest\w*|guilty|crim(e|es|inal|inally)|theft|stole\w*"
                      r"|harass\w*|assault(ed|ing)|corrupt\w*|kickback\w*|under investigation|investigat(ed|ion|ions|ing)|pleaded|unethical|ethics complaint"
                      r"|broke the law|illegal contribution\w*|charged with|perjury|extort\w*|abus(ed|ing|ive))\b", re.I)
+DOCKET = re.compile(r"//([\w-]+\.)*(pacermonitor|justia|courtlistener|law\.co/)", re.I)
+OUR_SEARCH = re.compile(r"\b(pages (we )?opened|in the pages|no outcome is|outcome (is )?not (shown|reported|stated|in))\b", re.I)
 CLAIM_COLS = ["id", "n", "blank", "status", "text", "url", "quote", "outlet", "date", "headline", "about", "allegation", "checker", "checker_why"]
 
 
@@ -75,8 +79,12 @@ def fate(claim, problem, call, main, ruling):
         return f"unpublished: checker says {call['supported']}"
     if main.get("n") == call["n"] and main.get("stands") == "no":
         return "unpublished: the checker disproved it"
-    if alleges(claim) or call.get("allegation") is True:
-        return {"publish": "published", "drop": "unpublished: the user"}.get(ruling, "held: may allege a crime or misconduct")
+    if OUR_SEARCH.search(claim["text"]):
+        return "unpublished: speaks of our own search"
+    why = "may allege a crime or misconduct" if alleges(claim) or call.get("allegation") is True else \
+        "rests on a court docket" if DOCKET.search(claim["url"]) else ""
+    if why:
+        return {"publish": "published", "drop": "unpublished: the user"}.get(ruling, "held: " + why)
     return "published"
 
 
@@ -183,8 +191,8 @@ def main(specs):
         published += [r for r in rows if r["status"] == "published"]
         splits += [(eid, w, c, chk) for eid, (w, c, chk) in picks.items() if spec["kind"] == "funders" and chk and w != c]
         print(spec["name"], len(picks), "entities;", dict(Counter(r["status"] for r in rows)))
-    section("2-held-claims", 2, "Claims that may allege a crime or misconduct",
-            "Each passed the quote check and the blind checker, but it may say that a named person or group did something criminal or improper. "
+    section("2-held-claims", 2, "Claims held for you",
+            "Each passed the quote check and the blind checker, but it may say that a named person or group did something criminal or improper, or it rests on a court docket that may be about another group of the same name. "
             "Anything left unanswered stays unpublished.",
             [item(r, names, [{"value": "publish", "label": "Publish it", "sub": "as worded, linked to its source"}, {"value": "drop", "label": "Leave it out"}]) for r in held])
     sample = random.Random(SEED).sample(published, min(HAND, len(published)))

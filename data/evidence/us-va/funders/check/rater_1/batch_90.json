@@ -1,0 +1,31 @@
+{"entities": [
+{"id": "funder-39d8760368", "claims": [
+{"n": 1, "supported": "partly", "why": "The sentence drops the quote's 'significantly' qualifier, so 'identify with Hispanic culture' reads looser than the caucus's own wording.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "The quoted line is from a PAC report covering 01/17/2023 to 03/31/2023; the sentence gives no date and reads as current.", "allegation": false},
+{"n": 7, "supported": "partly", "why": "The quoted line is from a PAC report covering 01/17/2023 to 03/31/2023; the sentence gives no date and reads as current.", "allegation": false},
+{"n": 8, "supported": "partly", "why": "The quote covers only McDougle's support for removals; the 'as caucus members pushed back' timing is not in the quoted line and he is not the caucus.", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Checked the WVTF article, WHRO story, caucus site and state filings; nothing contradicts the DACA and Dreamers funding requests."}, "kind": "party", "industry": "party-candidate", "industry_why": "A legislative caucus of General Assembly members, which the profile treats as a party-aligned group; it gets no industry.", "missing": ["Whether the caucus's budget requests were enacted; the article says that remained unknown", "The Republican side's view of the requests and of the federal removals", "The caucus's own filings for 2024 to 2026 beyond the 2023 PAC report quoted"]},
+{"id": "funder-4a8ac4587e", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "Roem's remark is about her view of data centers, not the association; the paraphrase 'digs Virginia further into a hole' loosens her wording.", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Checked the Dogwood article, which quotes Ascher's 'red line' remark dated December 2026; no page contradicts it."}, "kind": "union", "industry": "labour-unions", "industry_why": "An association of local unions affiliated with the United Association of Plumbers and Pipefitters; a union body, so labour unions.", "missing": ["The association's stated reasons for opposing moratoriums, such as jobs and prevailing wages", "Whether its gifts went to legislators who sponsor data center or heat bills", "Its own account of the heat-illness law beyond the coalition list"]},
+{"id": "funder-52858515a3", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": true},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "No stake claim, so the first claim was checked: the complaint, FEC page and a Media Mogul listing agree the network has a hybrid PAC and 501(c)(4) arm; nothing disproves it."}, "kind": "cause group", "industry": "multi-issue", "industry_why": "Backs next-generation Democratic candidates through PACs and a 501(c)(4); a candidate-backing group that is not a party, with no single industry payer shown.", "missing": ["Wahls's response that his job was with an LLC and that Senate staff advised it was allowed", "Who funds the network, including the $100,000 from Third Way that the complaint cites", "The Next 50's own description of its results, such as its claim of 48 wins"]}
+]}

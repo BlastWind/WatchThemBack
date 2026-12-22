@@ -1,0 +1,30 @@
+{"entities": [
+{"id": "funder-80e460cfee", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 4, "stands": "yes", "why": "Looked for anything contradicting Saslaw's stated centrist, business-friendly aim. Opened pages hold only his own description; filings show mostly Democratic committees, which does not contradict it. No page disproves it."}, "kind": "party or candidate group", "industry": "party-candidate", "industry_why": "Former senator's leadership PAC; leadership PACs of officeholders get no industry.", "missing": ["Saslaw's record on utility legislation and his defence of Dominion ties, with VPAP's $665,000 Dominion total from 1996 to 2023", "The PAC's full receipts and donors beyond the restitution transfer and the single Dominion gift", "Recipients beyond the top 16 committees, including how much went to Republican committees"]},
+{"id": "funder-d91871e533", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "The 950 million figure is from a May 2025 article; 'is proposed' is present tense. Unopened later previews give 0.8 Bcf/d and 750 MMcf/d.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "partly", "why": "The sentence does not name the project. The article ties the concern to Pittsylvania projects including Williams' SSE, not clearly to Power Express.", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Looked for later figures. Opened pages give 950 million cubic feet only in May 2025. Unopened search previews report 0.8 Bcf/d and an upsize to 750 MMcf/d, so the figure may be out of date. No opened page disproves the 2025 figure."}, "kind": "business", "industry": "energy-utilities", "industry_why": "Natural gas pipeline company and gas transmission developer; pipelines fall under energy-utilities.", "missing": ["Status of Power Express permits: no SCC or FERC application as of May 2025, and any later filing", "Virginia's August 2026 erosion-control penalty on Transco's SSE project (search preview only, not opened)", "Williams' response to Appalachian Voices and other critics, and any change to Power Express since 2025"]},
+{"id": "funder-626f00265f", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "partly", "why": "'Is working' is present tense. The site is undated and quotes a 2023 goal; InfluenceWatch says the site was last updated in 2023.", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 5, "stands": "weakened", "why": "Looked for newer statements. The site's goal is for 2023, and InfluenceWatch says it was last updated in 2023 and its Facebook not since 2019. State filings show 2025 giving, so inactivity is not established."}, "kind": "party or candidate group", "industry": "party-candidate", "industry_why": "Democratic Party-aligned PAC funding legislative caucuses and candidates; party groups get no industry.", "missing": ["Donors in the state filings, not only InfluenceWatch's summary that top donors are board members from finance and real estate", "Its response to InfluenceWatch's account of inactive IRS filings since 2017 and the 2019 website and Facebook gaps", "Giving beyond the largest recipients and whether it backs Republicans, which the visible list does not show"]}
+]}

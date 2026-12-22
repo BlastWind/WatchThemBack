@@ -1,0 +1,28 @@
+{"entities": [
+{"id": "funder-0c33b2b62e", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": true},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked the Law360, POGO and state record pages for anything contrary; the Virginia shipbuilding division is in the Law360 quote and the Newport News address matches. Nothing disproves it."}, "kind": "business", "industry": "defense-contracting", "industry_why": "Military shipbuilder whose main business is Navy and government contracts, per the Law360 and POGO pages.", "missing": ["Whether the 2020 OFCCP settlement included any admission of wrongdoing, and the company's response to it", "The company's own case for the battleship and frigate beyond one spokesperson line", "Its Newport News workforce and Virginia economic role"]},
+{"id": "funder-ca473e9760", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "The cited release is dated January 2016, so present-tense 'backs' goes beyond the quote; no current VHHA stance on COPN was found.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "Searched for a current VHHA COPN position or opposing statement. Only a January 2016 release was found, and nothing opened contradicts it, so it stands only as a dated position."}, "kind": "association", "industry": "health", "industry_why": "PAC of a hospital and health system trade association, so it takes the health care industry.", "missing": ["VHHA's current position on certificate-of-need reform, since the cited release is from 2016", "Critics' view of the hospital provider tax and hospital consolidation, beyond AFP's blog on COPN", "What HosPAC's giving is aimed at, by party and chamber, and its own explanation"]},
+{"id": "funder-96ba8fe411", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Looked for a different stated purpose for the PAC; the January 2024 launch release says it was to encourage and support Jones's 2025 nomination, and no opened page contradicts it."}, "kind": "party or candidate group", "industry": "party-candidate", "industry_why": "Committee backing one candidate for attorney general and co-chaired by a former governor; candidate committees get no industry.", "missing": ["Jones's apology for the leaked texts and his account of them, as reported by CBS", "The Dominion and Clean Virginia money in the 2025 primary, which the WVTF piece places around this PAC's race", "The Republican critique beyond the texts, including the 2022 reckless driving conviction and the background-check argument"]}
+]}

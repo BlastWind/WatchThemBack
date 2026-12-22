@@ -1,0 +1,54 @@
+{"entities": [
+ {
+  "id": "funder-357cc05f3e",
+  "kind": "business",
+  "industry": "energy-utilities",
+  "claims": [
+   {"blank": "stake", "text": "Rappahannock Electric Cooperatives, a donor to Community-Owned Power, says that as a regulated utility it must serve all members in its territory.", "url": "https://myrec.coop/planning-responsibly-growing-energy-needs", "quote": "As a regulated utility, REC has an obligation to serve all members in its territory.", "allegation": false},
+   {"blank": "stake", "text": "SB487 (2026) authorized electric cooperatives to establish and implement a virtual power plant program.", "url": "https://lis.virginia.gov/bill-details/20261/SB487", "quote": "SB487 (2026): Electric cooperatives; authorized to establish and implement a virtual power plant program.", "allegation": false},
+   {"blank": "did", "text": "Community-Owned Power gave $794,140 in 202 gifts to 105 committees from 2024 to 2026, according to Virginia's campaign-finance records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $794,140 in 202 gifts to 105 committees, 2024 to 2026, every committee type.", "allegation": false},
+   {"blank": "did", "text": "Its largest listed recipient was the Commonwealth Victory Fund, a party committee, which received $96,000 in 5 gifts from May 2024 to July 2026.", "url": "https://cfreports.elections.virginia.gov/Report/Index/510162", "quote": "To Commonwealth Victory Fund (Political Party Committee): $96,000 in 5 gifts, 2024-05-13 to 2026-07-21", "allegation": false},
+   {"blank": "money", "text": "It gave $55,000 in one gift to the Abigail Spanberger Inaugural Committee on 2026-01-12.", "url": "https://cfreports.elections.virginia.gov/Report/Index/483312", "quote": "To Abigail Spanberger Inaugural Committee (Inaugural Committee): $55,000 in 1 gifts, 2026-01-12 to 2026-01-12", "allegation": false}
+  ],
+  "missing": {
+   "who": "The opened filing shows the name and number on split lines, and no opened page says what the committee is or who runs it.",
+   "dispute": "No opened page or state record shows a lawsuit, investigation or public fight by this group; the Old Dominion Electric Cooperative court pages concern a donor, not this group.",
+   "other_side": "No opened page names an opponent of this group; the search previews and unchecked notes cannot be used.",
+   "own_case": "The group's own site was not opened, and its only self-description is in unchecked notes."
+  }
+ },
+ {
+  "id": "funder-dc85ac86e7",
+  "kind": "business",
+  "industry": "law-lobbying",
+  "claims": [
+   {"blank": "stake", "text": "Williams Mullen says its government-relations group counsels and advocates for clients on issues before the Virginia General Assembly.", "url": "https://www.williamsmullen.com/services/practice/government-relations", "quote": "We have extensive experience actively counseling and advocating for clients on issues before the Virginia and North Carolina General Assemblies", "allegation": false},
+   {"blank": "did", "text": "Williams Mullen says its advocacy for clients includes coordinating grassroots lobbying efforts throughout the year.", "url": "https://www.williamsmullen.com/services/practice/government-relations", "quote": "Our advocacy continues throughout the year and includes coordinating grassroots lobbying efforts", "allegation": false},
+   {"blank": "did", "text": "Williams, Mullen, Clark & Dobbins gave $429,565 in 320 gifts to 160 committees from 2024 to 2026, according to Virginia's campaign-finance records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $429,565 in 320 gifts to 160 committees, 2024 to 2026, every committee type.", "allegation": false},
+   {"blank": "money", "text": "The firm says its Government Relations Group works for businesses, associations and individuals before state and local governments.", "url": "https://www.williamsmullen.com/services/practice/government-relations", "quote": "represents businesses, associations and individuals in government-related actions at the state and local levels", "allegation": false},
+   {"blank": "who", "text": "Williams Mullen is an American law firm with offices across North Carolina, South Carolina and Virginia.", "url": "https://en.m.wikipedia.org/wiki/Williams_Mullen", "quote": "Williams Mullen is an American law firm with offices across North Carolina, South Carolina, and Virginia.", "allegation": false},
+   {"blank": "own_case", "text": "Williams Mullen says that experience and effective advocacy efforts are at the core of its government-relations service.", "url": "https://www.williamsmullen.com/services/practice/government-relations", "quote": "Experience and effective advocacy efforts are at the core of our service.", "allegation": false},
+   {"blank": "own_case", "text": "The firm said the EEOC had dismissed the former employee's discrimination claim.", "url": "https://www.abajournal.com/news/article/bias_complaint_against_williams_mullen_alleges_cucumber_prank", "quote": "The EEOC has dismissed her discrimination claim yet she has pursued this course of action.", "allegation": false},
+   {"blank": "dispute", "text": "A former case manager alleged sexual harassment and discrimination at the firm, according to a 2009 ABA Journal report.", "url": "https://www.abajournal.com/news/article/bias_complaint_against_williams_mullen_alleges_cucumber_prank", "quote": "A former case manager for the Richmond, Va.-based Williams Mullen law firm has filed a sexual harassment and discrimination complaint that claims she was subjected to derogatory remarks and a prank involving a cucumber.", "allegation": true},
+   {"blank": "other_side", "text": "The former employee claimed a partner made ethnic slurs and subjected her to a cucumber prank.", "url": "https://www.abajournal.com/news/article/bias_complaint_against_williams_mullen_alleges_cucumber_prank", "quote": "She claimed another partner, Robert Eicher, bragged of sexual encounters, made ethnic slurs and subjected her to a cucumber prank.", "allegation": true}
+  ],
+  "missing": {}
+ },
+ {
+  "id": "funder-f6f1556c1e",
+  "kind": "union",
+  "industry": "labour-unions",
+  "claims": [
+   {"blank": "who", "text": "Virginia Professional Fire Fighters is the 11,000-member state chapter of the International Association of Fire Fighters.", "url": "https://augustafreepress.com/news/firefighters-union-censures-gov-spanberger-over-her-vetoes-of-collective-bargaining/", "quote": "said Kurt Detrick, president of Virginia Professional Fire Fighters, the 11,000-member state chapter of the IAFF.", "allegation": false},
+   {"blank": "stake", "text": "Virginia Professional Fire Fighters' 2027 agenda seeks a comprehensive statewide framework for public-sector collective bargaining.", "url": "https://www.vpff.org/wp-content/uploads/2026/11/2027-Legis-Priorities.pdf", "quote": "framework for comprehensive statewide public sector bargaining. Provide Virginia’s", "allegation": false},
+   {"blank": "stake", "text": "The 2026 bill HB1263, on public employees' collective bargaining, was vetoed by the governor on 2026-05-14.", "url": "https://lis.virginia.gov/bill-details/20261/HB1263", "quote": "HB1263 (2026): how it ended: vetoed, 2026-05-14", "allegation": false},
+   {"blank": "did", "text": "The fund gave $205,600 in 35 gifts to 27 committees from 2024 to 2026, according to state campaign finance records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $205,600 in 35 gifts to 27 committees, 2024 to 2026, every committee type.", "allegation": false},
+   {"blank": "did", "text": "Virginia Professional Fire Fighters says it works with the Virginia Public Sector Labor Coalition to push for public-sector bargaining legislation.", "url": "https://www.vpff.org/members-area/legislative-update/", "quote": "the VPFF is working closely with the Virginia Public Sector Labor Coalition to continue fighting for legislation", "allegation": false},
+   {"blank": "money", "text": "The fund gave $50,000 in one gift to Spanberger for Governor on 2025-08-15.", "url": "https://cfreports.elections.virginia.gov/Report/Index/461117", "quote": "To Spanberger for Governor (Candidate Campaign Committee): $50,000 in 1 gifts, 2025-08-15 to 2025-08-15", "allegation": false},
+   {"blank": "dispute", "text": "The IAFF voted to censure Gov. Abigail Spanberger over her vetoes of collective bargaining legislation.", "url": "https://augustafreepress.com/news/firefighters-union-censures-gov-spanberger-over-her-vetoes-of-collective-bargaining/", "quote": "The 365,000-member International Association of Fire Fighters voted on Wednesday to censure Gov. Abigail Spanberger over her vetoes of collective bargaining legislation.", "allegation": false},
+   {"blank": "other_side", "text": "State Senate Minority Leader Ryan McDougle said in a statement that the governor has finally vetoed the collective bargaining bill.", "url": "https://www.courthousenews.com/democratic-governor-axes-virginia-public-sector-collective-bargaining-bill/", "quote": "the governor has finally vetoed the collective bargaining bill,” state Senate Minority Leader Ryan McDougle said in a statement.", "allegation": false},
+   {"blank": "own_case", "text": "Kurt Detrick, the union's incoming president in May 2026, said firefighters and paramedics deserve a voice and seat at the table through collective bargaining.", "url": "https://www.courthousenews.com/democratic-governor-axes-virginia-public-sector-collective-bargaining-bill/", "quote": "Our firefighters and paramedics deserve the dignity and respect of a voice and seat at the table through collective bargaining,", "allegation": false}
+  ],
+  "missing": {}
+ }
+]}

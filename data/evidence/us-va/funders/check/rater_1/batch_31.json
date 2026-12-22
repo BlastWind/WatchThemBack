@@ -1,0 +1,24 @@
+{"entities": [
+{"id": "funder-72a81339e9", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked the FEC committee page (C00708255), which confirms a federal committee with this exact name. No opened page disputes it."}, "kind": "cause group", "industry": "gambling", "industry_why": "Most of its receipts came from skill-game developer Pace-O-Matic and people tied to it, per Cardinal News and the state record's gifts.", "missing": ["Pace-O-Matic's side: it did not answer Cardinal News on why it gave through this PAC", "Rouse's office declined to comment on the story", "The PAC's own account of its purpose beyond its website, and the 2026 SB661 veto and the governor's reasons"]},
+{"id": "funder-c1ca60013e", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "Unscoped first clause 'Talks were halted' goes beyond the quote, which covers only three lines of business; single trade-site source, unattributed.", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": true},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Looked for disproof: Sentara's press page, the governor's quoted thanks for three years of Sentara championing, and the state record showing HB229/SB173 became law 2026-05-14. Nothing contradicts it."}, "kind": "business", "industry": "health", "industry_why": "Integrated health system and its health-plan division, plus its employee PAC; the health industry applies.", "missing": ["Anthem's side of the rate dispute, which the opened Healthcare Curated page cuts off", "Why Sentara gave to leaders of both parties, and what the 249 gifts were for", "Outcome of the 2019 COPN challenge (appealed to the Virginia Supreme Court) and any audit findings on Sentara's Medicaid performance"]},
+{"id": "funder-baaea0ed15", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked the ProPublica 2023 officers table, which lists Zak Malamed as President. The 2021 return lists him as co-founder and executive director, which does not conflict. No page contradicts it."}, "kind": "cause group", "industry": "multi-issue", "industry_why": "Backs progressive candidates across many issues; no single stated issue or paying industry appears in the evidence.", "missing": ["Who funds The Next 50 Action; the 990 shows $699,500 in contributions with no donor detail", "How it relates to The Next 50 PAC, a separate federal committee with $1.67M in receipts", "The candidate's or Jay Jones's response, and the group's own account of why it backs candidates"]}
+]}

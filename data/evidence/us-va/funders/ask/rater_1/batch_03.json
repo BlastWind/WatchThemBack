@@ -1,0 +1,78 @@
+{"entities": [
+{"id": "funder-35150a2d9f", "names": ["Rivers Casino Portsmouth", "Rush Street Gaming"], "queries": [
+{"blank": "stake", "query": "Rivers Casino Portsmouth online casino bill Virginia"},
+{"blank": "dispute", "query": "Rush Street Gaming Virginia lawsuit investigation"}]},
+{"id": "funder-829c1e17ba", "names": ["Virginia Wine Wholesalers Association", "Republic National Distributing"], "queries": [
+{"blank": "stake", "query": "Virginia Wine Wholesalers Association General Assembly wine bill"},
+{"blank": "dispute", "query": "Virginia Wine Wholesalers Association VinoShipper lawsuit"}]},
+{"id": "funder-7e8084a5cb", "names": ["SEIU Virginia 512", "Service Employees International Union"], "queries": [
+{"blank": "stake", "query": "SEIU collective bargaining bill Spanberger veto Virginia"},
+{"blank": "dispute", "query": "SEIU Virginia 512 veto opposition controversy"}]},
+{"id": "funder-588903e1c4", "names": ["Strategic Victory Fund", "Democracy Alliance"], "queries": [
+{"blank": "stake", "query": "Strategic Victory Fund Virginia campaign contributions Spanberger"},
+{"blank": "dispute", "query": "Strategic Victory Fund Virginia dark money criticism"},
+{"blank": "who", "query": "Democracy Alliance Strategic Victory Fund donors Virginia"}]},
+{"id": "funder-98990a0764", "names": ["Soros Democracy PAC", "George Soros super PAC"], "queries": [
+{"blank": "stake", "query": "Soros Democracy PAC Virginia redistricting donations"},
+{"blank": "dispute", "query": "Soros Democracy PAC Virginia criticism lawsuit"}]},
+{"id": "funder-f258b21d6f", "names": ["American Federation of Teachers", "AFT Virginia"], "queries": [
+{"blank": "stake", "query": "American Federation of Teachers Virginia collective bargaining scholarship tax credit"},
+{"blank": "dispute", "query": "American Federation of Teachers Virginia opposition Spanberger criticism"}]},
+{"id": "funder-c8d1277db9", "names": ["Future Now Fund", "States Project"], "queries": [
+{"blank": "stake", "query": "Future Now Fund Virginia Democratic legislative caucus donations"},
+{"blank": "dispute", "query": "Future Now Fund Virginia criticism investigation"}]},
+{"id": "funder-7d7305bb03", "names": ["Boyd Gaming", "Pamunkey Norfolk casino"], "queries": [
+{"blank": "stake", "query": "Boyd Gaming Norfolk casino Virginia General Assembly iGaming"},
+{"blank": "dispute", "query": "Boyd Gaming Norfolk casino Virginia opposition lawsuit"}]},
+{"id": "funder-cff88de829", "names": ["HCA Healthcare", "HCA Virginia hospitals"], "queries": [
+{"blank": "stake", "query": "HCA Magnolia Hospital Chesterfield certificate of public need Virginia"},
+{"blank": "dispute", "query": "HCA Magnolia Hospital Chesterfield Bon Secours appeal Virginia"}]},
+{"id": "funder-f8767c4ea5", "names": ["Home Builders Association of Virginia", "HBAV"], "queries": [
+{"blank": "stake", "query": "Home Builders Association of Virginia SB 454 rezoning bill"},
+{"blank": "dispute", "query": "Home Builders Association Virginia cash proffers criticism"}]},
+{"id": "funder-3af8848402", "names": ["Eastern Atlantic States Regional Council of Carpenters", "Virginia carpenters union"], "queries": [
+{"blank": "stake", "query": "Virginia carpenters union prevailing wage project labor agreement"},
+{"blank": "dispute", "query": "carpenters union Virginia project labor agreement opposition"}]},
+{"id": "funder-08f1f4413c", "names": ["Amazon Web Services", "Amazon data center"], "queries": [
+{"blank": "stake", "query": "Amazon data center tax exemption Virginia General Assembly"},
+{"blank": "dispute", "query": "Amazon data center Virginia opposition lawsuit"}]},
+{"id": "funder-62fbe6457c", "names": ["Virginia Trial Lawyers Association", "VTLA"], "queries": [
+{"blank": "stake", "query": "Virginia Trial Lawyers Association medical malpractice cap SB 536"},
+{"blank": "dispute", "query": "Virginia Trial Lawyers Association medical malpractice cap opposition"}]},
+{"id": "funder-5015951e2f", "names": ["EMILYs List", "EMILYs List Action"], "queries": [
+{"blank": "stake", "query": "EMILYs List Virginia House of Delegates Democratic women candidates"},
+{"blank": "dispute", "query": "EMILYs List Virginia criticism spending abortion"}]},
+{"id": "funder-4bf742f462", "names": ["AFSCME", "American Federation of State County and Municipal Employees"], "queries": [
+{"blank": "stake", "query": "AFSCME Virginia collective bargaining bill SB 378"},
+{"blank": "dispute", "query": "AFSCME Virginia Spanberger veto criticism"}]},
+{"id": "funder-6a0b9b89b2", "names": ["Active Ballot Club", "UFCW Local 400"], "queries": [
+{"blank": "stake", "query": "UFCW Local 400 Virginia minimum wage cannabis labor"},
+{"blank": "dispute", "query": "Active Ballot Club Virginia donations criticism"}]},
+{"id": "funder-756132b925", "names": ["Comstock Holdings", "Tysons casino Comstock"], "queries": [
+{"blank": "stake", "query": "Comstock Tysons casino bill Fairfax Virginia SB 756"},
+{"blank": "dispute", "query": "Comstock Tysons casino Virginia opposition lawsuit"}]},
+{"id": "funder-e1a43ffec0", "names": ["Cordish Companies", "Live Casino Virginia"], "queries": [
+{"blank": "stake", "query": "Cordish Petersburg casino Virginia SB 628 law"},
+{"blank": "dispute", "query": "Cordish Petersburg casino Virginia opposition lawsuit"}]},
+{"id": "funder-9cb7f9b885", "names": ["Broadband Association of Virginia", "Virginia Cable Telecommunications Association"], "queries": [
+{"blank": "stake", "query": "Broadband Association of Virginia pole attachment broadband funding"},
+{"blank": "dispute", "query": "Broadband Association of Virginia Appalachian Power pole complaint"}]},
+{"id": "funder-dbf08267ca", "names": ["Pace-O-Matic", "Queen of Virginia skill games"], "queries": [
+{"blank": "stake", "query": "Pace-O-Matic Virginia skill games tax bill SB 661"},
+{"blank": "dispute", "query": "Pace-O-Matic Virginia skill game lawsuit enforcement"}]},
+{"id": "funder-31531902cd", "names": ["Virginia Bankers Association"], "queries": [
+{"blank": "stake", "query": "Virginia Bankers Association franchise tax check fraud bill"},
+{"blank": "dispute", "query": "Virginia Bankers Association credit unions municipal deposits opposition"}]},
+{"id": "funder-ec3d4857c4", "names": ["Appalachian Power", "American Electric Power"], "queries": [
+{"blank": "stake", "query": "Appalachian Power base rate increase Virginia SCC"},
+{"blank": "dispute", "query": "Appalachian Power Virginia lawsuit opposition rate increase"}]},
+{"id": "funder-9f5a1ea658", "names": ["Virginia Health Care Association", "VHCA VCAL"], "queries": [
+{"blank": "stake", "query": "Virginia Health Care Association nursing home staffing bill HB 605"},
+{"blank": "dispute", "query": "Virginia Health Care Association Medicaid rate veto lawsuit"}]},
+{"id": "funder-aca221b7b8", "names": ["International Brotherhood of Electrical Workers", "IBEW Local 26"], "queries": [
+{"blank": "stake", "query": "IBEW Virginia data center tax break solar bill"},
+{"blank": "dispute", "query": "IBEW Virginia data center tax break opposition criticism"}]},
+{"id": "funder-9fa09b4e9b", "names": ["Hunton Andrews Kurth", "Hunton Williams"], "queries": [
+{"blank": "stake", "query": "Hunton Andrews Kurth Virginia lobbying Dominion Energy"},
+{"blank": "dispute", "query": "Hunton Andrews Kurth Virginia criticism utility influence"}]}
+]}

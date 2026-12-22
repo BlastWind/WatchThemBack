@@ -1,0 +1,30 @@
+{"entities": [
+{"id": "funder-44b66994ff", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "Quote shows the gift, not that it is the largest; 66 other committees are not shown and the list order is not stated.", "allegation": false},
+{"n": 7, "supported": "partly", "why": "Quote gives only the 2020 events; 'no outcome is reported' is a claim about sources, and 'it' for OTF is unclear.", "allegation": true},
+{"n": 8, "supported": "partly", "why": "Drops 'average': the source says an average rate of $320 an hour, not a flat rate.", "allegation": true},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches the sentence and it is attributed to the firm. Searched the opened pages for contrary evidence: the firm's bipartisan caucus ties and listed sectors are consistent; nothing disproves it. It is the firm's own boast."}, "kind": "business", "industry": "law-lobbying", "industry_why": "Law firm whose public-affairs arm does lobbying and government relations; the filer is the firm and its consulting arm.", "missing": ["Response from McGuireWoods to the OTF and Government Accountability Project disputes; no response is in the pages opened", "Which clients and bills its Virginia lobbying covers, beyond the sectors it advertises", "Outcome of the USAGM billing and OTF dispute; the pages opened report none"]},
+{"id": "funder-089995c916", "claims": [
+{"n": 1, "supported": "partly", "why": "Quote is from a 2023 article; 'operates in 14 states' is stated in the present without a date or a check against a current source.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Omits the report's note that the figure is preliminary and includes compensation, overhead and dues.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "partly", "why": "Source calls it a settlement of findings; Anthem did not admit a violation of law, which the sentence omits.", "allegation": true},
+{"n": 6, "supported": "yes", "why": "", "allegation": true},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "KFF 2024 table lists Anthem Healthkeepers in Virginia with parent Elevance Health, as quoted. Searched the opened pages for contrary evidence; none found. The Fierce Healthcare Virginia probe appears only as a search preview and was not used."}, "kind": "business", "industry": "health", "industry_why": "Health insurer: Anthem BCBS subsidiaries and Medicaid plans under parent Elevance Health; health insurers sit under health.", "missing": ["Anthem's denial of the Bon Secours allegations and its account that Bon Secours left its network", "How the Bon Secours suit ended; the pages opened give no outcome", "Its position on the 2026 prescription drug affordability board bills (both vetoed), which the evidence file links to a fight"]},
+{"id": "funder-1ce7c10ead", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Kent's quoted statement matches and is attributed. Hard Rock's partnership page calls the venture a joint venture with Hard Rock and two local partners but gives no shares; no opened page contradicts majority ownership. Only Kent's statement supports it."}, "kind": "business", "industry": "energy-utilities", "industry_why": "Described as diversified, focus listed as energy first; began in coal and holds coal, oil and gas interests; casino is also a major holding.", "missing": ["Teamsters organizing vote of 200-plus Bristol casino dealers in 2026, and management's response", "Dispute over the casino's revenue split: Bristol seeks 50% of the local share and other localities oppose", "The joint venture's ownership split; the Hard Rock page names no shares"]}
+]}

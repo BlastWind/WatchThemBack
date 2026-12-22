@@ -1,0 +1,28 @@
+{"entities": [
+{"id": "funder-6049247961", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Looked for anything contrary to the committee's federal filing or registration. The FEC form and DonorTrail agree on the name and DC address; no page disproves it."}, "kind": "cause group", "industry": "multi-issue", "industry_why": "Name ties it to opposing Project 2025, a multi-issue agenda; no opened page states the committee's own issues.", "missing": ["The committee's own statement of purpose and which Virginia races it targets; no committee page was opened.", "Its total receipts and funders beyond the itemized donor list, which shows gifts only.", "Its national spending, and the view of the candidates it backed on Project 2025."]},
+{"id": "funder-73d830e150", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Skilled Nursing News and Protocol say 'up to' $35 million for a program enrolling Dec 2026 to June 2027; sentence states a firm sum.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "partly", "why": "Facility is unnamed; 'no outcome' covers only opened pages. Active Colonial Heights prosecutions, reported by WTVR, are not tied to the sale.", "allegation": true},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "Looked for anything disproving the nurse program. Every opened page reports it, but all say up to $35M, enrollment runs into 2027, and the money comes from selling five homes."}, "kind": "business", "industry": "health", "industry_why": "Operates nursing and rehabilitation homes in Virginia and North Carolina, which falls under the health entry.", "missing": ["MFA's response to the 2026 cost-report findings, the elder abuse cases and the 1-star ratings; no MFA statement was opened.", "State audit (DMAS): over $600,000 in related-party management fees removed at Colonial Heights, which the provider disputed on appeal.", "The 3.09 and 3.34 hour floor is only a recommendation, not law; whether $35M closes the staffing gap is not shown."]},
+{"id": "funder-91266cb0f8", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "partly", "why": "'Despite' is the journal's framing. The $520M figure is the Washington Post's reading of a 2024 IRS 990, which the sentence does not say.", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Looked for contrary evidence on May's praise. Cardinal News and Virginia Scope both quote May praising the veto; no opened page disputes it."}, "kind": "association", "industry": "health", "industry_why": "Trade association of drugmakers such as Pfizer and Eli Lilly, so it falls under the health entry.", "missing": ["PhRMA's lobbying totals: OpenSecrets gives $29.7M for 2025 and Politico $38M; the sources disagree and the claims give neither.", "An opinion column's claim that PhRMA gave $50,000 to Gov. Spanberger's inaugural committee; not checked against the state record.", "The veto's stated grounds on other states' boards, set against the column's rebuttal; neither is weighed."]}
+]}

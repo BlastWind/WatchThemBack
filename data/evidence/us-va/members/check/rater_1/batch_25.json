@@ -1,0 +1,21 @@
+{"entities": [
+{"id": "va-member-S0126", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches the sentence; the page gives Roem's Senate office and district and describes the SB 56 reintroduction and the fee cap."}, "missing": ["outcome of SB 4 in the 2026 session", "outcome of SB 56 in the 2026 session", "coverage of the 2025 FOIA bill's failure in the House"]},
+{"id": "va-member-S0127", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Sentence is accurate, but the source is a partisan outlet whose piece is mostly commentary and framing on the sponsor's birthplace; a neutral report of the signing would be stronger."}, "missing": ["neutral reporting on the SB 749 signing", "neutral reporting on the SB 351 and SB 352 outcomes", "a report on the NRA and SAF lawsuits from a neutral outlet"]},
+{"id": "va-member-S0129", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Sentence matches a 2025 column, but it is an opinion-style piece about an earlier bill, not news on the current bill's status."}, "missing": ["final outcome of SB 347 in 2026", "2026 House action on SB 347 or its companion HB 711", "coverage of the 2025 solar bill's defeat from a news outlet"]},
+{"id": "va-member-S0130", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote and page match the sentence; the page names her as Norfolk's senator and describes the Miller amendment effort she commented on."}, "missing": ["Graves's own role in the amendment's passage", "the amendment's final House vote", "a source naming Mamie Locke as the amendment's sponsor"]},
+{"id": "va-member-S0131", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "Election preview from January 2024; the special election already happened, so 'upcoming' is stale and the result is not stated.", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Sentence describes a pre-election preview as upcoming; the result of the January 2024 special election should be stated instead."}, "missing": ["result of the January 2024 special election", "independent coverage of her 2026 bills or votes", "reporting on her Senate tenure beyond 2024 and 2025"]}
+]}

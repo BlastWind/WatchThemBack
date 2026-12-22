@@ -1,0 +1,26 @@
+{"entities": [
+{"id": "va-member-S0098", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Relays what McPike and Roem told the Prince William Times; repeats that outlet's story rather than new reporting.", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "Accurate to the Gazette, but it relays another outlet's interview and describes a planned bill that has not been filed."}, "missing": ["final outcome of SB 443 in the House", "whether the Camp Snyder bill was filed in the 2027 session", "any coverage of his votes beyond these three stories"]},
+{"id": "va-member-S0099", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Figures match, but the source is a partisan-toned site with a promotional headline; independence unclear.", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "Vote counts match, but the source reads as campaign-friendly and the story is from 2023, a primary for a seat he later left."}, "missing": ["final outcome of the doctor-visit bill after its amendment", "whether the nursing-home rent bill was revived later", "his 2020 loss and later return to the Senate"]},
+{"id": "va-member-S0100", "claims": [
+{"n": 1, "supported": "partly", "why": "Sentence says 'the bill' without naming it; the page ties it to the Fairfax casino bill, so readers cannot tell which bill.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "SB 982's 2025 death is accurate, but the casino bill returned in 2026 as a different measure; an undated 'died' can mislead."}, "missing": ["2026 outcome of the Fairfax casino bill", "whether the 2026 casino compromise was signed", "his role in the 2026 budget standoff"]},
+{"id": "va-member-S0101", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches the page; the sentence says only that he and McNamara asked the governor, which is what happened."}, "missing": ["outcome of the special-session request", "status of his 2026 grocery-tax and tax-relief bills", "his November 2026 SCC comment opposing the Dominion–NextEra merger"]},
+{"id": "va-member-S0105", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "Faithful to a December 2025 article, but it uses future tense for a step-down that was set for the end of 2025; the sentence needs its date."}, "missing": ["whether the bumblebee bill became law", "his 2026 remarks questioning speed-camera revenue", "his 2023–2025 chairmanship of the Republican Party of Virginia"]}
+]}

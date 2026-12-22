@@ -1,0 +1,22 @@
+{"entities": [
+{"id": "va-member-H0377", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Quote as cited says the bill bans cisgender women from playing with trans athletes, the reverse of the sentence; the page's lead says it limits trans girls.", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "The cited quote garbles who is banned; the sentence's direction is supported only by a detail elsewhere on the page."}, "missing": ["outcome of her transgender sports bill", "her 2025 re-election result", "fate of her HB1209 and HB1205 bills"]},
+{"id": "va-member-H0380", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": true}
+], "main": {"n": 1, "stands": "weakened", "why": "A 2021 school board story reporting an accusation in a recall filing; the page's own text includes Reaser's denial, which the sentence leaves out."}, "missing": ["Reaser's response to the recall petition", "how the recall case was resolved", "her 2025 re-election result"]},
+{"id": "va-member-H0382", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Outlet profile names Democrat Josh Thomas seeking the 21st District House seat; the page's office and district match the member."}, "missing": ["his 2025 re-election result", "HB153 data center law he sponsored, signed 2026", "his 2026 sponsored bills"]},
+{"id": "va-member-H0384", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Cardinal News names Del. Eric Phillips, R-Henry County, and his planned recall-signature bill; the sentence matches the article."}, "missing": ["outcome of his recall-signature bill", "the Martinsville recall ruling and state police probe", "his November 2025 re-election"]},
+{"id": "va-member-H0385", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "Outlet is a new site whose founder Singh publicly praised on a later page; the swearing-in account relies on family and his own quotes.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "The claim fits the text, but the source is a new site Singh praised, and the account leans on family and his own words."}, "missing": ["his November 2025 re-election", "outcome of the HB1487 and SB827 transmission-line bills", "independent coverage of his swearing-in"]}
+]}

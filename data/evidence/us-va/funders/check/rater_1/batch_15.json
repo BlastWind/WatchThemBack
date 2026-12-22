@@ -1,0 +1,46 @@
+{"entities": [
+{"id": "funder-cff88de829",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "partly", "why": "'Still open' is not shown; the latest source is June 2026, and no later page reports the status of the appeals.", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "Searched for a denial or reversal. The state board's October 2025 advice to deny Magnolia was overruled in February and March 2026, and every source has the March 2026 approval standing. The pending appeals do not disprove it."},
+ "kind": "business",
+ "industry": "health",
+ "industry_why": "Employee political arm of HCA Healthcare, a hospital operator; its largest givers are HCA hospitals. Hospitals are health.",
+ "missing": ["The state board's October 2025 recommendation to deny Magnolia, and HCA's case for need and its charity-care pledge", "That its largest givers are its own hospitals, CJW, Henrico Doctors, LewisGale, Reston and Chippenham, about $1.3 million", "Its gifts to Democratic caucuses and candidates, not just the Republican Senate caucus named"]
+},
+{"id": "funder-f8767c4ea5",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "partly", "why": "The quote places Clark with the Home Builders Association, not BuildPAC, and does not call him a lobbyist.", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "weakened", "why": "Searched for anything contradicting Clark's remark; the WHRO quote supports the remark itself. The 'its lobbyist' label is not shown by any page, so the attribution of his role is weakened."},
+ "kind": "association",
+ "industry": "real-estate",
+ "industry_why": "PAC of the state home builders' association; the industry list places home builders and developers in Real estate.",
+ "missing": ["Local-government or tenant-advocate views on HB 816 and SB 454, which the claims leave out", "$5,000 gifts to David W. Marsden and Lamont Bagby 35 to 62 days after they voted yes on these bills, with no cause shown", "How its gifts divide between the parties; the claims name only the industry's own view"]
+},
+{"id": "funder-3af8848402",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "No stake claim, so the first claim is used. Searched for anything conflicting with the gift totals; the state record and the union pages do not conflict."},
+ "kind": "union",
+ "industry": "labour-unions",
+ "industry_why": "Political education committee of carpenters' unions; no page states the parent, so the tie to the EAS Carpenters union is inferred from the name.",
+ "missing": ["No opened page ties this PEC to the EAS Carpenters union; the link rests on the name", "The union's stated reasons, such as its September 2025 endorsement of Spanberger and its prevailing-wage and apprenticeship goals", "How its gifts divide between the parties; most named recipients look Democratic, but no page labels them"]
+}
+]}

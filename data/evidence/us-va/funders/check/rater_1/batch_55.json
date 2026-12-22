@@ -1,0 +1,23 @@
+{"entities": [
+{"id": "funder-4c508be701", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "No opened page disputes the $104,000 total; the six listed gifts add to it and the record lists five committees, so no other recipient is missing."}, "kind": "unclear", "industry": "unclear", "industry_why": "The name does not say what Patria is. Its largest givers are Dominion and AEP PACs, but no opened page shows Patria is their vehicle.", "missing": ["What Patria is, who runs it, and what it says its aim is", "Why Dominion and AEP PACs gave it $450,000, more than the $104,000 it gave out", "Any response from Patria to the reported gifts"]},
+{"id": "funder-2f78ba33e6", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "The quote shows only the license. No opened page ties CP&O, LLC to the PAC as the company it files under, though CP&O LLC is its largest giver.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "The license is confirmed by the 2022 Cooper Group release and vamaritime.com. No opened page names CP&O, LLC as the PAC's filer, so the link the stake depends on is unshown."}, "kind": "business", "industry": "transport-automotive", "industry_why": "CP&O is a port stevedoring and terminal company, and its largest giver is CP&O LLC. Ports are listed under transport.", "missing": ["Whether CP&O, LLC is the PAC's filer; no filing line shows it", "Current owners: the homepage and vamaritime.com name SSA Marine as a partner, not Ceres", "Any response from CP&O or the Virginia Port Authority to questions about the giving"]},
+{"id": "funder-ad5f645588", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Praise and 'more families' match. But the state record dates the governor's approval of HB 655 and SB 346 to 2026-03-31, not June.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "The praise and the 'more families' line are in the governor's June 2026 release. But the state record dates approval of the zoning bills to 2026-03-31, so the June signing date is wrong."}, "kind": "association", "industry": "real-estate", "industry_why": "Trade group for factory-built homes, with dealers and community owners as members. Its issue is housing supply and zoning, so real estate, not manufacturing.", "missing": ["The local governments' or residents' view of the 2026 zoning change", "That manufacturer members can opt their PAC dues out, and how much PAC money comes from dues", "Any response from VAMMHA or the PAC to questions about its giving"]}
+]}

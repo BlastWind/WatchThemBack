@@ -1,0 +1,30 @@
+{"entities": [
+{"id": "funder-af132f4efa", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false},
+{"n": 10, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 4, "stands": "yes", "why": "Looked for anything disproving the Sept. 14, 2026 benefits package. The release matches the claim, and no opened page disputes it."}, "kind": "business", "industry": "energy-utilities", "industry_why": "Company PAC of Dominion Energy, an electric utility; a company's PAC takes its parent's industry.", "missing": ["Dominion's own view of the merger's effect on bills: $10 monthly credits and no merger costs charged to customers.", "How its $25.5 million splits by party: no partisan breakdown is given, though Miyares, a Republican, got $1.4 million.", "The SCC decision deadline (Jan. 11) and what happens next after staff recommended against the deal."]},
+{"id": "funder-09bdfb0483", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "The donor list leaves out fossil fuel utilities, which the quoted $6.7 million also includes. The years and total match.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "partly", "why": "The sentence is about RAGA itself, not the Fund, and the quote does not show the Fund's part or that the $2 million was a campaign gift.", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Looked for a page contradicting that the Fund is a super PAC of RAGA. The WHRO quote names it as one; no opened page disputes it."}, "kind": "party or candidate group", "industry": "party-candidate", "industry_why": "Super PAC of the Republican Attorneys General Association, a party-aligned association of attorneys general; such groups get no industry.", "missing": ["Who funds the Fund itself in 2024 to 2026: the donor figures cited are the parent's, from 2017 to 2019.", "Democratic-side spending in the same race: DAGA put $1 million into Jones's campaign, per the Legal Newsline page.", "The race result and whether the spending changed it; the claims give only amounts and statements."]},
+{"id": "funder-42023b4399", "claims": [
+{"n": 1, "supported": "partly", "why": "The page never names DGA Action, only 'the Democratic Governors Association super PAC'. The FEC page for DGA Action gives no role.", "allegation": false},
+{"n": 2, "supported": "partly", "why": "Undated present-tense funding claim from a 2023 page; the page never names DGA Action, and the FEC summary shows no committee money.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Looked for an opened page naming DGA Action as the DGA's super PAC. None does; the FEC page gives money only. Nothing contradicts the claim."}, "kind": "party or candidate group", "industry": "party-candidate", "industry_why": "Super PAC of the Democratic Governors Association, an association of Democratic governors; such groups get no industry.", "missing": ["Who funds DGA Action: InfluenceWatch says the DGA is its largest source, but the FEC summary shows no committee money.", "The critics' charge that DGA's 2022 primary ads boosted far-right Republicans, and DGA's answer to it.", "The race result and whether the spending mattered; the claims give only amounts."]}
+]}

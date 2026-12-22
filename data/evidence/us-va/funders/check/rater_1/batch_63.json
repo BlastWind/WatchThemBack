@@ -1,0 +1,30 @@
+{"entities": [
+{"id": "funder-c9b0ba3797", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "yes", "why": "Searched all pages for a contradiction. The PAC's own site says it will affect change in the legislature when it benefits VMI; no other page disputes this."}, "kind": "cause group", "industry": "multi-issue", "industry_why": "Advocacy group whose single issue is VMI's governance and culture, which has no entry of its own; it also backs state candidates.", "missing": ["Its largest givers named in the state record (Gottwald, NewMarket, Halages, Luck, Hayes), which the claims omit", "VMI administration and Wins supporters' responses to the PAC's campaigns", "Bob Morris and Cardinal News' account of the alumni email-access dispute"]},
+{"id": "funder-f33c48385b", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "No stake claim, so the first claim was checked. The 2017 release supports the 1925 founding and Barry MacLean's chairmanship; no page disputes it."}, "kind": "business", "industry": "manufacturing", "industry_why": "Designs and makes engineered components for automotive and industrial markets; its grid-equipment unit is also a maker, not a utility.", "missing": ["The $50,000 gift in October 2024 to Winsome Political Action Committee, which the claims leave out", "The company's own explanation for the 2024 and 2025 gifts", "Whether the 2026 Blackstone-backed MacLean Power Systems deal has any link to these gifts, which the claims do not address"]},
+{"id": "funder-815e52b812", "claims": [
+{"n": 1, "supported": "partly", "why": "Quote says JBG owns 'the site' of the 2024 arena plan; the sentence's 'Potomac Yard site' and present-tense ownership go beyond it.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "Quote says only that the city withdrew from negotiations in March 2024. It does not say the deal ended or that protests or roadblocks caused the withdrawal.", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Checked all pages: ABC Virginia and the Washington Times also name JBG Smith with Youngkin and Monumental in the arena plan. No page disputes the December 2023 unveiling."}, "kind": "business", "industry": "real-estate", "industry_why": "Its parent JBG SMITH is a real estate investment trust and developer; a company PAC takes the parent's industry.", "missing": ["JBG's own explanation for the arena deal's failure; a search preview says it blamed a Tysons casino push", "The company's response to union and resident criticism of low-wage jobs and fiscal risk", "The purpose of the $50,000 gift to Spirit of Virginia, which the claims leave unexplained"]}
+]}

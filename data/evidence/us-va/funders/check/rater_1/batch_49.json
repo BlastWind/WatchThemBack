@@ -1,0 +1,65 @@
+{"entities": [
+{"id": "funder-af072a192c",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": true},
+  {"n": 9, "supported": "yes", "why": "", "allegation": true},
+  {"n": 10, "supported": "yes", "why": "", "allegation": false},
+  {"n": 11, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "Searched NRDC's December 2025 release, the Cardinal News and CleanTechnica pages, the 2021 Virginia page and the state filings. The release lists the data-center requirement among steps leaders can take; nothing disputes NRDC urging it."},
+ "kind": "cause group",
+ "industry": "environment-energy-policy",
+ "industry_why": "Environmental nonprofit focused on climate and energy policy, with an affiliated political arm (NRDC Action Fund).",
+ "missing": [
+  "The West Virginia AG's own account of the investigation; the only account here is NRDC's, which says the subpoena was withdrawn.",
+  "The House committee's full letter; the only reply here is NRDC's, saying fee income was 0.112% of its budget.",
+  "Whether the Virginia gifts were tied to any bill or vote; only the state's totals and recipients are shown."
+ ]},
+{"id": "funder-6e78a45333",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": true},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false},
+  {"n": 10, "supported": "yes", "why": "", "allegation": false},
+  {"n": 11, "supported": "partly", "why": "The release gives the $349 million as of June 30, 2026, not as of September; the sentence omits that date.", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "Searched the NCLC letter, the Warren and Van Hollen letter, Public Justice and Enova's release. The attribution holds. The bid was withdrawn on Sept 14, 2026, which the claim does not mention."},
+ "kind": "business",
+ "industry": "finance-insurance",
+ "industry_why": "Online lender of consumer and small-business loans; lenders fall under finance and insurance.",
+ "missing": [
+  "The January 2026 Virginia consent decree over NetCredit's 2018 suit, which the defendant denied; the CFPB terminated its 2023 order in September 2025.",
+  "That the bank bid was withdrawn on Sept 14, 2026, and Enova says its future does not depend on a bank charter.",
+  "Enova's response to the complaint and charge-off figures the civil rights groups cited; only its CEO's view on process is shown."
+ ]},
+{"id": "funder-040b9588ab",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "no", "why": "Singles out a $5,000 gift beside a no vote; no opened page reports it. The state record gives timing only, with no cause.", "allegation": false},
+  {"n": 5, "supported": "partly", "why": "The quote is Red Virginia News describing the VBA's PAC, not a VBA statement; no VBA page was opened.", "allegation": false}
+ ],
+ "main": {"n": 4, "stands": "weakened", "why": "The timing matches the record: 28 days after a no vote on HB601, a 20-18 Senate vote. But the record says it shows no cause, and Va. Code 24.2-954 limits member fundraising during session, so gifts cluster outside it. No opened page links the gift to the vote."},
+ "kind": "association",
+ "industry": "finance-insurance",
+ "industry_why": "PAC of the Virginia Bankers Association, so it takes the banking industry's classification.",
+ "missing": [
+  "The Virginia Bankers Association's own position on HB601 and SB301; no VBA page was opened.",
+  "That the Virginia Bankers Association Federal PAC is a separate federal committee with the same association name, not this state BankPAC.",
+  "The bankers' reasons for backing or opposing the garnishment bills, and why the PAC gave to the members it did."
+ ]}
+]}

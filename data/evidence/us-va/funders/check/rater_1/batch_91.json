@@ -1,0 +1,21 @@
+{"entities": [
+{"id": "funder-8dd8b77552", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked the Virginia record lines and the Lateef report; the FEC PAC with the same name is federal and does not contradict them."}, "kind": "unclear", "industry": "unclear", "industry_why": "Name suggests small businesses, but no opened page or state line says what the group is or whom it represents.", "missing": ["What the group is: its members, officers and purpose; no opened page shows them", "Why it gave, and what the candidates said in reply", "Whether the federal PAC with the same name is this group; the profile should not imply it is"]},
+{"id": "funder-c5940bc8cc", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "'Largest' rests on the other fifteen listed gifts, which the quote does not show; the list does reconcile to the $95,000 total.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Its own 'Who We Are' page says this; the Evafoa member page fits a regional member group; no opened page contradicts 'independent'."}, "kind": "association", "industry": "retail-hospitality", "industry_why": "Trade association of 7-Eleven franchisees, who run convenience stores; retail chains and their associations fall under retail-hospitality.", "missing": ["The group's own stated position on SB661 (skill games) and its reasons for the January 2026 gifts", "The record shows $5,000 gifts to two members 41 and 54 days after their SB661 yes votes; the group's explanation is missing", "Whether the franchisee members or 7-Eleven's parent company back this political giving"]},
+{"id": "funder-59d38a0095", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Virginia Scope and Cardinal News both quote May praising the veto; Virginia Bio's praise of the veto is consistent; no page contradicts it."}, "kind": "association", "industry": "health", "industry_why": "Trade association of pharmaceutical manufacturers; pharmaceutical companies and their associations fall under health.", "missing": ["The governor's stated reasons for the veto and the sponsors' view (Sen. Deeds, Del. Delaney)", "The $50,000 inaugural gift to the governor who vetoed the bill (Dec 2025), which the claims leave out", "Drug companies' lobbying against the 2024 bill, reported by Virginia Scope, and PhRMA's role in that effort"]}
+]}

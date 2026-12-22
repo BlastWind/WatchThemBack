@@ -1,0 +1,47 @@
+{"entities": [
+{"id": "funder-ab00467bee",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "Looked for anything denying the PAC description. The 2023 VCIJ article calls it a political action committee and the filings list it as a PAC. Nothing disproves it."},
+ "kind": "business",
+ "industry": "gambling",
+ "industry_why": "Funded by casino developers Hard Rock, Par Ventures and United Company, per the 2023 report; the PAC takes its parent's gambling industry.",
+ "missing": ["Any reply from the PAC or its developers (Hard Rock, Par Ventures, United Company)", "Whether it took a position on SB661 or skill games; no opened page ties it to that fight", "Party split of its gifts; its gifts to Winsome and Miyares are not mentioned"]
+},
+{"id": "funder-869d670af8",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Looked for evidence the June 2025 canvassing partnership did not happen or differed. None in the evidence; only the June 2025 RSLC release, which states the plan."},
+ "kind": "party or candidate group",
+ "industry": "party-candidate",
+ "industry_why": "An association of Republican state leaders, party-aligned, so its PAC has no industry.",
+ "missing": ["Who gave the $15.1M to RSLC PAC; the donors behind the other committees are not traced", "The 2021 outcome: the station kept the ad on air after RSLC's reply, which the claim omits", "CREW's 2020 finding that RSLC stopped monthly IRS disclosure, and any reply from the group"]
+},
+{"id": "funder-2c95fea188",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": true}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "Looked for anything contradicting the website's stated aim. None found. The Follow the Money page shows its 2026 federal spending helped only Democrats, which tests the aim but does not disprove that the website says it."},
+ "kind": "cause group",
+ "industry": "multi-issue",
+ "industry_why": "Advocacy PAC backing candidates across many issues; not a party, caucus or candidate committee, so multi-issue.",
+ "missing": ["Who funds it: most money came from nonprofits and dark-money groups (Responsive Government Action, Sixteen Thirty Fund, Contours), and their own aims", "Its reply to criticism of the Mississippi China ad, and why its 2026 federal spending helped only Democrats despite its stated aim", "The party of its other Virginia recipients; only Jay Jones and Spanberger are named"]
+}
+]}

@@ -1,0 +1,80 @@
+{"entities": [
+{"id": "funder-0ee4964d20", "names": ["UFCW Local 400", "United Food and Commercial Workers Local 400"], "queries": [
+{"blank": "stake", "query": "UFCW Local 400 Virginia cannabis labor bill"},
+{"blank": "dispute", "query": "UFCW Local 400 Virginia Kroger union dispute"}]},
+{"id": "funder-f1a9f17bb5", "names": ["LiUNA Baltimore Washington", "Baltimore Washington Laborers District Council"], "queries": [
+{"blank": "stake", "query": "LiUNA Virginia project labor agreements prevailing wage bill"},
+{"blank": "dispute", "query": "Loudoun County project labor agreements Virginia contractors object"}]},
+{"id": "funder-26afc4a45d", "names": ["Virginia Credit Union League", "The League of Credit Unions"], "queries": [
+{"blank": "stake", "query": "Virginia credit unions bill municipal deposits swipe fees"},
+{"blank": "dispute", "query": "Virginia banks credit unions municipal deposits tax fight"}]},
+{"id": "funder-6d184e8044", "names": ["United Association plumbers pipefitters", "Mid-Atlantic Pipe Trades Association"], "queries": [
+{"blank": "stake", "query": "United Association Virginia data centers project labor agreements"},
+{"blank": "dispute", "query": "United Association Spanberger veto collective bargaining Virginia"}]},
+{"id": "funder-22c93808fa", "names": ["National Education Association", "Virginia Education Association"], "queries": [
+{"blank": "stake", "query": "Virginia Education Association teacher raises bill HB 187"},
+{"blank": "dispute", "query": "Virginia Education Association Spanberger school vouchers reversal"}]},
+{"id": "funder-498f9b411c", "names": ["Virginia Maritime Association"], "queries": [
+{"blank": "stake", "query": "Virginia Maritime Association Warehouse Workers Protection Act bill"},
+{"blank": "dispute", "query": "Virginia warehouse workers quota bill Maritime Association opposed"}]},
+{"id": "funder-6d74500802", "names": ["Everytown for Gun Safety", "Everytown Virginia"], "queries": [
+{"blank": "stake", "query": "Everytown Virginia assault weapons ban bill Spanberger"},
+{"blank": "dispute", "query": "Virginia assault firearms ban lawsuit NRA Everytown"}]},
+{"id": "funder-0c33b2b62e", "names": ["Huntington Ingalls", "Newport News Shipbuilding"], "queries": [
+{"blank": "stake", "query": "Huntington Ingalls Virginia budget Navy housing loan"},
+{"blank": "dispute", "query": "Huntington Ingalls Virginia lobbying watchdog criticism"}]},
+{"id": "funder-ca473e9760", "names": ["Virginia Hospital and Healthcare Association", "VHHA"], "queries": [
+{"blank": "stake", "query": "Virginia hospitals certificate of public need bill"},
+{"blank": "dispute", "query": "Virginia hospitals certificate of public need criticism lawsuit"}]},
+{"id": "funder-96ba8fe411", "names": ["Virginians for Jay Jones", "Jay Jones"], "queries": [
+{"blank": "stake", "query": "Jay Jones Virginia attorney general Dominion utility money"},
+{"blank": "dispute", "query": "Jay Jones Virginia attorney general texts Miyares debate"}]},
+{"id": "funder-69c6683ae3", "names": ["Data Center Coalition", "Virginia Digital Infrastructure PAC"], "queries": [
+{"blank": "stake", "query": "Data Center Coalition Virginia sales tax exemption bill"},
+{"blank": "dispute", "query": "Data Center Coalition Virginia spending criticism stalled bills"}]},
+{"id": "funder-43cf17a26c", "names": ["House Majority PAC", "House Majority Forward"], "queries": [
+{"blank": "stake", "query": "House Majority PAC Virginia redistricting referendum spending"},
+{"blank": "dispute", "query": "House Majority PAC Virginia ads VA-01 VA-02 criticism"}]},
+{"id": "funder-6059d4ce70", "names": ["AFSCME Working Families Fund", "AFSCME Virginia"], "queries": [
+{"blank": "stake", "query": "AFSCME Virginia public employee collective bargaining bill"},
+{"blank": "dispute", "query": "AFSCME Spanberger veto collective bargaining betrayal Virginia"}]},
+{"id": "funder-a3e9d8a527", "names": ["First Principles Action", "First Principles PAC"], "queries": [
+{"blank": "stake", "query": "First Principles Action Virginia attorney general Miyares campaign"},
+{"blank": "dispute", "query": "First Principles Action Leonard Leo Virginia criticism"},
+{"blank": "who", "query": "First Principles Action donors funding Virginia"}]},
+{"id": "funder-5d4245d22a", "names": ["Secure Progress PAC", "Dan Helmer"], "queries": [
+{"blank": "stake", "query": "Dan Helmer Secure Progress Virginia House Democratic Caucus"},
+{"blank": "dispute", "query": "Dan Helmer Virginia campaign money labor unions criticism"}]},
+{"id": "funder-9830f32133", "names": ["J and J Ventures Gaming", "J and J Gaming"], "queries": [
+{"blank": "stake", "query": "J and J Ventures Gaming Virginia skill games bill"},
+{"blank": "dispute", "query": "J and J Ventures Virginia skill games opponents addiction"}]},
+{"id": "funder-342bbd72af", "names": ["Freedom Virginia", "Rhena Hicks"], "queries": [
+{"blank": "stake", "query": "Freedom Virginia paid family leave prescription drug bill"},
+{"blank": "dispute", "query": "Freedom Virginia Appalachian Power rate increase opposition"},
+{"blank": "who", "query": "Freedom Virginia donors Sixteen Thirty Fund funding"}]},
+{"id": "funder-c58d43d344", "names": ["Virginia Dental Association"], "queries": [
+{"blank": "stake", "query": "Virginia Dental Association dental assistant scaling bill"},
+{"blank": "dispute", "query": "Virginia Dental Association hygienists scaling risky shortcuts"}]},
+{"id": "funder-ec447107a0", "names": ["Capital One", "Capital One Financial"], "queries": [
+{"blank": "stake", "query": "Capital One Virginia bank account garnishment bill"},
+{"blank": "dispute", "query": "Capital One Virginia $425 million settlement lawsuit"}]},
+{"id": "funder-fd5512e605", "names": ["UNITE HERE", "UNITE HERE Local 25"], "queries": [
+{"blank": "stake", "query": "UNITE HERE Virginia Tysons casino referendum bill"},
+{"blank": "dispute", "query": "UNITE HERE Spanberger veto Tysons casino Virginia"}]},
+{"id": "funder-ed916340b0", "names": ["The States Project", "PAC for America's Future"], "queries": [
+{"blank": "stake", "query": "The States Project Virginia legislative majority redistricting"},
+{"blank": "dispute", "query": "States Project Virginia InfluenceWatch dark money criticism"}]},
+{"id": "funder-15568fc36e", "names": ["Philip Morris International"], "queries": [
+{"blank": "stake", "query": "Philip Morris Virginia vapor product directory law"},
+{"blank": "dispute", "query": "Philip Morris Virginia vape law lawsuit retailers"}]},
+{"id": "funder-357cc05f3e", "names": ["Old Dominion Electric Cooperative", "Rappahannock Electric Cooperative"], "queries": [
+{"blank": "stake", "query": "Virginia electric cooperatives data center cost allocation SCC"},
+{"blank": "dispute", "query": "Old Dominion Electric Cooperative Virginia transmission lines dispute"}]},
+{"id": "funder-d1ebfdb54f", "names": ["Smith Vicars & Company", "Smith Vicars Family Foundation"], "queries": [
+{"blank": "stake", "query": "Smith Vicars Virginia Republican statewide campaign donations"},
+{"blank": "dispute", "query": "Smith Vicars Virginia donors criticism investigation"},
+{"blank": "who", "query": "Smith Vicars Virginia family foundation owners"}]},
+{"id": "funder-dc85ac86e7", "names": ["Williams Mullen", "Williams Mullen Government Relations"], "queries": [
+{"blank": "stake", "query": "Williams Mullen Virginia General Assembly lobbying clients"},
+{"blank": "dispute", "query": "Williams Mullen Virginia Diamond District litigation"}]}
+]}

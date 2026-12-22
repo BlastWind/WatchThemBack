@@ -1,0 +1,60 @@
+{"entities": [
+{"id": "funder-958e77c83d",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Cardinal News (2026-10-01) quotes the league's director of advocacy and campaigns calling for a pause; the SELC (Nov 2026) and CCAN (Oct 2026) pages show the same position. Nothing opened contradicts it."},
+ "kind": "cause group",
+ "industry": "environment-energy-policy",
+ "industry_why": "PAC of an environmental advocacy group whose stated issues are conservation and clean energy policy.",
+ "missing": [
+  "The data-center industry's or Dominion's reply to the pause call, which no claim reports",
+  "Its largest giver is the national League of Conservation Voters ($8.78M in the state record), which the claims leave out",
+  "The date of the $1.7M McAuliffe-race claim: it comes from a 2023 release about the 2021 race"
+ ]
+},
+{"id": "funder-35150a2d9f",
+ "claims": [
+  {"n": 1, "supported": "partly", "why": "The 2022 minutes support the licensee role, but Wikipedia (claim 2) names Rush Street Gaming as the casino's owner; the claim does not reconcile them.", "allegation": false},
+  {"n": 2, "supported": "partly", "why": "Wikipedia names Rush Street as owner; the sentence does not say how that bears on this LLC, which the minutes name as operator.", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "partly", "why": "The minutes' waiver request concerns the physical specifications of value chips, not regulations in general.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "partly", "why": "The settlement is the casino's, not the LLC's by name; Wikipedia names Rush Street as owner, so the link rests on the 2022 minutes.", "allegation": true},
+  {"n": 8, "supported": "partly", "why": "The 2020 release says the casino 'will help ensure' the impact stays local; the claim states it as certain.", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "The Lottery Board minutes (Nov 16, 2022) record the finding that the applicant meets the licensing criteria. No opened page contradicts it."},
+ "kind": "business",
+ "industry": "gambling",
+ "industry_why": "Develops and operates Rivers Casino Portsmouth, a licensed casino; casino operators are gambling businesses.",
+ "missing": [
+  "Rush Street Gaming's ownership role, which the claims mention only through Wikipedia",
+  "The company's response to the 2023 Lottery fine and to lawsuits naming Rush Street (a 2025 class action, a 2026 employment suit)",
+  "The Lottery's reasons for the chip-specification waivers, which the minutes record only as approved"
+ ]
+},
+{"id": "funder-829c1e17ba",
+ "claims": [
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "partly", "why": "The opinion cites a brief filed jointly with the beer wholesalers; its filing date is not shown, only the opinion's 2023 date.", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "The state's record shows the $527,730 total in 205 gifts; no opened page contradicts it."},
+ "kind": "association",
+ "industry": "alcohol",
+ "industry_why": "Trade association PAC for wine wholesalers; alcohol wholesalers and their associations fall under alcohol.",
+ "missing": [
+  "The association's own stated position on direct shipping and the ABC cases, and the regulator's reasons",
+  "An opened Substack post by a rival shipper's CEO says a former association head now leads the state ABC; the claims omit this single-source account",
+  "Its position on the 2026 beer and wine excise-tax bill (SB 788), which appears only in a search result"
+ ]
+}
+]}

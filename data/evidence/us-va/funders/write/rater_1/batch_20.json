@@ -1,0 +1,52 @@
+{"entities": [
+{"id": "funder-f1a9f17bb5", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "LiUNA Baltimore Washington Construction and Public Employees Laborers PAC gave $476,250 in 85 gifts to 60 Virginia committees from 2024 to 2026, per state records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $476,250 in 85 gifts to 60 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "The PAC gave $75,000 in two gifts, from June to October 2025, to Virginia Future Generations PAC.", "url": "https://cfreports.elections.virginia.gov/Report/Index/479856", "quote": "To Virginia Future Generations PAC (Political Action Committee): $75,000 in 2 gifts, 2025-06-19 to 2025-10-23", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page or state record says what this PAC is or who runs it; the parent union link appears only in unchecked notes.",
+  "money": "No opened page or state record says who funds the PAC; the funding source is only in unchecked notes.",
+  "stake": "No opened page or state record ties this PAC to a bill, rate or contract; the PLA and bill links are unchecked notes.",
+  "dispute": "No lawsuit, investigation or public fight involving this PAC appears in opened pages or the state record.",
+  "other_side": "No opened page ties this PAC to the bill or data-center fights, so nothing about them is written.",
+  "own_case": "Only a search preview of the international union's site is available; it is not this PAC's own words."
+ },
+ "followups": [
+  {"blank": "who", "query": "Baltimore-Washington Laborers District Council PAC Virginia", "why": "who: the parent district council is named only in unchecked notes; no opened page or record says who runs this PAC."}
+ ]
+},
+{"id": "funder-26afc4a45d", "kind": "association", "industry": "finance-insurance",
+ "claims": [
+  {"blank": "who", "text": "The Virginia Credit Union Association ran an advocacy summit at the Capitol for credit unions from across Virginia, a page says.", "url": "https://theleagueinsider.the-league.coop/advocacy/virginia-advocacy-summit-brings-credit-unions-together-at-the-capitol/", "quote": "Credit unions from across Virginia gathered in Richmond on January 20 – 22, for Virginia Credit Union Association’s Virginia Advocacy Summit", "allegation": false},
+  {"blank": "money", "text": "Its advocacy summit was made possible by system partners, the page says, including TruStage.", "url": "https://theleagueinsider.the-league.coop/advocacy/virginia-advocacy-summit-brings-credit-unions-together-at-the-capitol/", "quote": "system partners who helped make the Virginia Advocacy Summit possible, including TruStage", "allegation": false},
+  {"blank": "stake", "text": "At its Virginia Advocacy Summit, the association pressed lawmakers on expanding financial choice for public entities and preserving the current payments and interchange fee infrastructure.", "url": "https://theleagueinsider.the-league.coop/advocacy/virginia-advocacy-summit-brings-credit-unions-together-at-the-capitol/", "quote": "At this year’s Advocacy Summit, we focused on advancing legislation and advocating for policy priorities such as expanding financial choice for public entities, preserving the current payments and interchange fee infrastructure", "allegation": false},
+  {"blank": "did", "text": "The Virginia Credit Union Association PAC gave $383,778 in 129 gifts to 78 committees from 2024 to 2026, per state records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $383,778 in 129 gifts to 78 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "The PAC gave $50,000 on September 29, 2025, to Spanberger for Governor, its largest gift in the state's list.", "url": "https://cfreports.elections.virginia.gov/Report/Index/465820", "quote": "To Spanberger for Governor (Candidate Campaign Committee): $50,000 in 1 gifts, 2025-09-29 to 2025-09-29", "allegation": false},
+  {"blank": "own_case", "text": "Its governmental affairs director, Nadine Slocum, says these priorities help credit unions serve communities and protect consumers.", "url": "https://theleagueinsider.the-league.coop/advocacy/virginia-advocacy-summit-brings-credit-unions-together-at-the-capitol/", "quote": "demonstrate how these priorities help credit unions better serve communities, protect consumers, and be strong stewards of local and taxpayer resources.", "allegation": false}
+ ],
+ "missing": {
+  "dispute": "No lawsuit or public fight involving this PAC appears in opened pages; bank-group opposition is only in unchecked notes and previews.",
+  "other_side": "Bank-group opponents appear only in unchecked notes and search previews; no opened page states their view."
+ },
+ "followups": [
+  {"blank": "dispute", "query": "credit unions municipal deposits Virginia bank groups dispute 2026", "why": "dispute and other_side: the bank-group fight over credit unions' public deposits appears only in unchecked notes and a search preview."}
+ ]
+},
+{"id": "funder-6d184e8044", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "The United Association of Journeymen and Apprentices of the Pipe Fitting Industry gave $300,000 in one gift on October 13, 2025, to Spanberger for Governor.", "url": "https://cfreports.elections.virginia.gov/Report/Index/472493", "quote": "To Spanberger for Governor (Candidate Campaign Committee): $300,000 in 1 gifts, 2025-10-13 to 2025-10-13", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page describes this union's PAC; the Pipe Trades page names an affiliate, not this funder.",
+  "money": "No opened page says who funds this fund; the Political Issues Fund appears only in unchecked notes.",
+  "stake": "No opened page names this funder with a bill or rate; the Mid-Atlantic Pipe Trades statement names a different body.",
+  "dispute": "No lawsuit, investigation or public fight involving this funder appears in opened pages.",
+  "other_side": "Opponents named in the notes are unchecked; no opened page ties them to this funder.",
+  "own_case": "The only opened statement is from the Mid-Atlantic Pipe Trades Association, not this funder's own words."
+ },
+ "followups": [
+  {"blank": "stake", "query": "United Association pipe fitters Virginia legislative priorities 2026", "why": "stake and who: no opened page names this funder; the Mid-Atlantic Pipe Trades page names only an affiliate's political director."}
+ ]
+}
+]}

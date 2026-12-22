@@ -1,0 +1,52 @@
+{"entities": [
+{"id": "funder-a3e9d8a527", "kind": "cause group", "industry": "multi-issue",
+ "claims": [
+  {"blank": "who", "text": "First Principles Action Inc., a nonprofit with a Nashville address, was founded by Peter Bisbee, a former Republican Attorneys General Association executive director.", "url": "https://www.alreporter.com/2025/07/14/a-million-dollar-problem-with-alabama-campaign-finance-laws", "quote": "While its founder is Peter Bisbee, who previously was the executive director of the Republican Attorneys General Association", "allegation": false},
+  {"blank": "money", "text": "The Alabama Political Reporter found no documents detailing where First Principles Action's money comes from.", "url": "https://www.alreporter.com/2025/07/14/a-million-dollar-problem-with-alabama-campaign-finance-laws", "quote": "No documents that detail where First Principles Action’s money comes from.", "allegation": false},
+  {"blank": "did", "text": "First Principles Action gave $250,000 to Jason Miyares's campaign for Virginia attorney general on 2025-10-10, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/472549", "quote": "To Miyares for Virginia (Candidate Campaign Committee): $250,000 in 1 gifts, 2025-10-10 to 2025-10-10", "allegation": false},
+  {"blank": "did", "text": "First Principles Action gave $775,000 to the referendum committee Your Vote Matters on 2026-04-06, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/484833", "quote": "To YOUR VOTE MATTERS (Referendum Committee): $775,000 in 1 gifts, 2026-04-06 to 2026-04-06", "allegation": false}
+ ],
+ "missing": {
+  "stake": "No opened page says what First Principles Action wants from Virginia law or agencies; its Virginia link is its gifts.",
+  "dispute": "Only reporting and watchdog criticism were found; no lawsuit, investigation or public fight appears in an opened page.",
+  "other_side": "The opened pages name no opponent of the group itself; watchdog criticism appears only in unchecked notes.",
+  "own_case": "Bisbee did not respond to requests for comment, and no statement by the group or its spokesperson is in the opened pages."
+ },
+ "followups": [
+  {"blank": "stake", "query": "First Principles Action Virginia state legislation position", "why": "stake blank empty; no opened page says what it wants from Virginia law or agencies"}
+ ]
+},
+{"id": "funder-5d4245d22a", "kind": "party or candidate group", "industry": "party-candidate",
+ "claims": [
+  {"blank": "who", "text": "Secure Progress is a leadership fund of Virginia Delegate Dan Helmer that backs candidates in targeted legislative districts.", "url": "https://www.secureprogress.org/", "quote": "Secure Progress is Virginia Delegate Dan Helmer's leadership fund backing candidates in targeted legislative districts.", "allegation": false},
+  {"blank": "did", "text": "Secure Progress gave $617,434 in 17 gifts to the House Democratic Caucus from 2024-12-16 to 2025-10-29, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/480529", "quote": "To House Democratic Caucus (Political Party Committee): $617,434 in 17 gifts, 2024-12-16 to 2025-10-29", "allegation": false},
+  {"blank": "stake", "text": "Secure Progress says it is applying its playbook across Virginia's 2026 ballot, supporting three critical constitutional amendments and key congressional races.", "url": "https://www.secureprogress.org/", "quote": "In 2026, we're applying that same playbook up and down the ballot in Virginia — supporting three critical constitutional amendments and key congressional races", "allegation": false},
+  {"blank": "own_case", "text": "Secure Progress says its model is research-backed and results-driven.", "url": "https://www.secureprogress.org/", "quote": "Our model is research-backed and results-driven.", "allegation": false}
+ ],
+ "missing": {
+  "money": "No opened page names Secure Progress's donors; its donor detail was not reviewed.",
+  "dispute": "No opened page shows Secure Progress itself in a lawsuit, investigation or public fight; Helmer's own lawsuit is not the fund's.",
+  "other_side": "No opened page quotes an opponent of Secure Progress itself."
+ },
+ "followups": [
+  {"blank": "money", "query": "Secure Progress PAC Virginia donors contributors", "why": "money blank empty; no opened page names its donors"}
+ ]
+},
+{"id": "funder-9830f32133", "kind": "business", "industry": "gambling",
+ "claims": [
+  {"blank": "did", "text": "J and J Ventures Gaming gave $256,000 in 19 gifts to 17 committees from 2024 to 2026, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $256,000 in 19 gifts to 17 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recipient was Friends Of Don Scott, a candidate committee, which received $56,000 in 2 gifts from 2024-11-12 to 2025-03-05.", "url": "https://cfreports.elections.virginia.gov/Report/Index/433446", "quote": "To Friends Of Don Scott (Candidate Campaign Committee): $56,000 in 2 gifts, 2024-11-12 to 2025-03-05", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page says who owns or runs the LLC; the Oaktree ownership appears only in unchecked notes.",
+  "stake": "No opened page or state record ties this LLC to a Virginia bill; the only link is in unchecked notes.",
+  "money": "No opened page says who pays for it or what it spends besides gifts.",
+  "dispute": "No lawsuit, investigation or public fight involving this LLC appears in the opened pages.",
+  "other_side": "The opened pages name no opponent of this LLC itself.",
+  "own_case": "No statement by the LLC or its counsel is in the opened pages; the counsel's remarks appear only in unchecked notes."
+ },
+ "followups": [
+  {"blank": "stake", "query": "J and J Ventures Gaming owner Oaktree Virginia skill games", "why": "stake and who blanks empty; notes name Oaktree as owner and a Virginia skill-game bill, unchecked on any page"}
+ ]
+}
+]}

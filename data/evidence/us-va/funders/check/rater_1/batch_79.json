@@ -1,0 +1,51 @@
+{"entities": [
+{"id": "funder-7415552631",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "partly", "why": "The quote gives only the chamber's 1,400 members. That the PAC is a committee under the chamber's name is not in the quote.", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": true},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "Searched the later pages for a reversal of the chamber's position. None found. The 2026 pages show only ex-COO Snare's personal call for a pause, which he said did not speak for the Chamber. The claim is dated 2023."},
+ "kind": "association",
+ "industry": "business-professional",
+ "industry_why": "Chamber of commerce, a general business group that represents about 1,400 member businesses.",
+ "missing": ["The Chamber's current position on data centers, after 2026 leadership changes", "Sweeney's dispute of the investigation reporting (an archive page) and the Chamber's response", "How the PAC's recipients voted on data-center and tax-exemption bills"]
+},
+{"id": "funder-8cd83b2a11",
+ "claims": [
+  {"n": 1, "supported": "partly", "why": "The FEC page gives only the federal committee's name. That the Virginia filer is that federal committee is inferred from the name, not shown.", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "partly", "why": "The record line says only Governor's action: vetoed. It does not name Spanberger; that comes from other pages.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "Checked the other pages for a CWA stance that narrows this goal. None found. CWA's May 2026 statement uses the same words, and no page shows CWA backing away from bargaining for every worker."},
+ "kind": "union",
+ "industry": "labour-unions",
+ "industry_why": "Political committee of the Communications Workers of America, a labour union, so it takes the union's industry.",
+ "missing": ["Governor Spanberger's stated reasons for the veto: amendments, cost, enforcement, and her support for bargaining in principle", "Cost estimates for the bill, including the Reason figures and Newport News' projection", "How the PAC's recipients voted on HB1263 and SB378"]
+},
+{"id": "funder-0c38a8cb60",
+ "claims": [
+  {"n": 1, "supported": "partly", "why": "The sentence covers all opponents' $755k, not this group's share, and the quote never names MGM.", "allegation": false},
+  {"n": 2, "supported": "partly", "why": "The quote says only that MGM Resorts International owns a Maryland casino. That the filer names belong to it is not in the quote.", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "weakened", "why": "The article's $755k adds up to $40,750 in donations, $222,367 in lobbying and $492,780 paid to a PR firm to back two corporations. Donations and lobbying cover only about a third of it."},
+ "kind": "business",
+ "industry": "gambling",
+ "industry_why": "Owner of the MGM National Harbor casino; its lobbying for a Tysons casino is part of its casino business.",
+ "missing": ["MGM's own reasons for seeking a Tysons casino, and the supporters' case on jobs and tax revenue", "Outcome of the Tysons casino bill it lobbied on (vetoed April 2026, per unopened search previews)", "Its 2023 giving ($40,750, per CDC Gaming), which the 2024 to 2026 totals leave out"]
+}
+]}

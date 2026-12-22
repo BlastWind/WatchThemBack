@@ -1,0 +1,51 @@
+{"entities": [
+{"id": "funder-0c33b2b62e", "kind": "business", "industry": "defense-contracting",
+ "claims": [
+  {"blank": "who", "text": "Huntington Ingalls Industries, the country's largest military shipbuilder, has a Virginia shipbuilding division, a 2020 Law360 report says.", "url": "https://www.law360.com/articles/1320770/shipbuilder-settles-ofccp-race-bias-probe-for-3-5m", "quote": "The Virginia shipbuilding division of Huntington Ingalls Industries, the country's largest military shipbuilder", "allegation": false},
+  {"blank": "stake", "text": "Newport News Shipbuilding, its shipyard division, is named among the users of 2024 Virginia budget funds for Navy housing in Newport News.", "url": "https://www.youtube.com/watch?v=D0y-3lTP9hM", "quote": "The funds will be used by the city, Newport News Shipbuilding and the Navy in a revitalization effort focused on critical housing", "allegation": false},
+  {"blank": "money", "text": "Its federal lobbying totaled $1,580,000 in the first quarter of 2025, according to a Quiver Quantitative report dated January 2026.", "url": "https://www.quiverquant.com/news/Lobbying+Update%3A+%241%2C580%2C000+of+HUNTINGTON+INGALLS+INDUSTRIES+INCORPORATED+lobbying+was+just+disclosed", "quote": "$1,580,000 of HUNTINGTON INGALLS INDUSTRIES INCORPORATED lobbying was just disclosed, from Q1 of 2025", "allegation": false},
+  {"blank": "did", "text": "The state record shows it gave $567,338 in 299 gifts to 159 committees in Virginia, 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $567,338 in 299 gifts to 159 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its federal lobbying disclosure lists the battleship, the America-class assault ship and the FF(X) frigate, POGO reports.", "url": "https://www.pogo.org/investigates/top-military-contractors-poised-to-profit-from-1-5-trillion-pentagon-budget", "quote": "The company’s lobbying efforts have included the battleship, the America-class amphibious assault ship, and the FF(X) frigate, according to its most recent federal lobbying disclosure.", "allegation": false},
+  {"blank": "dispute", "text": "Settled in 2020: its Virginia shipbuilding division agreed to a $3.5 million deal with the federal contract watchdog over claims of race bias in craftwork hiring.", "url": "https://www.law360.com/articles/1320770/shipbuilder-settles-ofccp-race-bias-probe-for-3-5m", "quote": "has reached a $3.5 million deal with the federal government's contract watchdog to resolve claims that it discriminated against Black applicants in hiring for numerous craftwork jobs", "allegation": true},
+  {"blank": "other_side", "text": "Project On Government Oversight, a defense watchdog, says Huntington Ingalls is among the main beneficiaries of the Pentagon's $1.5 trillion budget request.", "url": "https://www.pogo.org/investigates/top-military-contractors-poised-to-profit-from-1-5-trillion-pentagon-budget", "quote": "Longstanding contracting heavyweights Lockheed Martin, Huntington Ingalls Industries, RTX (formerly Raytheon), General Dynamics, Boeing, and Northrop Grumman are poised to be the main beneficiaries.", "allegation": false},
+  {"blank": "own_case", "text": "A company spokesperson told POGO it stands ready to support the Navy's requirements and referred battleship questions to the Navy.", "url": "https://www.pogo.org/investigates/top-military-contractors-poised-to-profit-from-1-5-trillion-pentagon-budget", "quote": "A company spokesperson told POGO in an email that, “We stand ready to support the Navy’s requirements” and referred questions about the battleship to the Navy.", "allegation": false}
+ ],
+ "missing": {},
+ "followups": [
+  {"blank": "stake", "query": "Hunt Military Communities Newport News Navy housing agreement", "why": "stake: the Navy housing project names a new partner, Hunt Military Communities, not yet checked, to see whether the shipyard gains from it"}
+ ]
+},
+{"id": "funder-ca473e9760", "kind": "association", "industry": "health",
+ "claims": [
+  {"blank": "who", "text": "This PAC is the political action committee of the Virginia Hospital & Healthcare Association, VHHA's own site says.", "url": "https://www.vhha.com/advocacy-general-assembly/", "quote": "HosPAC is VHHA’s political action committee.", "allegation": false},
+  {"blank": "who", "text": "The association is an alliance of 116 hospitals and 26 health delivery systems, according to its December 2025 release.", "url": "https://www.vhha.com/pressroom/statewide-poll-shows-virginians-view-hospitals-favorably-have-concerns-about-health-insurance-and-pharmaceutical-costs/", "quote": "The Virginia Hospital & Healthcare Association is an alliance of 116 hospitals and 26 health delivery systems", "allegation": false},
+  {"blank": "stake", "text": "The association's own release backs COPN reforms that would preserve Virginia's certificate-of-need program.", "url": "https://vhha.com/pressroom/across-virginia-broad-community-business-support-for-copn-reforms-that-preserve-vital-health-care-program/", "quote": "Across Virginia, Broad Community, Business Support for COPN Reforms that Preserve Vital Health Care Program", "allegation": false},
+  {"blank": "stake", "text": "Its communications VP said Virginia's hospital provider assessment tax generated $572 million in 2025.", "url": "https://cardinalnews.org/2025/06/26/virginia-hospitals-bracing-for-medicaid-changes/", "quote": "In Virginia, the provider assessment tax generated $572 million in 2025, he said.", "allegation": false},
+  {"blank": "did", "text": "Its Grassroots Advocacy Days bring members to Richmond during the General Assembly session to lobby on hospital issues, per its website.", "url": "https://www.vhha.com/advocacy-general-assembly/", "quote": "Grassroots Advocacy Days are held during the Virginia General Assembly Session. They provide an opportunity for members to visit Richmond during the session to lobby issues facing hospitals and health systems.", "allegation": false},
+  {"blank": "did", "text": "The state record shows this PAC gave $528,250 in 198 gifts to 108 committees in Virginia, 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $528,250 in 198 gifts to 108 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "other_side", "text": "Americans for Prosperity, which urges repeal of certificate-of-need laws, says they protect established health care facilities from competition.", "url": "https://americansforprosperity.org/blog/certificate-of-need-repeal-is-the-key-to-high-quality-accessible-health-care/", "quote": "They were sold as a way to control costs, but in reality, they protect big and other established health care facilities from competition.", "allegation": false},
+  {"blank": "own_case", "text": "Its communications VP says the provider tax structure lets larger health systems help sustain rural hospitals in distressed communities.", "url": "https://cardinalnews.org/2025/06/26/virginia-hospitals-bracing-for-medicaid-changes/", "quote": "This structure allows larger health systems to help sustain rural hospitals and facilities in distressed communities, where Medicaid patients make up a higher percentage of those receiving care.", "allegation": false}
+ ],
+ "missing": {
+  "money": "No opened page or state record says who pays for the PAC; the notes on executive donations are unchecked.",
+  "dispute": "The opened pages and state record show no lawsuit, investigation or settlement involving this PAC or the association."
+ },
+ "followups": []
+},
+{"id": "funder-96ba8fe411", "kind": "party or candidate group", "industry": "party-candidate",
+ "claims": [
+  {"blank": "who", "text": "Virginians for Jay Jones is a PAC launched January 4, 2024, with supporters from across the Commonwealth to back Jay Jones.", "url": "https://www.jayjones.com/2024/01/04/va4jj-launch/", "quote": "Virginians for Jay Jones PAC Launches With Support from Across the Commonwealth", "allegation": false},
+  {"blank": "stake", "text": "Virginians for Jay Jones was formed to push Jay Jones toward the 2025 Democratic nomination for attorney general.", "url": "https://www.jayjones.com/2024/01/04/va4jj-launch/", "quote": "PAC will encourage, support Jones for the Democratic nomination for Attorney General in 2025", "allegation": false},
+  {"blank": "did", "text": "The state record shows Virginians for Jay Jones gave $274,968 to Jay Jones for Virginia, a candidate committee, on September 16, 2024.", "url": "https://cfreports.elections.virginia.gov/Report/Index/431265", "quote": "To Jay Jones for Virginia (Candidate Campaign Committee): $274,968 in 1 gifts, 2024-09-16 to 2024-09-16", "allegation": false},
+  {"blank": "other_side", "text": "Jason Miyares, Jones's Republican opponent in 2025, pressed hard against him over leaked texts, CBS News reported.", "url": "https://www.cbsnews.com/news/virginia-attorney-general-debate-jay-jones-jason-miyares-texts/", "quote": "Miyares, an incumbent running for reelection, pushed hard against Jones for the leaked texts", "allegation": false},
+  {"blank": "own_case", "text": "Its co-chair, former Governor Ralph Northam, said Jay Jones was the right Democrat to serve as Virginia's next attorney general.", "url": "https://www.jayjones.com/2024/01/04/va4jj-launch/", "quote": "Jay Jones is the right Democrat to serve as Virginia’s next Attorney General", "allegation": false}
+ ],
+ "missing": {
+  "money": "The largest-givers line has no address, and the other donors appear only in unchecked notes.",
+  "dispute": "The opened pages and state record show no lawsuit, investigation or settlement involving this PAC."
+ },
+ "followups": [
+  {"blank": "money", "query": "Virginians for Jay Jones PAC-24-00001 donors", "why": "money: no address backs the largest-givers line, so a source is needed for who funded this PAC"}
+ ]
+}
+]}

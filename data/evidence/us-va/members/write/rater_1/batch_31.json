@@ -1,0 +1,26 @@
+{"entities": [
+{"id": "va-member-S0096", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that DeSteph was honored for his advocacy on behalf of veterans, servicemembers, and their families.", "url": "https://shoredailynews.com/headlines/military-officers-assn-names-sen-desteph-2025-legislator-of-the-year/", "quote": "Senator DeSteph was honored for his steadfast advocacy on behalf of veterans, servicemembers, and their families, including his strong support for the Virginia Military Survivors and Dependents Education Program (VMSDEP).", "allegation": false}
+],
+"missing": {"news": "Only one article holds up as news about him. The others are a law firm's bill list, his own site's press list, a 2020 WAVY story hosted on his campaign site, and an unopened search preview."},
+"followups": [{"blank": "news", "query": "DeSteph suspend gas tax Virginia Beach senator", "why": "Find news on his 2027 gas tax suspension bill and his Senate District 20 work, not the bill list or campaign pages."}]},
+{"id": "va-member-S0098", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that McPike's SB 443, with a House companion, would let battery storage be added to solar farms as an accessory use.", "url": "https://cardinalnews.org/2026/02/03/bills-would-fast-track-battery-storage-at-solar-farms/", "quote": "SB 443, from Sen. Jeremy McPike, D-Prince William County, and HB 891, from Del. Irene Shin, D-Fairfax County, would allow battery storage to be added as an accessory use", "allegation": false}
+],
+"missing": {"news": "Only one article holds up. The Virginia Mercury piece is reprinted on a county Republican committee page, the SB 388 item is a law firm alert, and the rest are a 2017 advocacy blog or unopened search previews."},
+"followups": [{"blank": "news", "query": "Jeremy McPike Senate Bill 388 Faith in Housing Act", "why": "Find news coverage of his SB 388 Faith in Housing Act, which the saved pages show only in a law firm alert and a party-hosted reprint."}]},
+{"id": "va-member-S0099", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Sturtevant presented a bill to stop nursing home companies from paying themselves excessive rent with taxpayer dollars.", "url": "https://www.wtvr.com/news/local-news/virginia-shelves-nursing-home-rent-reform-bill-feb-4-2026", "quote": "Sen. Glen Sturtevant presented a bill that he said aimed to prevent nursing home companies from essentially paying themselves excessive rent with taxpayer dollars.", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports that Sturtevant proposed a bill on nursing home doctor visits after a CBS 6 investigation into a patient's time in a rehabilitation facility.", "url": "https://www.wtvr.com/news/local-news/nursing-home-doc-oversight-feb-6-2026", "quote": "Sturtevant proposed the bill following a CBS 6 investigation that highlighted two daughters who said their mother was in a skilled rehabilitation facility for 20 days", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports Sturtevant was projected the winner of a closely contested GOP primary for Virginia Senate District 12.", "url": "https://republicanballotnews.com/republican-powerhouse-glen-sturtevant-stuns-in-virginia-state-senate-showdown/", "quote": "Former Virginia state Senator Glen Sturtevant emerged as the projected winner in a closely contested GOP primary for the District 12 seat in the Virginia state senate.", "allegation": false}
+],
+"missing": {},
+"followups": []},
+{"id": "va-member-S0100", "claims": [
+{"blank": "news", "about": "mentioned", "text": "Reports Surovell says the bill is one of labor's top priorities because of the jobs it will create for people without college degrees.", "url": "https://www.wvtf.org/news/2026-03-16/fairfax-casino-legislation-survives-general-assembly-session-other-gambling-bills-dont", "quote": "\"This bill is one of labor's top priorities because of the quality of jobs its going to create for people without college degrees in Virginia,\" Surovell contends.", "allegation": false},
+{"blank": "news", "about": "mentioned", "text": "Reports Majority Leader Surovell believes a special session will be needed to readjust the state budget.", "url": "https://cardinalnews.org/2025/02/21/a-tale-of-two-cities-25-years-ago-debate-over-unemployment-benefits-in-northern-virginia-echoes-the-one-in-martinsville-in-2000/", "quote": "Senate Majority Leader Scott Surovell, D-Fairfax County, believes a special session will be necessary for Virginia to readjust its budget", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports that SB 982, the Fairfax casino bill introduced by Surovell, died after House leadership moved it between committees.", "url": "https://www.connectionnewspapers.com/news/2025/feb/19/royal-flush-for-opponents-of-casino-bill/", "quote": "The controversial Virginia Senate Bill 982, the so-called Fairfax Casino Bill introduced by Senate Majority Leader Scott Surovell, died late Wednesday afternoon after House leadership moved it between House committees for consideration.", "allegation": false}
+],
+"missing": {},
+"followups": []}
+]}

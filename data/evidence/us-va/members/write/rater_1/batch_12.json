@@ -1,0 +1,23 @@
+{"entities": [
+{"id": "va-member-H0321", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Runion's 2025 campaign for re-election to the House of Delegates in the 35th District.", "url": "https://www.wmra.org/wmra-news-features-briefs/2025-10-21/chris-runion-advocates-for-career-opportunities-in-35th-district-in-run-for-re-election", "quote": "Chris Runion is the incumbent Republican candidate running for re-election to the House of Delegates", "allegation": false}
+],
+"missing": {"news": "Only one opened page is a news report. The RepBio page is a biography, the LegiList page is a listing, and the other leads were search previews that were not opened."},
+"followups": [{"blank": "news", "query": "Chris Runion delegate 35th District Augusta Rockingham", "why": "Should find news about his work as delegate for the 35th District, not a namesake, since the district names tie it to him."}]},
+{"id": "va-member-H0322", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports a Roanoke luncheon where Speaker Don Scott and Minority Leader Terry Kilgore discussed affordability, data centers and Interstate 81.", "url": "https://cardinalnews.org/2026/04/06/bipartisan-civility-was-the-rule-at-cardinal-way-luncheon-but-redistricting-struck-a-nerve/", "quote": "House of Delegates Speaker Don Scott, D-Portsmouth, and Minority Leader Terry Kilgore, R-Scott County, turned partisan only toward the end of the hourlong conversation", "allegation": false},
+{"blank": "news", "about": "mentioned", "text": "Reports the Virginia Supreme Court ruling against the Democratic redistricting effort, and Scott's disappointment with it.", "url": "https://www.courthousenews.com/virginia-high-court-dashes-democrats-voter-backed-redistricting-effort/", "quote": "Speaker of the House of Delegates Don Scott expressed his disappointment but said his party would respect the court", "allegation": false}
+],
+"missing": {},
+"followups": []},
+{"id": "va-member-H0323", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Simonds's proposal to end local parking minimums in Virginia to allow more housing development.", "url": "https://www.whro.org/business-growth/2025-09-24/newport-news-delegate-pitches-ban-on-parking-minimums-to-ease-housing-squeeze", "quote": "Del. Shelly Simonds (D-Newport News) said she wants to end parking minimums in Virginia to enable more development.", "allegation": false}
+],
+"missing": {"news": "Only one opened page is a news report. The Williams Mullen page is a law firm summary, the NVC page is a business group's bill tracker, the All Virginia News page is a list of headlines, and the other leads were search previews that were not opened."},
+"followups": [{"blank": "news", "query": "Shelly Simonds delegate Newport News District 70", "why": "Should find news about her work as delegate for District 70 in Newport News, such as her housing or education bills, rather than a namesake."}]},
+{"id": "va-member-H0325", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Walker's record in workforce development, including 21 years in the field and service on the state Workforce Development Board from 2022 to 2024, during his 2025 campaign.", "url": "https://cardinalnews.org/2025/10/23/state-delegate-candidates-see-similar-needs-different-solutions-in-lynchburg-area/", "quote": "Walker worked in the field of workforce development for 21 years and served on the Virginia Workforce Development Board from 2022 to 2024 to determine best practices for training programs.", "allegation": false}
+],
+"missing": {"news": "Only one news article holds up. The Cardinal News election-results story covers the same 2025 race, so only the candidate profile is kept. The AFP page is an advocacy release, and the Walker site, RepBio and knowyoursenator pages are campaign, biography and directory pages."},
+"followups": [{"blank": "news", "query": "Wendell Walker rural small town health care committee", "why": "Should find reporting on his 2026 appointment to the House select committee on rural health care, which a namesake would not share."}]}
+]}

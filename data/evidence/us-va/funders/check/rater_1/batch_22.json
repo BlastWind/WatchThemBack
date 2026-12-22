@@ -1,0 +1,23 @@
+{"entities": [
+{"id": "funder-22c93808fa", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "No stake claim, so claim 1 is the main one. The opened FEC page shows the committee name; no opened page contradicts it."}, "kind": "union", "industry": "labour-unions", "industry_why": "Named for the National Education Association, which the governor's 2024 veto statement calls a labor union. The fund's own pages do not state the tie.", "missing": ["NEA's own response to the governor's 2024 veto criticism of its influence on budgets", "Whether the Virginia gifts relate to the 2026 collective-bargaining bills (HB1263, SB378), which the claims do not address", "The fund's $5.1M in federal disbursements, including $2.7M to other committees, is left out"]},
+{"id": "funder-498f9b411c", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Attributed self-description, and the association's page says it. No opened page disproves it; the bills in the file are not tied to it by any opened page."}, "kind": "association", "industry": "transport-automotive", "industry_why": "Trade association for port industries; ports are listed under transport-automotive. Its members are not named on any opened page.", "missing": ["Its position on the bills named in the file (warehouse bills, paid sick leave HB5/SB199, offshore wind), which the claims leave out", "Who funds the PAC and which port or shipping firms are members", "The 121 recipients not listed, and the $30,270 paid to its own committee"]},
+{"id": "funder-6d74500802", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "partly", "why": "The release's printed dateline reads 4.10.2025 (April 2025), not June; page metadata says 2025-06-23, so the date conflicts with the page.", "allegation": false},
+{"n": 6, "supported": "partly", "why": "Describes Van Cleave, not this funder. Quote says 'plans on fighting' and 'right to keep and bear arms'; sentence says 'planned' and 'gun rights'.", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Searched the opened pages (2026 release, 2025 release, The Trace, 2017-2021 articles, 2019 blog) for anything contradicting the signing; none found. Search previews were not used."}, "kind": "cause group", "industry": "guns", "industry_why": "Its stated issue is gun violence prevention and gun safety laws, which fits the guns entry; it is not a public-safety group in general.", "missing": ["Legal challenges to the ban (NRA suits, a DOJ suit) are not covered; the opened pages show only Everytown's side of the signing", "The Trace, cited for the gun-rights side, discloses that Everytown gives it grants", "Gun-rights groups' spending (about $81,000 per The Trace) against Everytown's, for context"]}
+]}

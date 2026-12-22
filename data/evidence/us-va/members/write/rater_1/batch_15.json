@@ -1,0 +1,17 @@
+{"entities": [
+{"id": "va-member-H0340", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Maldonado told Dogwood she is taking a job heading AI policy at the ITIF think tank.", "url": "https://vadogwood.com/news/virginia-delegate-resigning-for-tech-policy-job-special-election-coming/", "quote": "In an exclusive interview with Dogwood, Maldonado said she was taking a job to head up AI policy at a think tank in Washington, DC called Information Technology and Innovation Foundation (ITIF).", "allegation": false},
+{"blank": "news", "about": "mentioned", "text": "Reports that Maldonado pushed for limits on the AI industry in 2025, and that Governor Youngkin vetoed them.", "url": "https://www.wmra.org/2025-06-24/virginia-delegates-reflects-on-potential-federal-moratorium-on-state-level-ai-regulation", "quote": "Notably, Maldonado pushed for limits on the industry during the 2025 legislative session only to have them vetoed by Governor Glenn Youngkin.", "allegation": false}
+], "missing": {}, "followups": []},
+{"id": "va-member-H0343", "claims": [], "missing": {"news": "None of the opened pages is journalism: a committee listing, a credit union trade group's award release, a campaign page and a corporate press release. Search previews were not opened."}, "followups": [
+{"blank": "news", "query": "Briana Sewell paid family medical leave bill", "why": "Find news of her 2026 paid family and medical leave bill, signed by the governor (VPM lead), rather than a namesake."}
+]},
+{"id": "va-member-H0344", "claims": [], "missing": {"news": "None of the opened pages is journalism: an advocacy group's priorities page, a party committee page, a campaign page and a biography."}, "followups": [
+{"blank": "news", "query": "Irene Shin HB 1256 fuel cost bill", "why": "Find news of her 2026 utility fuel cost sharing bill (Clean Virginia lead) or her battery storage bill, a Herndon District 8 story."}
+]},
+{"id": "va-member-H0345", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Tata sponsored the bill adopting the IHRA definition of antisemitism and described its adoption.", "url": "https://www.israelnationalnews.com/news/371225", "quote": "State Delegate Anne Ferrell Tata, who sponsored the bill, described the adoption of the IHRA definition as", "allegation": false}
+], "missing": {"news": "Only one article from the opened pages holds up. The SenGov page is a directory listing. Search previews were not opened."}, "followups": [
+{"blank": "news", "query": "Anne Tata VMI bill Virginia Beach delegate", "why": "Find news of her 2026 comments on the VMI and state funding bill (VPM lead), a Virginia Beach District 99 story rather than a namesake."}
+]}
+]}

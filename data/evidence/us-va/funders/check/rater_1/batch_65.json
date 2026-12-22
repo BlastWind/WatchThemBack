@@ -1,0 +1,52 @@
+{"entities": [
+{"id": "funder-3e4cc6cba6",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "no", "why": "Augusta Free Press shows Farino was ABC board vice chair until his appointment, so he did not come straight from Breakthru.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "Searched for contrary evidence. The 2023 BevNET item is the only source for the EVP role, and no opened page disputes it."},
+ "kind": "business",
+ "industry": "alcohol",
+ "industry_why": "Alcohol wholesaler distributing wine, spirits and beer; the Virginia unit is part of Breakthru Beverage Group.",
+ "missing": [
+  "The bulk of its giving, $144,414 of $217,414, went to the Virginia Wine Wholesalers Association PAC, which the profile does not mention",
+  "The company's own response to the Substack criticism and to the ABC CEO link",
+  "Any ABC rulings or regulatory dealings involving the company, if they exist"
+ ]
+},
+{"id": "funder-0bf3a84edf",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "partly", "why": "Describes the PAC's receipts from individuals, not the firm's money; 'to the FEC' reads as a gift; its tie to the firm rests on its name.", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "No opened page disputes the county's statement. The 2024 WJLA/7News report it corrects is only a search preview. The claim rests on the county's own word."},
+ "kind": "business",
+ "industry": "law-lobbying",
+ "industry_why": "Law firm whose Troutman Strategies arm lobbies state and federal governments for paying clients.",
+ "missing": [
+  "The original WJLA/7News report that the county paid $156,000 to fight the bills, and the reporter's reply",
+  "Its federal lobbying clients and income, such as Oracle and Aflac in its 2026 third-quarter filings",
+  "How its gifts divide between the parties"
+ ]
+},
+{"id": "funder-a6206fd979",
+ "claims": [
+  {"n": 1, "supported": "partly", "why": "The sentence never says ACE is an AES company or owns these projects; the only tie is a 'c/o AES' address line.", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "weakened", "why": "The article supports AES's three projects, but no opened page shows ACE owns or builds them. The link is only the c/o address line."},
+ "kind": "business",
+ "industry": "energy-utilities",
+ "industry_why": "AES Renewable Holdings, named in ACE's address line, is an energy developer and power generator.",
+ "missing": [
+  "Whether ACE Development is an AES company and who owns it",
+  "Local opposition to AES solar sites, such as the once-controversial Spotsylvania project",
+  "Which committees and parties its gifts went to, and its largest recipients"
+ ]
+}
+]}

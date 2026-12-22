@@ -1,0 +1,104 @@
+{
+  "entities": [
+    {
+      "id": "va-member-H0372",
+      "claims": [
+        {
+          "blank": "news",
+          "about": "subject",
+          "text": "Reports that Bolling became the first woman in Virginia allowed to vote remotely after delivering her child, with leaders' approval.",
+          "url": "https://www.wtvr.com/news/local-news/delegate-destiny-levere-bolling-remote-vote-general-assembly-feb-14-2025",
+          "quote": "Del. Destiny LeVere Bolling became the first woman in Virginia allowed by political leaders to vote remotely after she delivered her child last week, casting her votes miles from a statehouse historically governed by men.",
+          "allegation": false
+        }
+      ],
+      "missing": {
+        "news": "Only one news article held up. The Clean Virginia and Southside ReLeaf pages are advocacy groups, the VALCV page is a scorecard, and the other results are unopened search previews."
+      },
+      "followups": [
+        {
+          "blank": "news",
+          "query": "Bolling grid utilization standard Dominion Appalachian Power",
+          "why": "A 2026 VPM story (search preview only) on her bill setting a grid utilization standard for Dominion and Appalachian Power; should find the Henrico delegate."
+        }
+      ]
+    },
+    {
+      "id": "va-member-H0374",
+      "claims": [
+        {
+          "blank": "news",
+          "about": "mentioned",
+          "text": "Reports that Martinez, a Leesburg Town Council member, was elected to represent Virginia's newly created 29th House District.",
+          "url": "https://blueridgeleader.com/virginia-general-assembly-session-starts-jan-10/",
+          "quote": "Delegate-elect Fernando “Marty” Martinez (D) will represent Virginia’s newly created 29th House District. Before being elected, Martinez was a Leesburg Town Council member from 2002 to 2022.",
+          "allegation": false
+        }
+      ],
+      "missing": {
+        "news": "Only one news article held up. The Cardinal News piece is his own op-ed, the Branch page is an election results listing, knowyoursenator is a directory and VALCV is a scorecard."
+      },
+      "followups": [
+        {
+          "blank": "news",
+          "query": "Martinez Dillon Rule home rule Virginia bill",
+          "why": "A Nov 2026 Wisevoter piece (search preview only) on his bill to end the Dillon Rule; should find the Loudoun delegate's home-rule bill news."
+        }
+      ]
+    },
+    {
+      "id": "va-member-H0375",
+      "claims": [
+        {
+          "blank": "news",
+          "about": "mentioned",
+          "text": "Reports that McClure had a daughter in October and was pumping breast milk on the House floor during the session.",
+          "url": "https://www.wtvr.com/news/local-news/delegate-destiny-levere-bolling-remote-vote-general-assembly-feb-14-2025",
+          "quote": "Del. Adele McClure had a daughter in October and has spent the session navigating postpartum, pumping breast milk on the House floor and rushing to see her daughter after long days.",
+          "allegation": false
+        }
+      ],
+      "missing": {
+        "news": "Only one news article held up. The Jejune Magazine piece is a candidate Q&A, adeleforva.com is her campaign site, RepBio is a biography, vakids.org is an advocacy group's blog and knowyoursenator is a directory."
+      },
+      "followups": [
+        {
+          "blank": "news",
+          "query": "McClure child care cost-sharing pilot employers",
+          "why": "A March 2026 VPM story (search preview only) on her employer child care cost-sharing pilot bill; should find the Arlington delegate's bill news."
+        }
+      ]
+    },
+    {
+      "id": "va-member-H0377",
+      "claims": [
+        {
+          "blank": "news",
+          "about": "subject",
+          "text": "Reports that Oates, District 31 delegate, is pursuing a 2026 agenda on affordability and government accountability.",
+          "url": "https://royalexaminer.com/del-delores-oates-champions-transparency-and-fairness-in-early-2026-legislative-push/",
+          "quote": "Delegate Delores Oates of District 31 is making waves with a legislative agenda focused on everyday affordability and government accountability.",
+          "allegation": false
+        },
+        {
+          "blank": "news",
+          "about": "subject",
+          "text": "Reports that Oates, a Republican from Warren, gave a floor speech opposing HJ1, a proposed amendment on reproductive freedom.",
+          "url": "https://royalexaminer.com/del-delores-oates-speaks-out-as-virginia-democrats-advance-four-constitutional-amendments/",
+          "quote": "The fast-paced legislative action drew strong opposition from Republicans, including Delegate Delores Oates (R-Warren), who delivered an emotional and personal floor speech opposing House Joint Resolution 1 (HJ1).",
+          "allegation": false
+        },
+        {
+          "blank": "news",
+          "about": "subject",
+          "text": "Reports that Oates, a Front Royal Republican, filed a bill that would bar transgender athletes from playing with cisgender women.",
+          "url": "https://www.wvtf.org/news/2025-01-15/virginia-republicans-back-additional-regulations-for-transgender-student-athletes",
+          "quote": "Front Royal Republican Delegate Delores Oates is worried transgender student athletes are robbing cisgender women of opportunities. That’s why she filed a bill that would ban the latter from playing with the former.",
+          "allegation": false
+        }
+      ],
+      "missing": {},
+      "followups": []
+    }
+  ]
+}

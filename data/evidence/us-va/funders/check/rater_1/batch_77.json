@@ -1,0 +1,51 @@
+{"entities": [
+{"id": "funder-ec764b4403",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "partly", "why": "Sentence states the fraud label as fact; the quote says investors alleged it, and the settlement involved no admission of wrongdoing.", "allegation": true},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "The 2026-10-02 TradingView item and the mtrushmore.com page both report the RBC view that the plan favors Bloom. Nothing opened contradicts it."},
+ "kind": "business",
+ "industry": "energy-utilities",
+ "industry_why": "Fuel-cell maker selling onsite electricity to data centers and utilities; a power generator of any fuel, so energy-utilities.",
+ "missing": ["Bloom's response to the 2018 IPO suit, which settled with no defendant admitting wrongdoing", "Bloom's answer to 2026 reports about its scandium and China supply chain, which a law firm says it is investigating", "Critics' view of data-center power and Virginia's data-center tax exemption"]
+},
+{"id": "funder-2c3f6a2eae",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "The August 2024 Cardinal News story quotes Walmart's attorney Lisa Perry opposing the 10.8% ROE. No opened page contradicts it."},
+ "kind": "business",
+ "industry": "retail-hospitality",
+ "industry_why": "Walmart's own PAC; the parent is a retailer, so it takes the retail-hospitality industry.",
+ "missing": ["How the State Corporation Commission ruled on Appalachian Power's 2024 ROE request", "Walmart's Virginia lobbying spending, about $16,800 in its 2024 state report", "Which parties and candidates received the gifts; Republican and Democratic committees both appear"]
+},
+{"id": "funder-28880b7b78",
+ "claims": [
+  {"n": 1, "supported": "partly", "why": "Bio ties 'Curo Group' to gaming, but no opened page ties the Virginia filer to that firm rather than namesake CURO Group Holdings.", "allegation": false},
+  {"n": 2, "supported": "partly", "why": "Release concerns gaming firm The Curo Group; nothing opened shows the Virginia filer is that firm rather than namesake CURO Group Holdings.", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "no", "why": "No opened page ties Curo to SB 661. The governor vetoed the bill in April 2026, so truck stops are not eligible under it.", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 6, "stands": "no", "why": "Governor Spanberger vetoed SB 661 on 2026-04-10 (governor.virginia.gov; Alexandria Brief), so eligibility never took effect. Nothing opened ties Curo to the bill."},
+ "kind": "business",
+ "industry": "gambling",
+ "industry_why": "Gaming supplier to truck stops and convenience stores (SIGMA, J&J Gaming, bio); tie to the Virginia filer rests on the name.",
+ "missing": ["Whether the Virginia filer is the gaming firm or namesake CURO Group Holdings", "Curo's own view of SB 661 and the veto, and the operators' case for skill games", "Alexandria cases: small-business owners were charged, and no operators or distributors were"]
+}
+]}

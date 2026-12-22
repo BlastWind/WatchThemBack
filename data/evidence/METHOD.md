@@ -91,3 +91,17 @@ The prompts were changed four times during the pilot, so these are the last run'
   written under the older wording.
 - fairfaxgop.org is skipped: it reposts Patch articles, and Patch refuses us. A repost is not a way round a refusal.
   The pilot's page from it was removed from the index, so claims resting on it are not published.
+
+## The full run, 2026-12-21 to 2026-12-22
+
+- 1270 searches; 5390 addresses: 3059 read, 1982 refused (1386 by a robots.txt that names AI agents), 325 without readable text, 24 failed.
+- Funders (277): published: 1391; unpublished: checker says partly: 241; held: may allege a crime or misconduct: 64; unpublished: preview only: 14; unpublished: not checked yet: 13; unpublished: checker says no: 8; held: rests on a court docket: 6; unpublished: speaks of our own search: 4; unpublished: address was never given to the writer: 1. 274 have at least one published claim. With something published, by section: did 273, who 194, own_case 166, stake 156, money 130, other_side 78, dispute 33.
+- Members (148): published: 210; unpublished: checker says partly: 33; held: may allege a crime or misconduct: 11; unpublished: checker says no: 2. 115 have at least one article; the rest say "not found by us".
+- Added after reading the claims: one that rests on a bare court docket is held (a matching name is no proof it is the same
+  group), and one that speaks of our own search ("in the pages opened") is not published. Claude read every published
+  dispute, every claim with an accusing word and 50 others at random beside their quotes; that is a reading, not the
+  accuracy figure, which still waits for the user's hand check.
+- Seen in that reading and left in: weak or old facts (a 2012 court case, a company's headquarters), and a dispute that
+  concerns a parent or a partner more than the funder itself.
+- Emails, phone numbers and street addresses are removed from the search log (`raters/search.py`, `no_contacts`). Two
+  quotes in the claims still carry a business's office address, because the check needs the quote word for word.

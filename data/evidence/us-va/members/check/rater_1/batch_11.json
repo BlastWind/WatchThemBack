@@ -1,0 +1,23 @@
+{"entities": [
+{"id": "va-member-H0336", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "The 2023 year rests on the page date; the quote confirms the Dillender defeat, so the claim stands."}, "missing": ["2025 general election result from a news outlet (search preview only)", "2026 medical emergency report (search preview only)", "2026 legislative role or bills, from news coverage"]},
+{"id": "va-member-H0340", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Rests on her own interview; the Dogwood quote states she told the paper she was taking the ITIF job."}, "missing": ["Resignation effective May 31, 2026 and the District 20 special election", "Second outlet on the 2025 AI bill vetoes", "Her stated family reason for resigning"]},
+{"id": "va-member-H0343", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The exact WVTF quote gives the $4 figure; the Dogwood piece is a separate report of the same 2024 bill."}, "missing": ["Outcome of the 2024 paid leave bills", "News coverage of the 2026 enactment of HB1207", "Her 2024 run for Congress in VA-07"]},
+{"id": "va-member-H0345", "claims": [
+{"n": 1, "supported": "partly", "why": "The article centers on the governor's signing; Tata is a quoted sponsor, so 'mentioned' fits, not 'subject'.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Sponsor role and quote are accurate, but the article is about the governor's signing, so 'subject' overstates it."}, "missing": ["Virginia news coverage of the HB 1606 signing", "Outcome of Lexie's Law in the 2026 session", "2025 reelection result (search preview only)"]},
+{"id": "va-member-H0348", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "A bylined personal account whose author bio says the opinions are his own; the quote supports the sentence but it is thin as a record item."}, "missing": ["Outcome of the 2026 probation bill (HB 149) after governor action", "Outcome of the 2025 HB 2252 bill", "2025 reelection result (search preview only)"]}
+]}

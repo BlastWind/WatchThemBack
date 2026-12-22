@@ -1,0 +1,21 @@
+{"entities": [
+{"id": "va-member-H0369", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Trade-site repost of a National Fisherman story; it names her and the 67th District as sponsor, matching the bill's passage and the state's own page."}, "missing": ["independent reporting on her 2023 election, beyond press-style items", "news on the HB 928 law's enforcement since July 2024", "coverage of her 2026 session positions or votes"]},
+{"id": "va-member-H0371", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Mostly her own interview; the outlet reports the launch as fact, but the page leans heavily on her account of it."}, "missing": ["independent coverage of her November 2025 reelection result", "news on her HB 1072 sludge bill; only an advocacy page is present", "coverage of her committee work or 2026 session votes"]},
+{"id": "va-member-H0372", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches the lead; the page names her as a delegate and places the vote on the House floor. The 2025 event is old but reported as news."}, "missing": ["independent coverage of the Fair Power Planning Act (HB 429) she carried", "news on her 2025 reelection result", "coverage of her 2026 session votes"]},
+{"id": "va-member-H0374", "claims": [
+{"n": 1, "supported": "partly", "why": "Page dates his Leesburg council service to 2002–2022; 'a Leesburg Town Council member' reads as current.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Same November 2026 Home Rule briefing as claim 2; repeats that story and adds no separate report.", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Page dates his council service to 2002–2022, so the present-tense descriptor is wrong. The election itself matches the Blue Ridge Leader item."}, "missing": ["news on his 2025 reelection result", "coverage of the Home Rule bill after introduction or the Republican response", "independent coverage of his 2026 bills that became law"]},
+{"id": "va-member-H0375", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Passing mention in a story about Bolling; the quote matches and names her as a delegate. It is a personal detail, not an allegation."}, "missing": ["news on whether the HB 1771 child-care pilot passed", "coverage of her 2025 reelection result", "independent reporting on her own bills; only press and campaign pages are present"]}
+]}

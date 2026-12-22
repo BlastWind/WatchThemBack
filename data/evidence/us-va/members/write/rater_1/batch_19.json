@@ -1,0 +1,23 @@
+{"entities": [
+{"id": "va-member-H0362", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Delegate Tom Garrett sharply criticizing a proposed Virginia firearms bill on the House floor, saying it could criminalize many lawful gun owners.", "url": "https://www.rvmnews.com/2026/03/pranked-gop-delegate-goes-nuclear-over-dems-turning-everyday-hunters-into-criminals-overnight-watch/", "quote": "During debate over proposed firearms legislation in Virginia, Delegate Tom Garrett sharply criticized the measure, arguing that the bill would create broad restrictions on firearm possession and could effectively criminalize many lawful gun owners across the state.", "allegation": false}
+],
+"missing": {"news": "Only one article in the pages opened holds up. The other pages are a campaign site, a bill tracker and bio for Garrett McGuire (a namesake), a bio, a topic index with no article naming him, and search previews not opened."},
+"followups": [{"blank": "news", "query": "Delegate Tom Garrett Louisa 56th district bill", "why": "Should find news on his own House bills and District 56 (Louisa and Central Virginia), not Congressman Tom Garrett or Garrett McGuire."}]},
+{"id": "va-member-H0364", "claims": [
+{"blank": "news", "about": "mentioned", "text": "Reports Bedford Delegate Tim Griffin as a younger House Republican who says local needs are a path back to the majority.", "url": "https://www.wvtf.org/news/2026-04-02/after-record-losses-virginia-republicans-look-to-pick-up-the-pieces", "quote": "Elevating local needs is something Bedford Delegate Tim Griffin, one of the newer and younger members of the Virginia House Republican Caucus, also sees as a way back to the majority.", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports Griffin was removed from two House committees after a subcommittee exchange, with Democrats calling his conduct disrespectful.", "url": "https://cardinalnews.org/2026/02/10/griffin-booted-from-committees-democrats-say-he-disrespected-subcommittee-chair/", "quote": "said that Griffin was “completely inappropriate” and “completely out of order.”", "allegation": true}
+],
+"missing": {},
+"followups": []},
+{"id": "va-member-H0365", "claims": [
+{"blank": "news", "about": "mentioned", "text": "Reports Delegate Rozia Henson carried a similar bill in the House in a story about overtime pay for live-in domestic workers.", "url": "https://vadogwood.com/news/politics/virginia-general-assembly-passes-overtime-pay-for-live-in-nannies-housekeepers/", "quote": "State Del. Rozia Henson (D-Woodbridge) carried a similar bill in the House.", "allegation": false}
+],
+"missing": {"news": "Only one article in the pages opened holds up. The other pages are a press release, a party newsletter and a party nominee list, none of which is journalism; the rest are search previews not opened."},
+"followups": [{"blank": "news", "query": "Delegate Rozia Henson Prince William Fairfax bill", "why": "Should find news on his 19th District bills (Fairfax and Prince William), not press releases or party newsletters that quote him."}]},
+{"id": "va-member-H0366", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Delegate Phil Hernandez in a House moment on a bill requiring the Safety and Health Codes Board to adopt heat stress regulations.", "url": "https://www.wvtf.org/news/2026-03-30/virginia-may-soon-have-protections-for-heat-stress", "quote": "That was Delegate Phil Hernandez in a moment advocates have been hoping would happen for years; a bill that calls on the Safety and Health Codes Board to adopt regulations to guard against heat stress.", "allegation": false}
+],
+"missing": {"news": "Only one article in the pages opened holds up. The other pages are a campaign site and an advocacy group's bill list, which do not count; the rest are search previews not opened."},
+"followups": [{"blank": "news", "query": "Delegate Phil Hernandez Norfolk 94th District bill", "why": "Should find news on his Norfolk 94th District bills, not campaign pages or advocacy alerts."}]}
+]}

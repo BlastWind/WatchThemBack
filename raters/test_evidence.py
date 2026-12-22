@@ -48,6 +48,9 @@ def test_fate():
     assert Q.fate(crime, "", yes, {}, "publish") == "published"
     assert Q.fate(crime, "quote not found in the page", yes, {}, "publish").startswith("unpublished")
     assert Q.fate(claim, "", yes | {"allegation": True}, {}, None).startswith("held")
+    docket = claim | {"url": "https://www.pacermonitor.com/public/case/1/Doe_v_Acme"}
+    assert Q.fate(docket, "", yes, {}, None) == "held: rests on a court docket" and Q.fate(docket, "", yes, {}, "publish") == "published"
+    assert Q.fate(claim | {"text": "It was sued; the outcome is not in the pages opened."}, "", yes, {}, None) == "unpublished: speaks of our own search"
 
 
 def test_robots():
@@ -91,6 +94,11 @@ def test_search_log():
     assert [q["query"] for q in S.todo(qs, [done, failed])] == ["two", "three"]  # a failure is tried again, an answer is not
     assert [r["named"] for r in done["results"]] == [True, False]
     assert S.names_it({"title": "", "url": "https://sportsbettingalliance.org/va/", "snippet": ""}, "Sports Betting Alliance")
+
+
+def test_no_contacts():
+    said = '{"preview": "Call (804) 698-1063 or a.b@house.virginia.gov, 9900 Clinton Road", "url": "https://x.org/804-698-10634/2025-11-04", "t": "2025 Virginia Supreme Court"}'
+    assert S.no_contacts(said) == '{"preview": "Call [contact removed] or [contact removed], [contact removed]", "url": "https://x.org/804-698-10634/2025-11-04", "t": "2025 Virginia Supreme Court"}'
 
 
 def test_queries():

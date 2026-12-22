@@ -1,0 +1,24 @@
+{"entities": [
+{"id": "funder-714ecad6cd", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "Quote shows only the Caucus's $7,000; 'largest' needs the other 19 committees, which the page does not list.", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Checked the PAC pages and state record against the stated purpose; the PAC page says it backs candidates who understand the profession, and nothing contradicts it."}, "kind": "association", "industry": "construction", "industry_why": "State chapter of the architects' association; the list files architecture firms and their associations under construction.", "missing": ["Which bills the PAC or the group backed or opposed, and how they fared", "Split of giving between Democratic and Republican committees; the FAQ gives no totals", "Critics' view of legislator giving; the only view shown is the group's own FAQ"]},
+{"id": "funder-0a53627c42", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "partly", "why": "Only one resident, Michael Slayter, is quoted; the sentence presents his words as the opponents' shared view.", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "yes", "why": "Searched for contrary status; the More Than Just Parks listing also says withdrawn (Apr 2026). It names no operator, so the Cedrus link rests on one tracker."}, "kind": "business", "industry": "real-estate", "industry_why": "Self-described real estate developer; its Virginia data-centre projects are developments, so real-estate rather than technology-media.", "missing": ["The company's response to the opposition and to the Lexora Park withdrawal", "Gifts by Jeff Mulhausen and his wife, reported as personal gifts, are not in the company's own record", "Current status of the Lexora Park plan after withdrawal, and who the operator was"]},
+{"id": "funder-b2ab8dc98a", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Only claim; the state's record supports it and no page contradicts it. No page ties this filer to Philip Morris International, though."}, "kind": "business", "industry": "unclear", "industry_why": "Filer is named PMI US Corp Services; the pages are about Philip Morris International, but no source links the filer to it.", "missing": ["Whether PMI US Corp Services is part of Philip Morris International, and what it does", "The company's reason for the gifts to Miyares for Virginia, and any response", "Its role on HB308 (2026), the tobacco retail bill named in the notes; no source ties the filer to it"]}
+]}

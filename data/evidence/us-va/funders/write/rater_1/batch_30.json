@@ -1,0 +1,54 @@
+{"entities": [
+{"id": "funder-72a81339e9", "kind": "party or candidate group", "industry": "gambling",
+ "claims": [
+  {"blank": "who", "text": "Our States Matter PAC is a federally registered political action committee, according to Cardinal News.", "url": "https://cardinalnews.org/2025/08/08/skill-game-operator-was-main-source-of-funds-to-federal-pac-that-donated-to-rouses-campaigns/", "quote": "the federally registered Our States Matter PAC", "allegation": false},
+  {"blank": "money", "text": "Pace-O-Matic, a developer of so-called skill games, and people associated with it gave about $135,000 to Our States Matter PAC, according to Cardinal News.", "url": "https://cardinalnews.org/2025/08/08/skill-game-operator-was-main-source-of-funds-to-federal-pac-that-donated-to-rouses-campaigns/", "quote": "That money — about $135,000 — was initially donated by Pace-O-Matic and people associated with the developer to the federally registered Our States Matter PAC.", "allegation": false},
+  {"blank": "did", "text": "Our States Matter PAC gave $120,000 in two gifts, March 31 to April 3, 2025, to Rouse for Senate, a candidate committee for state Sen. Aaron Rouse.", "url": "https://cfreports.elections.virginia.gov/Report/Index/437465", "quote": "To Rouse for Senate (Candidate Campaign Committee): $120,000 in 2 gifts, 2025-03-31 to 2025-04-03", "allegation": false},
+  {"blank": "did", "text": "Our States Matter PAC gave $75,000 in two gifts, December 31, 2024 to March 31, 2025, to Rouse for Virginia, one of two campaign committees of Sen. Aaron Rouse.", "url": "https://cfreports.elections.virginia.gov/Report/Index/436941", "quote": "To Rouse for Virginia (Candidate Campaign Committee): $75,000 in 2 gifts, 2024-12-31 to 2025-03-31", "allegation": false},
+  {"blank": "own_case", "text": "Our States Matter says on its own website that it makes digital campaigns accessible to state legislature candidates with turnkey production and distribution support.", "url": "https://ourstatesmatter.org/", "quote": "We deploy a scalable model that makes innovative digital campaigns accessible to state legislature candidates, providing turnkey production, post-production, and distribution support", "allegation": false}
+ ],
+ "missing": {
+  "stake": "No opened page says what the PAC itself wants from Virginia's government; the skill-game donors are shown under money, and no opened page ties the PAC to SB661.",
+  "dispute": "No lawsuit, investigation or settlement involving the PAC appears in the pages opened.",
+  "other_side": "No opened page names opponents of this PAC."
+ },
+ "followups": [
+  {"blank": "stake", "query": "Our States Matter PAC Pace-O-Matic skill games", "why": "stake blank empty; the PAC's skill-game donor Pace-O-Matic needs a source on what it gains"}
+ ]
+},
+{"id": "funder-c1ca60013e", "kind": "business", "industry": "health",
+ "claims": [
+  {"blank": "who", "text": "Sentara Health, a nonprofit integrated health care system founded in 1888, runs Sentara Health Plans, its health plan division, according to Sentara.", "url": "https://www.sentara.com/en/about-sentara/about-us/sentara-health-plans", "quote": "Sentara Health Plans is the health plan division of Sentara Health, an integrated, not-for-profit health care delivery system that was itself founded in 1888.", "allegation": false},
+  {"blank": "stake", "text": "Sentara Health pressed for years for the Protect Healthcare Workers Act, which the governor signed into law in 2026.", "url": "https://www.sentara.com/en/about-sentara/news/articles/governor-signs-hospital-weapons-ban-sentara", "quote": "Protect Healthcare Workers Act signed into law, honoring Sentara's years of advocacy", "allegation": false},
+  {"blank": "stake", "text": "Virginia continues its Cardinal Care Medicaid managed care contract with Sentara to coordinate Medicaid benefits statewide, per a Civic IQ summary of a legislative audit report.", "url": "https://civiciq.com/public-contract/virginia-joint-legislative-audit-and-review-commission-commonwealth-of-virginia-va-sentara-insurance-2026-12-14", "quote": "Virginia continues its Cardinal Care Managed Care contract with Sentara to provide and coordinate Medicaid benefits statewide.", "allegation": false},
+  {"blank": "did", "text": "Sentara Health led years of lobbying by hospital systems for the Protect Healthcare Workers Act, which the General Assembly passed in 2026.", "url": "https://www.sentara.com/en/about-sentara/news/articles/governor-signs-hospital-weapons-ban-sentara", "quote": "the Virginia General Assembly passed during the 2026 session after years of lobbying by hospital systems, led by Virginia-based Sentara Health.", "allegation": false},
+  {"blank": "did", "text": "Sentara Health Plus, under its many filing names, gave $384,500 in 249 gifts to 122 committees from 2024 to 2026, per Virginia's campaign records.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $384,500 in 249 gifts to 122 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "dispute", "text": "Talks were halted: Sentara effectively halted negotiations over Medicare Advantage, Medicaid and ACA Exchange plans in its contract fight with Anthem Blue Cross Blue Shield.", "url": "https://healthcarecurated.com/management-and-administration/what-are-the-risks-of-the-sentara-and-anthem-contract-dispute/", "quote": "Negotiations for Medicare Advantage, Medicaid, and the Affordable Care Act Exchange plans were effectively halted by Sentara in the final quarter of the current year", "allegation": false},
+  {"blank": "other_side", "text": "Checks and Balances Project, an investigative watchdog blog, said in 2021 that Sentara used the certificate-of-need process to try to stop a rival opening a heart surgery center.", "url": "https://checksandbalancesproject.org/virginia-copn-process-needs-a-road-map/", "quote": "Sentara Healthcare used the convoluted COPN system to attempt to stop a rival from opening an open-heart surgery center", "allegation": true},
+  {"blank": "own_case", "text": "Sentara's chief executive, Dennis Matheis, says the goal of the hospital weapons law is to protect patients, visitors and colleagues from violence.", "url": "https://www.sentara.com/en/about-sentara/news/articles/governor-signs-hospital-weapons-ban-sentara", "quote": "Our goal has always been to protect our patients, visitors, and colleagues from violence in hospitals across Virginia.", "allegation": false}
+ ],
+ "missing": {
+  "money": "No opened page says who funds Sentara Health or what it spends on lobbying apart from gifts."
+ },
+ "followups": [
+  {"blank": "money", "query": "Sentara Health Virginia lobbying spending 2025", "why": "money blank empty; funding and lobbying spend are not in the pages opened"}
+ ]
+},
+{"id": "funder-baaea0ed15", "kind": "party or candidate group", "industry": "multi-issue",
+ "claims": [
+  {"blank": "who", "text": "ProPublica lists Zak Malamed as president of The Next 50 Action in its 2023 tax filing data.", "url": "https://projects.propublica.org/nonprofits/organizations/862644677", "quote": "Zak Malamed (President) | $67,306 | $0 | $0", "allegation": false},
+  {"blank": "who", "text": "ProPublica classifies The Next 50 Action as a social welfare organization, a nonprofit type for civic leagues.", "url": "https://projects.propublica.org/nonprofits/organizations/862644677", "quote": "Designated as a Civic leagues, social welfare organizations and local associations of employees, created to promote community welfare", "allegation": false},
+  {"blank": "did", "text": "The Next 50 Action gave $192,250 in nine gifts, from June 6 to October 31, 2025, to Jay Jones for Virginia, a candidate committee.", "url": "https://cfreports.elections.virginia.gov/Report/Index/479777", "quote": "To Jay Jones for Virginia (Candidate Campaign Committee): $192,250 in 9 gifts, 2025-06-06 to 2025-10-31", "allegation": false}
+ ],
+ "missing": {
+  "money": "Its 2023 tax filing shows contributions, but no donor names appear in the pages opened.",
+  "stake": "The pages opened show candidate endorsements and gifts, not a bill, licence, rate or project.",
+  "dispute": "No lawsuit, investigation or settlement appears in the pages opened.",
+  "other_side": "No opened page names opponents of this group.",
+  "own_case": "The candidates page opened lists races but gives no statement of the group's own aims."
+ },
+ "followups": [
+  {"blank": "own_case", "query": "The Next 50 Action statement Virginia candidates mission", "why": "own_case blank empty; its own words on its Virginia work are not in the pages opened"}
+ ]
+}
+]}

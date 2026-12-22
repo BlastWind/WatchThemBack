@@ -1,0 +1,21 @@
+{"entities": [
+{"id": "va-member-H0231", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": true},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Attributed as a challenger's charge; the page's own reading is that the bill does not appear to have benefited Wilt's company, as the sentence says."}, "missing": ["2025 general election result", "2026 session record or votes", "the Shenandoah Rail Trail dispute beyond his press statement"]},
+{"id": "va-member-H0238", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches the sentence exactly; the page names him as a delegate for the Middle Peninsula, which fits district 68."}, "missing": ["final outcome of HB 2452 in the Senate", "his 2025 reelection result", "coverage of his 2026 budget or appropriations work"]},
+{"id": "va-member-H0253", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Pillion's remark is relayed accurately on the page, and the article is about Austin's primary, so subject fits."}, "missing": ["critical coverage of his largest donor (Dominion Energy) and his wind-farm stance", "2025 primary result (Virginian Review page was not cited)", "coverage of his 2026 floor votes on firearm and RGGI bills"]},
+{"id": "va-member-H0259", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Quote matches the sentence; the article names him as the District 59 incumbent since 2014."}, "missing": ["2025 general election result", "coverage of his 2026 session record", "coverage of his positions beyond a candidate questionnaire he did not answer"]},
+{"id": "va-member-H0262", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The cited quote is only the attribution line, but the next sentence on the page gives his argument against the amendment, so the sentence holds."}, "missing": ["2025 reelection result", "coverage of his 2026 bills or votes", "coverage of his legislative record beyond one committee remark"]}
+]}

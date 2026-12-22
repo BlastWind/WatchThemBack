@@ -1,0 +1,26 @@
+{"entities": [
+{"id": "va-member-H0386", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Analysis-style piece; 'reported' overstates it, and the fundraising figures are an October 2025 snapshot.", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "Opinion-voiced analysis, not a news report; the sentence presents its interim fundraising figures as reported news."}, "missing": ["Independent news coverage of her 2025 win (search previews only)", "Coverage of her 2026 bills or votes", "Later fundraising totals from a news source"]},
+{"id": "va-member-H0387", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Interview by a VPM reporter under a WHRO URL; the quote matches the page and the office and district are shown."}, "missing": ["Independent news coverage of her 2025 win (search previews only)", "Coverage of her 2026 bills or votes"]},
+{"id": "va-member-H0388", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The quote is the page's own summary line; the visible transcript's education answer is about implementation, not funding."}, "missing": ["Coverage of the 2025 residency lawsuit and its dismissal", "Coverage of her 2026 bills or votes"]},
+{"id": "va-member-H0389", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "Campaign-style profile ('Background and Platform') on a town.news page; the win itself is shown elsewhere.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Reads like candidate-supplied copy, so 'The Spotsylvania Gazette reports' overstates its independence."}, "missing": ["Independent coverage of her 2026 bills or votes", "Independent news report of her 2025 win"]},
+{"id": "va-member-H0392", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "The summary line names the vaccine topic; the visible transcript covers health-care access, not vaccines."}, "missing": ["News coverage of HB 1139, the Board of Medicine bill", "Independent coverage of her 2025 win (search previews only)"]}
+]}

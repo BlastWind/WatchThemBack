@@ -1,0 +1,23 @@
+{"entities": [
+{"id": "va-member-H0393", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "The flip is one line in a Cardinal News profile of three new delegates; the quote matches and the page shows the 41st District and House seat."}, "missing": ["Coverage of her November 2025 win", "Coverage of her 2026 bills or session work", "Coverage of the 2026 reconvened-session votes she cast"]},
+{"id": "va-member-H0396", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The quote shows only the announcement; the criticism of Earley is elsewhere on the same page and in its headline, so the sentence holds."}, "missing": ["Coverage of her November 2025 general election win", "Coverage of her 2026 session votes or bills", "Coverage of the 2026 House floor votes she cast"]},
+{"id": "va-member-H0397", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "The page's body says District 67; only the headline and lede say 57th, so the district is inconsistent on the page.", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "The same page's body names District 67 while its headline and lede say 57th; the district claim rests on one conflicting source."}, "missing": ["Coverage of her November 2025 win", "Coverage of her 2026 bills or votes", "Results coverage that names District 57"]},
+{"id": "va-member-H0399", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "CBS 6 reports the 2025 win over Taylor and the 2023 loss; the quote covers the 2023 loss and the lede covers the win."}, "missing": ["Coverage of her 2026 legislative work", "Coverage of her 2026 reelection bid (only a preview lead was opened)", "A second outlet reporting the 2025 result"]},
+{"id": "va-member-H0400", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "The page names Virgil Thornton Sr., Democrat, District 86; the SenGov and Open States pages confirm he is the same delegate."}, "missing": ["Coverage of his November 2025 win (only a preview lead was opened)", "Coverage of his 2026 workforce or veterans bills", "Coverage of his 2026 session votes"]}
+]}

@@ -1,0 +1,29 @@
+{"entities": [
+{"id": "funder-891c4e0576", "claims": [
+{"n": 1, "supported": "partly", "why": "The quote shows the Richmond office, but the state record names only Cozen O'Connor; the page calls Public Strategies a separate firm.", "allegation": false},
+{"n": 2, "supported": "partly", "why": "Quote is the Public Strategies arm's own site; the state record names only Cozen O'Connor, and the page calls the arm a separate firm.", "allegation": false},
+{"n": 3, "supported": "partly", "why": "The quote is from Public Strategies, which the page calls a separate firm from the state-filed name, Cozen O'Connor.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "The article is dated 2008, but the quote does not show the suit was filed then; the firm's stated reason for firing her is left out.", "allegation": true},
+{"n": 7, "supported": "partly", "why": "Quote says 'offices where business gets done', not state offices; and the quote is from Public Strategies' page, not the filer named in the record.", "allegation": false}
+], "main": {"n": 3, "stands": "weakened", "why": "No opened page disproves it, but it is Public Strategies' own self-description, and the state record names only the law firm."}, "kind": "business", "industry": "law-lobbying", "industry_why": "A law firm whose Public Strategies arm lobbies; its clients' industries do not change its own industry.", "missing": ["Which bills or clients the Public Strategies arm lobbied for in Virginia; no opened page names them", "The firm's stated reason for firing the lawyer in the 2008 suit, and its response to the claims", "Whether any of its gifts were tied to a bill or vote; no opened page links them"]},
+{"id": "funder-c86566b1ae", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": true},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false},
+{"n": 10, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "yes", "why": "Searched the group's statements, the veto coverage and the bill records; nothing disproves the stated commitment, which the group repeats."}, "kind": "union", "industry": "labour-unions", "industry_why": "A labour federation; unions of public workers and their PACs fall under labour unions.", "missing": ["Spanberger's stated reasons for vetoing the bill and offering a substitute", "Cost estimates against the bill: Reason cites $50 million a year for the state", "Whether its gifts went to sponsors of HB1263 or SB378; no opened page ties them to the bill"]},
+{"id": "funder-1e8256db0c", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Searched the other claims and pages; nothing contradicts the listing's naming of VADPAC as the Virginia Dental Political Action Committee."}, "kind": "association", "industry": "health", "industry_why": "A political committee of dentists tied to a dental association; dental practitioners fall under health.", "missing": ["Whether VADPAC took positions on the 2026 dental bills HB1036 and SB282; no opened page says so", "Who funds VADPAC, and how it relates to the separate VDA PAC shown only in a search preview", "Hygienists' objections to the dentist-licensing bill HB1036, which the pages report as a fight"]}
+]}

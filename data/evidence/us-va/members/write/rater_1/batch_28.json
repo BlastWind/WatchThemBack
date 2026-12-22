@@ -1,0 +1,19 @@
+{"entities": [
+{"id": "va-member-H0406", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Delegate McPike is working on the New Voices Act to protect student journalists from school censorship.", "url": "https://www.wvtf.org/news/2026-06-25/student-journalists-hope-general-assembly-will-take-up-new-voices-act-next-year", "quote": "Delegate Kirk McPike is a Democrat from Alexandria and a former student journalist who faced threats of censorship when he was in high school back in the 1990s.", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports McPike won the February 2026 special election for the Alexandria seat in the House of Delegates.", "url": "https://www.washingtonblade.com/2026/02/12/kirk-mcpike-wins-special-election-virginia/", "quote": "Gay Alexandria City Council member Kirk McPike emerged as the decisive winner in a Feb. 10 special election for a seat in the Virginia House of Delegates representing Alexandria.", "allegation": false}
+], "missing": {}, "followups": []},
+{"id": "va-member-H0407", "claims": [], "missing": {"news": "No opened news article is about this member; the only leads are search previews (Ballotpedia, LIS, WAVY, 13NewsNow, Yahoo), none opened."}, "followups": [
+{"blank": "news", "query": "Andrew Rice House District 98 Virginia Beach", "why": "Should find 2026 news on his House District 98 special election win and Virginia Beach work, rather than other people named Andrew Rice."}
+]},
+{"id": "va-member-S0062", "claims": [
+{"blank": "news", "about": "subject", "text": "Quotes Deeds, sponsor of the Senate bill to reform local approval of utility-scale solar projects, which lawmakers killed in 2025.", "url": "https://insideclimatenews.org/news/26032025/virginia-utility-scale-solar-reform-bill-denied/", "quote": "Sen. Creigh Deeds (D-Charlottesville), a renewable energy proponent and sponsor of the Senate legislation.", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports Deeds, a Democratic senator, responding to Republican Winsome Earle-Sears's suggestion to use the rainy day fund for Medicaid cuts.", "url": "https://virginiaindependentnews.com/elections/medicaid-health-care-cuts-rainy-day-fund-earle-sears-spanberger-deeds/", "quote": "Democratic state Sen. Creigh Deeds, a senior member of the Senate Finance and Appropriations Committee, said in response", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports Deeds speaking publicly about his son's attack on him and the mental health care system he says failed.", "url": "https://www.cbsnews.com/news/virginia-state-sen-creigh-deeds-its-clear-the-system-failed/", "quote": "Sen. Creigh Deeds speaks for the first time on television about the attack and what he sees as a critical failure in mental health care", "allegation": false}
+], "missing": {}, "followups": []},
+{"id": "va-member-S0067", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports Locke received the first Stateswoman Award from the Richard Bland College Foundation in December 2025.", "url": "https://www.wtvr.com/news/local-news/mamie-locke-stateswoman-award-richard-bland-college-foundation-dec-3-2025", "quote": "State Senator Mamie Locke received the first-ever Stateswoman Award from the Richard Bland College Foundation", "allegation": false}
+], "missing": {"news": "Only one opened news article holds up. The other opened pages are a topic list, advocacy group updates or interviews, and bio or profile pages."}, "followups": [
+{"blank": "news", "query": "Senator Mamie Locke Hampton bias training bill", "why": "Should find 2026 news on the medical bias training bill (SB 22) she patroned, a Hampton Senate District 23 bill, rather than other people named Mamie Locke."}
+]}
+]}

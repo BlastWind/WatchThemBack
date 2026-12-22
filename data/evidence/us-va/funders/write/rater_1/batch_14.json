@@ -1,0 +1,51 @@
+{"entities": [
+{"id": "funder-cff88de829", "kind": "business", "industry": "health",
+ "claims": [
+  {"blank": "who", "text": "HCA For Good Government is tied to HCA Healthcare, whose employees it serves as a grassroots team, according to its website.", "url": "https://goodgovernmentgroup.org/about/", "quote": "We are HCA Healthcare’s employee-based grassroots team engaged in state and national level political issues.", "allegation": false},
+  {"blank": "money", "text": "Its website says its members include administrators, hospital employees, physicians, volunteers and others.", "url": "https://goodgovernmentgroup.org/about/", "quote": "Members include administrators, hospital employees, physicians, volunteers, H2U members, and others.", "allegation": false},
+  {"blank": "stake", "text": "Its parent, HCA Healthcare, won state approval in March 2026 for a $260 million Magnolia Hospital in Chesterfield County, a project it stands to gain from.", "url": "https://constructionreviewonline.com/virginia-approves-672-million-in-new-hospital-capacity-for-chesterfield-county/", "quote": "HCA Healthcare won approval for its $260 million, 135,300-square-foot Magnolia Hospital on Hull Street Road in the Nunnally Village development in Moseley.", "allegation": false},
+  {"blank": "did", "text": "It gave $804,500 in 289 gifts to 139 committees from 2024 to 2026, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $804,500 in 289 gifts to 139 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "It gave $48,500 in 3 gifts to the Virginia Senate Republican Caucus from January 2025 to July 2026, per the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/509924", "quote": "To Virginia Senate Republican Caucus, Inc. (Political Party Committee): $48,500 in 3 gifts, 2025-01-07 to 2026-07-23", "allegation": false},
+  {"blank": "dispute", "text": "Still open: HCA and VCU Health asked the Chesterfield court in June 2026 to dismiss Bon Secours' appeals of the state's approvals.", "url": "https://chesterfieldreport.com/story/state-approves-hospital-expansion-doubling-chesterfield-facilities.html", "quote": "HCA and VCU Health responded in June 2026 by seeking dismissal of the appeals in Chesterfield Circuit Court.", "allegation": false},
+  {"blank": "other_side", "text": "Its opponent, the competing health system Bon Secours, says adding new hospitals in a well-served area risks duplicating services and straining staff.", "url": "https://www.wtvr.com/news/local-news/chesterfield-county/hospitals-expansion-april-27-2026", "quote": "adding multiple new hospitals in an area that is already well-served by multiple providers risks duplicating services while further straining a health care workforce that remains in high demand", "allegation": false},
+  {"blank": "own_case", "text": "The group says its main goal is to educate and involve HCA employees in political issues so elected officials feel a connection to the hospital.", "url": "https://goodgovernmentgroup.org/about/", "quote": "Our main goal is to educate and involve employees in political issues affecting them to help elected officials feel a connection to the hospital.", "allegation": false}
+ ],
+ "missing": {},
+ "followups": []
+},
+{"id": "funder-f8767c4ea5", "kind": "association", "industry": "real-estate",
+ "claims": [
+  {"blank": "who", "text": "BuildPAC is HBAV's political action committee, helping the Home Builders Association of Virginia back its advocacy before the General Assembly.", "url": "https://hbav.com/buildpac/", "quote": "It helps ensure HBAV has the resources and political support to remain a leading advocate for our industry before the General Assembly", "allegation": false},
+  {"blank": "money", "text": "Its supporters, listed on its 2026 honor roll, include individuals, companies and local home builders' associations.", "url": "https://hbav.com/buildpac/", "quote": "Thank you to the individuals, companies, and local HBAs who support BuildPAC!", "allegation": false},
+  {"blank": "stake", "text": "Its lobbyist, Andrew Clark, said the 2026 housing-near-jobs bill could help developers help localities bring more housing online.", "url": "https://www.whro.org/virginia-government/2026-02-11/virginia-democrats-celebrate-a-handful-of-housing-affordability-bills-clearing-the-house-of-delegates", "quote": "Andrew Clark of the Virginia Home Builders Association said it could help developers help localities bring more housing online.", "allegation": false},
+  {"blank": "stake", "text": "Virginia's HB 816 (2026), the housing-near-jobs bill, was defeated on the Senate floor on March 4, 2026.", "url": "https://lis.virginia.gov/bill-details/20261/HB816", "quote": "HB816 (2026): how it ended: defeated on the floor in Senate, 2026-03-04", "allegation": false},
+  {"blank": "did", "text": "It gave $549,750 in 162 gifts to 103 committees from 2024 to 2026, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $549,750 in 162 gifts to 103 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "It gave $50,000 to the Abigail Spanberger Inaugural Committee on January 13, 2026, its largest listed gift.", "url": "https://cfreports.elections.virginia.gov/Report/Index/483312", "quote": "To Abigail Spanberger Inaugural Committee (Inaugural Committee): $50,000 in 1 gifts, 2026-01-13 to 2026-01-13", "allegation": false},
+  {"blank": "own_case", "text": "Its website says BuildPAC backs candidates and legislators who understand that permitting delays cost money and that Virginia needs more homes built faster.", "url": "https://hbav.com/buildpac/", "quote": "those who understand that permitting delays cost money, that regulatory overreach slows housing production, and that Virginia needs more homes built faster.", "allegation": false}
+ ],
+ "missing": {
+  "dispute": "No lawsuit, investigation or public fight involving this PAC appears in the opened pages; the bills it discussed simply failed.",
+  "other_side": "No opponent of its bills is named on an opened page; the cash-proffer critics appear only in unchecked notes and search previews."
+ },
+ "followups": [
+  {"blank": "other_side", "query": "Virginia 2026 housing near jobs bill opposition", "why": "other_side: no opponent of HB 816 or SB 454 is named on an opened page."}
+ ]
+},
+{"id": "funder-3af8848402", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "It gave $867,750 in 79 gifts to 65 committees from 2024 to 2026, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $867,750 in 79 gifts to 65 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "It gave $230,000 in 3 gifts to Virginia Future Generations PAC from June 2025 to January 2026, its largest listed recipient.", "url": "https://cfreports.elections.virginia.gov/Report/Index/479792", "quote": "To Virginia Future Generations PAC (Political Action Committee): $230,000 in 3 gifts, 2025-06-26 to 2026-01-13", "allegation": false}
+ ],
+ "missing": {
+  "who": "The filings give only the name; the union (Eastern Atlantic States Regional Council of Carpenters) appears on opened pages, but none names this PEC. The link is only in unchecked notes.",
+  "money": "No opened page or state record says who funds this PEC beyond its own gifts; the member-contribution description is only in unchecked notes.",
+  "stake": "No opened page or state record ties this PEC or its union to a Virginia bill, rule or project by name.",
+  "dispute": "No lawsuit, investigation or public fight involving this PEC appears in the opened pages.",
+  "other_side": "No opponent of this PEC is named on an opened page, and the data-center tax fight is not tied to it.",
+  "own_case": "The union's own statements are on its site, but none is by this PEC and the link is unchecked."
+ },
+ "followups": [
+  {"blank": "who", "query": "Greater VA Carpenters PEC Eastern Atlantic States Regional Council", "why": "who and money: the unchecked notes name Eastern Atlantic States Regional Council as its parent, but no opened page ties this PEC to it."}
+ ]
+}
+]}

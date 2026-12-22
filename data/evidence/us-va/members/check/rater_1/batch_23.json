@@ -1,0 +1,21 @@
+{"entities": [
+{"id": "va-member-S0114", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "The 70% figure is accurately attributed, but the Republican Standard page we opened gives 66% for the same vote; the figure is disputed."}, "missing": ["Virginia Mercury or other mainstream report on the chair election (seen only as a search preview)", "A reconciled vote share (66% vs about 70%)"]},
+{"id": "va-member-S0115", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Second-hand HuffPost report via an advocacy-framed outlet, but WTVR confirms the Morrissey primary win, so the sentence is accurate."}, "missing": ["Mainstream Virginia coverage of the 2023 primary result (Virginia Mercury or Richmond Times-Dispatch)", "The certified primary result"]},
+{"id": "va-member-S0117", "claims": [
+{"n": 1, "supported": "partly", "why": "Quote shows only Senate passage; House passage appears elsewhere on the page, but the quote does not show General Assembly passage.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Quote shows only Senate passage; House passage and the bill's move to the governor are elsewhere on the page, and its signing status is unknown."}, "missing": ["Governor's action on SB28 (signed or vetoed)", "LIS record of the final General Assembly vote", "Coverage of her SB32 right-to-work repeal bill"]},
+{"id": "va-member-S0118", "claims": [
+{"n": 1, "supported": "partly", "why": "Page says the seat voted for Democratic congressional candidates and ranks it as vulnerable; the sentence drops both points.", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Sentence drops that the margin was for congressional candidates; the page presents the seat as a vulnerability ranking."}, "missing": ["Her own 2023 election result", "2025 residency-question coverage (Pilot Online, seen only as a search preview)"]},
+{"id": "va-member-S0119", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Quote and page agree; the speech preceded the AP call, but the sentence does not claim the race was called."}, "missing": ["Whether his mandatory-minimum bill failed (WVTF's report suggests so)", "AP call or certified result for his 2023 race"]}
+]}

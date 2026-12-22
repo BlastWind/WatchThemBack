@@ -1,0 +1,50 @@
+{"entities": [
+{"id": "funder-241425a768", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "Sheet Metal Air Rail Transportation Political Action League gave $50,000 to Shannon Taylor for Virginia in two gifts, 2025-02-19 to 2025-06-10, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/436461", "quote": "To Shannon Taylor for Virginia (Candidate Campaign Committee): $50,000 in 2 gifts, 2025-02-19 to 2025-06-10", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page names this committee or says who runs it; its parent union appears only in unchecked notes.",
+  "money": "No opened page says who pays for this committee; member funding appears only in unchecked notes.",
+  "stake": "No opened page names this committee or ties it to HB25 or SB191; the crew-law lobbying pages name SMART-TD, not this committee.",
+  "dispute": "No lawsuit, investigation or public fight involving this committee was found on opened pages.",
+  "other_side": "No opened page ties this committee to the crew-law or right-to-work fights.",
+  "own_case": "No opened page gives this committee's own argument; the argument on opened pages is from SMART-TD."
+ },
+ "followups": [
+  {"blank": "stake", "query": "SMART PAL union parent two-person crew bill HB25", "why": "The stake and who blanks are empty: no opened page names this committee or ties it to its union parent or to HB25."}
+ ]
+},
+{"id": "funder-3464fc1b42", "kind": "business", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "Crow Family Branch Partnership gave $50,000 to Winsome for Governor, a candidate committee, on 2025-06-23, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/448353", "quote": "To Winsome for Governor (Candidate Campaign Committee): $50,000 in 1 gifts, 2025-06-23 to 2025-06-23", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page names this partnership or says what owns or runs it; its owner appears only in unchecked notes.",
+  "money": "No opened page names this partnership or its funders; a 2024 $50,000 gift on opened pages came from a differently named entity.",
+  "stake": "No opened page or state record ties this partnership to a Virginia bill, rule or project.",
+  "dispute": "No lawsuit or investigation of this partnership was found on opened pages; the ethics stories concern Harlan Crow and a differently named entity.",
+  "other_side": "No stake is tied to this partnership, so no fight can be attributed to it.",
+  "own_case": "No opened page gives this partnership's own argument; the Crow Holdings statement is a parent firm's EU disclosure."
+ },
+ "followups": [
+  {"blank": "who", "query": "Crow Family Branch Partnership Harlan Crow Virginia", "why": "The who, money and stake blanks are empty; no opened page names this partnership, and the owner link is only in unchecked notes."}
+ ]
+},
+{"id": "funder-34ad9f5f6b", "kind": "business", "industry": "finance-insurance",
+ "claims": [
+  {"blank": "did", "text": "Guarantee Trust Life Insurance Co. gave $50,000 to Winsome for Governor, a candidate committee, on 2025-06-30, according to the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/448353", "quote": "To Winsome for Governor (Candidate Campaign Committee): $50,000 in 1 gifts, 2025-06-30 to 2025-06-30", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page describes this company; its description appears only in unchecked notes.",
+  "money": "No opened page says who owns or funds this company.",
+  "stake": "No opened page or state record shows a Virginia bill, rule or licence action involving this company.",
+  "dispute": "No dispute in Virginia was found on opened pages; the search previews concern unrelated firms.",
+  "other_side": "No stake is tied to this company, so no fight can be attributed to it.",
+  "own_case": "No opened page gives this company's own position on Virginia policy."
+ },
+ "followups": [
+  {"blank": "who", "query": "Guarantee Trust Life Insurance Richard Holson Glenview", "why": "The who and money blanks are empty; the chairman's name in unchecked notes is the only lead to its owner."}
+ ]
+}
+]}

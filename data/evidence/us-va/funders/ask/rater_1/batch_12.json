@@ -1,0 +1,107 @@
+{"entities": [
+{"id": "funder-45865ba018", "names": ["Deloitte Consulting", "Deloitte"], "queries": [
+  {"blank": "stake", "query": "Deloitte Virginia state IT contracts Medicaid"},
+  {"blank": "dispute", "query": "Deloitte Virginia Medicaid eligibility system errors"},
+  {"blank": "who", "query": "Deloitte political action committee Virginia donations"}
+]},
+{"id": "funder-8957655708", "names": ["K-VA-T Food Stores", "Food City"], "queries": [
+  {"blank": "stake", "query": "Food City Virginia grocery tax pharmacy rules"},
+  {"blank": "dispute", "query": "Food City opioid settlement Virginia Medicaid"}
+]},
+{"id": "funder-19dd5fb036", "names": ["Virginia Assisted Living Association", "VALA"], "queries": [
+  {"blank": "stake", "query": "Virginia Assisted Living Association Auxiliary Grant rates"},
+  {"blank": "dispute", "query": "Virginia assisted living JLARC Auxiliary Grant review"}
+]},
+{"id": "funder-f52889d1b1", "names": ["Roanoke Gas", "RGC Resources"], "queries": [
+  {"blank": "stake", "query": "Roanoke Gas Virginia rate increase State Corporation Commission"},
+  {"blank": "dispute", "query": "Roanoke Gas Virginia rate case opposition"}
+]},
+{"id": "funder-3bd05f8acb", "names": ["Holcomb Law Hampton Roads"], "queries": [
+  {"blank": "stake", "query": "Holcomb Law Hampton Roads Virginia legislature"},
+  {"blank": "dispute", "query": "Holcomb Law Virginia campaign donations controversy"},
+  {"blank": "who", "query": "Wayne Holcomb Colleen Holcomb Virginia law firm"}
+]},
+{"id": "funder-05ece5fa23", "names": ["Mountain Valley Pipeline", "MVP Boost"], "queries": [
+  {"blank": "stake", "query": "Mountain Valley Pipeline Swann compressor station Virginia DEQ"},
+  {"blank": "dispute", "query": "Mountain Valley Pipeline Virginia opposition Montgomery County"}
+]},
+{"id": "funder-6dbf91c362", "names": ["NOVEC", "Northern Virginia Electric Cooperative"], "queries": [
+  {"blank": "stake", "query": "NOVEC data center rates Virginia General Assembly"},
+  {"blank": "dispute", "query": "NOVEC rate increase Virginia data centers"}
+]},
+{"id": "funder-789ad3ef90", "names": ["Blue Ridge Beverage"], "queries": [
+  {"blank": "stake", "query": "Blue Ridge Beverage Virginia three-tier distribution law"},
+  {"blank": "dispute", "query": "Blue Ridge Beverage Virginia dispute"}
+]},
+{"id": "funder-39d8760368", "names": ["Virginia Latino Caucus"], "queries": [
+  {"blank": "stake", "query": "Virginia Latino Caucus General Assembly immigration bills"},
+  {"blank": "dispute", "query": "Virginia Latino Caucus budget tax criticism"}
+]},
+{"id": "funder-4a8ac4587e", "names": ["Mid-Atlantic Pipe Trades"], "queries": [
+  {"blank": "stake", "query": "Mid-Atlantic Pipe Trades Virginia prevailing wage data center"},
+  {"blank": "dispute", "query": "Mid-Atlantic Pipe Trades Virginia data center moratorium"}
+]},
+{"id": "funder-52858515a3", "names": ["Next 50 PAC", "Next 50 Action"], "queries": [
+  {"blank": "stake", "query": "Next 50 PAC Virginia General Assembly candidates"},
+  {"blank": "dispute", "query": "Next 50 PAC Virginia ethics complaint"},
+  {"blank": "who", "query": "Next 50 PAC donors Virginia spending"}
+]},
+{"id": "funder-8dd8b77552", "names": ["Small Business Richmond PAC"], "queries": [
+  {"blank": "stake", "query": "Small Business Richmond PAC Virginia campaign"},
+  {"blank": "dispute", "query": "Small Business Richmond Virginia complaint or investigation"},
+  {"blank": "who", "query": "Small Business Richmond PAC donors Sterling Virginia"}
+]},
+{"id": "funder-c5940bc8cc", "names": ["7-Eleven Franchisees", "NCASEF"], "queries": [
+  {"blank": "stake", "query": "7-Eleven franchisees Virginia skill games bill"},
+  {"blank": "dispute", "query": "7-Eleven franchisees Virginia skill games veto"}
+]},
+{"id": "funder-59d38a0095", "names": ["PhRMA", "Pharmaceutical Research and Manufacturers of America"], "queries": [
+  {"blank": "stake", "query": "PhRMA Virginia prescription drug affordability board"},
+  {"blank": "dispute", "query": "PhRMA Virginia drug board veto Spanberger"}
+]},
+{"id": "funder-e57c38cc49", "names": ["Unified Virginia Chiropractic Association", "ChiroPAC"], "queries": [
+  {"blank": "stake", "query": "Unified Virginia Chiropractic Association scope of practice"},
+  {"blank": "dispute", "query": "Unified Virginia Chiropractic Association Virginia opposition"}
+]},
+{"id": "funder-c252a32373", "names": ["Publix Super Markets", "Publix"], "queries": [
+  {"blank": "stake", "query": "Publix Virginia pharmacy alcohol rules legislature"},
+  {"blank": "dispute", "query": "Publix Virginia store incentives opposition"}
+]},
+{"id": "funder-7033dc3e01", "names": ["Virginia Oil and Gas Association", "VOGA"], "queries": [
+  {"blank": "stake", "query": "Virginia Oil and Gas Association General Assembly bills"},
+  {"blank": "dispute", "query": "Virginia Oil and Gas Association Appalachian Voices"}
+]},
+{"id": "funder-d06965ae8f", "names": ["Virginia Contractor Procurement Alliance"], "queries": [
+  {"blank": "stake", "query": "Virginia Contractor Procurement Alliance cooperative procurement bill"},
+  {"blank": "dispute", "query": "Virginia Contractor Procurement Alliance pay-if-paid"},
+  {"blank": "who", "query": "Virginia Contractor Procurement Alliance Jack Dyer funding"}
+]},
+{"id": "funder-6803745730", "names": ["Verano Holdings", "Verano Virginia"], "queries": [
+  {"blank": "stake", "query": "Verano Virginia adult-use cannabis conversion fee"},
+  {"blank": "dispute", "query": "Verano Virginia cannabis lawsuit or opposition"}
+]},
+{"id": "funder-b7b64ad639", "names": ["Acadia Healthcare"], "queries": [
+  {"blank": "stake", "query": "Acadia Healthcare Virginia certificate of public need"},
+  {"blank": "dispute", "query": "Acadia Healthcare Halifax County Virginia opposition"}
+]},
+{"id": "funder-03a49e0e97", "names": ["Vote Mama"], "queries": [
+  {"blank": "stake", "query": "Vote Mama Virginia childcare stipend legislature"},
+  {"blank": "dispute", "query": "Vote Mama Virginia criticism"}
+]},
+{"id": "fight-cannabis-retail", "names": [], "queries": [
+  {"blank": "own_case", "query": "Virginia retail cannabis sales legislation 2026"},
+  {"blank": "other_side", "query": "Virginia retail cannabis sales opposition"}
+]},
+{"id": "fight-copn", "names": [], "queries": [
+  {"blank": "own_case", "query": "Virginia certificate of public need hospitals supporters"},
+  {"blank": "other_side", "query": "Virginia certificate of public need repeal hospitals"}
+]},
+{"id": "fight-hb1036-sb282", "names": [], "queries": [
+  {"blank": "own_case", "query": "Virginia dental hygienists foreign-trained dentists bill 2026"},
+  {"blank": "other_side", "query": "Virginia dental hygienist licensure bill opposition 2026"}
+]},
+{"id": "fight-hb1263-sb378", "names": [], "queries": [
+  {"blank": "own_case", "query": "Virginia public employee collective bargaining bill 2026"},
+  {"blank": "other_side", "query": "Virginia collective bargaining public employees veto 2026"}
+]}
+]}

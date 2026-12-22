@@ -1,0 +1,39 @@
+{"entities": [
+{"id": "funder-6a0b9b89b2", "kind": "unclear", "industry": "unclear", "claims": [
+{"blank": "did", "text": "The state's record shows Active Ballot General Fund gave $400,000 in two gifts to two committees, 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $400,000 in 2 gifts to 2 committees, 2024 to 2026, every committee type.", "allegation": false},
+{"blank": "did", "text": "Its largest recorded gift was $350,000 to Friends Of Don Scott, a candidate committee, on 2025-10-15.", "url": "https://cfreports.elections.virginia.gov/Report/Index/466103", "quote": "To Friends Of Don Scott (Candidate Campaign Committee): $350,000 in 1 gifts, 2025-10-15 to 2025-10-15", "allegation": false}
+],
+"missing": {
+"who": "No opened page or state record says what this fund is or who runs it; the UFCW Active Ballot Club link appears only in unchecked notes, and the opened UFCW Active Ballot Club pages (FEC, Influence Watch) are about a different committee as far as the opened pages show.",
+"money": "No page or state record says who pays for this fund; the union link is only in unchecked notes.",
+"stake": "The only fight the notes name (the $15 minimum wage bills HB 1 and SB 1) is not tied to this fund by any opened page or state record; the cannabis pages name UFCW Local 400, not this fund.",
+"dispute": "No lawsuit, investigation or public fight by this fund appears in an opened page or the state record.",
+"other_side": "No opened page or state record ties this fund to a fight, so nothing on opponents is written.",
+"own_case": "No opened page quotes this fund itself; the UFCW Local 400 pages are a different organization."
+}},
+{"id": "funder-e1a43ffec0", "kind": "business", "industry": "gambling", "claims": [
+{"blank": "stake", "text": "A 2024 GGB Magazine report says a Petersburg resolution made PPE Casino Resorts Petersburg LLC, a Cordish entity, the city's official casino partner.", "url": "https://ggbmagazine.com/articles/virginia-city-formalizes-casino-partnership/", "quote": "Petersburg’s official casino partner will be PPE Casino Resorts Petersburg LLC, a Cordish entity similar to those that operate its Maryland and Pennsylvania properties.", "allegation": false},
+{"blank": "stake", "text": "In a January 14, 2026 special meeting, the Virginia Lottery Board unanimously found that PPE Casino Resorts Petersburg LLC meets the criteria for a casino operator's license.", "url": "https://townhall.virginia.gov/l/GetFile.cfm?File=meeting\\101\\42700\\Minutes_VAL_42700_v2.pdf", "quote": "PPE Casino Resorts Petersburg LLC meets the criteria for a Casino Gaming Facility", "allegation": false},
+{"blank": "money", "text": "A 2024 GGB Magazine report calls PPE Casino Resorts Petersburg LLC a Cordish entity, like the Cordish companies that run Maryland and Pennsylvania casinos.", "url": "https://ggbmagazine.com/articles/virginia-city-formalizes-casino-partnership/", "quote": "PPE Casino Resorts Petersburg LLC, a Cordish entity similar to those that operate its Maryland and Pennsylvania properties", "allegation": false},
+{"blank": "did", "text": "The state's record shows PPE Casino Resort gave $568,000 in 59 gifts to 45 committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $568,000 in 59 gifts to 45 committees, 2024 to 2026, every committee type.", "allegation": false},
+{"blank": "did", "text": "The largest recipient on the state's record is United for Virginia's Future PAC, which received $150,000 in two gifts from May to July 2026.", "url": "https://cfreports.elections.virginia.gov/Report/Index/489059", "quote": "To United for Virginia’s Future PAC (Political Action Committee): $150,000 in 2 gifts, 2026-05-18 to 2026-07-23", "allegation": false},
+{"blank": "own_case", "text": "Zed Smith, chief operating officer of The Cordish Companies, said the Live! Casino & Hotel Virginia project would create significant new jobs and economic benefits for Petersburg.", "url": "https://www.cordish.com/news/articles/20250320_-bruce-smith-enterprise-and-the-cordish-companies-break-ground-in-petersburg-virginia", "quote": "create significant new jobs, and generate millions of dollars in economic benefits for the community", "allegation": false}
+],
+"missing": {
+"dispute": "The union's threatened FOIA suit (igamingbusiness, opened 2024-04-30) was against the city over its closed-door selection of Cordish; PPE is not named as a party, so no dispute is written for this group.",
+"other_side": "No opened page names an opponent of this group; the union's criticism (igamingbusiness, opened) was aimed at the city's selection process."
+}},
+{"id": "funder-31531902cd", "kind": "association", "industry": "finance-insurance", "claims": [
+{"blank": "who", "text": "This PAC is the political action committee of the Virginia Bankers Association.", "url": "https://www.vabankers.org/vba-bankpac", "quote": "Virginia BankPAC is the Virginia Bankers Association Political Action Committee.", "allegation": false},
+{"blank": "who", "text": "In July 2024 the Virginia Bankers Association combined with the Maryland Bankers Association to form the Mid-Atlantic Bankers Association, a press release says.", "url": "https://www.mdbankers.com/", "quote": "Maryland Bankers Association (MBA) and Virginia Bankers Association (VBA) together announce the formation of the Mid-Atlantic Bankers Association", "allegation": false},
+{"blank": "stake", "text": "The Virginia Bankers Association wants a budget amendment on credit union public deposits rejected, and urged members to contact House Appropriations members.", "url": "https://mstr.app/ccc24c59-fa47-46d1-bb2a-61373ab02332", "quote": "Outreach to members on the House Appropriations Committee is especially important as they will determine whether the amendment will be included in the House budget early next month.", "allegation": false},
+{"blank": "did", "text": "The state's record shows this PAC gave $531,500 in 236 gifts to 121 committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $531,500 in 236 gifts to 121 committees, 2024 to 2026, every committee type.", "allegation": false},
+{"blank": "did", "text": "The state's record lists Commonwealth Victory Fund, a party committee, as receiving $40,000 in four gifts from June 2024 to August 2026.", "url": "https://cfreports.elections.virginia.gov/Report/Index/436553", "quote": "To Commonwealth Victory Fund (Political Party Committee): $40,000 in 4 gifts, 2024-06-04 to 2026-08-31", "allegation": false},
+{"blank": "dispute", "text": "The Virginia Bankers Association says credit unions are seeking the same public-deposit authority by amending the state budget instead of a bill.", "url": "https://mstr.app/ccc24c59-fa47-46d1-bb2a-61373ab02332", "quote": "Instead of a bill, they are attempting to change this policy by amending the Commonwealth’s budget.", "allegation": false},
+{"blank": "other_side", "text": "Its opponents, the credit unions, are again asking the General Assembly for authority to hold public deposits.", "url": "https://mstr.app/ccc24c59-fa47-46d1-bb2a-61373ab02332", "quote": "credit unions are once again asking the General Assembly for the authority to hold public deposits", "allegation": false},
+{"blank": "own_case", "text": "The BankPAC says banking is heavily regulated, so it is critical that candidates who support the banking system be elected.", "url": "https://www.vabankers.org/vba-bankpac", "quote": "Few other industries are as heavily regulated as the banking industry; therefore, it is critical that candidates who support our banking system be elected.", "allegation": false}
+],
+"missing": {
+"money": "The opened pages and state record do not say who pays for the PAC or what else it spends."
+}}
+]}

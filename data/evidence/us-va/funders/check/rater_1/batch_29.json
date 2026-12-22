@@ -1,0 +1,31 @@
+{"entities": [
+{"id": "funder-f6f1556c1e", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "partly", "why": "Describes the IAFF's censure, the national parent; nothing on the pages ties this fund to the vote itself.", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Checked the 2027 agenda PDF, VPFF pages and news for contrary evidence; the agenda's statewide bargaining goal is in its own text and nothing disputes it."}, "kind": "union", "industry": "labour-unions", "industry_why": "State affiliate of the IAFF, a firefighters' union; the fund is its political committee, so it takes the union's industry.", "missing": ["Governor's stated reasons for the veto and her amendments", "The 2021 local opt-in law and locals that already bargain", "Partisan split of the fund's recipients"]},
+{"id": "funder-fb4c92d0eb", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "partly", "why": "The Goodwin Family Holdings tie and resort ownership come only from a 2021 opponents' petition; the company's brief does not name them.", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked opened pages for contrary evidence; the Riverstone affiliation is in the company's own 2021 brief, the Goodwin link appears on the Myrtle Beach and Hunter PR pages, and none contradict it."}, "kind": "business", "industry": "real-estate", "industry_why": "Development company for a mixed-use and housing project, with a real-estate affiliate, Riverstone Properties; developers are real estate.", "missing": ["The company's response to the gifts or to criticism; none found", "What Virginians for Fair Maps is and the 2026 redistricting referendum it ran", "Outcome of the Andell West annexation request"]},
+{"id": "funder-709d639b16", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Quote shows a lower increase approved in December 2025; nothing shows the rate case itself was a December 2025 case.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "Quote shows the opposition and a lower increase; nothing shows the rate case was filed or docketed in December 2025.", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": true},
+{"n": 9, "supported": "yes", "why": "", "allegation": false},
+{"n": 10, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Checked opened pages for contrary evidence. The WHRO and factsheet pages confirm the $90 million station on an existing VNG site. The SCC approved it on March 3, 2026 (Discovery Energy page), so the August 2025 present tense is dated but not disproved."}, "kind": "business", "industry": "energy-utilities", "industry_why": "Regulated gas utility and a Southern Company Gas subsidiary, so its PAC takes its parent's energy-utilities industry.", "missing": ["The SCC's March 2026 approval and its finding that the station is needed for reliability", "Whether the SCC acted on advocates' request to investigate VNG's marketing", "Partisan split of the PAC's recipients"]}
+]}

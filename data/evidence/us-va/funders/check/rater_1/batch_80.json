@@ -1,0 +1,37 @@
+{"entities": [
+{"id": "funder-a9d6b1a8af", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false},
+{"n": 10, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "yes", "why": "Searched for disproof. The 300 MW substation at 13301 Casey Lane appears in the Woodbridge Gazette, Fox 5, TECS and DataCenterQuant pages. None dispute it."}, "kind": "business", "industry": "energy-utilities", "industry_why": "Electric distribution cooperative; its power purchases, substations and rates are energy-utilities business.", "missing": ["The Board of Supervisors still holds the final vote; the commission's approval is not a construction approval.", "Residents' objections on noise, electromagnetic fields, wetlands and buffers, and NOVEC's replies (sound study, 100-foot buffer).", "Its $122,250 in gifts to 24 committees, 2024 to 2026, which no claim mentions."]},
+{"id": "funder-050280f299", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "partly", "why": "The quote says Lucas's campaign funds paid her defense fund and firm, not that this committee paid them.", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": true},
+{"n": 7, "supported": "yes", "why": "", "allegation": true},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "The name matches the filings. The chair role is confirmed by the justice.gov, Kaer News and Bacon's Rebellion pages. No page disputes the naming or the chair role."}, "kind": "party or candidate group", "industry": "party-candidate", "industry_why": "A candidate's own campaign committee, named for Sen. Lucas; such committees get no industry.", "missing": ["Lucas's denial: she calls the case political intimidation, her lawyer calls it politically motivated, and an indictment is only an allegation.", "Who funds it: Comstock Hospitality gave $200,000 and three gaming firms gave $315,000 combined; Dominion Energy's PAC gave $605,459.", "Its $285,000 gift to Lucas-Burke for Portsmouth Mayor, a daughter named in the indictment's press release."]},
+{"id": "funder-a7358fed8e", "claims": [
+{"n": 1, "supported": "partly", "why": "Quote is about the merged Virginia and DC legislative boards, not this PAC; the source is a February 2025 article.", "allegation": false},
+{"n": 2, "supported": "partly", "why": "The law covers freight trains (page: 'transporting freight'); the sentence says 'on trains', a wider scope.", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Record shows HB25 became law April 13, 2026; no page names HB25 as SMART's bill, and SB191 with the same title also passed.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false},
+{"n": 10, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "The union's fight and the April 13, 2026 signing are confirmed by SMART pages and the state record. But the law covers only freight trains, which the sentence drops."}, "kind": "union", "industry": "labour-unions", "industry_why": "PAC of SMART-TD, a rail labour union; a union's PAC takes the union's industry.", "missing": ["The PAC's $26,000 in gifts to Spanberger for Governor, the governor who signed the bill; no claim mentions it.", "The partisan split: in 2022 Democratic candidates got $532,800 of the PAC's $607,700 in federal gifts (InfluenceWatch).", "The railroads' reasons for opposing mandated crew sizes; the pages give only the AAR's opposition, not its argument."]}
+]}

@@ -1,0 +1,12 @@
+{"entities": [
+{"id": "fight-hb25-sb191", "names": [], "queries": [{"blank": "own_case", "query": "Virginia train crew safety bill unions support 2026"}, {"blank": "other_side", "query": "Virginia railroads oppose minimum train crew law"}]},
+{"id": "fight-hb277", "names": [], "queries": [{"blank": "own_case", "query": "Virginia wireless towers zoning bill 2026 cell sites"}, {"blank": "other_side", "query": "Virginia localities oppose cell tower zoning bill"}]},
+{"id": "fight-hb483-sb271", "names": [], "queries": [{"blank": "own_case", "query": "Virginia prescription drug cost board bill 2026"}, {"blank": "other_side", "query": "Virginia drugmakers oppose prescription drug price board"}]},
+{"id": "fight-hb601-sb301", "names": [], "queries": [{"blank": "own_case", "query": "Virginia wage garnishment protected bank account bill 2026"}, {"blank": "other_side", "query": "Virginia creditors oppose garnishment exemption bill 2026"}]},
+{"id": "fight-hb605", "names": [], "queries": [{"blank": "own_case", "query": "Virginia nursing home staffing workforce study 2026"}, {"blank": "other_side", "query": "Virginia nursing home staffing study opposition 2026"}]},
+{"id": "fight-hb655-sb346", "names": [], "queries": [{"blank": "own_case", "query": "Virginia manufactured housing zoning bill 2026 affordable"}, {"blank": "other_side", "query": "Virginia localities oppose manufactured home zoning bill"}]},
+{"id": "fight-minimum-wage", "names": [], "queries": [{"blank": "own_case", "query": "Virginia fifteen dollar minimum wage push 2026"}, {"blank": "other_side", "query": "Virginia business groups oppose minimum wage hike"}]},
+{"id": "fight-redistricting", "names": [], "queries": [{"blank": "own_case", "query": "Virginia redistricting amendment voters 2026 referendum"}, {"blank": "other_side", "query": "Virginia Republicans oppose redistricting amendment 2026"}]},
+{"id": "fight-right-to-work", "names": [], "queries": [{"blank": "own_case", "query": "Virginia right-to-work repeal unions push 2026"}, {"blank": "other_side", "query": "Virginia business groups oppose right-to-work repeal"}]},
+{"id": "fight-sb536", "names": [], "queries": [{"blank": "own_case", "query": "Virginia medical malpractice disclosure bill 2026 patients"}, {"blank": "other_side", "query": "Virginia doctors hospitals oppose malpractice disclosure bill"}]}
+]}

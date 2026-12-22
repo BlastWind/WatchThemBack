@@ -1,0 +1,34 @@
+{"entities": [
+{"id": "funder-31531902cd", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "yes", "why": "Searched all pages for disproof. The VBA alert page headline and body call for opposing the credit union amendment and contacting appropriators; no page shows the association backing the amendment."}, "kind": "association", "industry": "finance-insurance", "industry_why": "Trade association of Virginia banks; its state PAC is the banking industry's political arm.", "missing": ["Credit unions' side of the public-deposit budget amendment and its outcome", "Which House Appropriations members received the PAC's gifts, if any, and when", "How the 2024 merger with the Maryland association changes or does not change the PAC"]},
+{"id": "funder-ec3d4857c4", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": true},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Searched for disproof. The Oct 2026 Virginia Free Press page reports a stipulated settlement, joined by SCC staff, that drops the residential base-rate rise to under $1 a month, so the $61.4M is no longer the operative ask; SCC ruling still pending."}, "kind": "business", "industry": "energy-utilities", "industry_why": "Corporate PAC of American Electric Power, an Ohio utility holding company; its Virginia subsidiary Appalachian Power is an electric utility.", "missing": ["Status of the 2026 rate case: the stipulated settlement cutting the residential increase, pending SCC decision", "AEP's position that securitization savings reduced customer bills and its support for the 2025 law", "Who paid the $725,000 transfer into the committee, which the state record does not name"]},
+{"id": "funder-9f5a1ea658", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "yes", "why": "Searched for disproof. The Nov 2026 release matches; the 2025 Hare statements and the 2025 lawsuit coverage point the same way; no page shows the group opposing funding conditions."}, "kind": "association", "industry": "health", "industry_why": "Trade association of nursing homes and long-term care providers; its PAC carries the health care industry's interest.", "missing": ["The state's view: the Youngkin veto rationale on quality and the Spanberger administration's stance on a staffing standard", "The group's 2024 Legislative Champion honour for Del. Mark Sickles, who received $35,000 from the PAC", "The 2026 state study ranking Virginia 42nd for staffing and proposing a 2029 minimum, and the group's response to it"]}
+]}

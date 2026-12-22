@@ -1,0 +1,26 @@
+{"entities": [
+{"id": "va-member-S0115", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Lashrecse Aird won the June 2023 Democratic primary, defeating Joe Morrissey.", "url": "https://www.blackenterprise.com/pro-choice-lashrecse-aird-virginia-democratic-primary-race/", "quote": "Lashrecse Aird triumphed in Virginia’s Democratic primary race on June 20, HuffPost reported. Aird’s Democratic opponent was Joe Morrissey, who is anti-abortion.", "allegation": false}
+],
+"missing": {"news": "Only one opened page is a news report about her (a 2023 primary story). The press releases and campaign updates on her own site, the award page, the advocacy scorecard and the biography are not journalism. Follow-up search below."},
+"followups": [
+{"blank": "news", "query": "Senator Lashrecse Aird Petersburg Senate District 13", "why": "Find 2025 and 2026 news reports on her work as a state senator, such as her child care bill SB3, the cannabis retail bill, or data center legislation, rather than the 2023 campaign."}
+]},
+{"id": "va-member-S0116", "claims": [],
+"missing": {"news": "Only one opened page is a news report that names her as a Senate member (WHRO, January 2025), and it quotes her only briefly. The biography and directory pages are not journalism, and the WVTF Brunswick stew story mentions her only in a photo."},
+"followups": [
+{"blank": "news", "query": "Senator Emily Jordan Brunswick Isle of Wight", "why": "Find 2025 and 2026 news reports on her Senate District 17 bills or committee work, to find coverage where she is the subject rather than a photo or quote."}
+]},
+{"id": "va-member-S0117", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that the General Assembly passed Carroll Foy’s SB28, giving live-in domestic workers overtime pay.", "url": "https://vadogwood.com/news/politics/virginia-general-assembly-passes-overtime-pay-for-live-in-nannies-housekeepers/", "quote": "State Sen. Jennifer Carroll Foy (D-Woodbridge) introduced SB28, which passed out of the Senate before crossing over to the House.", "allegation": false},
+{"blank": "news", "about": "mentioned", "text": "Reports that Carroll Foy, a former delegate, announced a 2022 campaign for the 33rd Senate District against Hala Ayala.", "url": "https://www.washingtoninformer.com/hala-ayala-announces-virginia-state-senate-campaign/", "quote": "Ayala will be running against former Prince William County Del. Jennifer Carroll Foy, who announced her own campaign for the 33rd in January.", "allegation": false}
+],
+"missing": {},
+"followups": []},
+{"id": "va-member-S0118", "claims": [],
+"missing": {"news": "None of the opened pages is a news report: the only one is a biography site. The search previews lead to news on her bills, but they were not opened."},
+"followups": [
+{"blank": "news", "query": "Senator Christie New Craig Chesapeake Senate bill", "why": "Find 2025 and 2026 news reports on her 19th District Senate bills, such as the probation reform bill SB936, rather than school board or namesake coverage."},
+{"blank": "news", "query": "Christie New Craig Chesapeake probation reform bill", "why": "Find news reports that name her as the sponsor or a speaker on probation reform, which had bipartisan votes in the Senate."}
+]}
+]}

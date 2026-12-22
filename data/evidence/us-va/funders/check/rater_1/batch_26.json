@@ -1,0 +1,55 @@
+{"entities": [
+{"id": "funder-342bbd72af",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": true},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false},
+  {"n": 10, "supported": "yes", "why": "", "allegation": true}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Looked for any page disputing the board support; InfluenceWatch's quote and Freedom Virginia's own 2026 scorecard and homepage are consistent with it. Nothing contradicts it."},
+ "kind": "cause group",
+ "industry": "multi-issue",
+ "industry_why": "Non-partisan-by-its-account 501(c)(4) advocacy on health, paid leave, taxes, energy and housing; no single issue entry fits.",
+ "missing": ["Party split of its 2024 to 2026 gifts, which the claims do not describe", "Pharmaceutical and benefit-manager opposition to prescription drug boards, beyond the governor's statement", "Freedom Virginia's own non-partisan description set against the Clean Virginia Fund money it received"]
+},
+{"id": "funder-c58d43d344",
+ "claims": [
+  {"n": 1, "supported": "partly", "why": "Quote shows Dunn is VDA's CEO; that this PAC serves the VDA is not in the quote.", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false},
+  {"n": 10, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "Looked for any page saying the VDA did not seek the bills; the WHRO, ADA and VDA pages all say they were introduced at VDA's request and were a priority. Nothing contradicts it."},
+ "kind": "association",
+ "industry": "health",
+ "industry_why": "PAC of the Virginia Dental Association; dentists are health practitioners and their associations fall under health.",
+ "missing": ["Timing of $5,000 gifts to Lamont Bagby and Luke Torian within 120 days of their votes on these bills, with the state's note that no cause is shown", "Party split of its giving and its largest individual givers, which the claims omit", "Hygienist and ADHA safety objections on the merits, and the VDA's reply beyond press statements"]
+},
+{"id": "funder-ec447107a0",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": true}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "No stake claim exists, so claim 1 was checked. Punchbowl's description is quoted and no page contradicts it; no page places the company outside Virginia."},
+ "kind": "business",
+ "industry": "finance-insurance",
+ "industry_why": "Credit card bank and lender; banks and lenders fall under finance and insurance.",
+ "missing": ["The 2025 CFPB suit over the same 360 Savings rate, dropped shortly after, and the bank's move of accounts to the higher rate", "Its giving split between Democratic and Republican committees, which the claims do not describe", "Its lobbying spending and stance on the 2026 garnishment bills HB601 and SB301, both of which became law"]
+}
+]}

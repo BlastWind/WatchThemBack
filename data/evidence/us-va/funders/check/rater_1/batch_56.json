@@ -1,0 +1,25 @@
+{"entities": [
+{"id": "funder-78027c548e", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The WHRO article quotes Patel as the PAC's treasurer; no other page or record names a different treasurer or contradicts him."}, "kind": "cause group", "industry": "gambling", "industry_why": "Funded by skill-game makers, distributors and gas stations that host the machines; the PAC exists to legalize skill games.", "missing": ["Governor Spanberger's April 2026 veto of SB661 and her stated reasons: oversight gaps and machines concentrated in lower-income areas", "The industry case for SB661: a state-regulated, taxed market with local opt-out and a 25,000-machine cap", "Patel's 2024 remark that nobody should operate skill games, and any later reply from the PAC or its treasurer"]},
+{"id": "funder-22ab61f814", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "Quote shows the FTC settled with CVS Health's Caremark unit, a subsidiary; the filing entity itself is not named as a party to that case.", "allegation": true},
+{"n": 7, "supported": "partly", "why": "Quote shows Virginia named CVS Caremark, a subsidiary, as a defendant in a suit; the filing entity is not named and no outcome is shown.", "allegation": true},
+{"n": 8, "supported": "partly", "why": "Quote is the Attorney General's theory about pharmacy benefit managers generally; that is wider than CVS, which is named only as a defendant.", "allegation": true},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The claim repeats CVS's own published policy statement; no page or record contradicts that the CEO and Board set its political policy."}, "kind": "business", "industry": "health", "industry_why": "Parent of CVS Pharmacy, the Caremark drug benefit manager and the Aetna health insurer; health care is its core business.", "missing": ["CVS's stated view that drugmakers set insulin prices, from its 2024 response to the Philadelphia suit", "SB669, the 2026 PBM law passed 40-0 and 98-0 and signed March 31, 2026, and CVS's position on it", "Critics' view of the FTC deal: no fines or admission of wrongdoing, and rebate models that critics say inflate list prices"]},
+{"id": "funder-a18397e361", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The Fairfax record's owner line matches the funder's name and the firm's Suite 202 address; the CAG Group and CAG LLC namesakes are unrelated and do not contradict it."}, "kind": "unclear", "industry": "unclear", "industry_why": "The name does not say what Team CAG does; a care-of link to a law firm's address does not show its business.", "missing": ["Who owns or runs Team CAG LLC; the record gives no officers or business purpose", "Any reply from Kelly Guzzo, Surovell or Friends of Marcus Simon about the gifts or the property link", "Whether the gifts were tied to any bill or vote; no claim or page connects them"]}
+]}

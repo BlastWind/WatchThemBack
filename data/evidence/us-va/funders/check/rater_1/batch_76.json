@@ -1,0 +1,45 @@
+{"entities": [
+{"id": "funder-1727d0d959",
+ "claims": [
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "partly", "why": "The 15 listed committees are shown but 27 more are not; 'largest' rests on the list's order, and the quote does not say it.", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Checked the state's totals and recipient lines and the opened pages; nothing contradicts the $79,205 total or the Miyares gifts."},
+ "kind": "business",
+ "industry": "law-lobbying",
+ "industry_why": "Richmond law firm that represents localities and utilities; law firms fall under law-lobbying.",
+ "missing": ["Which clients the firm represents, especially utilities; the search previews mention this but no opened page confirms it", "Any response from the firm or its lawyers to the giving", "Whether the gifts came from the firm itself or from individual lawyers"]
+},
+{"id": "funder-5a41794ee8",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "partly", "why": "'September 2024' is inferred from 'last month' in an article dated 2024-10-27; the quote gives no month.", "allegation": false},
+  {"n": 4, "supported": "partly", "why": "Drops the source's 'demonstrate a commitment to' qualifier, so the sentence describes candidates as already leading with empathy.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "Checked the two Virginia filing lines ($40,000 + $15,000 = $55,000) against the total; no opened page contradicts them."},
+ "kind": "party or candidate group",
+ "industry": "party-candidate",
+ "industry_why": "Leadership PAC of Kentucky Governor Andy Beshear, per its site and the 2024 news report; leadership PACs are party-candidate.",
+ "missing": ["The 2024 article's finding that only about 14% of the PAC's spending went to other candidates, the rest to operating costs", "The PAC's own account of how it chooses candidates and how much it gives in Virginia versus other states", "Whether the Chavez family and other large donors gave to this PAC or to Beshear's other committees"]
+},
+{"id": "funder-5b2f4963b2",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "partly", "why": "The page reports the governor's claim about mayors' concerns and calls it bad faith; the sentence presents the concerns as the union's own statement.", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "Checked the vetoed HB1263/SB378 record and the ATU release; no page disproves that the bill would cover over 1,000 transit workers, though only the union states that figure."},
+ "kind": "union",
+ "industry": "labour-unions",
+ "industry_why": "Political committee of the Amalgamated Transit Union, so it takes the union's labour-unions industry.",
+ "missing": ["The governor's stated reasons for the veto and for her substitute bill, including the board and arbitration changes", "The bill's estimated cost, which Reason puts at $50 million a year for the state", "That most of the gifts came in September 2025, before the bill's 2026 votes"]
+}
+]}

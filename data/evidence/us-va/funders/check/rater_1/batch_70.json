@@ -1,0 +1,19 @@
+{"entities": [
+{"id": "funder-5227a8a0ea", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Checked the rate PDF, CareFirst's rate page and other opened pages; none contradicts the 19.8% request. The PDF is the 2026 plan-year filing, which the claim leaves undated."}, "kind": "business", "industry": "health", "industry_why": "Health insurer (CareFirst BlueCross BlueShield and BlueChoice plans); health insurers belong under health.", "missing": ["Whether Virginia regulators approved, cut or rejected the 19.8% BlueChoice request, and when", "CareFirst's stated reasons in its filing, including a 134.2% BlueChoice loss ratio for 2024", "Why CareFirst gives to politicians, and any response from CareFirst to its giving record"]},
+{"id": "funder-6926e147f0", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked the opened statement of organization and the state's totals; nothing contradicts the 91 gifts to 65 committees."}, "kind": "business", "industry": "real-estate", "industry_why": "State record ties the PAC to Seminole Trail Management LLC, labelled Real Estate; a company PAC takes its parent's industry.", "missing": ["Seminole Trail Management LLC, the PAC's sponsor and largest giver at $280,000, which the claims never name", "Any statement from the sponsor or PAC explaining the giving or the company's business", "Context on the sponsor's own business and any response to it, which the file does not contain"]},
+{"id": "funder-f08f5bceec", "claims": [
+{"n": 1, "supported": "partly", "why": "Quote shows Republic Services, Inc. defined as the judgment's defendant, not what the case concerned; the sentence leaves that out.", "allegation": true},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked the judgment excerpt, the state's name list and other opened pages; nothing contradicts that Republic Services, Inc. is the defendant or that Awin files under its names. The case subject is not shown."}, "kind": "business", "industry": "business-professional", "industry_why": "Parent Republic Services is a waste-collection and landfill company; no list entry fits it, so the business fallback applies.", "missing": ["What the federal final judgment (case 1:21-cv-00883) concerned, and its outcome", "A 2026 Clean Water Act penalty of $9.2 million against a Republic Services subsidiary in Pennsylvania, shown on an opened page but not in the claims", "Republic Services' response to the judgment, the penalty or the giving record"]}
+]}

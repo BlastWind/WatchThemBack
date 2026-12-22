@@ -1,0 +1,25 @@
+{"entities": [
+{"id": "va-member-S0124", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Pekarsky introduced SB 1031 to end the religious exemption for homeschooling, which homeschool advocates oppose.", "url": "https://washingtonstand.com/news/homeschooling-advocates-decry-virginia-bill-targeting-religious-parents", "quote": "The bill, known as SB 1031, was introduced last week by Virginia Senator Stella Pekarsky (D) and calls for an end to a state statute that provides a religious exemption for homeschooling families so that they can opt their child out of public school assessments.", "allegation": false}
+],
+"missing": {"news": "Only one article from the pages opened holds up. The other opened pages were campaign pages, a compliance vendor page, or a duplicate of the same SB 1031 story."},
+"followups": [{"blank": "news", "query": "Pekarsky student cell phone ban bill Fairfax", "why": "Should find the April 2026 FFXnow story on her student cell phone bill, which was only a search preview, rather than a namesake."}]},
+{"id": "va-member-S0125", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Perry introduced legislation for a three-year statewide moratorium on new data center approvals.", "url": "https://telecomgazette.com/articles/virginia-senator-proposes-three-year-statewide-data-center-moratorium-863871a7", "quote": "State Sen. Russet Perry, a Democrat representing Loudoun County, has introduced legislation that would impose a three-year statewide moratorium on new data center approvals", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports that Perry cast the decisive vote that defeated SB 1190, a 2025 solar bill, and explains her reasons for opposing it.", "url": "https://cardinalnews.org/2025/02/20/meet-the-senator-from-data-center-alley-who-stood-up-for-rural-virginia/", "quote": "Before I explain how state Sen. Russet Perry, D-Loudoun County, came to cast the unexpected vote that killed what many rural localities feared would lead to the state overriding their local zoning decisions on solar projects", "allegation": false}
+],
+"missing": {},
+"followups": []},
+{"id": "va-member-S0126", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Roem has pushed FOIA reform since 2018 and reintroduced a bill to cap public records fees for the 2026 session.", "url": "https://www.newsfromthestates.com/article/push-rein-virginia-foia-costs-heads-back-general-assembly", "quote": "Since her first year in office in 2018, Roem has made FOIA reform a legislative priority, reintroducing the same core proposal multiple times.", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports that Roem introduced SB 4 to require all public schools to join the federal school lunch and breakfast programs.", "url": "https://www.virginiascope.com/free-school-breakfast-bill-garners-bipartisan-support-in-senate/", "quote": "Senate Bill 4 introduced by Sen. Danica Roem, D-Prince William, would require every public elementary and secondary school to participate in the National School Lunch Program and the federal School Breakfast Program.", "allegation": false}
+],
+"missing": {},
+"followups": []},
+{"id": "va-member-S0127", "claims": [
+{"blank": "news", "about": "mentioned", "text": "Salim, a state senator, said his immigration bills SB351, SB352 and SB783 had passed the General Assembly.", "url": "https://www.whro.org/virginia-government/2026-03-24/general-assembly-sends-slate-of-immigration-bills-to-spanbergers-desk", "quote": "Salim added that his bills — SB351, SB352 and SB783 — sent a strong message:", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Reports that Governor Spanberger signed SB749, a bill Salim sponsored that bans sale and manufacture of certain firearms and large-capacity magazines.", "url": "https://thepostmillennial.com/news/virginia-state-senator-from-bangladesh-sponsored-anti-2a-gun-bill-signed-by-abigail-spanberger", "quote": "The legislation was sponsored by state Senator Saddam Azlan Salim, a naturalized US citizen originally from Bangladesh.", "allegation": false}
+],
+"missing": {},
+"followups": []}
+]}

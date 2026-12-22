@@ -1,0 +1,58 @@
+{"entities": [
+{"id": "funder-0155d47326",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Looked for disproof. The GovTribe award page matches the amount and effective date, and no other opened page contradicts it."},
+ "kind": "business",
+ "industry": "construction",
+ "industry_why": "Specialty contractor that installs security systems and fences for sites (Procore listing, company about page); no page shows defense work as its main business.",
+ "missing": [
+  "The company's or Scott Wray's response to the contract award and to the candidate gifts",
+  "The 2017 Graham civil-rights employment suit, an opened page, which the claims leave out",
+  "The job-listing description is the company's own recruiting copy, not an independent account"
+ ]
+},
+{"id": "funder-26f923911e",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 1, "stands": "yes", "why": "Looked for disproof. No page was opened; the search previews show federal and other Virginia donations, which do not contradict this state-record gift."},
+ "kind": "business",
+ "industry": "unclear",
+ "industry_why": "Only the name 'Developments Co., LLC' hints at a business; no opened page says what it does, so it could be real estate or something else.",
+ "missing": [
+  "What the company does and who runs it, since no page about it was opened",
+  "Any response from the company or the Miyares committee about the gifts",
+  "Where the company is based and whether it has any Virginia projects"
+ ]
+},
+{"id": "funder-372825de02",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "partly", "why": "The quote's 'we' means conservatives or Republicans generally, not this group; the sentence assigns the group that plan.", "allegation": false},
+  {"n": 4, "supported": "partly", "why": "The claim implies the gift went to the Project; Truthout (2022) says DonorsTrust steered the 2020 $125,000 to the American Culture Foundation.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false},
+  {"n": 8, "supported": "yes", "why": "", "allegation": false},
+  {"n": 9, "supported": "yes", "why": "", "allegation": false},
+  {"n": 10, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "weakened", "why": "Looked for disproof. Nothing shows Tillman did not say it, but his 'we' means conservatives in general, so the group-specific plan the sentence describes is not shown."},
+ "kind": "cause group",
+ "industry": "multi-issue",
+ "industry_why": "Advocacy nonprofit on voter outreach and freedom issues that backs candidates; it is not a party, caucus or candidate committee.",
+ "missing": [
+  "The group's or Tillman's answer to the 2021 fundraising proposal and to the dark-money criticism",
+  "Its $3.5 million 2024 grant from Restoration of America, the largest grant in InfluenceWatch's table, which the claims omit",
+  "Its 2024 revenue of about $4.0 million, up from $1.5 million in 2023, and its ties to Tillman's other groups"
+ ]
+}
+]}

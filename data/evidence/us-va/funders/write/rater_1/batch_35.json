@@ -1,0 +1,54 @@
+{"entities": [
+{"id": "funder-4516a00469", "kind": "business", "industry": "alcohol",
+ "claims": [
+  {"blank": "who", "text": "Premium Distributors of Virginia is a beverage distributor that joined Reyes Beverage Group in 1988 and runs two facilities in Chantilly and Richmond.", "url": "https://premiumdistributorsofva.com/", "quote": "Premium Distributors of Virginia joined Reyes Beverage Group in 1988 and operates from two facilities in Chantilly and Richmond.", "allegation": false},
+  {"blank": "did", "text": "Virginia's campaign finance records show Premium Distributors of Virginia gave $762,685 in 119 gifts to 64 committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $762,685 in 119 gifts to 64 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Virginia's campaign finance records show Premium Distributors of Virginia gave $475,685 in 12 gifts to the Virginia Beer Wholesalers Association PAC, 2024-01-15 to 2026-10-05.", "url": "https://cfreports.elections.virginia.gov/Report/Index/434783", "quote": "To Virginia Beer Wholesalers Association Political Action Committee (Political Action Committee): $475,685 in 12 gifts, 2024-01-15 to 2026-10-05", "allegation": false}
+ ],
+ "missing": {
+  "stake": "Opened pages describe the company's business, not what it wants from Virginia; HB 384 is named only in the record's bill list, with no page tying the company to it.",
+  "money": "No opened page says who pays for the company or what it spends besides gifts.",
+  "dispute": "No lawsuit, investigation or settlement appears in the opened pages or the state's record.",
+  "other_side": "No opened page names opponents of this company.",
+  "own_case": "The company's own site describes its business and awards but argues no policy position."
+ },
+ "followups": [
+  {"blank": "stake", "query": "Premium Distributors of Virginia HB 384 2026 alcohol bill", "why": "stake is empty; HB384 (2026) is named in the record but no opened page ties the company to it"}
+ ]
+},
+{"id": "funder-78927a8b6e", "kind": "association", "industry": "health",
+ "claims": [
+  {"blank": "who", "text": "The Medical Society of Virginia, which represents doctors, is the association this political committee is named for.", "url": "https://www.wtvr.com/news/local-news/virginia-medical-malpractice-cap-march-6-2026", "quote": "Scott Johnson, a lobbyist for the Medical Society of Virginia, which represents doctors, told delegates", "allegation": false},
+  {"blank": "stake", "text": "The Medical Society of Virginia, the association this PAC is named for, says its mission is to preserve Virginia's medical malpractice cap.", "url": "https://www.msv.org/blog/news/rushing-medical-malpractice-legislation-could-have-unintended-consequences/", "quote": "MSV’s guiding mission is to preserve a medical malpractice cap that protects both patients and clinicians, and to reduce harm in a rapidly changing environment.", "allegation": false},
+  {"blank": "stake", "text": "SB 536 (2026), a medical malpractice bill the Medical Society publicly weighed in on, became law on 2026-04-22.", "url": "https://lis.virginia.gov/bill-details/20261/SB536", "quote": "SB536 (2026): how it ended: became law, 2026-04-22", "allegation": false},
+  {"blank": "did", "text": "Virginia's campaign finance records show the PAC gave $199,000 in 98 gifts to 48 committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $199,000 in 98 gifts to 48 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "The PAC's largest recorded recipient was the Abigail Spanberger Inaugural Committee, which received $29,500 in 3 gifts on 2025-11-20.", "url": "https://cfreports.elections.virginia.gov/Report/Index/483312", "quote": "To Abigail Spanberger Inaugural Committee (Inaugural Committee): $29,500 in 3 gifts, 2025-11-20 to 2025-11-20", "allegation": false},
+  {"blank": "other_side", "text": "The MPL Association, speaking for the MPL insurance industry, said in March 2026 it would strongly oppose the new bill on Virginia's malpractice cap.", "url": "https://www.mplassociation.org/Web/Resources/News/New_Bill_Threatens_to_Double_Virginia_Medical_Liability_Cap_to_6_Million.aspx", "quote": "We will express strong opposition on behalf of the MPL industry and coordinate broad efforts to push back against the personal injury bar", "allegation": false},
+  {"blank": "own_case", "text": "The Medical Society asks lawmakers to postpone SB 536 for this year and study it while they are out of session.", "url": "https://www.msv.org/blog/news/rushing-medical-malpractice-legislation-could-have-unintended-consequences/", "quote": "We have respectfully asked that the proposed legislation be postponed for this year, and studied while the Legislators are of out of session to work through the complexities.", "allegation": false}
+ ],
+ "missing": {
+  "money": "No opened page says who funds this PAC; the record's largest-donor list has no web address to cite.",
+  "dispute": "No lawsuit, investigation or settlement involving the PAC appears in the opened pages; the bill fight is under stake and other_side."
+ },
+ "followups": [
+  {"blank": "money", "query": "Medical Society of Virginia PAC top donors Privia Medical Group", "why": "money is empty; the record's donor list has no web address, so a page naming its donors is needed"}
+ ]
+},
+{"id": "funder-8404209be7", "kind": "business", "industry": "law-lobbying",
+ "claims": [
+  {"blank": "who", "text": "Allen, Allen, Allen & Allen, a plaintiffs' personal injury law firm, was founded in 1910 and is one of Virginia's oldest such firms, a legal directory says.", "url": "https://www.1to1legal.com/law-office/www.allenandallen.com/", "quote": "Founded in 1910, the Allen & Allen law firm is one of the oldest, largest and most experienced plaintiff's personal injury firms in Virginia and the United States.", "allegation": false},
+  {"blank": "stake", "text": "Allen, Allen, Allen & Allen, a firm that takes medical malpractice cases, stands to gain or lose from Virginia's limits on what injured patients can recover.", "url": "https://www.allenandallen.com/fredericksburg-medical-malpractice-lawyer/", "quote": "People who suffer injuries or lose someone they love because of medical negligence often need strong legal representation to understand what happened and to pursue the full compensation the law allows.", "allegation": false},
+  {"blank": "did", "text": "Virginia's campaign finance records show the firm gave $218,600 in 77 gifts to 44 committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $218,600 in 77 gifts to 44 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "The firm gave $20,000 in 3 gifts to Jay Jones for Virginia, between 2024-09-26 and 2025-09-19, per the state's campaign finance records.", "url": "https://cfreports.elections.virginia.gov/Report/Index/461231", "quote": "To Jay Jones for Virginia (Candidate Campaign Committee): $20,000 in 3 gifts, 2024-09-26 to 2025-09-19", "allegation": false}
+ ],
+ "missing": {
+  "money": "No opened page reports who pays for the firm or what it spends besides gifts.",
+  "dispute": "No lawsuit, investigation, settlement or public fight involving the firm appears in the opened pages.",
+  "other_side": "No opened page ties the firm by name to a bill fight, so no opponents can be named.",
+  "own_case": "The firm's own pages describe its lawyers and awards but make no argument on Virginia policy."
+ },
+ "followups": [
+  {"blank": "other_side", "query": "Allen Allen Allen Allen SB 536 2026 malpractice cap", "why": "other_side and the SB536 fight are empty; need a page naming the firm in the SB536 fight"}
+ ]
+}
+]}

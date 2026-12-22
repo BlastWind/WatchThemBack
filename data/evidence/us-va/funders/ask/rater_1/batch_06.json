@@ -1,0 +1,79 @@
+{"entities": [
+{"id": "funder-18946d939a", "names": ["Jushi Holdings", "Beyond Hello"], "queries": [
+{"blank": "stake", "query": "Jushi Holdings Virginia adult-use retail cannabis legislation"},
+{"blank": "dispute", "query": "Jushi Holdings sues DoorDash Total Wine Virginia hemp"}]},
+{"id": "funder-dee672292e", "names": ["Virginia Association of Nurse Anesthesiology", "Virginia Association of Nurse Anesthetists"], "queries": [
+{"blank": "stake", "query": "Virginia Association of Nurse Anesthesiology supervision bill General Assembly"},
+{"blank": "dispute", "query": "Virginia nurse anesthetists anesthesiologist assistant law opposition"}]},
+{"id": "funder-9056d83413", "names": ["Anheuser-Busch", "Anheuser-Busch InBev"], "queries": [
+{"blank": "stake", "query": "Anheuser-Busch Virginia lookalike beverage bill General Assembly"},
+{"blank": "dispute", "query": "Anheuser-Busch Virginia criticism hemp THC drinks"}]},
+{"id": "funder-dcee259820", "names": ["New Virginia Majority"], "queries": [
+{"blank": "stake", "query": "New Virginia Majority minimum wage paid sick leave bills"},
+{"blank": "dispute", "query": "New Virginia Majority rent stabilization bills opposition Virginia"},
+{"blank": "who", "query": "New Virginia Majority donors funding Virginia"}]},
+{"id": "funder-335fab9075", "names": ["Virginia Farm Bureau Federation", "Virginia Farm Bureau"], "queries": [
+{"blank": "stake", "query": "Virginia Farm Bureau solar county zoning agrivoltaics bill"},
+{"blank": "dispute", "query": "Virginia Farm Bureau solar opposition counties local control"}]},
+{"id": "funder-94eccc1069", "names": ["JanePAC", "Jane Fonda Climate"], "queries": [
+{"blank": "stake", "query": "Jane Fonda Virginia Clean Economy Act legislature candidates"},
+{"blank": "dispute", "query": "Jane Fonda Climate PAC Virginia campaign criticism electricity bills"}]},
+{"id": "funder-8ce6eb072d", "names": ["Indian American Impact", "Indian American Impact Fund"], "queries": [
+{"blank": "stake", "query": "Indian American Impact Virginia candidates Subramanyam Hashmi endorsements"},
+{"blank": "dispute", "query": "Indian American Impact Virginia primary outside spending criticism"}]},
+{"id": "funder-6d95292df4", "names": ["Virginia Transportation Construction Alliance", "Virginians for Better Transportation"], "queries": [
+{"blank": "stake", "query": "Virginia Transportation Construction Alliance Commonwealth Transportation Fund bill"},
+{"blank": "dispute", "query": "Virginians for Better Transportation Virginia criticism project labor agreements"}]},
+{"id": "funder-04b9087b78", "names": ["National Democratic Redistricting Committee"], "queries": [
+{"blank": "stake", "query": "National Democratic Redistricting Committee Virginia redistricting amendment referendum"},
+{"blank": "dispute", "query": "National Democratic Redistricting Committee Virginia Supreme Court ruling"}]},
+{"id": "funder-ad01f3378a", "names": ["National Education Association", "NEA Fund"], "queries": [
+{"blank": "stake", "query": "National Education Association Virginia collective bargaining bill teachers"},
+{"blank": "dispute", "query": "National Education Association Virginia Spanberger veto voucher tax credit"}]},
+{"id": "funder-edd95830e9", "names": ["Virginia Sheriffs Association"], "queries": [
+{"blank": "stake", "query": "Virginia Sheriffs Association Compensation Board deputy pay bill"},
+{"blank": "dispute", "query": "Virginia Sheriffs Association jail overdose veto HB 161 criticism"}]},
+{"id": "funder-44b66994ff", "names": ["McGuireWoods Consulting", "McGuireWoods"], "queries": [
+{"blank": "stake", "query": "McGuireWoods Consulting Virginia Medicaid COPN bill lobbying"},
+{"blank": "dispute", "query": "McGuireWoods Consulting Virginia lobbying criticism"}]},
+{"id": "funder-089995c916", "names": ["Elevance Health", "Anthem Blue Cross Blue Shield"], "queries": [
+{"blank": "stake", "query": "Elevance Health Virginia Medicaid managed care pharmacy benefit bill"},
+{"blank": "dispute", "query": "Anthem Bon Secours Virginia lawsuit hospital claims"}]},
+{"id": "funder-1ce7c10ead", "names": ["United Company Bristol", "Hard Rock Bristol"], "queries": [
+{"blank": "stake", "query": "Hard Rock Bristol casino Virginia gaming legislation"},
+{"blank": "dispute", "query": "Bristol casino revenue share Virginia counties dispute"}]},
+{"id": "funder-864a276e26", "names": ["Defend Virginia", "Jay Jones PAC"], "queries": [
+{"blank": "stake", "query": "Jay Jones attorney general Kalshi Las Vegas Sands Virginia"},
+{"blank": "dispute", "query": "Defend Virginia PAC Jay Jones criticism donations Virginia"}]},
+{"id": "funder-335c44ec74", "names": ["Accel Entertainment"], "queries": [
+{"blank": "stake", "query": "Accel Entertainment Virginia skill games bill video gaming terminals"},
+{"blank": "dispute", "query": "Accel Entertainment Virginia skill games veto Spanberger"}]},
+{"id": "funder-abc21a363c", "names": ["Omega Protein", "Ocean Harvesters"], "queries": [
+{"blank": "stake", "query": "Omega Protein Virginia menhaden Chesapeake Bay purse seine ban"},
+{"blank": "dispute", "query": "Omega Protein Ocean Harvesters Chesapeake Bay Foundation Virginia"}]},
+{"id": "funder-760cd232e6", "names": ["Counterspark", "Advanced Energy United"], "queries": [
+{"blank": "stake", "query": "Counterspark Advanced Energy United Virginia Clean Economy Act"},
+{"blank": "dispute", "query": "Counterspark Virginia electoral spending races criticism"},
+{"blank": "who", "query": "Counterspark donors Sixteen Thirty Fund Virginia"}]},
+{"id": "funder-4eb2286678", "names": ["Win Virginia", "WinVirginia"], "queries": [
+{"blank": "stake", "query": "Win Virginia Democratic House of Delegates majority caucus funding"},
+{"blank": "dispute", "query": "Win Virginia Democrats legislative races criticism Virginia"}]},
+{"id": "funder-5b43c1552d", "names": ["Terry Austin", "Delegate Terry Austin"], "queries": [
+{"blank": "stake", "query": "Delegate Terry Austin Virginia appropriations budget I-81 bill"},
+{"blank": "dispute", "query": "Terry Austin Virginia 37th district race criticism"}]},
+{"id": "funder-4cb267304a", "names": ["McGuireWoods", "McGuireWoods Consulting"], "queries": [
+{"blank": "stake", "query": "McGuireWoods Consulting Virginia data center zoning utility rates"},
+{"blank": "dispute", "query": "McGuireWoods Dominion Energy Virginia revolving door criticism"}]},
+{"id": "funder-dada8d7485", "names": ["Care Advantage", "Searchlight Capital"], "queries": [
+{"blank": "stake", "query": "Care Advantage Virginia Medicaid home care rates CCC Plus"},
+{"blank": "dispute", "query": "Care Advantage Virginia home care lawsuit investigation"}]},
+{"id": "funder-ee7303f04d", "names": ["CloudHQ"], "queries": [
+{"blank": "stake", "query": "CloudHQ Virginia data center sales tax exemption zoning"},
+{"blank": "dispute", "query": "CloudHQ Virginia data center opposition Prince William Culpeper"}]},
+{"id": "funder-891c4e0576", "names": ["Cozen O'Connor Public Strategies", "Cozen O'Connor"], "queries": [
+{"blank": "stake", "query": "Cozen O'Connor Virginia lobbying cannabis beverage alcohol rules"},
+{"blank": "dispute", "query": "Cozen O'Connor Virginia lobbying controversy lawsuit"}]},
+{"id": "funder-c86566b1ae", "names": ["Virginia AFL-CIO"], "queries": [
+{"blank": "stake", "query": "Virginia AFL-CIO collective bargaining right to work repeal bill"},
+{"blank": "dispute", "query": "Virginia AFL-CIO Spanberger veto collective bargaining"}]}
+]}

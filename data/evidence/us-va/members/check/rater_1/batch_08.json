@@ -1,0 +1,29 @@
+{"entities": [
+{"id": "va-member-H0305", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Quote directly states the 2017 primary win; page reads like a candidate profile with campaign-supplied issue statements, but it has a reporter byline and is about this Virginia candidate."}, "missing": ["2019 late-term abortion bill controversy, reported by a news outlet", "2025 reelection result coverage", "2026 session or Majority Caucus chair role coverage"]},
+
+{"id": "va-member-H0308", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "yes", "why": "Rests on one radio report of a bill not yet filed for the 2027 session; the quote says co-sponsored and the page names the bill's sponsors, so it stands."}, "missing": ["2025 reelection coverage", "Coverage of his 2026 car tax or sales tax bills from a news outlet", "Reporting on his legislative record beyond the energy and tax items"]},
+
+{"id": "va-member-H0314", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Accurate as of its March 2026 date ('headed to the governor's desk'); a later WVTF piece says one of the bills was signed, so 'await' is now dated."}, "missing": ["2023 first election coverage", "Coverage of his Faith in Housing Act sponsorship (HB 1279) by a news outlet", "Coverage of his 2026 medical malpractice or budget amendment work"]},
+
+{"id": "va-member-H0317", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "Analysis-style piece relaying Punchbowl's reporting secondhand; the page does not independently report the candidacy and calls the seat the 11th district.", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Secondhand report from an analysis piece that also places the seat in the 11th district; the claim rests on Punchbowl, not this page."}, "missing": ["Virginia Mercury coverage of the 2025 sexual-assault allegations and his $15 million defamation suit (preview only, not opened)", "Coverage of the fate of his HB359 private-school bill", "News coverage of his 2026 gun bills"]},
+
+{"id": "va-member-H0321", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "Page says the state-closed Augusta Correctional Center and an ICE detention proposal; the sentence calls it an Augusta County prison and omits ICE.", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Quote supports opposition, but the column is opinion-toned and the sentence names the wrong owner and drops the ICE context."}, "missing": ["Reporting on the Augusta ICE detention proposal from outlets beyond one column", "Coverage of his 2026 legislative votes or bills", "Coverage of the 2025 reelection result"]}
+]}

@@ -1,0 +1,80 @@
+{"entities": [
+{"id": "funder-1e8256db0c", "names": ["Virginia Dental Association"], "queries": [
+{"blank": "stake", "query": "Virginia Dental Association dental insurance legislation General Assembly"},
+{"blank": "dispute", "query": "Virginia Dental Association opposition lawmakers dental insurers"}]},
+{"id": "funder-631ad225fc", "names": ["Coalition for Fantasy Sports", "Fantasy Sports Operator Coalition"], "queries": [
+{"blank": "stake", "query": "Coalition for Fantasy Sports Virginia player prop contests tax"},
+{"blank": "dispute", "query": "Coalition for Fantasy Sports Virginia attorney general opinion"}]},
+{"id": "funder-a4e6614a23", "names": ["GOPAC"], "queries": [
+{"blank": "stake", "query": "GOPAC Virginia Republican General Assembly candidates spending"},
+{"blank": "dispute", "query": "GOPAC Virginia spending criticism Republicans"}]},
+{"id": "funder-e19d644b44", "names": ["Reed Smith", "Seven Hills Strategy Group"], "queries": [
+{"blank": "stake", "query": "Reed Smith Richmond lobbying General Assembly clients Virginia"},
+{"blank": "dispute", "query": "Reed Smith Virginia lobbying controversy"},
+{"blank": "who", "query": "Seven Hills Strategy Group Reed Smith Virginia spinoff funding"}]},
+{"id": "funder-5dc89c1c3e", "names": ["Virginia Association of Health Plans"], "queries": [
+{"blank": "stake", "query": "Virginia Association of Health Plans Medicaid pharmacy benefit managers bill"},
+{"blank": "dispute", "query": "Virginia Association of Health Plans lawsuit opposition Medicaid"}]},
+{"id": "funder-c0b418179b", "names": ["Waste Management", "Waste Management of Virginia"], "queries": [
+{"blank": "stake", "query": "Waste Management Virginia landfill permit DEQ solid waste plan"},
+{"blank": "dispute", "query": "Waste Management Virginia landfill opposition residents lawsuit"}]},
+{"id": "funder-93b8866421", "names": ["DoorDash"], "queries": [
+{"blank": "stake", "query": "DoorDash Virginia delivery drivers independent contractor bill"},
+{"blank": "dispute", "query": "DoorDash Virginia lawsuit or complaint delivery drivers"}]},
+{"id": "funder-db9e31512a", "names": ["Virginia Credit Union League", "League of Credit Unions"], "queries": [
+{"blank": "stake", "query": "Virginia Credit Union League bill credit unions General Assembly"},
+{"blank": "dispute", "query": "Virginia Credit Union League banks fight tax exemption"}]},
+{"id": "funder-7c00a4bd96", "names": ["Visa Inc", "VISA USA"], "queries": [
+{"blank": "stake", "query": "Visa swipe fees Virginia bill interchange General Assembly"},
+{"blank": "dispute", "query": "Visa Virginia swipe fee settlement merchants"}]},
+{"id": "funder-89c5bbfd2e", "names": ["Transurban", "I-495 Express Lanes"], "queries": [
+{"blank": "stake", "query": "Transurban Virginia express lanes expansion bill"},
+{"blank": "dispute", "query": "Transurban Virginia express lanes opposition tolls lawsuit"}]},
+{"id": "funder-af072a192c", "names": ["Natural Resources Defense Council", "NRDC Action Fund"], "queries": [
+{"blank": "stake", "query": "NRDC Virginia Clean Economy Act State Corporation Commission"},
+{"blank": "dispute", "query": "NRDC Virginia gas plant pipeline opposition"}]},
+{"id": "funder-6e78a45333", "names": ["Enova International", "NetCredit"], "queries": [
+{"blank": "stake", "query": "Enova Virginia online lending rate cap bill"},
+{"blank": "dispute", "query": "Enova NetCredit Virginia attorney general settlement"}]},
+{"id": "funder-040b9588ab", "names": ["Virginia Bankers Association", "Mid-Atlantic Bankers Association"], "queries": [
+{"blank": "stake", "query": "Virginia Bankers Association garnishment exemption bill"},
+{"blank": "dispute", "query": "Virginia Bankers Association credit unions tax exemption fight"}]},
+{"id": "funder-cdee3123c7", "names": ["Shelor Motor Mile"], "queries": [
+{"blank": "stake", "query": "Shelor Motor Mile Virginia dealer franchise law bill"},
+{"blank": "dispute", "query": "Shelor Motor Mile Virginia dealership dispute"}]},
+{"id": "funder-c08cb1b1f8", "names": ["Norfolk Southern", "Norfolk Southern Railway"], "queries": [
+{"blank": "stake", "query": "Norfolk Southern Virginia two person train crew bill"},
+{"blank": "dispute", "query": "Norfolk Southern Virginia lawsuit broadband crossings Cox"}]},
+{"id": "funder-0cd61403ac", "names": ["Greater Pennsylvania Carpenters", "Eastern Atlantic States Carpenters"], "queries": [
+{"blank": "stake", "query": "Eastern Atlantic States Carpenters Virginia prevailing wage"},
+{"blank": "dispute", "query": "Greater Pennsylvania Carpenters Virginia campaign donation criticism"}]},
+{"id": "funder-4490db96c4", "names": ["East Coast Amusements", "Queen of Virginia"], "queries": [
+{"blank": "stake", "query": "Queen of Virginia skill game machines General Assembly ban"},
+{"blank": "dispute", "query": "Queen of Virginia skill games ban lawsuit Virginia"}]},
+{"id": "funder-5651028c83", "names": ["Legislative Majority PAC", "Democratic Legislative Campaign Committee"], "queries": [
+{"blank": "stake", "query": "Legislative Majority PAC Virginia House Democratic Caucus"},
+{"blank": "dispute", "query": "Legislative Majority PAC Virginia outside spending criticism"},
+{"blank": "who", "query": "Legislative Majority PAC Virginia donors funders"}]},
+{"id": "funder-58244d7795", "names": ["Carpenters Legislative Program of Greater Pennsylvania", "Greater Pennsylvania Carpenters"], "queries": [
+{"blank": "stake", "query": "Carpenters Legislative Program Virginia prevailing wage data centers"},
+{"blank": "dispute", "query": "Carpenters Legislative Program Virginia union dispute"}]},
+{"id": "funder-7fc868b3ce", "names": ["Mehul Sanghani", "Sanghani Holdings"], "queries": [
+{"blank": "stake", "query": "Mehul Sanghani Virginia Tech Sanghani Center state funding"},
+{"blank": "dispute", "query": "Mehul Sanghani Virginia Tech board controversy"},
+{"blank": "who", "query": "Sanghani Holdings McLean Virginia owner investments"}]},
+{"id": "funder-bbf34841f7", "names": ["International Brotherhood of Electrical Workers", "IBEW Local 666"], "queries": [
+{"blank": "stake", "query": "IBEW Virginia prevailing wage project labor agreements"},
+{"blank": "dispute", "query": "IBEW Virginia right to work repeal opposition"}]},
+{"id": "funder-eb6863f506", "names": ["Virginia Association for Commercial Real Estate", "CREDA Northern Virginia"], "queries": [
+{"blank": "stake", "query": "Virginia Association for Commercial Real Estate zoning bill"},
+{"blank": "dispute", "query": "CREDA Northern Virginia data center zoning opposition"}]},
+{"id": "funder-76234bd0e7", "names": ["Northern Virginia Labor Federation", "NoVA Labor"], "queries": [
+{"blank": "stake", "query": "Northern Virginia Labor Federation collective bargaining bill"},
+{"blank": "dispute", "query": "Northern Virginia Labor Federation Tysons casino fight"}]},
+{"id": "funder-1ec03d6da1", "names": ["Commonwealth Sportsmen's Alliance", "Virginia Hunting Dog Alliance"], "queries": [
+{"blank": "stake", "query": "Virginia Hunting Dog Alliance permit bill hunting dogs"},
+{"blank": "dispute", "query": "Virginia Hunting Dog Alliance right to retrieve criticism"}]},
+{"id": "funder-5f71ae5d93", "names": ["University Education Services", "Atul Gupta"], "queries": [
+{"blank": "stake", "query": "University Education Services Virginia General Assembly higher education"},
+{"blank": "dispute", "query": "Atul Gupta Lynchburg Virginia school board donations"}]}
+]}

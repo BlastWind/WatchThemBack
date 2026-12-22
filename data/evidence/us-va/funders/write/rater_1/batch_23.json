@@ -1,0 +1,43 @@
+{"entities": [
+{"id": "funder-69c6683ae3", "kind": "unclear", "industry": "unclear",
+ "claims": [
+  {"blank": "who", "text": "VA Digital Infrastructure, a Virginia political committee, gave $451,000 in 104 gifts to 66 committees from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $451,000 in 104 gifts to 66 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "VA Digital Infrastructure gave $115,000 in 3 gifts to Virginia Future Generations PAC from 2024-11-16 to 2025-12-30, per the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/431505", "quote": "To Virginia Future Generations PAC (Political Action Committee): $115,000 in 3 gifts, 2024-11-16 to 2025-12-30", "allegation": false}
+ ],
+ "missing": {
+  "stake": "No opened page or state record ties this PAC to a Virginia bill, tax or rate; the Data Center Coalition link appears only in unchecked notes.",
+  "money": "Its donors and parent appear only in unchecked notes and in a list of largest givers that has no source address.",
+  "dispute": "No opened page shows a lawsuit, investigation or public fight involving this PAC.",
+  "other_side": "The opponents on opened pages criticize the Data Center Coalition and its pledges, not this PAC.",
+  "own_case": "No opened page gives this PAC's own argument; the coalition's statements are not this PAC's."
+ },
+ "followups": [{"blank": "money", "query": "Virginia Digital Infrastructure PAC donors Data Center Coalition", "why": "The money blank: its donors and parent are named only in unchecked notes, and no opened page or state record shows them."}]
+},
+{"id": "funder-43cf17a26c", "kind": "party or candidate group", "industry": "party-candidate",
+ "claims": [
+  {"blank": "who", "text": "HMP, the House Majority PAC, is a group its own memo ties to Leader Hakeem Jeffries.", "url": "https://www.thehousemajoritypac.com/news/memo-victory-in-virginia-counters-gop-power-grab", "quote": "Leader Hakeem Jeffries and HMP have been the tip of the spear in responding to the power grab.", "allegation": false},
+  {"blank": "stake", "text": "HMP's affiliate, House Majority Forward, put over $38 million into the April 2026 Virginia amendment to update congressional maps, per HMP's own memo.", "url": "https://www.thehousemajoritypac.com/news/memo-victory-in-virginia-counters-gop-power-grab", "quote": "HMP’s 501(c)(4) affiliate, House Majority Forward, was the largest financial backer of the “YES” campaign—contributing over $38 million", "allegation": false},
+  {"blank": "did", "text": "HMP gave $250,000 to Abigail Spanberger's campaign for governor on 2025-10-29, per the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/479044", "quote": "To Spanberger for Governor (Candidate Campaign Committee): $250,000 in 1 gifts, 2025-10-29 to 2025-10-29", "allegation": false},
+  {"blank": "dispute", "text": "Virginia's Supreme Court struck down the April 2026 redistricting amendment after voters approved it; HMP's affiliate had backed the amendment.", "url": "https://en.wikipedia.org/wiki/2026_Virginia_redistricting_referendum", "quote": "The amendment passed by a slim margin in a referendum, but it was subsequently struck down by the Supreme Court of Virginia.", "allegation": false},
+  {"blank": "other_side", "text": "Republican former Governor Glenn Youngkin, an opponent of the amendment, called the proposed map 'a crazy map' that Virginians do not want.", "url": "https://articles.statenavigate.com/va/money-trees-cast-shade-over-virginias-redistricting-campaigns/", "quote": "this is a crazy map, and Virginians don’t want it.", "allegation": false},
+  {"blank": "own_case", "text": "HMP's own memo says the amendment protected fair representation and gave Virginians a direct say in how their districts are drawn.", "url": "https://www.thehousemajoritypac.com/news/memo-victory-in-virginia-counters-gop-power-grab", "quote": "protected fair representation, and asserted their right to have a direct say in how their districts are drawn.", "allegation": false},
+  {"blank": "money", "text": "HMP's FEC summary reports $5,827,474.55 in itemized individual contributions to the committee.", "url": "https://www.fec.gov/data/committee/C00495028/", "quote": "| Itemized individual contributions | $5,827,474.55 |", "allegation": false}
+ ],
+ "missing": {},
+ "followups": []
+},
+{"id": "funder-6059d4ce70", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "AFSCME WFF gave $250,000 to Abigail Spanberger's campaign for governor on 2025-03-31, per the state's record.", "url": "https://cfreports.elections.virginia.gov/Report/Index/436643", "quote": "To Spanberger for Governor (Candidate Campaign Committee): $250,000 in 1 gifts, 2025-03-31 to 2025-03-31", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page describes what this fund is; its description appears only in unchecked notes.",
+  "money": "Its funding by AFSCME International appears only in unchecked notes; no opened page or state record shows it.",
+  "stake": "No opened page or state record ties this fund to HB1263 or SB378; that tie appears only in unchecked notes.",
+  "dispute": "No opened page shows a lawsuit, investigation or public fight involving this fund; a vetoed bill is recorded under stake.",
+  "other_side": "No opened page ties this fund to the 2026 bills, so the opponents on opened pages cannot be attributed to it.",
+  "own_case": "No opened page gives this fund's own argument on the 2026 bills; the AFSCME statements found are about the national union or from 2020."
+ },
+ "followups": [{"blank": "stake", "query": "AFSCME Working Families Fund Virginia HB1263 SB378 2026", "why": "The stake blank: no opened page ties this fund to the 2026 collective bargaining bills; only unchecked notes do."}]
+}
+]}

@@ -1,0 +1,23 @@
+{"entities": [
+{"id": "va-member-S0111", "claims": [
+{"blank": "news", "about": "mentioned", "text": "Reports Pillion is among the conferees named to reconcile the House and Senate budget bills.", "url": "https://cardinalnews.org/2026/03/06/budget-conferees-named-austin-and-pillion-among-the-negotiators/", "quote": "Sen. Todd Pillion, R-Washington County, and Del. Terry Austin, R-Botetourt County, are among the conferees tasked with hashing out the differences in the House of Delegates and state Senate biennial budget bills.", "allegation": false}
+],
+"missing": {"news": "Only one article holds up. The other pages are his own site, a campaign or directory page, an author archive, or search previews we did not open."},
+"followups": [{"blank": "news", "query": "Todd Pillion Opioid Abatement Authority chairman", "why": "The opened pages show he chairs Virginia's Opioid Abatement Authority. News on that role, or on his Washington County bills, would find him rather than a namesake."}]},
+{"id": "va-member-S0112", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Republican Sen. Travis Hackworth announced he will patron a bill.", "url": "https://augustafreepress.com/news/hackworth-announces-legislation-to-ban-abortion-in-virginia/", "quote": "Republican State Sen. Travis Hackworth announced today that he will patron a bill that will", "allegation": false},
+{"blank": "news", "about": "subject", "text": "Headline reports that Travis Hackworth won a special election for a Southwest Virginia state Senate seat.", "url": "https://richmond.com/news/state-and-regional/govt-and-politics/travis-hackworth-wins-special-election-for-southwest-virginia-state-senate-seat/article_f909adcc-9ffb-5e90-878d-eb267db6695c.html", "quote": "Travis Hackworth wins special election for Southwest Virginia state Senate seat", "allegation": false}
+],
+"missing": {},
+"followups": []},
+{"id": "va-member-S0113", "claims": [
+{"blank": "news", "about": "subject", "text": "Profile reports Rouse chairs the powerful Senate Privileges and Elections Committee and sponsored a proposal to create an adult-use cannabis marketplace.", "url": "https://cardinalnews.org/2024/02/23/former-virginia-tech-football-star-aaron-rouse-makes-a-quick-rise-in-the-general-assembly/", "quote": "Rouse chairs the powerful Senate Privileges and Elections Committee, and he has sponsored high-profile legislation, including a proposal that would create a marketplace for adult-use cannabis", "allegation": false}
+],
+"missing": {"news": "Only one article holds up. The other pages are his campaign site, a biography, a topic list, or search previews we did not open."},
+"followups": [{"blank": "news", "query": "Aaron Rouse skill games Virginia Senate bill", "why": "Search previews show he carried the skill games bill in 2026. Coverage of that bill would find him rather than a namesake."}]},
+{"id": "va-member-S0114", "claims": [
+{"blank": "news", "about": "subject", "text": "Reports that Sen. Lamont Bagby (D-Henrico) was elected chair of the Democratic Party of Virginia, succeeding Susan Swecker.", "url": "https://therepublicanstandard.com/grassroots-news/bagby-elected-next-democrat-party-of-virginia-chair/nancy-butler/2025/03/", "quote": "Over the weekend the Democratic Party of Virginia elected Sen. Lamont Bagby (D-Henrico) to succeed Chairwoman Susan Swecker.", "allegation": false}
+],
+"missing": {"news": "Only one article holds up. The Progress Library page is a bill directory, the other pages are a social profile or a search preview we did not open, and the 2023 Times-Dispatch text is not readable."},
+"followups": [{"blank": "news", "query": "Sen. Lamont Bagby Senate District 14 Henrico", "why": "The opened pages show his Democratic Party chairmanship and his Senate seat. Coverage of his Henrico Senate work or bills would find him rather than a namesake."}]}
+]}

@@ -1,0 +1,55 @@
+{"entities": [
+{"id": "funder-6049247961", "kind": "cause group", "industry": "multi-issue",
+ "claims": [
+  {"blank": "who", "text": "Stop Project 2025 is a political committee with a Washington, D.C. address, named in a federal filing.", "url": "https://docquery.fec.gov/pdf/594/202607139874904594/202607139874904594.pdf", "quote": "10 STOP PROJECT 2025 WASHINGTON 122 C ST NW DC 20001", "allegation": false},
+  {"blank": "money", "text": "A DonorTrail page lists Stop Project 2025's largest itemized individual contributors.", "url": "https://donortrail.com/committee/stop-project-2025", "quote": "Largest itemized contributors to this committee", "allegation": false},
+  {"blank": "did", "text": "Stop Project 2025 gave $70,000 in nine gifts to three Virginia committees from 2024 to 2026, per the state's record.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $70,000 in 9 gifts to 3 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recorded recipient was Ghazala for Virginia, a candidate committee, which got $40,000 in five gifts in 2025.", "url": "https://cfreports.elections.virginia.gov/Report/Index/436924", "quote": "To Ghazala for Virginia (Candidate Campaign Committee): $40,000 in 5 gifts, 2025-03-10 to 2025-06-26", "allegation": false}
+ ],
+ "missing": {
+  "stake": "No Virginia bill, rate or regulation tied to this group appears in the opened pages; the notes' Virginia stake concerns federal workforce issues.",
+  "dispute": "No lawsuit, investigation or settlement involving this group appears in the evidence.",
+  "other_side": "No opponent of this group was quoted in an opened page.",
+  "own_case": "No statement by the group itself was opened; its own-case wording exists only in unchecked notes and search previews."
+ },
+ "followups": [
+  {"blank": "stake", "query": "Stop Project 2025 Virginia General Assembly bill position", "why": "The stake blank is empty; a Virginia bill or position would show what the group wants from state government."}
+ ]
+},
+{"id": "funder-73d830e150", "kind": "business", "industry": "health",
+ "claims": [
+  {"blank": "who", "text": "Medical Facilities of America describes itself as the regional leader in skilled nursing and rehabilitation care in Virginia and North Carolina.", "url": "https://www.mfa.net/about", "quote": "Medical Facilities of America (MFA) is the regional leader in providing quality skilled nursing and rehabilitation care throughout Virginia and North Carolina.", "allegation": false},
+  {"blank": "who", "text": "Virginia's health department said Innovative Healthcare Management acquired Medical Facilities of America in 2021.", "url": "https://www.wtvr.com/news/local-news/henrico-health-and-rehabilitation-special-focus-facility-may-7-2025", "quote": "a company with a mailing address listed in New Jersey. VDH said Innovative acquired MFA in 2021.", "allegation": false},
+  {"blank": "stake", "text": "Medical Facilities of America is spending $35 million on nurse recruitment as Virginia weighs its first minimum nursing-staffing rule.", "url": "https://nursing.news/articles/virginia-operator-puts-35m-into-staffing-as-state-eyes-minimum-ratios", "quote": "Medical Facilities of America is spending $35M on nurse recruitment and retention after selling five 1-star CMS-rated homes, with bonuses up to $15,000 as Virginia weighs its first staffing minimum.", "allegation": false},
+  {"blank": "stake", "text": "Virginia's recommended staffing rule would require operators to give 3.09 care hours per resident per day by 2029, then 3.34 by 2034.", "url": "https://skillednursingnews.com/2026/12/as-states-push-minimum-staffing-standards-one-regional-operator-invests-35m-into-workforce-program/", "quote": "Under the state recommendation, operators must provide 3.09 hours of care per resident per day by 2029, and then 3.34 hours per resident per day by 2034.", "allegation": false},
+  {"blank": "did", "text": "Medical Facilities of America gave $105,000 in 15 gifts to 12 Virginia committees from 2024 to 2026, per the state's record.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $105,000 in 15 gifts to 12 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recorded recipient was Moving Mountains PAC, which got $25,000 in three gifts from September to October 2025.", "url": "https://cfreports.elections.virginia.gov/Report/Index/460678", "quote": "To Moving Mountains PAC (Political Action Committee): $25,000 in 3 gifts, 2025-09-12 to 2025-10-21", "allegation": false},
+  {"blank": "dispute", "text": "No outcome is reported for an elder abuse investigation at one nursing home that Medical Facilities of America sold.", "url": "https://skillednursingnews.com/2026/12/as-states-push-minimum-staffing-standards-one-regional-operator-invests-35m-into-workforce-program/", "quote": "Of the sold properties, one was the center of an elder abuse investigation", "allegation": true},
+  {"blank": "other_side", "text": "Sandy Patron, a Henrico advocate for seniors at an MFA-run nursing home, said fixes should start at corporate and then reach the employees.", "url": "https://www.wtvr.com/news/local-news/henrico-health-and-rehabilitation-special-focus-facility-may-7-2025", "quote": "It should start from corporate, and then tinker down to the employees at the facility", "allegation": false},
+  {"blank": "own_case", "text": "Medical Facilities of America's about page says good care requires more than just treating patients.", "url": "https://www.mfa.net/about", "quote": "We believe that giving the best care requires more than just treating patients", "allegation": false}
+ ],
+ "missing": {
+  "money": "The opened pages do not say who pays this group or what it spends besides gifts; the ownership and Medicaid-rate points appear only in unchecked notes."
+ },
+ "followups": [
+  {"blank": "dispute", "query": "Medical Facilities of America DMAS related-party cost review appeal", "why": "Only a law firm's blog reports the DMAS related-party cost review and the appeal; a news or state source would confirm or drop it."}
+ ]
+},
+{"id": "funder-91266cb0f8", "kind": "association", "industry": "health",
+ "claims": [
+  {"blank": "who", "text": "PhRMA is a group of drugmakers; Fierce Pharma reported in 2023 that three members had left it.", "url": "https://www.fiercepharma.com/pharma/minnesota-drug-affordability-proposal-passed-legislature-bad-deal-phrma-says", "quote": "After the IRA loss, three members of PhRMA have left the group.", "allegation": false},
+  {"blank": "stake", "text": "PhRMA's state public-affairs director Will May praised Governor Spanberger's May 2026 veto of the prescription drug board bill.", "url": "https://www.virginiascope.com/spanberger-vetoes-prescription-drug-affordability-board-legislation/", "quote": "Will May, the senior director of state public affairs at PhRMA praised Spanberger for the veto.", "allegation": false},
+  {"blank": "did", "text": "PhRMA's largest recorded Virginia recipient was the House Republican Campaign Committee, which got $32,500 in three gifts from 2024 to 2026.", "url": "https://cfreports.elections.virginia.gov/Report/Index/496207", "quote": "To House Republican Campaign Committee (Political Party Committee): $32,500 in 3 gifts, 2024-06-28 to 2026-06-01", "allegation": false},
+  {"blank": "did", "text": "PhRMA gave $105,250 in 52 gifts to 31 Virginia committees from 2024 to 2026, per the state's record.", "url": "https://cfreports.elections.virginia.gov/", "quote": "Gave $105,250 in 52 gifts to 31 committees, 2024 to 2026, every committee type.", "allegation": false},
+  {"blank": "other_side", "text": "Rhena Hicks, co-director of Freedom Virginia, said the vetoed bill was distinct from other states' drug affordability boards.", "url": "https://www.virginiascope.com/spanberger-vetoes-prescription-drug-affordability-board-legislation/", "quote": "Rhena Hicks, co-director of Freedom Virginia, said on social media that the legislation was distinct from traditional prescription drug affordability board proposals enacted in other states.", "allegation": false},
+  {"blank": "own_case", "text": "PhRMA's own blog says price-setting boards, such as Virginia's proposed affordability board, threaten access to life-saving medicines.", "url": "https://phrma.org/blog/virginia-dont-let-politicians-take-away-your-medicine", "quote": "Price-setting boards, such as the prescription drug affordability board (PDAB) being proposed in Virginia, ignore this principle and threaten access to life-saving medicines.", "allegation": false}
+ ],
+ "missing": {
+  "money": "No opened page says who funds this group or what it spends on lobbying or advertising; the lobbying figures appear only in unopened search previews.",
+  "dispute": "No lawsuit, investigation or settlement involving this group appears in the evidence; the 2026 veto is a bill outcome, recorded under stake."
+ },
+ "followups": [
+  {"blank": "money", "query": "PhRMA Virginia lobbying expenditures 2025", "why": "The money blank is empty; the state's lobbyist filings would show what the group spends besides gifts."}
+ ]
+}
+]}

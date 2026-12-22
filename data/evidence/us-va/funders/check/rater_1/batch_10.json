@@ -1,0 +1,35 @@
+{"entities": [
+{"id": "funder-cabe46b0af", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "partly", "why": "Quote says only that Virginia Realtors testified against 'the bill'; the HB 278 and SB 355 numbers come from the state list, not the testimony.", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "partly", "why": "Calls these groups the PAC's opponents; the article ties them to bills Virginia Realtors opposed, not to this PAC.", "allegation": false},
+{"n": 8, "supported": "partly", "why": "Quote is from a June 2025 post; the sentence gives no date, so it reads as a current pledge.", "allegation": false},
+{"n": 9, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 3, "stands": "yes", "why": "Looked for a page contradicting that Virginia Realtors opposed the 2026 anti-rent-gouging bills. Richmonder names Virginia Realtors and its lobbyist Spiker as opponents, and the bills stalled. Only the bill-number detail is partly shown."}, "kind": "association", "industry": "real-estate", "industry_why": "Trade association's PAC, so it takes the parent's industry: realtors and real-estate business.", "missing": ["Whether its gifts went to members who voted on the housing or rent bills", "Its own statement that it is bipartisan and does not tell members how to vote", "How its $1.2 million splits between Democratic and Republican committees"]},
+{"id": "funder-968cd53ee1", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 5, "stands": "yes", "why": "Looked for a page showing the group opposes clean energy or backs fossil fuels. None found. Its strategy page states the clean-energy goal, and CauseIQ lists energy conservation and environment as its issues."}, "kind": "cause group", "industry": "environment-energy-policy", "industry_why": "Issue group on clean energy and fossil-fuel policy. No opened page shows its grantors are energy companies.", "missing": ["Who funds Energy Action Fund and Advocacy Action Fund, which made its two largest grants", "Energy companies' or utilities' view of its push to end fossil-fuel generation", "Its response to the 2025 controversy over Jay Jones, whose committee received $200,000 from it"]},
+{"id": "funder-70beadaf1a", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": true},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "partly", "why": "Quote shows the complaint's allegation, not that no ruling is public; the page says FEC enforcement is confidential. Omits VoteVets' denial.", "allegation": true},
+{"n": 9, "supported": "partly", "why": "Calls them opponents; the quote shows only that they filed complaints saying the help was an illegal contribution.", "allegation": true},
+{"n": 10, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 5, "stands": "yes", "why": "Checked the VoteVets release dated 2025-11-05; it contains the quoted statement. Critics' pages dispute its ties to the group, not this statement."}, "kind": "cause group", "industry": "multi-issue", "industry_why": "Veterans' group backing mostly Democratic candidates and several left-of-center issues; no single industry funds it.", "missing": ["VoteVets' denial of the Vindman complaints, which its counsel called simply false", "Who funds the Action Fund, which does not disclose donors; past known donors include unions", "Its response to critics' reports on its former chair's continued role and pay"]}
+]}

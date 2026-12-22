@@ -1,0 +1,48 @@
+{"entities": [
+{"id": "funder-e57c38cc49",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "partly", "why": "Bill facts match the record, but the sentence never ties the PAC or the VCA to HB1026; the record only names the bill in its notes.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false},
+  {"n": 6, "supported": "partly", "why": "'Largest' is not in the quote; it rests on the record's list order and 36 unlisted committees.", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 3, "stands": "yes", "why": "Checked the parent's pages and the state record for contradictions. The parent's own page says it frequently represents the profession before the General Assembly and state regulators. Nothing disproves it."},
+ "kind": "association",
+ "industry": "health",
+ "industry_why": "Chiropractors' professional association; its PAC takes its parent's industry, and chiropractors are health practitioners.",
+ "missing": ["Whether the PAC or the association took a position on HB1026 or its votes", "Any response from the PAC or association on its giving", "How its giving splits by party and by chamber, which the claims do not give"]
+},
+{"id": "funder-c252a32373",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "yes", "why": "", "allegation": false},
+  {"n": 4, "supported": "partly", "why": "'Largest' and 'include' rest on the record's list order and 34 unlisted committees; the quote alone shows only this gift total.", "allegation": false},
+  {"n": 5, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Checked for contradictions. The Fredericksburg Free Press report confirms the unanimous August 2026 vote and the cap. The December 2026 Progressive Grocer list of Virginia stores omits Ladysmith but does not contradict the approval."},
+ "kind": "business",
+ "industry": "retail-hospitality",
+ "industry_why": "A grocery chain; grocery stores fall under Retail and hospitality, not a separate entry.",
+ "missing": ["Any response from Publix or Caroline County officials on the incentive or its terms", "Whether the Ladysmith store is still going ahead, since the December 2026 list omits it", "The federal Publix Associates PAC on the FEC site, which the claims leave out"]
+},
+{"id": "funder-7033dc3e01",
+ "claims": [
+  {"n": 1, "supported": "yes", "why": "", "allegation": false},
+  {"n": 2, "supported": "yes", "why": "", "allegation": false},
+  {"n": 3, "supported": "partly", "why": "The quote shows bipartisan rejection of the bills, but the sentence never names VOGA; the link to it appears only in claim 6.", "allegation": false},
+  {"n": 4, "supported": "yes", "why": "", "allegation": false},
+  {"n": 5, "supported": "partly", "why": "'Largest' goes beyond the quote; it rests on the record's list order and 8 unlisted committees.", "allegation": false},
+  {"n": 6, "supported": "yes", "why": "", "allegation": false},
+  {"n": 7, "supported": "yes", "why": "", "allegation": false}
+ ],
+ "main": {"n": 2, "stands": "yes", "why": "Checked for contradictions. Cardinal News says VOGA engages in lobbying with the General Assembly, and its president calls it 'direct lobbying'. No opened page contradicts this."},
+ "kind": "association",
+ "industry": "energy-utilities",
+ "industry_why": "Trade association for the natural gas and oil industry; producers' trade associations fall under Energy and utilities.",
+ "missing": ["VOGA's own stated position on the 2021 fracking-disclosure bills, since the claims rely on SELC's account", "Whether VOGA took positions on the data-center tax exemption, which the opened pages discuss", "Its role in the new Natural Gas Coalition of Virginia, which Cardinal News says it joins"]
+}
+]}

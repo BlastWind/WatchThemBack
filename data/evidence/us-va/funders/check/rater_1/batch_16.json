@@ -1,0 +1,29 @@
+{"entities": [
+{"id": "funder-08f1f4413c", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "partly", "why": "The defendant of record is Amazon Data Services, Inc., not a filings-line name; the same page says discovery closed in mid-December.", "allegation": true},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "partly", "why": "The defendant of record is Amazon Data Services, Inc., not a filings-line name, so the tie to this funder is not shown.", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Checked all opened pages; the Sue Data Centers page describes the Warrenton case as a challenge to land-use decisions, and no page disputes it."}, "kind": "business", "industry": "technology-media", "industry_why": "Internet retailer, cloud and data-centre operator; the giving concerns data-centre tax policy, so technology-media fits.", "missing": ["Amazon's own stated position on the data-center tax exemption", "Amazon's response to the Louisa County nuisance suit and the July 2026 ruling", "Which Amazon entity is the actual party in each dispute"]},
+{"id": "funder-62fbe6457c", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "March 2 is the date the insurers' release says it was announced, not when the agreement was reached; that release is the only source.", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "weakened", "why": "Only the opposing insurers' release reports the agreement. The opened Wilson page says the final SB 536 left the cap unchanged, and no opened page confirms the deal's terms or date."}, "kind": "association", "industry": "law-lobbying", "industry_why": "PAC of the Virginia Trial Lawyers Association, a plaintiffs' lawyers' group; lawyers' associations fall under law and lobbying.", "missing": ["The Medical Society of Virginia's own account of the March 2026 deal, and what became of it", "VTLA's stated reasons for seeking a higher malpractice cap, in its own words", "That its $5,000-plus gifts after SB 536 votes fall in the window Va. Code 24.2-954 shapes, which explains their timing"]},
+{"id": "funder-5015951e2f", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "The group's own 2025-11-05 release says this cycle's work centred on that majority; no opened page disputes it. Its Virginia federal giving is small (about $25,000 of $484,455 on Votehound), a caveat, not a disproof."}, "kind": "cause group", "industry": "multi-issue", "industry_why": "Backs Democratic pro-choice women candidates without being a party or caucus, so it falls under multi-issue.", "missing": ["The pro-choice position that its claims drop and that drives its endorsements", "Its federal spending, mostly outside Virginia, bearing on the Virginia-focus statement", "Current critics' views, not only the 2014 Daily Beast piece"]}
+]}
