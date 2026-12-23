@@ -40,7 +40,7 @@ LIS_FILES = "https://lis.blob.core.windows.net/lisfiles/20261/"
 BODY = {"H": "House", "S": "Senate"}
 TALLY = re.compile(r"\((\d+)-Y (\d+)-N")
 # Committee vote ids (data/findings/legislation.md): H14V2610034 is House committee 14, H14003V2610048 its
-# subcommittee 003, S2V1869 Senate committee 2 (not zero-padded). Senate subcommittee votes are not recorded.
+# subcommittee 003, S2V1869 Senate committee 2 (not zero-padded). Senate subcommittee votes are not in these files.
 COMMITTEE_VOTE = re.compile(r"([HS])(\d{1,2})(\d{3})?V\d+")
 
 KEPT = LG.people(W)  # {id folded in: id kept}: one person who held two ids

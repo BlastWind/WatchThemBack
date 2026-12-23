@@ -126,13 +126,13 @@ These three are one idea. Phase 0 asked ten questions of Virginia's public data.
 `FINDINGS.md` is the first filled-in copy, for Virginia. Start the checklist from its ten rows and split a row where chambers or years differ.
 
 **The gaps view.** Two places.
-- In context: wherever a view would be blank, show a gap marker that says why, in one sentence, and links to the checklist item. "No vote recorded: the Senate does not record subcommittee votes." A gap must look different from "absent", "abstained" and "unrelated".
+- In context: wherever a view would be blank, show a gap marker that says why, in one sentence, and links to the checklist item. "No vote found by us: the Senate's published files show no subcommittee votes." A gap must look different from "absent", "abstained" and "unrelated".
 - One page per jurisdiction: the checklist as a report on the record itself. Lead with what a voter cannot find out, then the office, then the ask.
 
 Rules for it:
 - Separate three causes and never blur them: the government does not record it; the government records it but does not publish it usably; we have not reached it. The third is our gap, not theirs, and the page must say so.
 - Say what the record shows, not why. "Not recorded", never "hidden".
-- Where one body already does what another does not, say so. It is the strongest and fairest form of the ask. Example: the House records subcommittee votes by name; the Senate does not.
+- Where one body already does what another does not, say so. It is the strongest and fairest form of the ask. Example: the House publishes subcommittee votes by name; the Senate's published files show none.
 - Every item links to evidence and can be corrected by the office concerned.
 - Do not build anything that contacts officials. The page states the ask; sending it is the reader's choice.
 
