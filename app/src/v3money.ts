@@ -2,7 +2,7 @@
 // what it gave them and makes the bubbles it paid glow; pointing at a politician makes the bubbles that gave to them glow. A kind of donor opens into its donors.
 // A bubble is sized by its own payments, one step only: never by a donor's dollars traced through a committee. Where bubbles and faces go: v3flow.ts.
 import type * as MotionLib from 'motion';
-import { h, flat, likeness, photoCredit, db, get, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, evidence, seg,
+import { h, flat, likeness, photoCredit, db, get, entry, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, evidence, seg,
   govHref, memberHref, politicianHref, moneyHref, sourceVotes, safeUrl, day, related, type Claim, type Dir, type Evidence, type FunderPage, type Kid, type Member, type View } from './v3lib.js';
 import { network, nameBox, kindOf, sourcePayments, NOTE, type NodePage, type Row as PaidRow } from './v3net.js';
 import { partyOf } from './v3people.js';
@@ -57,7 +57,7 @@ const ranFor = (p: Statewide): string => { const [office, cycle, result] = p.run
 const entityFor = (p: Person): Entity => p.body === 'Statewide' ? { tag: 'statewide', p } : { tag: 'member', m: p };
 const idOf = (e: Entity): string => e.tag === 'member' ? e.m.id : e.tag === 'statewide' ? e.p.id : e.tag === 'industry' ? INDUSTRY + e.id : e.id;
 const portrait = (p: Person): HTMLElement => p.body === 'Statewide' && db.member.has(p.id) ? face(db.member.get(p.id)!, { link: false }) : p.body === 'Statewide' ? h('span', { class: 'face p' + p.party, role: 'img', 'aria-label': p.name }, likeness(p)) : face(p, { link: false });
-const pageOf = (id: NodeId): Promise<NodePage | null> => get<NodePage>('network/node/' + encodeURIComponent(id)).catch(() => null);
+const pageOf = (id: NodeId): Promise<NodePage | null> => entry<NodePage>('network/node', id).catch(() => null);
 // ---- the profile beside the picture ----
 type Listed = { id: NodeId; name: string; total: Dollars; person?: Person; pay?: PaidRow };
 const SHOWN = 6, NEXT = 100;
@@ -128,7 +128,7 @@ async function statewideProfile(p: Statewide, net: Net, open: (e: Entity) => voi
 }
 async function nameProfile(id: NodeId, name: string, net: Net, open: (e: Entity) => void, personOf: PersonOf, gave: Listed[] = []): Promise<Kid> {
   const n: GraphNode | undefined = resolveNodes(net, id)[0], d = await pageOf(n?.id || id), fid = [id, n?.funder_id || ''].find(x => db.site.funders.some(f => f[0] === x)) || '';
-  const [f, file, all, counted] = await Promise.all([fid ? get<FunderPage>('funder/' + fid).catch(() => null) : null, evidence(), news(), committeesOf()]), kin = await familyLine(n?.id || id), tied = await related(n?.id || id), others = n ? siblings(net, n).filter(o => !tied(o.id)) : [], said = all[fid] || all[n?.politician_id || ''] || [];
+  const [f, file, all, counted] = await Promise.all([fid ? entry<FunderPage>('funder', fid).catch(() => null) : null, evidence(), news(), committeesOf()]), kin = await familyLine(n?.id || id), tied = await related(n?.id || id), others = n ? siblings(net, n).filter(o => !tied(o.id)) : [], said = all[fid] || all[n?.politician_id || ''] || [];
   const asPerson = (rows: PaidRow[]): Listed[] => rows.map(r => { const p = personOf(r.id); return { id: r.id, name: p ? nameOf(p) : r.name, total: r.total, person: p, pay: r }; });
   return [h('header', { class: 'phead' }, mark(name, id, n?.funder_id, fid), h('div', null, h('h2', null, name), h('p', null, (n ? kindOf(n) : cap(f?.kind || 'donor')) + (f?.industry ? ' · ' + f.industry.name : '')))),
     d ? h('p', { class: 'inout' }, h('span', null, h('b', { class: 'mono' }, n?.ends && !d.in.total ? 'Donors' : usdK(d.in.total)), n?.ends && !d.in.total ? ' not found by us' : ' in'), h('span', null, h('b', { class: 'mono' }, usdK(d.out.total)), ' out')) : null,

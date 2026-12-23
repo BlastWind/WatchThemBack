@@ -1,7 +1,7 @@
 // The site (static/index.html): a money web, bills laid out like pull requests, politicians like profiles.
 // Data: what build/build_v2.py and build/build_v3.py write, plus the topic, money and funder files of the first site.
 // Wording stays neutral: what was voted, what was given, never why.
-import { h, flat, likeness, photoCredit, db, get, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
+import { h, flat, likeness, photoCredit, db, get, entry, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, tallyBar, bar, track, statePill, tone, label, billRow,
   tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
@@ -29,7 +29,7 @@ const pageHead = (heading: string, lede: Kid, ...path: [string, string?][]): HTM
 const CHAMBER: Record<string, string> = { H: 'House', S: 'Senate', G: 'Governor' };
 const stageName = (r: Roll): string => r.stage === 'final passage' ? 'Floor vote' : (r.committee || cap(r.stage)) + (r.stage === 'subcommittee' ? ' (subcommittee)' : '');
 async function bill(key: string, tab: string): Promise<View> {
-  const [b, coms] = await Promise.all([get<BillPage>('v3/bill/' + key), get<Committees>('v3-committees')]), name = billName(key), patron = b.patron?.id ? db.member.get(b.patron.id) : null;
+  const [b, coms] = await Promise.all([entry<BillPage>('v3/bill', key), get<Committees>('v3-committees')]), name = billName(key), patron = b.patron?.id ? db.member.get(b.patron.id) : null;
   const rolls = Object.entries(b.rolls).sort((x, y) => x[1].date.localeCompare(y[1].date)), topics = b.topics.map(t => ({ ...t, t: db.topic.get(t.id) })).filter((t): t is typeof t & { t: TopicCard } => !!t.t);
   const finals = (['House', 'Senate'] as Body[]).map(body => rolls.filter(([, r]) => r.body === body && r.stage === 'final passage').pop()?.[1]).filter((r): r is Roll => !!r);
   const committees = [...new Set(rolls.filter(([, r]) => r.committee).map(([, r]) => r.body + ' ' + r.committee))];
@@ -138,7 +138,7 @@ async function member(id: string, tab: string): Promise<View> {
   const m = db.member.get(id);
   if (!m) throw new Error('No member with that id.');
   const pin = readPin(), mine = pin && (pin.delegate.id === id || pin.senator.id === id), own = partyWord(m.party) + 's';
-  const [d, coms, seatsRun] = await Promise.all([get<MemberVotes>('v2/member/' + m.id), get<Committees>('v3-committees'), loadSeats()]), ran = politiciansOf(seatsRun).find(p => p.member === m.id), introduced = db.bills.filter(b => b[4] === m.id);
+  const [d, coms, seatsRun] = await Promise.all([entry<MemberVotes>('v2/member', m.id), get<Committees>('v3-committees'), loadSeats()]), ran = politiciansOf(seatsRun).find(p => p.member === m.id), introduced = db.bills.filter(b => b[4] === m.id);
   const seats = Object.entries(coms).filter(([, c]) => c[3].includes(m.id)), subsOf = (id: string): string[] => seats.filter(([, c]) => c[2] === id).map(([, c]) => c[0]);
   const col = h('aside', { class: 'pcol' }, face(m, { link: false }),
     photoCredit(m), h('h1', { tabindex: -1 }, m.name), h('p', { class: 'lede' }, (m.left ? 'Former ' + ROLE[m.body].toLowerCase() : ROLE[m.body]) + ' for district ' + m.district), h('p', null, partyChip(m), mine ? label('Your ' + ROLE[m.body].toLowerCase()) : null),
@@ -186,7 +186,7 @@ async function member(id: string, tab: string): Promise<View> {
   };
   const money = async (): Promise<Kid> => {
     if (m.raised == null) return h('p', { class: 'blank' }, 'We could not match a campaign committee to this member, so there is no money to show. That is a gap in our matching, not a finding.');
-    return [followMoney(m.id), moneyView(await get<Money>('money/' + m.id))];
+    return [followMoney(m.id), moneyView(await entry<Money>('money', m.id))];
   };
   const patroned = (): Kid => introduced.length ? [h('p', { class: 'sub' }, plural(introduced.length, 'bill') + ' introduced as chief patron and placed on a topic; ' + introduced.filter(b => b[3] === 'became law').length + ' became law.'),
     h('div', { class: 'box flush' }, h('ul', { class: 'list' }, fold(introduced.map(billRow), 30, 'bills'))), sourceVotes()] : h('p', { class: 'blank' }, 'No bill placed on a topic names this member as chief patron.');
@@ -266,7 +266,7 @@ const electionsView = (runs: Run[]): HTMLElement => h('ul', { class: 'list' }, r
 async function politician(id: string): Promise<View> {
   const p = politiciansOf(await loadSeats()).find(x => x.id === id);
   if (!p) return notFound(['No politician with that id. ', link(govHref('politicians'), 'See every politician'), '.']);
-  const m = db.member.get(p.member), money = await get<Money>('money/' + id).catch(() => null);
+  const m = db.member.get(p.member), money = await entry<Money>('money', id).catch(() => null);
   return { title: p.name, body: [crumbs(['Politicians', govHref('politicians')], [p.name]),
     h('header', { class: 'phead' }, h('span', { class: 'face' + ringOf(p.party), role: 'img', 'aria-label': p.name }, likeness(m || p)), h('div', null, h('h1', null, p.name), photoCredit(m || { id }), h('p', null, partyText(p.party) + (m ? ' · ' : ''), m ? link(memberHref(m), 'member of the ' + m.body) : null))),
     h('section', null, h('h2', null, 'Elections'), electionsView(p.runs)),
@@ -277,7 +277,7 @@ async function politician(id: string): Promise<View> {
 // ---- topic ----
 let topicBody: Body = 'House';
 async function topic(id: string): Promise<View> {
-  const d = await get<TopicPage>('topic/' + id), t = d.topic, view = h('div', null);
+  const d = await entry<TopicPage>('topic', id), t = d.topic, view = h('div', null);
   const draw = (): void => {
     const ch = d.chambers[topicBody];
     const placed = ch.members.map(r => ({ m: db.member.get(r.id), a: r.cells.filter(c => c === 'A').length, n: r.cells.filter(c => c === 'A' || c === 'B').length })).filter((o): o is { m: Member; a: number; n: number } => !!o.m && o.n > 0);

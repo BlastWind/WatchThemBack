@@ -230,6 +230,20 @@ _voted = con.execute("""
 assert _voted[0] > 500 and _voted[1] >= 0.95 * _voted[0], _voted
 print(f"committees: {_voted[1]} of {_voted[0]} bill-committee votes have a referral line to that committee")
 
+# Packs (build/pack.py): what the page reads is what the build steps wrote, nothing lost and nothing stale, in few files.
+import pack  # noqa: E402
+_index, _n = json.loads((server.OUT / "pack/index.json").read_text()), 0
+for _f in pack.FOLDERS:
+    _to, _got = server.OUT / "pack" / _f.replace("/", "-"), {}
+    for _k in range(_index[_f]["n"]):
+        _d = json.loads((_to / f"{_k}.json").read_text())
+        assert all(pack.slot(i, _index[_f]["n"]) == _k for i in _d)
+        _got.update(_d)
+    _got.update({i: json.loads((_to / f"own/{i}.json").read_text()) for i in _index[_f]["own"]})
+    assert _got == {p.stem: json.loads(p.read_text()) for p in (server.OUT / _f).glob("*.json")}, (_f, "packs are stale: run build/pack.py us-va")
+    _n += len(_got)
+print(f"packs: {_n} pages in {sum(1 for _ in (server.OUT / 'pack').rglob('*.json'))} files")
+
 # In office: the page shows whoever is on a chamber's own list, one for each seat, and nobody who left.
 _ms = json.loads((server.OUT / "v2.json").read_text())["members"]
 assert {m["id"] for m in _ms if not m.get("left")} == {i for i, in con.execute("SELECT id FROM member WHERE seat_source LIKE 'official%'")}

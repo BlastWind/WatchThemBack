@@ -2,6 +2,7 @@
 // components every page uses. No side effects on import. Wording stays neutral: what was voted, what was given.
 
 // ---- DOM: every string reaches the page as a text node, never as markup ----
+import { slot, type PackIndexDTO } from './v3pack.js';
 export type Kid = Node | string | number | null | false | undefined | Kid[];
 export type Attrs = Record<string, unknown> | null;
 export const flat = (k: Kid): (Node | string)[] => Array.isArray(k) ? k.flatMap(flat) : k == null || k === false ? [] : [typeof k === 'number' ? String(k) : k];
@@ -58,6 +59,14 @@ export function get<X>(path: string): Promise<X> {
   const url = '/data/' + here.gov + '/' + path + '.json';
   if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(path); return r.json(); }));
   return cache.get(url) as Promise<X>;
+}
+/** One donor, bill, topic or person, out of the pack that holds it (build/pack.py). Fails when there is none with that id. */
+export async function entry<X>(folder: 'network/node' | 'funder' | 'v3/bill' | 'money' | 'topic' | 'v2/member', id: string): Promise<X> {
+  const packs = (await get<PackIndexDTO>('pack/index'))[folder], dir = 'pack/' + folder.replace('/', '-') + '/';
+  if (packs?.own.includes(id)) return get<X>(dir + 'own/' + id);
+  const all = packs ? await get<Record<string, X>>(dir + slot(id, packs.n)) : {};
+  if (!Object.hasOwn(all, id)) throw new Error(folder + ' ' + id);
+  return all[id];
 }
 const ENOUGH = 10; // a direction is shown only when the median member has this many counted votes on it
 let loading = { gov: '', done: Promise.resolve() };

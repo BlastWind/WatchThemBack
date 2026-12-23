@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { checkAddress, lisId, lookup, staticFile, Roster } from './server';
 import { checkAnswer, Item } from './decide';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
+import { slot } from './v3pack';
 import { latest, partyOf, politiciansOf, standing, statewideNow, SeatDTO } from './v3people';
 import { byName, fitCell, nest, pack } from './v3flow';
 import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
@@ -56,6 +57,9 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   assert.deepEqual([stand('g', true), stand('x'), stand('x', true), stand('old'), stand('m'), stand('out'), stand('new')], ['office', 'lost', 'office', 'other', 'other', 'lost', 'other']);
   assert.deepEqual(['D', 'Democratic', 'Republican', 'Independent', 'Green', ''].map(partyOf), ['D', 'D', 'R', 'I', 'Green', '']);
   assert.deepEqual([latest(folk.get('out')!).cycle, latest(folk.get('new')!).cycle], ['2025-11', '2027-11']);
+
+  // Packs: the page and build/pack.py agree on where an id is (FNV-1a's published value for "a").
+  assert.deepEqual([slot('a', 2 ** 32), slot('a', 256), slot('é', 1)], [0xe40c292c, 0x2c, 0]);
 
   // Decision page: only a known question, one of its own answers or none, and a short note are stored.
   const qs = new Map<string, Item>([['pair_a_b', { id: 'pair_a_b', options: [{ value: 'same', label: 'Same' }] }]]);
