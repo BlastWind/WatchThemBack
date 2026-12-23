@@ -248,6 +248,20 @@ const loadMotion = (): Promise<typeof MotionLib | null> => motion ??= new Promis
 const tint = (toD: Dollars, all: Dollars): string => { const t = all ? 2 * toD / all - 1 : 0; return `color-mix(in oklab, var(${t > 0 ? '--lean-D' : '--lean-R'}) ${(100 * Math.abs(t)).toFixed(0)}%, var(--even))`; };
 const surname = (p: Person): string => p.name.replace(/,.*$/, '').split(' ').at(-1)!;
 
+/** Panel sizes the reader dragged, kept until the page is reloaded: the web's share of the width in %, the profile's width in px, a phone's profile height in % of the screen. */
+type Edge = 'web' | 'side' | 'sheet';
+const EDGES: Record<Edge, { name: string; min: number; max: number; start: number; step: number }> = { web: { name: 'Width of the money web', min: 25, max: 75, start: 50, step: 2 }, side: { name: 'Width of the profile', min: 260, max: 640, start: 340, step: 20 }, sheet: { name: 'Height of the profile', min: 20, max: 85, start: 42, step: 4 } };
+const sizes: Record<Edge, number> = { web: EDGES.web.start, side: EDGES.side.start, sheet: EDGES.sheet.start };
+/** An edge between panels: drag it, use the arrow keys, or double-click for the starting size. `at` is the size a pointer asks for; `grows` is 1 when moving right or down makes it larger. */
+function edge(id: Edge, at: (e: PointerEvent) => number, grows: 1 | -1, show: () => void): HTMLElement {
+  const { name, min, max, start, step } = EDGES[id];
+  const set = (v: number): void => { sizes[id] = Math.min(max, Math.max(min, v)); el.setAttribute('aria-valuenow', String(Math.round(sizes[id]))); show(); };
+  const el = h('div', { class: 'nedge ' + id, role: 'separator', tabindex: 0, title: name + ': drag to change, double-click to reset', 'aria-label': name, 'aria-orientation': id === 'sheet' ? 'horizontal' : 'vertical', 'aria-valuemin': min, 'aria-valuemax': max, 'aria-valuenow': Math.round(sizes[id]),
+    onpointerdown: (e: PointerEvent) => { e.preventDefault(); el.setPointerCapture(e.pointerId); }, onpointermove: (e: PointerEvent) => { if (el.hasPointerCapture(e.pointerId)) set(at(e)); }, ondblclick: () => set(start),
+    onkeydown: (e: KeyboardEvent) => { const way = ({ ArrowLeft: -1, ArrowUp: -1, ArrowRight: 1, ArrowDown: 1 } as Record<string, number>)[e.key]; if (way) { e.preventDefault(); set(sizes[id] + way * grows * step); } } });
+  return el;
+}
+
 export async function money(arg: string): Promise<View> {
   const [net, g, more, counted, lib] = await Promise.all([network(), loadGifts(), get<FlowsDTO>('v3-flows').catch(() => null), committeesOf(), loadMotion()]);
   if (!net || !more) return { title: 'Money web', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'Money web'), h('p', { class: 'lede' }, 'The payments between committees have not been built for this government yet, or could not be loaded.')) };
@@ -352,7 +366,7 @@ export async function money(arg: string): Promise<View> {
       el.querySelector('small')!.textContent = usdK(b.amount);
     }
     const at = circles.get(key); // the words lie over the bubbles, in the half away from the one pointed at
-    about.hidden = !f.name; about.classList.toggle('upper', !!at && at.y - donors.scrollTop > donors.clientHeight / 2);
+    about.hidden = !f.name; about.classList.toggle('upper', !!at && at.y * scale - donors.scrollTop > donors.clientHeight / 2);
     about.replaceChildren(h('p', null, h('b', null, f.name), ' ', f.text), h('div', { class: 'acts' }, f.entity && key === pin ? h('button', { type: 'button', class: 'btn primary', onclick: () => profile(f.entity!) }, 'Profile') : null, pin && key === pin ? h('button', { type: 'button', class: 'btn', onclick: () => choose('') }, 'Clear') : null));
     tags.replaceChildren(...[...drawn].flatMap(([k, b]) => {
       const x = f.bubbles.get(k), c = circles.get(k)!;
@@ -409,6 +423,33 @@ export async function money(arg: string): Promise<View> {
   /** Choose a name and open its profile; one with no bubble or face gets the profile alone. */
   function show(id: string, name: string): void { if (reveal(id)) profile(focusOf(pin).entity!); else { choose(''); history.replaceState(null, '', moneyHref(id)); profile({ tag: 'name', id, name }); } }
 
+  // -- zooming and panning: the field is scaled and its pane scrolls, so a wheel, a finger and the keyboard all pan --
+  let scale = 1, dragged = false;
+  const percent = h('span', { class: 'mono', role: 'status' }, '100%'), closerIn = h('button', { type: 'button', class: 'btn', 'aria-label': 'Zoom in', onclick: () => zoom(scale * 1.25) }, '+'), furtherOut = h('button', { type: 'button', class: 'btn', 'aria-label': 'Zoom out', onclick: () => zoom(scale / 1.25) }, '−');
+  const zooms = h('div', { class: 'nzoom', role: 'group', 'aria-label': 'Zoom the money web' }, furtherOut, percent, closerIn, h('button', { type: 'button', class: 'btn', onclick: () => { zoom(1); donors.scrollTo(0, 0); } }, 'Reset'));
+  /** Zoom to `z`, keeping the point (x, y) of the pane where it is. */
+  function zoom(z: number, x = donors.clientWidth / 2, y = donors.clientHeight / 2): void {
+    const low = matchMedia('(max-width: 900px)').matches ? 1 : 0.4, was = scale, left = donors.scrollLeft, top = donors.scrollTop; // on a phone the pane is as tall as its field, so there is nothing to zoom out for
+    scale = Math.min(5, Math.max(low, Math.abs(z - 1) < 0.02 ? 1 : z));
+    const spare = Math.max(0, 1 - scale);
+    field.style.transform = scale === 1 ? '' : `translateX(${field.clientWidth * spare / 2}px) scale(${scale})`; field.style.marginBottom = spare ? 16 - field.offsetHeight * spare + 'px' : '';
+    if (scale !== was) donors.scrollTo((left + x - 16) * scale / was + 16 - x, (top + y - 16) * scale / was + 16 - y);
+    donors.classList.toggle('zoomed', scale > 1); percent.textContent = Math.round(scale * 100) + '%';
+  }
+  donors.addEventListener('wheel', e => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); const o = donors.getBoundingClientRect(); zoom(scale * Math.exp(-Math.max(-50, Math.min(50, e.deltaY)) * 0.01), e.clientX - o.left, e.clientY - o.top); }, { passive: false }); // a trackpad's pinch arrives as Ctrl and the wheel
+  donors.addEventListener('pointerdown', e => {
+    dragged = false;
+    if (e.pointerType !== 'mouse' || e.button) return; // a finger pans by scrolling
+    const from = { x: e.clientX + donors.scrollLeft, y: e.clientY + donors.scrollTop }, begun = { x: e.clientX, y: e.clientY }, stop = new AbortController(), on = { signal: stop.signal };
+    donors.addEventListener('pointermove', m => {
+      if (!dragged && Math.hypot(m.clientX - begun.x, m.clientY - begun.y) < 5) return;
+      if (!dragged) { dragged = true; donors.setPointerCapture(m.pointerId); aim(''); }
+      quiet = performance.now() + 100; donors.scrollTo(from.x - m.clientX, from.y - m.clientY);
+    }, on);
+    for (const end of ['pointerup', 'pointercancel']) window.addEventListener(end, () => stop.abort(), on);
+  });
+  donors.addEventListener('click', e => { if (dragged && e.detail) { e.stopPropagation(); e.preventDefault(); } dragged = false; }, true); // letting go after a drag is not a click
+
   // -- the bubbles --
   const label = (b: Bubble): string => `${b.name}: ${usdK(b.amount)} ${{ all: 'given', politicians: 'given to politicians', groups: 'given to PACs and parties', received: 'received' }[by]}`;
   function draw(): void {
@@ -416,7 +457,7 @@ export async function money(arg: string): Promise<View> {
     if (space.w <= 0) return;
     const holder = new Map(now.flatMap(b => (b.inside || []).map((c): [Key, Key] => [c.key, b.key]))), before = circles, holds = (document.activeElement as HTMLElement | null)?.dataset.key;
     const placed = nest(now, space, least);
-    circles = placed.circles; drawn = new Map(flat_.map(b => [b.key, b])); field.style.height = placed.height + 'px';
+    circles = placed.circles; drawn = new Map(flat_.map(b => [b.key, b])); field.style.height = placed.height + 'px'; zoom(scale);
     for (const [key, el] of [...elements]) if (!drawn.has(key)) { elements.delete(key); el.inert = true; if (lib && !still.matches) lib.animate(el, { opacity: 0, scale: 0.4 }, { duration: 0.18 }).then(() => el.remove()); else el.remove(); }
     for (const b of flat_) {
       const had = elements.get(b.key), el = had || h('button', { type: 'button', 'data-key': b.key, onclick: () => choose(b.key) }, h('span', null, h('b', null, ''), h('small', { class: 'mono' }, '')));
@@ -463,8 +504,12 @@ export async function money(arg: string): Promise<View> {
   const body = h('div', { class: 'money' }, h('header', { class: 'nhead' }, h('h1', { class: 'hide', tabindex: -1 }, 'Money web'),
       h('div', { class: 'nsize' }, h('span', { 'aria-hidden': 'true' }, 'Size by'), sizer.el),
       nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (n) show(n.id, n.name); }),
-      h('p', { class: 'wkey' }, h('span', null, 'Money to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats'), h('span', { class: 'none' }, h('i', { class: 'nplain', 'aria-hidden': 'true' }), 'none to politicians'))),
-    donors, about, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Show'), filter.el, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter.el)), wall), panel, status);
+      h('p', { class: 'wkey' }, h('span', null, 'Money to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats'), h('span', { class: 'none' }, h('i', { class: 'nplain', 'aria-hidden': 'true' }), 'none to politicians')), zooms),
+    donors, about, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Show'), filter.el, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter.el)), wall), panel,
+    edge('web', e => { const l = donors.getBoundingClientRect().left; return 100 * (e.clientX - l) / (wall.parentElement!.getBoundingClientRect().right - l); }, 1, resize),
+    edge('side', e => panel.getBoundingClientRect().right - e.clientX, -1, resize), edge('sheet', e => 100 * (innerHeight - e.clientY) / innerHeight, -1, resize), status);
+  function resize(): void { for (const [k, v] of [['--web', sizes.web + 'fr'], ['--wall', 100 - sizes.web + 'fr'], ['--side', sizes.side + 'px'], ['--sheet', sizes.sheet + 'dvh']]) body.style.setProperty(k, v); }
+  resize();
   for (const pane of [field, wall]) {
     pane.addEventListener('pointerover', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet) aim(keyAt(e)); });
     pane.addEventListener('pointermove', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet && !hover) aim(keyAt(e)); });

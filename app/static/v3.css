@@ -335,10 +335,14 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .money { --even: light-dark(#c9aef0, #67509a); --lean-D: light-dark(#8fb4f5, #3a6bab); --lean-R: light-dark(#f29c98, #a34a4f); --out: light-dark(#e39a00, #ffc53d); --in: light-dark(#0b9a8d, #2dd4bf); }
 .nsize { flex: none; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); white-space: nowrap; } .nbubble.plain { background: var(--panel) !important; outline: 2px solid var(--even); outline-offset: -2px; } .nbubble.plain.adds { outline: 1.5px dashed var(--ink-2); outline-offset: -3px; }
 .nwall h2 .as-link { font-size: 12px; font-weight: 500; } .nwall section[hidden] { display: none; }
-.money { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); height: calc(100dvh - 56px); min-height: 620px; } .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 340px; }
+.money { display: grid; position: relative; grid-template: auto minmax(0, 1fr) / minmax(0, var(--web)) minmax(0, var(--wall)); height: calc(100dvh - 56px); min-height: 620px; } .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, var(--web)) minmax(0, var(--wall)) var(--side); }
 .nhead { grid-column: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding: 14px 20px 10px; } .nhead .namebox { flex: 1 1 200px; max-width: 240px; }
 /* scrollbar-gutter: the panes size what is in them by their width, so a scrollbar coming or going must not change it, or the page redraws forever */
-.ndonors { grid-area: 2 / 1; margin: 0; overflow: hidden auto; scrollbar-gutter: stable; } .nfield { position: relative; margin: 16px; }
+.ndonors { grid-area: 2 / 1; margin: 0; overflow: auto; scrollbar-width: none; } .ndonors.zoomed { cursor: grab; } .ndonors:active { user-select: none; } .nfield { position: relative; margin: 16px; transform-origin: 0 0; } /* no scrollbars: one appearing on zoom would resize the pane */
+.nzoom { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--ink-2); } .nzoom .btn { min-width: 28px; height: 28px; padding: 0 8px; justify-content: center; } .nzoom .mono { min-width: 40px; text-align: center; }
+/* The edges between panels, for dragging. */
+.nedge { z-index: 6; width: 10px; cursor: col-resize; touch-action: none; } .nedge::after { content: ''; display: block; width: 4px; height: 100%; margin: 0 3px; border-radius: 2px; } .nedge:is(:hover, :active, :focus-visible)::after { background: var(--in); }
+.nedge.web { grid-area: 1 / 2 / 3 / 3; justify-self: start; margin-left: -5px; } .nedge.side { grid-area: 1 / 3 / 3 / 4; justify-self: start; margin-left: -5px; } .nedge.sheet, .panel[hidden] ~ .nedge.side { display: none; }
 .nbubble { position: absolute; left: 0; top: 0; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; color: var(--ink); line-height: 1.15; text-align: center; transition: opacity 0.2s, box-shadow 0.2s; }
 .nbubble > span { width: 84%; max-height: 82%; overflow: hidden; } .nbubble b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-weight: 600; } .nbubble small { display: block; font-size: 0.85em; white-space: nowrap; } .nbubble b { overflow-wrap: anywhere; } .nbubble.small > span { width: 92%; } .nbubble.small b { font-weight: 500; } .nbubble.small.glow b { -webkit-line-clamp: 2; } .nbubble.small:not(.glow) small { display: none; }
 .nbubble.closes { background: var(--panel); box-shadow: inset 0 0 0 1px var(--line-2); } .nbubble.closes > span { position: absolute; top: 7px; left: 50%; translate: -50% 0; width: 56%; max-height: none; font-size: 12px; line-height: 18px; } .nbubble.closes b { display: block; text-overflow: ellipsis; white-space: nowrap; } .nbubble.closes small { display: none; }
@@ -365,18 +369,19 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .wkey .nplain { flex: none; width: 16px; height: 16px; border: 2px solid var(--even); border-radius: 50%; background: var(--panel); }
 .money > .panel { grid-area: 1 / 3 / 3 / 4; position: relative; overflow-wrap: anywhere; } .money > .panel[hidden] { display: none; } .panel:focus { outline: none; } .money .close { position: sticky; top: 0; z-index: 2; display: block; width: 36px; height: 36px; margin: 0 0 0 auto; background: var(--panel); }
 .acts { display: flex; flex-wrap: wrap; gap: 8px; } .inout { display: flex; gap: 24px; color: var(--ink-2); } .inout b { font-size: 20px; color: var(--ink); }
-@media (max-width: 1240px) { .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .money > .panel { position: fixed; inset: 56px 0 0 auto; z-index: 25; width: 340px; box-shadow: var(--shadow); } }
+@media (max-width: 1240px) { .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, var(--web)) minmax(0, var(--wall)); } .nedge.side { position: fixed; inset: 56px calc(var(--side) - 5px) 0 auto; z-index: 26; } .money > .panel { position: fixed; inset: 56px 0 0 auto; z-index: 25; width: var(--side); box-shadow: var(--shadow); } }
 @media (max-width: 900px) {
   /* The faces stay on screen while the donors scroll beneath them, so a tap on a donor shows its effect. */
   body:has(.money) .top { position: relative; } .money, .money:has(> .panel:not([hidden])) { display: flex; flex-direction: column; height: auto; min-height: 0; } .nhead { padding: 12px 16px 8px; } .nhead .namebox { flex: 1 1 100%; max-width: none; }
   .npeople { position: sticky; top: 0; z-index: 5; order: 1; padding: 8px 12px; border: 0; border-block: 1px solid var(--line); } .nabout { position: fixed; inset: auto 12px 12px; z-index: 6; width: auto; max-width: none; margin: 0; } .money:has(> .panel:not([hidden])) .nabout { display: none; } .nsort > span { display: none; } .nwall { flex: none; max-height: 50dvh; }
   .nsize { flex: 1 0 100%; overflow-x: auto; } .nsize > span { display: none; }
   .nwall section { display: grid; grid-template-columns: 62px minmax(0, 1fr); padding-bottom: 5px; } .nwall h2 { height: auto; padding: 2px 0 0; font-size: 10px; line-height: 12px; } .nwall h2 span { display: block; font-weight: 500; }
-  .ndonors { order: 2; overflow: visible; min-height: 420px; }
-  .money > .panel { inset: auto 0 0; width: auto; max-height: 42dvh; padding-top: 14px; border: 1px solid var(--line-2); border-radius: 14px 14px 0 0; }
+  .ndonors { order: 2; min-height: 420px; }
+  .nedge.web, .nedge.side { display: none; } .panel:not([hidden]) ~ .nedge.sheet { display: block; position: fixed; inset: auto 0 calc(var(--sheet) - 12px); z-index: 26; width: auto; height: 24px; cursor: row-resize; } .nedge.sheet::after { width: 44px; height: 4px; margin: 14px auto 0; background: var(--line-2); }
+  .money > .panel { inset: auto 0 0; width: auto; height: var(--sheet); max-height: none; padding-top: 14px; border: 1px solid var(--line-2); border-radius: 14px 14px 0 0; }
 }
 
-.wkey { flex: 1 0 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12px; color: var(--ink-2); } .wkey i { width: 96px; height: 10px; border-radius: 3px; background: linear-gradient(to right in oklab, var(--lean-R), var(--even), var(--lean-D)); }
+.wkey { flex: 1 1 300px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12px; color: var(--ink-2); } .wkey i { width: 96px; height: 10px; border-radius: 3px; background: linear-gradient(to right in oklab, var(--lean-R), var(--even), var(--lean-D)); }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .wkey .none { display: flex; align-items: center; gap: 8px; margin-left: 10px; white-space: nowrap; }
