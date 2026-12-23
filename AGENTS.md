@@ -1,6 +1,6 @@
-# TrackVA: notes for agents
+# WatchThemBack: notes for agents
 
-TrackVA lets a curious voter see how their legislators vote, who funds them, and how the two line up. It starts with the Virginia General Assembly and is meant to extend to other states and to local governments.
+WatchThemBack lets a curious voter see how their legislators vote, who funds them, and how the two line up. It starts with the Virginia General Assembly and is meant to extend to other states and to local governments.
 
 Read these before doing anything:
 - `plan.md`: the design, the rules, and the decisions made so far.
@@ -21,7 +21,7 @@ The datasets are built with AI help, not only displayed with it. There are two l
 - A topic is a neutral question with two named ends.
 - Since 2026-12-19 (the user agreed): subjects are tags, not homes; topics form a tree of narrower cases (at most three levels); topics live in one registry (`data/registry/topics.json`) with permanent ids; every same / different / narrower / rename ruling, for any entity, goes in the ledger (`data/ledger/rulings.csv`, `raters/ledger.py`), which builds read. See `plan.md`, "Reorganisation, 2026-12-19".
 - Since 2026-12-20 (the user decided): the top-level and six hidden nouns above (Bill was a fourth top-level noun until 2026-12-22); one industry list shared by every government, like the topic registry; raw downloads are never published, the processed tables and page data are. The file layout and order of work in `plan.md`, "Reorganisation, 2026-12-20", were agreed by the user the same day.
-- Since 2026-12-20 (the user decided): the site shows one government at a time. It opens on the list of governments (`app/static/governments.json`); each government's pages and data live under its own id (`#/us-va/...`, `app/static/data/us-va/`), and only the open government's data is downloaded. A reader can download a government's data. (Stars and lists were removed on 2026-12-23, by the user.)
+- Since 2026-12-20 (the user decided): the site shows one government at a time. It opens on the list of governments (`app/static/governments.json`); each government's pages and data live under its own id (`/us-va/...`, `app/static/data/us-va/`), and only the open government's data is downloaded. A reader can download a government's data. (Stars and lists were removed on 2026-12-23, by the user.)
 - Since 2026-12-22 (the user decided): how two names of organisations are joined, for every government.
   - **Same.** Names that differ only by abbreviation (VA and Virginia, Assn and Association) are merged without asking, and the spelled-out name is shown. Every spelling as filed stays recorded and searchable. Not when the two are registered as separate committees, or one paid the other: those are never one entity on spelling alone.
   - **Related.** Groups that are tied but separate (a national group and its state PAC, a union and its fund, a campaign and its victory PAC) both stay, with their own money, under a **family** with its own name, such as "Planned Parenthood groups". A family is a label over entities: payments between its members stay visible, and its members' money is never added up as if it were one group's.

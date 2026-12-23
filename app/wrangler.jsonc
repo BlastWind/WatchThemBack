@@ -1,7 +1,8 @@
 // Static files on Cloudflare. Cloudflare builds and deploys them on every push to main (the repository is
 // connected in the Cloudflare dashboard; root directory app, build command in app/README.md). No code runs there.
+// An address with no file behind it gets index.html, which draws the page it names.
 {
   "name": "watchthemback",
   "compatibility_date": "2026-12-19",
-  "assets": { "directory": "./static" }
+  "assets": { "directory": "./static", "not_found_handling": "single-page-application" }
 }

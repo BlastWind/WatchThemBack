@@ -1,6 +1,6 @@
 // Checks for the server, without touching the network. Run: npm test
 import assert from 'node:assert/strict';
-import { staticFile } from './server';
+import { isPage, staticFile } from './server';
 import { billsBy } from './v3office';
 import { countAt, cutWords, DEFAULTS, reaches, readSettings } from './v3settings';
 import { checkAnswer, Item } from './decide';
@@ -70,6 +70,8 @@ import { byName, fitCell, nest, pack } from './v3flow';
   assert.ok(staticFile('/')?.endsWith('index.html') && staticFile('/data/topic/T01.json') && staticFile('/v3.js'));
   for (const p of ['/../package.json', '/data/../../package.json', '/.env', '/data/.x.json', '//etc/passwd', '/a%2e%2e/b.json', '/trackva.db', '', '/data/'])
     assert.equal(staticFile(p), null, p);
+  assert.ok(isPage('/us-va') && isPage('/us-va/member/va-member-S0102/money') && isPage('/us-va/politicians/'));
+  for (const p of ['/', '/v3.js', '/data/us-va/none', '/.env', '//etc', '/us-va/../x']) assert.ok(!isPage(p), p);
 
   console.log('all server checks pass');
 })();

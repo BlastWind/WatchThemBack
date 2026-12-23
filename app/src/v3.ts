@@ -1,7 +1,7 @@
 // The site (static/index.html): a money web, politicians like profiles, topics that open to their bills, bills laid out like pull requests.
 // Data: what build/build_v2.py and build/build_v3.py write, plus the topic, money and funder files of the first site.
 // Wording stays neutral: what was voted, what was given, never why.
-import { missedNote, moneyDates, h, flat, likeness, photoCredit, db, get, entry, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
+import { visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get, entry, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, tallyBar, bar, track, statePill, tone, label, billRow,
   countBreaks, tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
@@ -267,22 +267,24 @@ const SORTS: { id: string; text: string; kind?: 0 | 1 | 2 }[] = [{ id: 'raised',
 const politicianCard = (p: Listed, kind?: 0 | 1 | 2): HTMLElement => { const got = kind == null ? -1 : shareFrom(p.from, kind); return h('a', { class: 'card', href: pageOf(p.id), 'data-text': p.name + ' ' + partyText(p.party) + ' ' + p.line + ' ' + p.seat },
   p.m ? face(p.m, { link: false }) : h('span', { class: 'face' + ringOf(p.party), role: 'img', 'aria-label': p.name }, likeness(p)), h('span', null, h('b', null, p.name), h('small', null, partyText(p.party) + ' · ' + p.line)),
   h('span', { class: 'stats mono' }, h('span', null, p.raised == null ? 'no money matched' : usdK(p.raised)), kind != null ? got < 0 ? null : h('span', null, pct(got), h('span', { class: 'hide' }, ' from ' + ['people', 'organisations', 'committees'][kind])) : p.m?.compared ? h('span', null, withParty(p.m) + ' with party') : null)); };
-const peopleState = { show: 'office' as 'office' | 'lost' | 'all', sort: 'raised', seat: 'All' as 'All' | Listed['seat'] };
+const peopleState = { show: 'office' as 'office' | 'lost' | 'all', sort: 'raised' };
+/** The parts of the list, as on the money web: the statewide offices, then each chamber by party. */
+const PARTS = ['Statewide', ...['House', 'Senate'].flatMap(b => [b + ' Democrats', b + ' Republicans', b + ', other parties'])];
+const partOf = (p: Listed): string => p.seat === 'Statewide' ? p.seat : p.party === 'D' || p.party === 'R' ? p.seat + ' ' + partyWord(p.party) + 's' : p.seat + ', other parties';
 async function politicians(): Promise<View> {
   const st = peopleState, all = everyone(await loadSeats()), sort = SORTS.find(s => s.id === st.sort)!;
   const last = (p: Listed): string => p.name.replace(/,.*$/, '').replace(/ (Jr|Sr|I{2,3}|IV)\.?$/i, '').split(' ').pop()!, share = (p: Listed): number => p.m?.compared ? p.m.breaks / p.m.compared : -1;
   const order: Record<string, (a: Listed, b: Listed) => number> = { name: (a, b) => last(a).localeCompare(last(b)) || a.name.localeCompare(b.name), raised: (a, b) => (b.raised || 0) - (a.raised || 0), breaks: (a, b) => share(b) - share(a) };
-  const shown = all.filter(p => st.show === 'all' || p.now === st.show), cards = shown.filter(p => st.seat === 'All' || p.seat === st.seat).sort(sort.kind == null ? order[st.sort] : (a, b) => shareFrom(b.from, sort.kind!) - shareFrom(a.from, sort.kind!) || order.raised(a, b)).map(p => politicianCard(p, sort.kind)), n = (now: Standing): string => num(all.filter(p => p.now === now).length);
+  const shown = all.filter(p => st.show === 'all' || p.now === st.show), sorted = [...shown].sort(sort.kind == null ? order[st.sort] : (a, b) => shareFrom(b.from, sort.kind!) - shareFrom(a.from, sort.kind!) || order.raised(a, b)), parts = PARTS.map(name => ({ name, cards: sorted.filter(p => partOf(p) === name).map(p => politicianCard(p, sort.kind)) })).filter(x => x.cards.length), n = (now: Standing): string => num(all.filter(p => p.now === now).length);
   const lede = { office: '',
     lost: 'People who hold none of these offices and lost the latest election we have a result for.',
     all: 'Everyone in office, everyone defeated, and those who left office or opened a campaign committee with no result found by us.' }[st.show];
   return { title: 'Politicians', body: [
     pageHead('Politicians', lede),
-    h('div', { class: 'toolbar' }, filterBox('Find a politician', () => cards),
+    h('div', { class: 'toolbar' }, filterBox('Find a politician', () => parts.flatMap(x => x.cards)),
       seg('Politicians shown', [['office', 'In office ' + n('office')], ['lost', 'Defeated ' + n('lost')], ['all', 'Everyone ' + num(all.length)]], st.show, v => { st.show = v; route(); }),
-      seg('Office', [['All', 'All offices'], ['Statewide', 'Statewide'], ['House', 'House'], ['Senate', 'Senate']], st.seat, v => { st.seat = v; route(); }),
       h('label', { class: 'pick' }, h('span', { class: 'hide' }, 'Sort by'), h('select', { id: 'sort-by', onchange: (e: Event) => { st.sort = (e.target as HTMLSelectElement).value; refocus = 'sort-by'; route(); } }, SORTS.map(s => h('option', { value: s.id, selected: s.id === st.sort }, s.text + (s.id === 'raised' ? ' ' + db.site.period.from.slice(0, 4) : s.id === 'breaks' ? ' ' + db.meta.session.slice(0, 4) : '')))))),
-    cards.length ? h('div', { class: 'cards' }, cards) : h('p', { class: 'blank' }, 'Nobody here matches.'),
+    parts.map(x => h('section', { class: 'part' }, h('h2', null, x.name), h('div', { class: 'cards' }, x.cards))),
     h('p', { class: 'source' }, '“With party” counts the final votes where ' + cutWords(prefs.now.cut) + ' of the member\'s party voted one way. You can change that share in Settings.'),
     st.show === 'office' ? null : h('p', { class: 'source' }, 'Results are the Department of Elections\' official results, 2023 onward; each person\'s page links to theirs. "Not on a ballot found by us" means a committee was opened but no ballot for that seat that year carries the name. Office, district and party come from the committee\'s reports. Somebody who filed under two slightly different names is listed twice until that is settled.')] };
 }
@@ -399,9 +401,11 @@ function topics(arg: string): View {
 
 // ---- governments ----
 let refocus = ''; // the id to put focus back on after a redraw
+/** 'Virginia State' */
+const govName = (g: Gov): string => g.name + ' ' + cap(g.level);
 function governments(): View {
   const cards = govs.map(g => h('article', { class: 'box gov', 'data-text': g.name + ' ' + g.level + ' ' + (g.parent?.name || '') + ' ' + g.body },
-    h('header', null, h('span', null, link('#/' + g.id, h('b', null, g.name)), h('small', null, ' ' + cap(g.level) + (g.parent ? ' · within ' + g.parent.name : '')))),
+    h('header', null, h('span', null, link('/' + g.id, h('b', null, govName(g))), h('small', null, g.parent ? ' within ' + g.parent.name : ''))),
     h('p', null, g.body), h('p', { class: 'sub' }, 'Votes: ' + g.session + '. Money: ' + g.money + '.'),
     h('p', { class: 'govbar' }, out(g.download, icon('down'), 'Download data'))));
   return { title: 'Governments', body: [
@@ -495,7 +499,8 @@ function settingsMenu(): HTMLElement {
 document.addEventListener('click', e => { const m = document.getElementById('settings'); if (m && !m.contains(e.target as Node) && (e.target as Node).isConnected) m.removeAttribute('open'); });
 
 // ---- shell ----
-// Addresses: #/ lists the governments; #/<government>/<page>/<id>/<tab> is a page of one government.
+// Addresses: / lists the governments; /<government>/<page>/<id>/<tab> is a page of one government. The host answers each with index.html.
+// Until 2026-12-23 they began with '#/'; those still work.
 const app = document.getElementById('app')!, nav = document.getElementById('nav')!, search = document.getElementById('search')!, where = document.getElementById('where')!;
 const HOME: Record<string, string> = { '': '', money: '', funder: '', bill: 'topics', member: 'politicians', politicians: 'politicians', politician: 'politicians', topic: 'topics', topics: 'topics' };
 /** Pages that were folded into others on 2026-12-22, and where their old addresses lead now. */
@@ -506,26 +511,29 @@ const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', {
 function topBar(gov: Gov | undefined, name: string): void {
   nav.hidden = search.hidden = !gov;
   for (const a of nav.querySelectorAll<HTMLAnchorElement>('a')) { a.href = govHref(a.dataset.p); a.setAttribute('aria-current', String(a.dataset.p === (HOME[name] ?? 'none'))); }
-  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, gov.name)] : []));
+  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, govName(gov))] : []));
 }
+/** Show another address in place of this one: the reader's Back button skips the old one. */
+const moveTo = (href: string): Promise<void> => { history.replaceState(null, '', href); return route(); };
 async function route(): Promise<void> {
-  const mine = ++turn, [, g = '', name = '', arg = '', extra = ''] = location.hash.split('/').map(decodeURIComponent);
-  if (g && (Object.hasOwn(HOME, g) || Object.hasOwn(MOVED, g))) { location.replace('#/us-va/' + location.hash.slice(2)); return; } // links made before there were several governments were all Virginia's
-  if (Object.hasOwn(MOVED, name)) { const to = MOVED[name]; location.replace('#/' + g + (to === 'money' ? arg && '/money/' + encodeURIComponent(arg) : to && '/' + to)); return; }
+  if (location.hash.startsWith('#/')) return moveTo(location.hash.slice(1).replace(/^\/+/, '/'));
+  const mine = ++turn, [, g = '', name = '', arg = '', extra = ''] = location.pathname.split('/').map(decodeURIComponent);
+  if (g && (Object.hasOwn(HOME, g) || Object.hasOwn(MOVED, g))) return moveTo('/us-va' + location.pathname); // links made before there were several governments were all Virginia's
+  if (Object.hasOwn(MOVED, name)) { const to = MOVED[name]; return moveTo('/' + g + (to === 'money' ? arg && '/money/' + encodeURIComponent(arg) : to && '/' + to)); }
   const gov = govs.find(x => x.id === g);
   let view: View, loaded = false;
   try {
     if (!g) view = governments();
-    else if (!gov) view = notFound(['No government with that id. ', link('#/', 'See every government'), '.']);
+    else if (!gov) view = notFound(['No government with that id. ', link('/', 'See every government'), '.']);
     else {
       await load(gov.id);
       loaded = true;
-      if (Object.hasOwn(db.site.joined, arg)) { location.replace(['#', g, name, encodeURIComponent(db.site.joined[arg]), extra].filter(Boolean).join('/')); return; }
+      if (Object.hasOwn(db.site.joined, arg)) return moveTo('/' + [g, name, encodeURIComponent(db.site.joined[arg]), extra].filter(Boolean).join('/'));
       view = name === 'member' || name === 'politician' ? await profile(arg, extra) : name === 'funder' ? await funderPage(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg)
         : name === 'topics' ? topics(arg) : name === 'politicians' ? await politicians() : name === 'money' || name === '' ? await moneyWeb(arg) : (() => { throw new Error('no page'); })();
     }
   } catch {
-    view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('#/', 'See every government'), '.'])
+    view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('/', 'See every government'), '.'])
       : notFound(['The link may be old. ', link(govHref(), 'Start from the money web'), ' or use the search above.']);
   }
   if (mine !== turn) return; // a newer page was asked for while this one loaded
@@ -537,12 +545,19 @@ async function route(): Promise<void> {
     results.hidden = true;
     app.classList.toggle('wide', !!view.wide);
     app.replaceChildren(...flat(view.body));
-    document.title = view.title + ' | TrackVA';
+    document.title = view.title + ' | WatchThemBack';
     if (!same) { scrollTo(0, 0); app.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true }); }
     if (refocus) { document.getElementById(refocus)?.focus(); refocus = ''; }
   };
   if ('startViewTransition' in document && !same && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap); else swap();
 }
-fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; where.after(settingsMenu());
-  addEventListener('hashchange', route); route(); },
+document.addEventListener('click', e => { // the site's own links change the page in place; a new tab, a new window and other sites stay the browser's
+  const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="/"]');
+  if (!a || a.target || a.origin !== location.origin || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.defaultPrevented) return;
+  e.preventDefault();
+  if (a.pathname !== location.pathname) visit(a.pathname);
+});
+fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; search.after(settingsMenu());
+  addEventListener('popstate', () => { if (!location.hash || location.hash.startsWith('#/')) void route(); }); // any other # is a place on this page, such as 'Skip to the page'
+  void route(); },
   () => app.replaceChildren(h('header', { class: 'head' }, h('h1', null, 'The list of governments could not be loaded.'), h('p', { class: 'lede' }, 'Reload the page to try again.'))));

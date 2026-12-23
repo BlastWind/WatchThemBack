@@ -110,8 +110,8 @@ export const share = (m: Member, d: number): number | null => { const [a, b] = m
 export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.site.members.filter(keep).map(m => share(m, d)).filter((v): v is number => v != null);
 
 // ---- addresses ----
-/** An address inside the government in view: govHref('topics') is '#/us-va/topics'. */
-export const govHref = (path = ''): string => '#/' + here.gov + (path ? '/' + path : '');
+/** An address inside the government in view: govHref('topics') is '/us-va/topics'. */
+export const govHref = (path = ''): string => '/' + here.gov + (path ? '/' + path : '');
 export const memberHref = (m: { id: string }): string => govHref('member/' + encodeURIComponent(m.id));
 export const topicHref = (id: string): string => govHref('topic/' + encodeURIComponent(id));
 export const funderHref = (id: string): string => govHref('funder/' + encodeURIComponent(id));
@@ -119,6 +119,8 @@ export const politicianHref = (id: string): string => govHref('politician/' + en
 /** The money web, with one name chosen: a donor, a member, a politician or a network node. */
 export const moneyHref = (id = ''): string => govHref(id && 'money/' + encodeURIComponent(id));
 export const billHref = (key: string): string => govHref('bill/' + encodeURIComponent(key.replace(/\s/g, '')));
+/** Open one of the site's own pages without loading the site again; the router in v3.ts listens for popstate. */
+export const visit = (href: string): void => { history.pushState(null, '', href); dispatchEvent(new PopStateEvent('popstate')); };
 export const link = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href }, kids);
 export const safeUrl = (href: unknown): href is string => typeof href === 'string' && /^https?:\/\//i.test(href);
 /** A link off the site. Addresses come from data, so anything but http or https stays plain text. */

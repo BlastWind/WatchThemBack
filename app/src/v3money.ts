@@ -2,7 +2,7 @@
 // what it gave them and makes the bubbles it paid glow; pointing at a politician makes the bubbles that gave to them glow. A kind of donor opens into its donors.
 // A bubble is sized by its own payments, one step only: never by a donor's dollars traced through a committee. Where bubbles and faces go: v3flow.ts.
 import type * as MotionLib from 'motion';
-import { h, flat, likeness, photoCredit, db, get, entry, news, newsList, usd, usdK, pct, num, plural, cap, missedNote, moneyDates, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, evidence, seg, tabs, funderHref,
+import { h, flat, likeness, photoCredit, db, get, entry, news, newsList, usd, usdK, pct, num, plural, cap, visit, missedNote, moneyDates, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, evidence, seg, tabs, funderHref,
   govHref, memberHref, politicianHref, moneyHref, sourceVotes, safeUrl, day, related, type Claim, type Dir, type Evidence, type FunderPage, type Kid, type Member, type View } from './v3lib.js';
 import { network, nameBox, kindOf, sourcePayments, type NodePage, type Row as PaidRow } from './v3net.js';
 import { missedWin, partyOf, politiciansOf, type SeatDTO } from './v3people.js';
@@ -163,7 +163,7 @@ export async function funderPage(id: NodeId, tab: string): Promise<View> {
   if (!name) throw new Error('no funder with that id');
   const person = new Map(everyone([...statewideOf(g), ...(more?.ran || []).map(([i, who, party, raised, runs, acts, place]) => statewide([i, who, party, raised, runs, acts], place))]).map(p => [p.id, p]));
   const personOf: PersonOf = i => { const node = net.graph.nodes[net.byId.get(i) ?? -1]; return node && (person.get(node.politician_id) || db.member.get(node.member_id)); };
-  const open = (e: Entity): void => { location.hash = e.tag === 'name' ? funderHref(e.id) : e.tag === 'industry' ? moneyHref() : personHref(idOf(e)); };
+  const open = (e: Entity): void => visit(e.tag === 'name' ? funderHref(e.id) : e.tag === 'industry' ? moneyHref() : personHref(idOf(e)));
   const gaveTo = (f?.gave_to || []).map((r): Listed => { const p = person.get(r.member_id || r.politician_id || ''); return { id: r.politician_id || r.member_id, name: p ? nameOf(p) : r.name, total: r.total, person: p }; }).sort((a, b) => b.total - a.total);
   const claims = known ? SECTIONS.reduce((k, [key]) => k + (known[key]?.length || 0), 0) : 0, votes = f ? votesOf(f.gave_to.flatMap((r): [Member, Dollars][] => { const m = db.member.get(r.member_id); return m ? [[m, r.total]] : []; })) : null;
   const joint = d?.kind !== 'committee' && x.counted.length > 0; // its gifts to politicians are still counted together with its PAC's
@@ -540,7 +540,7 @@ export async function money(arg: string): Promise<View> {
   const body = h('div', { class: 'money' }, h('header', { class: 'nhead' }, h('h1', { class: 'hide', tabindex: -1 }, 'Money web'),
       h('div', { class: 'nsize' }, h('span', { 'aria-hidden': 'true' }, 'Size by'), sizer.el),
       years.length > 1 ? h('div', { class: 'nsize' }, h('span', { 'aria-hidden': 'true' }, 'Given'), yearPick.el) : null,
-      nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (n) show(n.id, n.name); }),
+      nameBox('money-find', 'Find a donor or politician', net, undefined, n => { if (n) show(n.id, n.name); }),
       h('p', { class: 'wkey' }, h('span', null, 'Money to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats'), h('span', { class: 'none' }, h('i', { class: 'nplain', 'aria-hidden': 'true' }), 'none to politicians')), zooms),
     donors, about, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Show'), filter.el, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter.el)), wall), panel,
     edge('web', e => { const l = donors.getBoundingClientRect().left; return 100 * (e.clientX - l) / (wall.parentElement!.getBoundingClientRect().right - l); }, 1, resize),

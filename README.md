@@ -1,6 +1,6 @@
 > **TODO:** set up proper databases once the prototype has settled. Today the site reads pre-built JSON files and one SQLite file (`app/trackva.db`).
 
-# TrackVA
+# WatchThemBack
 
 See how Virginia's legislators vote, who funds them, and how the two line up. Everything shown comes from public records.
 

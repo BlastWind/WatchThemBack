@@ -1,4 +1,4 @@
-// Serve the TrackVA page and its pre-built data from app/static.
+// Serve the WatchThemBack page and its pre-built data from app/static.
 // Run: npm start [-- port]     (binds to 127.0.0.1 only)
 // For one machine only. The public site runs on Cloudflare: static files only (see wrangler.jsonc).
 import { createServer, IncomingMessage, ServerResponse } from 'node:http';
@@ -19,6 +19,9 @@ export function staticFile(urlPath: string): string | null {
   return file.startsWith(STATIC + sep) ? file : null;
 }
 
+/** A page's address, such as /us-va/politicians: answered with index.html, which draws it. The public host does the same (wrangler.jsonc). */
+export const isPage = (urlPath: string): boolean => /^(\/[^/.]+)+\/?$/.test(urlPath) && !urlPath.startsWith('/data/');
+
 function send(res: ServerResponse, status: number, body: Buffer | object, type = TYPES['.json']): void {
   const data = Buffer.isBuffer(body) ? body : Buffer.from(JSON.stringify(body));
   res.writeHead(status, {
@@ -31,7 +34,7 @@ function send(res: ServerResponse, status: number, body: Buffer | object, type =
 async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
   const path = (req.url ?? '').split('?')[0];
   if (req.method === 'GET') {
-    const file = staticFile(path);
+    const file = staticFile(isPage(path) ? '/' : path);
     const data = file && (await readFile(file).catch(() => null));
     return data ? send(res, 200, data, TYPES[extname(file!)]) : send(res, 404, { error: 'not found' });
   }
@@ -44,5 +47,5 @@ if (require.main === module) {
     // Log method, path without query, status: nothing a visitor typed.
     res.on('finish', () => console.error(req.method, (req.url ?? '').split('?')[0], res.statusCode));
     handle(req, res).catch(() => send(res, 500, { error: 'server error' }));
-  }).listen(port, '127.0.0.1', () => console.log(`TrackVA on http://127.0.0.1:${port}/`));
+  }).listen(port, '127.0.0.1', () => console.log(`WatchThemBack on http://127.0.0.1:${port}/`));
 }

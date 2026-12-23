@@ -22,7 +22,7 @@ export const sourcePayments = (g: Graph | null): Kid => h('p', { class: 'source'
 export function nameBox(id: string, text: string, net: Net, start: GraphNode | undefined, pick: (n: GraphNode | undefined) => void): HTMLElement {
   let hits: GraphNode[] = [], at = -1;
   const list = h('ul', { id: id + '-list', role: 'listbox', 'aria-label': text, hidden: true });
-  const input = h('input', { id, type: 'text', role: 'combobox', autocomplete: 'off', maxlength: 200, placeholder: 'Type a name', value: start?.name, 'aria-autocomplete': 'list', 'aria-expanded': 'false', 'aria-controls': id + '-list' }) as HTMLInputElement;
+  const input = h('input', { id, type: 'text', role: 'combobox', autocomplete: 'off', maxlength: 200, placeholder: text, value: start?.name, 'aria-autocomplete': 'list', 'aria-expanded': 'false', 'aria-controls': id + '-list' }) as HTMLInputElement;
   const close = (): void => { list.hidden = true; at = -1; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); };
   const take = (n: GraphNode): void => { input.value = n.name; close(); pick(n); };
   const move = (to: number): void => {
@@ -49,5 +49,5 @@ export function nameBox(id: string, text: string, net: Net, start: GraphNode | u
     else if (e.key === 'ArrowUp') { e.preventDefault(); move(at <= 0 ? hits.length - 1 : at - 1); }
     else if (e.key === 'Enter') { e.preventDefault(); take(hits[Math.max(at, 0)]); }
   });
-  return h('div', { class: 'namebox' }, h('label', { for: id }, text), h('div', null, input, list));
+  return h('div', { class: 'namebox' }, h('label', { class: 'hide', for: id }, text), h('div', null, input, list));
 }

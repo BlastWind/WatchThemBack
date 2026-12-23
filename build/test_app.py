@@ -325,8 +325,8 @@ assert _years == [str(y) for y in range(int(_lo[:4]), int(_hi[:4]) + 1)]
 for _y in _years:
     _f = json.loads((server.OUT / f"v3-year-{_y}.json").read_text())
     _raised = dict(zip(_f["people"], _f["raised"]))
-    _due = one("SELECT SUM(amount) FROM contribution WHERE politician_id = 'va-member-S0102' AND substr(date, 1, 4) = '" + _y + "'") or 0
-    assert abs(_raised.get("va-member-S0102", 0) - _due) < 1, (_y, _due)
+    _due = one("SELECT SUM(amount) FROM contribution WHERE politician_id = 'va-member-S0019' AND substr(date, 1, 4) = '" + _y + "'") or 0
+    assert _due > 0 and abs(_raised.get("va-member-S0019", 0) - _due) < 1, (_y, _due)
     assert abs(sum(x for to in _f["to"].values() for _, x in to) + sum(x for _, to, _w in _f["small"].values() for _, x in to) - sum(_f["raised"])) < 5000, _y
 _q = json.loads((server.OUT / "v3-quarters.json").read_text())
 assert abs(sum(map(sum, _q["of"].values())) - one("SELECT SUM(amount) FROM contribution")) < 5000
