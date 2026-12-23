@@ -33,17 +33,12 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
   let at: Place = null;
   const toggle = (to: Place): void => zoom(to === at ? null : to); // choosing what is already chosen goes back to the whole map
   const shapes = new Map<string, SVGGraphicsElement>(), panel = h('div', { class: 'mpanel', role: 'status' });
-  const label = (x: StateDTO): SVGElement => {
-    const [xs, ys] = [0, 1].map(i => [...x.d.matchAll(/([\d.]+),([\d.]+)/g)].map(m => Number(m[i + 1])));
-    // shortcut: the name sits to the right of the state, over open sea; place it another way when a state that is not on the east coast is loaded.
-    return s('text', { x: Math.max(...xs) + 10, y: (Math.min(...ys) + Math.max(...ys)) / 2 + 10 }, x.name);
-  };
   const draw = (x: StateDTO): SVGElement => {
     const loaded = within(x.id).length > 0, go = (): void => toggle(x);
     const keys = (e: KeyboardEvent): void => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } };
     const path = s('path', { d: x.d }, s('title', null, x.name)) as SVGGraphicsElement; // only loaded states are stops for the Tab key: the list above the map reaches every one
     shapes.set(x.id, path);
-    return s('g', { class: loaded ? 'state loaded' : 'state', onclick: go, ...(loaded ? { role: 'button', tabindex: 0, 'aria-label': x.name, 'aria-pressed': 'false', onkeydown: keys } : {}) }, path, loaded ? label(x) : null);
+    return s('g', { class: loaded ? 'state loaded' : 'state', onclick: go, ...(loaded ? { role: 'button', tabindex: 0, 'aria-label': x.name, 'aria-pressed': 'false', onkeydown: keys } : {}) }, path);
   };
   const byLoaded = [...states].sort((a, b) => within(a.id).length - within(b.id).length); // loaded ones last, so their names are drawn on top
   const world = s('g', { class: 'world' }, byLoaded.map(draw));
@@ -105,7 +100,7 @@ function matrix(g: Gov, x: Example): Kid {
     return h('th', { scope }, h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: () => show('What we mean by ' + it.one, it.name, p(it.short), paras(it.more)) }, it.name, h('i', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'tip', 'aria-hidden': 'true' }, it.short))); };
   const cell = (c: Pair | null, row: number, col: number): HTMLElement => !c ? h('td', { class: 'na' }, 'N/A') : h('td', null, h('button', { type: 'button', 'aria-haspopup': 'dialog',
     onclick: () => show(row === col ? SUBJECTS[row].name : SUBJECTS[row].name + ' and ' + SUBJECTS[col].name.toLowerCase(), c.text, paras(c.more),
-      h('a', { class: 'enter', href: '/' + g.id + '/' + c.to(x) }, 'See ' + g.name + '\'s')) }, c.text));
+      h('a', { class: 'enter', href: '/' + g.id + '/' + c.to(x) }, 'Go to ' + g.name + '\'s')) }, c.text));
   return [h('div', { class: 'scroll', tabindex: 0, role: 'region', 'aria-label': 'What each pair of subjects shows' }, h('table', { class: 'matrix' },
     h('thead', null, h('tr', null, h('td', null), SUBJECTS.map((_, i) => subject(i, 'col')))), h('tbody', null, PAIRS.map((row, i) => h('tr', null, subject(i, 'row'), row.map((c, j) => cell(c, i, j))))))), box];
 }
@@ -127,7 +122,7 @@ const GAPS: { record: string; what: string; cause: Cause; where: string; ask: st
 const why = (c: Cause, i: number): HTMLElement => h('button', { type: 'button', class: 'cause c' + Object.keys(CAUSES).indexOf(c), 'aria-describedby': 'why-' + i }, c, h('i', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'tip', id: 'why-' + i, role: 'tooltip' }, CAUSES[c]));
 const gapTable = (): HTMLElement => h('table', { class: 'gaps' }, h('caption', { class: 'hide' }, 'Examples of what Virginia\'s record does not show'),
   h('thead', null, h('tr', null, ['What voters can\'t see', 'Why', 'Who can fix it', 'What to ask them for'].map(t => h('th', { scope: 'col' }, t)))),
-  h('tbody', null, GAPS.map((g, i) => h('tr', null, h('th', { scope: 'row' }, h('a', { href: '/us-va/transparency/' + g.record }, g.what)), h('td', { 'data-l': 'Why' }, why(g.cause, i)), h('td', { 'data-l': 'Who can fix it' }, g.where), h('td', { 'data-l': 'What to ask them for' }, g.ask)))));
+  h('tbody', null, GAPS.map((g, i) => h('tr', null, h('th', { scope: 'row' }, g.what), h('td', { 'data-l': 'Why' }, why(g.cause, i)), h('td', { 'data-l': 'Who can fix it' }, g.where), h('td', { 'data-l': 'What to ask them for' }, g.ask)))));
 
 // ---- how to help ----
 const CLONE = 'git clone ' + REPO + '.git\ncd WatchThemBack\nclaude';
@@ -185,7 +180,7 @@ export async function home(govs: Gov[]): Promise<View> {
         step('User settles the rest', 'When two AI raters disagree on a ruling, the question is passed to the user. Every ruling records who made it.'),
         step('Share what is new', 'Every government shares the same lists of topics, industries and kinds of office. When one government brings something new, we add it to the shared repository.'))),
     band('missing', 'A built-in transparency checker', null, gapTable(),
-      h('p', { class: 'more' }, h('a', { class: 'enter', href: '/us-va/transparency' }, 'See Virginia\'s full transparency check'))),
+      h('p', { class: 'more' }, h('a', { class: 'enter', href: '/us-va/transparency' }, 'Go to Virginia\'s full transparency check'))),
     band('contribute', 'Contributing', 'Help by pointing your AI to a new government. The methodology is fully detailed in our repository. The AI has full access to the WatchThemBack™ methodology.',
       h('div', { class: 'help' }, h('ol', { class: 'steps' },
         step('Get the project', h('p', null, 'You need ', out('https://claude.com/claude-code', 'Claude Code'), ', ', out('https://antigravity.google/', 'Antigravity'), ' or your favorite AI agent, and a plan or API credit that pays for its tokens. The following downloads the repository and starts the agent inside it.'), copyable(CLONE, 'the commands'), h('p', null, 'If you don\'t use Claude Code, replace the last line with your agent\'s command.')),
