@@ -22,7 +22,15 @@ type Days = Record<string, [date: string, cast: number, missed: number][]>;
 interface Pin { delegate: { id: string; name: string }; senator: { id: string; name: string } }
 
 const readPin = (): Pin | null => { try { const p = JSON.parse(localStorage.getItem('trackva-pin') || 'null'); return p?.delegate?.id && p?.senator?.id ? p : null; } catch { return null; } };
-const crumbs = (...path: [text: string, href?: string][]): HTMLElement => h('nav', { class: 'crumbs', 'aria-label': 'You are here' }, path.map(([text, href], i) => [i ? h('span', { 'aria-hidden': 'true' }, '/') : null, href ? link(href, text) : h('b', null, text)]));
+const crumbs = (...path: [text: string, href?: string][]): HTMLElement => h('nav', { class: 'crumbs', 'aria-label': 'You are here' }, path.map(([text, href], i) => [i ? h('span', { 'aria-hidden': 'true' }, '/') : null, h(href ? 'a' : 'b', { href, title: text }, text)]));
+/** The subject and topic the reader last came through. One topic can be in several subjects, and one bill on several topics. */
+const came = { subject: '', topic: '' };
+/** Topics / subject / topic: the way the reader came when it fits, else the first of each. */
+function topicPath(ids: string[]): [text: string, href: string][] {
+  const t = db.topic.get(ids.includes(came.topic) ? came.topic : ids[0]), subs = t ? t.subject_ids : [UNPLACED.id], sid = subs.includes(came.subject) ? came.subject : subs[0];
+  const name = t ? db.topics.subjects.find(x => x.id === sid)!.name : UNPLACED_NAME;
+  return [['Topics', govHref('topics')], [name, govHref('topics/' + sid)], ...(t ? [[t.question, topicHref(t.id)] as [string, string]] : [])];
+}
 const pageHead = (heading: string, lede: Kid, ...path: [string, string?][]): HTMLElement => h('header', { class: 'head' }, path.length ? crumbs(...path) : null, h('h1', { tabindex: -1 }, heading), lede ? h('p', { class: 'lede' }, lede) : null);
 
 // ---- bill ----
@@ -78,7 +86,7 @@ async function bill(key: string, tab: string): Promise<View> {
     h('section', null, out(b.lis_url, 'This bill on LIS', icon('ext'))));
 
   return { title: name + ': ' + b.title, body: [
-    h('header', { class: 'head' }, crumbs(['Topics', govHref('topics')], ...topics.slice(0, 1).map((t): [string, string] => [t.t.question, topicHref(t.id)]), [name]),
+    h('header', { class: 'head' }, crumbs(...topicPath(topics.map(t => t.id)), [name]),
       h('h1', { tabindex: -1 }, b.title, ' ', h('span', { class: 'hnum' }, name)),
       h('p', { class: 'meta' }, statePill(o?.outcome || null), h('span', null, patron ? link(memberHref(patron), title(patron)) : b.patron?.name || 'Patron not found', ' introduced it', b.introduced ? ' ' + day(b.introduced, true) : '',
         ' · ' + plural(b.history.length, 'step') + ' · ' + plural(rolls.length, 'recorded vote'), o?.date ? ' · last action ' + day(o.date, true) : ''))),
@@ -251,6 +259,7 @@ async function politician(id: string): Promise<View> {
 let topicBody: Body = 'House';
 async function topic(id: string): Promise<View> {
   const d = await entry<TopicPage>('topic', id), t = d.topic, view = h('div', null);
+  came.topic = id;
   const draw = (): void => {
     const ch = d.chambers[topicBody];
     const placed = ch.members.map(r => ({ m: db.member.get(r.id), a: r.cells.filter(c => c === 'A').length, n: r.cells.filter(c => c === 'A' || c === 'B').length })).filter((o): o is { m: Member; a: number; n: number } => !!o.m && o.n > 0);
@@ -269,7 +278,7 @@ async function topic(id: string): Promise<View> {
     h('small', null, b.title, b.outcome ? ' · ' + cap(b.outcome) : '', b.via ? [' · from the narrower topic ', link(topicHref(b.via.id), b.via.question)] : null),
     h('span', { class: 'tallies' }, (['House', 'Senate'] as Body[]).map(body => b.votes[body] ? h('a', { class: 'tally', href: b.votes[body]!.lis_url, rel: 'noopener', title: 'Roll call on LIS' }, h('span', { class: 'mono' }, body + ' ' + b.votes[body]!.yeas + '–' + b.votes[body]!.nays), tallyBar(b.votes[body]!)) : null))));
   return { title: t.question, body: [
-    h('header', { class: 'head' }, crumbs(['Topics', govHref('topics')], ...d.subjects.slice(0, 1).map((x): [string, string] => [x.name, govHref('topics/' + x.id)]), [t.id]), h('h1', { tabindex: -1 }, t.question),
+    h('header', { class: 'head' }, crumbs(...topicPath([id]).slice(0, -1), [t.question]), h('h1', { tabindex: -1 }, t.question),
       h('p', { class: 'labels' }, d.subjects.map(x => label(x.name, govHref('topics/' + x.id))), d.parent ? h('span', null, 'Part of ', link(topicHref(d.parent.id), d.parent.question)) : null)),
     h('div', { class: 'ends' }, h('div', { class: 'box' }, label('End A', undefined, 'eA'), h('p', null, cap(t.end_a))), h('div', { class: 'box' }, label('End B', undefined, 'eB'), h('p', null, cap(t.end_b)))),
     box([h('b', null, 'Where each member stands'), seg('Chamber', [['House', 'House'], ['Senate', 'Senate']], topicBody, v => { topicBody = v; route(); })], view),
@@ -281,6 +290,7 @@ async function topic(id: string): Promise<View> {
 // Two columns, like a filter panel: subjects on the left, the chosen subject's topics on the right. A topic opens in place to its bills;
 // that is the only thing that opens, so nothing is ever two folds deep.
 const topicsState = { q: '', state: 'all' as 'all' | 'law' | 'not', origin: 'all' as 'all' | 'H' | 'S', open: new Set<string>() };
+const UNPLACED_NAME = 'Not on a topic yet';
 const UNPLACED: TopicCard = { id: 'unplaced', question: 'Bills we have not placed on a topic', end_a: '', end_b: '', subject_ids: ['unplaced'], parent_id: null, bills: {}, contested: {} };
 const splitVote = (v: [number, number] | null): boolean => !!v && v[0] + v[1] > 0 && Math.min(...v) >= 0.1 * (v[0] + v[1]); // the "contested" rule of build/export_json.py
 interface TopicHit { t: TopicCard; bills: BillRow[]; byBill: boolean }
@@ -288,7 +298,7 @@ function topics(arg: string): View {
   const st = topicsState, on = new Map<string, BillRow[]>();
   for (const b of db.bills) for (const id of b[6].length ? b[6] : [UNPLACED.id]) on.set(id, [...(on.get(id) || []), b]);
   const all = [...db.topics.topics, ...(on.has(UNPLACED.id) ? [UNPLACED] : [])];
-  const subjects = [{ id: 'all', name: 'All subjects' }, ...db.topics.subjects, ...(on.has(UNPLACED.id) ? [{ id: UNPLACED.id, name: 'Not on a topic yet' }] : [])];
+  const subjects = [{ id: 'all', name: 'All subjects' }, ...db.topics.subjects, ...(on.has(UNPLACED.id) ? [{ id: UNPLACED.id, name: UNPLACED_NAME }] : [])];
   let sub = arg || subjects[1].id, limit = 40;
   if (!subjects.some(x => x.id === sub)) throw new Error('no subject');
   const within = (t: TopicCard, id: string): boolean => id === 'all' || t.subject_ids.includes(id), nameOf = (id: string): string => subjects.find(x => x.id === id)!.name;
@@ -303,7 +313,7 @@ function topics(arg: string): View {
     }).filter(x => x.bills.length).sort((x, y) => y.bills.length - x.bills.length);
   };
   const topicRow = ({ t, bills, byBill }: TopicHit): HTMLElement => {
-    const law = bills.filter(b => b[3] === 'became law').length, close = bills.filter(b => splitVote(b[7]) || splitVote(b[8])).length, inside = h('div', { class: 'tbills' });
+    const law = bills.filter(b => b[3] === 'became law').length, close = bills.filter(b => splitVote(b[7]) || splitVote(b[8])).length, inside = h('div', { class: 'tbills', onclick: () => { came.topic = t.id; } });
     const fill = (): void => { if (!inside.childNodes.length) inside.append(...flat([t === UNPLACED ? null : h('p', null, link(topicHref(t.id), 'See where each member stands on this topic')), h('ul', { class: 'list' }, bills.map(b => billRow(b, false)))])); };
     const open = st.q ? byBill : st.open.has(t.id) || t === UNPLACED;
     if (open) fill();
@@ -326,7 +336,7 @@ function topics(arg: string): View {
   const render = (): void => {
     const found = hits(), mine = found.filter(x => within(x.t, sub)), bills = new Set(mine.flatMap(x => x.bills));
     for (const i of items) { const n = found.filter(x => within(x.t, i.id)).length; i.n.textContent = num(n); i.el.classList.toggle('none', !n); i.el.setAttribute('aria-current', String(i.id === sub)); }
-    pick.value = sub;
+    pick.value = came.subject = sub;
     heading.textContent = nameOf(sub);
     count.textContent = plural(mine.length, 'topic') + ', ' + plural(bills.size, 'bill') + (mine.length > limit ? '. First ' + limit + ' topics shown.' : '');
     list.replaceChildren(...flat([mine.slice(0, limit).map(topicRow), mine.length ? null : h('p', { class: 'blank' }, 'Nothing here matches. Try another subject, a bill number like HB 19, a word from a title, or a patron\'s last name.'),

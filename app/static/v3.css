@@ -94,7 +94,7 @@ main.wide { max-width: none; padding: 0; }
 footer { border-top: 1px solid var(--line); padding: 20px var(--pad); font-size: 12px; color: var(--ink-3); }
 footer p { max-width: 1216px; margin: 0 auto; }
 .crumbs { display: flex; gap: 6px; color: var(--ink-3); font-size: 13px; }
-.crumbs b { color: var(--ink); font-weight: 600; }
+.crumbs b { color: var(--ink); font-weight: 600; } .crumbs :is(a, b) { max-width: min(46ch, 100%); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .head > * + * { margin-top: 8px; }
 .head h1, .pcol h1 { font-size: clamp(22px, 2.6vw, 30px); line-height: 1.2; letter-spacing: -0.02em; font-weight: 600; text-wrap: balance; max-width: 34ch; }
 .head h1 { max-width: 46ch; }
