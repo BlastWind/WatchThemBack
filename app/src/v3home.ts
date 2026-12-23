@@ -99,7 +99,7 @@ export const homeLinks = (page: string): Kid => h('nav', { class: 'homenav', 'ar
 /** /about: who is behind the site. */
 export const about = (): View => ({ title: 'About us', wide: true, body: h('div', { class: 'home about' }, h('section', { class: 'band close' },
   h('h1', { tabindex: -1 }, 'About us'),
-  h('p', null, h('b', null, 'WatchThemBack is brought to you by a candidate for Virginia State Senate, District 35.')),
+  h('p', null, h('b', null, 'WatchThemBack is brought to you by Andrew Chen, a candidate for Virginia State Senate, District 35.')),
   h('p', null, 'It links politicians, donors, bills, topics, elections and news in one place, starting with Virginia.'),
   h('p', null, 'The candidate and their opponents get the same pages, under the same rules, as everyone else here.'),
   h('p', null, 'If something is wrong, ', out(REPO + '/issues', 'tell us on GitHub'), '. ', out(REPO, 'The code and rulings'), ' are public.'))) });
@@ -109,9 +109,8 @@ export async function home(govs: Gov[]): Promise<View> {
   return { title: 'Politicians, donors, bills, topics, elections and news in one place', wide: true, body: h('div', { class: 'home' },
     h('section', { class: 'band hero' },
       h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, topics, elections and news, aggregated in one platform and cross-referenced to reveal insights.'),
-        h('p', null, 'Our tool is completely open-source and free. May we all live in the Sun.'),
-        h('ul', { class: 'opens' }, govs.map(govRow)),
-        h('p', { class: 'by' }, 'Brought to you by a candidate for Virginia State Senate, District 35.')),
+        h('p', null, 'WatchThemBack is completely open-source and free. We provide a methodology that can be applied to any level of government. May we all live in the Sun. Brought to you by Andrew Chen, a candidate for Virginia State Senate, District\u00a035.'),
+        h('ul', { class: 'opens' }, govs.map(govRow))),
       map(states, govs)),
     demo?.examples ? h('section', { id: 'data', class: 'band data' }, h('div', { class: 'intro' },
       h('header', null, h('h2', null, 'What we collect, and what each link shows'), h('p', null, 'The same six subjects run down the side and across the top. Pick a box to open a real example from ' + demo.name + '. N/A means we do not link the two.')), video(VIDEOS.demo)),
