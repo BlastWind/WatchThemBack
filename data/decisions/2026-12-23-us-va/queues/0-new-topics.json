@@ -1,0 +1,2852 @@
+{
+ "order": 0,
+ "title": "New topics",
+ "about": "Questions that several bills change the answer to, and that no topic asks yet. Two AI readers looked for them separately; an agent merged and reworded what both found. They are worded to fit other governments too. Nothing is added without your answer. After it, two raters place the bills.",
+ "items": [
+  {
+   "id": "rule_new_topics",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "53 new topics are proposed below. Together they would take in about 439 bills that are on no topic now."
+    },
+    {
+     "k": "My suggestion",
+     "v": "Add them all, then change or refuse the ones you dislike below."
+    }
+   ],
+   "options": [
+    {
+     "value": "all",
+     "label": "Add them all",
+     "sub": "except those refused or reworded below"
+    },
+    {
+     "value": "picked",
+     "label": "Only the ones I pick"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d01",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Who draws the lines of legislative districts, and by what rules",
+     "num": "elections"
+    },
+    {
+     "k": "End A",
+     "v": "Moves the power to draw districts from the legislature to a separate commission or court, or adds rules it must follow"
+    },
+    {
+     "k": "End B",
+     "v": "Moves the power to draw districts to the legislature, or removes rules it must follow"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1384: Constitutional amendment; gen. approp. act, reapportionment, redistricting congressional districts.",
+     "num": "2026",
+     "url": "https://lis.virginia.gov/bill-details/20261/HB1384"
+    },
+    {
+     "k": "Bill",
+     "v": "HJ4: Constitutional amendment; apportionment, congress dists, limited authority of the GA to modify.",
+     "num": "2026",
+     "url": "https://lis.virginia.gov/bill-details/20261/HJ4"
+    },
+    {
+     "k": "Voters",
+     "v": "Create the Virginia Redistricting Commission"
+    },
+    {
+     "k": "Voters",
+     "v": "Let the General Assembly redraw congressional districts before 2031"
+    },
+    {
+     "k": "Found by",
+     "v": "the amendments and ballot questions no topic fitted"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d02",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How many terms an elected official may serve",
+     "num": "elections"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a limit on terms, or shortens one"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a limit on terms, or allows more"
+    },
+    {
+     "k": "Bills",
+     "v": "about 6, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "SJ7: Constitutional amendment; General Assembly, term limits (first reference).",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+SJ7"
+    },
+    {
+     "k": "Bill",
+     "v": "HJ19: Constitutional amendment; Governor's term of office (first reference).",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HJ19"
+    },
+    {
+     "k": "Found by",
+     "v": "the amendments and ballot questions no topic fitted"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d03",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How old a person must be to vote",
+     "num": "elections"
+    },
+    {
+     "k": "End A",
+     "v": "Lowers the voting age, for some or all elections"
+    },
+    {
+     "k": "End B",
+     "v": "Keeps or raises the voting age in law"
+    },
+    {
+     "k": "Bills",
+     "v": "about 2, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HJ459: Constitutional amendment; qualifications of voters,16-year-olds permitted to vote (first reference).",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HJ459"
+    },
+    {
+     "k": "Bill",
+     "v": "HJ45: Constitutional amendment; qualifications of voters, 16-year-olds permitted to vote.",
+     "num": "2026",
+     "url": "https://lis.virginia.gov/bill-details/20261/HJ45"
+    },
+    {
+     "k": "Found by",
+     "v": "the amendments and ballot questions no topic fitted"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d04",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How close to an election a person may register to vote",
+     "num": "elections"
+    },
+    {
+     "k": "End A",
+     "v": "Allows registration closer to, or on, election day"
+    },
+    {
+     "k": "End B",
+     "v": "Ends registration earlier, or ends registration on election day"
+    },
+    {
+     "k": "Bills",
+     "v": "about 8, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1680: Voter registration; registration after the close of registration records, required affirmation.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1680"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1735: Voter registration; time period for closing registration records before certain elections.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1735"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d05",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a person must show, or what records must be checked, to register to vote",
+     "num": "elections"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a document or a records check"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a document or a records check"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "SB878: Voter registration; noncitizens of the United States, penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB878"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1073: Voter registration; verification of social security numbers, provisional registration status.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1073"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d06",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How a candidate gets on the ballot",
+     "num": "elections"
+    },
+    {
+     "k": "End A",
+     "v": "Adds signatures, filings, fees or grounds for challenge"
+    },
+    {
+     "k": "End B",
+     "v": "Reduces signatures, filings, fees or grounds for challenge"
+    },
+    {
+     "k": "Bills",
+     "v": "about 11, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1529: Candidates for office; political party nomination by non-primary method, filing fee.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1529"
+    },
+    {
+     "k": "Bill",
+     "v": "HB750: Candidates for office; collection of signatures by electronic means.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB750"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d07",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How a vacancy in an elected office is filled",
+     "num": "elections"
+    },
+    {
+     "k": "End A",
+     "v": "Fills it by special election, or sooner"
+    },
+    {
+     "k": "End B",
+     "v": "Fills it by appointment, or later"
+    },
+    {
+     "k": "Bills",
+     "v": "about 7, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1528: Virginia Beach, City of; amending charter, vacancies in office of council member and mayor.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1528"
+    },
+    {
+     "k": "Bill",
+     "v": "SB944: Elections; filling vacancies in Gen. Assembly, certain vacancies to be filled between 30/45 days.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB944"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d08",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a political advertisement or sample ballot must say about who paid for it",
+     "num": "elections"
+    },
+    {
+     "k": "End A",
+     "v": "Adds or widens the disclosure"
+    },
+    {
+     "k": "End B",
+     "v": "Removes or narrows the disclosure"
+    },
+    {
+     "k": "Bills",
+     "v": "about 4, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1314: Political campaign advertisements; advertisements sponsored by a person or nonparty committee.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1314"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1314: Political campaign advertisements; advertisements sponsored by a person or nonparty committee.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1314"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d09",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether a candidate may use campaign money for personal purposes",
+     "num": "ethics-transparency"
+    },
+    {
+     "k": "End A",
+     "v": "Bans or limits personal use, or adds enforcement"
+    },
+    {
+     "k": "End B",
+     "v": "Allows personal use, or removes enforcement"
+    },
+    {
+     "k": "Bills",
+     "v": "about 19, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1552: Campaign finance; prohibited personal use of campaign funds, complaints, hearings, civil penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1552"
+    },
+    {
+     "k": "Bill",
+     "v": "SB107: Campaign finance; fundraising during special sessions prohibited.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB107"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d10",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether official notices must be printed in a newspaper",
+     "num": "ethics-transparency"
+    },
+    {
+     "k": "End A",
+     "v": "Keeps or adds the newspaper requirement"
+    },
+    {
+     "k": "End B",
+     "v": "Allows notices online or elsewhere instead"
+    },
+    {
+     "k": "Bills",
+     "v": "about 8, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1237: Legal notices; online publications.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1237"
+    },
+    {
+     "k": "Bill",
+     "v": "SB200: Legal notices; locality to advertise on their website.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB200"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d11",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "When government may take private land, and what it must pay",
+     "num": "local-land-use"
+    },
+    {
+     "k": "End A",
+     "v": "Limits takings, or adds payment or rights for the owner"
+    },
+    {
+     "k": "End B",
+     "v": "Widens takings, or reduces payment or rights for the owner"
+    },
+    {
+     "k": "Bills",
+     "v": "about 7, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB735: Eminent domain; offer to sell to former owner.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB735"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1158: Eminent domain; condemnation proceedings.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1158"
+    },
+    {
+     "k": "Voters",
+     "v": "Limits on taking private property (eminent domain)"
+    },
+    {
+     "k": "Found by",
+     "v": "one reader, and the amendments no topic fitted"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d12",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How far a locality may restrict short-term rentals",
+     "num": "local-land-use"
+    },
+    {
+     "k": "End A",
+     "v": "Allows a locality to restrict them more"
+    },
+    {
+     "k": "End B",
+     "v": "Limits a locality's restrictions on them"
+    },
+    {
+     "k": "Bills",
+     "v": "about 7, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1362: Short-term rentals; localities' ability to restrict.",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB1362"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1391: Short-term rental property; locality's ability to restrict property managed by a Virginia realtor.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1391"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d13",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a locality may require of owners of vacant or derelict buildings",
+     "num": "local-land-use"
+    },
+    {
+     "k": "End A",
+     "v": "Adds places, buildings, fees or penalties"
+    },
+    {
+     "k": "End B",
+     "v": "Removes places, buildings, fees or penalties"
+    },
+    {
+     "k": "Bills",
+     "v": "about 14, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1482: Vacant building; registration.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1482"
+    },
+    {
+     "k": "Bill",
+     "v": "SB48: Vacant buildings; registration.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB48"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d14",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How much a locality may penalize a zoning violation",
+     "num": "local-land-use"
+    },
+    {
+     "k": "End A",
+     "v": "Raises penalties, or allows more kinds"
+    },
+    {
+     "k": "End B",
+     "v": "Lowers penalties, or allows fewer kinds"
+    },
+    {
+     "k": "Bills",
+     "v": "about 8, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1034: Zoning ordinance; civil penalties for violations.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1034"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1267: Zoning; enhanced civil penalties, certain residential violations.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1267"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d15",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How strict stormwater and erosion rules are for construction",
+     "num": "environment"
+    },
+    {
+     "k": "End A",
+     "v": "Adds or tightens requirements"
+    },
+    {
+     "k": "End B",
+     "v": "Exempts projects or loosens requirements"
+    },
+    {
+     "k": "Bills",
+     "v": "about 9, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1848: Stormwater management and erosion and sediment control; agreement in lieu of plan.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1848"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1376: Stormwater management and erosion and sediment control; agreement in lieu of plan.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1376"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d16",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether the state follows its own vehicle emission standards or the federal ones",
+     "num": "environment"
+    },
+    {
+     "k": "End A",
+     "v": "Adopts or keeps stricter state standards"
+    },
+    {
+     "k": "End B",
+     "v": "Ends state standards and follows the federal ones"
+    },
+    {
+     "k": "Bills",
+     "v": "about 4, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1372: State Air Pollution Control Board; regulations, low-emissions and zero-emissions vehicle standards.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1372"
+    },
+    {
+     "k": "Bill",
+     "v": "HB693: State Air Pollution Control Board; motor vehicle emissions standards.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB693"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d17",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a drinking water supplier must test and report",
+     "num": "environment"
+    },
+    {
+     "k": "End A",
+     "v": "Adds testing, reporting or notice"
+    },
+    {
+     "k": "End B",
+     "v": "Removes testing, reporting or notice"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1013: Waterworks; contaminants, PFAS chemicals, notification to customers.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1013"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2407: Waterworks; mandatory reporting of anomalies, negligence.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2407"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d18",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a facility that tests on animals must report and release",
+     "num": "agriculture-animals"
+    },
+    {
+     "k": "End A",
+     "v": "Adds reporting, release or penalties"
+    },
+    {
+     "k": "End B",
+     "v": "Removes reporting, release or penalties"
+    },
+    {
+     "k": "Bills",
+     "v": "about 9, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2042: Animal testing; whistle blower protections created.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2042"
+    },
+    {
+     "k": "Bill",
+     "v": "HB580: Animal testing facilities; DACR shall convene task force to identify potential deficiencies.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB580"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d19",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Which child care programs outside a home must hold a state license",
+     "num": "behavioral-social"
+    },
+    {
+     "k": "End A",
+     "v": "Requires a license of more programs"
+    },
+    {
+     "k": "End B",
+     "v": "Exempts more programs"
+    },
+    {
+     "k": "Bills",
+     "v": "about 15, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1636: Child day program or family day system; operating or engaging in the conduct thereof.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1636"
+    },
+    {
+     "k": "Bill",
+     "v": "HB222: Child day centers operated by religious institutions; exemption from licensure.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB222"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d20",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether findings of adult abuse go into a registry or to the police",
+     "num": "behavioral-social"
+    },
+    {
+     "k": "End A",
+     "v": "Requires a registry entry or a police report in more cases"
+    },
+    {
+     "k": "End B",
+     "v": "Requires them in fewer cases"
+    },
+    {
+     "k": "Bills",
+     "v": "about 7, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2344: Adult protective services; referrals to local law enforcement.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2344"
+    },
+    {
+     "k": "Bill",
+     "v": "SB417: Adult protective services; created central registry of substantiated complaints of adult abuse, etc.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB417"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d21",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Who may earn time off a prison sentence, and how much",
+     "num": "criminal"
+    },
+    {
+     "k": "End A",
+     "v": "Lets more people earn credits, or more of them"
+    },
+    {
+     "k": "End B",
+     "v": "Lets fewer people earn credits, or fewer of them"
+    },
+    {
+     "k": "Bills",
+     "v": "about 11, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1603: Enhanced earned sentence credits; firearm-related offense, felony conviction during confinement.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1603"
+    },
+    {
+     "k": "Bill",
+     "v": "SB476: Earned sentence credits; inchoate offenses, concurrent and consecutive sentences.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB476"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d22",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether the state Attorney General may prosecute crimes that local prosecutors handle",
+     "num": "criminal"
+    },
+    {
+     "k": "End A",
+     "v": "Gives the Attorney General more power to prosecute"
+    },
+    {
+     "k": "End B",
+     "v": "Leaves more to local prosecutors"
+    },
+    {
+     "k": "Bills",
+     "v": "about 14, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1705: Attorney General; instituting or conducting criminal prosecutions.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1705"
+    },
+    {
+     "k": "Bill",
+     "v": "SB197: Attorney General; instituting or conducting criminal prosecutions.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB197"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d23",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How courts pay for and provide lawyers for people who cannot afford one",
+     "num": "criminal"
+    },
+    {
+     "k": "End A",
+     "v": "Adds lawyers, pay or public defender offices"
+    },
+    {
+     "k": "End B",
+     "v": "Reduces lawyers, pay or public defender offices"
+    },
+    {
+     "k": "Bills",
+     "v": "about 16, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1429: Public defender; supplementing compensation.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1429"
+    },
+    {
+     "k": "Bill",
+     "v": "HB102: Court-appointed counsel; raises the limitation of fees.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB102"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d24",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How theft and retail crime are punished",
+     "num": "criminal"
+    },
+    {
+     "k": "End A",
+     "v": "Adds an offense or raises a penalty"
+    },
+    {
+     "k": "End B",
+     "v": "Removes an offense or lowers a penalty"
+    },
+    {
+     "k": "Bills",
+     "v": "about 10, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1885: Organized retail theft; establishes as a crime, report, penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1885"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2095: Fraudulent insurance acts; penalty.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2095"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d25",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What police must do before questioning a child",
+     "num": "criminal"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a warning, a contact or a limit"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a warning, a contact or a limit"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2051: Custodial interrogations; false statements to a child prohibited, inauthentic replica documents.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2051"
+    },
+    {
+     "k": "Bill",
+     "v": "HB622: Custodial interrogation of a child; advisement of rights.",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB622"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d26",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How long the state has to bring a criminal charge",
+     "num": "criminal"
+    },
+    {
+     "k": "End A",
+     "v": "Gives the state more time"
+    },
+    {
+     "k": "End B",
+     "v": "Gives the state less time"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1845: Limitation on prosecution of felony due to lapse of time after finding of probable cause; exception.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1845"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1858: Limitation on prosecution of felony due to lapse of time after finding of probable cause; certified misdemeanors.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1858"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d27",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What victims of a crime are told and paid",
+     "num": "criminal"
+    },
+    {
+     "k": "End A",
+     "v": "Adds notice, consultation or compensation"
+    },
+    {
+     "k": "End B",
+     "v": "Reduces notice, consultation or compensation"
+    },
+    {
+     "k": "Bills",
+     "v": "about 9, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1943: Crime victim rights; notification from the attorney for the Commonwealth.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1943"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1968: Victims of crime; compensation, extends time for filing a claim.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1968"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d28",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How police may use license plate readers",
+     "num": "police-prisons"
+    },
+    {
+     "k": "End A",
+     "v": "Allows more use, or longer storage of the data"
+    },
+    {
+     "k": "End B",
+     "v": "Limits use, storage or sharing of the data"
+    },
+    {
+     "k": "Bills",
+     "v": "about 7, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1162: Law-enforcement agencies; security camera monitoring.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1162"
+    },
+    {
+     "k": "Bill",
+     "v": "SB503: License plate reader systems; use by law-enforcement agencies, civil penalty.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB503"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d29",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether a person who is not a citizen may be a police officer",
+     "num": "police-prisons"
+    },
+    {
+     "k": "End A",
+     "v": "Allows it, or allows waivers"
+    },
+    {
+     "k": "End B",
+     "v": "Requires citizenship"
+    },
+    {
+     "k": "Bills",
+     "v": "about 4, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1994: Law-enforcement officers; minimum qualifications, citizenship, waiver.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1994"
+    },
+    {
+     "k": "Bill",
+     "v": "HB776: Law-enforcement officers; minimum qualifications, citizenship, waiver.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB776"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d30",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What help a prison must give people to obtain identity documents before release",
+     "num": "police-prisons"
+    },
+    {
+     "k": "End A",
+     "v": "Adds help"
+    },
+    {
+     "k": "End B",
+     "v": "Removes help"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2249: Prisoners; Department of Corrections-issued and jailer-issued identification.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2249"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1405: Prisoners; Department of Corrections- and jailer-issued identification.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1405"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d31",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a court-appointed guardian must do and report",
+     "num": "courts-civil"
+    },
+    {
+     "k": "End A",
+     "v": "Adds training, visits or reports"
+    },
+    {
+     "k": "End B",
+     "v": "Removes training, visits or reports"
+    },
+    {
+     "k": "Bills",
+     "v": "about 8, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2028: Guardianship; duties of guardian, visitation requirements.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2028"
+    },
+    {
+     "k": "Bill",
+     "v": "SB290: Guardians and conservators; order of appointment and certificate of qualification, annual report.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB290"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d32",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How much say and access parents have over their child's schooling and health care",
+     "num": "family"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a parent's right to know, see or decide"
+    },
+    {
+     "k": "End B",
+     "v": "Limits a parent's right to know, see or decide"
+    },
+    {
+     "k": "Bills",
+     "v": "about 9, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1389: Mental illness or emotional disturbance; administration of any medication for treatment, etc.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1389"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1593: Minor's records; access to records stored or accessible from a secure website.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1593"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d33",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a school must tell parents about, or ask their consent for",
+     "num": "k12"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a notice or a consent"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a notice or a consent"
+    },
+    {
+     "k": "Bills",
+     "v": "about 21, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1125: School boards; parental notification of certain incidents, Alyssa's law-silent panic alarms.",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB1125"
+    },
+    {
+     "k": "Bill",
+     "v": "HB498: School bd. policy; parental notification of responsibility of safe storage of firearms in household.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB498"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d34",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What medical equipment and emergency plans a school must have",
+     "num": "k12"
+    },
+    {
+     "k": "End A",
+     "v": "Adds equipment, medicine or a plan"
+    },
+    {
+     "k": "End B",
+     "v": "Removes equipment, medicine or a plan"
+    },
+    {
+     "k": "Bills",
+     "v": "about 7, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1453: Public elementary and secondary schools; automated external defibrillators required.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1453"
+    },
+    {
+     "k": "Bill",
+     "v": "SB387: Public elementary and secondary schools; policies and requirements relating to naloxone.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB387"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d35",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What condition school buildings must be kept in",
+     "num": "k12"
+    },
+    {
+     "k": "End A",
+     "v": "Adds an inspection or a standard"
+    },
+    {
+     "k": "End B",
+     "v": "Removes an inspection or a standard"
+    },
+    {
+     "k": "Bills",
+     "v": "about 6, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2307: Public elementary & secondary school bldgs.; standards for maintenance & operations, etc.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2307"
+    },
+    {
+     "k": "Bill",
+     "v": "HB936: Public school buildings; indoor air quality standards.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB936"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d36",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether home-schooled students may join public school teams",
+     "num": "k12"
+    },
+    {
+     "k": "End A",
+     "v": "Allows it, or bars rules against it"
+    },
+    {
+     "k": "End B",
+     "v": "Leaves it barred, or adds a limit"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1475: Students who receive home instruction; participation in interscholastic programs, fees.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1475"
+    },
+    {
+     "k": "Bill",
+     "v": "HB411: Students who receive home instruction; participation in interscholastic and intramural programs.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB411"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d37",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether a public college may favor relatives of graduates or donors in admissions",
+     "num": "higher-ed"
+    },
+    {
+     "k": "End A",
+     "v": "Bars the preference"
+    },
+    {
+     "k": "End B",
+     "v": "Allows the preference"
+    },
+    {
+     "k": "Bills",
+     "v": "about 4, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1422: Higher educational institutions, public; legacy admissions prohibited.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1422"
+    },
+    {
+     "k": "Bill",
+     "v": "SB46: Higher educational institutions, public; admissions applications, legacy admissions, etc.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB46"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d38",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Which exemptions from a required vaccine the law allows",
+     "num": "health-care"
+    },
+    {
+     "k": "End A",
+     "v": "Adds or widens an exemption"
+    },
+    {
+     "k": "End B",
+     "v": "Removes or narrows an exemption"
+    },
+    {
+     "k": "Bills",
+     "v": "about 7, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1397: Student immunization requirements; parental opt out.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1397"
+    },
+    {
+     "k": "Bill",
+     "v": "SB972: State Health Commissioner; powers in epidemic, religious tenets or practices.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB972"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d39",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Which prescriptions go into the state monitoring database, and who may see it",
+     "num": "health-care"
+    },
+    {
+     "k": "End A",
+     "v": "Adds drugs, reporters or users"
+    },
+    {
+     "k": "End B",
+     "v": "Removes drugs, reporters or users"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1814: Prescription Monitoring Program; exemptions, licensed narcotic maintenance treatment programs.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1814"
+    },
+    {
+     "k": "Bill",
+     "v": "SB74: Prescription Monitoring Program; release of records to drug court administrators.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB74"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d40",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a landlord must tell a tenant in writing about rent and fees",
+     "num": "housing"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a notice or a statement"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a notice or a statement"
+    },
+    {
+     "k": "Bills",
+     "v": "about 6, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1702: Virginia Residential Landlord and Tenant Act; terms and conditions of rental agreement.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1702"
+    },
+    {
+     "k": "Bill",
+     "v": "HB967: Virginia Residential Landlord and Tenant Act; fee disclosure statement.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB967"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d41",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a homeowners' or condominium association may forbid or charge its members",
+     "num": "housing"
+    },
+    {
+     "k": "End A",
+     "v": "Allows the association more"
+    },
+    {
+     "k": "End B",
+     "v": "Limits the association"
+    },
+    {
+     "k": "Bills",
+     "v": "about 4, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2098: Common interest communities; authority of association to suspend right to use certain facilities.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2098"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2542: Common interest communities; amateur radio antennas permitted.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2542"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d42",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Which purchases are exempt from sales tax",
+     "num": "taxes"
+    },
+    {
+     "k": "End A",
+     "v": "Adds, widens or extends an exemption"
+    },
+    {
+     "k": "End B",
+     "v": "Ends, narrows or lets lapse an exemption"
+    },
+    {
+     "k": "Bills",
+     "v": "about 29, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1563: Sales and use tax; agricultural exemptions.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1563"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1536: Retail Sales and Use Tax; exemption for certain baby products.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1536"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d43",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Which property owners pay less real estate tax",
+     "num": "taxes"
+    },
+    {
+     "k": "End A",
+     "v": "Adds or widens an exemption or a reduced rate"
+    },
+    {
+     "k": "End B",
+     "v": "Ends or narrows an exemption or a reduced rate"
+    },
+    {
+     "k": "Bills",
+     "v": "about 9, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1156: Real property tax; amends definition of permanently and totally disabled.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1156"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2449: Real property tax; special assessment for land preservation.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2449"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d44",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a locality must do before raising the real estate tax rate",
+     "num": "taxes"
+    },
+    {
+     "k": "End A",
+     "v": "Adds notice, a hearing or a vote"
+    },
+    {
+     "k": "End B",
+     "v": "Removes notice, a hearing or a vote"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1749: Real property taxes; rate of increase procedure.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1749"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1004: Real property tax; notice of summary budget.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1004"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d45",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Which equipment, boats and vehicles a locality may tax at a lower rate",
+     "num": "taxes"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a lower rate or an exemption"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a lower rate or an exemption"
+    },
+    {
+     "k": "Bills",
+     "v": "about 9, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1429: Tangible personal property tax; exemption for indoor agriculture equipment and machinery.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1429"
+    },
+    {
+     "k": "Bill",
+     "v": "SB194: Tangible personal property tax; classification of certain vehicles, removes sunset date.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB194"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d46",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether pay or pensions of firefighters, police and the National Guard are taxed",
+     "num": "taxes"
+    },
+    {
+     "k": "End A",
+     "v": "Taxes less of it"
+    },
+    {
+     "k": "End B",
+     "v": "Taxes more of it"
+    },
+    {
+     "k": "Bills",
+     "v": "about 14, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1522: Income tax, state; subtractions for volunteer firefighters and emergency medical services personnel.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1522"
+    },
+    {
+     "k": "Bill",
+     "v": "SB61: Income tax, state; establishes a subtraction for firefighter benefits.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB61"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d47",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How large the tax credit for restoring historic buildings is",
+     "num": "taxes"
+    },
+    {
+     "k": "End A",
+     "v": "Raises or widens the credit"
+    },
+    {
+     "k": "End B",
+     "v": "Lowers or narrows the credit"
+    },
+    {
+     "k": "Bills",
+     "v": "about 6, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1668: Historic rehabilitation; increases maximum amount of tax credit.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1668"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1066: Historic rehabilitation; increases maximum amount of tax credit, effective provision.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1066"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d48",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How a government may choose a contractor for construction",
+     "num": "state-government"
+    },
+    {
+     "k": "End A",
+     "v": "Allows more methods, or more freedom to use them"
+    },
+    {
+     "k": "End B",
+     "v": "Limits the methods, or adds conditions"
+    },
+    {
+     "k": "Bills",
+     "v": "about 10, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1957: Virginia Public Procurement Act; construction management and design-build contracting.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1957"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1116: Virginia Public Procurement Act; methods of procurement, certain construction projects.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1116"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d49",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether government may contract with a business that boycotts a foreign country",
+     "num": "state-government"
+    },
+    {
+     "k": "End A",
+     "v": "Bars or limits the contract"
+    },
+    {
+     "k": "End B",
+     "v": "Allows the contract"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1898: Virginia Public Procurement Act; prohibition on boycotting Israel.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1898"
+    },
+    {
+     "k": "Bill",
+     "v": "HB758: Virginia Public Procurement Act; prohibition on boycotting Israel.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB758"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d50",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Whether a public pension fund may weigh social or environmental goals when it invests",
+     "num": "state-government"
+    },
+    {
+     "k": "End A",
+     "v": "Bars or limits it"
+    },
+    {
+     "k": "End B",
+     "v": "Allows or requires it"
+    },
+    {
+     "k": "Bills",
+     "v": "about 4, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2335: Virginia Retirement System; investments, environmental, social, and governance investing restricted.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2335"
+    },
+    {
+     "k": "Bill",
+     "v": "HB388: Virginia Retirement System; investments, diversity, equity, and inclusion investing restricted.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB388"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d51",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "Where a drone may fly",
+     "num": "technology-privacy"
+    },
+    {
+     "k": "End A",
+     "v": "Bars or limits more flights"
+    },
+    {
+     "k": "End B",
+     "v": "Allows more flights"
+    },
+    {
+     "k": "Bills",
+     "v": "about 7, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1583: Unmanned aircraft system; peeping or spying into a dwelling or occupied building, etc., penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1583"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1726: Trespass with an unmanned aircraft system; definitions, contracted defense facility, penalty.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1726"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d52",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "How low a locality may set speed limits, and near schools",
+     "num": "transportation"
+    },
+    {
+     "k": "End A",
+     "v": "Lets a locality set lower limits, or in more places"
+    },
+    {
+     "k": "End B",
+     "v": "Keeps higher limits, or in more places"
+    },
+    {
+     "k": "Bills",
+     "v": "about 9, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1785: Speed limit in residence districts; local authority to reduce limit, penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1785"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1072: School crossing zones; expands definition of zones to include areas surrounding schools, etc.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1072"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  },
+  {
+   "id": "newtopic_d53",
+   "lines": [
+    {
+     "k": "Topic",
+     "v": "What a driver must do for a stopped school bus or a person crossing",
+     "num": "transportation"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a duty, or makes a violation easier to prove"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a duty, or makes a violation harder to prove"
+    },
+    {
+     "k": "Bills",
+     "v": "about 5, such as:"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1723: Passing stopped school buses; purpose of stop, prima facie evidence.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1723"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1069: Pedestrians; drivers stopping at certain signs.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1069"
+    },
+    {
+     "k": "Found by",
+     "v": "both readers"
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it"
+    },
+    {
+     "value": "no",
+     "label": "Do not add it"
+    },
+    {
+     "value": "change",
+     "label": "Add it, reworded",
+     "sub": "put your wording in the note"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "topics missing from the registry",
+ "prompt": "data/axes/new_topics/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 30,
+ "batch_size": 135,
+ "tools": "Read,Write",
+ "ext": "csv",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/new_topics"
+}

@@ -74,7 +74,7 @@ Actions that Claude Code's own permission settings block (pushing, uploading to 
 - A government may reuse raw files its parent already downloaded, but only after its own questionnaire found that source without help (the user, 2026-12-23). It still tests a sample and records the address, date and terms.
 - **What one government teaches, every government gets** (the user, 2026-12-23). When a government's data brings a kind of thing the project does not have, first try to fit it to a shared one that exists. If it does not fit, add it to the shared list with a plain definition, and check whether the governments already loaded have it too. Only something truly peculiar to one government stays specific to it, and it says so in the code. Do not add a type before a real government needs it. This covers:
   - **Views**, charts and tabs: written once. A view takes its data from a file any government can fill, and its names, sources and dates from `governments/<id>/names.json`, never from the code. Look through "Shared views" in `app/README.md` first, and add the new one there.
-  - **Topics**: in the one registry, worded so other governments' bills fit.
+  - **Topics**: in the one registry, worded so other governments' bills fit. A question put to voters goes on the topic it is about, labelled "Decided by voters", above that topic's bills. "Ballot" is a label, never a topic (the user, 2026-12-23).
   - **Offices and their powers**: what an office can do (sign, veto, break ties, vote as a member), so a mayor or a manager reuses the same panels.
   - **Kinds of decision, vote stages and outcomes**: an ordinance or a rezoning, "deferred".
   - **Industries and spending categories**: one list each.

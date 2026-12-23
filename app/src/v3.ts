@@ -8,7 +8,7 @@ import { visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get,
 import { money as moneyWeb, funderPage } from './v3money.js';
 import { gapHref, transparency } from './v3transparency.js';
 import { ACTS, billsBy, type ActKind, type OfficeDTO } from './v3office.js';
-import { actsOf, ballotView, budgetOf, budgetTab, committeeHref, committeeView, committeesView, officeTabs, searchable, type Hit } from './v3more.js';
+import { actsOf, asked, askedRow, ballotView, budgetOf, budgetTab, committeeHref, committeeView, committeesView, officeTabs, searchable, type Asked, type Hit } from './v3more.js';
 import { latest, missedWin, politiciansOf, standing, statewideNow, shareFrom, type Run, type SeatDTO, type Sources, type Standing } from './v3people.js';
 import { prefs, readSettings, cutWords, reaches, allowed, RANGE, DEFAULTS, type Settings } from './v3settings.js';
 
@@ -67,12 +67,13 @@ async function bill(key: string, tab: string): Promise<View> {
     return box([h('span', null, h('b', null, r.body + ' · ' + stageName(r)), h('small', null, day(r.date, true) + (what ? ' · ' + what : ''))), out(r.url, 'Roll call on ' + db.meta.names.bills_site, icon('ext'))],
       h('p', { class: 'tally wide' }, h('span', { class: 'mono big' }, r.yeas + '–' + r.nays), tallyBar(r)),
       h('p', { class: 'sub' }, Object.entries(r.by_party).sort().map(([p, [y, n]]) => partyWord(p) + 's ' + y + ' yes, ' + n + ' no').join(' · ')),
+      r.printed ? h('p', { class: 'sub' }, 'The record prints ' + r.printed.join('–') + ', but its list of names is one short. We count the names.') : null,
       group('Yes', r.votes.Y), group('No', r.votes.N), group('Not voting or abstaining', r.votes.O));
   }) : h('p', { class: 'blank' }, 'No recorded vote on this bill.');
 
-  const topicCards = (): Kid => topics.length ? [topics.map(t => box(link(topicHref(t.id), h('b', null, t.t.question)),
+  const topicCards = (): Kid => topics.length ? [topics.map(t => box([link(topicHref(t.id), h('b', null, t.t.question)), t.centrality === 'secondary' ? label('Secondary topic') : null],
     h('p', null, t.end === 'mixed' ? label('Parts move toward each end') : [label('Moves toward ' + t.end, undefined, 'e' + t.end), ' ', cap(t.end === 'A' ? t.t.end_a : t.t.end_b)]),
-    h('p', null, t.reason), h('p', { class: 'sub' }, cap(t.basis) + '.'))), sourceTopics()] : h('p', { class: 'blank' }, 'This bill is not placed on any topic.');
+    h('p', null, t.reason), h('p', { class: 'sub' }, cap(t.basis) + '.' + (t.centrality === 'secondary' ? ' A side provision of this bill: votes on it do not count toward where a member stands on this topic.' : '')))), sourceTopics()] : h('p', { class: 'blank' }, 'This bill is not placed on any topic.');
 
   const side = h('aside', { class: 'side' },
     h('section', null, h('h2', null, 'Chief patron'), patron ? who(patron) : h('p', null, b.patron?.name || 'Not found by us'), b.patrons.length ? [h('h2', null, 'Co-patrons ', h('span', { class: 'count' }, b.patrons.length)), h('ul', { class: 'plain' }, fold(b.patrons.map(([id, role]) => { const p = db.member.get(id); return h('li', null, p ? link(memberHref(p), title(p) + ' (' + p.party + ')') : id, role === 'chief co-patron' ? h('small', null, ' · chief co-patron') : null); }), 6, 'co-patrons'))] : h('p', { class: 'sub' }, 'No co-patron listed.')),
@@ -310,7 +311,7 @@ const electionsView = (runs: Run[]): HTMLElement => h('ul', { class: 'list' }, r
 // ---- topic ----
 let topicBody: Body = 'House';
 async function topic(id: string): Promise<View> {
-  const d = await entry<TopicPage>('topic', id), t = d.topic, view = h('div', null);
+  const [d, voters] = await Promise.all([entry<TopicPage>('topic', id), asked()]), put = voters.get(id) || [], t = d.topic, view = h('div', null);
   came.topic = id;
   const draw = (): void => {
     const ch = d.chambers[topicBody];
@@ -334,7 +335,7 @@ async function topic(id: string): Promise<View> {
       h('p', { class: 'labels' }, d.subjects.map(x => label(x.name, govHref('topics/' + x.id))), d.parent ? h('span', null, 'Part of ', link(topicHref(d.parent.id), d.parent.question)) : null)),
     h('div', { class: 'ends' }, h('div', { class: 'box' }, label('End A', undefined, 'eA'), h('p', null, cap(t.end_a))), h('div', { class: 'box' }, label('End B', undefined, 'eB'), h('p', null, cap(t.end_b)))),
     box([h('b', null, 'Where each member stands'), seg('Chamber', [['House', 'House'], ['Senate', 'Senate']], topicBody, v => { topicBody = v; route(); })], view),
-    box(h('b', null, 'Bills ', h('span', { class: 'count' }, d.bills.length)), h('ul', { class: 'list' }, fold(rows, 10, 'bills'))),
+    box(h('b', null, put.length ? 'Ballot questions and bills ' : 'Bills ', h('span', { class: 'count' }, put.length + d.bills.length)), h('ul', { class: 'list' }, put.map(askedRow), fold(rows, 10, 'bills'))),
     d.children.length ? box(h('b', null, 'Narrower topics'), h('ul', { class: 'list tight' }, d.children.map(c => h('li', null, link(topicHref(c.id), c.question))))) : null,
     sourceVotes(), h('p', { class: 'source' }, 'The question, its two ends and which end each bill moves toward are drafts, agreed by two AI raters and not checked by a person. A and B are only labels.')] };
 }
@@ -345,8 +346,9 @@ const topicsState = { q: '', state: 'all' as 'all' | 'law' | 'not', origin: 'all
 const UNPLACED_NAME = 'Not on a topic yet';
 const UNPLACED: TopicCard = { id: 'unplaced', question: 'Bills we have not placed on a topic', end_a: '', end_b: '', subject_ids: ['unplaced'], parent_id: null, bills: {}, contested: {} };
 const splitVote = (v: [number, number] | null): boolean => !!v && v[0] + v[1] > 0 && reaches(Math.min(...v), v[0] + v[1], prefs.now.close);
-interface TopicHit { t: TopicCard; bills: BillRow[]; byBill: boolean }
-function topics(arg: string): View {
+interface TopicHit { t: TopicCard; bills: BillRow[]; put: Asked[]; byBill: boolean }
+async function topics(arg: string): Promise<View> {
+  const voters = await asked();
   const st = topicsState, on = new Map<string, BillRow[]>();
   for (const b of db.bills) for (const id of b[6].length ? b[6] : [UNPLACED.id]) on.set(id, [...(on.get(id) || []), b]);
   const all = [...db.topics.topics, ...(on.has(UNPLACED.id) ? [UNPLACED] : [])];
@@ -361,12 +363,13 @@ function topics(arg: string): View {
     const named = (b: BillRow): boolean => b[0].endsWith(compact) && /^(\d{4}-)?$/.test(b[0].slice(0, b[0].length - compact.length)), exact = /^[A-Z]+\d+$/.test(compact) && db.bills.some(named), passes = (b: BillRow): boolean => (st.state === 'all' || (b[3] === 'became law') === (st.state === 'law')) && (st.origin === 'all' || b[1][0] === st.origin) && (!st.session || b[10] === st.session);
     return all.map((t): TopicHit => {
       const bills = (on.get(t.id) || []).filter(passes), byTopic = !exact && has(t.question);
-      return { t, byBill: !byTopic, bills: byTopic ? bills : bills.filter(b => exact ? named(b) : has(b[2] + ' ' + (b[5] || '') + ' ' + b[0] + ' ' + billName(b[0]))) };
-    }).filter(x => x.bills.length).sort((x, y) => y.bills.length - x.bills.length);
+      const put = st.state !== 'all' || st.origin !== 'all' || st.session || exact ? [] : (voters.get(t.id) || []).filter(x => byTopic || has(x.q.title)); // the filters are about bills
+      return { t, put, byBill: !byTopic, bills: byTopic ? bills : bills.filter(b => exact ? named(b) : has(b[2] + ' ' + (b[5] || '') + ' ' + b[0] + ' ' + billName(b[0]))) };
+    }).filter(x => x.bills.length + x.put.length).sort((x, y) => y.bills.length - x.bills.length);
   };
-  const topicRow = ({ t, bills, byBill }: TopicHit): HTMLElement => {
+  const topicRow = ({ t, bills, put, byBill }: TopicHit): HTMLElement => {
     const law = bills.filter(b => b[3] === 'became law').length, close = bills.filter(b => splitVote(b[7]) || splitVote(b[8])).length, inside = h('div', { class: 'tbills', onclick: () => { came.topic = t.id; } });
-    const fill = (): void => { if (!inside.childNodes.length) inside.append(...flat([t === UNPLACED ? null : h('p', null, link(topicHref(t.id), 'See where each member stands on this topic')), h('ul', { class: 'list' }, fold(bills.map(b => billRow(b, false)), 60, 'bills'))])); };
+    const fill = (): void => { if (!inside.childNodes.length) inside.append(...flat([t === UNPLACED ? null : h('p', null, link(topicHref(t.id), 'See where each member stands on this topic')), h('ul', { class: 'list' }, put.map(askedRow), fold(bills.map(b => billRow(b, false)), 60, 'bills'))])); };
     const open = st.q ? byBill : st.open.has(t.id);
     if (open) fill();
     return h('details', { class: 'trow', open, ontoggle: (e: Event) => {
@@ -375,7 +378,7 @@ function topics(arg: string): View {
       if (!st.q) st.open[now ? 'add' : 'delete'](t.id); // so that coming back from a bill finds the topic still open
     } }, h('summary', null, h('span', null, h('b', null, t.question),
       h('small', null, [sub === 'all' && t !== UNPLACED ? t.subject_ids.map(nameOf).join('; ') : '', law ? law + ' became law' : 'none became law', close ? close + ' split the chamber' : ''].filter(Boolean).join(' · '))),
-      h('span', { class: 'count' }, plural(bills.length, 'bill'))), inside);
+      h('span', { class: 'count' }, put.length ? plural(put.length, 'ballot question') + ', ' : '', plural(bills.length, 'bill'))), inside);
   };
 
   const list = h('div', { class: 'box flush' }), heading = h('h2', null), count = h('p', { class: 'sub', role: 'status' });
@@ -557,7 +560,7 @@ async function route(): Promise<void> {
       loaded = true;
       if (Object.hasOwn(db.site.joined, arg)) return moveTo('/' + [g, name, encodeURIComponent(db.site.joined[arg]), extra].filter(Boolean).join('/'));
       view = name === 'member' || name === 'politician' ? await profile(arg, extra) : name === 'funder' ? await funderPage(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg) : name === 'committee' ? await committeeView(arg) : name === 'committees' ? await committeesView() : name === 'ballot' ? await ballotView(arg)
-        : name === 'topics' ? topics(arg) : name === 'transparency' ? await transparency(arg).then(x => { if (mine === turn) refocus = x.place; return x.view; }) : name === 'politicians' ? await politicians() : name === 'money' || name === '' ? await moneyWeb(arg) : (() => { throw new Error('no page'); })();
+        : name === 'topics' ? await topics(arg) : name === 'transparency' ? await transparency(arg).then(x => { if (mine === turn) refocus = x.place; return x.view; }) : name === 'politicians' ? await politicians() : name === 'money' || name === '' ? await moneyWeb(arg) : (() => { throw new Error('no page'); })();
     }
   } catch {
     view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('/', 'See every government'), '.'])

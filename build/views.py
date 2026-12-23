@@ -41,7 +41,11 @@ def ballot(con):
     committees = {r['code']: {'name': r['name'], 'questions': [q for q in r['question_id'].split(';') if q], 'local': r['local_question'], 'side': '' if OPEN.search(r['basis']) else r['side'].replace('not found', ''),
                               'basis': r['basis'], 'source': r['source_url'], 'quote': r['quote'], 'raised': round(total[r['code']]), 'donors': donors[r['code']], 'small': round(people[r['code']]),
                               'years': [r['first_month'][:4], r['last_month'][:4]]} for r in read('data/ballot/us-va/committees.csv')}
-    questions = [{**{k: q.get(k) or '' for k in keep}, 'yes': int(q['yes_votes'] or 0) or None, 'no': int(q['no_votes'] or 0) or None,
+    topics, known = defaultdict(list), {r[0] for r in con.execute('SELECT id FROM topic')}
+    for r in read('data/axes/amendments/ballot.csv'):  # what each question is about (raters/new_topics.py)
+        assert r['topic_id'] in known, r
+        topics[r['question_id']].append([r['topic_id'], r['end'], r['centrality'], r['reason']])
+    questions = [{**{k: q.get(k) or '' for k in keep}, 'topics': topics[q['id']], 'yes': int(q['yes_votes'] or 0) or None, 'no': int(q['no_votes'] or 0) or None,
                   'committees': sorted((c for c, x in committees.items() if q['id'] in x['questions']), key=lambda c: -committees[c]['raised'])} for q in read('data/ballot/us-va/questions.csv')]
     assert all(q in {x['id'] for x in questions} for c in committees.values() for q in c['questions'])
     assert not set(donors) - set(committees), ('a referendum committee without a row in committees.csv', set(donors) - set(committees))

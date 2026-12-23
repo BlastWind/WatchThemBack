@@ -138,9 +138,9 @@ printed = one("SELECT COUNT(*) FROM roll_call WHERE printed_yeas IS NOT NULL")
 wrong = con.execute(
     "SELECT r.id, r.history_raw, SUM(v.vote = 'Y'), SUM(v.vote = 'N') FROM roll_call r JOIN member_vote v ON v.roll_call_id = r.id "
     "WHERE r.printed_yeas IS NOT NULL GROUP BY r.id, r.bill_id "
-    "HAVING SUM(v.vote = 'Y') != r.printed_yeas OR SUM(v.vote = 'N') != r.printed_nays OR SUM(v.vote = 'Y') != r.yeas OR SUM(v.vote = 'N') != r.nays").fetchall()
+    "HAVING (r.printed_yeas - SUM(v.vote = 'Y'), r.printed_nays - SUM(v.vote = 'N')) NOT IN (VALUES (0, 0), (1, 0), (0, 1)) OR SUM(v.vote = 'Y') != r.yeas OR SUM(v.vote = 'N') != r.nays").fetchall()
 # LIS's own files sometimes disagree: the tally printed in the history line against the named votes in the
-# vote file, because two votes share one id. Those calls (29 in all) are left out, so none here may differ.
+# vote file, because two votes share one id. Those calls are left out. A list one name short of the count is kept.
 assert printed > 20000 and not wrong, wrong
 print(f"roll calls where LIS's printed tally differs from its named votes: {len(wrong)} of {printed}", [w[0] for w in wrong])
 # Committee and subcommittee roll calls: each names its committee and its motion; floor votes carry neither.
@@ -326,6 +326,9 @@ for _c, _x in _b["committees"].items():
 _tv = json.loads((server.OUT / "v3-topic-votes.json").read_text())
 _live, _mem = {i for i, in con.execute("SELECT id FROM topic")}, {i for i, in con.execute("SELECT id FROM member")}
 assert set(_tv) <= _mem and all(t in _live and a + b > 0 for rs in _tv.values() for t, a, b in rs)
+assert sum(bool(q["topics"]) for q in _b["questions"]) >= 9 and all(t[0] in _live and t[1] in ("A", "B", "mixed") for q in _b["questions"] for t in q["topics"])
+assert one("SELECT COUNT(DISTINCT a.bill_id) FROM assignment a JOIN bill b ON b.id = a.bill_id WHERE b.kind = 'resolution'") >= 45  # the constitutional amendments (raters/new_topics.py)
+assert one("SELECT COUNT(DISTINCT b.id) FROM bill b JOIN roll_call r ON r.bill_id = b.id WHERE b.session = '20261' AND b.number IN ('HJ1', 'HJ2', 'HJ3') AND r.stage = 'final passage' AND r.body = 'House'") == 3
 _CONTACT = re.compile(r"[\w.+-]+@[\w-]+\.[a-z]{2,}|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b", re.I)
 for _f in [server.OUT / "v3-ballot.json", server.OUT / "v3-acts.json", *(server.OUT / "v3/budget").glob("*.json")]:
     _hit = _CONTACT.search(re.sub(r"https?://[^\s\"]+", "", _f.read_text()))

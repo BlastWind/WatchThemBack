@@ -25,7 +25,7 @@ Written once, for every government. A view shows up when its file is there; name
 | --- | --- | --- |
 | The public record, and what is built | `v3transparency.ts` | `v3-transparency.json` |
 | Committees, their members and who gave to them | `v3more.ts` | `v3-committees.json`, `v3-gifts.json` |
-| A ballot question, its result and the money on each side | `v3more.ts` | `v3-ballot.json` |
+| A ballot question, its result and the money on each side; and at the top of its topic's bills, "Decided by voters" (`asked`, `askedRow`) | `v3more.ts` | `v3-ballot.json` |
 | What a member asked for in the budget | `v3more.ts` | `v3/budget/` |
 | An executive's orders, clemency, opinions and cases | `v3more.ts` | `v3-acts.json` |
 | How a donor's politicians voted, topic by topic | `v3more.ts`, `v3sums.ts` | `v3-topic-votes.json` |

@@ -111,6 +111,7 @@ footer p { max-width: 1216px; margin: 0 auto; }
 a.label:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
 .label.eA { background: var(--A-bg); border-color: transparent; color: var(--A); }
 .label.eB { background: var(--B-bg); border-color: transparent; color: var(--B); }
+.label.voters { border-color: var(--accent); color: var(--accent); }
 .label.yes { background: var(--ink); border-color: var(--ink); color: var(--panel); }
 .label.no { border-color: var(--ink); color: var(--ink); }
 .labels { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }

@@ -37,9 +37,9 @@ export interface Meta { session: string; retrieved: string; source_name: string;
 export interface NamesDTO { place: string; legislature: string; bills_site: string; law: string; elections_office: string; results_from: string; money: { name: string; gifts: string; payments: string; report: string }; budget: { name: string; url: string }; news: { since: string; outlets: string[] } }
 export type BillRow = [key: string, number: string, title: string, outcome: string | null, patronId: string | null, patronName: string | null,
   topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string, session: string];
-export interface Roll { body: Body; stage: string; date: string; yeas: number; nays: number; url: string; committee: string; votes: Record<'Y' | 'N' | 'O', string[]>; by_party: Split }
+export interface Roll { body: Body; stage: string; date: string; yeas: number; nays: number; url: string; committee: string; /** The count the record prints, when its list of names is one short. */ printed?: [number, number]; votes: Record<'Y' | 'N' | 'O', string[]>; by_party: Split }
 export interface BillPage { number: string; title: string; lis_url: string; summary: string; summary_kind: string; introduced: string; patron: { id: string | null; name: string } | null;
-  outcome: { outcome: string; chamber: string; place: string; date: string; line: string } | null; topics: { id: string; end: string; reason: string; basis: string }[];
+  outcome: { outcome: string; chamber: string; place: string; date: string; line: string } | null; topics: { id: string; end: string; reason: string; basis: string; centrality: 'main' | 'secondary' }[];
   history: [date: string, chamber: string, text: string, roll: string][]; rolls: Record<string, Roll>; referred: string[]; session: string; patrons: [member: string, role: string][];
   laws?: [section: string, heading: string, url: string][] | null;
   governor?: [date: string, action: string, chapter: string, name: string][] }

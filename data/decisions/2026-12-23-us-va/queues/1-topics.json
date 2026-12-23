@@ -2,7 +2,7 @@
  "order": 1,
  "title": "Which topic, and which end?",
  "stack": true,
- "about": "The two raters split 762 times on bills of 2023 to 2026. The first question settles 711 of them. Below it are the 51 where both put the bill on the topic but at different ends. Any you leave unanswered stay off that topic, as now.",
+ "about": "The two raters split 762 times on bills of 2023 to 2026. The first question settles 711 of them. Below it are the 51 where both put the bill on the topic but at different ends, after {len(late)} on constitutional amendments and ballot questions. Any you leave unanswered stay off that topic, as now.",
  "items": [
   {
    "id": "rule_topics_one",
@@ -39,6 +39,397 @@
      "value": "show",
      "label": "Ask me one by one",
      "sub": "711 more questions"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_1",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment (second reference); qualifications of voters and the right to vote; persons not entitled to vote."
+    },
+    {
+     "k": "Bill",
+     "v": "SJ2: Constitutional amendment (second reference); qualifications of voters and the right to vote; persons not entitled to vote.",
+     "num": "2026",
+     "url": "https://lis.virginia.gov/bill-details/20261/SJ2"
+    },
+    {
+     "k": "Topic",
+     "v": "What court finding takes away a person's right to vote for mental incapacity"
+    },
+    {
+     "k": "End A",
+     "v": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Limits the disqualifying finding to an adjudication of lacking capacity to understand the act of voting, instead of mental incompetence"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_2",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote."
+    },
+    {
+     "k": "Bill",
+     "v": "HJ2: Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HJ2"
+    },
+    {
+     "k": "Bill",
+     "v": "SJ2: Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SJ2"
+    },
+    {
+     "k": "Bill",
+     "v": "HJ2: Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HJ2"
+    },
+    {
+     "k": "Bill",
+     "v": "SJ2: Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SJ2"
+    },
+    {
+     "k": "Topic",
+     "v": "What court finding takes away a person's right to vote for mental incapacity"
+    },
+    {
+     "k": "End A",
+     "v": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Limits the disqualifying finding to an adjudication of lacking capacity to understand the act of voting, instead of mental incompetence"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_3",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Local option: property tax exemption for surviving spouses of first responders"
+    },
+    {
+     "k": "Topic",
+     "v": "Property tax exemptions for surviving spouses of service members and of disabled veterans"
+    },
+    {
+     "k": "End A",
+     "v": "Widens the exemption or credit: covers more spouses or more of a home's value"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows the exemption or credit: covers fewer spouses or less of a home's value"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Lets localities exempt from property tax the main home of the surviving spouse of a first responder killed in the line of duty"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Widens the exemption or credit: covers more spouses or more of a home's value"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows the exemption or credit: covers fewer spouses or less of a home's value"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_4",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment; fundamental right to reproductive freedom (first reference)."
+    },
+    {
+     "k": "Bill",
+     "v": "SJ247: Constitutional amendment; fundamental right to reproductive freedom (first reference).",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SJ247"
+    },
+    {
+     "k": "Topic",
+     "v": "Legal right to obtain and use contraception"
+    },
+    {
+     "k": "End A",
+     "v": "Limits who may obtain or use contraceptives, or removes a legal right to them"
+    },
+    {
+     "k": "End B",
+     "v": "Adds a legal right to obtain and use contraceptives, or a way to enforce it in court"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Writes a fundamental right to reproductive freedom into the Constitution, which would reach obtaining contraception as well as abortion"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits who may obtain or use contraceptives, or removes a legal right to them"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds a legal right to obtain and use contraceptives, or a way to enforce it in court"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_5",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment (first reference); qualifications of voters; right to vote; persons not entitled to vote."
+    },
+    {
+     "k": "Bill",
+     "v": "SJ248: Constitutional amendment (first reference); qualifications of voters; right to vote; persons not entitled to vote.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SJ248"
+    },
+    {
+     "k": "Topic",
+     "v": "What court finding takes away a person's right to vote for mental incapacity"
+    },
+    {
+     "k": "End A",
+     "v": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Limits the disqualifying finding to an adjudication of lacking capacity to understand the act of voting, instead of mental incompetence"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_6",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment; K-12 funding (first reference)."
+    },
+    {
+     "k": "Bill",
+     "v": "SJ20: Constitutional amendment; K-12 funding (first reference).",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+SJ20"
+    },
+    {
+     "k": "Topic",
+     "v": "How localities may raise money to build and renovate schools"
+    },
+    {
+     "k": "End A",
+     "v": "Expands the taxes, bonds or grant uses available to localities for school construction"
+    },
+    {
+     "k": "End B",
+     "v": "Limits the taxes, bonds or grant uses available to localities for school construction"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Shifts Lottery Proceeds from operating costs to a fund restricted to local school construction and renovation"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not on this topic: "
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Expands the taxes, bonds or grant uses available to localities for school construction"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Limits the taxes, bonds or grant uses available to localities for school construction"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_7",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Fundamental right to reproductive freedom"
+    },
+    {
+     "k": "Topic",
+     "v": "Requirements on providers who perform abortions"
+    },
+    {
+     "k": "End A",
+     "v": "Adds duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "k": "End B",
+     "v": "Removes duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Protects doctors and nurses from being punished for these decisions, removing penalties on abortion providers"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not on this topic: "
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
     }
    ]
   },

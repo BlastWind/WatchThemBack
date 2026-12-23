@@ -17,7 +17,7 @@ import ledger as LG  # noqa: E402  (every merge and topic-tree ruling: data/ledg
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
 SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a second blind rater's verdict per placement
 RULINGS = W / "data/axes/session2026/second_rater/rulings.csv"  # the user's rulings where the two raters differed
-PLACEMENTS = W / "data/axes/all_sessions/placements.csv"  # optional: every other bill's topics (raters/place_bills.py)
+PLACEMENTS = [W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv"]  # every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
 SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
 
 DIRECTIONS = W / "data/axes/directions/directions.json"  # cross-subject directions, each with two sides
@@ -398,7 +398,7 @@ def build():
     assigns = [dict(a, bill_number=now(a["bill_number"])) for a in assigns]
     carried = {(b["file"], b["number"]): i for i, b in bills.items()}  # a carried-over bill was read once in each file that has it
     extra = {}
-    for a in read_csv(PLACEMENTS) if PLACEMENTS.exists() else []:
+    for a in (r for p in PLACEMENTS for r in read_csv(p)):
         i = f"{JUR}-{a['session']}-{a['bill_number']}"
         i = i if i in bills else carried.get((a["session"], a["bill_number"])) or next(j for f in (lis.SAME_TERM.get(a["session"], ""), lis.FILED_BEFORE) for j in [f"{JUR}-{f}-{a['bill_number']}"] if j in bills)
         extra.setdefault((i, a["topic_id"]), dict(a, bill_number=i))

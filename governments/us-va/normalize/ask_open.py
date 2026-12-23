@@ -40,11 +40,12 @@ def topics(con, reg):
     rows = read("data/axes/all_sessions/disagreements.csv")
     one = [r for r in rows if "not placed" in (r["rater_1"], r["rater_2"])]
     split = [(i, r) for i, r in enumerate(rows, 1) if r not in one]
-    word = {"A": "end A", "B": "end B", "mixed": "both ends (mixed)"}
+    late = [(f"am_{i}", r) for i, r in enumerate(read("data/axes/amendments/disagreements.csv"), 1)]
+    word = {"A": "end A", "B": "end B", "mixed": "both ends (mixed)", "not placed": "not on this topic"}
 
     def ask(i, r):
         t = reg[r["topic_id"]]
-        return {"id": f"topic_{i}", "lines": bills(con, r["bills"].split()) + [line("Topic", t["question"]), line("End A", t["end_a"]), line("End B", t["end_b"]),
+        return {"id": f"topic_{i}", "lines": ([line("Item", r["title"])] if "title" in r else []) + bills(con, [b for b in r["bills"].split() if not b.startswith("us-va-ballot")]) + [line("Topic", t["question"]), line("End A", t["end_a"]), line("End B", t["end_b"]),
                 line("Rater 1", f"{word[r['rater_1']]}: {r['reason_1']}"), line("Rater 2", f"{word[r['rater_2']]}: {r['reason_2']}")],
                 "options": options(("A", "End A", t["end_a"]), ("B", "End B", t["end_b"]), ("mixed", "Both ends (mixed)"), ("off", "Not on this topic"))}
     rule = {"id": "rule_topics_one", "lines": [line("Rule", f"For {len(one)} bill and topic pairs, one rater put the bill on the topic and the other did not."),
@@ -52,8 +53,24 @@ def topics(con, reg):
             "options": options(("off", "Leave them off"), ("place", "Put them on", "marked \"one rater, unchecked\""), ("third", "A third rater decides", "one more run on Haiku"), ("show", "Ask me one by one", f"{len(one)} more questions"))}
     return {"order": 1, "title": "Which topic, and which end?", "stack": True,
             "about": f"The two raters split {len(rows)} times on bills of 2023 to 2026. The first question settles {len(one)} of them. Below it are the {len(split)} where both put the bill on the topic "
-                     "but at different ends. Any you leave unanswered stay off that topic, as now.",
-            "items": [rule] + [ask(i, r) for i, r in split]}
+                     "but at different ends, after {len(late)} on constitutional amendments and ballot questions. Any you leave unanswered stay off that topic, as now.",
+            "items": [rule] + [ask(i, r) for i, r in late + split]}
+
+
+def new_topics(con):
+    rows = read("data/axes/new_topics/drafts.csv")
+    asked = {r["id"]: r["title"] for r in read("data/ballot/us-va/questions.csv")}
+    n = len({b for r in rows for b in r["bill_ids"].split()})
+    add = options(("add", "Add it"), ("no", "Do not add it"), ("change", "Add it, reworded", "put your wording in the note"))
+    items = [{"id": "rule_new_topics", "lines": [line("Rule", f"{len(rows)} new topics are proposed below. Together they would take in about {n} bills that are on no topic now."),
+              line("My suggestion", "Add them all, then change or refuse the ones you dislike below.")],
+              "options": options(("all", "Add them all", "except those refused or reworded below"), ("picked", "Only the ones I pick"))}]
+    for r in rows:
+        ids = r["bill_ids"].split()
+        items.append({"id": "newtopic_" + r["draft"], "lines": [line("Topic", r["question"], num=r["subject"]), line("End A", r["end_a"]), line("End B", r["end_b"]), line("Bills", f"about {len(ids)}, such as:")]
+                      + bills(con, [ids[0], ids[len(ids) // 2]][:len(ids)]) + [line("Voters", asked[q]) for q in r["ballot_questions"].split(";") if q] + [line("Found by", r["found_by"])], "options": add})
+    return {"order": 0, "title": "New topics", "about": "Questions that several bills change the answer to, and that no topic asks yet. Two AI readers looked for them separately; an agent merged and reworded what both found. "
+            "They are worded to fit other governments too. Nothing is added without your answer. After it, two raters place the bills.", "items": items}
 
 
 def people(con):
@@ -126,7 +143,7 @@ def checks(con, reg):
 def main():
     con = sqlite3.connect(f"file:{W / 'app/trackva.db'}?mode=ro", uri=True)
     reg = {t["id"]: t for t in json.load(open(W / "data/registry/topics.json"))["topics"]}
-    sections = {"1-topics": topics(con, reg), "2-people": people(con), "3-ballot": ballot(), "4-spending": spending(), "5-checks": checks(con, reg)}
+    sections = {"0-new-topics": new_topics(con), "1-topics": topics(con, reg), "2-people": people(con), "3-ballot": ballot(), "4-spending": spending(), "5-checks": checks(con, reg)}
     ids = [i["id"] for s in sections.values() for i in s["items"]]
     assert len(ids) == len(set(ids)) and all(re.fullmatch(r"[A-Za-z0-9_-]+", i) for i in ids)
     text = json.dumps(sections)

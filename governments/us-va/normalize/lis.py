@@ -111,7 +111,7 @@ FILED_BEFORE = "20221"  # the 2023 file holds bills of 2022 that were carried ov
 CEREMONY = re.compile(r"(commending|celebrating|commemorating|recognizing|honoring|in memoriam)\b", re.I)  # resolutions that honour someone
 TALLY = re.compile(r"\((\d+)-Y (\d+)-N")
 PASSED = re.compile(r"^(?!.*\b(?:Reconsideration|Recede)\b).*\b(passed|defeated by) (House|Senate)\b", re.I)
-AGREED = re.compile(r"^[HS] (Engrossed and |Taken up.*?|Received.*?|Reading waived,? )?(agreed to|adopted|rejected|defeated) by (House|Senate)\b", re.I)
+AGREED = re.compile(r"^[HS] (Engrossed and |Taken up.*?|Received.*?|Reading waived,? )?(agreed to|adopted|rejected|defeated) by (House|Senate)\b|^[HS] passed (House|Senate)( ·|\s*\(|\s*$)", re.I)  # "Passed Senate" is how 2026's constitutional amendments read
 PROCEDURE = re.compile(r"reading (dispensed|waived)|dispense|rules? suspended|suspend the rules|waive|pass(ed)? by( for the day|\b.*temporarily)?\s*(\(|$)|reading of (report|amendment)|immediate consideration|limit debate|"
                        r"special and continuing order|motion to (adjourn|recess)|quorum|^[HS] election\b", re.I)
 
@@ -171,7 +171,7 @@ def calls(b, wrong=None):
     """The named roll calls of one bill in history order: [(file, vote id, chamber letter, stage, date, line, [(member, vote)])]. stage:
     'committee', 'subcommittee', 'floor', or 'final passage' for the last vote in each chamber on passing the bill (or agreeing to the
     resolution). Left out: votes of procedure, calls where nobody is recorded yes or no (a voice vote), and a vote whose count is not
-    the one the line prints, because LIS gave one id to two votes (added to `wrong`)."""
+    the one the line prints, because LIS gave one id to two votes (added to `wrong`); a list one name short of the count is kept."""
     last, out = {}, []
     done = PASSED if b["number"][1] == "B" else AGREED
     for date, text, ref, file in b["lines"]:
@@ -183,7 +183,8 @@ def calls(b, wrong=None):
         said = TALLY.search(text)
         if y + n == 0:
             continue
-        if said and (int(said[1]), int(said[2])) != (y, n):
+        short = (int(said[1]) - y, int(said[2]) - n) if said else (0, 0)
+        if short not in ((0, 0), (1, 0), (0, 1)):  # one name fewer than printed: the vote is kept, and its page says a name is missing
             if wrong is not None:
                 wrong.append((b["session"], b["number"], ref, text, y, n))
             continue

@@ -41,7 +41,7 @@ export async function committeeView(id: CommitteeId): Promise<View> {
 // ---- ballot questions ----
 type Side = 'yes' | 'no' | '';
 interface BallotCommitteeDTO { name: string; questions: string[]; local: string; side: Side; basis: string; source: Url; quote: string; raised: Dollars; donors: [FunderId, string, Dollars][]; small: Dollars; years: [string, string] }
-interface QuestionDTO { id: string; date: string; title: string; question_text: string; explanation: string; what_yes_does: string; what_no_does: string; result: string; resolution_numbers: string; text_source: Url; result_source: Url; note: string; yes: number | null; no: number | null; committees: string[] }
+interface QuestionDTO { id: string; date: string; title: string; question_text: string; explanation: string; what_yes_does: string; what_no_does: string; result: string; resolution_numbers: string; text_source: Url; result_source: Url; note: string; topics: [topic: string, end: string, centrality: string, reason: string][]; yes: number | null; no: number | null; committees: string[] }
 interface BallotDTO { questions: QuestionDTO[]; committees: Record<string, BallotCommitteeDTO> }
 const ballotHref = (id = ''): string => govHref('ballot' + (id && '/' + encodeURIComponent(id)));
 const SIDES: [Side, string][] = [['yes', 'For a yes vote'], ['no', 'For a no vote'], ['', 'Side not settled']];
@@ -57,6 +57,13 @@ function ballotCommittee(c: BallotCommitteeDTO, here = ''): HTMLElement {
     h('small', null, 'Its side: ', out(c.source, 'source'), c.quote ? ' “' + c.quote.slice(0, 220) + (c.quote.length > 220 ? '…' : '') + '”' : '', ' (' + c.basis + ')'));
 }
 const sourceBallot = (): HTMLElement => h('p', { class: 'source' }, 'Money: what each referendum committee reported receiving. Which side a committee is on comes from its own state registration, its site or the news: two AI raters looked each one up, and no person has checked them yet. One committee can pay another, so a side\'s total can count a dollar twice.');
+/** The questions put to voters that are about a topic, latest first. None when this government has no ballot file. */
+export type Asked = { q: QuestionDTO; end: string; reason: string };
+export const asked = (): Promise<Map<string, Asked[]>> => get<BallotDTO>('v3-ballot').then(d => d.questions.reduce((m, q) => { for (const [t, end, , reason] of q.topics) m.set(t, [...(m.get(t) || []), { q, end, reason }]); return m; }, new Map<string, Asked[]>())).catch(() => new Map<string, Asked[]>());
+/** A ballot question in a topic's list of bills: it stands above them, because the voters decided it themselves. */
+export const askedRow = ({ q, end, reason }: Asked): HTMLElement => h('li', { class: 'asked' },
+  h('p', null, label('Decided by voters', undefined, 'voters'), ' ', label(end === 'mixed' ? 'A and B' : 'Yes is toward ' + end, undefined, 'e' + end), ' ', link(ballotHref(q.id), h('b', null, q.title)), ' ', reason),
+  h('small', null, day(q.date, true) + ' · ' + cap(q.result) + (q.yes && q.no ? ', ' + pct(q.yes / (q.yes + q.no)) + ' yes' : '')));
 async function ballotList(d: BallotDTO): Promise<View> {
   const local = Object.values(d.committees).filter(c => c.local).sort((a, b) => b.raised - a.raised);
   return { title: 'Ballot questions', body: [head('Ballot questions', plural(d.questions.length, 'question') + ' put to every voter in the state since ' + d.questions.at(-1)!.date.slice(0, 4) + ', with the result and the money on each side.', ['Topics', govHref('topics')], ['Ballot questions']),
@@ -71,6 +78,7 @@ export async function ballotView(id: string): Promise<View> {
   if (!q) throw new Error('no question ' + id);
   const paid = q.committees.length > 0;
   return { title: q.title, body: [head(q.title, [day(q.date, true) + '. ', h('b', null, cap(q.result)), '. ', q.note ? linked(q.note) : null], ['Topics', govHref('topics')], ['Ballot questions', ballotHref()], [q.title]),
+    q.topics.length ? h('p', { class: 'labels' }, 'Topic: ', q.topics.map(([t]) => db.topic.get(t)).filter(t => !!t).map(t => label(t!.question, topicHref(t!.id)))) : null,
     h('div', { class: 'two' }, box(h('b', null, 'The vote'), votesOf(q), q.result_source ? h('p', { class: 'source' }, out(q.result_source, 'Results')) : null),
       box(h('b', null, 'The money'), paid ? versus([['Raised for yes', raisedFor(d, q, 'yes'), usd(raisedFor(d, q, 'yes'))], ['Raised for no', raisedFor(d, q, 'no'), usd(raisedFor(d, q, 'no'))]]) : h('p', { class: 'sub' }, 'No committee on this question found by us.'))),
     box(h('b', null, 'What it asked'), h('blockquote', null, q.question_text || 'Text not found by us.'), h('p', null, q.explanation), h('div', { class: 'ends' }, h('div', { class: 'box' }, label('Yes'), h('p', null, q.what_yes_does)), h('div', { class: 'box' }, label('No'), h('p', null, q.what_no_does))),

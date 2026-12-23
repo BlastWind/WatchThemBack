@@ -80,17 +80,17 @@ def build():
             bills[by_id[bid]]['laws'].append([sec, heading, url])
     for bid, outcome, chamber, place, date, raw in con.execute('SELECT bill_id, outcome, chamber, place, date_raw, outcome_raw FROM outcome'):
         bills[by_id[bid]]['outcome'] = {'outcome': outcome, 'chamber': build_db.BODY.get(chamber, ''), 'place': place, 'date': iso(date), 'line': raw}
-    for bid, topic, end, reason, basis in con.execute('SELECT bill_id, topic_id, end, reason, basis FROM assignment'):
-        bills[by_id[bid]]['topics'].append({'id': topic, 'end': end, 'reason': reason, 'basis': basis})
+    for bid, topic, end, reason, basis, central in con.execute('SELECT bill_id, topic_id, end, reason, basis, centrality FROM assignment ORDER BY centrality'):  # main before secondary
+        bills[by_id[bid]]['topics'].append({'id': topic, 'end': end, 'reason': reason, 'basis': basis, 'centrality': central})
 
     votes = defaultdict(lambda: {'Y': [], 'N': [], 'O': []})
     days = defaultdict(lambda: defaultdict(lambda: [0, 0]))
     roll_day, record = {}, lis.bills()
-    for rid, bid, body, stage, date, yeas, nays, url, committee in con.execute(
-            'SELECT id, bill_id, body, stage, date_raw, yeas, nays, lis_url, committee FROM roll_call'):
+    for rid, bid, body, stage, date, yeas, nays, url, committee, said_y, said_n in con.execute(
+            'SELECT id, bill_id, body, stage, date_raw, yeas, nays, lis_url, committee, printed_yeas, printed_nays FROM roll_call'):
         roll_day[rid] = iso(date)
         _, session, _, ref = rid.split('-', 3)
-        bills[by_id[bid]]['rolls'][roll_key(record[bid]['file'], session, ref)] = {'rid': rid, 'body': body, 'stage': stage, 'date': iso(date), 'yeas': yeas, 'nays': nays, 'url': url, 'committee': committee or ''}
+        bills[by_id[bid]]['rolls'][roll_key(record[bid]['file'], session, ref)] = {'rid': rid, 'body': body, 'stage': stage, 'date': iso(date), 'yeas': yeas, 'nays': nays, 'url': url, 'committee': committee or '', **({'printed': [said_y, said_n]} if said_y is not None and (said_y, said_n) != (yeas, nays) else {})}
     for rid, member, vote in con.execute('SELECT roll_call_id, member_id, vote FROM member_vote'):
         votes[rid][vote if vote in 'YN' else 'O'].append(member)
         days[member][roll_day[rid]][0 if vote in ('Y', 'N', 'A') else 1] += 1  # X is "not voting"
