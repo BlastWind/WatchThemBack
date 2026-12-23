@@ -17,7 +17,8 @@ import ledger as LG  # noqa: E402  (every merge and topic-tree ruling: data/ledg
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
 SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a second blind rater's verdict per placement
 RULINGS = W / "data/axes/session2026/second_rater/rulings.csv"  # the user's rulings where the two raters differed
-PLACEMENTS = [W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv", W / "data/axes/broad_topics/final_placements.csv", W / "data/axes/decided/placements.csv"]  # every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
+PLACEMENTS = [W / "data/axes/decided/placements.csv", W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv", W / "data/axes/broad_topics/final_placements.csv"]  # the first file that names a bill and topic wins, so a decision comes before what raters said; every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
+DECIDED_OFF = W / "data/axes/decided/off.csv"  # bills a decision took off a topic
 SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
 
 DIRECTIONS = W / "data/axes/directions/directions.json"  # cross-subject directions, each with two sides
@@ -405,7 +406,8 @@ def build():
         i = f"{JUR}-{a['session']}-{a['bill_number']}"
         return i if i in bills else carried.get((a["session"], a["bill_number"])) or next(j for f in (lis.SAME_TERM.get(a["session"], ""), lis.FILED_BEFORE) for j in [f"{JUR}-{f}-{a['bill_number']}"] if j in bills)
     extra = {}
-    for a in (r for p in PLACEMENTS for r in read_csv(p)):
+    off = {(held_as(r), r["topic_id"]) for r in read_csv(DECIDED_OFF)}
+    for a in (r for p in PLACEMENTS for r in read_csv(p) if (held_as(r), r["topic_id"]) not in off):
         extra.setdefault((held_as(a), a["topic_id"]), dict(a, bill_number=held_as(a)))
     assigns += extra.values()
     reports = []
