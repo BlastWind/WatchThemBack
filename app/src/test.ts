@@ -4,6 +4,7 @@ import { isPage, staticFile } from './server';
 import { billsBy } from './v3office';
 import { countAt, cutWords, DEFAULTS, reaches, readSettings } from './v3settings';
 import { checkAnswer, Item } from './decide';
+import { checkEdit, withEdit } from './edit';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
 import { latest, missedWin, partyOf, politiciansOf, standing, shareFrom, statewideNow, SeatDTO } from './v3people';
@@ -71,6 +72,12 @@ import { byName, fitCell, nest, pack } from './v3flow';
   for (const bad of [null, 'x', {}, { id: 'nope', value: 'same', note: '' }, { id: '__proto__', value: '', note: '' },
     { id: 'pair_a_b', value: 'other', note: '' }, { id: 'pair_a_b', value: 'same', note: 'n'.repeat(2001) }, { id: 'pair_a_b', value: 'same' }])
     assert.equal(checkAnswer(bad, qs), null);
+
+  // Edit mode: the latest text for a place wins, text put back leaves the list, and only an address with two texts is stored.
+  const ed = (now: string, was = 'a', page = '/') => ({ page, was, now });
+  assert.deepEqual(withEdit([ed('b'), ed('x', 'other')], ed('c')), [ed('x', 'other'), ed('c')]); assert.deepEqual(withEdit([ed('b')], ed('a')), []);
+  assert.equal(withEdit([ed('b')], ed('b', 'a', '/about')).length, 2); assert.deepEqual(checkEdit(ed('b')), ed('b'));
+  for (const bad of [null, {}, ed('b', ''), ed('b', 'a', 'about'), { page: '/', was: 'a' }]) assert.equal(checkEdit(bad), null);
 
   // Static files: only plain names with a known type, never outside app/static.
   assert.ok(staticFile('/')?.endsWith('index.html') && staticFile('/data/topic/T01.json') && staticFile('/v3.js'));

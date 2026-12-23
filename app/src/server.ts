@@ -23,7 +23,7 @@ export function staticFile(urlPath: string): string | null {
 /** A page's address, such as /us-va/politicians: answered with index.html, which draws it. The public host does the same (wrangler.jsonc). */
 export const isPage = (urlPath: string): boolean => /^(\/[^/.]+)+\/?$/.test(urlPath) && !urlPath.startsWith('/data/');
 
-function send(res: ServerResponse, status: number, body: Buffer | object, type = TYPES['.json']): void {
+export function send(res: ServerResponse, status: number, body: Buffer | object, type = TYPES['.json']): void {
   const data = Buffer.isBuffer(body) ? body : Buffer.from(JSON.stringify(body));
   res.writeHead(status, {
     'Content-Type': type, 'Content-Length': data.length, 'Content-Security-Policy': "default-src 'self'; frame-src https://www.youtube-nocookie.com",
@@ -32,7 +32,7 @@ function send(res: ServerResponse, status: number, body: Buffer | object, type =
   res.end(data);
 }
 
-async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
+export async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
   const path = (req.url ?? '').split('?')[0];
   if (req.method === 'GET') {
     const file = staticFile(isPage(path) ? '/' : path);
