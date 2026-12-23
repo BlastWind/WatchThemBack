@@ -521,12 +521,15 @@ def build():
     check_against_schedule_g(by_report, kept, m)
     lines = drop_large_report_repeats(lines, m)
     # money moved between one candidate's own committees is not a gift from a funder
+    # (a middle initial does not make it another campaign: "Friends of Amanda F. Chase" is Amanda Chase's own)
+    own_name = lambda n: " ".join(w for w in L.norm_org(n).split() if len(w) > 1)
+    assert own_name("Friends of Amanda F. Chase") == own_name("Friends of Amanda Chase") != own_name("Friends of Amanda Chaser")
     own = defaultdict(set)
     for x in matches:
-        own[mid(x["lis_id"])] |= {L.norm_org(n) for n in x["committee_name"].split(" / ")}
+        own[mid(x["lis_id"])] |= {own_name(n) for n in x["committee_name"].split(" / ")}
     for code, r in other.items():
-        own[rec[code][0]] |= {L.norm_org(n) for n in r["CommitteeName"].split(" / ")}
-    is_own = lambda a: L.norm_org(L.raw_name(a)) in own[rec[a["rep"]["CommitteeCode"]][0]]
+        own[rec[code][0]] |= {own_name(n) for n in r["CommitteeName"].split(" / ")}
+    is_own = lambda a: own_name(L.raw_name(a)) in own[rec[a["rep"]["CommitteeCode"]][0]]
     m["lines_dropped_from_members_own_committee"] = sum(map(is_own, lines))
     m["dollars_dropped_from_members_own_committee"] = round(sum(a["amount"] for a in lines if is_own(a)), 2)
     lines = [a for a in lines if not is_own(a)]

@@ -1,19 +1,19 @@
 {
  "committees_matched": 288,
- "contributions_loaded": 1229055,
+ "contributions_loaded": 1229052,
  "contributions_with_negative_amount": 0,
  "descriptions_published": 804,
- "distinct_raw_names_organisations": 29753,
- "dollars_dropped_from_members_own_committee": 9404088.95,
- "dollars_loaded": 1131778215.77,
+ "distinct_raw_names_organisations": 29751,
+ "dollars_dropped_from_members_own_committee": 9474766.55,
+ "dollars_loaded": 1131707538.17,
  "funder_files": 13230,
- "funder_groups": 276562,
- "funder_groups_after_merges": 276562,
- "funder_groups_with_more_than_one_spelling": 30594,
+ "funder_groups": 276561,
+ "funder_groups_after_merges": 276561,
+ "funder_groups_with_more_than_one_spelling": 30593,
  "funders_by_kind": {
   "business or organisation": 14352,
   "individual": 221840,
-  "political committee: PAC": 2759,
+  "political committee: PAC": 2758,
   "political committee: candidate": 1487,
   "political committee: party": 537
  },
@@ -25,7 +25,7 @@
  "industry_tags_published": 2143,
  "kind_basis": {
   "IsIndividual flag in Schedule A": 257427,
-  "name equals a committee registered with the Department of Elections": 1425,
+  "name equals a committee registered with the Department of Elections": 1424,
   "not flagged as an individual; no committee name or committee words": 14352,
   "words in the donor name": 3358
  },
@@ -34,7 +34,7 @@
  "large_report_lines_dropped_as_covered": 12468,
  "large_report_lines_kept_not_yet_covered": 201,
  "lines_dropped_dated_outside_period_or_undated": 394,
- "lines_dropped_from_members_own_committee": 312,
+ "lines_dropped_from_members_own_committee": 315,
  "lines_in_kept_reports": 1242229,
  "matches_by_rule": {
   "confirmed by the user": 22,
@@ -112,7 +112,7 @@
  "members_matched_with_no_contribution_in_period": 0,
  "merged_funders_including_a_political_committee_and_an_organisation": 148,
  "months_loaded": 178,
- "organisation_groups": 19135,
+ "organisation_groups": 19134,
  "other_candidate_committees": 1351,
  "payment_dollars": 1070566171.39,
  "payment_months_not_on_disk": 0,
@@ -129,7 +129,7 @@
   "similar spelling": 168,
   "similar spelling (each word close)": 6317
  },
- "raw_spellings": 323065,
+ "raw_spellings": 323063,
  "report_rows_unparseable": 129,
  "report_versions": 225349,
  "report_versions_of_matched_committees": 48803,
