@@ -1,0 +1,23 @@
+{
+  "about": "Role cards for the offices that do more than vote on bills (plan.md, \"Offices that do more than vote\"). powers names the shared panels in app/src/v3office.ts; does and source say what the law gives the office; untracked is what the page says about work we do not hold.",
+  "offices": {
+    "Governor": {
+      "powers": ["signs"],
+      "does": "Every bill that passes both chambers goes to the Governor, who can sign it, veto it, or send it back with changes.",
+      "source": "https://law.lis.virginia.gov/constitution/article5/section6/", "source_name": "Constitution of Virginia, Article V, Section 6",
+      "untracked": "We do not track executive orders, appointments or the budget yet."
+    },
+    "Lieutenant Governor": {
+      "powers": ["ties"],
+      "does": "The Lieutenant Governor presides over the Senate and votes only when the senators are evenly split.",
+      "source": "https://law.lis.virginia.gov/constitution/article5/section14/", "source_name": "Constitution of Virginia, Article V, Section 14",
+      "untracked": ""
+    },
+    "Attorney General": {
+      "powers": [],
+      "does": "The Attorney General is the state's lawyer: the office handles its civil cases, writes legal opinions when certain officials ask for one, and prosecutes only the kinds of crime the law lists.",
+      "source": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter5/", "source_name": "Code of Virginia, Title 2.2, Chapter 5",
+      "untracked": "We do not track this office's cases and opinions yet."
+    }
+  }
+}

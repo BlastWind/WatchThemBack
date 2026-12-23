@@ -114,6 +114,7 @@ export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.
 export const govHref = (path = ''): string => '#/' + here.gov + (path ? '/' + path : '');
 export const memberHref = (m: { id: string }): string => govHref('member/' + encodeURIComponent(m.id));
 export const topicHref = (id: string): string => govHref('topic/' + encodeURIComponent(id));
+export const funderHref = (id: string): string => govHref('funder/' + encodeURIComponent(id));
 export const politicianHref = (id: string): string => govHref('politician/' + encodeURIComponent(id));
 /** The money web, with one name chosen: a donor, a member, a politician or a network node. */
 export const moneyHref = (id = ''): string => govHref(id && 'money/' + encodeURIComponent(id));

@@ -261,6 +261,8 @@ div.split { display: grid; grid-template-columns: minmax(0, 1fr) 296px; gap: 32p
 .profile { display: grid; grid-template-columns: 264px minmax(0, 1fr); gap: 32px; align-items: start; }
 .pcol > * + * { margin-top: 12px; }
 .pcol > .face { width: 168px; font-size: 40px; box-shadow: 0 0 0 4px var(--canvas), 0 0 0 7px var(--ring); margin: 7px; }
+.pcol > .mark { width: 72px; border-radius: 14px; font-size: 22px; }
+.fbox { padding: 14px 16px; } .fbox h3 { font-size: 14px; font-weight: 600; } .fbox h3 ~ h3 { margin-top: 20px; } .fbox > * + * { margin-top: 10px; }
 .pcol p:has(.pchip) { display: flex; gap: 6px; }
 .facts { display: grid; gap: 1px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--line); }
 .facts > div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 12px; background: var(--panel); }

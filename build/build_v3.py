@@ -4,6 +4,7 @@ Writes, under static/data/us-va/:
   v3-bills.json         one row per bill: number, title, outcome, chief patron, topics, final tallies
   v3/bill/<HB1>.json    one bill: summary, chief patron, every history line, every roll call with each member's vote
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
+  v3-offices.json       what the holders of the statewide offices did in them (governments/us-va/offices.json, build_politicians.py)
   v3-politicians.json   every candidate for the five offices, by seat and election (build_politicians.py)
   v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids]]})
   v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
@@ -138,6 +139,27 @@ def politicians():
     rank = {'Governor': 0, 'Lieutenant Governor': 1, 'Attorney General': 2, 'Senator': 3, 'Delegate': 4}
     order = lambda s: (rank[s[0]], int(s[2] or 0))
     return [[s[0], s[1], s[2], [[c, k, ps] for (c, k), ps in s[3].items()]] for s in sorted(seats.values(), key=order)]
+
+
+def offices():
+    """{politician id: the role card of the statewide office they hold (governments/us-va/offices.json), with what the bill histories show they did
+    under it}: acts [[bill, date, action]] for an office that signs bills, ties [[bill, date, vote, yeas, nays, roll call]] for one that breaks them."""
+    con, out = sqlite3.connect(build_db.DB), {}
+    cards = json.load(open(os.path.join(D, '..', '..', '..', '..', 'governments', 'us-va', 'offices.json'), encoding='utf-8'))['offices']
+    for name, card in cards.items():
+        holder = con.execute("""SELECT c.politician_id FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id
+                                WHERE o.name = ? AND o.body = 'statewide' AND c.result = 'won' ORDER BY e.cycle DESC""", (name,)).fetchone()
+        assert holder, ('no winner found for', name)
+        entry = {'office': name, **{k: card[k] for k in ('does', 'source', 'source_name', 'untracked')}}
+        if 'signs' in card['powers']:
+            entry['acts'] = [list(r) for r in con.execute('SELECT b.number, g.date, g.action FROM governor_action g JOIN bill b ON b.id = g.bill_id WHERE g.politician_id = ? ORDER BY g.date, g.rowid', holder)]
+            assert entry['acts']
+        if 'ties' in card['powers']:  # shortcut: every tie this session came after the present holder took office; split by term when an earlier session is loaded
+            entry['ties'] = [[n, iso(d), 'yes' if re.search(r'Chair: Yea', line) else 'no', y, x, url] for n, d, line, y, x, url in con.execute(
+                "SELECT b.number, r.date_raw, r.history_raw, r.yeas, r.nays, r.lis_url FROM roll_call r JOIN bill b ON b.id = r.bill_id WHERE r.body = 'Senate' AND r.history_raw LIKE '%Chair: %'")]
+            assert all(y == x for _, _, _, y, x, _ in entry['ties'])
+        out[holder[0]] = entry
+    return out
 
 
 def statewide(raised):
@@ -386,7 +408,7 @@ if __name__ == '__main__':
     pics = pictures()
     assert all(c in coms for b in bills.values() for c in b['referred'])
     assert all(t > 0 for to in web['gifts'].values() for _, t in to[:1])
-    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-pictures.json', pics)):
+    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-offices.json', offices()), ('v3-pictures.json', pics)):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     pack.pack('us-va')
