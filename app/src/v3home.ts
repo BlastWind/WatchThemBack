@@ -30,6 +30,8 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
     const found = within(place.id), state = found.find(g => g.id === place.id), title = place.name + (place.id === 'us-dc' ? ' government' : ' state government');
     return [state ? ready(state, title) : missing(title), found.filter(g => g !== state).map(g => ready(g, g.name)), place.id === 'us-dc' ? null : missing(found.length > (state ? 1 : 0) ? 'Other counties, cities and towns' : 'Counties, cities and towns')];
   };
+  let at: Place = null;
+  const toggle = (to: Place): void => zoom(to === at ? null : to); // choosing what is already chosen goes back to the whole map
   const shapes = new Map<string, SVGGraphicsElement>(), panel = h('div', { class: 'mpanel', role: 'status' });
   const label = (x: StateDTO): SVGElement => {
     const [xs, ys] = [0, 1].map(i => [...x.d.matchAll(/([\d.]+),([\d.]+)/g)].map(m => Number(m[i + 1])));
@@ -37,24 +39,23 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
     return s('text', { x: Math.max(...xs) + 10, y: (Math.min(...ys) + Math.max(...ys)) / 2 + 10 }, x.name);
   };
   const draw = (x: StateDTO): SVGElement => {
-    const loaded = within(x.id).length > 0, go = (): void => zoom(x);
+    const loaded = within(x.id).length > 0, go = (): void => toggle(x);
     const keys = (e: KeyboardEvent): void => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } };
     const path = s('path', { d: x.d }, s('title', null, x.name)) as SVGGraphicsElement; // only loaded states are stops for the Tab key: the list above the map reaches every one
     shapes.set(x.id, path);
-    return s('g', { class: loaded ? 'state loaded' : 'state', onclick: go, ...(loaded ? { role: 'button', tabindex: 0, 'aria-label': 'Zoom in on ' + x.name, onkeydown: keys } : {}) }, path, loaded ? label(x) : null);
+    return s('g', { class: loaded ? 'state loaded' : 'state', onclick: go, ...(loaded ? { role: 'button', tabindex: 0, 'aria-label': x.name, 'aria-pressed': 'false', onkeydown: keys } : {}) }, path, loaded ? label(x) : null);
   };
   const byLoaded = [...states].sort((a, b) => within(a.id).length - within(b.id).length); // loaded ones last, so their names are drawn on top
   const world = s('g', { class: 'world' }, byLoaded.map(draw));
-  const back = h('button', { type: 'button', class: 'mbtn', onclick: () => { zoom(null); pick.focus(); } }, 'Back to the full map');
-  const federal = h('button', { type: 'button', class: 'mbtn', onclick: () => zoom('us') }, 'Federal Government');
+  const federal = h('button', { type: 'button', class: 'mbtn', onclick: () => toggle('us') }, 'Federal Government');
   const pick = h('select', { id: 'state', class: 'mbtn', 'aria-label': 'Pick a state', onchange: () => zoom(states.find(x => x.id === pick.value) || null) }, h('option', { value: '' }, 'Pick a state'), states.map(x => h('option', { value: x.id }, x.name))) as HTMLSelectElement;
-  const root = h('div', { class: 'map', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') zoom(null); } }, h('div', { class: 'mbar' }, back, federal, h('span', null, 'or'), pick),
-    s('svg', { viewBox: `0 0 ${SHEET.w} ${SHEET.h}`, role: 'group', 'aria-label': 'Map of the United States' }, world), panel);
+  const root = h('div', { class: 'map', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') zoom(null); } }, h('div', { class: 'mbar' }, federal, h('span', null, 'or'), pick),
+    s('svg', { viewBox: `0 0 ${SHEET.w} ${SHEET.h}`, role: 'group', 'aria-label': 'Map of the United States', onclick: (e: Event) => { if (e.target === e.currentTarget) zoom(null); } }, world), panel);
   function zoom(to: Place): void {
     const state = to && to !== 'us' ? to : null, path = state && shapes.get(state.id)!;
     root.dataset.view = state ? 'state' : to ? 'us' : 'all';
-    back.hidden = !to; federal.setAttribute('aria-pressed', String(to === 'us')); pick.value = state?.id || '';
-    for (const [id, el] of shapes) el.parentElement!.classList.toggle('on', id === state?.id);
+    at = to; federal.setAttribute('aria-pressed', String(to === 'us')); pick.value = state?.id || '';
+    for (const [id, el] of shapes) { const g = el.parentElement!, on = id === state?.id; g.classList.toggle('on', on); if (g.hasAttribute('role')) g.setAttribute('aria-pressed', String(on)); }
     if (path) {
       const b = path.getBBox(), k = Math.min(0.88 * SHEET.w / b.width, 0.86 * SHEET.h / b.height, MAX_ZOOM);
       world.style.transform = `translate(${SHEET.w / 2 - k * (b.x + b.width / 2)}px, ${SHEET.h / 2 - k * (b.y + b.height / 2)}px) scale(${k})`;
@@ -68,8 +69,8 @@ const govRow = (g: Gov): HTMLElement => h('li', null, h('a', { class: 'go', href
 
 // ---- the matrix: the same four subjects down the side and across the top; each box and each subject opens a short explanation ----
 type Example = NonNullable<Gov['examples']>;
-/** What two subjects show together. `asks`: questions the research puts to its sources. `to`: the page of the example government that shows it. */
-interface Pair { text: string; more: string[]; asks?: string[]; after?: string; to: (x: Example) => string }
+/** What two subjects show together. `to`: the page of the example government that shows it. */
+interface Pair { text: string; more: string[]; to: (x: Example) => string }
 interface Subject { name: string; one: string; short: string; more: Kid[] }
 const p = (text: string): HTMLElement => h('p', null, text);
 const SUBJECTS: Subject[] = [
@@ -85,12 +86,6 @@ const person = (tab = '') => (x: Example): string => 'politician/' + x.politicia
 const onTopic = (x: Example): string => 'topic/' + x.topic;
 const STANDS: Pair = { text: 'How politicians stand on a topic', more: ['Legislators are lined up by how often their votes moved toward each end of a topic. Only final floor votes count.', 'It tells you how they voted. It can\'t tell you what they believe.'], to: onTopic };
 const FUNDED_VOTES: Pair = { text: 'How the politicians backed by a donor voted on a topic', more: ['We take the legislators a donor gave to and compare their votes with everyone else\'s.', 'A donor may simply give to people who already agree with them, so a match here doesn\'t show that money changed a vote.'], to: donor('/votes') };
-const RACES: Pair = { text: 'Who ran and who won', more: ['Every seat this person has run for since 2023, with the year and the result.'], to: person() };
-const TIMING: Pair = { text: 'When the money came in', more: ['A politician\'s donations, quarter by quarter, with their elections marked. You can see whether the money came before the vote or after the win.'], to: person('/money') };
-const PERSON_NEWS: Pair = { text: 'What the news says about them', more: ['Stories since 2024 that name this politician. We search for each one by name and keep what we find, flattering or not. Some outlets don\'t let AI tools read their sites, so coverage is incomplete. For every story we ask:'],
-  asks: ['Is this the same person, or someone who shares the name?', 'Is the story about them, or do they only get a mention?', 'Does it say they were investigated, charged or accused of something?'], after: 'In our wider search, a summary that accuses someone of wrongdoing waits until a person has reviewed it.', to: person('/news') };
-const DONOR_NEWS: Pair = { text: 'What is public but easy to miss', more: ['A lawsuit is in one article, the owner is named in another, and what the group wants is on its own website. All of it is public, and hardly anyone puts it together. For the donors we research, an AI agent goes looking for the uncomfortable parts:'],
-  asks: ['Who owns this group, or pays for it?', 'What does it want from Virginia\'s legislature or its regulators?', 'Has it been sued, investigated or made to settle?', 'Who is fighting it, and why?', 'What does it say in its own defense?'], after: 'Each answer needs a quote from a page we opened. If we find nothing, the page says so.', to: donor('/about') };
 const PAIRS: (Pair | null)[][] = [
   [null, { text: 'Who backed the politician?', more: ['Every itemized donation in the state\'s files for {money}, added up by donor. You can see the biggest donors, how much came from people, businesses and PACs, and what the campaign spent it on.'], to: person('/money') },
     { text: 'Every recorded vote of the politician', more: ['Their votes in subcommittee, committee and on the floor, counted for each day, with the ones they missed. You can also open every vote where they broke with their party.', 'Votes on procedure, and resolutions that honor someone, are left out. The state\'s files show no votes from Senate subcommittees, so those are missing.'], to: x => 'politician/' + x.legislator }, STANDS],
@@ -100,8 +95,6 @@ const PAIRS: (Pair | null)[][] = [
     { text: 'What topic does the bill belong to?', more: ['Each bill is matched to a topic and marked with the end it moves toward, along with the reason.', 'Two AI raters decide separately. They read the bill\'s title and summary and never see who voted for it. When they disagree, a person decides.'], to: bill('/topics') }],
   [STANDS, FUNDED_VOTES, { text: 'The bills filed under each topic', more: ['Every bill on the topic, which end it moves toward, and how the House and Senate voted. A legislator\'s position is worked out from this list.'], to: onTopic }, null],
 ];
-/** Two more kinds of record, shown under the matrix because they lead to politicians and donors only. */
-const BESIDE: [string, Pair][] = [['Politicians and elections', RACES], ['Donors and elections', TIMING], ['Politicians and news', PERSON_NEWS], ['Donors and news', DONOR_NEWS]];
 console.assert(PAIRS.length === SUBJECTS.length && PAIRS.every(row => row.length === SUBJECTS.length), 'a cell for every pair');
 function matrix(g: Gov, x: Example): Kid {
   const body = h('div', null), box = h('dialog', { class: 'explain', 'aria-labelledby': 'explain-title', onclick: (e: Event) => { if (e.target === box) box.close(); } }, // a click on the dimmed page around it lands on the dialog itself
@@ -110,31 +103,31 @@ function matrix(g: Gov, x: Example): Kid {
   const paras = (xs: Kid[]): Kid => xs.map(t => typeof t === 'string' ? p(t.replace('{money}', g.money.replace(' – ', ' to ')).replace('{session}', g.session)) : t);
   const subject = (i: number, scope: 'row' | 'col'): HTMLElement => { const it = SUBJECTS[i];
     return h('th', { scope }, h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: () => show('What we mean by ' + it.one, it.name, p(it.short), paras(it.more)) }, it.name, h('i', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'tip', 'aria-hidden': 'true' }, it.short))); };
-  const opener = (c: Pair, kicker: string, ...label: Kid[]): HTMLElement => h('button', { type: 'button', 'aria-haspopup': 'dialog',
-    onclick: () => show(kicker, c.text, paras(c.more), c.asks ? h('ul', { class: 'asks' }, c.asks.map(q => h('li', null, q))) : null, c.after ? p(c.after) : null,
-      h('a', { class: 'enter', href: '/' + g.id + '/' + c.to(x) }, 'See ' + g.name + '\'s')) }, label);
-  const cell = (c: Pair | null, row: number, col: number): HTMLElement => !c ? h('td', { class: 'na' }, 'N/A') : h('td', null, opener(c, row === col ? SUBJECTS[row].name : SUBJECTS[row].name + ' and ' + SUBJECTS[col].name.toLowerCase(), c.text));
+  const cell = (c: Pair | null, row: number, col: number): HTMLElement => !c ? h('td', { class: 'na' }, 'N/A') : h('td', null, h('button', { type: 'button', 'aria-haspopup': 'dialog',
+    onclick: () => show(row === col ? SUBJECTS[row].name : SUBJECTS[row].name + ' and ' + SUBJECTS[col].name.toLowerCase(), c.text, paras(c.more),
+      h('a', { class: 'enter', href: '/' + g.id + '/' + c.to(x) }, 'See ' + g.name + '\'s')) }, c.text));
   return [h('div', { class: 'scroll', tabindex: 0, role: 'region', 'aria-label': 'What each pair of subjects shows' }, h('table', { class: 'matrix' },
-    h('thead', null, h('tr', null, h('td', null), SUBJECTS.map((_, i) => subject(i, 'col')))), h('tbody', null, PAIRS.map((row, i) => h('tr', null, subject(i, 'row'), row.map((c, j) => cell(c, i, j))))))),
-    h('p', { class: 'beside-h' }, 'We also tie politicians and donors to elections and the news:'), h('ul', { class: 'beside' }, BESIDE.map(([kicker, c]) => h('li', null, opener(c, kicker, h('small', null, kicker), c.text)))), box];
+    h('thead', null, h('tr', null, h('td', null), SUBJECTS.map((_, i) => subject(i, 'col')))), h('tbody', null, PAIRS.map((row, i) => h('tr', null, subject(i, 'row'), row.map((c, j) => cell(c, i, j))))))), box];
 }
 
 // ---- what the record leaves out (FINDINGS.md). A gap is 'not found by us' until the office confirms it; never say a thing is not recorded without proof ----
 type Cause = 'Not found by us' | 'Out of reach' | 'Incomplete';
-const CAUSES: [Cause, string][] = [
-  ['Not found by us', 'We looked and couldn\'t find it. It may exist, and the office that keeps it can point us to it.'],
-  ['Out of reach', 'The government has it, but keeps it where a program can\'t read it, so nobody can study all of it at once.'],
-  ['Incomplete', 'Some of it is published, without the piece that would answer the question.'],
-];
+const CAUSES: Record<Cause, string> = {
+  'Not found by us': 'We looked and couldn\'t find it. It may exist, and the office that keeps it can point us to it.',
+  'Out of reach': 'The government has it, but keeps it where a program can\'t read it, so nobody can study all of it at once.',
+  'Incomplete': 'Some of it is published, without the piece that would answer the question.',
+};
 /** `record`: its id on Virginia's Transparency tab; build/test_app.py checks it is there. */
 const GAPS: { record: string; what: string; cause: Cause; where: string; ask: string }[] = [
   { record: 'C4-senate', what: 'Who voted to advance or stop a bill in a Senate subcommittee', cause: 'Not found by us', where: 'Clerk of the Senate', ask: 'List these votes in the legislature\'s files, as the House does.' },
   { record: 'N3', what: 'Which bills a lobbyist was paid to work on', cause: 'Out of reach', where: 'Virginia Conflict of Interest and Ethics Advisory Council', ask: 'Offer the filings as one download, and add a bill number to the form.' },
   { record: 'M7', what: 'Whether two spellings of a name are one donor', cause: 'Incomplete', where: 'Department of Elections', ask: 'Give each donor one ID across all campaigns.' },
 ];
+/** Why a voter can't see it; pointing at it, or tabbing or tapping to it, shows what the word means. */
+const why = (c: Cause, i: number): HTMLElement => h('button', { type: 'button', class: 'cause c' + Object.keys(CAUSES).indexOf(c), 'aria-describedby': 'why-' + i }, c, h('i', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'tip', id: 'why-' + i, role: 'tooltip' }, CAUSES[c]));
 const gapTable = (): HTMLElement => h('table', { class: 'gaps' }, h('caption', { class: 'hide' }, 'Examples of what Virginia\'s record does not show'),
   h('thead', null, h('tr', null, ['What voters can\'t see', 'Why', 'Who can fix it', 'What to ask them for'].map(t => h('th', { scope: 'col' }, t)))),
-  h('tbody', null, GAPS.map(g => h('tr', null, h('th', { scope: 'row' }, h('a', { href: '/us-va/transparency/' + g.record }, g.what)), h('td', { 'data-l': 'Why' }, h('span', { class: 'cause c' + CAUSES.findIndex(c => c[0] === g.cause) }, g.cause)), h('td', { 'data-l': 'Who can fix it' }, g.where), h('td', { 'data-l': 'What to ask them for' }, g.ask)))));
+  h('tbody', null, GAPS.map((g, i) => h('tr', null, h('th', { scope: 'row' }, h('a', { href: '/us-va/transparency/' + g.record }, g.what)), h('td', { 'data-l': 'Why' }, why(g.cause, i)), h('td', { 'data-l': 'Who can fix it' }, g.where), h('td', { 'data-l': 'What to ask them for' }, g.ask)))));
 
 // ---- how to help ----
 const CLONE = 'git clone ' + REPO + '.git\ncd WatchThemBack\nclaude';
@@ -190,10 +183,8 @@ export async function home(govs: Gov[]): Promise<View> {
         step('AI digs for context', 'AI is asked to be an investigative journalist and search filings, donors\' websites and the news.'),
         step('AI normalizes data', 'AI produces scripts to extract and normalize data. AI also performs general natural language tasks, like deciding which topic a bill falls under.'),
         step('User settles the rest', 'When two AI raters disagree on a ruling, the question is passed to the user. Every ruling records who made it.'),
-        step('Share what is new', 'Every government shares the same lists of topics, industries and kinds of office. When one government brings something new, we add it to the shared repository.')),
-      h('div', { class: 'limits' }, h('p', null, h('b', null, 'A link is not a motive. '), 'Donors often give to people who already agree with them. The site shows what was given and how people voted, and never says one caused the other.'))),
-    band('missing', 'A built-in transparency checker', null,
-      h('dl', { class: 'causes' }, CAUSES.map(([name, text], i) => h('div', null, h('dt', { class: 'cause c' + i }, name), h('dd', null, text)))), gapTable(),
+        step('Share what is new', 'Every government shares the same lists of topics, industries and kinds of office. When one government brings something new, we add it to the shared repository.'))),
+    band('missing', 'A built-in transparency checker', null, gapTable(),
       h('p', { class: 'more' }, h('a', { class: 'enter', href: '/us-va/transparency' }, 'See Virginia\'s full transparency check'))),
     band('contribute', 'Contributing', 'Help by pointing your AI to a new government. The methodology is fully detailed in our repository. The AI has full access to the WatchThemBack™ methodology.',
       h('div', { class: 'help' }, h('ol', { class: 'steps' },
