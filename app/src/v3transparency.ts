@@ -63,16 +63,8 @@ function recordMap(d: TransparencyDTO, chosen: ItemId): HTMLElement {
     h('ul', { class: 'rkey', 'aria-label': 'What the tiles mean' }, KEY.filter(([s]) => records.some(r => r.status === s)).map(([s, text]) => h('li', null, h('i', { class: 'rtile ' + s, 'aria-hidden': 'true' }), text))),
     h('div', { class: 'rboard' }, grid, side));
 }
-function gapBox(g: GapDTO, of: (id: ItemId) => RecordDTO): HTMLElement {
-  const main = of(g.items[0]);
-  return box([h('h3', null, g.title), chip(main.status, words(main))], gapFacts(g), g.items.map(of).map(r => h('p', { class: 'sub' }, r.answer, ' ', sources(r))));
-}
-const recordTab = (d: TransparencyDTO, id: ItemId): Kid => {
-  const byId = new Map(d.groups.flatMap(g => g.items).map(r => [r.id, r]));
-  return [recordMap(d, id),
-    h('section', { class: 'rgaps' }, h('h2', null, 'What is missing, most important first'), h('p', { class: 'sub' }, 'Some of these are not published. Others we have not found yet.'), d.gaps.map(g => gapBox(g, x => byId.get(x)!))),
-    h('p', { class: 'source' }, 'Checked by an AI agent on ' + day(d.checked, true) + '. A second agent answered five of the main questions without seeing the first answers, and agreed on all five. No person has checked every record.')];
-};
+const recordTab = (d: TransparencyDTO, id: ItemId): Kid => [recordMap(d, id),
+  h('p', { class: 'source' }, 'Checked by an AI agent on ' + day(d.checked, true) + '. A second agent answered five of the main questions without seeing the first answers, and agreed on all five. No person has checked every record.')];
 
 // ---- what we have built ----
 const FIRST = 2012, LAST = 2026, YEARS = Array.from({ length: LAST - FIRST + 1 }, (_, i) => FIRST + i); // shortcut: Virginia's span; work it out from the views when a second government has its own
