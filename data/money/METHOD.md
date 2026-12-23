@@ -1,5 +1,14 @@
 # Campaign money: the rules as run, what was measured, what was not verified
 
+> **Updated 2026-12-23: the money of 2012 to 2023 is loaded too** (`PERIOD_FROM` is 2012-01-01). The figures below describe the first
+> build, of 2024 to 2026, and are kept as they were measured; today's are in `measurements.json`. What changed in the method:
+> committees are matched to members in three passes, newest filings first (2024 on, then 2022, then 2012), because seat numbers changed
+> and names repeat; a member's older committees of another name are listed with their evidence in `confirmed_committees.csv`
+> (58 of its 64 rows were decided by an agent on 2026-12-23: payments between the campaigns, the same seat, or a page). Donor merges ruled on
+> earlier apply to all years; donors active only before 2024 were not reviewed for spelling twins, only listed in `possible_same_funder.csv`
+> from $25,000. The 6,000 largest new spending purposes were sorted by two Haiku raters (`spending/more/`): they agreed on 5,750, and of 150
+> already sorted purposes mixed in unmarked they agreed on 141, 131 of them (93%) as before. Smaller purposes stay "Not yet sorted".
+
 Run on 2026-12-17 by `governments/us-va/normalize/build_money.py` with the rules in `governments/us-va/normalize/money_load.py`. Inputs are in `SOURCES.md`.
 Numbers below are from `measurements.json`, which the build rewrites each time. No model judged any record here: every
 step is a fixed rule. Every match and every funder group carries the status "matched by rule, not checked by a person".

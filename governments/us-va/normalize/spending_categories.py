@@ -2,13 +2,18 @@
 
   purposes  rebuild data/money/spending/purposes.csv from the payment table (one row per purpose as typed, case
             and outer spaces ignored; the rater input). This is the code run inline on 2026-12-21, saved here.
+  more      write data/money/spending/more/items.csv: the MORE purposes with the most dollars among those with no category yet
+            (money from 2012 to 2023, loaded 2026-12-23), and known.csv, 150 sorted ones as a blind test. Then raters.py.
   apply     write data/money/spending/assignments.csv: the category of every purpose and who decided it, from the
             two raters (data/money/spending/sort/) and the user's answers (sort/decide/answers.json).
 
 build_money.py reads assignments.csv by purpose key, so new purposes in a later refresh show as "not yet sorted".
 """
-import collections, csv, json, sqlite3, sys
+import collections, csv, json, random, sqlite3, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import money_load as L  # noqa: E402
 
 W = Path(__file__).resolve().parents[3]
 D = W / "data/money/spending"
@@ -45,6 +50,27 @@ def purposes():
     print(len(out), "purposes")
 
 
+MORE = 6000  # with those already sorted, about 98 of every 100 dollars; the rest stay "Not yet sorted"
+
+
+def more():
+    sorted_, con = {L.purpose_key(r["purpose"]) for r in read(D / "assignments.csv")}, sqlite3.connect(f"file:{W / 'app/trackva.db'}?mode=ro", uri=True)
+    sums, spell = collections.defaultdict(lambda: [0.0, 0]), collections.defaultdict(collections.Counter)
+    for p, x in con.execute("SELECT trim(purpose_raw), amount FROM payment"):
+        k = L.purpose_key(p)
+        if k and k not in sorted_:
+            sums[k][0] += x
+            sums[k][1] += 1
+            spell[k][p] += 1
+    top = sorted(sums, key=lambda k: (-sums[k][0], k))[:MORE]
+    write(D / "more/items.csv", ["purpose_id", "purpose", "dollars", "payments"],
+          [{"purpose_id": f"q{i:05d}", "purpose": spell[k].most_common(1)[0][0], "dollars": round(sums[k][0], 2), "payments": sums[k][1]} for i, k in enumerate(top, 1)])
+    size = {r["purpose_id"]: r for r in read(D / "purposes.csv")}
+    known = random.Random(20261223).sample([r for r in read(D / "assignments.csv") if r["decided_by"] in ("the user", "two raters agreeing") and r["category"] != "loans"], 150)
+    write(D / "more/known.csv", ["purpose_id", "purpose", "dollars", "payments", "category"], [{**size[r["purpose_id"]], "category": r["category"]} for r in known])
+    print(len(top), "purposes to sort, of", len(sums), "with no category:", round(sum(sums[k][0] for k in top)), "of", round(sum(x for x, _ in sums.values())), "dollars")
+
+
 def apply():
     cats = {r["category_id"] for r in read(D / "categories.csv")}
     answers = json.load(open(D / "sort/decide/answers.json"))
@@ -67,10 +93,16 @@ def apply():
             assert pid in split and rest in (None, "unclear"), pid
             cat, who, basis = "unclear", "the user" if rest else "Claude, the default stated on the decision page (the user left that question unanswered)", "raters disagreed"
         out.append({"key": key(r["purpose"]), "purpose_id": pid, "purpose": r["purpose"], "category": cat, "decided_by": who, "basis": basis})
+    text = {r["purpose_id"]: r["purpose"] for r in read(D / "more/items.csv")} if (D / "more/items.csv").exists() else {}
+    for name in ("agreed", "disagreements"):  # the purposes `more` picked: a split between the two raters is "unclear" until the user rules
+        for r in read(D / f"more/{name}.csv") if (D / f"more/{name}.csv").exists() else []:
+            same = name == "agreed"
+            out.append({"key": key(text[r["purpose_id"]]), "purpose_id": r["purpose_id"], "purpose": text[r["purpose_id"]], "category": r["category"] if same else "unclear",
+                        "decided_by": "two raters agreeing" if same else "nobody yet: the two raters disagreed", "basis": f"data/money/spending/more/{name}.csv"})
     assert len({r["key"] for r in out}) == len(out) and {r["category"] for r in out} <= cats
     write(D / "assignments.csv", list(out[0]), out)
     print(collections.Counter(r["decided_by"] for r in out))
 
 
 if __name__ == "__main__":
-    {"purposes": purposes, "apply": apply}[sys.argv[1]]()
+    {"purposes": purposes, "more": more, "apply": apply}[sys.argv[1]]()

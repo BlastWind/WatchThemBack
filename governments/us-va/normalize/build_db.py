@@ -1,7 +1,7 @@
 """Build app/trackva.db and the page data in app/static/data/us-va/.
 
 Run: python3 -I governments/us-va/normalize/build_db.py
-Reads the LIS 2026 bulk CSVs, the topic files in data/axes/energy/final/ and two months of campaign
+Reads the legislature's bulk files for every session we hold (lis.py), the topic placements in data/axes/ and campaign
 finance report headers, as data only. Everything it writes stays inside app/.
 """
 import csv, json, re, sqlite3, sys
@@ -10,16 +10,14 @@ from pathlib import Path
 W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
 sys.dont_write_bytecode = True
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(W / "raters")]  # -I leaves the script's folder off the path
-from build_axes_energy import floor_votes  # noqa: E402  (floor and final passage logic lives there)
 from build_partB import clean, norm, read_csv  # noqa: E402
+import lis  # noqa: E402  (every session's bulk files, read into one shape)
 import ledger as LG  # noqa: E402  (every merge and topic-tree ruling: data/ledger/rulings.csv)
 
-LIS = W / "data/samples/06_bill_text/2026_csv"
-ROSTERS = W / "data/samples/08_rosters/2026_csv"
-ROSTER = ROSTERS / "Members.csv"
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
 SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a second blind rater's verdict per placement
 RULINGS = W / "data/axes/session2026/second_rater/rulings.csv"  # the user's rulings where the two raters differed
+PLACEMENTS = W / "data/axes/all_sessions/placements.csv"  # optional: every other bill's topics (raters/place_bills.py)
 SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
 
 DIRECTIONS = W / "data/axes/directions/directions.json"  # cross-subject directions, each with two sides
@@ -29,19 +27,15 @@ VOTE_TEST = W / "data/axes/directions/two_raters/vote_test.csv"  # optional: whe
 REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (raters/topic_registry.py)
 OFFICIAL = W / "data/samples/08_rosters/official_districts.csv"  # district and party from the chambers' own member lists
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
-REPORTS = [W / "data/samples/01_contributions/raw" / m / "Report.csv" for m in ("2025_07", "2025_10")]
+REPORTS = sorted((W / "data/samples/01_contributions/raw").glob("20[0-9][0-9]_[0-9][0-9]/Report.csv"))
 DB = W / "app/trackva.db"
 
 JUR = "va"
-SESSION_CODE, SESSION_NAME = "20261", "2026 regular session"
-SESSION_START = "2026-01-14"  # first day of the session: the earliest date these files attest a name
-RETRIEVED = "2026-12-17"
-LIS_FILES = "https://lis.blob.core.windows.net/lisfiles/20261/"
+RETRIEVED = "2026-12-23"
+FIRST_DAY = lis.START["20231"]  # the earliest date these files attest a name
+SESSION_NAME = "2023 to 2026 sessions"
 BODY = {"H": "House", "S": "Senate"}
 TALLY = re.compile(r"\((\d+)-Y (\d+)-N")
-# Committee vote ids (data/findings/legislation.md): H14V2610034 is House committee 14, H14003V2610048 its
-# subcommittee 003, S2V1869 Senate committee 2 (not zero-padded). Senate subcommittee votes are not in these files.
-COMMITTEE_VOTE = re.compile(r"([HS])(\d{1,2})(\d{3})?V\d+")
 
 KEPT = LG.people(W)  # {id folded in: id kept}: one person who held two ids
 
@@ -53,11 +47,16 @@ def member_id(lis_id):
 
 SCHEMA = """
 CREATE TABLE names (id TEXT, kind TEXT, name TEXT, valid_from TEXT, valid_to TEXT, jurisdiction TEXT, source TEXT);
+CREATE INDEX names_id ON names (id);
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE member (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, lis_id TEXT UNIQUE, name_raw TEXT,
                      party TEXT, district TEXT, party_source_raw TEXT, seat_source TEXT);
+-- key: the bill in an address and a file name ('HB19' in the latest regular session, '2025-HB19' in any other). session: the session it was
+-- introduced in. kind: 'bill' or 'resolution'; resolutions that only honour someone are not loaded.
 CREATE TABLE bill (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, session TEXT, number TEXT, title_raw TEXT,
-                   lis_url TEXT);
+                   lis_url TEXT, key TEXT UNIQUE, kind TEXT);
+-- Everyone who put their name to a bill: role is 'chief patron', 'chief co-patron' or 'co-patron'.
+CREATE TABLE bill_patron (bill_id TEXT, member_id TEXT, role TEXT, PRIMARY KEY (bill_id, member_id, role));
 -- shortcut: subjects are the top level of the topic tree, kept as a flat table, fold into one tree when a
 -- second level is needed.
 CREATE TABLE subject (id TEXT PRIMARY KEY, name TEXT);
@@ -77,8 +76,8 @@ CREATE TABLE roll_call (id TEXT, bill_id TEXT, jurisdiction TEXT, body TEXT, sta
                         date_raw TEXT, yeas INTEGER, nays INTEGER, printed_yeas INTEGER, printed_nays INTEGER,
                         lis_url TEXT, committee TEXT, motion TEXT, motion_raw TEXT, division TEXT,
                         PRIMARY KEY (id, bill_id));
--- stage: 'final passage', 'committee' or 'subcommittee'. committee, motion (report, kill, other) and motion_raw
--- are filled for the last two only. division: near-unanimous, party-line, cross-party or '' (see division()).
+-- stage: 'final passage', 'floor' (any other vote of a chamber on the bill), 'committee' or 'subcommittee'. committee and motion
+-- (report, kill, other) are filled for the last two only; motion_raw, what was voted on, for all but final passage. division: near-unanimous, party-line, cross-party or '' (see division()).
 -- How each bill ended: outcome is one of OUTCOMES or '' (not found by us); chamber and place say where, if the
 -- line names it; outcome_raw is the history line that decided it.
 CREATE TABLE outcome (bill_id TEXT PRIMARY KEY, jurisdiction TEXT, outcome TEXT, chamber TEXT, place TEXT,
@@ -89,8 +88,9 @@ CREATE TABLE topic_merge (from_id TEXT PRIMARY KEY, into_id TEXT, ends TEXT, fro
 -- Committee (a hidden noun): standing committees and their subcommittees (parent_id), who sits on each, and the
 -- bills referred to each committee. LIS gives no roles (chair) and no dates for seats: not found by us.
 CREATE TABLE committee (id TEXT PRIMARY KEY, jurisdiction TEXT, body TEXT, parent_id TEXT, code TEXT, name TEXT, source TEXT);
-CREATE TABLE committee_seat (committee_id TEXT, member_id TEXT, session TEXT, source TEXT, PRIMARY KEY (committee_id, member_id));
+CREATE TABLE committee_seat (committee_id TEXT, member_id TEXT, session TEXT, source TEXT, PRIMARY KEY (committee_id, member_id, session));
 -- One row per referral line in the bill's history ("Referred to Committee on Finance", "Rereferred from A to B").
+CREATE INDEX seats_by_session ON committee_seat (session);
 CREATE TABLE bill_committee (bill_id TEXT, committee_id TEXT, date_raw TEXT, history_raw TEXT);
 -- Directions that cut across subjects (data/axes/directions/). Only directions whose name and two sides the user
 -- approved for publishing are loaded; wording_basis says who approved them and when.
@@ -214,17 +214,19 @@ def motion_kind(desc):
 OUTCOME_LINES = [
     (r"approved by governor\s*-\s*chapter", "became law"),
     (r"without (the )?governor'?s signature|notwithstanding the objections", "became law"),
-    (r"^assigned chapter \d+|^acts of assembly chapter text( reprinted)? \(chap\d+\)", "became law"),
+    (r"^enacted, chapter \d+|^assigned chapter \d+|^acts of assembly chapter text( reprinted)? \(chap\d+\)", "became law"),
     (r"vetoed by (the )?governor", "vetoed"),
     (r"^(left in |passed by indefinitely in|failed to report|tabled in|failed to recommend reporting)", "died in committee"),
     (r"^continued (to (next session|20\d\d) in|pursuant to)", "continued to next session"),
     (r"^stricken at (the )?request of (the )?patron", "withdrawn by its patron"),
     (r"^stricken from (the )?docket", "stricken from the docket"),
+    (r"^stricken from (the )?(house|senate) calendar", "stricken from the calendar"),
+    (r"^no further action taken", "died without a final vote"),
     (r"^incorporated (into|by)", "incorporated into another bill"),
     (r"failed to pass from conference|conference report rejected|conference report agreed to by each chamber \(failed\)", "died in conference"),
-    (r"^(read third time and )?defeated by (house|senate)|^failed to pass in (house|senate)", "defeated on the floor"),
+    (r"^(read third time and )?(defeated|rejected) by (house|senate)|^failed to pass in (house|senate)", "defeated on the floor"),
 ]
-OUTCOMES = [o for _, o in OUTCOME_LINES] + ["continued, then left in committee"]
+OUTCOMES = [o for _, o in OUTCOME_LINES] + ["continued, then left in committee", "agreed to"]
 
 
 def mdy(d):
@@ -250,8 +252,8 @@ def bill_outcome(lines):
     ("", "", "", "", "") when no line matches: shown as "outcome not found by us", never guessed."""
     got = ("", "", "", "", "")
     for date, raw in lines:
-        m = re.match(r"([HS]) (.*)", raw)
-        ch, text = (m.group(1), m.group(2)) if m else ("", raw)
+        m = re.match(r"([HSG]) (.*)", raw)
+        ch, text = (m.group(1).replace("G", ""), m.group(2)) if m else ("", raw)
         for pattern, outcome in OUTCOME_LINES:
             if re.search(pattern, text.strip().lower()):
                 place = re.search(r"\b(?:in|by) ((?:[A-Z][\w,']*\s?(?:and |of |for )?)+)", text)
@@ -261,6 +263,13 @@ def bill_outcome(lines):
                 got = (outcome, ch, re.sub(r"\s*\(.*$", "", where), date, raw)
                 break
     return got
+
+
+def resolution_outcome(lines):
+    """A resolution is never signed: it is agreed to when its final text is printed 'as passed' by the chamber or chambers it needed. Any
+    other end is read as a bill's."""
+    done = [(d, x) for d, x in lines if re.search(r"bill text as passed", x, re.I)]
+    return ("agreed to", done[-1][1][0], "", *done[-1]) if done else bill_outcome(lines)
 
 
 def division(cast):
@@ -287,11 +296,11 @@ def division(cast):
     return "party-line" if way["D"] and way["R"] and way["D"] != way["R"] else "cross-party"
 
 
-def committee_names():
-    """{(chamber letter, committee number): name} and {(chamber, committee, subcommittee number): name}."""
-    coms = {(r["COM_COMNO"][0], int(r["COM_COMNO"][1:])): clean(r["COM_NAME"]) for r in read_csv(ROSTERS / "Committees.csv")}
+def committee_names(session):
+    """{(chamber letter, committee number): name} and {(chamber, committee, subcommittee number): name}, in one session."""
+    coms = {(r["COM_COMNO"][0], int(r["COM_COMNO"][1:])): clean(r["COM_NAME"]) for r in lis.rows(session, "Committees.csv")}
     subs = {(r["CHAMBER"].strip(), int(r["COMMITTEE_NUMBER"].strip()[1:]), r["SUBCOMMITTEE_NUMBER"].strip()): clean(r["SUBCOMMITTEE_NAME"])
-            for r in read_csv(ROSTERS / "SubCommittees.csv")}
+            for r in lis.rows(session, "SubCommittees.csv")}
     return coms, subs
 
 
@@ -311,62 +320,44 @@ assert referrals("Referred to Committee for Courts of Justice  and rereferred to
 assert referrals("Reported from Finance (12-Y 3-N)") == []
 
 
-def load_committees(con, name, bill_id):
-    """Committees, subcommittees and seats from the LIS roster files; bills linked to the committees their history
-    lines refer them to. Returns counts for the build's printout."""
-    coms, subs = committee_names()
-    for (ch, n), cname in coms.items():
-        cid = f"{JUR}-committee-{ch}{n:02d}"
-        con.execute("INSERT INTO committee VALUES (?,?,?,?,?,?,?)", (cid, JUR, BODY[ch], None, f"{ch}{n:02d}", cname, LIS_FILES + "Committees.csv"))
-        name(cid, "committee", cname, LIS_FILES + "Committees.csv")
-    for (ch, n, sub), sname in subs.items():
-        sid = f"{JUR}-committee-{ch}{n:02d}-{sub}"
-        con.execute("INSERT INTO committee VALUES (?,?,?,?,?,?,?)", (sid, JUR, BODY[ch], f"{JUR}-committee-{ch}{n:02d}", f"{ch}{n:02d}-{sub}", sname, LIS_FILES + "SubCommittees.csv"))
-        name(sid, "committee", sname, LIS_FILES + "SubCommittees.csv")
+def load_committees(con, name, bills):
+    """Committees, subcommittees and the seats of every session from the LIS roster files; bills linked to the committees their history
+    lines refer them to. A committee is its chamber and number, which LIS keeps from session to session: it goes by its latest name,
+    and an earlier one is a dated label. Returns counts for the build's printout."""
+    names, source = {}, {}
+    for s in lis.FILES:
+        coms, subs = committee_names(s)
+        for (ch, n, *sub), cname in [*coms.items(), *subs.items()]:
+            cid = f"{JUR}-committee-{ch}{n:02d}" + (f"-{sub[0]}" if sub else "")
+            names.setdefault(cid, []).append((cname, s))
+            source[cid] = lis.SOURCE[s] + ("SubCommittees.csv" if sub else "Committees.csv")
+    for cid, said in names.items():
+        now, code = said[-1][0], cid.split("-", 2)[2]
+        con.execute("INSERT INTO committee VALUES (?,?,?,?,?,?,?)", (cid, JUR, BODY[code[0]], f"{JUR}-committee-{code[:3]}" if len(code) > 3 else None, code, now, source[cid]))
+        spans = [(n, s) for i, (n, s) in enumerate(said) if not i or n != said[i - 1][0]]
+        for (n, s), nxt in zip(spans, [*spans[1:], None]):
+            name(cid, "committee", n, source[cid], lis.START[s], lis.START[nxt[1]] if nxt else None)
     members = {r[0] for r in con.execute("SELECT id FROM member")}
-    seats = [(f"{JUR}-committee-{r['CMB_COMNO'].strip()}", member_id(r['CMB_MBRNO'].strip()), "CommitteeMembers.csv") for r in read_csv(ROSTERS / "CommitteeMembers.csv")]
-    seats += [(f"{JUR}-committee-{r['COMMITTEE_NUMBER'].strip()}-{r['SUBCOMMITTEE_NUMBER'].strip()}", member_id(r['MEMBER_NUMBER'].strip()), "SubCommitteeMembers.csv")
-              for r in read_csv(ROSTERS / "SubCommitteeMembers.csv")]
-    known = {r[0] for r in con.execute("SELECT id FROM committee")}
-    assert all(c in known for c, _, _ in seats), "a seat names a committee not in the committee files"
-    kept = [(c, m, SESSION_NAME, LIS_FILES + f) for c, m, f in seats if m in members]
+    seats = [(f"{JUR}-committee-{r['CMB_COMNO'].strip()}", member_id(r["CMB_MBRNO"].strip()), s, lis.SOURCE[s] + "CommitteeMembers.csv") for s in lis.FILES for r in lis.rows(s, "CommitteeMembers.csv")]
+    seats += [(f"{JUR}-committee-{r['COMMITTEE_NUMBER'].strip()}-{r['SUBCOMMITTEE_NUMBER'].strip()}", member_id(r["MEMBER_NUMBER"].strip()), s, lis.SOURCE[s] + "SubCommitteeMembers.csv")
+              for s in lis.FILES for r in lis.rows(s, "SubCommitteeMembers.csv")]
+    listed = {(cid, s) for cid, said in names.items() for _, s in said}
+    kept = [x for x in seats if x[1] in members and (x[0], x[2]) in listed]  # the 2023 to 2025 files still list seats on subcommittees that had ended
+    assert len(kept) > 0.95 * len(seats), (len(kept), len(seats))
     con.executemany("INSERT OR IGNORE INTO committee_seat VALUES (?,?,?,?)", kept)
-    by_name = {(ch, cname.lower()): f"{JUR}-committee-{ch}{n:02d}" for (ch, n), cname in coms.items()}
+    by_name = {(cid.split("-")[2][0], n.lower()): cid for cid, said in names.items() for n, _ in said if len(cid.split("-")) == 3}
     links, unmatched = [], []
-    for r in read_csv(LIS / "History.csv"):
-        b = norm(r["Bill_id"])
-        if b not in bill_id:
-            continue
-        chamber, _, text = r["History_description"].strip().partition(" ")
-        for cname in referrals(text):
-            cid = by_name.get((chamber, re.sub(r"\s+", " ", cname).lower()))
-            (links if cid else unmatched).append((bill_id[b], cid, r["History_date"], r["History_description"].strip()))
-    assert not unmatched, f"referral lines naming no known committee: {unmatched[:5]}"
+    for bid, b in bills.items():
+        for date, line, *_ in b["lines"]:
+            chamber, _, text = line.partition(" · vote")[0].partition(" ")
+            for cname in referrals(text):
+                plain = re.sub(r"\s+", " ", cname).lower().removeprefix("the ")  # "Privileges and Rereferred to Elections to Education and Health" is LIS's own slip
+                cid = by_name.get((chamber, plain)) or by_name.get((chamber, plain.rsplit(" to ", 1)[-1]))
+                (links if cid else unmatched).append((bid, cid, date, line))
     con.executemany("INSERT INTO bill_committee VALUES (?,?,?,?)", links)
-    return len(coms), len(subs), len(kept), len(seats) - len(kept), len(links)
-
-
-def committee_calls(numbers):
-    """Committee and subcommittee roll calls with named votes for the bills in numbers, in History.csv order:
-    (bill, vote id, chamber letter, stage, committee name, date, history line, [(member id, vote)])."""
-    named = {}
-    with open(LIS / "Vote.csv", encoding="utf-8-sig", newline="") as f:
-        for r in csv.reader(f):
-            if len(r) > 1:  # rows holding only a vote id have no member votes
-                named[r[0].strip()] = [(m.strip(), v.strip()) for m, v in zip(r[1::2], r[2::2])]
-    coms, subs = committee_names()
-    out = []
-    for r in read_csv(LIS / "History.csv"):
-        b, ref = norm(r["Bill_id"]), r["History_refid"].strip()
-        m = COMMITTEE_VOTE.fullmatch(ref)
-        if b in numbers and m and ref in named:
-            ch, com, sub = m.group(1), int(m.group(2)), m.group(3)
-            name = coms.get((ch, com), "")
-            if sub:  # an unknown subcommittee leaves the name blank, which the checks in test_app.py catch
-                name = f"{name}, subcommittee {subs[ch, com, sub]}" if name and (ch, com, sub) in subs else ""
-            out.append((b, ref, ch, "subcommittee" if sub else "committee", name, r["History_date"],
-                        clean(r["History_description"]), named[ref]))
-    return out
+    print("referral lines naming no known committee:", len(unmatched), sorted({r[3] for r in unmatched})[:6])
+    assert len(unmatched) < 0.005 * len(links), unmatched[:5]
+    return sum(len(c.split("-")) == 3 for c in names), sum(len(c.split("-")) > 3 for c in names), len(kept), len(seats) - len(kept), len(links)
 
 
 def load_directions(con, live):
@@ -402,9 +393,16 @@ def build():
     topics = [dict(t, subject=t["subjects"][0]) for t in registry["topics"]]
     with open(AXES / "assignments.csv", encoding="utf-8", newline="") as f:
         assigns = list(csv.DictReader(f))
-    titles = {norm(r["Bill_id"]): r["Bill_description"] for r in read_csv(LIS / "Bills.csv")}
-    with open(ROSTER, encoding="utf-8-sig", newline="") as f:
-        roster = [(r["MBR_MBRNO"].strip(), r["MBR_NAME"]) for r in csv.DictReader(f)]
+    bills, roster = lis.bills(), lis.members()
+    now = lambda n: f"{JUR}-{lis.NOW}-{norm(n)}"  # the placements made for the 2026 session name a bill by its number
+    assigns = [dict(a, bill_number=now(a["bill_number"])) for a in assigns]
+    carried = {(b["file"], b["number"]): i for i, b in bills.items()}  # a carried-over bill was read once in each file that has it
+    extra = {}
+    for a in read_csv(PLACEMENTS) if PLACEMENTS.exists() else []:
+        i = f"{JUR}-{a['session']}-{a['bill_number']}"
+        i = i if i in bills else carried.get((a["session"], a["bill_number"])) or next(j for f in (lis.SAME_TERM.get(a["session"], ""), lis.FILED_BEFORE) for j in [f"{JUR}-{f}-{a['bill_number']}"] if j in bills)
+        extra.setdefault((i, a["topic_id"]), dict(a, bill_number=i))
+    assigns += extra.values()
     reports = []
     for p in REPORTS:
         if not p.exists():  # Department of Elections files not fetched: parties come from MONEY_PARTY alone
@@ -435,13 +433,12 @@ def build():
     ruled = {}
     if RULINGS.exists():
         with open(RULINGS, encoding="utf-8", newline="") as f:
-            ruled = {(r["bill_number"], r["topic_id"]): r for r in csv.DictReader(f)}
+            ruled = {(now(r["bill_number"]), r["topic_id"]): r for r in csv.DictReader(f)}
     for k, r in ruled.items():  # a placement only rater 2 made, accepted by the user
         if r["action"] == "add":
             assigns.append({"bill_number": k[0], "topic_id": k[1], "end": r["end"], "centrality": r["centrality"],
                             "reason": r["note"] or "placed by the second rater", "basis": "one rater"})
-    numbers = sorted({norm(a["bill_number"]) for a in assigns})
-    missing = [b for b in numbers if b not in titles]
+    missing = sorted({a["bill_number"] for a in assigns} - {*bills})
     assert not missing, f"assigned bills not in Bills.csv: {missing}"
     bad = sorted({a["end"] for a in assigns} - {"A", "B", "mixed"})
     assert not bad, f"assignments.csv has ends other than A, B, mixed: {bad}"
@@ -454,12 +451,13 @@ def build():
     DB.unlink(missing_ok=True)
     con = sqlite3.connect(DB)
     con.executescript(SCHEMA)
-    name = lambda id_, kind, text, source: con.execute(
-        "INSERT INTO names VALUES (?,?,?,?,NULL,?,?)", (id_, kind, text, SESSION_START, JUR, source))
+    name = lambda id_, kind, text, source, since=FIRST_DAY, until=None: con.execute(
+        "INSERT INTO names VALUES (?,?,?,?,?,?,?)", (id_, kind, text, since, until, JUR, source))
 
     # A member who changes chamber gets a new LIS id: the ledger says which id the person is kept under. Each vote keeps
     # the chamber it was cast in.
-    parties = match_parties([(i, clean(n)) for i, n in roster], reports)
+    people = [(i, n) for i, (n, _) in roster.items()]
+    parties = {**match_parties(people, reports), **match_parties(people, [r for r in reports if r["ReportYear"] >= "2024"])}  # today's districts begin in January 2024: the filings since then say which
     if MONEY_PARTY.exists():  # fills blanks only; never overrides a match made here
         with open(MONEY_PARTY, encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
@@ -471,9 +469,9 @@ def build():
     if OFFICIAL.exists():
         with open(OFFICIAL, encoding="utf-8", newline="") as f:
             official = {r["lis_id"]: r for r in csv.DictReader(f)}
-    for lis_id, raw in roster:
+    for lis_id, (raw, before) in roster.items():
         party, district, source_raw = parties.get(lis_id, ("", "", ""))
-        seat = "campaign filings (member not on the chamber's current list)" if district else ""
+        seat = "campaign filings (member not on the chamber's current list)" if district else "not found by us: no filing names one district"
         if lis_id in official:
             o = official[lis_id]
             party, district = o["party"], o["district"]
@@ -483,7 +481,9 @@ def build():
             continue
         con.execute("INSERT INTO member VALUES (?,?,?,?,?,?,?,?,?)",
                     (mid, JUR, BODY[lis_id[0]], lis_id, raw, party, district, source_raw, seat))
-        name(mid, "legislator", clean(raw), LIS_FILES + "Members.csv")
+        name(mid, "legislator", raw, "https://lis.virginia.gov/ (Members.csv)")
+        for old, s in before.items():
+            name(mid, "legislator", old, lis.SOURCE[s] + "Members.csv", lis.START[s], lis.START[lis.NOW])
 
     # Topics are shared across jurisdictions (plan.md), so their id carries no jurisdiction; the row records
     # the jurisdiction whose bills these drafts were made from, and no body.
@@ -497,23 +497,24 @@ def build():
     con.executemany("INSERT INTO topic_parent VALUES (?,?,?,?)", parents)
     load_directions(con, {t["id"] for t in topics if t["status"] != "merged"})
 
-    bill_id = {b: f"{JUR}-{SESSION_CODE}-{b}" for b in numbers}
-    for b in numbers:
-        prefix, digits = re.match(r"([A-Z]+)(\d+)", b).groups()
-        con.execute("INSERT INTO bill VALUES (?,?,?,?,?,?,?)",
-                    (bill_id[b], JUR, BODY[b[0]], SESSION_NAME, b, titles[b],
-                     f"https://lis.virginia.gov/bill-details/{SESSION_CODE}/{b}"))
-        name(bill_id[b], "bill", f"{prefix} {digits}", LIS_FILES + "BILLS.CSV")
-    print("committees: %d, subcommittees %d, seats %d (%d naming no member of this session), referrals %d" % load_committees(con, name, bill_id))
+    for bid, b in bills.items():
+        shown = lis.label(b["session"], b["number"])
+        con.execute("INSERT INTO bill VALUES (?,?,?,?,?,?,?,?,?)", (bid, JUR, BODY[b["number"][0]], b["session"], b["number"], b["title"], lis.bill_url(b["session"], b["number"]),
+                                                                    lis.key(shown), "bill" if b["number"][1] == "B" else "resolution"))
+        name(bid, "bill", shown, lis.SOURCE[b["file"]] + "Bills.csv")
+        con.executemany("INSERT OR IGNORE INTO bill_patron VALUES (?,?,?)", [(bid, member_id(m), role) for m, _, role in lis.patrons(b)])
+    unknown = con.execute("SELECT DISTINCT member_id FROM bill_patron WHERE member_id NOT IN (SELECT id FROM member)").fetchall()
+    assert not unknown, f"patrons who are no member we know: {unknown}"
+    print("committees: %d, subcommittees %d, seats %d (%d left out: on a subcommittee that had ended), referrals %d" % load_committees(con, name, bills))
     # A second rater's verdict (scripts/second_rater_2026.py) changes only the basis of a one-rater placement:
     # agreed, or the two raters differ (kept as rater 1 made it until the user rules). Its new placements are not added.
     second = {}
     if SECOND.exists():
         with open(SECOND, encoding="utf-8", newline="") as f:
-            second = {(r["bill_number"], r["topic_id"]): r["verdict"] for r in csv.DictReader(f)}
+            second = {(now(r["bill_number"]), r["topic_id"]): r["verdict"] for r in csv.DictReader(f)}
     kept = []
     for a in assigns:
-        k = (norm(a["bill_number"]), a["topic_id"])
+        k = (a["bill_number"], a["topic_id"])
         v = second.get(k)
         if v and a["basis"].startswith("one rater"):
             a = dict(a, basis=SECOND_BASIS.get(v, f"two raters differ ({v.replace('_', ' ')}), awaiting the user"))
@@ -525,50 +526,37 @@ def build():
                      basis=f"two raters differed; ruled by the {r['decided_by']} ({r['date']})")
         kept.append(a)
     for a in kept:
-        b = bill_id[norm(a["bill_number"])]
+        b = a["bill_number"]
         con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?,?)",
                     (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))
 
-    # shortcut: of the floor votes, final passage only (the last "passed" or "defeated by" line in each chamber,
-    # as governments/us-va/normalize/build_axes_energy.py finds it), add second reading and other floor votes when a view needs them.
-    votes, _ = floor_votes({b: i for i, b in enumerate(numbers)}, LIS)
-    calls, seen = {}, set()
-    for v in votes:
-        if v["final_passage"] != "yes":
-            continue
-        rc = f"{JUR}-{SESSION_CODE}-vote-{v['vote_id']}"
-        calls.setdefault((rc, v["bill_number"]), (v, []))[1].append(v["vote"])
-        if (rc, v["member_id"]) not in seen:  # a block vote is one roll call attached to several bills
-            seen.add((rc, v["member_id"]))
-            con.execute("INSERT INTO member_vote VALUES (?,?,?,?,?)",
-                        (rc, member_id(v["member_id"]), JUR, BODY[v["chamber"]], v["vote"]))
-    for (rc, b), (v, cast) in calls.items():
-        printed = TALLY.search(v["history_line"])
-        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,'','','','')",
-                    (rc, bill_id[b], JUR, BODY[v["chamber"]], "final passage", v["history_line"], v["history_date"],
-                     cast.count("Y"), cast.count("N"), *(map(int, printed.groups()) if printed else (None, None)),
-                     # shortcut: the roll call link assumes History_refid is the id LIS uses in its vote-details
-                     # address (route confirmed, id not confirmed), drop to the bill page if a link fails.
-                     f"https://lis.virginia.gov/vote-details/{b}/{SESSION_CODE}/{v['vote_id']}"))
-
-    # Committee stage, after the floor votes and in History.csv order: export_json.py reads roll calls in the
-    # order they were stored to find a member's last committee vote on a bill.
-    # shortcut: no link to LIS for a committee roll call (the vote-details address is unconfirmed even for
-    # floor votes), add one when the address has been checked against the site.
-    for b, ref, ch, stage, committee, date, desc, cast in committee_calls(set(numbers)):
-        rc = f"{JUR}-{SESSION_CODE}-vote-{ref}"
-        if con.execute("SELECT 1 FROM roll_call WHERE id = ? AND bill_id = ?", (rc, bill_id[b])).fetchone():
-            continue  # History.csv lists the same roll call twice on a few bills
-        for member, vote in cast:
-            if (rc, member) not in seen:
-                seen.add((rc, member))
-                con.execute("INSERT INTO member_vote VALUES (?,?,?,?,?)", (rc, member_id(member), JUR, BODY[ch], vote))
-        votes_cast = [v for _, v in cast]
-        printed = TALLY.search(desc)
-        con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,'')",
-                    (rc, bill_id[b], JUR, BODY[ch], stage, desc, date, votes_cast.count("Y"), votes_cast.count("N"),
-                     *(map(int, printed.groups()) if printed else (None, None)), "", committee, motion_kind(desc),
-                     re.sub(r"^[HS] |\s*\(\d+-Y.*$", "", desc)))
+    # Floor votes first, then committee votes, each in history order: export_json.py reads roll calls in the order they were stored
+    # to find a member's last committee vote on a bill.
+    # shortcut: no link to LIS for a committee roll call since 2025 (its address is unconfirmed), add one when it has been checked.
+    named, wrong = {s: committee_names(s) for s in lis.FILES}, []
+    held = {bid: lis.calls(b, wrong) for bid, b in bills.items()}
+    seen, voters = set(), {r[0] for r in con.execute("SELECT id FROM member")}
+    for floor in (True, False):
+        for bid, b in bills.items():
+            for file, ref, ch, stage, date, line, cast in held[bid]:
+                if floor != (stage in ("final passage", "floor")):
+                    continue
+                rc, com = f"{JUR}-{file}-vote-{ref}", lis.committee_of(file, ref)
+                if con.execute("SELECT 1 FROM roll_call WHERE id = ? AND bill_id = ?", (rc, bid)).fetchone():
+                    continue  # History.csv lists the same roll call twice on a few bills
+                if rc not in seen:  # a block vote is one roll call attached to several bills
+                    seen.add(rc)
+                    assert {member_id(m) for m, _ in cast} <= voters, (rc, {m for m, _ in cast if member_id(m) not in voters})
+                    con.executemany("INSERT INTO member_vote VALUES (?,?,?,?,?)", [(rc, member_id(m), JUR, BODY[ch], v) for m, v in dict(cast).items()])
+                votes_cast, printed, where = [v for _, v in cast], TALLY.search(line), ""
+                if com:
+                    coms, subs = named[file]
+                    where = coms.get(com[:2], "") if not com[2] else f"{coms[com[:2]]}, subcommittee {subs[com]}" if com[:2] in coms and com in subs else ""
+                con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,'')",
+                            (rc, bid, JUR, BODY[ch], stage, line, date, votes_cast.count("Y"), votes_cast.count("N"), *(map(int, printed.groups()) if printed else (None, None)),
+                             lis.vote_url(b["session"], b["number"], ref, file) if floor or file < "20250" else "", where, motion_kind(line) if com else "",
+                             "" if stage == "final passage" else re.sub(r"^[HS] |\s*\(\d+-Y.*$", "", line)))
+    print(f"roll calls left out because the count is not the one the history line prints: {len(wrong)}")
 
     # A member who left keeps the district from their filings only if no one on the official list holds it while
     # having sat beside them: on any shared roll call (a committee's an old district number, like 81 for H0206).
@@ -580,22 +568,23 @@ def build():
             con.execute("UPDATE member SET district = '', seat_source = ? WHERE id = ?",
                         (f"not found by us: filings say {d}, held by {held[0]} who served alongside", mid))
 
+    # Everyone sat in the old districts until January 2024, and filings of 2023 may name the new one sought: for those whose
+    # last vote was before that, a filing does not say which seat was held.
+    con.execute("""UPDATE member SET district = '', seat_source = 'not found by us: left before the districts of 2024, and filings may name either seat' WHERE seat_source LIKE 'campaign%'
+                   AND EXISTS (SELECT 1 FROM member_vote v WHERE v.member_id = member.id)
+                   AND NOT EXISTS (SELECT 1 FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id WHERE v.member_id = member.id AND CAST(substr(r.date_raw, -4) AS INTEGER) >= 2024)""")
+
     # How divided each roll call was, from the members' parties. Done after all votes are stored.
     party = dict(con.execute("SELECT id, party FROM member"))
     for (rc,) in con.execute("SELECT DISTINCT id FROM roll_call").fetchall():
         cast = [(party.get(m, ""), v) for m, v in con.execute("SELECT member_id, vote FROM member_vote WHERE roll_call_id = ?", (rc,))]
         con.execute("UPDATE roll_call SET division = ? WHERE id = ?", (division(cast), rc))
 
-    history = {}
-    for r in read_csv(LIS / "History.csv"):
-        b = norm(r["Bill_id"])
-        if b in bill_id:
-            history.setdefault(b, []).append((r["History_date"], clean(r["History_description"])))
-    bill_rows = {norm(r["Bill_id"]): r for r in read_csv(LIS / "Bills.csv")}
-    for b in numbers:
-        outcome, ch, place, date, raw = bill_outcome(history.get(b, []))
-        outcome, extra = carried_over_end(outcome, bill_rows[b])
-        con.execute("INSERT INTO outcome VALUES (?,?,?,?,?,?,?)", (bill_id[b], JUR, outcome, ch, place, date, raw + ("; " + extra if extra else "")))
+    for bid, b in bills.items():
+        lines = [(d, line) for d, line, *_ in b["lines"]]
+        outcome, ch, place, date, raw = bill_outcome(lines) if b["number"][1] == "B" else resolution_outcome(lines)
+        outcome, extra = carried_over_end(outcome, b["row"])
+        con.execute("INSERT INTO outcome VALUES (?,?,?,?,?,?,?)", (bid, JUR, outcome, ch, place, date, raw + ("; " + extra if extra else "")))
 
     con.executemany("INSERT INTO meta VALUES (?,?)", [
         ("session", SESSION_NAME), ("retrieved", RETRIEVED), ("source_name", "Virginia Legislative Information System (LIS)"),

@@ -1,7 +1,65 @@
-member_id,committee_code,committee_name,decided_by,date
-va-member-H0206,CC-12-00548,Friends of Barry D. Knight,user,2026-12-17
-va-member-H0374,CC-22-00002,Marty for Delegate,user,2026-12-17
-va-member-H0385,CC-24-00541,Friends of JJ Singh,user,2026-12-17
-va-member-H0345,CC-21-00255,Friends of Anne Ferrell Tata,user,2026-12-17
-va-member-S0108,CC-24-00253,Ghazala for Virginia,user,2026-12-22
-va-member-S0113,CC-24-00242,Rouse for Virginia,user,2026-12-22
+member_id,committee_code,committee_name,decided_by,date,evidence
+va-member-H0206,CC-12-00548,Friends of Barry D. Knight,user,2026-12-17,
+va-member-H0374,CC-22-00002,Marty for Delegate,user,2026-12-17,
+va-member-H0385,CC-24-00541,Friends of JJ Singh,user,2026-12-17,
+va-member-H0345,CC-21-00255,Friends of Anne Ferrell Tata,user,2026-12-17,
+va-member-S0108,CC-24-00253,Ghazala for Virginia,user,2026-12-22,
+va-member-S0113,CC-24-00242,Rouse for Virginia,user,2026-12-22,
+va-member-S0122,CC-12-00044,Elect Chris Head,agent,2026-12-23,"a payment of $15,966 on 07/19/2022 between it and the member's other committee (report 310640)"
+va-member-S0090,CC-12-01082,Cosgrove for Delegate,agent,2026-12-23,"a payment of $3,000 on 04/18/2013 between it and the member's other committee (report 23053)"
+va-member-S0100,CC-12-01093,Surovell for Delegate,agent,2026-12-23,"a payment of $56,546 on 03/31/2015 between it and the member's other committee (report 56018)"
+va-member-S0105,CC-12-00594,PEAKE FOR STATE SENATE,agent,2026-12-23,the same seat as the member's other committee: S22
+va-member-S0103,CC-12-01156,"Lionell Spruill, Sr. for House of Delegates",agent,2026-12-23,"a payment of $4,816 on 12/31/2016 between it and the member's other committee (report 104482)"
+va-member-S0092,CC-12-01250,Lewis for House of Delegates,agent,2026-12-23,a payment of $100 on 11/01/2013 between it and the member's other committee (report 32193)
+va-member-S0019,CC-12-01237,Lucas for Senate Campaign,agent,2026-12-23,"a payment of $579,393 on 03/16/2023 between it and the member's other committee (report 312978)"
+va-member-S0104,CC-12-01169,Friends for Jennifer McClellan,agent,2026-12-23,the same seat as the member's other committee: H71
+va-member-S0106,CC-12-01395,Boysko for Delegate,agent,2026-12-23,"a payment of $22,114 on 11/07/2018 between it and the member's other committee (report 150607)"
+va-member-S0102,CC-12-01458,Monty Mason for Delegate,agent,2026-12-23,"a payment of $2,048 on 04/18/2016 between it and the member's other committee (report 91603)"
+va-member-S0098,CC-13-00080,Friends of Jeremy McPike,agent,2026-12-23,"a payment of $7,539 on 11/21/2014 between it and the member's other committee (report 52085)"
+va-member-H0323,CC-14-00320,Friends of Shelly Simonds,agent,2026-12-23,the same seat as the member's other committee: H94
+va-member-S0115,CC-15-00370,Aird for Delegate,agent,2026-12-23,"a payment of $7,414 on 03/23/2022 between it and the member's other committee (report 292546)"
+va-member-S0114,CC-15-00319,Friends of Lamont Bagby,agent,2026-12-23,"a payment of $143,292 on 02/23/2023 between it and the member's other committee (report 312282)"
+va-member-S0110,CC-15-00284,Friends of Joe Morrissey.,agent,2026-12-23,the same seat as the member's other committee: S16
+va-member-S0107,CC-15-00454,John Bell for Delegate,agent,2026-12-23,"a payment of $10,092 on 10/26/2018 between it and the member's other committee (report 154733)"
+va-member-H0314,CC-16-00448,Joshua Cole for Delegate,agent,2026-12-23,the same seat as the member's other committee: H28
+va-member-H0297,CC-16-00383,Elizabeth Guzman for Delegate,agent,2026-12-23,"a payment of $85,130 on 12/20/2022 between it and the member's other committee (report 304411)"
+va-member-S0123,CC-17-00231,Friends of John McGuire,agent,2026-12-23,"a payment of $50,968 on 06/30/2022 between it and the member's other committee (report 294682)"
+va-member-H0289,CC-17-00086,Adams4Delegate,agent,2026-12-23,"a payment of $70,005 on 02/08/2023 between it and the member's other committee (report 314779)"
+va-member-S0129,CC-17-00047,VanValkenburg for Delegate,agent,2026-12-23,"a payment of $61,170 on 11/21/2022 between it and the member's other committee (report 310425)"
+va-member-S0126,CC-16-00452,Friends of Danica Roem,agent,2026-12-23,"a payment of $109,294 on 09/12/2022 between it and the member's other committee (report 309491)"
+va-member-S0128,CC-18-00269,Friends of Suhas Subramanyam,agent,2026-12-23,"a payment of $113,293 on 03/15/2023 between it and the member's other committee (report 320516)"
+va-member-H0318,CC-19-00022,Sally For Virginia,agent,2026-12-23,"a payment of $4,861 on 11/21/2022 between it and the member's other committee (report 301836)"
+va-member-S0128,CC-18-00455,Friends of Suhas Subramanyam.,agent,2026-12-23,"a payment of $113,293 on 03/13/2023 between it and the member's other committee (report 312720)"
+va-member-H0314,CC-18-00583,Cole for VA,agent,2026-12-23,the same seat as the member's other committee: H28
+va-member-H0371,CC-19-00260,Laufer for Virginia,agent,2026-12-23,"a payment of $7,178 on 05/31/2022 between it and the member's other committee (report 284680)"
+va-member-H0367,CC-19-00360,Geary Higgins for Senate,agent,2026-12-23,"a payment of $86,177 on 01/24/2023 between it and the member's other committee (report 320624)"
+va-member-H0319,CC-19-00841,ClintonforVirginia,agent,2026-12-23,"a payment of $16,803 on 03/14/2023 between it and the member's other committee (report 312761)"
+va-member-S0130,CC-20-00377,Angelia Williams Graves for Delegate,agent,2026-12-23,"a payment of $40,000 on 09/26/2022 between it and the member's other committee (report 297131)"
+va-member-H0332,CC-20-00374,Friends of Tim Anderson,agent,2026-12-23,"a payment of $22,846 on 03/31/2023 between it and the member's other committee (report 316983)"
+va-member-S0120,CC-21-00167,Durant for Delegate,agent,2026-12-23,"a payment of $23,168 on 04/01/2022 between it and the member's other committee (report 281680)"
+va-member-H0358,CC-21-00235,Earley for Delegate,agent,2026-12-23,"a payment of $10,000 on 04/06/2022 between it and the member's other committee (report 281471)"
+va-member-S0134,CC-21-00077,Mike Jones for Delegate,agent,2026-12-23,"a payment of $219,966 on 11/06/2025 between it and the member's other committee (report 473978)"
+va-member-H0373,CC-22-00130,Friends of Ian Lovejoy for Senate,agent,2026-12-23,"a payment of $11,399 on 01/17/2023 between it and the member's other committee (report 320551)"
+va-member-H0352,CC-23-02329,Arnold for Delegate (Special Election),agent,2026-12-23,"a payment of $5,000 on 08/04/2023 between it and the member's other committee (report 344525)"
+va-member-H0362,CC-12-00987,GarrettforVirginiaSenate,agent,2026-12-23,"The Clerk's history page for Garrett gives Senate District 22, 2012 to 2016, the seat this committee filed for. (https://history.house.virginia.gov/members/10043)"
+va-member-S0110,CC-12-01235,Friends of Joe Morrissey,agent,2026-12-23,"Senator Morrissey sat in the House for the 74th District before the Senate, the seat this committee filed for. (https://en.wikipedia.org/wiki/Joe_Morrissey)"
+va-member-S0107,CC-13-00002,John Bell Virginia House of Delegates Candidate,agent,2026-12-23,"John J. Bell ran in House District 87 in 2013, the seat this committee filed for, and won it in 2015 before the Senate. (https://en.wikipedia.org/wiki/David_Ramadan)"
+va-member-S0096,CC-13-00129,Friends of Bill DeSteph,agent,2026-12-23,"Senator DeSteph sat in the House for the 82nd District from 2014 to 2016, the seat this committee filed for. (https://en.wikipedia.org/wiki/Bill_DeSteph)"
+va-member-H0373,CC-18-00523,Friends of Ian T. Lovejoy,agent,2026-12-23,Filed as Ian Travis Lovejoy of Manassas for House District 50; a news page says Lovejoy ran for the House in 2019. (https://potomaclocal.com/2022/03/17/lovejoy-running-for-new-va-senate-seat-in-manassas-western-prince-william)
+va-member-H0207,CC-14-00284,McQuinn 4 Senate,agent,2026-12-23,"News reports Delegate Delores McQuinn in the Senate primary that Rosalyn Dance won, the Senate District 16 seat this committee filed for. (https://www.washingtonexaminer.com/news/440828/democrats-tap-dance-in-virginia-senate-primary/)"
+va-member-S0111,CC-14-00326,Friends of Dr. Todd Pillion,agent,2026-12-23,"Senator Pillion sat in the House for the 4th District before the Senate, the seat this committee filed for. (https://en.wikipedia.org/wiki/Todd_Pillion)"
+va-member-H0323,CC-16-00178,Simonds for Senate,agent,2026-12-23,"Newport News School Board member Shelly Simonds ran in the 2016 Senate primary, and the committee paid Simonds for School Board. (https://wydaily.com/latest/local/2016/06/14/local-news-mason-defeats-simonds-to-secure-senate-race-nomination/)"
+va-member-H0376,CC-17-00183,Friends of Paul Milde,agent,2026-12-23,"Filed as Paul Vincent Milde III, the delegate's full name, and the committee paid Milde's campaigns for county supervisor. (https://en.wikipedia.org/wiki/Paul_Milde_(politician))"
+va-member-S0117,CC-17-00071,Jennifer Carroll Foy for Delegate,agent,2026-12-23,"Senator Carroll Foy sat in the House for the 2nd District, the seat this committee filed for. (https://en.wikipedia.org/wiki/Jennifer_Carroll_Foy)"
+va-member-H0366,CC-19-00242,PHIL FOR VIRGINIA,agent,2026-12-23,"Phil Hernandez was the nominee in House District 100 in 2019, the seat this committee filed for. (https://en.wikipedia.org/wiki/Phil_Hernandez)"
+va-member-H0391,CC-19-00227,Friends Supporting Dougherty for Delegate,agent,2026-12-23,"Lindsey M. Dougherty ran in House District 62 in 2019, the seat this committee filed for. (https://en.wikipedia.org/wiki/Lindsey_Dougherty)"
+va-member-H0365,CC-20-00394,Rozia Henson For Delegate,agent,2026-12-23,"News names Rozia Henson of Woodbridge as a candidate for Carroll Foy's vacated 2nd District seat, the seat this committee filed for. (https://www.potomaclocal.com/2020/12/09/4-democrats-1-republican-seeks-house-seat-vacated-by-jennifer-carroll-foy/)"
+va-member-S0109,CC-19-00498,Friends for Jen Kiggans,agent,2026-12-23,"Jen Kiggans is Jennifer Ann Kiggans, who won Senate District 7 in 2019, the seat this committee filed for. (https://en.wikipedia.org/wiki/Jen_Kiggans)"
+va-member-H0312,CC-19-00092,"G. John"" Avoli for Delegate""",agent,2026-12-23,"The Clerk's history page lists G. John Avoli for House District 20, the seat this committee filed for. (https://history.house.virginia.gov/members/9989)"
+va-member-H0337,CC-21-00212,Friends of A.C. Cordoza 2021,agent,2026-12-23,"A.C. Cordoza is Aijalon Carlton Cordoza, delegate for District 91, the seat this committee filed for. (https://en.wikipedia.org/wiki/A.C._Cordoza)"
+va-member-H0296,CC-17-00091,Friends of Wendy Gooditis,agent,2026-12-23,"The Clerk's history page lists Gwendolyn W. ""Wendy"" Gooditis for House District 10, the seat this committee filed for. (https://history.house.virginia.gov/members/9966)"
+va-member-H0261,CC-13-00086,Dave LaRock for Delegate,agent,2026-12-23,"The Clerk's history page lists David A. ""Dave"" LaRock for House District 33, the seat this committee filed for. (https://history.house.virginia.gov/members/8715)"
+va-member-H0261,CC-23-00614,Dave LaRock for Virginia,agent,2026-12-23,"Filed as David Alfred LaRock of Berryville for Senate District 1, where Delegate LaRock moved to run in 2023. (https://en.wikipedia.org/wiki/Dave_LaRock)"
+va-member-H0346,CC-21-00057,Kim Taylor for Virginia,agent,2026-12-23,"Kimberly A. Taylor, delegate for District 82 until 2026, is known as Kim Taylor; the committee is Kim Taylor for Virginia and filed for that seat. (https://en.wikipedia.org/wiki/Kim_Taylor_(politician))"
+va-member-H0363,CC-22-00156,Friends of Chad Green,agent,2026-12-23,"The Clerk's history page lists W. Chad Green for House District 69, the seat this committee filed for. (https://history.house.virginia.gov/members/10019)"
+va-member-H0378,CC-22-00009,Friends of Chris Obenshain,agent,2026-12-23,"Chris Obenshain is Joseph Christian Obenshain, delegate for District 41, the seat this committee filed for. (https://en.wikipedia.org/wiki/Chris_Obenshain)"

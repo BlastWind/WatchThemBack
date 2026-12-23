@@ -139,7 +139,7 @@ def evidence():
                 f"The committee reports paying this name {usd(N.money(back))}." if back else "",
                 "The donor name is itself that of another registered committee: " + "; ".join(other) + "." if other else "",
                 f"The committee is a {N.CTYPE[rep['CommitteeType'].lower()]} committee" + (f" of the candidate {' '.join(rep['CandidateName'].split())}" if rep["CandidateName"].strip() else "") + ".",
-                "Its largest givers: " + "; ".join(f"{n} {usd(x)}" for n, x in given.most_common(4)) + "." if given else "It lists no givers in 2024 to 2026.",
+                "Its largest givers: " + "; ".join(f"{n} {usd(x)}" for n, x in given.most_common(4)) + "." if given else "It lists no givers in 2012 to 2026.",
                 "The donor name's other spellings: " + "; ".join(n for n, _ in B.by_count(Counter(a["raw"] for a in mine))[1:5]) + "." if len({a["raw"] for a in mine}) > 1 else "",
                 f"The donor name's gifts run {min(a['date'] for a in mine)} to {max(a['date'] for a in mine)}."]
         rows.append({"pair": f"{d}_{c}", **{k: r[k] for k in ("donor_id", "donor_name", "committee_code", "committee_name", "gifts", "dollars", "why_listed")},

@@ -6,7 +6,7 @@ Read these before doing anything:
 - `plan.md`: the design, the rules, and the decisions made so far.
 - `FINDINGS.md`: what Virginia's public data can and cannot support (Phase 0).
 
-Status: Phase 0 (data feasibility) is done. A first slice exists in `app/` (2026 session, energy topics, floor votes on final passage); see `app/README.md` to build and run it. Do not extend the product beyond what the user has asked for.
+Status: Phase 0 (data feasibility) is done. The site in `app/` covers Virginia: votes of the 2023 to 2026 sessions and money from March 2012 on; see `app/README.md` to build and run it. Do not extend the product beyond what the user has asked for.
 
 ## This is an AI-first app
 

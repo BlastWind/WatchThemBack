@@ -194,8 +194,9 @@ for f in money:
     cs = d["spent"]["by_category"]  # the categories add up to the whole
     assert sum(c["payments"] for c in cs) == got[1] and abs(sum(c["total"] for c in cs) - got[0]) < 0.01 * max(1, len(cs)), f.name
 assert con.execute("SELECT COUNT(*) FROM payment WHERE payee_is_individual = 1 AND payee_committee != ''").fetchone()[0] == 0
-# Every payment's purpose has a category; after a refresh, new purposes must go through the two raters first.
-assert con.execute("SELECT COUNT(*) FROM payment WHERE category = ''").fetchone()[0] == 0, "unsorted purposes: see spending_categories.py"
+# Nearly every dollar has a category; the rest is shown as "Not yet sorted". After a refresh, new purposes go through the two raters first.
+_left, _all = con.execute("SELECT SUM(CASE category WHEN '' THEN amount ELSE 0 END), SUM(amount) FROM payment").fetchone()
+assert _left < 0.03 * _all, (_left, _all, "too many unsorted purposes: see spending_categories.py more")
 print("money checks passed:", len(money), "politician files,", len(list((B.PAGE / "funder").glob("*.json"))), "funder files")
 
 # The id register: an existing individual keeps the id even when a new donor of the same name gave earlier.

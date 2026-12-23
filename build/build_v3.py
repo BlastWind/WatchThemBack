@@ -1,16 +1,16 @@
 """Page data for the site (static/index.html). Adds no new judgment: it only reshapes the public record
-that governments/us-va/normalize/build_db.py already loaded (app/trackva.db) and three LIS files (Bills.csv, History.csv, Summaries.csv).
+that governments/us-va/normalize/build_db.py already loaded (app/trackva.db) and the bill histories and summaries of every session (governments/us-va/normalize/lis.py).
 Writes, under static/data/us-va/:
-  v3-bills.json         one row per bill: number, title, outcome, chief patron, topics, final tallies
-  v3/bill/<HB1>.json    one bill: summary, chief patron, every history line, every roll call with each member's vote
+  v3-bills.json         one row per bill: key, name, title, outcome, chief patron, topics, final tallies, first day, session
+  v3/bill/<HB1>.json    one bill: summary, patrons, every history line, every roll call with each member's vote ('2025-HB1' for an earlier session's)
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
   v3-offices.json       what the holders of the statewide offices did in them (governments/us-va/offices.json, build_politicians.py)
   v3-transparency.json  what the public record holds and lacks (governments/us-va/transparency.json, checked by build/transparency.py)
   v3-politicians.json   every candidate for the five offices, by seat and election (build_politicians.py)
-  v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids]]})
+  v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids now], {earlier session: [member ids]}]})
   v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
   v3-flows.json         what the money web adds to it: people who ran and lost, and each donor's payments to groups, other campaigns and ballot measures
-Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
+Not here: bill text.
 Run: python3 -I build/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
 import csv, glob, html, json, os, re, shutil, sqlite3, sys
 from collections import defaultdict
@@ -19,8 +19,12 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 import build_db  # noqa: E402
 import build_money  # noqa: E402
+import build_politicians  # noqa: E402
+import lis  # noqa: E402
 import pack  # noqa: E402
+from export_json import bill_sort  # noqa: E402
 import transparency  # noqa: E402
+import views  # noqa: E402
 
 D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'app', 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 
@@ -31,10 +35,21 @@ def iso(d):
     return '%04d-%02d-%02d' % (y, m, day) if y else ''
 
 
-def key(number):
-    """'HB 19', 'HB0019' or 'HB19' -> 'HB19': the bill's name in file names and addresses."""
-    m = re.fullmatch(r'([A-Z]+)\s*0*(\d+)', number.strip())
-    return m.group(1) + m.group(2) if m else ''
+def roll_key(newest, session, ref):
+    """A roll call's name on its bill's page: its LIS id, with the session in front when an earlier session's file holds it (ids repeat from year to year)."""
+    return ref if session == newest else f'{session}-{ref}'
+
+
+def chamber_of(line):
+    """'H Read first time' -> ('H', 'Read first time'); a line of the governor's carries no letter before 2025."""
+    letter, _, text = line.partition(' ')
+    return (letter, text) if letter in ('H', 'S', 'G') else ('G' if 'Governor' in line else '', line)
+
+
+def tie_vote(line):
+    """How the chair broke a tie, when the line says: 'yes' for '(20-Y 20-N 0-A, Chair: Yea)', 'no' for ', Chair Votes No', else ''."""
+    m = re.search(r'Chair(?::| Votes) (Y|N)', line)
+    return {'Y': 'yes', 'N': 'no'}[m[1]] if m else ''
 
 
 def plain(markup):
@@ -42,17 +57,12 @@ def plain(markup):
     return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', markup)).split())
 
 
-def read(name):
-    with open(build_db.LIS / name, encoding='utf-8-sig', newline='') as f:
-        return list(csv.DictReader(f))
-
-
 def build():
     con = sqlite3.connect(build_db.DB)
     party = dict(con.execute('SELECT id, party FROM member'))
     by_lis = defaultdict(lambda: None, con.execute('SELECT lis_id, id FROM member'))
     by_lis.update({a.rsplit('-', 1)[1]: b for a, b in build_db.KEPT.items() if '-member-' in a})
-    bills = {key(n): {'id': i, 'number': n, 'title': t, 'lis_url': u} for i, n, t, u in con.execute('SELECT id, number, title_raw, lis_url FROM bill')}
+    bills = {k: {'id': i, 'number': lis.label(s, n), 'title': t, 'lis_url': u, 'session': s, 'patrons': []} for i, k, n, t, u, s in con.execute('SELECT id, key, number, title_raw, lis_url, session FROM bill')}
     by_id = {b['id']: k for k, b in bills.items()}
     for b in bills.values():
         b.update(topics=[], history=[], rolls={}, outcome=None, patron=None, introduced='', summary='', summary_kind='', referred=[], governor=[], laws=None)
@@ -75,11 +85,12 @@ def build():
 
     votes = defaultdict(lambda: {'Y': [], 'N': [], 'O': []})
     days = defaultdict(lambda: defaultdict(lambda: [0, 0]))
-    roll_day = {}
+    roll_day, record = {}, lis.bills()
     for rid, bid, body, stage, date, yeas, nays, url, committee in con.execute(
             'SELECT id, bill_id, body, stage, date_raw, yeas, nays, lis_url, committee FROM roll_call'):
         roll_day[rid] = iso(date)
-        bills[by_id[bid]]['rolls'][rid.rsplit('-', 1)[-1]] = {'rid': rid, 'body': body, 'stage': stage, 'date': iso(date), 'yeas': yeas, 'nays': nays, 'url': url, 'committee': committee or ''}
+        _, session, _, ref = rid.split('-', 3)
+        bills[by_id[bid]]['rolls'][roll_key(record[bid]['file'], session, ref)] = {'rid': rid, 'body': body, 'stage': stage, 'date': iso(date), 'yeas': yeas, 'nays': nays, 'url': url, 'committee': committee or ''}
     for rid, member, vote in con.execute('SELECT roll_call_id, member_id, vote FROM member_vote'):
         votes[rid][vote if vote in 'YN' else 'O'].append(member)
         days[member][roll_day[rid]][0 if vote in ('Y', 'N', 'A') else 1] += 1  # X is "not voting"
@@ -89,38 +100,37 @@ def build():
             r['votes'] = {k: sorted(ids) for k, ids in v.items()}
             r['by_party'] = {p: [sum(party[m] == p for m in v['Y']), sum(party[m] == p for m in v['N'])] for p in sorted({party[m] for m in v['Y'] + v['N']})}
 
-    for row in read('Bills.csv'):
-        b = bills.get(key(row['Bill_id']))
-        if b:
-            b['patron'] = {'id': by_lis.get(row['Patron_id']), 'name': row['Patron_name'].strip()}
-            b['introduced'] = iso(row['Introduction_date'])
-    for row in read('History.csv'):
-        b = bills.get(key(row['Bill_id']))
-        if b:
-            chamber, _, text = row['History_description'].strip().partition(' ')
-            ref = row['History_refid'].strip()
-            b['history'].append([iso(row['History_date']), chamber, text, ref if ref in b['rolls'] else ''])
-    for row in read('Summaries.csv'):  # later rows are later versions: the last one wins
-        b = bills.get(key(row['SUM_BILNO']))
-        if b:
-            b['summary'], b['summary_kind'] = plain(row['SUMMARY_TEXT']), row['SUMMARY_TYPE'].strip().capitalize()
+    summaries = {(s, lis.number(row['SUM_BILNO'])): row for s in lis.SESSIONS for row in lis.rows(s, 'Summaries.csv')}  # later rows are later versions: the last one wins
+    for bid, r in record.items():
+        b, row = bills[by_id[bid]], r['row']
+        chief, name = lis.chief(r)
+        b['patron'] = {'id': by_lis.get(chief), 'name': name}
+        b['introduced'] = iso(row['Introduction_date'])
+        for date, line, ref, file in r['lines']:
+            k = roll_key(r['file'], file, ref)
+            b['history'].append([iso(date), *chamber_of(line), k if k in b['rolls'] else ''])
+        if said := summaries.get((r['file'], r['number'])):
+            b['summary'], b['summary_kind'] = plain(said['SUMMARY_TEXT']), said['SUMMARY_TYPE'].strip().capitalize()
+    for bid, member, role in con.execute("SELECT bill_id, member_id, role FROM bill_patron WHERE role != 'chief patron' ORDER BY rowid"):
+        bills[by_id[bid]]['patrons'].append([member, role])
 
     def final(b, body):
         calls = [r for r in b['rolls'].values() if r['stage'] == 'final passage' and r['body'] == body]
         return [[r['yeas'], r['nays']] for r in sorted(calls, key=lambda r: r['date'])[-1:]]
 
     index = [[k, b['number'], b['title'], b['outcome'] and b['outcome']['outcome'], b['patron'] and b['patron']['id'], b['patron'] and b['patron']['name'],
-              sorted({t['id'] for t in b['topics']}), (final(b, 'House') or [None])[0], (final(b, 'Senate') or [None])[0], b['introduced']]
-             for k, b in sorted(bills.items(), key=lambda kb: (re.sub(r'\d', '', kb[0]), int(re.sub(r'\D', '', kb[0]))))]
+              sorted({t['id'] for t in b['topics']}), (final(b, 'House') or [None])[0], (final(b, 'Senate') or [None])[0], b['introduced'], b['session']]
+             for k, b in sorted(bills.items(), key=lambda kb: bill_sort(kb[1]))]
     return bills, index, {m: sorted([d, c, x] for d, (c, x) in ds.items() if d) for m, ds in days.items()}
 
 
 def committees():
-    """{committee id: [name, body, parent id or '', [member ids]]} for every committee and subcommittee."""
+    """{committee id: [name, body, parent id or '', [members now], {earlier session: [members then]}]} for every committee and subcommittee."""
     con = sqlite3.connect(build_db.DB)
-    out = {i: [n, b, p or '', []] for i, n, b, p in con.execute('SELECT id, name, body, parent_id FROM committee ORDER BY id')}
-    for c, m in con.execute('SELECT committee_id, member_id FROM committee_seat ORDER BY committee_id, member_id'):
-        out[c][3].append(m)
+    out = {i: [n, b, p or '', [], {}] for i, n, b, p in con.execute('SELECT id, name, body, parent_id FROM committee ORDER BY id')}
+    now = max(s for s, in con.execute('SELECT session FROM committee_seat'))
+    for c, m, s in con.execute('SELECT committee_id, member_id, session FROM committee_seat ORDER BY session DESC, committee_id, member_id'):
+        (out[c][3] if s == now else out[c][4].setdefault(s, [])).append(m)
     return out
 
 
@@ -150,23 +160,25 @@ def politicians():
 
 
 def offices():
-    """{politician id: the role card of the statewide office they hold (governments/us-va/offices.json), with what the bill histories show they did
-    under it}: acts [[bill, date, action]] for an office that signs bills, ties [[bill, date, vote, yeas, nays, roll call]] for one that breaks them."""
+    """{politician id: the role card of the statewide office they hold or held (governments/us-va/offices.json), with what the bill histories show they did
+    under it}: acts [[bill, date, action]] for an office that signs bills, ties [[bill, date, vote or '', yeas, nays, roll call, the line]] for one that breaks them;
+    since and until: their first and last day (terms.csv), until '' for whoever holds it now."""
     con, out = sqlite3.connect(build_db.DB), {}
     cards = json.load(open(os.path.join(D, '..', '..', '..', '..', 'governments', 'us-va', 'offices.json'), encoding='utf-8'))['offices']
-    for name, card in cards.items():
-        holder = con.execute("""SELECT c.politician_id FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id
-                                WHERE o.name = ? AND o.body = 'statewide' AND c.result = 'won' ORDER BY e.cycle DESC""", (name,)).fetchone()
-        assert holder, ('no winner found for', name)
-        entry = {'office': name, **{k: card[k] for k in ('does', 'source', 'source_name', 'untracked')}}
-        if 'signs' in card['powers']:
-            entry['acts'] = [list(r) for r in con.execute('SELECT b.number, g.date, g.action FROM governor_action g JOIN bill b ON b.id = g.bill_id WHERE g.politician_id = ? ORDER BY g.date, g.rowid', holder)]
+    held = build_politicians.terms(con)
+    tied = [[n, iso(d), tie_vote(line), y, x, url, chamber_of(line)[1]] for n, d, line, y, x, url in con.execute(
+        "SELECT b.key, r.date_raw, r.history_raw, r.yeas, r.nays, r.lis_url FROM roll_call r JOIN bill b ON b.id = r.bill_id WHERE r.body = 'Senate' AND r.stage IN ('floor', 'final passage') AND (r.yeas = r.nays OR r.history_raw LIKE '%Chair: %')")]
+    for name, since, pid in held:
+        card, until = cards[name], min((s for n, s, _ in held if n == name and s > since), default='')
+        entry = {'office': name, 'since': since, 'until': until, **{k: card[k] for k in ('does', 'source', 'source_name', 'untracked')}}
+        holder = (pid,)
+        if 'signs' in card['powers'] and (not until or until > lis.START['20231']):  # an earlier governor's acts are not loaded: no count of none is shown
+            entry['acts'] = [list(r) for r in con.execute('SELECT b.key, g.date, g.action FROM governor_action g JOIN bill b ON b.id = g.bill_id WHERE g.politician_id = ? ORDER BY g.date, g.rowid', holder)]
             assert entry['acts']
-        if 'ties' in card['powers']:  # shortcut: every tie this session came after the present holder took office; split by term when an earlier session is loaded
-            entry['ties'] = [[n, iso(d), 'yes' if re.search(r'Chair: Yea', line) else 'no', y, x, url] for n, d, line, y, x, url in con.execute(
-                "SELECT b.number, r.date_raw, r.history_raw, r.yeas, r.nays, r.lis_url FROM roll_call r JOIN bill b ON b.id = r.bill_id WHERE r.body = 'Senate' AND r.history_raw LIKE '%Chair: %'")]
-            assert all(y == x for _, _, _, y, x, _ in entry['ties'])
-        out[holder[0]] = entry
+        if 'ties' in card['powers']:
+            entry['ties'] = sorted((t for t in tied if since <= t[1] and (not until or t[1] < until)), key=lambda t: t[1])
+        assert pid not in out, ('one person held two statewide offices: the page shows one', pid)
+        out[pid] = entry
     return out
 
 
@@ -266,7 +278,7 @@ def gifts():
     return {'more': more, 'small': small, 'members': members, 'gifts': out, 'industries': names, 'industry': kind, 'statewide': wide, 'gave': gave, 'extra': sorted(extra)}
 
 
-SINCE, GROUPS = '2024', ('PAC', 'party', 'out-of-state PAC')  # the first cycle whose losers are shown; the committees that count as groups
+SINCE, GROUPS = '2023', ('PAC', 'party', 'out-of-state PAC')  # the first cycle whose losers are shown; the committees that count as groups
 def pictures():
     """{politician or funder id: [file, page it is from, credit, licence, licence address]}: portraits and logos beyond the
     legislature's own photos (governments/us-va/fetch/pictures.py). The files are copied to static/data/us-va/pictures/."""
@@ -426,16 +438,17 @@ def flows(web):
                 'small': {k: [count[k], to(t), [round(x) for x in w]] for k, (t, w) in rest.items()}, 'edges': [round(paid.get((ids[a], ids[b]), 0)) for a, b, *_ in graph['edges']]}
     years = {y: one_year(y) for y, in con.execute('SELECT DISTINCT substr(date, 1, 4) FROM contribution ORDER BY 1').fetchall()}
     # The years add up to the whole period, for each donor, politician and payment.
+    slack = len(years)  # dollars: each year's figure is rounded on its own
     whole = {d: (sum(gave[d].values()), *flow[d], got[d]) for d in out}
     for d, all_ in whole.items():
         of = [(sum(x for _, x in f['to'].get(d, [])), *f['flow'].get(d, [0, 0, 0, 0])[:3], max(0, f['flow'].get(d, [0, 0, 0, 0])[3] or 0)) for f in years.values()]
-        assert all(abs(sum(v[i] for v in of) - (all_[i] if i < 4 or received(d) not in (None, -1) else 0)) <= 5 + 2 * len(gave[d]) for i in range(5)), (d, all_, of)
+        assert all(abs(sum(v[i] for v in of) - (all_[i] if i < 4 or received(d) not in (None, -1) else 0)) <= slack * (1 + len(gave[d])) for i in range(5)), (d, all_, of)
     for i, p in enumerate(faces):
-        assert abs(sum(f['raised'][i] for f in years.values()) - sum(x for t in gave.values() for w, x in t.items() if w == faces[p])) <= 5, p
+        assert abs(sum(f['raised'][i] for f in years.values()) - sum(x for t in gave.values() for w, x in t.items() if w == faces[p])) <= slack, p
     for i, e in enumerate(graph['edges']):
-        assert abs(sum(f['edges'][i] for f in years.values()) - e[2]) <= 3, e
+        assert abs(sum(f['edges'][i] for f in years.values()) - e[2]) <= slack, e
     for k, (t, w) in small.items():
-        assert abs(sum(sum(x for _, x in f['small'][k][1]) + sum(f['small'][k][2]) for f in years.values() if k in f['small']) - sum(t.values()) - sum(w)) <= 5 + 2 * len(t), k
+        assert abs(sum(sum(x for _, x in f['small'][k][1]) + sum(f['small'][k][2]) for f in years.values() if k in f['small']) - sum(t.values()) - sum(w)) <= slack * (1 + len(t)), k
     return {'years': list(years), 'ran': ran, 'donors': donors, 'ran_to': ran_to, 'flow': out, 'within': {k: round(x) for k, x in within.items()}, 'owner': {i: d for i, d in owner.items() if i != d and d in out},
             'small': {k: [count[k], side(t, 'm'), side(t, 's'), side(t, 'r'), [round(x) for x in w]] for k, (t, w) in small.items()},
             'industry': added, 'industries': {i: industries[i] for i in {*added.values(), *(k for k in small if k in industries)}}}, years
@@ -453,7 +466,8 @@ def quarters():
 
 
 if __name__ == '__main__':
-    assert iso('2/3/2026') == '2026-02-03' and iso('') == '' and key('HB0019') == key('HB 19') == 'HB19'
+    assert iso('2/3/2026') == '2026-02-03' and iso('') == '' and chamber_of('Vetoed by Governor') == ('G', 'Vetoed by Governor') and chamber_of('H Read') == ('H', 'Read')
+    assert [tie_vote(x) for x in ('passed (20-Y 20-N 0-A, Chair: Yea)', 'Defeated (19-Y 19-N 1-A), Chair Votes No', 'Ruling of Chair Sustained (20-Y 20-N)')] == ['yes', 'no', '']
     assert plain("<p class=sumtext><b>Minimum&nbsp;wage.</b>  Raises it.</p>") == 'Minimum wage. Raises it.'
     bills, index, days = build()
     for b in bills.values():
@@ -471,6 +485,8 @@ if __name__ == '__main__':
     for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-offices.json', offices()), ('v3-pictures.json', pics), ('v3-quarters.json', quarters()), *((f'v3-year-{y}.json', f) for y, f in years.items())):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
+    con = sqlite3.connect(build_db.DB)
+    views.build(con, build_db.KEPT, build_politicians.terms(con, named=True))
     transparency.write('us-va')
     pack.pack('us-va')
     print(len(bills), 'bills;', sum(1 for b in bills.values() if b['patron'] and b['patron']['id']), 'with a chief patron matched;',

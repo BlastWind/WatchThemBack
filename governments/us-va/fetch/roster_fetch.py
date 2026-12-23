@@ -87,8 +87,9 @@ def senate_lis_id(site_id, name, lis):
 
 
 def parse():
-    with open(W / "data/samples/08_rosters/2026_csv/Members.csv", encoding="utf-8-sig", newline="") as f:
-        lis = {r["MBR_MBRNO"].strip(): r["MBR_NAME"].strip() for r in csv.DictReader(f)}
+    sys.path[:0] = [str(W / "governments/us-va/normalize")]
+    import lis as L
+    lis = {i: name for i, (name, _) in L.members().items()}  # every loaded session's members, and those seated after its files were made
     rows, problems, notes = [], [], []
     for body, (url, path) in PAGES.items():
         page = path.read_text(encoding="utf-8", errors="replace")

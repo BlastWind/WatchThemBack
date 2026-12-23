@@ -23,7 +23,8 @@ OUT = W / "data/money/network"
 PAGE = B.PAGE / "network"
 QUEUE = W / "data/decide/2026-12-22/queues/1-committee-donors.json"
 NAMED = 1000.0  # a person is named when their gifts across the network reach this; the site's own floor is B.FLOOR ($100)
-FLOOR = 5001  # dollars: a graph.json edge below this is left out. Exactly $5,000 is the commonest gift: counting it takes the file past 1.5 MB
+FLOOR = 25001  # dollars over the whole period (2012 on): a graph.json edge below this is left out, which keeps the file near 1 MB
+PAGED = 5001  # dollars: whoever paid or got this much from one name has a page. Exactly $5,000 is the commonest gift
 FAMILIES = W / "data/registry/families.json"
 ASK = 60  # questions put to the user, largest dollars first
 ALSO = {"funder-364e31f250", "funder-6b6aae6e90-1"}  # asked besides: pairs the page's builder came across
@@ -396,6 +397,7 @@ def write(con, nodes, flows, spell, reported, last_day, m):
     big = {k: x for k, x in flow.items() if k[0] != SMALL and x["total"] >= FLOOR}
     order = sorted({i for k in big for i in k}, key=lambda i: (-nodes[i]["in"] - nodes[i]["out"], i))
     at = {i: n for n, i in enumerate(order)}
+    paged = sorted({i for (f, t), x in flow.items() if f != SMALL and x["total"] >= PAGED for i in (f, t)})
     shutil.rmtree(PAGE, ignore_errors=True)
     (PAGE / "node").mkdir(parents=True)
     keys = ("id", "name", "kind", "ctype", "code", "funder_id", "politician_id", "member_id", "in", "out", "ends")
@@ -422,15 +424,23 @@ def write(con, nodes, flows, spell, reported, last_day, m):
     m["funded_by_dollars"] = {name: round(sum(p["total"] for i, ps in parts.items() if nodes[i]["ctype"] not in ("candidate", "inaugural")
                                   for p in ps if p["name"] == name)) for name in sorted({p["name"] for ps in parts.values() for p in ps})}
 
-    for i in order:
+    for i in paged:
         assert B.SAFE_ID.fullmatch(i), i
         n = nodes[i]
         compact(PAGE / "node" / f"{i}.json", {
             **{k: n[k] for k in ("id", "name", "kind", "ctype", "code")}, "spellings": [s for s, _ in B.by_count(spell.get(i, Counter()))],
             "in": side(into[i], n["in"]), "out": side(out_of[i], n["out"]), "reported_out": round(reported.get(i, 0), 2),
             "funded_by": parts.get(i, []), "links": [], "ends_source": ""})  # links wait for research with a source (the evidence search)
+    each = defaultdict(dict)  # every single payment behind a total of more than one, for the list a reader can open; dollars and cents as filed
+    for (f, t), rows in flows.items():
+        if f != SMALL and len(rows) > 1 and not (nodes[f]["kind"] == "person" and flow[(f, t)]["total"] < NAMED):
+            each[f][t] = sorted(([a["date"], round(a["amount"], 2), a["ReportId"]] for a in rows), reverse=True)
+    (PAGE / "pay").mkdir()
+    for f, to in each.items():
+        compact(PAGE / "pay" / f"{f}.json", to)
+    m["single_payments_listed"] = sum(len(x) for to in each.values() for x in to.values())
     m["nodes"], m["flows"], m["flow_dollars"] = len(nodes), len(flow), round(sum(x["total"] for x in flow.values()), 2)
-    m["graph"] = {"floor": FLOOR, "nodes": len(order), "edges": len(big), "dollars": round(sum(x["total"] for x in big.values()), 2),
+    m["graph"] = {"floor": FLOOR, "nodes": len(order), "edges": len(big), "pages": len(paged), "dollars": round(sum(x["total"] for x in big.values()), 2),
                   "bytes": (PAGE / "graph.json").stat().st_size, "nodes_by_kind": dict(Counter(nodes[i]["kind"] for i in order)),
                   "largest_node_file_bytes": max(p.stat().st_size for p in (PAGE / "node").iterdir()),
                   "all_node_files_bytes": sum(p.stat().st_size for p in (PAGE / "node").iterdir())}

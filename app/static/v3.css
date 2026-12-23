@@ -333,7 +333,8 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 
 /* ---- The money web: bubbles of donors, every politician beside them ---- */
 .money { --even: light-dark(#c9aef0, #67509a); --lean-D: light-dark(#8fb4f5, #3a6bab); --lean-R: light-dark(#f29c98, #a34a4f); --out: light-dark(#e39a00, #ffc53d); --in: light-dark(#0b9a8d, #2dd4bf); }
-.nsize { flex: none; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); white-space: nowrap; } .nbubble.plain { background: var(--panel) !important; outline: 2px solid var(--even); outline-offset: -2px; } .nbubble.plain.adds { outline: 1.5px dashed var(--ink-2); outline-offset: -3px; }
+.nsize { flex: 0 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); white-space: nowrap; } .nbubble.plain { background: var(--panel) !important; outline: 2px solid var(--even); outline-offset: -2px; } .nbubble.plain.adds { outline: 1.5px dashed var(--ink-2); outline-offset: -3px; }
+.nsize .seg { flex-wrap: wrap; } /* fifteen years are wider than the donors' half */
 .nwall h2 .as-link { font-size: 12px; font-weight: 500; } .nwall section[hidden] { display: none; }
 .money { display: grid; position: relative; grid-template: auto minmax(0, 1fr) / minmax(0, var(--web)) minmax(0, var(--wall)); height: calc(100dvh - 56px); min-height: 620px; } .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, var(--web)) minmax(0, var(--wall)) var(--side); }
 .nhead { grid-column: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding: 14px 20px 10px; } .nhead .namebox { flex: 1 1 200px; max-width: 240px; }
@@ -374,7 +375,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
   /* The faces stay on screen while the donors scroll beneath them, so a tap on a donor shows its effect. */
   body:has(.money) .top { position: relative; } .money, .money:has(> .panel:not([hidden])) { display: flex; flex-direction: column; height: auto; min-height: 0; } .nhead { padding: 12px 16px 8px; } .nhead .namebox { flex: 1 1 100%; max-width: none; }
   .npeople { position: sticky; top: 0; z-index: 5; order: 1; padding: 8px 12px; border: 0; border-block: 1px solid var(--line); } .nabout { position: fixed; inset: auto 12px 12px; z-index: 6; width: auto; max-width: none; margin: 0; } .money:has(> .panel:not([hidden])) .nabout { display: none; } .nsort > span { display: none; } .nwall { flex: none; max-height: 50dvh; }
-  .nsize { flex: 1 0 100%; overflow-x: auto; } .nsize > span { display: none; }
+  .nsize { flex: 1 0 100%; overflow-x: auto; } .nsize .seg { flex-wrap: nowrap; } .nsize > span { display: none; }
   .nwall section { display: grid; grid-template-columns: 62px minmax(0, 1fr); padding-bottom: 5px; } .nwall h2 { height: auto; padding: 2px 0 0; font-size: 10px; line-height: 12px; } .nwall h2 span { display: block; font-weight: 500; }
   .ndonors { order: 2; min-height: 420px; touch-action: pan-y; } .ndonors.zoomed { touch-action: none; } /* one finger scrolls the page until the web is zoomed in, then it pans */
   .nedge.web, .nedge.side { display: none; } .panel:not([hidden]) ~ .nedge.sheet { display: block; position: fixed; inset: auto 0 calc(var(--sheet) - 12px); z-index: 26; width: auto; height: 24px; cursor: row-resize; } .nedge.sheet::after { width: 44px; height: 4px; margin: 14px auto 0; background: var(--line-2); }
@@ -410,3 +411,10 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .ryears > div { display: flex; gap: 2px; margin-bottom: 4px; } .ryears i { box-sizing: border-box; flex: 1; height: 16px; border-radius: 3px; background: var(--wash); } .ryears i.off { background: none; border: 1.5px dashed var(--ink-3); } .ryears i.on { background: var(--accent); } .ryears i.on.in-part { border: 1.5px solid var(--accent); background: repeating-linear-gradient(135deg, var(--accent) 0 3px, transparent 3px 6px); } .ryears i.on.complete { background: var(--ok); } .rkey.ryears i { flex: none; width: 16px; }
 @media (max-width: 900px) { .rboard { grid-template-columns: minmax(0, 1fr); } .rside { display: none; } .rviews > ul > li { grid-template-columns: minmax(0, 1fr); } .ryears > div { max-width: 320px; } }
 @media (max-width: 760px) { .rtiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rgap > div { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+
+/* the views beside the main ones (v3more.ts) */
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; align-items: start; }
+.versus { display: grid; gap: 12px; } .box > .versus { margin-top: 12px; }
+.box.flush > header { margin: 0; }
+.versus .bar i { background: var(--ink, currentColor); } .versus .v1 i { opacity: .45; }
+blockquote { margin: 0 0 .75rem; padding-left: .9rem; border-left: 3px solid var(--line, currentColor); }

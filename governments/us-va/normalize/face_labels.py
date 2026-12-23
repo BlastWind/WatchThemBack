@@ -78,7 +78,7 @@ def unlabelled():
         name = CUT.get(k) or (d[1] if d else names[k])
         plain, full = " ".join(WORDS.sub(" ", name).split()), spelled(name)
         terms = "|".join(dict.fromkeys(t for t in (plain, full) if t))
-        rows.append({"id": k, "name": name, "what": "gave to campaigns in Virginia, 2024 to 2026", "terms": terms, "why": "tried before with no clear answer" if k in tried else "never judged"})
+        rows.append({"id": k, "name": name, "what": "gave to campaigns in Virginia, 2012 to 2026", "terms": terms, "why": "tried before with no clear answer" if k in tried else "never judged"})
         asked += [{"entity": k, "blank": "who", "query": q, "terms": terms} for q in ((f"what is {full}", f"{full} Virginia company union or association") if k in tried else (f"{full} about", f"{full} Virginia"))]
     write(D / "items.csv", ["id", "name", "what", "terms", "why"], rows)
     write(D / "work/queries.csv", E.QUERY_COLS, asked)
@@ -116,7 +116,7 @@ def items():
         name = names[k]
         plain = " ".join(WORDS.sub(" ", name).split())
         terms = main.terms(k) if k in known else [plain]
-        rows.append({"id": k, "name": name, "what": "gave to campaigns in Virginia, 2024 to 2026", "terms": "|".join(dict.fromkeys(terms)), "why": w})
+        rows.append({"id": k, "name": name, "what": "gave to campaigns in Virginia, 2012 to 2026", "terms": "|".join(dict.fromkeys(terms)), "why": w})
         leads[k] = {"urls": E.picks_for(main, k, main.leads.get(k, {}).get("urls", [])) if k in known else []}
         if k not in known:
             asked += [{"entity": k, "blank": "who", "query": q, "terms": "|".join(terms)} for q in (f"{name} about", f"{plain} Virginia political donor")]

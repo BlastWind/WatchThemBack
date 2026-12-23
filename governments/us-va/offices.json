@@ -5,7 +5,7 @@
       "powers": ["signs"],
       "does": "Every bill that passes both chambers goes to the Governor, who can sign it, veto it, or send it back with changes.",
       "source": "https://law.lis.virginia.gov/constitution/article5/section6/", "source_name": "Constitution of Virginia, Article V, Section 6",
-      "untracked": "We do not track executive orders, appointments or the budget yet."
+      "untracked": "We do not track appointments: the state publishes them as documents, not as a list we could read."
     },
     "Lieutenant Governor": {
       "powers": ["ties"],
@@ -17,7 +17,7 @@
       "powers": [],
       "does": "The Attorney General is the state's lawyer: the office handles its civil cases, writes legal opinions when certain officials ask for one, and prosecutes only the kinds of crime the law lists.",
       "source": "https://law.lis.virginia.gov/vacodefull/title2.2/chapter5/", "source_name": "Code of Virginia, Title 2.2, Chapter 5",
-      "untracked": "We do not track this office's cases and opinions yet."
+      "untracked": "Opinions and the office's own list of consumer cases are in the tabs. Other cases are not listed anywhere we found."
     }
   }
 }

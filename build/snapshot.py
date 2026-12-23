@@ -48,8 +48,7 @@ PRIVATE = re.compile(r"zip|address|phone|email|city|street", re.I)
 # Tables that may legitimately have 0 rows (2026 bills have no Code-section links published yet).
 ALLOW_EMPTY = {"bill_law"}
 RAW = {  # the raw files the database was built from, by checksum only (never published)
-    "us-va": ["data/samples/06_bill_text/2026_csv/*.csv", "data/samples/08_rosters/2026_csv/*.csv",
-              "data/samples/03_committee_votes/2026_csv/*.csv", "data/samples/01_contributions/raw/202[456]_*/*.csv",
+    "us-va": ["data/samples/14_lis_sessions/*/*.csv", "data/samples/01_contributions/raw/20*_*/*.csv",
               "data/samples/11_results/raw/*.json"],
 }
 TERMS = {"us-va": "Facts from Virginia's Legislative Information System (copies and a public database approved; the "

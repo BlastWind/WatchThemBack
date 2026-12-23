@@ -3,8 +3,11 @@
 Run by governments/us-va/normalize/build_db.py. The TypeScript server only serves these files; which end a vote moved toward is
 decided here, as part of the data build.
 """
-import json, re, shutil, sqlite3
+import json, re, shutil, sqlite3, sys
 from pathlib import Path
+
+sys.path.append(str(Path(__file__).resolve().parents[1] / "governments/us-va/normalize"))
+import lis  # noqa: E402
 
 APP = Path(__file__).resolve().parent.parent / "app"
 DB = APP / "trackva.db"
@@ -74,8 +77,12 @@ def by_number(n):
 
 
 def bill_sort(b):
-    prefix, digits = b["number"].split(" ")
-    return prefix, int(digits)
+    """'HB 19' before 'HB 20', and the latest regular session (its bills carry no year) before 'HB 19 (2025)', that before 2024's."""
+    prefix, digits, *year = b["number"].split(" ")
+    return -int(year[0].strip("()")) if year else -9999, prefix, int(digits)
+
+
+assert sorted(["HB 2 (2024)", "SB 1", "HB 20", "HB 9 (2025)", "HB 3"], key=lambda n: bill_sort({"number": n})) == ["HB 3", "HB 20", "SB 1", "HB 9 (2025)", "HB 2 (2024)"]
 
 
 SPLITS = {}  # roll call id -> {party letter: [yeas, nays]}; filled by load_splits
@@ -151,6 +158,8 @@ def api_directions(con, q):
 
 def api_meta(con, q):
     out = dict(con.execute("SELECT key, value FROM meta").fetchall())
+    held = {r[0] for r in con.execute("SELECT DISTINCT session FROM bill")}
+    out["sessions"] = [[s, n] for s, n in [*reversed(lis.SESSIONS.items()), (lis.FILED_BEFORE, "Carried over from 2022")] if s in held]
     out["basis"] = [r[0] for r in con.execute("SELECT DISTINCT basis FROM assignment ORDER BY basis")]
     return out
 
@@ -219,7 +228,7 @@ def api_topic(con, q):
     cast, in_committee = {}, {}  # (body, member) -> {bill: vote}; in_committee holds votes already read as votes on the bill
     # Stored order: floor votes, then committee votes in the order of the bill's history.
     marks = ",".join("?" * len(by_id)) or "NULL"  # a topic with no bills matches no roll call
-    for r in con.execute(f"SELECT r.* FROM roll_call r WHERE r.bill_id IN ({marks}) ORDER BY r.rowid", list(by_id)):
+    for r in con.execute(f"SELECT r.* FROM roll_call r WHERE r.bill_id IN ({marks}) AND r.stage != 'floor' ORDER BY r.rowid", list(by_id)):
         floor = r["stage"] == "final passage"
         if floor:
             by_id[r["bill_id"]]["votes"][r["body"]] = tally(r)
@@ -260,7 +269,7 @@ def api_member(con, q):
             "a.reason, r.id, r.yeas, r.nays, r.division, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, r.body, v.vote "
             "FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN bill b ON b.id = r.bill_id "
             "JOIN names n ON n.id = b.id AND n.valid_to IS NULL JOIN assignment a ON a.bill_id = b.id "
-            "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? ORDER BY t.id, r.rowid", (member["id"],)):
+            "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? AND r.stage != 'floor' ORDER BY t.id, r.rowid", (member["id"],)):
         t = topics.setdefault(r["topic_id"], {"id": r["topic_id"], "question": r["question"], "end_a": r["end_a"],
                                               "end_b": r["end_b"], "bills": {}})
         # One entry per bill: the member's final passage vote if there is one, and their committee votes on it
