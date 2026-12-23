@@ -397,7 +397,7 @@ export async function money(arg: string): Promise<View> {
     if (holds) elements.get(holds)?.focus({ preventScroll: true });
   }
   function size(): void {
-    const narrow = matchMedia('(max-width: 900px)').matches, room = { w: groups[0].grid.clientWidth, h: narrow ? Math.max(280, innerHeight * 0.44) : wall.clientHeight };
+    const narrow = matchMedia('(max-width: 900px)').matches, room = { w: groups[0].grid.getBoundingClientRect().width, /* not clientWidth: rounded up, it promises a face too many a row */ h: narrow ? Math.max(280, innerHeight * 0.44) : wall.clientHeight };
     const cell = fitCell(groups.filter(x => lostToo || x.body !== 'Lost').map(x => x.body === 'Lost' ? Math.min(FIRST_LOST, x.people.length) : x.people.length), room, narrow ? 5 : 28, c => c >= 30 ? 14 : 0);
     wall.style.setProperty('--cell', cell + 'px'); wall.classList.toggle('bare', cell < 30);
   }
