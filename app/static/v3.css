@@ -386,3 +386,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .wkey .none { display: flex; align-items: center; gap: 8px; margin-left: 10px; white-space: nowrap; }
 @media (max-width: 760px) { .wkey .none { margin-left: 0; } }
+.quarters { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(38px, 1fr); gap: 2px; margin: 0; padding: 12px 16px; overflow-x: auto; list-style: none; text-align: center; }
+.quarters li { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; position: relative; padding: 0; border: 0; } .quarters li > .mono { margin-top: auto; font-size: 11px; white-space: nowrap; }
+.quarters i { width: min(24px, 70%); min-height: 1px; border-radius: 4px 4px 0 0; background: var(--ink-3); } .quarters .stood i { background: var(--ink); }
+.quarters small { height: 48px; color: var(--ink-2); font-size: 11px; line-height: 16px; } .quarters small > * { display: block; height: 16px; } .quarters .same { visibility: hidden; } .quarters b { color: var(--ink); font-weight: 600; } /* one height, so the columns stand on one line */

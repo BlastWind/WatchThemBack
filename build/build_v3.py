@@ -314,7 +314,11 @@ def flows(web):
                 received: -1 for a group that does not report to Virginia, null where it does not apply
       small     {industry id: [donors, to members, to statewide, to ran, flow]}: those too small to be named, one total for each kind
       within    {industry id: dollars paid from one group of that kind to another}, which a kind's own totals leave out
-      owner     {network node id: donor id} where the two differ; industry, industries: as in web, for the donors added here"""
+      owner     {network node id: donor id} where the two differ; industry, industries: as in web, for the donors added here
+      years     [year, ...], each with a file of its own, v3-year-<year>.json: the same donors, with only what was given that year:
+                people [id], raised [dollars], to {donor id: [[index into people, dollars], ...]}, flow, small {industry id: [donors, to, flow]} and within
+                as above, edges [dollars for each edge of network/graph.json, in its order]
+    Returns that, and {year: its file}."""
     con = sqlite3.connect(build_db.DB)
     con.row_factory = sqlite3.Row
     members, name = {m: i for i, m in enumerate(web['members'])}, namer(con)
@@ -345,26 +349,30 @@ def flows(web):
     of_family = lambda d: {family[i] for i in (d, *(n['id'] for n in held[d])) if i in family}
 
     SMALL = 'small'  # people the filings or the network list only as one total
-    gave, flow, got, within = defaultdict(lambda: defaultdict(float)), defaultdict(lambda: [0.0] * 3), defaultdict(float), defaultdict(float)
-    for f, p, x in con.execute('SELECT funder_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2'):
-        if p in faces:
-            gave[SMALL if f == build_money.SMALL else f][faces[p]] += x
-    for r in con.execute('SELECT from_id, to_id, total FROM network_flow'):
-        a, b, x = nodes.get(r['from_id']), nodes[r['to_id']], r['total']
-        d, e = owner[a['id']] if a else SMALL, owner[b['id']]
-        if d == e or b['code'] in PROCESSORS or a and a['politician_id'] and a['politician_id'] == b['politician_id'] or a and of_family(d) & of_family(e):
-            continue
-        if b['ctype'] == 'referendum':
-            flow[d][2] += x
-        elif b['ctype'] in GROUPS:
-            flow[d][0] += x
-            got[e] += x
-            if (bucket(d) if a else 'people') == bucket(e):
-                within[bucket(e)] += x
-        elif b['politician_id'] not in faces:  # a candidate with no face here, or an inauguration
-            flow[d][1] += x
 
-    def received(d):
+    def tally(gifts, payments):
+        gave, flow, got, within = defaultdict(lambda: defaultdict(float)), defaultdict(lambda: [0.0] * 3), defaultdict(float), defaultdict(float)
+        for f, p, x in gifts:
+            if p in faces:
+                gave[SMALL if f == build_money.SMALL else f][faces[p]] += x
+        for from_id, to_id, x in payments:
+            a, b = nodes.get(from_id), nodes[to_id]
+            d, e = owner[a['id']] if a else SMALL, owner[b['id']]
+            if d == e or b['code'] in PROCESSORS or a and a['politician_id'] and a['politician_id'] == b['politician_id'] or a and of_family(d) & of_family(e):
+                continue
+            if b['ctype'] == 'referendum':
+                flow[d][2] += x
+            elif b['ctype'] in GROUPS:
+                flow[d][0] += x
+                got[e] += x
+                if (bucket(d) if a else 'people') == bucket(e):
+                    within[bucket(e)] += x
+            elif b['politician_id'] not in faces:  # a candidate with no face here, or an inauguration
+                flow[d][1] += x
+        return gave, flow, got, within
+    gave, flow, got, within = tally(con.execute('SELECT funder_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2'), con.execute('SELECT from_id, to_id, total FROM network_flow'))
+
+    def received(d, got=got):
         if kind(d) == 'individual' or any(n['ctype'] in ('candidate', 'referendum') for n in held[d]):
             return None
         return round(got[d]) if any(n['ctype'] in GROUPS and n['code'] for n in held[d]) else -1
@@ -393,9 +401,53 @@ def flows(web):
     assert abs(sum(pairs) - due) < 5000, (sum(pairs), due)
     assert abs(sum(f[0] for f in out.values()) + sum(w[0] for _, w in small.values()) - sum(got.values())) < 5000
     added = {d[0]: tag[d[0]] for d in donors if tag.get(d[0])}
-    return {'ran': ran, 'donors': donors, 'ran_to': ran_to, 'flow': out, 'within': {k: round(x) for k, x in within.items()}, 'owner': {i: d for i, d in owner.items() if i != d and d in out},
+
+    # One year at a time: whoever is named above is named here, so a donor keeps its name and place whatever the year.
+    graph, at = load('graph.json'), {who: i for i, who in enumerate(faces.values())}
+
+    def one_year(y):
+        gave, flow, got, within = tally(con.execute('SELECT funder_id, politician_id, SUM(amount) FROM contribution WHERE substr(date, 1, 4) = ? GROUP BY 1, 2', (y,)),
+                                        con.execute('SELECT from_id, to_id, total FROM network_flow_year WHERE year = ?', (y,)))
+        to = lambda t: sorted(([at[who], round(x)] for who, x in t.items() if round(x) > 0), key=lambda e: -e[1])
+        rest, count = defaultdict(lambda: [defaultdict(float), [0.0] * 4]), defaultdict(int)
+        for d in {*gave, *flow, *got} - {*out}:
+            k = 'people' if d == SMALL else bucket(d)
+            count[k] += d != SMALL
+            for who, x in gave[d].items():
+                rest[k][0][who] += x
+            rest[k][1] = [a + b for a, b in zip(rest[k][1], (*flow[d], got[d]))]
+        paid = {(a, b): x for a, b, x in con.execute('SELECT from_id, to_id, total FROM network_flow_year WHERE year = ?', (y,))}
+        sums = dict(con.execute('SELECT politician_id, SUM(amount) FROM contribution WHERE substr(date, 1, 4) = ? GROUP BY 1', (y,)))
+        ids = [n['id'] for n in graph['nodes']]
+        return {'people': list(faces), 'raised': [round(sums.get(p, 0)) for p in faces], 'to': {d: to(gave[d]) for d in out if d in gave and to(gave[d])},
+                'flow': {d: [*(round(x) for x in flow[d]), received(d, got)] for d in out if any(flow[d]) or got[d] or d in gave}, 'within': {k: round(x) for k, x in within.items()},
+                'small': {k: [count[k], to(t), [round(x) for x in w]] for k, (t, w) in rest.items()}, 'edges': [round(paid.get((ids[a], ids[b]), 0)) for a, b, *_ in graph['edges']]}
+    years = {y: one_year(y) for y, in con.execute('SELECT DISTINCT substr(date, 1, 4) FROM contribution ORDER BY 1').fetchall()}
+    # The years add up to the whole period, for each donor, politician and payment.
+    whole = {d: (sum(gave[d].values()), *flow[d], got[d]) for d in out}
+    for d, all_ in whole.items():
+        of = [(sum(x for _, x in f['to'].get(d, [])), *f['flow'].get(d, [0, 0, 0, 0])[:3], max(0, f['flow'].get(d, [0, 0, 0, 0])[3] or 0)) for f in years.values()]
+        assert all(abs(sum(v[i] for v in of) - (all_[i] if i < 4 or received(d) not in (None, -1) else 0)) <= 5 + 2 * len(gave[d]) for i in range(5)), (d, all_, of)
+    for i, p in enumerate(faces):
+        assert abs(sum(f['raised'][i] for f in years.values()) - sum(x for t in gave.values() for w, x in t.items() if w == faces[p])) <= 5, p
+    for i, e in enumerate(graph['edges']):
+        assert abs(sum(f['edges'][i] for f in years.values()) - e[2]) <= 3, e
+    for k, (t, w) in small.items():
+        assert abs(sum(sum(x for _, x in f['small'][k][1]) + sum(f['small'][k][2]) for f in years.values() if k in f['small']) - sum(t.values()) - sum(w)) <= 5 + 2 * len(t), k
+    return {'years': list(years), 'ran': ran, 'donors': donors, 'ran_to': ran_to, 'flow': out, 'within': {k: round(x) for k, x in within.items()}, 'owner': {i: d for i, d in owner.items() if i != d and d in out},
             'small': {k: [count[k], side(t, 'm'), side(t, 's'), side(t, 'r'), [round(x) for x in w]] for k, (t, w) in small.items()},
-            'industry': added, 'industries': {i: industries[i] for i in {*added.values(), *(k for k in small if k in industries)}}}
+            'industry': added, 'industries': {i: industries[i] for i in {*added.values(), *(k for k in small if k in industries)}}}, years
+
+
+def quarters():
+    """{first: 'YYYY-Q', of: {politician id: [dollars in each quarter from there on]}}: when each politician's money came in."""
+    con = sqlite3.connect(build_db.DB)
+    place = lambda d: int(d[:4]) * 4 + (int(d[5:7]) - 1) // 3
+    first, last = (place(d) for d in con.execute('SELECT MIN(date), MAX(date) FROM contribution').fetchone())
+    of = defaultdict(lambda: [0.0] * (last - first + 1))
+    for p, month, x in con.execute('SELECT politician_id, substr(date, 1, 7), SUM(amount) FROM contribution GROUP BY 1, 2'):
+        of[p][place(month) - first] += x
+    return {'first': f'{first // 4}-{first % 4 + 1}', 'of': {p: [round(x) for x in xs] for p, xs in of.items()}}
 
 
 if __name__ == '__main__':
@@ -410,11 +462,11 @@ if __name__ == '__main__':
     for k, b in bills.items():
         json.dump({f: v for f, v in b.items() if f != 'id'}, open(os.path.join(D, 'v3', 'bill', k + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
     web, coms, pols = gifts(), committees(), politicians()
-    more = flows(web)
+    more, years = flows(web)
     pics = pictures()
     assert all(c in coms for b in bills.values() for c in b['referred'])
     assert all(t > 0 for to in web['gifts'].values() for _, t in to[:1])
-    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-offices.json', offices()), ('v3-pictures.json', pics)):
+    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-offices.json', offices()), ('v3-pictures.json', pics), ('v3-quarters.json', quarters()), *((f'v3-year-{y}.json', f) for y, f in years.items())):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     pack.pack('us-va')

@@ -313,3 +313,20 @@ if one("SELECT COUNT(*) FROM sqlite_master WHERE name = 'politician'"):
     assert one("SELECT COUNT(*) FROM candidacy WHERE election_id NOT IN (SELECT id FROM election)") == 0
     assert one("SELECT COUNT(*) FROM election WHERE office_id NOT IN (SELECT id FROM office)") == 0
     print("politicians:", one("SELECT COUNT(*) FROM politician"), "in", one("SELECT COUNT(*) FROM election"), "elections")
+
+# Years: the list of governments states the months the money covers, and each year's file holds what the database holds.
+import datetime  # noqa: E402
+_lo, _hi = one("SELECT MIN(date) || ' ' || MAX(date) FROM contribution").split()
+_month = lambda d: datetime.date.fromisoformat(d).strftime("%b %Y")
+_gov = next(g for g in json.loads((app / "static/governments.json").read_text())["governments"] if g["id"] == "us-va")
+assert _gov["money"] == f"{_month(_lo)} – {_month(_hi)}", _gov["money"]
+_years = json.loads((server.OUT / "v3-flows.json").read_text())["years"]
+assert _years == [str(y) for y in range(int(_lo[:4]), int(_hi[:4]) + 1)]
+for _y in _years:
+    _f = json.loads((server.OUT / f"v3-year-{_y}.json").read_text())
+    _raised = dict(zip(_f["people"], _f["raised"]))
+    _due = one("SELECT SUM(amount) FROM contribution WHERE politician_id = 'va-member-S0102' AND substr(date, 1, 4) = '" + _y + "'") or 0
+    assert abs(_raised.get("va-member-S0102", 0) - _due) < 1, (_y, _due)
+    assert abs(sum(x for to in _f["to"].values() for _, x in to) + sum(x for _, to, _w in _f["small"].values() for _, x in to) - sum(_f["raised"])) < 5000, _y
+_q = json.loads((server.OUT / "v3-quarters.json").read_text())
+assert abs(sum(map(sum, _q["of"].values())) - one("SELECT SUM(amount) FROM contribution")) < 5000

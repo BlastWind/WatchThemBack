@@ -46,7 +46,7 @@ export type Committees = Record<string, [name: string, body: Body, parent: strin
 export interface FunderPage { id: string; name: string; kind: string; industry: { id: string; name: string; behind: string; source: string } | null; about?: { text: string; source: string; decided_by: string } | null; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 export type View = { title: string; body: Kid; wide?: boolean };
 /** One government the site has data for (static/governments.json). */
-export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; download: string }
+export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; /** the months its money covers */ money: string; download: string }
 
 /** A picture that does not come from the legislature's member list (v3-pictures.json): a politician's portrait or an organisation's own logo.
  *  `credit` and `licence` are blank for a logo. */
@@ -255,6 +255,11 @@ export function seg<T extends string>(name: string, options: [T, string][], curr
     h('button', { type: 'button', 'aria-pressed': String(v === current), onclick: () => pick(v) }, text)));
 }
 export const box = (heading: Kid, ...kids: Kid[]): HTMLElement => h('section', { class: 'box' }, heading ? h('header', null, heading) : null, kids);
+const month = (date: string): string => new Date(date.slice(0, 7) + '-01T00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+/** 'Jan 2024 – Dec 2026': the months the money covers, said beside every total. The votes cover one session. */
+export const moneyDates = (): string => month(db.site.period.from) + ' – ' + month(db.site.period.to);
+/** The money is dated from later than the campaign that won someone their seat (missedWin). */
+export const missedNote = (cycle: string | null): Kid => cycle ? h('p', { class: 'sub' }, 'Not included: the campaign that elected them in ' + month(cycle) + '. Our money data starts in ' + month(db.site.period.from) + '.') : null;
 export const sourceVotes = (): HTMLElement => h('p', { class: 'source' }, 'Votes: roll calls of the ' + db.meta.session + ', from the ', out(db.meta.source_url, db.meta.source_name), ', retrieved ' + db.meta.retrieved + '.');
 // shortcut: names Virginia's money source; move it into each government's meta.json when a second government has money.
 export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out('https://apps.elections.virginia.gov/SBE_CSV/CF/', 'Virginia Department of Elections'),

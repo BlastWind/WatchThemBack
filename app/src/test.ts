@@ -6,7 +6,7 @@ import { countAt, cutWords, DEFAULTS, reaches, readSettings } from './v3settings
 import { checkAnswer, Item } from './decide';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
-import { latest, partyOf, politiciansOf, standing, shareFrom, statewideNow, SeatDTO } from './v3people';
+import { latest, missedWin, partyOf, politiciansOf, standing, shareFrom, statewideNow, SeatDTO } from './v3people';
 import { byName, fitCell, nest, pack } from './v3flow';
 
 (async () => {
@@ -51,6 +51,8 @@ import { byName, fitCell, nest, pack } from './v3flow';
   assert.deepEqual([...folk.keys()], ['g', 'x', 'old', 'm', 'out', 'new']); assert.deepEqual([...statewideNow(seats)], [['g', 'Governor']]);
   assert.deepEqual([stand('g', true), stand('x'), stand('x', true), stand('old'), stand('m'), stand('out'), stand('new')], ['office', 'lost', 'office', 'other', 'other', 'lost', 'other']);
   assert.deepEqual(['D', 'Democratic', 'Republican', 'Independent', 'Green', ''].map(partyOf), ['D', 'D', 'R', 'I', 'Green', '']);
+  const ran2 = (...cycles: [string, string][]) => ({ ...folk.get('g')!, runs: cycles.map(([cycle, result]) => ({ ...folk.get('g')!.runs[0], cycle, result })) });
+  assert.equal(missedWin(ran2(['2023-11', 'won'], ['2027-11', 'election not held yet']), '2024-01-01'), '2023-11'); assert.equal(missedWin(ran2(['2023-11', 'won'], ['2025-01', 'won']), '2024-01-01'), null); assert.equal(missedWin(ran2(['2023-11', 'lost']), '2024-01-01'), null);
   assert.deepEqual([latest(folk.get('out')!).cycle, latest(folk.get('new')!).cycle], ['2025-11', '2027-11']);
 
   // Packs: the page and build/pack.py agree on where an id is (FNV-1a's published value for "a").

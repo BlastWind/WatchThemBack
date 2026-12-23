@@ -2,11 +2,11 @@
 // what it gave them and makes the bubbles it paid glow; pointing at a politician makes the bubbles that gave to them glow. A kind of donor opens into its donors.
 // A bubble is sized by its own payments, one step only: never by a donor's dollars traced through a committee. Where bubbles and faces go: v3flow.ts.
 import type * as MotionLib from 'motion';
-import { h, flat, likeness, photoCredit, db, get, entry, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, evidence, seg, tabs, funderHref,
+import { h, flat, likeness, photoCredit, db, get, entry, news, newsList, usd, usdK, pct, num, plural, cap, missedNote, moneyDates, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, evidence, seg, tabs, funderHref,
   govHref, memberHref, politicianHref, moneyHref, sourceVotes, safeUrl, day, related, type Claim, type Dir, type Evidence, type FunderPage, type Kid, type Member, type View } from './v3lib.js';
 import { network, nameBox, kindOf, sourcePayments, type NodePage, type Row as PaidRow } from './v3net.js';
-import { partyOf } from './v3people.js';
-import { resolveNodes, siblings, type Dollars, type GraphNode, type Net, type NodeId } from './v3graph.js';
+import { missedWin, partyOf, politiciansOf, type SeatDTO } from './v3people.js';
+import { resolveNodes, siblings, type Dollars, type GraphEdge, type GraphNode, type Net, type NodeId } from './v3graph.js';
 import { cutWords, prefs } from './v3settings.js';
 import { addUp, byName, fitCell, nest, type Circle, type Key, type MemberId } from './v3flow.js';
 
@@ -26,7 +26,6 @@ type Donor = [id: NodeId, name: string, kind: string];
 /** What a click opens. */
 type Entity = { tag: 'member'; m: Member } | { tag: 'statewide'; p: Statewide } | { tag: 'name'; id: NodeId; name: string } | { tag: 'industry'; id: IndustryId; name: string };
 const INDUSTRY = 'industry-';
-const since = (): string => 'since ' + db.site.period.from.slice(0, 4);
 
 // ---- the donors by industry ----
 const OTHER: Record<string, [IndustryId, string]> = { individual: ['people', 'People'], 'political committee': ['committees', 'Political committees'] };
@@ -47,8 +46,10 @@ const SMALL = 'small', PEOPLE: IndustryId = 'people';
 type Paid = [groups: Dollars, campaigns: Dollars, ballot: Dollars, received: Dollars | null];
 type Pairs = [number, Dollars][];
 /** build/build_v3.py, flows(): what this page needs beyond v3-gifts. */
-interface FlowsDTO { ran: [...StatewideDTO, Exclude<Place, 'Statewide'>][]; donors: [NodeId, string, string, Pairs, Pairs, Pairs][]; ran_to: Record<NodeId, Pairs>; flow: Record<NodeId, Paid>; within: Record<IndustryId, Dollars>; owner: Record<NodeId, NodeId>;
+interface FlowsDTO { years?: string[]; ran: [...StatewideDTO, Exclude<Place, 'Statewide'>][]; donors: [NodeId, string, string, Pairs, Pairs, Pairs][]; ran_to: Record<NodeId, Pairs>; flow: Record<NodeId, Paid>; within: Record<IndustryId, Dollars>; owner: Record<NodeId, NodeId>;
   small: Record<IndustryId, [donors: number, gifts: Pairs, gave: Pairs, ran: Pairs, flow: Paid]>; industry: Record<NodeId, IndustryId>; industries: Record<IndustryId, string> }
+/** v3-year-<year>.json: what the same donors gave in one year. `edges`: dollars for each edge of the graph, in its order. */
+interface YearDTO { people: MemberId[]; raised: Dollars[]; to: Record<NodeId, Pairs>; flow: Record<NodeId, Paid>; small: Record<IndustryId, [donors: number, to: Pairs, flow: Paid]>; within: Record<IndustryId, Dollars>; edges: Dollars[] }
 /** The committees whose gifts an older merge still counts under a funder's id (data/money/join_names/METHOD.md). */
 type Counted = Record<NodeId, { id: NodeId; name: string }[]>;
 // ---- names and faces ----
@@ -99,12 +100,12 @@ function votesOf(to: [Member, Dollars][]): Kid {
 
 const committeesOf = (): Promise<Counted> => get<Counted>('network/funded_by').catch(() => ({}));
 async function memberProfile(m: Member, open: (e: Entity) => void): Promise<Kid> {
-  const said = (await news())[m.id] || [];
+  const said = (await news())[m.id] || [], run = politiciansOf(await get<SeatDTO[]>('v3-politicians').catch(() => [])).find(p => p.id === m.id || p.member === m.id);
   // Where the votes sit furthest from the average member: the topics that say most about this one.
   const lean = db.site.directions.flatMap((d, i) => { const v = db.usable[i] ? share(m, i) : null, all = shares(i, () => true); return v == null ? [] : [{ d, v, base: all.reduce((a, b) => a + b, 0) / all.length }]; })
     .sort((a, b) => Math.abs(b.v - b.base) - Math.abs(a.v - a.base)).slice(0, 5);
   return [h('header', { class: 'phead' }, face(m, { link: false }), h('div', null, h('h2', null, title(m)), h('p', null, partyChip(m)), photoCredit(m))),
-    h('p', { class: 'big mono' }, m.raised == null ? 'No total' : usd(m.raised)), h('p', { class: 'sub' }, m.raised == null ? 'We matched no campaign committee to this member. That is a gap in our matching.' : 'raised ' + since()),
+    h('p', { class: 'big mono' }, m.raised == null ? 'No total' : usd(m.raised)), h('p', { class: 'sub' }, m.raised == null ? 'We matched no campaign committee to this member. That is a gap in our matching.' : 'raised ' + moneyDates()), run && !m.left && m.raised != null ? missedNote(missedWin(run, db.site.period.from)) : null,
     h('p', { class: 'acts' }, h('a', { class: 'btn', href: memberHref(m) }, 'Full record')),
     m.kinds && m.raised ? kindsBar(m.kinds, m.raised) : null, list('Largest donors', m.top.map(([id, name, x]) => ({ id, name, total: x })), open),
     lean.length ? [h('h3', null, 'How they vote'), h('p', { class: 'sub' }, 'The topics where they sit furthest from the average member. The dot is this member, the ring is all members.' + (m.compared ? ' They broke with their party on ' + m.breaks + ' of the ' + num(m.compared) + ' final votes where ' + cutWords(prefs.now.cut) + ' of it voted one way.' : '')),
@@ -117,7 +118,7 @@ async function statewideProfile(p: Statewide, net: Net, open: (e: Entity) => voi
   const words = (s: string): string[] => s.toLowerCase().split(/\s+/), [a, z] = [words(p.name)[0], words(p.name).at(-1)], twin = db.site.members.find(m => m.id !== p.id && words(m.name)[0] === a && words(m.name).at(-1) === z);
   const acts = Object.entries(p.acts).sort((x, y) => y[1] - x[1]);
   return [h('header', { class: 'phead' }, portrait(p), h('div', null, h('h2', null, p.name), h('p', null, h('span', { class: 'pchip p' + p.party }, partyWord(p.party)), ' ' + ranFor(p)), photoCredit(db.member.get(p.id) || p))),
-    h('p', { class: 'big mono' }, usd(p.raised)), h('p', { class: 'sub' }, 'raised ' + since() + ' by their campaigns'),
+    h('p', { class: 'big mono' }, usd(p.raised)), h('p', { class: 'sub' }, 'raised ' + moneyDates() + ' by their campaigns'),
     h('p', { class: 'acts' }, h('a', { class: 'btn', href: politicianHref(p.id) }, 'Full record')),
     nodes.length ? null : h('p', { class: 'sub' }, 'No payment pair of ' + usd(net.graph.floor) + ' or more, so there is no list of payments here.'),
     twin ? h('p', { class: 'sub' }, 'The wall also shows ', h('button', { type: 'button', class: 'as-link', onclick: () => open({ tag: 'member', m: twin }) }, title(twin)), ', a member of the same name, with the money of the legislative campaign. We have not joined the two records yet.') : null,
@@ -183,9 +184,9 @@ export async function funderPage(id: NodeId, tab: string): Promise<View> {
   return { title: name, body: [h('nav', { class: 'crumbs', 'aria-label': 'You are here' }, link(moneyHref(), 'Money web'), h('span', { 'aria-hidden': 'true' }, '/'), h('b', { 'aria-current': 'page' }, name)),
     h('div', { class: 'profile' }, col, h('div', { class: 'main' }, tabs(funderHref(id), now[0], views.map(([to, text, count]) => count == null ? [to, text] : [to, text, count])), now[3]()))] };
 }
-const industryProfile = (id: IndustryId, name: string, donors: number, x: Sums, byParty: [string, Dollars][]): Kid => {
+const industryProfile = (id: IndustryId, name: string, donors: number, x: Sums, byParty: [string, Dollars][], when: string): Kid => {
   const line = (what: string, amount: Dollars): Kid => amount > 0 ? h('li', { class: 'line' }, what, h('span', { class: 'mono' }, usd(amount))) : null;
-  return [h('header', { class: 'phead' }, mark(name), h('div', null, h('h2', null, name), h('p', null, plural(donors, 'donor')))), h('p', { class: 'big mono' }, usd(measured(x, 'all'))), h('p', { class: 'sub' }, 'given ' + since() + ', leaving out what these donors paid each other.'),
+  return [h('header', { class: 'phead' }, mark(name), h('div', null, h('h2', null, name), h('p', null, plural(donors, 'donor')))), h('p', { class: 'big mono' }, usd(measured(x, 'all'))), h('p', { class: 'sub' }, 'given ' + when + ', leaving out what these donors paid each other.'),
     h('ul', { class: 'plain' }, line('To politicians shown here', x.politicians), line('To PACs and parties', x.groups), line('To other campaigns', x.campaigns), line('To ballot measures, not in the total', x.ballot), line('Received, where reported to Virginia', x.received || 0)),
     byParty.length ? h('h3', null, 'To politicians, by party') : null, h('ul', { class: 'recips' }, byParty.map(([p, x]) => h('li', null, h('span', { class: 'grow' }, h('span', { class: 'line' }, partyWord(p) + 's', h('span', { class: 'mono' }, usd(x))), bar(x, byParty[0][1], 'p' + p))))),
     h('p', { class: 'sub' }, id === NONE[0] ? 'We found no page that says what these donors are.' : id in { people: 1, committees: 1 } ? 'Grouped by how the state files them.' : 'Labelled by what each group openly is, not by who funds it. Two AI raters agreed or the site\'s editor decided; most labels have not been checked by a person.')];
@@ -214,8 +215,9 @@ const smallKey = (kind: IndustryId): Key => SMALL + ':' + kind; // donors who ar
 const FIRST_LOST = 20; // of those who lost, until the reader asks for all
 const FIRST_KINDS = 12, FIRST = 12, MORE = 15, HOLD = 220; // HOLD: ms before the page returns to rest once nothing is pointed at
 
-/** The donors by kind, each with whom it paid. A kind's own totals leave out what its donors paid each other. */
-function donorsByKind(g: GiftsDTO, more: FlowsDTO, wide: Statewide[], net: Net): Kind[] {
+/** The donors by kind, each with whom it paid, over the whole period or in one year. A kind's own totals leave out what its donors paid each other. */
+function donorsByKind(g: GiftsDTO, more: FlowsDTO, wide: Statewide[], net: Net, year?: YearDTO): Kind[] {
+  const inYear = year && new Map(net.graph.edges.map((e, i) => [e, year.edges[i]])), paidOn = (e: GraphEdge): Dollars => inYear ? inYear.get(e) || 0 : e[2], toIn = (list: Pairs = []): Map<MemberId, Dollars> => new Map(list.map(([i, x]) => [year!.people[i], x]));
   const ran = new Map(wide.map(p => [p.id, p])), place = (list: Pairs = []): [MemberId, Dollars][] => list.map(([i, x]) => [more.ran[i][0], x]);
   const all = new Map<NodeId, Donor>([...db.site.funders.map((f): Donor => [f[0], f[1], f[2]]), ...(g.extra || []), ...more.donors.map((d): Donor => [d[0], d[1], d[2]])].filter(d => more.flow[d[0]]).map(d => [d[0], d]));
   const added = new Map(more.donors.map(d => [d[0], d[5]])), named = { ...g, industries: { ...g.industries, ...more.industries }, industry: { ...g.industry, ...more.industry }, gifts: { ...g.gifts, ...Object.fromEntries(more.donors.map(d => [d[0], d[3]])) }, gave: { ...g.gave, ...Object.fromEntries(more.donors.map(d => [d[0], d[4]])) } };
@@ -225,13 +227,14 @@ function donorsByKind(g: GiftsDTO, more: FlowsDTO, wide: Statewide[], net: Net):
   owner.forEach((id, i) => { if (id) nodesOf.set(id, [...(nodesOf.get(id) || []), i]); });
   const apart = net.graph.nodes.map(n => n.ctype === 'referendum' || db.member.has(n.member_id) || ran.has(n.politician_id)); // ballot measures are left out; money to a campaign with a face already shows on it
   const givers = [...all.values()].map((d): Giver => {
-    const [kind, kindName] = industryOf(named, d), to = toOf(named, d, added.get(d[0]) || more.ran_to[d[0]]), edges = (nodesOf.get(d[0]) || []).flatMap(i => [...net.paid[i].values()]).filter(e => owner[e[1]] && owner[e[1]] !== d[0] && !apart[e[1]]);
-    return { id: d[0], name: d[1], kind, kindName, to, paid: addUp(edges.map(e => [owner[e[1]], e[2]])), sums: sumsOf(to, more.flow[d[0]]) };
+    const [kind, kindName] = industryOf(named, d), to = year ? toIn(year.to[d[0]]) : toOf(named, d, added.get(d[0]) || more.ran_to[d[0]]), edges = (nodesOf.get(d[0]) || []).flatMap(i => [...net.paid[i].values()]).filter(e => owner[e[1]] && owner[e[1]] !== d[0] && !apart[e[1]] && paidOn(e) > 0);
+    return { id: d[0], name: d[1], kind, kindName, to, paid: addUp(edges.map(e => [owner[e[1]], paidOn(e)])), sums: sumsOf(to, year ? year.flow[d[0]] || [0, 0, 0, null] : more.flow[d[0]]) };
   });
   const by = givers.reduce((m, d) => m.set(d.kind, [...(m.get(d.kind) || []), d]), new Map<IndustryId, Giver[]>());
   return [...by].map(([id, ds]): Kind => {
-    const rest = more.small[id], to = rest && toOf({ ...g, gifts: { [SMALL]: rest[1] }, gave: { [SMALL]: rest[2] } }, [SMALL, '', ''], rest[3]), small = rest && { donors: rest[0], to: to!, sums: sumsOf(to!, rest[4]) };
-    const one = together([...ds.map(d => d.sums), ...(small ? [small.sums] : [])]), inside = more.within[id] || 0;
+    const rest = more.small[id], then = year?.small[id], to = year ? toIn(then?.[1]) : rest && toOf({ ...g, gifts: { [SMALL]: rest[1] }, gave: { [SMALL]: rest[2] } }, [SMALL, '', ''], rest[3]);
+    const small = year ? then && { donors: then[0], to: to!, sums: sumsOf(to!, then[2]) } : rest && { donors: rest[0], to: to!, sums: sumsOf(to!, rest[4]) };
+    const one = together([...ds.map(d => d.sums), ...(small ? [small.sums] : [])]), inside = (year || more).within[id] || 0;
     return { id, name: ds[0].kindName, to: addUp([...ds.flatMap(d => [...d.to]), ...(small?.to || [])]), givers: ds, small, sums: { ...one, groups: one.groups - inside, received: one.received == null || id === PEOPLE ? null : Math.max(0, one.received - inside) } };
   });
 }
@@ -265,9 +268,11 @@ function edge(id: Edge, at: (e: PointerEvent) => number, grows: 1 | -1, show: ()
 export async function money(arg: string): Promise<View> {
   const [net, g, more, counted, lib] = await Promise.all([network(), loadGifts(), get<FlowsDTO>('v3-flows').catch(() => null), committeesOf(), loadMotion()]);
   if (!net || !more) return { title: 'Money web', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'Money web'), h('p', { class: 'lede' }, 'The payments between committees have not been built for this government yet, or could not be loaded.')) };
-  const wide = [...statewideOf(g), ...more.ran.map(([id, name, party, raised, runs, acts, place]) => statewide([id, name, party, raised, runs, acts], place))], people = everyone(wide), person = new Map(people.map(p => [p.id, p])), kinds = donorsByKind(g, more, wide, net), givers = new Map(kinds.flatMap(k => k.givers).map(d => [d.id, d]));
+  const wide = [...statewideOf(g), ...more.ran.map(([id, name, party, raised, runs, acts, place]) => statewide([id, name, party, raised, runs, acts], place))], people = everyone(wide), person = new Map(people.map(p => [p.id, p])), byId = (ks: Kind[]): Map<NodeId, Giver> => new Map(ks.flatMap(k => k.givers).map(d => [d.id, d])), always = donorsByKind(g, more, wide, net), ever = byId(always);
+  let year = '', kinds = always, givers = ever, raised = new Map(people.map(p => [p.id, p.raised || 0])); // '' is the whole period
+  const inYear = (): string => year && ' in ' + year;
   const personOf: PersonOf = id => { const n = net.graph.nodes[net.byId.get(id) ?? -1]; return n && (person.get(n.politician_id) || db.member.get(n.member_id)); };
-  const placeOf = (p: Person): Place => p.body === 'Statewide' ? p.place : p.body, raised = new Map(people.map(p => [p.id, p.raised || 0])), still = matchMedia('(prefers-reduced-motion: reduce)');
+  const placeOf = (p: Person): Place => p.body === 'Statewide' ? p.place : p.body, still = matchMedia('(prefers-reduced-motion: reduce)');
   let order: Order = 'money', by: Measure = 'all', ranked = rankBy(kinds, by), lostToo = true, allLost = false, pin: Key = '', hover: Key = '', shownKinds = FIRST_KINDS, timer = 0, quiet = 0;
   const opened = new Map<IndustryId, number>(); // how many donors each opened kind shows
 
@@ -318,6 +323,20 @@ export async function money(arg: string): Promise<View> {
     if (only && lost.some(p => pin === faceKey(p.id))) choose('');
     size(); paint();
   }
+  const years = more.years || [], yearPick = choice<string>('Money given in', [['', moneyDates()], ...years.map((y): [string, string] => [y, y === db.site.period.to.slice(0, 4) && !db.site.period.to.endsWith('12-31') ? y + ' so far' : y])], year, v => { void showYear(v); });
+  let picked = 0;
+  /** Everything on the page for one year, or for the whole period. */
+  async function showYear(y: string): Promise<void> {
+    const mine = ++picked, only = y ? await get<YearDTO>('v3-year-' + y).catch(() => null) : undefined;
+    if (mine !== picked) return; // another was picked while this one loaded
+    if (only === null) { yearPick.set(year); status.textContent = y + ' could not be loaded.'; return; }
+    year = y; kinds = only ? donorsByKind(g, more!, wide, net!, only) : always; givers = only ? byId(kinds) : ever; ranked = rankBy(kinds, by);
+    const at = only && new Map(only.people.map((id, i) => [id, only.raised[i]])); raised = new Map(people.map(p => [p.id, (at ? at.get(p.id) : p.raised) || 0]));
+    if (!seenPinned()) { pin = ''; panel.hidden = true; turn++; }
+    draw(); refit(); settle();
+    if (pin.startsWith('k:') && !panel.hidden) profile(focusOf(pin).entity!); // a kind's profile follows the year; a name's covers the whole period, and says so
+    status.textContent = 'Showing money given ' + (y ? 'in ' + y : moneyDates()) + '.';
+  }
   function sizeBy(v: Measure): void { by = v; ranked = rankBy(kinds, v); sizer.set(v); if (!seenPinned()) { pin = ''; panel.hidden = true; turn++; } draw(); refit(); settle(); }
   const elements = new Map<Key, HTMLElement>();
   let drawn = new Map<Key, Bubble>(), circles = new Map<Key, Circle>();
@@ -329,7 +348,7 @@ export async function money(arg: string): Promise<View> {
       const from = [...givers.values()].filter(d => d.to.has(p.id)), seen = (d: Giver): Key => measured(d.sums, by) > 0 ? at(d) : '', gave = addUp([...from.map((d): [Key, Dollars] => [seen(d), d.to.get(p.id)!]), ...ranked.filter(k => k.small?.to.has(p.id)).map((k): [Key, Dollars] => [opened.has(k.id) ? smallKey(k.id) : at({ id: '', kind: k.id }), k.small!.to.get(p.id)!])]);
       gave.delete(''); // donors the size switch leaves out
       const best = from.sort((x, y) => y.to.get(p.id)! - x.to.get(p.id)!)[0];
-      return { name: nameOf(p), text: `raised ${usdK(p.raised || 0)}. ` + (best ? `Largest donor: ${best.name}, ${usdK(best.to.get(p.id)!)}. The bubbles marked Gave paid them.` : 'None of the named donors gave to them.'), faces: null, bubbles: gave, word: 'Gave', entity: entityFor(p) };
+      return { name: nameOf(p), text: `raised ${usdK(raised.get(p.id) || 0)}${inYear()}. ` + (best ? `Largest donor: ${best.name}, ${usdK(best.to.get(p.id)!)}. The bubbles marked Gave paid them.` : 'None of the named donors gave to them.'), faces: null, bubbles: gave, word: 'Gave', entity: entityFor(p) };
     }
     if (!b) return { name: '', text: '', faces: null, bubbles: new Map(), word: 'Received', entity: null };
     const own = new Set(b.group.map(d => d.id)), paid = addUp(b.group.flatMap(d => [...d.paid]).filter(([to]) => !own.has(to) && measured(givers.get(to)!.sums, by) > 0).map(([to, x]): [Key, Dollars] => [at(givers.get(to)!), x]));
@@ -342,7 +361,7 @@ export async function money(arg: string): Promise<View> {
     const x = b.sums, all = measured(x, 'all'), who = plural([...b.to.keys()].filter(id => lostToo || placeOf(person.get(id)!) !== 'Lost').length, 'politician') + (lostToo ? '' : ' in office');
     const parts = [x.politicians > 0 ? `${usdK(x.politicians)} to ${lostToo ? who : 'politicians, ' + who + ' among them'}` : '', x.groups > 0 ? `${usdK(x.groups)} to groups` : '', x.campaigns > 0 ? `${usdK(x.campaigns)} to other campaigns` : ''].filter(Boolean);
     const list = parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts.at(-1) : parts[0];
-    return [all > 0 ? parts.length > 1 ? `gave ${usdK(all)}: ${list}.` : `gave ${list}.` : x.ballot > 0 ? '' : 'gave nothing we found.', x.ballot > 0 ? all > 0 ? `Also ${usdK(x.ballot)} to ballot measures, not in its size.` : `gave ${usdK(x.ballot)}, only to ballot measures, which are not in its size.` : '',
+    return [all > 0 ? parts.length > 1 ? `gave ${usdK(all)}${inYear()}: ${list}.` : `gave ${list}${inYear()}.` : x.ballot > 0 ? '' : `gave nothing we found${inYear()}.`, x.ballot > 0 ? all > 0 ? `Also ${usdK(x.ballot)} to ballot measures, not in its size.` : `gave ${usdK(x.ballot)}${inYear()}, only to ballot measures, which are not in its size.` : '',
       x.received == null ? '' : x.received === 0 ? 'No money in from others found.' : x.received < 0 ? `What ${they.toLowerCase()} received is not reported to Virginia.` : `Received ${usdK(x.received)}.`, b.small ? `${they} are ${plural(b.small.donors, 'donor')}, each too small to name.` : ''].filter(Boolean).join(' ');
   }
   const byRank = (amounts: Map<MemberId, Dollars>) => (a: Person, b: Person): number => (order === 'money' ? (amounts.get(b.id) || 0) - (amounts.get(a.id) || 0) || (raised.get(b.id) || 0) - (raised.get(a.id) || 0) : 0) || surname(a).localeCompare(surname(b)) || a.name.localeCompare(b.name);
@@ -353,8 +372,8 @@ export async function money(arg: string): Promise<View> {
     for (const [id, el] of cells) {
       const p = person.get(id)!, x = amounts.get(id) || 0;
       el.classList.toggle('lit', me ? id === me : x > 0); el.classList.toggle('me', id === me); el.setAttribute('aria-pressed', String(pin === faceKey(id)));
-      const text = x ? usdK(x) : f.faces ? '–' : 'no total';
-      el.lastElementChild!.replaceChildren(...flat(order === 'name' ? [h('span', null, surname(p)), text] : text)); el.title = `${nameOf(p)} (${p.party}): ${f.faces ? (x ? usdK(x) + ' from ' + f.name : 'nothing found from ' + f.name) : x ? usdK(x) + ' raised' : 'no total'}`; el.setAttribute('aria-label', el.title);
+      const text = x ? usdK(x) : f.faces || year ? '–' : 'no total';
+      el.lastElementChild!.replaceChildren(...flat(order === 'name' ? [h('span', null, surname(p)), text] : text)); el.title = `${nameOf(p)} (${p.party}): ${f.faces ? (x ? usdK(x) + ' from ' + f.name : 'nothing found from ' + f.name) : x ? usdK(x) + ' raised' + inYear() : year ? 'nothing found' + inYear() : 'no total'}`; el.setAttribute('aria-label', el.title);
     }
     const held = new Set(drawn.get(key)?.inside?.map(b => b.key));
     field.classList.toggle('aimed', !!key);
@@ -403,7 +422,7 @@ export async function money(arg: string): Promise<View> {
     if (pin && e) profile(e); else if (!b || b.does !== 'adds') { turn++; panel.hidden = true; }
     status.textContent = b?.does === 'adds' ? 'More names shown.' : b?.does === 'opens' ? b.name + ' opened.' : pin ? about.firstElementChild!.textContent! : '';
   }
-  const seenPinned = (): boolean => pin.startsWith(SMALL + ':') || pin.startsWith('k:') ? ranked.some(k => k.id === pin.slice(pin.indexOf(':') + 1) && (pin.startsWith('k:') || opened.has(k.id) && measured(k.small!.sums, by) > 0)) : !pin.startsWith('d:') || measured(givers.get(pin.slice(2))!.sums, by) > 0 && seenIn()(givers.get(pin.slice(2))!) === pin;
+  const seenPinned = (): boolean => pin.startsWith(SMALL + ':') || pin.startsWith('k:') ? ranked.some(k => k.id === pin.slice(pin.indexOf(':') + 1) && (pin.startsWith('k:') || opened.has(k.id) && !!k.small && measured(k.small.sums, by) > 0)) : !pin.startsWith('d:') || measured(givers.get(pin.slice(2))!.sums, by) > 0 && seenIn()(givers.get(pin.slice(2))!) === pin;
   const settle = (): void => { paint(); history.replaceState(null, '', moneyHref(pin.startsWith('k:') ? INDUSTRY + pin.slice(2) : pin.startsWith(SMALL + ':') ? INDUSTRY + pin.slice(SMALL.length + 1) : pin.slice(2))); }; // the address follows what is chosen, without a new visit
   /** Open what must be open for a name to be seen, and choose it. False when it has no place here. */
   function reveal(id: string): boolean {
@@ -468,7 +487,7 @@ export async function money(arg: string): Promise<View> {
   donors.addEventListener('click', e => { if (dragged && e.detail) { e.stopPropagation(); e.preventDefault(); } dragged = false; }, true); // letting go after a drag is not a click
 
   // -- the bubbles --
-  const label = (b: Bubble): string => `${b.name}: ${usdK(b.amount)} ${{ all: 'given', politicians: 'given to politicians', groups: 'given to PACs and parties', received: 'received' }[by]}`;
+  const label = (b: Bubble): string => `${b.name}: ${usdK(b.amount)} ${{ all: 'given', politicians: 'given to politicians', groups: 'given to PACs and parties', received: 'received' }[by]}${inYear()}`;
   function draw(): void {
     const now = bubbles(), flat_ = now.flatMap(b => [b, ...(b.inside || [])]), least = donors.clientWidth < 460 ? 25 : 30, space = { w: field.clientWidth, h: Math.max(donors.clientHeight - 32, 400) }; // 32: room for a glow at the edges
     if (space.w <= 0) return;
@@ -509,17 +528,18 @@ export async function money(arg: string): Promise<View> {
     if (matchMedia('(max-width: 900px)').matches && people.getBoundingClientRect().top > 0) scrollTo({ top: scrollY + people.getBoundingClientRect().top, behavior: still.matches ? 'auto' : 'smooth' }); // a phone's sheet covers the lower half, so the faces go to the top
     panel.replaceChildren(closer(), h('p', { class: 'sub' }, 'Loading…'));
     const open = (to: Entity): void => { reveal(idOf(to)); profile(to); };
-    const view = await (e.tag === 'member' ? memberProfile(e.m, open) : e.tag === 'statewide' ? statewideProfile(e.p, net!, open, personOf) : e.tag === 'name' ? nameProfile(e.id, e.name, net!, open, personOf, [...(givers.get(e.id)?.to || [])].map(([id, x]): Listed => ({ id, name: nameOf(person.get(id)!), total: x, person: person.get(id) })).sort((a, b) => b.total - a.total)) : Promise.resolve(kindProfile(e.id, e.name))).catch((): Kid => h('p', null, 'The profile could not be loaded. Close this and try again.'));
+    const view = await (e.tag === 'member' ? memberProfile(e.m, open) : e.tag === 'statewide' ? statewideProfile(e.p, net!, open, personOf) : e.tag === 'name' ? nameProfile(e.id, e.name, net!, open, personOf, [...(ever.get(e.id)?.to || [])].map(([id, x]): Listed => ({ id, name: nameOf(person.get(id)!), total: x, person: person.get(id) })).sort((a, b) => b.total - a.total)) : Promise.resolve(kindProfile(e.id, e.name))).catch((): Kid => h('p', null, 'The profile could not be loaded. Close this and try again.'));
     if (mine !== turn) return; // another name was picked while this one loaded
     panel.replaceChildren(closer(), ...flat(view)); panel.scrollTop = 0; panel.focus({ preventScroll: true });
   }
-  const kindProfile = (id: IndustryId, name: string): Kid => { const k = kinds.find(x => x.id === id)!, party = [...addUp([...k.to].map(([p, x]): [string, Dollars] => [person.get(p)!.party, x]))].sort((a, b) => b[1] - a[1]); return industryProfile(id, name, k.givers.length + (k.small?.donors || 0), k.sums, party); };
+  const kindProfile = (id: IndustryId, name: string): Kid => { const k = kinds.find(x => x.id === id)!, party = [...addUp([...k.to].map(([p, x]): [string, Dollars] => [person.get(p)!.party, x]))].sort((a, b) => b[1] - a[1]); return industryProfile(id, name, (year ? k.givers.filter(d => measured(d.sums, 'all') + d.sums.ballot > 0).length : k.givers.length) + (k.small?.donors || 0), k.sums, party, year ? 'in ' + year : moneyDates()); };
   const closer = (): HTMLElement => h('button', { type: 'button', class: 'x close', 'aria-label': 'Close the profile', onclick: close }, '×');
   const close = (): void => { turn++; panel.hidden = true; (elements.get(pin) || cells.get(pin.slice(2)))?.focus({ preventScroll: true }); };
 
   const keyAt = (e: Event): Key => (e.target as Element).closest<HTMLElement>('[data-key]')?.dataset.key || '';
   const body = h('div', { class: 'money' }, h('header', { class: 'nhead' }, h('h1', { class: 'hide', tabindex: -1 }, 'Money web'),
       h('div', { class: 'nsize' }, h('span', { 'aria-hidden': 'true' }, 'Size by'), sizer.el),
+      years.length > 1 ? h('div', { class: 'nsize' }, h('span', { 'aria-hidden': 'true' }, 'Given'), yearPick.el) : null,
       nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (n) show(n.id, n.name); }),
       h('p', { class: 'wkey' }, h('span', null, 'Money to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats'), h('span', { class: 'none' }, h('i', { class: 'nplain', 'aria-hidden': 'true' }), 'none to politicians')), zooms),
     donors, about, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Show'), filter.el, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter.el)), wall), panel,
