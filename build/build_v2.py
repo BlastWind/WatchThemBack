@@ -7,6 +7,8 @@ import glob, json, os, sqlite3, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I leaves the script's folder off the path
 import build_lab  # noqa: E402
+sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'raters'))
+import ledger  # noqa: E402
 
 D = build_lab.D
 load = build_lab.load
@@ -19,24 +21,24 @@ def party_side(split):
 
 
 def member_record(page):
-    """Final passage votes of one member, each bill once: how many could be compared with the party, and the breaks."""
+    """Final passage votes of one member, each bill once in each chamber they sat in: how many could be compared with the party, and the breaks."""
     party, seen, compared, breaks, topics = page['member']['party'], set(), 0, [], []
     for t in page['topics']:
         a = sum(1 for b in t['bills'] if b.get('toward') == 'A')
         b_ = sum(1 for b in t['bills'] if b.get('toward') == 'B')
         if a + b_:
             topics.append([t['id'], a, b_])
-        for b in t['bills']:
+        for b in [x for b in t['bills'] for x in (b, *([{**b, **b['earlier']}] if 'earlier' in b else []))]:
             tally = b.get('tally')
-            if b.get('vote') not in ('Y', 'N') or not tally or b['number'] in seen or party not in tally['by_party']:
+            if b.get('vote') not in ('Y', 'N') or not tally or (b['number'], tally['body']) in seen or party not in tally['by_party']:
                 continue
-            seen.add(b['number'])
+            seen.add((b['number'], tally['body']))
             side = party_side(tally['by_party'][party])
             if not side:
                 continue
             compared += 1
             if side != b['vote']:
-                breaks.append({'number': b['number'], 'lis_url': b['lis_url'], 'roll_url': tally['lis_url'], 'date': tally['date'], 'vote': b['vote'],
+                breaks.append({'number': b['number'], 'body': tally['body'], 'lis_url': b['lis_url'], 'roll_url': tally['lis_url'], 'date': tally['date'], 'vote': b['vote'],
                                'by_party': tally['by_party'], 'yeas': tally['yeas'], 'nays': tally['nays'], 'topic': t['id'], 'reason': b['reason']})
     return compared, breaks, topics
 
@@ -68,7 +70,7 @@ def build():
         for b in t['bills']:
             if not b.get('via'):  # listed under the topic it was placed on, not every broader one
                 bills.setdefault(b['number'], [b['number'], b['title'], t['topic']['id']])
-    return {'directions': lab['directions'], 'members': lab['members'], 'funders': funders, 'period': lab['period']}, sorted(bills.values())
+    return {'directions': lab['directions'], 'members': lab['members'], 'funders': funders, 'joined': ledger.people(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'period': lab['period']}, sorted(bills.values())
 
 
 if __name__ == '__main__':

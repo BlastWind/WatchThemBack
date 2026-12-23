@@ -257,7 +257,7 @@ def api_member(con, q):
     topics = {}
     for r in con.execute(
             "SELECT t.id AS topic_id, t.question, t.end_a, t.end_b, n.name AS number, b.lis_url AS bill_url, a.end, a.centrality, "
-            "a.reason, r.id, r.yeas, r.nays, r.division, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, v.vote "
+            "a.reason, r.id, r.yeas, r.nays, r.division, r.date_raw, r.history_raw, r.lis_url, r.stage, r.committee, r.motion, r.body, v.vote "
             "FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN bill b ON b.id = r.bill_id "
             "JOIN names n ON n.id = b.id AND n.valid_to IS NULL JOIN assignment a ON a.bill_id = b.id "
             "JOIN topic t ON t.id = a.topic_id WHERE v.member_id = ? ORDER BY t.id, r.rowid", (member["id"],)):
@@ -270,7 +270,9 @@ def api_member(con, q):
                                                   "centrality": r["centrality"], "reason": r["reason"]})
         vote = r["vote"] if r["vote"] in ("Y", "N") else "did not vote"
         if r["stage"] == "final passage":
-            row.update(vote=vote, toward=orient(r["end"], r["vote"], r["centrality"]), tally=tally(r))
+            if "tally" in row and row["tally"]["body"] != r["body"]:  # they changed chamber mid-session and voted on the bill in both
+                row["earlier"] = {"vote": row["vote"], "tally": row["tally"]}
+            row.update(vote=vote, toward=orient(r["end"], r["vote"], r["centrality"]), tally=dict(tally(r), body=r["body"]))
         else:
             toward = orient(r["end"], bill_vote(r["motion"], r["vote"]), r["centrality"])
             row.setdefault("committee", []).append({

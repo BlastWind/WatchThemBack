@@ -12,4 +12,6 @@
 
 **Weak points.** Nobody has checked these by hand (`your_check` is empty). A person who changed their last name with no hyphen is not found. Every pair here seems to be one person, so the rule has not been shown a real pair of two people with one name inside state politics.
 
-**Nothing is joined yet.** A joined pair goes in the ledger (`person`, `same`) after the user agrees. An id is never deleted or reused: the one that is folded in keeps leading to the person.
+**Joined on 2026-12-22.** The user agreed to the rule for every government and to the 16 people it found, and asked the agent to decide the 4 open ones; the agent joined those too (ledger rows 3263 to 3284 say who decided what). No page settles the agent's four: they rest on the name, party and election in the state's own records. Hashmi and Rouse were joined earlier, so 22 people had held 46 records.
+
+**What joining does.** The ledger folds one id into another (`raters/ledger.py`, `people()`), and every build step reads that. Votes keep the chamber they were cast in, and a bill voted on in both chambers counts once in each. Money between one person's own campaigns is not a gift, so $107,369 left the totals (Bennett-Parker, Wade, Thomas, Berry). An id is never deleted or reused: `v2.json` lists each joined id and the page sends its old address to the person. To undo a join, add a "different" ruling and rebuild.

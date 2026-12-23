@@ -7,6 +7,8 @@ import csv, json, sys
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
+sys.path.append(str(W / "raters"))
+import ledger as LG  # noqa: E402
 
 
 def page(funders, members):
@@ -16,6 +18,19 @@ def page(funders, members):
 
 
 assert page({"f": {"who": [1], "money": [2], "did": [3]}}, {}) == {"funders": {"f": {"who": [1, 2], "did": [3]}}, "members": {}}
+
+
+def fold(members, kept):
+    """One list for one person whose articles were found under several ids, each article once, newest first."""
+    out = {}
+    for i, arts in members.items():
+        have = out.setdefault(kept.get(i, i), [])
+        have += [a for a in arts if a["url"] not in {b["url"] for b in have}]
+    return {i: sorted(v, key=lambda a: a["date"], reverse=True) for i, v in out.items()}
+
+
+_a = lambda u, d: {"url": u, "date": d}
+assert fold({"h": [_a("1", "2025"), _a("2", "2024")], "s": [_a("2", "2024"), _a("3", "2026")]}, {"h": "s"}) == {"s": [_a("3", "2026"), _a("1", "2025"), _a("2", "2024")]}
 
 
 def add(d, rows, texts):
@@ -39,6 +54,7 @@ def main():
     d = page({k: {b: [c for c in v if (k, c["text"]) not in old] if isinstance(v, list) else v for b, v in f.items()} for k, f in funders.items()}, read("members"))
     saved = {r["url"]: E / "pages/text" / r["file"] for r in rows(E / "pages/index.csv") if r["file"]}
     d = add(d, rows(E / "added.csv"), {u: p.read_text(encoding="utf-8") for u, p in saved.items() if p.exists()})
+    d["members"] = fold(d["members"], LG.people(W))
     items = [c for f in d["funders"].values() for v in f.values() if isinstance(v, list) for c in v] + [a for v in d["members"].values() for a in v]
     assert all(c["url"].startswith(("https://", "http://")) for c in items), "a claim without a web address"
     (W / "app/static/data" / gov / "evidence.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")

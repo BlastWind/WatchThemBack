@@ -17,8 +17,8 @@ A candidacy's result comes from the last contest for the same seat, in the cycle
 candidate list holds the same person: same last name and a shared given name or first initial, or else the only
 candidate with that last name. A report that names no office takes the chamber of the member whose committee it is,
 else the one its committee's name gives ('... for Delegate'); one with no district takes the district another report
-of the same committee in the same cycle gave, else the member's seat. Two committees whose names differ only slightly are not joined here: that is a
-ruling for raters (they are counted as possible_same_politician in the printout).
+of the same committee in the same cycle gave, else the member's seat. Two names are one person only when the
+ledger says so (join_people.py proposes; possible_same_politician in the printout counts what may be left).
 
 Run: python3 -I governments/us-va/normalize/build_politicians.py
 """
@@ -26,7 +26,8 @@ import collections, hashlib, json, re, sqlite3, sys
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
-sys.path[:0] = [str(Path(__file__).resolve().parent)]  # -I leaves the script's folder off the path
+sys.path[:0] = [str(Path(__file__).resolve().parent), str(W / "raters")]  # -I leaves the script's folder off the path
+import ledger as LG  # noqa: E402
 import money_load as L  # noqa: E402
 from offices_research import office  # noqa: E402
 
@@ -226,9 +227,17 @@ def name_key(name):
     return last + "|" + " ".join(sorted(given))
 
 
-def politician_id(name):
-    """The id of a politician who is not a member: a hash of the name key, so the same name gives the same id."""
+KEPT = LG.people(W)  # {id folded in: id kept}: one person who held two ids
+
+
+def name_id(name):
+    """A hash of the name key, so the same name gives the same id."""
     return f"{JUR}-politician-" + hashlib.sha1(name_key(name).encode()).hexdigest()[:10]
+
+
+def politician_id(name):
+    """The id of whoever ran under this name: a member's id when the ledger says it is a member."""
+    return KEPT.get(name_id(name), name_id(name))
 
 
 def five(office_sought, committee_name):
@@ -292,6 +301,7 @@ def build():
     for code, pid, name in con.execute("SELECT code, politician_id, name FROM committee_politician WHERE member_id = ''"):
         people.setdefault(pid, (pid, JUR, shown(name), "", "identical name key across committees"))  # money but no candidacy kept
     results = load_results(con)
+    ballot = {}  # (politician, election) -> the ballot's spelling, when one person filed under another
     last_date = max(r[1] for r in results)
     # Everyone on an official ballot is a politician, a committee found or not (2023 candidates often filed nothing
     # in the 2024-2026 files): a ballot name no candidacy for the same seat and year matches becomes one.
@@ -310,12 +320,17 @@ def build():
                                   "the official results (governments/us-va/fetch/results_fetch.py)"))
         name = shown(r[5])
         member = [m for m, n in lis_name.items() if same_person(r[5], n)]  # a member on the ballot keeps the member id
-        if len(member) == 1:
-            pid = member[0]
+        pid = politician_id(name)
+        if pid in lis_name or len(member) == 1:
+            pid = pid if pid in lis_name else member[0]
             people.setdefault(pid, (pid, JUR, lis_name[pid], pid, "a member, matched to the ballot by name"))
         else:
-            pid = politician_id(name)
             people.setdefault(pid, (pid, JUR, name, "", "on an official ballot; no campaign committee found in the 2024-2026 filings"))
+            if name_id(name) == pid:  # a person joined from several records shows the name of the one kept
+                people[pid] = (*people[pid][:2], name, *people[pid][3:])
+        if any(x[:2] == (pid, eid) for x in rows):
+            ballot[pid, eid] = r[5]
+            continue
         rows.append((pid, eid, "", "", r[6] or r[3], r[5], "", r[11]))
         filed[(r[4], r[1][:4])].append(r[5])
     con.execute("DELETE FROM office"); con.execute("DELETE FROM election"); con.execute("DELETE FROM politician")
@@ -323,7 +338,8 @@ def build():
     con.executemany("INSERT INTO election VALUES (?,?,?,?)", elections.values())
     con.executemany("INSERT INTO politician VALUES (?,?,?,?,?)", people.values())
     cycles = {e[0]: (e[1], e[2]) for e in elections.values()}
-    rows = [(*r[:6], *outcome(r[5], *cycles[r[1]], results, last_date)[:1], r[7], *outcome(r[5], *cycles[r[1]], results, last_date)[1:]) for r in rows]
+    ends = [outcome(ballot.get(r[:2], r[5]), *cycles[r[1]], results, last_date) for r in rows]
+    rows = [(*r[:6], end[0], r[7], *end[1:]) for r, end in zip(rows, ends)]
     con.executemany("INSERT INTO candidacy VALUES (?,?,?,?,?,?,?,?,?,?)", rows)
     con.commit()
     tally = collections.Counter(r[6] for r in rows)
@@ -333,7 +349,7 @@ def build():
     # Check: the winners of the 2025 House general are this session's delegates, so nearly all must be members.
     won = con.execute("""SELECT COUNT(*), SUM(p.member_id != '') FROM candidacy c JOIN politician p ON p.id = c.politician_id
                          JOIN election e ON e.id = c.election_id WHERE e.cycle = '2025-11' AND e.office_id LIKE '%house%' AND c.result = 'won'""").fetchone()
-    assert won[0] == 100 and won[1] >= 99, won  # 2025: all 100 seats; every winner a member (Bennett-Parker holds two member ids, so is matched to neither)
+    assert won == (100, 100), won  # 2025: all 100 seats; every winner a member
     print(f"results: {len(results)} candidate lines; candidacies {dict(tally.most_common())}; 2025 House winners {won[0]}, members {won[1]}")
     # Possibly one person under two ids: same last name and first given name, different ids. For raters, not merged.
     by = collections.defaultdict(set)

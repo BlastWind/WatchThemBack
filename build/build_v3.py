@@ -47,7 +47,8 @@ def read(name):
 def build():
     con = sqlite3.connect(build_db.DB)
     party = dict(con.execute('SELECT id, party FROM member'))
-    by_lis = dict(con.execute('SELECT lis_id, id FROM member'))
+    by_lis = defaultdict(lambda: None, con.execute('SELECT lis_id, id FROM member'))
+    by_lis.update({a.rsplit('-', 1)[1]: b for a, b in build_db.KEPT.items() if '-member-' in a})
     bills = {key(n): {'id': i, 'number': n, 'title': t, 'lis_url': u} for i, n, t, u in con.execute('SELECT id, number, title_raw, lis_url FROM bill')}
     by_id = {b['id']: k for k, b in bills.items()}
     for b in bills.values():
@@ -251,7 +252,7 @@ def pictures():
             if r['status'] != 'ok' or r['your_judgment'].strip().lower() == 'wrong' or not os.path.exists(path):
                 continue
             shutil.copyfile(path, os.path.join(out, r['file']))
-            found[r['id']] = [r['file'], r.get('source') or r['page'], r.get('credit', ''), r.get('licence', ''), r.get('licence_url', '')]
+            found[build_db.KEPT.get(r['id'], r['id'])] = [r['file'], r.get('source') or r['page'], r.get('credit', ''), r.get('licence', ''), r.get('licence_url', '')]
     return found
 
 

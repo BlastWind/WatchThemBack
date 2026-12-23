@@ -14,7 +14,7 @@ interface Tally { yeas: number; nays: number; by_party: Split; date: string; lis
 interface TopicBill { number: string; title: string; lis_url: string; end: string; reason: string; outcome: string | null; via: { id: string; question: string } | null; votes: Partial<Record<Body, Tally>> }
 interface TopicPage { topic: TopicCard; subjects: { id: string; name: string }[]; parent: { id: string; question: string } | null; children: { id: string; question: string }[]; bills: TopicBill[];
   chambers: Record<Body, { bills: string[]; members: { id: string; cells: Cell[] }[] }> }
-interface Break { number: string; lis_url: string; roll_url: string; date: string; vote: 'Y' | 'N'; by_party: Split; yeas: number; nays: number; topic: string; reason: string }
+interface Break { number: string; body: Body; lis_url: string; roll_url: string; date: string; vote: 'Y' | 'N'; by_party: Split; yeas: number; nays: number; topic: string; reason: string }
 interface MemberVotes { breaks: Break[]; topics: [id: string, a: number, b: number][] }
 interface Money { total_raised: number; contributions: number; committees: { name: string }[]; by_kind: Record<'individuals' | 'businesses_and_organisations' | 'political_committees', { total: number }>; top_funders: { id: string; name: string; kind: string; industry?: string; total: number; gifts: number }[];
   spent?: { total: number; payments: number; to_committees: number; by_category: { id: string; name: string; total: number; payments: number }[]; top_payees: { name: string; total: number; payments: number; committee: string; purposes: string[] }[] } }
@@ -178,7 +178,7 @@ async function member(id: string, tab: string): Promise<View> {
       const [y, n] = b.by_party[m.party], t = db.topic.get(b.topic);
       return h('li', null, h('p', null, label('Voted ' + (b.vote === 'Y' ? 'yes' : 'no'), undefined, b.vote === 'Y' ? 'yes' : 'no'), ' ', link(billHref(b.number), h('b', null, b.number)), ' ', b.reason),
         h('small', null, 'Most ' + own + ' voted ' + (b.vote === 'Y' ? 'no' : 'yes') + ' (' + y + '–' + n + '). ', t ? ['Topic: ', link(topicHref(t.id), t.question), '.'] : null),
-        h('a', { class: 'tally', href: b.roll_url, rel: 'noopener', title: 'Roll call on LIS' }, h('span', { class: 'mono' }, m.body + ' ' + b.yeas + '–' + b.nays), tallyBar(b)));
+        h('a', { class: 'tally', href: b.roll_url, rel: 'noopener', title: 'Roll call on LIS' }, h('span', { class: 'mono' }, b.body + ' ' + b.yeas + '–' + b.nays), tallyBar(b)));
     });
     return [box(h('b', null, m.breaks ? 'Broke with most ' + own + ' ' + times(m.breaks) : 'Never broke with most ' + own),
       h('p', { class: 'sub' }, m.compared ? 'Out of ' + plural(m.compared, 'final vote') + ' where most of the party voted one way.' + (m.breaks ? ' The loneliest votes come first.' : '') : 'No final votes on record this session.'),
@@ -431,6 +431,7 @@ async function route(): Promise<void> {
     else {
       await load(gov.id);
       loaded = true;
+      if (Object.hasOwn(db.site.joined, arg)) { location.replace(['#', g, name, encodeURIComponent(db.site.joined[arg]), extra].filter(Boolean).join('/')); return; }
       view = name === 'member' ? await member(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg) : name === 'politician' ? await politician(arg)
         : name === 'topics' ? topics() : name === 'bills' ? bills() : name === 'politicians' ? await politicians() : name === 'money' || name === '' ? await moneyWeb(arg) : (() => { throw new Error('no page'); })();
     }

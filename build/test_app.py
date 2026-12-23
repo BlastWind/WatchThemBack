@@ -149,9 +149,16 @@ assert one("SELECT COUNT(*) FROM roll_call WHERE stage != 'final passage' AND "
            "(committee = '' OR motion NOT IN ('report', 'kill', 'other') OR motion_raw = '')") == 0
 assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'final passage' AND (committee != '' OR motion != '')") == 0
 assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'subcommittee' AND (body = 'Senate' OR committee NOT LIKE '%, subcommittee %')") == 0
-# No member appears in both chambers' matrices: every vote sits in the voter's own chamber.
-assert one("SELECT COUNT(*) FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id JOIN member m ON m.id = v.member_id "
-           "WHERE r.body != m.body OR v.body != m.body") == 0
+# Every vote sits in the chamber it was cast in, and in the voter's own chamber unless the ledger joined their ids from both.
+import ledger as LG  # noqa: E402
+_kept = LG.people(Path(__file__).resolve().parents[1])
+_both = {b for a, b in _kept.items() if "-member-" in a}
+assert one("SELECT COUNT(*) FROM member_vote v JOIN roll_call r ON r.id = v.roll_call_id WHERE r.body != v.body") == 0
+assert {i for i, in con.execute("SELECT DISTINCT v.member_id FROM member_vote v JOIN member m ON m.id = v.member_id WHERE v.body != m.body")} <= _both
+# A joined id is nowhere in the tables; the page sends its old address to the id kept.
+for _t, _c in (("member", "id"), ("politician", "id"), ("member_vote", "member_id"), ("candidacy", "politician_id"), ("contribution", "politician_id"), ("payment", "politician_id")):
+    assert not {i for i, in con.execute(f"SELECT DISTINCT {_c} FROM {_t}")} & set(_kept), (_t, _c)
+assert json.loads((Path(__file__).resolve().parents[1] / "app/static/data/us-va/v2.json").read_text())["joined"] == _kept
 assert one("SELECT COUNT(*) FROM member_vote WHERE member_id NOT IN (SELECT id FROM member)") == 0
 # Seats: members on a chamber's official list hold distinct districts; a member who left never shares a district
 # with someone they sat beside (H0206's filings say 81, McQuinn's seat).
@@ -178,7 +185,7 @@ assert one("SELECT COUNT(*) FROM assignment WHERE topic_id IN (SELECT from_id FR
 for name in ("T01", next(iter(con.execute("SELECT id FROM topic ORDER BY id DESC")))[0]):
     t = server.api_topic(server.db(), {"id": name})
     seen = [m["id"] for body in server.BODIES for m in t["chambers"][body]["members"]]
-    assert len(seen) == len(set(seen))
+    assert {i for i in seen if seen.count(i) > 1} <= _both
     for b in server.BODIES:
         ch = t["chambers"][b]
         assert all(len(m["cells"]) == len(ch["bills"]) and len(m["ccells"]) == len(ch["cbills"]) for m in ch["members"])

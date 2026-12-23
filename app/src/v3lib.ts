@@ -27,7 +27,7 @@ export interface Dir { id: string; name: string; side_1: string; side_2: string 
 export interface Member { left?: boolean; id: string; body: Body; party: string; district: string; name: string; photo: string | null; dirs: [number, number][];
   raised: number | null; kinds: [number, number, number] | null; top: [string, string, number][]; compared: number; breaks: number }
 export type FunderRow = [id: string, name: string, kind: string, total: number, members: number, toD: number];
-export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; period: { from: string; to: string } }
+export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; /** One person who held two ids: the old id, and the one their page is under now. */ joined: Record<string, string>; period: { from: string; to: string } }
 export interface TopicCard { id: string; question: string; end_a: string; end_b: string; subject_ids: string[]; parent_id: string | null; bills: Record<string, number>; contested: Record<string, number> }
 export interface Topics { subjects: { id: string; name: string }[]; topics: TopicCard[] }
 export interface Meta { session: string; retrieved: string; source_name: string; source_url: string }

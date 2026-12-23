@@ -4,7 +4,7 @@
 One row is one ruling about two ids:
   entity    funder, topic, person, committee, industry
   relation  same       a and b are one entity. Topics: a is folded into b (b is kept). Funders: undirected; the
-                       build keeps the id with the most dollars. Industries: a is folded into b (data/registry/industries.json).
+                       build keeps the id with the most dollars. People: a is folded into b (people(), below). Industries: a is folded into b (data/registry/industries.json).
             different  a and b are two entities; no chain of "same" may join them.
             narrower   a is a narrower case of b (a's parent is b). Topics only.
             rename     b is a's new name or wording, same meaning. Not merged; recorded for the names table.
@@ -146,6 +146,11 @@ def groups(rows, entity):
     clash = [(a, b) for (a, b), r in now.items() if r["relation"] == "different" and find(a) == find(b)]
     assert not clash, f"{entity}: ruled different but joined by 'same' rulings: {clash[:10]}"
     return {x: find(x) for x in {i for pair in now for i in pair}}
+
+
+def people(root):
+    """{id folded in: id kept} for every person ruling in force (a is folded into b, through chains). Every build reads this."""
+    return {a: b for a, b in groups(load(path(root)), "person").items() if a != b}
 
 
 def families(rows):

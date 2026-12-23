@@ -27,6 +27,7 @@ The datasets are built with AI help, not only displayed with it. There are two l
   - **Related.** Groups that are tied but separate (a national group and its state PAC, a union and its fund, a campaign and its victory PAC) both stay, with their own money, under a **family** with its own name, such as "Planned Parenthood groups". A family is a label over entities: payments between its members stay visible, and its members' money is never added up as if it were one group's.
   - **Different, or not settled.** They stay apart.
   - Name matching uses more than spelling: the state's filings first (does the committee report paying the same gifts, did one pay the other), then the groups' own sites and the news. Every ruling keeps the page or filing that settled it. Only what the evidence leaves open goes to the user.
+- Since 2026-12-22 (the user decided): one politician with several records, for every government. The names must fit **and** something else must tie the records (one campaign paid the other, the same seat, the same committee, or leaving one chamber and joining the other in one session), or a page must say so. The ledger joins them, and an old id always leads to the person. See `data/people/METHOD.md`.
 
 **How the scaffold gets filled is yours to work out.** For each cell of the grid, in each jurisdiction, an agent is expected to:
 - find the public sources that could fill it,

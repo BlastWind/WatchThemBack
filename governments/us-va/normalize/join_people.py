@@ -62,10 +62,14 @@ def main():
     for r in rows:  # a pair joined through a third record needs no page of its own
         if r[4] == "look up" and r[6] != "same" and r[0] in of and of.get(r[0]) == of.get(r[2]):
             r[6], r[8] = "same", "follows from the other pairs"
+    past = list(csv.reader(open(D / "pairs.csv", encoding="utf-8")))[1:] if (D / "pairs.csv").exists() else []
+    now = {frozenset((r[0], r[2])) for r in rows}
     with open(D / "pairs.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
+        rows = [r for r in past if frozenset((r[0], r[2])) not in now] + rows  # pairs already settled stay on file
         w.writerow(["id_a", "name_a", "id_b", "name_b", "rule", "why", "looked_up", "page", "page_says", "your_check"])
         w.writerows(rows)
+    rows = [r for r in rows if frozenset((r[0], r[2])) in now]
     print(len(recs), "records;", len(rows), "pairs:", dict(collections.Counter(r[4] for r in rows)), "; still open:", [(r[1], r[0], r[3], r[2]) for r in rows if r[4] == "look up" and r[6] != "same"])
     print(len(linked), "people held as", sum(map(len, linked)), "records:", [recs[g[0]].name for g in linked])
 

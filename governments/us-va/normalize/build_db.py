@@ -43,6 +43,14 @@ TALLY = re.compile(r"\((\d+)-Y (\d+)-N")
 # subcommittee 003, S2V1869 Senate committee 2 (not zero-padded). Senate subcommittee votes are not recorded.
 COMMITTEE_VOTE = re.compile(r"([HS])(\d{1,2})(\d{3})?V\d+")
 
+KEPT = LG.people(W)  # {id folded in: id kept}: one person who held two ids
+
+
+def member_id(lis_id):
+    mid = f"{JUR}-member-{lis_id}"
+    return KEPT.get(mid, mid)
+
+
 SCHEMA = """
 CREATE TABLE names (id TEXT, kind TEXT, name TEXT, valid_from TEXT, valid_to TEXT, jurisdiction TEXT, source TEXT);
 CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT);
@@ -316,8 +324,8 @@ def load_committees(con, name, bill_id):
         con.execute("INSERT INTO committee VALUES (?,?,?,?,?,?,?)", (sid, JUR, BODY[ch], f"{JUR}-committee-{ch}{n:02d}", f"{ch}{n:02d}-{sub}", sname, LIS_FILES + "SubCommittees.csv"))
         name(sid, "committee", sname, LIS_FILES + "SubCommittees.csv")
     members = {r[0] for r in con.execute("SELECT id FROM member")}
-    seats = [(f"{JUR}-committee-{r['CMB_COMNO'].strip()}", f"{JUR}-member-{r['CMB_MBRNO'].strip()}", "CommitteeMembers.csv") for r in read_csv(ROSTERS / "CommitteeMembers.csv")]
-    seats += [(f"{JUR}-committee-{r['COMMITTEE_NUMBER'].strip()}-{r['SUBCOMMITTEE_NUMBER'].strip()}", f"{JUR}-member-{r['MEMBER_NUMBER'].strip()}", "SubCommitteeMembers.csv")
+    seats = [(f"{JUR}-committee-{r['CMB_COMNO'].strip()}", member_id(r['CMB_MBRNO'].strip()), "CommitteeMembers.csv") for r in read_csv(ROSTERS / "CommitteeMembers.csv")]
+    seats += [(f"{JUR}-committee-{r['COMMITTEE_NUMBER'].strip()}-{r['SUBCOMMITTEE_NUMBER'].strip()}", member_id(r['MEMBER_NUMBER'].strip()), "SubCommitteeMembers.csv")
               for r in read_csv(ROSTERS / "SubCommitteeMembers.csv")]
     known = {r[0] for r in con.execute("SELECT id FROM committee")}
     assert all(c in known for c, _, _ in seats), "a seat names a committee not in the committee files"
@@ -449,8 +457,8 @@ def build():
     name = lambda id_, kind, text, source: con.execute(
         "INSERT INTO names VALUES (?,?,?,?,NULL,?,?)", (id_, kind, text, SESSION_START, JUR, source))
 
-    # shortcut: a member who changes chamber gets a new LIS id and so two ids here (H0334 and S0135 are one
-    # person), upgrade when the user rules on merging people and the names table can carry both under one id.
+    # A member who changes chamber gets a new LIS id: the ledger says which id the person is kept under. Each vote keeps
+    # the chamber it was cast in.
     parties = match_parties([(i, clean(n)) for i, n in roster], reports)
     if MONEY_PARTY.exists():  # fills blanks only; never overrides a match made here
         with open(MONEY_PARTY, encoding="utf-8", newline="") as f:
@@ -471,6 +479,8 @@ def build():
             party, district = o["party"], o["district"]
             seat = f"official member list, {o['source_url']} (retrieved {o['retrieved']})"
         mid = f"{JUR}-member-{lis_id}"
+        if mid in KEPT:
+            continue
         con.execute("INSERT INTO member VALUES (?,?,?,?,?,?,?,?,?)",
                     (mid, JUR, BODY[lis_id[0]], lis_id, raw, party, district, source_raw, seat))
         name(mid, "legislator", clean(raw), LIS_FILES + "Members.csv")
@@ -531,7 +541,7 @@ def build():
         if (rc, v["member_id"]) not in seen:  # a block vote is one roll call attached to several bills
             seen.add((rc, v["member_id"]))
             con.execute("INSERT INTO member_vote VALUES (?,?,?,?,?)",
-                        (rc, f"{JUR}-member-{v['member_id']}", JUR, BODY[v["chamber"]], v["vote"]))
+                        (rc, member_id(v["member_id"]), JUR, BODY[v["chamber"]], v["vote"]))
     for (rc, b), (v, cast) in calls.items():
         printed = TALLY.search(v["history_line"])
         con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,'','','','')",
@@ -552,7 +562,7 @@ def build():
         for member, vote in cast:
             if (rc, member) not in seen:
                 seen.add((rc, member))
-                con.execute("INSERT INTO member_vote VALUES (?,?,?,?,?)", (rc, f"{JUR}-member-{member}", JUR, BODY[ch], vote))
+                con.execute("INSERT INTO member_vote VALUES (?,?,?,?,?)", (rc, member_id(member), JUR, BODY[ch], vote))
         votes_cast = [v for _, v in cast]
         printed = TALLY.search(desc)
         con.execute("INSERT INTO roll_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,'')",

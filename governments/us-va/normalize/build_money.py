@@ -429,6 +429,11 @@ def build():
     if (OUT / "confirmed_committees.csv").exists():
         with open(OUT / "confirmed_committees.csv", encoding="utf-8", newline="") as f:
             confirmed = {r["committee_code"]: r["member_id"].split("-")[-1] for r in csv.DictReader(f)}
+    for r in reports:  # a candidate the ledger says is a member: the committee is that member's, whatever office it is for
+        if r["CommitteeType"].strip().lower().startswith("candidate") and P.five(r["OfficeSought"], r["CommitteeName"]):
+            pid = P.politician_id(re.sub(r"\s+", " ", r["CandidateName"]).strip())
+            if pid.startswith(f"{JUR}-member-"):
+                confirmed.setdefault(r["CommitteeCode"], pid.split("-")[-1])
     matches, unmatched = L.match_committees([(i, n) for i, n, _, _ in members], reports, confirmed)
     owner = {}
     for x in matches:

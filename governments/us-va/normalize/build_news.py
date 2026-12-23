@@ -73,7 +73,7 @@ def build():
         for k, v in json.loads(ans.read_text()).items():
             if k.startswith("m_") and v.get("value"):
                 rul[k[2:]] = (v["value"], rul.get(k[2:], ("", "", ""))[1] or "unclear", "the user")
-    joined = {a: b for (a, b), r in LG.current(LG.load(LG.path(W)), "person").items() if r["relation"] == "same"}  # judged under an id since joined to another
+    joined = LG.people(W)  # judged under an id since joined to another
     arts = {}
     mentions = {}
     for mid, (about, bill, who) in rul.items():
