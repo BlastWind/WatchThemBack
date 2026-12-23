@@ -1,0 +1,41 @@
+{
+ "name": "logos-2026-12-22-round-2",
+ "date": "2026-12-22",
+ "input": "data/pictures/us-va/rate_2/input.csv",
+ "id": "id",
+ "show": [
+  "name",
+  "what",
+  "site",
+  "site_title",
+  "site_says",
+  "sheet"
+ ],
+ "prompt": "data/pictures/us-va/method/rater_prompt.md",
+ "raters": 1,
+ "batches": 5,
+ "fields": {
+  "site_is": [
+   "its own",
+   "its parent's",
+   "another's",
+   "unclear"
+  ],
+  "pick": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ "agree_on": [
+  "site_is",
+  "pick"
+ ],
+ "free": [
+  "why"
+ ],
+ "out": "data/pictures/us-va/rate_2",
+ "tools": "Read,Write"
+}

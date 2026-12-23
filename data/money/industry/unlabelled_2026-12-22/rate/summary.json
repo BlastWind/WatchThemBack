@@ -1,0 +1,31 @@
+{
+ "name": "unlabelled-2026-12-22",
+ "items": 274,
+ "agreed": 266,
+ "disagreed": 8,
+ "agreed_by_value": {
+  "unclear": 112,
+  "gambling": 6,
+  "finance-insurance": 43,
+  "labour-unions": 8,
+  "retail-hospitality": 2,
+  "transport-automotive": 11,
+  "tobacco-cannabis": 1,
+  "guns": 1,
+  "law-lobbying": 10,
+  "alcohol": 6,
+  "multi-issue": 10,
+  "health": 21,
+  "environment-energy-policy": 2,
+  "technology-media": 4,
+  "party-candidate": 1,
+  "energy-utilities": 4,
+  "construction": 9,
+  "defense-contracting": 4,
+  "real-estate": 5,
+  "manufacturing": 1,
+  "elections-representation": 2,
+  "business-professional": 3
+ },
+ "blind_test": {}
+}

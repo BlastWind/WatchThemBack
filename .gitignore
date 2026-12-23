@@ -43,4 +43,4 @@ data/money/join_names/work/
 
 # Pictures found on the web (governments/us-va/fetch/pictures.py): they belong to others. The lists of what and from where are kept.
 data/pictures/*/files/
-data/pictures/*/rate/evidence/
+data/pictures/*/rate*/evidence/

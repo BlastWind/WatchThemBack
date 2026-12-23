@@ -1,6 +1,6 @@
 """Pictures of politicians and logos of organisations (the user, 2026-12-22; data/pictures/us-va/METHOD.md).
 
-  "$(uv tool dir)/hound-mcp/bin/python" -I governments/us-va/fetch/pictures.py people|logos|sheets|apply|check
+  "$(uv tool dir)/hound-mcp/bin/python" -I governments/us-va/fetch/pictures.py people|logos|sheets|apply|check [round]
 
   people   everyone with a face on the site and no legislature photo: the state's own portrait, else the free picture
            of the person's Wikipedia page, with its author and licence -> people.csv
@@ -24,7 +24,9 @@ from raters import read, write  # noqa: E402
 from search import no_contacts  # noqa: E402
 
 OUT, DATA, MONEY = W / "data/pictures/us-va", W / "app/static/data/us-va", W / "data/money/industry"
-FILES, SHEETS = OUT / "files", OUT / "rate/evidence"
+ROUND = sys.argv[2] if len(sys.argv) > 2 else ""  # "2": a later round judges only the groups no earlier one did, in rate_2/
+RATE = OUT / f"rate{'_' + ROUND if ROUND else ''}"
+FILES, SHEETS = OUT / "files", RATE / "evidence"
 TODAY = datetime.date.today().isoformat()
 OFFICIAL = {"Governor": "https://www.governor.virginia.gov/", "Attorney General": "https://www.oag.state.va.us/", "Lieutenant Governor": "https://www.ltgov.virginia.gov/"}
 OFFICE = {"Governor": r"governor of virginia|virginia (gubernatorial|governor)", "Attorney General": r"attorney general of virginia|virginia attorney general",
@@ -42,7 +44,8 @@ NOT_OWN = ("wikipedia.", "propublica.org", "ballotpedia.org", "influencewatch.or
            "avvo.com", "thebluebook.com", "mapquest.com", "npifinder.com", "naicslist.com", "bloomberg.com", "dnb.com", "actblue.com", "winred.com", ".gov")
 TILE, PAD = 240, 16
 # Claude looked at every picture the rater chose (2026-12-22) and took these off.
-TAKEN_OFF = {"funder-6049247961": "Stop Project 2025: the picture reads only 'Project 2025'"}
+TAKEN_OFF = {"funder-6049247961": "Stop Project 2025: the picture reads only 'Project 2025'",
+             "funder-443c1237da": "Mulchi 4 Senate: from a candidate's campaign site, which the user left out"}
 
 
 # ---- reading ----
@@ -293,8 +296,10 @@ def sheets():
     for t in read(OUT / "candidates.csv"):
         by[t["home"]].append(t)
     SHEETS.mkdir(parents=True, exist_ok=True)
+    judged = {r["id"] for f in OUT.glob("rate*/input.csv") if f.parent != RATE for r in read(f)}
     for home, groups in sites().items():
-        if not by[home]:
+        groups = [x for x in groups if x[0] not in judged]
+        if not by[home] or not groups:
             continue
         sheet = Image.new("RGB", ((TILE + 12) * len(by[home]) + 12, TILE + 60), (150, 160, 175))
         for i, t in enumerate(by[home]):
@@ -304,15 +309,15 @@ def sheets():
         path = SHEETS / (hashlib.sha1(home.encode()).hexdigest()[:12] + ".png")
         sheet.save(path)
         rows += [{"id": k, "name": n, "what": what, "site": site[home]["final_url"], "site_title": site[home]["title"], "site_says": site[home]["description"], "sheet": str(path), "home": home} for k, n, what in groups]
-    write(OUT / "rate/input.csv", list(rows[0]), rows)
+    write(RATE / "input.csv", list(rows[0]), rows)
     print(len(rows), "groups on", len({r["home"] for r in rows}), "sites")
 
 
 def apply():
-    home = {r["id"]: r for r in read(OUT / "rate/input.csv")}
+    home = {r["id"]: r for f in sorted(OUT.glob("rate*/input.csv")) for r in read(f)}
     tiles = {(t["home"], t["n"]): t for t in read(OUT / "candidates.csv")}
     rows = []
-    for r in read(OUT / "rate/agreed.csv"):
+    for r in (r for f in sorted(OUT.glob("rate*/agreed.csv")) for r in read(f)):
         i = home[r["id"]]
         t = tiles.get((i["home"], r["pick"])) if r["site_is"] in ("its own", "its parent's") else None
         rows.append({"id": r["id"], "name": i["name"], "file": t["file"] if t else "", "status": "ok" if t else "not used: " + ("no logo among the pictures" if r["site_is"] in ("its own", "its parent's") else "the site is not clearly the group's"),

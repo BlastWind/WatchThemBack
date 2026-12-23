@@ -26,12 +26,12 @@ def evidence(r):
     return None  # memory only: held
 
 
-def face_value(tags, rows):
+def face_value(tags, rows, basis=""):
     """The tags with every group judged at face value replaced, or taken away where no label was settled."""
     judged = {r["funder_id"] for r in rows}
     return {k: t for k, t in tags.items() if k not in judged} | {
         r["funder_id"]: {"funder_id": r["funder_id"], "industry": r["industry"], "kind": r["kind"], "behind": r["what"], "decided_by": r.get("decided_by") or "two raters agreeing",
-                         "basis": "data/money/industry/face_2026-12-22/labels.csv", "source": r["source"]} for r in rows if r["status"] == "applied"}
+                         "basis": basis, "source": r["source"]} for r in rows if r["status"] == "applied"}
 
 
 def main():
@@ -58,9 +58,10 @@ def main():
                              "decided_by": "the user", "basis": "data/decide/2026-12-21/answers.json", "source": desc.get(fid, {}).get("r1_source", "")}
             elif k.startswith("ind_") and v.get("value") == "unclear":
                 tags.pop(k[4:], None)
-        if (D / "face_2026-12-22/labels.csv").exists():
-            with open(D / "face_2026-12-22/labels.csv", newline="", encoding="utf-8") as f:
-                tags = face_value(tags, list(csv.DictReader(f)))
+        for run in ("face_2026-12-22", "unlabelled_2026-12-22"):  # the second judges only what the first left without a label
+            if (D / run / "labels.csv").exists():
+                with open(D / run / "labels.csv", newline="", encoding="utf-8") as f:
+                    tags = face_value(tags, list(csv.DictReader(f)), f"data/money/industry/{run}/labels.csv")
         out = list(tags.values())
     with open(D / "assignments.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]), lineterminator="\n")

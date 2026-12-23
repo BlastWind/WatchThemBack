@@ -1,0 +1,262 @@
+{
+ "order": 5,
+ "title": "Face-value labels still open",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, could not tell, or had no page to show. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-29625b21e6",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Capital City Asset Management, LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Finance and insurance",
+     "num": "Registered investment adviser offering asset management, brokerage and insurance services"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Pages found are for a firm with a similar but different name"
+    },
+    {
+     "k": "Page",
+     "v": "Capital City Asset Management Group, LLC is a SEC Registered Investment Advisory company (RIA) that offers customized discretionary asset management programs.",
+     "url": "https://www.capitalcitypartners.com/about-our-firm1"
+    }
+   ],
+   "options": [
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-67ca340165",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "RAMCA"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Construction and engineering",
+     "num": "Richmond contractors association for heavy construction companies and associate partners"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name shared by several unrelated organisations; no page shows which this is"
+    },
+    {
+     "k": "Page",
+     "v": "The Richmond Area Municipal Contractors Association (RAMCA) represents companies in heavy",
+     "url": "https://www.doli.virginia.gov/wp-content/uploads/2020/10/Richmond-Area-Municipal-Contractors-Association-Public-Comments-Permanent-Standard-9.25.2020.pdf"
+    }
+   ],
+   "options": [
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-94e3a0aa20",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "VAMMHA"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Trade association of the factory-built housing industry in Virginia"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Manufacturing and industry",
+     "num": "Trade association for the factory-built housing industry in Virginia"
+    },
+    {
+     "k": "Page",
+     "v": "VAMMHA members share a common business interest in factory-built housing.",
+     "url": "https://www.vammha.org/about"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "manufacturing",
+     "label": "Manufacturing and industry"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9de2b4f36d",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Crow Family Holdings"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Family office; real estate investment and development holdings"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Finance and insurance",
+     "num": "Family office managing the Trammell Crow family's capital and investments"
+    },
+    {
+     "k": "Page",
+     "v": "While Crow Family Holdings has interests in numerous diversified investment activities, real estate is their foundation.",
+     "url": "https://alchetron.com/Crow-Holdings"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-bb1ec3f712",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "C&M Industries"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Energy and utilities",
+     "num": "Petroleum waste-water and used-oil treatment, fuel transport and storage"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Waste-water and used-oil removal and treatment company"
+    },
+    {
+     "k": "Page",
+     "v": "Has been servicing Virginia for over 50 years with petroleum contaminated / waste water removal and processing",
+     "url": "https://cmindustriesgov.com/"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-074baa83bc",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Counterspark Advanced Energy United"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Environment and energy policy",
+     "num": "501(c)(4) advocacy arm of a clean-energy business guild"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Energy and utilities",
+     "num": "Advocacy arm of a business guild for clean energy companies"
+    },
+    {
+     "k": "Page",
+     "v": "Counterspark is the guild's 501c4 advocacy arm (formerly Advanced Energy Works).",
+     "url": "https://www.andybabb.com/counterspark"
+    }
+   ],
+   "options": [
+    {
+     "value": "environment-energy-policy",
+     "label": "Environment and energy policy"
+    },
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-21bacb3052",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Battlefield Automotive"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Transportation and automotive",
+     "num": "Used car dealership in Culpeper County, Virginia, offering vehicle sales and service"
+    },
+    {
+     "k": "Page",
+     "v": "Battlefield Automotive offers a variety of services including vehicle sales, oil changes, inspections, and general maintenance.",
+     "url": "https://battlefield-automotive.wheree.com/"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
+}

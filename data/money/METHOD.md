@@ -520,3 +520,8 @@ Method and counts:
    - **804** descriptions published (`supported = yes` with an `http` source URL); 948 marked `no` or `partly`.
 5. `funder_industries.py` -> `data/money/industry/assignments.csv`: **1,970 tags published** ($117.23M, 90.8% of PAC/org dollars: 465 of 548 tier-1 funders covering $112.75M of $123.02M, and 1,505 of 2,226 tier-2 funders covering $4.48M of $6.11M; 1,968 from `described.csv` plus 2 evidenced tier-1 tags not contradicted by the description pass).
 6. `funder_descriptions.py decide` wrote `data/decide/2026-12-21/queues/2-industry-splits.json` (136 items, ids `ind_<funder_id>`) and `5-industry-handcheck.json` (30 items, ids `hci_<funder_id>`). User answers in `data/decide/2026-12-21/answers.json` override the raters at the next run of `funder_industries.py`.
+
+## Labels for the larger unlabelled groups in New Money (2026-12-22)
+
+274 businesses and organisations that gave $25,000 or more and had no industry: 150 labelled by two agreeing Haiku raters with a page, 112 unclear, 8 split, 4 taken off by
+Claude on reading the page. "Unlabelled" fell from $38M to $27M. Method, commands and weak points: `data/money/industry/unlabelled_2026-12-22/method/README.md`.
