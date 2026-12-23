@@ -5,6 +5,7 @@ Writes, under static/data/us-va/:
   v3/bill/<HB1>.json    one bill: summary, chief patron, every history line, every roll call with each member's vote
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
   v3-offices.json       what the holders of the statewide offices did in them (governments/us-va/offices.json, build_politicians.py)
+  v3-transparency.json  what the public record holds and lacks (governments/us-va/transparency.json, checked by build/transparency.py)
   v3-politicians.json   every candidate for the five offices, by seat and election (build_politicians.py)
   v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids]]})
   v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
@@ -19,6 +20,7 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 import build_db  # noqa: E402
 import build_money  # noqa: E402
 import pack  # noqa: E402
+import transparency  # noqa: E402
 
 D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'app', 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 
@@ -469,6 +471,7 @@ if __name__ == '__main__':
     for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-offices.json', offices()), ('v3-pictures.json', pics), ('v3-quarters.json', quarters()), *((f'v3-year-{y}.json', f) for y, f in years.items())):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
+    transparency.write('us-va')
     pack.pack('us-va')
     print(len(bills), 'bills;', sum(1 for b in bills.values() if b['patron'] and b['patron']['id']), 'with a chief patron matched;',
           sum(1 for b in bills.values() if b['summary']), 'with a summary;', sum(len(b['rolls']) for b in bills.values()), 'roll calls;',

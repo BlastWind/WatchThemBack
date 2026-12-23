@@ -118,7 +118,7 @@ app = Path(__file__).resolve().parents[1] / "app"
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
 PAGE = sorted((app / "src").glob("v3*.ts"))
 assert len(PAGE) > 5
-for f in PAGE + [app / "static/index.html", app.parent / "governments/us-va/offices.json"]:
+for f in PAGE + [app / "static/index.html", app.parent / "governments/us-va/offices.json", app.parent / "governments/us-va/transparency.json"]:
     assert not BANNED.search(f.read_text()), f
 import json  # noqa: E402
 for t in json.loads((server.OUT / "topics.json").read_text())["topics"]:

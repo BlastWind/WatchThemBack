@@ -6,6 +6,7 @@ import { visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get,
   countBreaks, tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
 import { money as moneyWeb, funderPage } from './v3money.js';
+import { gapHref, transparency } from './v3transparency.js';
 import { ACTS, billsBy, type ActKind, type OfficeDTO } from './v3office.js';
 import { latest, missedWin, politiciansOf, standing, statewideNow, shareFrom, type Run, type SeatDTO, type Sources, type Standing } from './v3people.js';
 import { prefs, readSettings, cutWords, reaches, allowed, RANGE, DEFAULTS, type Settings } from './v3settings.js';
@@ -37,6 +38,8 @@ const pageHead = (heading: string, lede: Kid, ...path: [string, string?][]): HTM
 // ---- bill ----
 const CHAMBER: Record<string, string> = { H: 'House', S: 'Senate', G: 'Governor' };
 const stageName = (r: Roll): string => r.stage === 'final passage' ? 'Floor vote' : (r.committee || cap(r.stage)) + (r.stage === 'subcommittee' ? ' (subcommittee)' : '');
+/** A Senate bill sent to a subcommittee: nothing shows what happened there. shortcut: Virginia's wording and gap; name them in transparency.json when a second government has one. */
+const noNames = (chamber: string, text: string): boolean => here.gov === 'us-va' && chamber === 'S' && /^Assigned\b.*\bsub:/i.test(text);
 async function bill(key: string, tab: string): Promise<View> {
   const [b, coms] = await Promise.all([entry<BillPage>('v3/bill', key), get<Committees>('v3-committees')]), name = billName(key), patron = b.patron?.id ? db.member.get(b.patron.id) : null;
   const rolls = Object.entries(b.rolls).sort((x, y) => x[1].date.localeCompare(y[1].date)), topics = b.topics.map(t => ({ ...t, t: db.topic.get(t.id) })).filter((t): t is typeof t & { t: TopicCard } => !!t.t);
@@ -52,7 +55,7 @@ async function bill(key: string, tab: string): Promise<View> {
     h('ol', { class: 'timeline' }, b.history.map(([date, chamber, text, ref]) => {
       const r = ref ? b.rolls[ref] : null;
       return h('li', { class: r ? 'vote' : null }, h('span', { class: 'badge' }, icon(r ? 'vote' : 'dot')),
-        h('div', null, h('p', null, h('b', null, CHAMBER[chamber] || chamber), ' ', text),
+        h('div', null, h('p', null, h('b', null, CHAMBER[chamber] || chamber), ' ', text, noNames(chamber, text) ? [' ', link(gapHref('C4-senate'), 'No subcommittee vote found by us. Why?')] : null),
           r ? h('a', { class: 'tally', href: base + '/votes', title: 'See how each member voted' }, tallyBar(r), h('span', { class: 'mono' }, r.yeas + '–' + r.nays)) : null),
         h('time', { datetime: date }, day(date)));
     }), o ? h('li', { class: 'end ' + tone(o.outcome) }, h('span', { class: 'badge' }, icon(tone(o.outcome))), h('div', null, h('p', null, h('b', null, cap(o.outcome)), o.place ? ' in ' + [o.chamber, o.place].filter(Boolean).join(' ') : '')), h('time', { datetime: o.date }, day(o.date))) : null)];
@@ -510,7 +513,7 @@ document.addEventListener('click', e => { const m = document.getElementById('set
 // Addresses: / lists the governments; /<government>/<page>/<id>/<tab> is a page of one government. The host answers each with index.html.
 // Until 2026-12-23 they began with '#/'; those still work.
 const app = document.getElementById('app')!, nav = document.getElementById('nav')!, search = document.getElementById('search')!, where = document.getElementById('where')!;
-const HOME: Record<string, string> = { '': '', money: '', funder: '', bill: 'topics', member: 'politicians', politicians: 'politicians', politician: 'politicians', topic: 'topics', topics: 'topics' };
+const HOME: Record<string, string> = { '': '', money: '', funder: '', bill: 'topics', member: 'politicians', politicians: 'politicians', politician: 'politicians', topic: 'topics', topics: 'topics', transparency: 'transparency' };
 /** Pages that were folded into others on 2026-12-22, and where their old addresses lead now. */
 const MOVED: Record<string, string> = { funders: '', paths: 'money', who: 'money', members: 'politicians', bills: 'topics' };
 let govs: Gov[] = [], turn = 0, last = '';
@@ -538,7 +541,7 @@ async function route(): Promise<void> {
       loaded = true;
       if (Object.hasOwn(db.site.joined, arg)) return moveTo('/' + [g, name, encodeURIComponent(db.site.joined[arg]), extra].filter(Boolean).join('/'));
       view = name === 'member' || name === 'politician' ? await profile(arg, extra) : name === 'funder' ? await funderPage(arg, extra) : name === 'bill' ? await bill(arg, extra) : name === 'topic' ? await topic(arg)
-        : name === 'topics' ? topics(arg) : name === 'politicians' ? await politicians() : name === 'money' || name === '' ? await moneyWeb(arg) : (() => { throw new Error('no page'); })();
+        : name === 'topics' ? topics(arg) : name === 'transparency' ? await transparency(arg).then(x => { if (mine === turn) refocus = x.place; return x.view; }) : name === 'politicians' ? await politicians() : name === 'money' || name === '' ? await moneyWeb(arg) : (() => { throw new Error('no page'); })();
     }
   } catch {
     view = gov && !loaded ? notFound(['The data for ' + gov.name + ' has not been built or could not be loaded. ', link('/', 'See every government'), '.'])

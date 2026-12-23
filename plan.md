@@ -127,7 +127,7 @@ These three are one idea. Phase 0 asked ten questions of Virginia's public data.
 
 **The gaps view.** Two places.
 - In context: wherever a view would be blank, show a gap marker that says why, in one sentence, and links to the checklist item. "No vote found by us: the Senate's published files show no subcommittee votes." A gap must look different from "absent", "abstained" and "unrelated".
-- One page per jurisdiction: the checklist as a report on the record itself. Lead with what a voter cannot find out, then the office, then the ask.
+- One page per jurisdiction, the **Transparency** tab (the user chose the name, 2026-12-23; built for Virginia from `governments/us-va/transparency.json`): the checklist as a report on the record itself. Lead with what a voter cannot find out, then the office, then the ask.
 
 Rules for it:
 - Separate three causes and never blur them: the government does not record it; the government records it but does not publish it usably; we have not reached it. The third is our gap, not theirs, and the page must say so.
@@ -140,7 +140,7 @@ Virginia items already known from Phase 0, as seeds:
 
 | Gap | Cause | Effect |
 |---|---|---|
-| Senate subcommittee votes | Not recorded | No names on Senate subcommittee action |
+| Senate subcommittee votes | Not found by us | No names on Senate subcommittee action |
 | House bills left in committee with no vote | Not recorded | 78 of 441 such bills in 2026 have no named vote anywhere |
 | Lobbying filings | Recorded; behind a CAPTCHA, free-text subject, kept five years | Cannot link a funder to a bill |
 | Donor identity | No donor ID; employer uninformative for about half of individuals | Same donor under many spellings; industry unknown |
