@@ -105,7 +105,7 @@ export const share = (m: Member, d: number): number | null => { const [a, b] = m
 export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.site.members.filter(keep).map(m => share(m, d)).filter((v): v is number => v != null);
 
 // ---- addresses ----
-/** An address inside the government in view: govHref('bills') is '#/us-va/bills'. */
+/** An address inside the government in view: govHref('topics') is '#/us-va/topics'. */
 export const govHref = (path = ''): string => '#/' + here.gov + (path ? '/' + path : '');
 export const memberHref = (m: { id: string }): string => govHref('member/' + encodeURIComponent(m.id));
 export const topicHref = (id: string): string => govHref('topic/' + encodeURIComponent(id));
@@ -209,8 +209,8 @@ const TONE: Record<string, string> = { 'became law': 'done', vetoed: 'fail', 'de
 export const tone = (outcome: string | null): string => outcome ? TONE[outcome] || 'muted' : 'muted';
 export const statePill = (outcome: string | null): HTMLElement => h('span', { class: 'state ' + tone(outcome) }, icon(tone(outcome)), cap(outcome || 'no outcome found'));
 export const label = (text: Kid, href?: string, cls = ''): HTMLElement => h(href ? 'a' : 'span', { class: 'label ' + cls, href }, text);
-/** One bill as a row of a list, in the manner of an issue list. */
-export function billRow(b: BillRow): HTMLElement {
+/** One bill as a row of a list, in the manner of an issue list. `tagged`: name its topics, for lists that are not already under one. */
+export function billRow(b: BillRow, tagged = true): HTMLElement {
   const patron = b[4] ? db.member.get(b[4]) : null, topics = b[6].map(id => db.topic.get(id)).filter((t): t is TopicCard => !!t);
   return h('li', { class: 'brow', 'data-text': b[0] + ' ' + billName(b[0]) + ' ' + b[2] + ' ' + (b[5] || '') },
     h('span', { class: 'st ' + tone(b[3]), title: cap(b[3] || '') }, icon(tone(b[3]))),
@@ -218,7 +218,7 @@ export function billRow(b: BillRow): HTMLElement {
       h('a', { class: 'btitle', href: billHref(b[0]) }, b[2]),
       h('p', null, h('span', { class: 'mono' }, billName(b[0])), ' · ', cap(b[3] || 'no outcome found'), b[9] ? ' · introduced ' + day(b[9]) : '',
         patron ? [' by ', link(memberHref(patron), title(patron))] : b[5] ? ' by ' + b[5] : ''),
-      topics.length ? h('p', { class: 'labels' }, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : null),
+      tagged && topics.length ? h('p', { class: 'labels' }, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : null),
     h('span', { class: 'bvotes mono' }, b[7] ? h('span', null, 'House ' + b[7][0] + '–' + b[7][1]) : null, b[8] ? h('span', null, 'Senate ' + b[8][0] + '–' + b[8][1]) : null));
 }
 
