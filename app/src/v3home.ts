@@ -26,7 +26,7 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
   const ready = (g: Gov, name: string): HTMLElement => h('li', null, h('span', null, h('b', null, name), h('small', null, g.body)), h('a', { class: 'enter', href: '/' + g.id, 'aria-label': 'Open ' + name }, 'Open'));
   const missing = (name: string): HTMLElement => h('li', { class: 'none' }, h('span', null, h('b', null, name), h('small', null, 'Not analyzed yet')), help());
   const listOf = (place: StateDTO | 'us'): Kid => {
-    if (place === 'us') { const us = govs.find(g => g.id === 'us'); return us ? ready(us, 'Federal government') : missing('Federal government'); }
+    if (place === 'us') { const us = govs.find(g => g.id === 'us'); return us ? ready(us, 'Federal Government') : missing('Federal Government'); }
     const found = within(place.id), state = found.find(g => g.id === place.id), title = place.name + (place.id === 'us-dc' ? ' government' : ' state government');
     return [state ? ready(state, title) : missing(title), found.filter(g => g !== state).map(g => ready(g, g.name)), place.id === 'us-dc' ? null : missing(found.length > (state ? 1 : 0) ? 'Other counties, cities and towns' : 'Counties, cities and towns')];
   };
@@ -46,9 +46,9 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
   const byLoaded = [...states].sort((a, b) => within(a.id).length - within(b.id).length); // loaded ones last, so their names are drawn on top
   const world = s('g', { class: 'world' }, byLoaded.map(draw));
   const back = h('button', { type: 'button', class: 'mbtn', onclick: () => { zoom(null); pick.focus(); } }, 'Back to the full map');
-  const federal = h('button', { type: 'button', class: 'mbtn', onclick: () => zoom('us') }, 'Federal government');
+  const federal = h('button', { type: 'button', class: 'mbtn', onclick: () => zoom('us') }, 'Federal Government');
   const pick = h('select', { id: 'state', class: 'mbtn', 'aria-label': 'Pick a state', onchange: () => zoom(states.find(x => x.id === pick.value) || null) }, h('option', { value: '' }, 'Pick a state'), states.map(x => h('option', { value: x.id }, x.name))) as HTMLSelectElement;
-  const root = h('div', { class: 'map', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') zoom(null); } }, h('div', { class: 'mbar' }, back, federal, pick),
+  const root = h('div', { class: 'map', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') zoom(null); } }, h('div', { class: 'mbar' }, back, federal, h('span', null, 'or'), pick),
     s('svg', { viewBox: `0 0 ${SHEET.w} ${SHEET.h}`, role: 'group', 'aria-label': 'Map of the United States' }, world), panel);
   function zoom(to: Place): void {
     const state = to && to !== 'us' ? to : null, path = state && shapes.get(state.id)!;
