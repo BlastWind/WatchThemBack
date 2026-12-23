@@ -25,7 +25,10 @@ Each sample's own `SOURCES.md` under `data/samples/` gives the exact files and r
 
 ## The checklist for Virginia (FINDINGS.md has the evidence)
 
-- Floor and committee votes: named roll calls; Senate subcommittee votes are never recorded.
+- The full questionnaire, answered 2026-12-23: the "Virginia" tab of https://claude.ai/artifact/Bxhi32Ph9a9e4xR7QydTza
+- Floor and committee votes: named roll calls. Senate subcommittee votes: not found by us. LIS shows none for 2025 or 2026,
+  but Senate Rule 20(d) says "All votes on bills shall be recorded", so "not recorded" is not proven (checked 2026-12-23,
+  https://apps.senate.virginia.gov/Portal/Resources/SenateRules.pdf).
 - Bills: history, referrals, outcome, summaries; full text is not loaded.
 - Committees: names and seats; no roles (chair) and no dates, and only members serving now.
 - Money: itemised gifts and payments from 2012 on; no donor id, so donors are matched by rule and by raters.

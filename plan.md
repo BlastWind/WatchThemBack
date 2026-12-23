@@ -392,7 +392,7 @@ Scripts for fetching, processing, rating and building sit together in `scripts/`
 4. **News** is tracked for each person and for each PAC.
 5. **Every PAC is found and labelled with AI**, and carries an industry, so PACs can be sorted by industry.
 6. **Shared lists.** One topic registry for every government (already so) and one industry list.
-7. **Two raters is the default, and the agent still asks before each run.** This replaces "one by default" above.
+7. **Two raters is the default, and the agent still asks before each run.** This replaces "one by default" above. Superseded 2026-12-23 by the user: always two (one for logos), without asking.
 8. **What is published.** Raw downloads never. The processed tables and the page data are. The code is open source.
    Each government's terms decide what may be published from its record.
 9. **Decisions through a small page.** When the user has rulings to make, the agent serves a page, the answers are
