@@ -94,11 +94,12 @@ def apply():
             cat, who, basis = "unclear", "the user" if rest else "Claude, the default stated on the decision page (the user left that question unanswered)", "raters disagreed"
         out.append({"key": key(r["purpose"]), "purpose_id": pid, "purpose": r["purpose"], "category": cat, "decided_by": who, "basis": basis})
     text = {r["purpose_id"]: r["purpose"] for r in read(D / "more/items.csv")} if (D / "more/items.csv").exists() else {}
+    ruled = {r["purpose_id"]: r for r in read(D / "more/decided.csv")} if (D / "more/decided.csv").exists() else {}
     for name in ("agreed", "disagreements"):  # the purposes `more` picked: a split between the two raters is "unclear" until the user rules
         for r in read(D / f"more/{name}.csv") if (D / f"more/{name}.csv").exists() else []:
             same = name == "agreed"
-            out.append({"key": key(text[r["purpose_id"]]), "purpose_id": r["purpose_id"], "purpose": text[r["purpose_id"]], "category": r["category"] if same else "unclear",
-                        "decided_by": "two raters agreeing" if same else "nobody yet: the two raters disagreed", "basis": f"data/money/spending/more/{name}.csv"})
+            out.append({"key": key(text[r["purpose_id"]]), "purpose_id": r["purpose_id"], "purpose": text[r["purpose_id"]], "category": r["category"] if same else ruled.get(r["purpose_id"], {"value": "unclear"})["value"],
+                        "decided_by": "two raters agreeing" if same else ruled[r["purpose_id"]]["decided_by"] if r["purpose_id"] in ruled else "the user took the agent's suggestion to keep the small splits unclear", "basis": f"data/money/spending/more/{name}.csv"})
     assert len({r["key"] for r in out}) == len(out) and {r["category"] for r in out} <= cats
     write(D / "assignments.csv", list(out[0]), out)
     print(collections.Counter(r["decided_by"] for r in out))

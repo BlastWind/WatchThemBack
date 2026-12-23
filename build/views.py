@@ -38,11 +38,12 @@ def ballot(con):
             people[to] += x
         else:
             donors[to].append([giver, name, round(x)])
+    ruled = {r['code']: {'side': r['value'].replace('unsettled', 'not found'), 'basis': r['decided_by'] if r['value'] != 'unsettled' else 'neither rater found it; ' + r['decided_by'], **dict([r['corrects'].split('=', 1)] if r['corrects'] else [])} for r in read('data/ballot/us-va/decided.csv')}
     committees = {r['code']: {'name': r['name'], 'questions': [q for q in r['question_id'].split(';') if q], 'local': r['local_question'], 'side': '' if OPEN.search(r['basis']) else r['side'].replace('not found', ''),
                               'basis': r['basis'], 'source': r['source_url'], 'quote': r['quote'], 'raised': round(total[r['code']]), 'donors': donors[r['code']], 'small': round(people[r['code']]),
-                              'years': [r['first_month'][:4], r['last_month'][:4]]} for r in read('data/ballot/us-va/committees.csv')}
+                              'years': [r['first_month'][:4], r['last_month'][:4]]} for r in ({**r, **ruled.get(r['code'], {})} for r in read('data/ballot/us-va/committees.csv'))}
     topics, known = defaultdict(list), {r[0] for r in con.execute('SELECT id FROM topic')}
-    for r in read('data/axes/amendments/ballot.csv') + read('data/axes/ballot_2/ballot.csv'):  # what each question is about (raters/new_topics.py)
+    for r in read('data/axes/amendments/ballot.csv') + read('data/axes/ballot_2/ballot.csv') + read('data/axes/decided/ballot.csv'):  # what each question is about (raters/new_topics.py)
         assert r['topic_id'] in known, r
         topics[r['question_id']].append([r['topic_id'], r['end'], r['centrality'], r['reason']])
     questions = [{**{k: q.get(k) or '' for k in keep}, 'topics': topics[q['id']], 'yes': int(q['yes_votes'] or 0) or None, 'no': int(q['no_votes'] or 0) or None,

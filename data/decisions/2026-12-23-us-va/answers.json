@@ -38,5 +38,540 @@
   "value": "unclear",
   "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
   "at": "2026-12-23T18:25:44.955Z"
+ },
+ "topic_am_1": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Narrows the disqualifying finding to lacking the capacity to understand the act of voting.",
+  "at": "2026-12-23T21:05:29.717Z"
+ },
+ "topic_am_2": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Narrows the disqualifying finding to lacking the capacity to understand the act of voting.",
+  "at": "2026-12-23T21:05:29.723Z"
+ },
+ "topic_am_5": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Narrows the disqualifying finding to lacking the capacity to understand the act of voting.",
+  "at": "2026-12-23T21:05:29.725Z"
+ },
+ "topic_am_3": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: The topic is about spouses of service members and veterans; this question is about first responders.",
+  "at": "2026-12-23T21:05:29.727Z"
+ },
+ "topic_am_4": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: The right it creates covers birth control: the question put to voters in 2026 says so in words.",
+  "at": "2026-12-23T21:05:29.729Z"
+ },
+ "topic_am_6": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: It changes how the state splits lottery money, not the taxes, bonds or grants a locality may use.",
+  "at": "2026-12-23T21:05:29.731Z"
+ },
+ "topic_am_7": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: The question says it protects doctors and nurses from being punished for these decisions.",
+  "at": "2026-12-23T21:05:29.733Z"
+ },
+ "topic_3": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Raises the storage amounts and moves the deadlines back to 2040 and 2050.",
+  "at": "2026-12-23T21:05:29.735Z"
+ },
+ "topic_9": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: It sets up a monthly citizenship check. The state's summary names no step before cancelling that it adds or removes.",
+  "at": "2026-12-23T21:05:29.736Z"
+ },
+ "topic_15": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: It asks for guidance before a permit is revoked, and changes no permit requirement.",
+  "at": "2026-12-23T21:05:29.738Z"
+ },
+ "topic_45": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Lets the affiliate's costs be recovered, and limits the terms on which they are.",
+  "at": "2026-12-23T21:05:29.740Z"
+ },
+ "topic_72": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Lets the prosecution bring its own evaluation against a claim of incompetence.",
+  "at": "2026-12-23T21:05:29.741Z"
+ },
+ "topic_73": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Loosens how often these students must be tested.",
+  "at": "2026-12-23T21:05:29.743Z"
+ },
+ "topic_75": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: State tax debt comes under the cap on wages that may be garnished. Rater 2's end does not match its own reason.",
+  "at": "2026-12-23T21:05:29.745Z"
+ },
+ "topic_160": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Same change as HB1979: state tax debt comes under the cap on wages that may be garnished.",
+  "at": "2026-12-23T21:05:29.747Z"
+ },
+ "topic_91": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Swaps one person who may inspect a report for another.",
+  "at": "2026-12-23T21:05:29.748Z"
+ },
+ "topic_209": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Same as SB1028: swaps one person who may inspect a report for another.",
+  "at": "2026-12-23T21:05:29.750Z"
+ },
+ "topic_114": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Leaves commercially significant plants out of the definition.",
+  "at": "2026-12-23T21:05:29.752Z"
+ },
+ "topic_145": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Adds a permit review and a written contract before an inspection.",
+  "at": "2026-12-23T21:05:29.753Z"
+ },
+ "topic_149": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Authorizes and licenses electronic gaming devices.",
+  "at": "2026-12-23T21:05:29.755Z"
+ },
+ "topic_151": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Rater 1 found some notice periods made longer and others shorter.",
+  "at": "2026-12-23T21:05:29.757Z"
+ },
+ "topic_158": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Opens recovery through base rates and bars it for some solar, wind and storage costs.",
+  "at": "2026-12-23T21:05:29.758Z"
+ },
+ "topic_161": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Removes requirements that had been put on the waivers.",
+  "at": "2026-12-23T21:05:29.760Z"
+ },
+ "topic_163": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Takes away a ground for eviction. Rater 2's end does not match its own reason.",
+  "at": "2026-12-23T21:05:29.761Z"
+ },
+ "topic_164": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Raises the size of the program and caps the minimum bill.",
+  "at": "2026-12-23T21:05:29.763Z"
+ },
+ "topic_169": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Softens the answer to a first technical violation and lengthens felony probation.",
+  "at": "2026-12-23T21:05:29.765Z"
+ },
+ "topic_179": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Requires transfers to federal immigration officers and bars policies against helping them.",
+  "at": "2026-12-23T21:05:29.767Z"
+ },
+ "topic_201": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Adds court-ordered services and says when a defendant may offer evidence of mental condition.",
+  "at": "2026-12-23T21:05:29.768Z"
+ },
+ "topic_202": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Adds threats to discharge a firearm, and lowers the penalty for people under 18.",
+  "at": "2026-12-23T21:05:29.770Z"
+ },
+ "topic_212": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: The state's summary does not settle whether the new flat penalties add to the 20 percent penalty or replace it.",
+  "at": "2026-12-23T21:05:29.772Z"
+ },
+ "topic_231": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Adds uses for the money and bars others.",
+  "at": "2026-12-23T21:05:29.773Z"
+ },
+ "topic_517": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Adds uses for the money and bars others.",
+  "at": "2026-12-23T21:05:29.775Z"
+ },
+ "topic_271": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: It is about child day programs on military subsidies, not home-based providers.",
+  "at": "2026-12-23T21:05:29.777Z"
+ },
+ "topic_274": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Bars insurers from requiring prior authorization for this therapy.",
+  "at": "2026-12-23T21:05:29.778Z"
+ },
+ "topic_277": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Adds a right to cancel, and exempts some first sales of lots.",
+  "at": "2026-12-23T21:05:29.780Z"
+ },
+ "topic_286": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Expands public money for private school costs. Rater 1's end does not match its own reason.",
+  "at": "2026-12-23T21:05:29.781Z"
+ },
+ "topic_313": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Makes the Algebra I endorsement easier to get.",
+  "at": "2026-12-23T21:05:29.783Z"
+ },
+ "topic_314": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Customers bear equipment costs; utilities pay for delays.",
+  "at": "2026-12-23T21:05:29.785Z"
+ },
+ "topic_333": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Makes solar a permitted use, under criteria a local ordinance sets.",
+  "at": "2026-12-23T21:05:29.787Z"
+ },
+ "topic_359": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Adds a condition a family must meet before a hearing.",
+  "at": "2026-12-23T21:05:29.789Z"
+ },
+ "topic_364": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Removes the bar on stopping a car for these defects.",
+  "at": "2026-12-23T21:05:29.790Z"
+ },
+ "topic_397": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: It is about when a person may sue, not the time to file a complaint or which employers are covered.",
+  "at": "2026-12-23T21:05:29.792Z"
+ },
+ "topic_416": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: Speeding is driving conduct; the topic is about unpaid debts and conduct that is not driving.",
+  "at": "2026-12-23T21:05:29.794Z"
+ },
+ "topic_448": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Adds patrol rifle classroom training to the standards.",
+  "at": "2026-12-23T21:05:29.795Z"
+ },
+ "topic_456": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Drops the virtual course and narrows which credentials count.",
+  "at": "2026-12-23T21:05:29.797Z"
+ },
+ "topic_716": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Drops the virtual course and narrows which credentials count.",
+  "at": "2026-12-23T21:05:29.799Z"
+ },
+ "topic_497": {
+  "value": "off",
+  "note": "Claude, asked by the user to decide: Whether a value fixed at 2023 raises or lowers the tax depends on how car prices move.",
+  "at": "2026-12-23T21:05:29.800Z"
+ },
+ "topic_527": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Lets schools shorten one deadline and lengthens another.",
+  "at": "2026-12-23T21:05:29.802Z"
+ },
+ "topic_552": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Ends some fines for juveniles, and has courts set costs for their parents.",
+  "at": "2026-12-23T21:05:29.804Z"
+ },
+ "topic_562": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Requires the state to offer payment plans and limits its power to end them.",
+  "at": "2026-12-23T21:05:29.805Z"
+ },
+ "topic_573": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Lets affiliated nonprofits hold these drawings, within limits.",
+  "at": "2026-12-23T21:05:29.807Z"
+ },
+ "topic_577": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Allows delivery, though not to public gathering places.",
+  "at": "2026-12-23T21:05:29.809Z"
+ },
+ "topic_598": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Adds one pause in the time limit on collection and removes another.",
+  "at": "2026-12-23T21:05:29.810Z"
+ },
+ "topic_628": {
+  "value": "mixed",
+  "note": "Claude, asked by the user to decide: Adds stepchildren, and limits the waiver to undergraduate study and last-dollar cost.",
+  "at": "2026-12-23T21:05:29.812Z"
+ },
+ "topic_633": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Opens these records to more agencies. Rater 2's end does not match its own reason.",
+  "at": "2026-12-23T21:05:29.814Z"
+ },
+ "topic_644": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Narrows the exemption for college buildings.",
+  "at": "2026-12-23T21:05:29.815Z"
+ },
+ "topic_669": {
+  "value": "A",
+  "note": "Claude, asked by the user to decide: Gives owners more time to pay and to get land back.",
+  "at": "2026-12-23T21:05:29.817Z"
+ },
+ "topic_683": {
+  "value": "B",
+  "note": "Claude, asked by the user to decide: Exempts volunteers from the abandonment and licensing rules.",
+  "at": "2026-12-23T21:05:29.819Z"
+ },
+ "ballot_RC-20-00006": {
+  "value": "no",
+  "note": "Claude, asked by the user to decide: The committee's own registration ticks Oppose. The other page is another site's label.",
+  "at": "2026-12-23T21:05:29.820Z"
+ },
+ "ballot_RC-26-00006": {
+  "value": "no",
+  "note": "Claude, asked by the user to decide: Both raters have no on Questions 1 and 2. A yes on Question 3 is reported and is not shown: a committee has one side here.",
+  "at": "2026-12-23T21:05:29.822Z"
+ },
+ "ballot_RC-26-00041": {
+  "value": "no",
+  "note": "Claude, asked by the user to decide: Its registration opposes Questions 1, 2 and 3.",
+  "at": "2026-12-23T21:05:29.824Z"
+ },
+ "ballot_RC-26-00042": {
+  "value": "yes",
+  "note": "Claude, asked by the user to decide: Both raters found support; its own page names Richmond and Chesterfield.",
+  "at": "2026-12-23T21:05:29.825Z"
+ },
+ "ballot_RC-12-01409": {
+  "value": "unsettled",
+  "note": "Claude, asked by the user to decide: Neither the question nor the side was found.",
+  "at": "2026-12-23T21:05:29.827Z"
+ },
+ "ballot_RC-12-01444": {
+  "value": "unsettled",
+  "note": "Claude, asked by the user to decide: No page says which side.",
+  "at": "2026-12-23T21:05:29.828Z"
+ },
+ "ballot_RC-12-01447": {
+  "value": "unsettled",
+  "note": "Claude, asked by the user to decide: Neither the question nor the side was found.",
+  "at": "2026-12-23T21:05:29.829Z"
+ },
+ "ballot_RC-13-00436": {
+  "value": "unsettled",
+  "note": "Claude, asked by the user to decide: No page was found.",
+  "at": "2026-12-23T21:05:29.831Z"
+ },
+ "ballot_RC-21-00016": {
+  "value": "unsettled",
+  "note": "Claude, asked by the user to decide: Its registration contradicts itself: \"Opposition\" in the subject, Support in the box.",
+  "at": "2026-12-23T21:05:29.832Z"
+ },
+ "spend_q00027": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Almost all went to FP1 Strategies, and the words say advertising.",
+  "at": "2026-12-23T21:05:29.833Z"
+ },
+ "spend_q00103": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Paid to outside media firms for messages to voters.",
+  "at": "2026-12-23T21:05:29.834Z"
+ },
+ "spend_q00225": {
+  "value": "canvassing",
+  "note": "Claude, asked by the user to decide: The words say canvassing; most went to Fieldworks.",
+  "at": "2026-12-23T21:05:29.836Z"
+ },
+ "spend_q00256": {
+  "value": "fundraising",
+  "note": "Claude, asked by the user to decide: Paid to golf clubs: a campaign's golf tournament is an event held to raise money.",
+  "at": "2026-12-23T21:05:29.837Z"
+ },
+ "spend_q00267": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Paid to Buying Time, LLC, beside a week number: airtime.",
+  "at": "2026-12-23T21:05:29.839Z"
+ },
+ "spend_q00271": {
+  "value": "fundraising",
+  "note": "Claude, asked by the user to decide: The words say fundraising.",
+  "at": "2026-12-23T21:05:29.840Z"
+ },
+ "spend_q00293": {
+  "value": "events",
+  "note": "Claude, asked by the user to decide: The words say event.",
+  "at": "2026-12-23T21:05:29.841Z"
+ },
+ "spend_q00307": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: A digital plan bought from Creative Direct.",
+  "at": "2026-12-23T21:05:29.842Z"
+ },
+ "spend_q00333": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Production, paid to Ascent Media.",
+  "at": "2026-12-23T21:05:29.844Z"
+ },
+ "spend_q00417": {
+  "value": "unclear",
+  "note": "Claude, asked by the user to decide: Design and production of what is not said.",
+  "at": "2026-12-23T21:05:29.845Z"
+ },
+ "spend_q00418": {
+  "value": "fundraising",
+  "note": "Claude, asked by the user to decide: Paid mostly to golf clubs: a campaign's golf tournament is an event held to raise money.",
+  "at": "2026-12-23T21:05:29.846Z"
+ },
+ "spend_q00438": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Planning of media buys, paid to Sage Media.",
+  "at": "2026-12-23T21:05:29.848Z"
+ },
+ "spend_q00443": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Digital media, paid to digital ad firms.",
+  "at": "2026-12-23T21:05:29.850Z"
+ },
+ "spend_q00456": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: The words name advertising.",
+  "at": "2026-12-23T21:05:29.852Z"
+ },
+ "spend_q00507": {
+  "value": "staff",
+  "note": "Claude, asked by the user to decide: Repays a caucus for a campaign manager.",
+  "at": "2026-12-23T21:05:29.854Z"
+ },
+ "spend_q00519": {
+  "value": "fundraising",
+  "note": "Claude, asked by the user to decide: Paid to golf clubs: a campaign's golf tournament is an event held to raise money.",
+  "at": "2026-12-23T21:05:29.855Z"
+ },
+ "spend_q00521": {
+  "value": "giving",
+  "note": "Claude, asked by the user to decide: Paid to party committees.",
+  "at": "2026-12-23T21:05:29.857Z"
+ },
+ "spend_q00573": {
+  "value": "giving",
+  "note": "Claude, asked by the user to decide: Paid to the Republican Party of Virginia.",
+  "at": "2026-12-23T21:05:29.858Z"
+ },
+ "spend_q00607": {
+  "value": "giving",
+  "note": "Claude, asked by the user to decide: Most of it is dues to party caucuses.",
+  "at": "2026-12-23T21:05:29.859Z"
+ },
+ "spend_q00611": {
+  "value": "giving",
+  "note": "Claude, asked by the user to decide: Paid mostly to other candidates and PACs.",
+  "at": "2026-12-23T21:05:29.861Z"
+ },
+ "spend_q00613": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Production, paid to Red October Productions.",
+  "at": "2026-12-23T21:05:29.863Z"
+ },
+ "spend_q00945": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Production, paid to Red October Productions.",
+  "at": "2026-12-23T21:05:29.865Z"
+ },
+ "spend_q00645": {
+  "value": "office",
+  "note": "Claude, asked by the user to decide: Compliance work belongs here by the category's own definition.",
+  "at": "2026-12-23T21:05:29.867Z"
+ },
+ "spend_q00646": {
+  "value": "office",
+  "note": "Claude, asked by the user to decide: Taxes paid to the IRS on closing the account.",
+  "at": "2026-12-23T21:05:29.869Z"
+ },
+ "spend_q00704": {
+  "value": "giving",
+  "note": "Claude, asked by the user to decide: Paid to the Democratic Party of Virginia.",
+  "at": "2026-12-23T21:05:29.871Z"
+ },
+ "spend_q00751": {
+  "value": "fundraising",
+  "note": "Claude, asked by the user to decide: A golf tournament and clambake held at a club.",
+  "at": "2026-12-23T21:05:29.872Z"
+ },
+ "spend_q00752": {
+  "value": "canvassing",
+  "note": "Claude, asked by the user to decide: Voter identification is done by contacting voters; paid to Conquest Communications Group.",
+  "at": "2026-12-23T21:05:29.874Z"
+ },
+ "spend_q00762": {
+  "value": "mail",
+  "note": "Claude, asked by the user to decide: Most of the things named are printed.",
+  "at": "2026-12-23T21:05:29.876Z"
+ },
+ "spend_q00800": {
+  "value": "software",
+  "note": "Claude, asked by the user to decide: The words say web.",
+  "at": "2026-12-23T21:05:29.877Z"
+ },
+ "spend_q00808": {
+  "value": "advertising",
+  "note": "Claude, asked by the user to decide: Paid to SB Digital, Inc.",
+  "at": "2026-12-23T21:05:29.879Z"
+ },
+ "spend_q00834": {
+  "value": "staff",
+  "note": "Claude, asked by the user to decide: Paid to two people for managing the campaign.",
+  "at": "2026-12-23T21:05:29.880Z"
+ },
+ "spend_q00886": {
+  "value": "software",
+  "note": "Claude, asked by the user to decide: Renting a list is buying data.",
+  "at": "2026-12-23T21:05:29.882Z"
+ },
+ "spend_q00925": {
+  "value": "giving",
+  "note": "Claude, asked by the user to decide: Paid mostly to the Virginia Senate Republican Caucus.",
+  "at": "2026-12-23T21:05:29.883Z"
+ },
+ "spend_q00929": {
+  "value": "staff",
+  "note": "Claude, asked by the user to decide: Paid to people by name, as field organizers.",
+  "at": "2026-12-23T21:05:29.885Z"
+ },
+ "spend_q00965": {
+  "value": "unclear",
+  "note": "Claude, asked by the user to decide: Two categories in one payment, with no split.",
+  "at": "2026-12-23T21:05:29.886Z"
+ },
+ "spend_q00971": {
+  "value": "giving",
+  "note": "Claude, asked by the user to decide: Paid to a PAC.",
+  "at": "2026-12-23T21:05:29.888Z"
+ },
+ "spend_q00991": {
+  "value": "fundraising",
+  "note": "Claude, asked by the user to decide: Goods for a campaign's online store, sold to raise money.",
+  "at": "2026-12-23T21:05:29.890Z"
+ },
+ "spend_q01008": {
+  "value": "fundraising",
+  "note": "Claude, asked by the user to decide: The words say fundraiser.",
+  "at": "2026-12-23T21:05:29.891Z"
+ },
+ "spend_q01039": {
+  "value": "office",
+  "note": "Claude, asked by the user to decide: A filing fee, which is not a gift.",
+  "at": "2026-12-23T21:05:29.893Z"
+ },
+ "spend_q01054": {
+  "value": "staff",
+  "note": "Claude, asked by the user to decide: Paid to Paychex, a payroll service: payroll taxes.",
+  "at": "2026-12-23T21:05:29.894Z"
  }
 }

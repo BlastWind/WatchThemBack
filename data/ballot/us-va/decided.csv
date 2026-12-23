@@ -1,0 +1,10 @@
+code,value,reason,decided_by,corrects
+RC-20-00006,no,The committee's own registration ticks Oppose. The other page is another site's label.,"Claude, asked by the user to decide",
+RC-26-00006,no,Both raters have no on Questions 1 and 2. A yes on Question 3 is reported and is not shown: a committee has one side here.,"Claude, asked by the user to decide",
+RC-26-00041,no,"Its registration opposes Questions 1, 2 and 3.","Claude, asked by the user to decide",question_id=us-va-ballot-2026-11-1;us-va-ballot-2026-11-2;us-va-ballot-2026-11-3
+RC-26-00042,yes,Both raters found support; its own page names Richmond and Chesterfield.,"Claude, asked by the user to decide","local_question=Richmond and Chesterfield County, a 1% sales tax for schools"
+RC-12-01409,unsettled,Neither the question nor the side was found.,"Claude, asked by the user to decide",
+RC-12-01444,unsettled,No page says which side.,"Claude, asked by the user to decide",
+RC-12-01447,unsettled,Neither the question nor the side was found.,"Claude, asked by the user to decide",
+RC-13-00436,unsettled,No page was found.,"Claude, asked by the user to decide",
+RC-21-00016,unsettled,"Its registration contradicts itself: ""Opposition"" in the subject, Support in the box.","Claude, asked by the user to decide",

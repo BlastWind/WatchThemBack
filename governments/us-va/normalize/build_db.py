@@ -17,7 +17,7 @@ import ledger as LG  # noqa: E402  (every merge and topic-tree ruling: data/ledg
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
 SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a second blind rater's verdict per placement
 RULINGS = W / "data/axes/session2026/second_rater/rulings.csv"  # the user's rulings where the two raters differed
-PLACEMENTS = [W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv", W / "data/axes/broad_topics/final_placements.csv"]  # every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
+PLACEMENTS = [W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv", W / "data/axes/broad_topics/final_placements.csv", W / "data/axes/decided/placements.csv"]  # every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
 SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
 
 DIRECTIONS = W / "data/axes/directions/directions.json"  # cross-subject directions, each with two sides
