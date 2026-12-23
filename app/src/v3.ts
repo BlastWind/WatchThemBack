@@ -8,7 +8,7 @@ import { visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get,
 import { money as moneyWeb, funderPage } from './v3money.js';
 import { gapHref, transparency } from './v3transparency.js';
 import { ACTS, billsBy, type ActKind, type OfficeDTO } from './v3office.js';
-import { actsOf, asked, askedRow, ballotView, budgetOf, budgetTab, committeeHref, committeeView, committeesView, officeTabs, searchable, type Asked, type Hit } from './v3more.js';
+import { actsOf, asked, BY_COMMITTEE, committeeCards, askedRow, ballotView, budgetOf, budgetTab, committeeHref, committeeView, committeesView, officeTabs, searchable, type Asked, type Hit } from './v3more.js';
 import { latest, missedWin, politiciansOf, standing, statewideNow, shareFrom, type Run, type SeatDTO, type Sources, type Standing } from './v3people.js';
 import { prefs, readSettings, cutWords, reaches, allowed, RANGE, DEFAULTS, type Settings } from './v3settings.js';
 
@@ -348,14 +348,15 @@ const UNPLACED: TopicCard = { id: 'unplaced', question: 'Bills we have not place
 const splitVote = (v: [number, number] | null): boolean => !!v && v[0] + v[1] > 0 && reaches(Math.min(...v), v[0] + v[1], prefs.now.close);
 interface TopicHit { t: TopicCard; bills: BillRow[]; put: Asked[]; byBill: boolean }
 async function topics(arg: string): Promise<View> {
-  const voters = await asked();
+  const byCommittee = arg.startsWith(BY_COMMITTEE), whole = byCommittee ? BY_COMMITTEE : 'all'; // the same panel, search and filters, with committees in the place of topics
+  const [voters, coms] = await Promise.all([asked(), byCommittee ? committeeCards() : null]);
   const st = topicsState, on = new Map<string, BillRow[]>();
-  for (const b of db.bills) for (const id of b[6].length ? b[6] : [UNPLACED.id]) on.set(id, [...(on.get(id) || []), b]);
-  const all = [...db.topics.topics, ...(on.has(UNPLACED.id) ? [UNPLACED] : [])];
-  const subjects = [{ id: 'all', name: 'All subjects' }, ...db.topics.subjects, ...(on.has(UNPLACED.id) ? [{ id: UNPLACED.id, name: UNPLACED_NAME }] : [])];
-  let sub = arg || 'all', limit = 40;
+  for (const b of db.bills) for (const id of coms ? [b[11] || coms.none.id] : b[6].length ? b[6] : [UNPLACED.id]) { const mine = on.get(id); if (mine) mine.push(b); else on.set(id, [b]); }
+  const all = coms ? coms.cards : [...db.topics.topics, ...(on.has(UNPLACED.id) ? [UNPLACED] : [])];
+  const subjects = coms ? [{ id: whole, name: 'All committees' }, ...coms.chambers] : [{ id: whole, name: 'All subjects' }, ...db.topics.subjects, ...(on.has(UNPLACED.id) ? [{ id: UNPLACED.id, name: UNPLACED_NAME }] : [])];
+  let sub = arg || whole, limit = 40;
   if (!subjects.some(x => x.id === sub)) throw new Error('no subject');
-  const within = (t: TopicCard, id: string): boolean => id === 'all' || t.subject_ids.includes(id), nameOf = (id: string): string => subjects.find(x => x.id === id)!.name;
+  const within = (t: TopicCard, id: string): boolean => id === whole || t.subject_ids.includes(id), nameOf = (id: string): string => subjects.find(x => x.id === id)!.name;
   const subjectHref = (id: string): string => govHref('topics/' + encodeURIComponent(id));
 
   const hits = (): TopicHit[] => {
@@ -369,7 +370,7 @@ async function topics(arg: string): Promise<View> {
   };
   const topicRow = ({ t, bills, put, byBill }: TopicHit): HTMLElement => {
     const law = bills.filter(b => b[3] === 'became law').length, close = bills.filter(b => splitVote(b[7]) || splitVote(b[8])).length, inside = h('div', { class: 'tbills', onclick: () => { came.topic = t.id; } });
-    const fill = (): void => { if (!inside.childNodes.length) inside.append(...flat([t === UNPLACED ? null : h('p', null, link(topicHref(t.id), 'See where each member stands on this topic')), h('ul', { class: 'list' }, put.map(askedRow), fold(bills.map(b => billRow(b, false)), 60, 'bills'))])); };
+    const fill = (): void => { if (!inside.childNodes.length) inside.append(...flat([t === UNPLACED || t === coms?.none ? null : h('p', null, coms ? link(committeeHref(t.id), 'See who sits on this committee and who gave to them') : link(topicHref(t.id), 'See where each member stands on this topic')), h('ul', { class: 'list' }, put.map(askedRow), fold(bills.map(b => billRow(b, !!coms)), 60, 'bills'))])); };
     const open = st.q ? byBill : st.open.has(t.id);
     if (open) fill();
     return h('details', { class: 'trow', open, ontoggle: (e: Event) => {
@@ -377,7 +378,7 @@ async function topics(arg: string): Promise<View> {
       if (now) fill();
       if (!st.q) st.open[now ? 'add' : 'delete'](t.id); // so that coming back from a bill finds the topic still open
     } }, h('summary', null, h('span', null, h('b', null, t.question),
-      h('small', null, [sub === 'all' && t !== UNPLACED ? t.subject_ids.map(nameOf).join('; ') : '', law ? law + ' became law' : 'none became law', close ? close + ' split the chamber' : ''].filter(Boolean).join(' · '))),
+      h('small', null, [sub === whole && t !== UNPLACED && !coms ? t.subject_ids.map(nameOf).join('; ') : '', law ? law + ' became law' : 'none became law', close ? close + ' split the chamber' : ''].filter(Boolean).join(' · '))),
       h('span', { class: 'count' }, put.length ? plural(put.length, 'ballot question') + ', ' : '', plural(bills.length, 'bill'))), inside);
   };
 
@@ -388,29 +389,29 @@ async function topics(arg: string): Promise<View> {
     e.preventDefault(); choose(x.id);
   } }, h('span', null, x.name), n) }; });
   const pick = h('select', { onchange: () => choose(pick.value) }, subjects.map(x => h('option', { value: x.id }, x.name))) as HTMLSelectElement;
-  const real = (xs: TopicHit[]): number => xs.filter(x => x.t !== UNPLACED).length; // the unplaced bills are listed like a topic but are not one
+  const real = (xs: TopicHit[]): number => xs.filter(x => x.t !== UNPLACED && x.t !== coms?.none).length; // the unplaced bills are listed like a topic but are not one
   const render = (): void => {
     const found = hits(), mine = found.filter(x => within(x.t, sub)), bills = new Set(mine.flatMap(x => x.bills));
     for (const i of items) { const n = i.id === UNPLACED.id ? found.find(x => x.t === UNPLACED)?.bills.length || 0 : real(found.filter(x => within(x.t, i.id))); i.n.textContent = num(n); i.el.classList.toggle('none', !n); i.el.setAttribute('aria-current', String(i.id === sub)); }
     pick.value = came.subject = sub;
     heading.textContent = nameOf(sub);
-    count.textContent = (sub === UNPLACED.id ? '' : plural(real(mine), 'topic') + ', ') + plural(bills.size, 'bill') + (mine.length > limit ? '. First ' + limit + ' topics shown.' : '');
+    count.textContent = (sub === UNPLACED.id ? '' : plural(real(mine), coms ? 'committee' : 'topic') + ', ') + plural(bills.size, 'bill') + (mine.length > limit ? '. First ' + limit + (coms ? ' committees' : ' topics') + ' shown.' : '');
     list.replaceChildren(...flat([mine.slice(0, limit).map(topicRow), mine.length ? null : h('p', { class: 'blank' }, 'Nothing here matches. Try another subject, a bill number like HB 19, a word from a title, or a patron\'s last name.'),
       mine.length > limit ? h('p', { class: 'morerow' }, h('button', { type: 'button', class: 'btn', onclick: () => { limit += 60; render(); } }, 'Show more')) : null]));
   };
   const search = (e: Event): void => {
     const before = st.q;
     st.q = (e.target as HTMLInputElement).value.trim(); limit = 40;
-    if (st.q && !before && sub !== 'all') { sub = 'all'; history.replaceState(null, '', subjectHref(sub)); } // a search looks in every subject; the panel then narrows it
+    if (st.q && !before && sub !== whole) { sub = whole; history.replaceState(null, '', subjectHref(sub)); } // a search looks in every subject; the panel then narrows it
     render();
   };
   const inSession = db.bills.filter(b => !st.session || b[10] === st.session), law = inSession.filter(b => b[3] === 'became law').length;
   const when = h('select', { id: 'session', onchange: () => { st.session = when.value; refocus = 'session'; route(); } }, [['', 'Every session'], ...db.meta.sessions].map(([v, name]) => h('option', { value: v, selected: v === st.session }, name))) as HTMLSelectElement;
-  const panel = h('div', { class: 'slice' }, h('nav', { 'aria-label': 'Subjects' }, items.map(i => i.el)), h('div', { class: 'main' }, h('header', null, heading, count), list, h('p', { class: 'source' }, '“Split the chamber”: the losing side had at least ' + prefs.now.close + '% of the votes. You can change that share in Settings.'), sourceVotes(), sourceTopics()));
+  const panel = h('div', { class: 'slice' }, h('nav', { 'aria-label': coms ? 'Chambers' : 'Subjects' }, items.map(i => i.el)), h('div', { class: 'main' }, h('header', null, heading, count), list, h('p', { class: 'source' }, '“Split the chamber”: the losing side had at least ' + prefs.now.close + '% of the votes. You can change that share in Settings.'), sourceVotes(), sourceTopics()));
   render();
   return { title: 'Topics', body: [
-    pageHead('Topics', [num(db.topics.topics.length) + ' questions the ' + db.meta.session + ' voted on, and the ' + num(db.bills.length) + ' bills and resolutions behind them. Open a topic to see its bills, or pick a subject to see fewer. ', link(govHref('ballot'), 'See the questions put to voters')]),
-    h('div', { class: 'toolbar' },
+    pageHead('Topics', [num(db.topics.topics.length) + ' questions the ' + db.meta.session + ' voted on, and the ' + num(db.bills.length) + ' bills and resolutions behind them. ' + (coms ? 'Each bill is under the first committee it was sent to; the other chamber\'s committee may have seen it later. ' : 'Open a topic to see its bills, or pick a subject to see fewer. '), link(govHref('ballot'), 'See the questions put to voters')]),
+    h('div', { class: 'toolbar' }, seg('Arrange by', [['', 'By topic'], [BY_COMMITTEE, 'By committee']], coms ? BY_COMMITTEE : '', v => visit(govHref('topics' + (v && '/' + v)))),
       h('label', { class: 'filter grow' }, icon('search'), h('span', { class: 'hide' }, 'Find a topic or bill'), h('input', { type: 'search', value: st.q, placeholder: 'Find a topic, or a bill by number, title or patron', oninput: search })),
       h('label', { class: 'pick narrow' }, h('span', { class: 'hide' }, 'Subject'), pick),
       h('label', { class: 'pick' }, h('span', { class: 'hide' }, 'Session'), when),

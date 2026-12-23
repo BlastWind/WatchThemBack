@@ -4,6 +4,8 @@
   amend-final  placements.csv, ballot.csv (question -> topic, end), disagreements.csv, summary.json
   prep         every bill on no topic, in title order so like bills sit together, for two readers who propose missing topics -> data/axes/new_topics/work/
   final        proposals.csv: every proposal of either reader, with the bills behind it
+  broad-prep   every bill and resolution still on no topic, by the committee it was first sent to, for two readers who find broader topics -> data/axes/broad_topics/work/
+  broad-final  broad_topics/proposals.csv and answers.csv (what each reader said of each bill)
 Between them: python3 -I raters/run_claude.py data/axes/<amendments|new_topics>/spec.json 6 haiku
 
 A proposal is not a topic. Its wording goes to the user first (AGENTS.md)."""
@@ -16,7 +18,7 @@ sys.path[:0] = [str(W / "raters"), str(W / "governments/us-va/normalize")]
 import place_bills as P  # noqa: E402
 from build_partB import clean, norm, read_csv  # noqa: E402
 
-A, N = W / "data/axes/amendments", W / "data/axes/new_topics"
+A, N, B = W / "data/axes/amendments", W / "data/axes/new_topics", W / "data/axes/broad_topics"
 KNOWN, SIZE, TEXT = 25, 135, 360
 
 
@@ -38,7 +40,7 @@ def topic_files(work):
     return {"{topics_1}": work / "topics_1.txt", "{topics_2}": work / "topics_2.txt"}
 
 
-def batches(out, items, size, name):
+def batches(out, items, size, name, ext="csv", more=()):
     files, text = topic_files(out / "work"), (out / "method/rater_prompt.md").read_text().split("\n---\n", 1)[1]
     n = -(-len(items) // size)
     for b in range(n):
@@ -47,11 +49,11 @@ def batches(out, items, size, name):
         path.write_text("".join(json.dumps({k: r[k] for k in ("item", "title", "summary")}, ensure_ascii=False) + "\n" for r in items[b * size:(b + 1) * size]))
         for rater in (1, 2):
             t = text
-            for k, v in {**files, "{batch_file}": path, "{out_file}": out / f"rater_{rater}/batch_{tag}.csv"}.items():
+            for k, v in {**files, "{batch_file}": path, "{out_file}": out / f"rater_{rater}/batch_{tag}.{ext}", **dict(more)}.items():
                 t = t.replace(k, str(v))
             (out / f"work/prompt_r{rater}_b{tag}.md").write_text(t)
     (out / "spec.json").write_text(json.dumps({"name": name, "prompt": str((out / "method/rater_prompt.md").relative_to(W)), "raters": 2, "batches": n, "batch_size": size, "tools": "Read,Write",
-                                               "ext": "csv", "model": "haiku", "seed": P.SEED, "out": str(out.relative_to(W))}, indent=1) + "\n")
+                                               "ext": ext, "model": "haiku", "seed": P.SEED, "out": str(out.relative_to(W))}, indent=1) + "\n")
     print(len(items), "items,", n, "batches")
 
 
@@ -140,5 +142,54 @@ def final():
     print(len(out), "proposals,", bad, "set aside; by reader", collections.Counter(r["reader"] for r in out))
 
 
+DRAFTS = [N / "drafts.csv"]  # proposed and not yet ruled on: a reader sees them, so nothing is proposed twice
+ROUTINE = ("appointment", "honor", "study", "procedure", "budget", "charter", "one-person", "wording")
+
+
+def unplaced():
+    """Every bill and resolution on no topic: [{title, summary, bills, area}], one per distinct text, by the committee it was first sent to."""
+    con = sqlite3.connect(f"file:{W / 'app/trackva.db'}?mode=ro", uri=True)
+    texts = {}
+    for s in P.SESSIONS:
+        for r in read_csv(P.LIS / s / "Summaries.csv"):
+            texts.setdefault((s, norm(r["SUM_BILNO"] or "")), clean(r["SUMMARY_TEXT"] or ""))
+    sent, drafted = {}, {b for f in DRAFTS for r in csv.DictReader(open(f, encoding="utf-8")) for b in r["bill_ids"].split()}
+    for b, name in con.execute("SELECT b.bill_id, c.name FROM bill_committee b JOIN committee c ON c.id = b.committee_id ORDER BY b.rowid"):
+        sent.setdefault(b, name)
+    seen = {}
+    for i, n, s, t in con.execute("SELECT id, number, session, title_raw FROM bill WHERE id NOT IN (SELECT bill_id FROM assignment) ORDER BY id"):
+        if i[3:] not in drafted:
+            x = texts.get((s, n)) or texts.get(("20231" if s == "20221" else s, n)) or ""
+            seen.setdefault((t.lower(), x.lower()), {"title": clean(t), "summary": x[:300], "bills": [], "area": sent.get(i, "")})["bills"].append(i[3:])
+    return sorted(seen.values(), key=lambda r: (r["area"].split()[0] if r["area"] else "~", r["area"], r["title"].lower()))
+
+
+def broad_prep():
+    items = [dict(r, item=f"b{i:04d}") for i, r in enumerate(unplaced(), 1)]
+    subjects = sorted({x for t in json.loads((W / "data/registry/topics.json").read_text())["topics"] for x in t["subjects"]})
+    batches(B, items, 170, "broader topics for the bills on none", "json", {"{subjects}": ", ".join(subjects)}.items())
+    with open(B / "work/topics_2.txt", "a", encoding="utf-8") as f:
+        f.writelines(f"{r['draft']} | {r['question']} | A: {r['end_a']} | B: {r['end_b']}\n" for d in DRAFTS for r in csv.DictReader(open(d, encoding="utf-8")))
+    (B / "work/key.json").write_text(json.dumps({r["item"]: {k: r[k] for k in ("bills", "title", "area")} for r in items}))
+
+
+def broad_final():
+    key, rows, answers, missing = json.loads((B / "work/key.json").read_text()), [], [], 0
+    for n in range(1, json.loads((B / "spec.json").read_text())["batches"] + 1):
+        want = {json.loads(x)["item"] for x in open(B / f"work/batch_{n:03d}.jsonl", encoding="utf-8")}
+        for r in (1, 2):
+            d = json.loads((B / f"rater_{r}/batch_{n:03d}.json").read_text())
+            said = {i: str(a) for i, a in d["bills"].items() if i in want}
+            missing += len(want - set(said))
+            for q in d["questions"]:
+                items = [i for i, a in said.items() if a == q["key"]]
+                rows.append({"proposal": f"{n:03d}-{r}-{q['key']}", "area": collections.Counter(key[i]["area"] for i in items).most_common(1)[0][0] if items else "", **{k: str(q.get(k, "")).strip() for k in ("subject", "question", "end_a", "end_b")},
+                             "bills": sum(len(key[i]["bills"]) for i in items), "items": " ".join(items)})
+            answers += [{"item": i, "reader": r, "answer": f"{n:03d}-{r}-{a}" if re.fullmatch(r"N\d+", a) else a} for i, a in sorted(said.items())]
+    P.write(B / "proposals.csv", list(rows[0]), rows)
+    P.write(B / "answers.csv", ["item", "reader", "answer"], answers)
+    print(len(rows), "proposals; not answered:", missing, collections.Counter("new" if "-N" in a["answer"] else a["answer"] if a["answer"] in (*ROUTINE, "none") else "existing topic" for a in answers))
+
+
 if __name__ == "__main__":
-    {"amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()
+    {"broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()

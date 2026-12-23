@@ -24,6 +24,7 @@ Written once, for every government. A view shows up when its file is there; name
 | View | Code | Data file |
 | --- | --- | --- |
 | The public record, and what is built | `v3transparency.ts` | `v3-transparency.json` |
+| Bills arranged by topic or by the committee they were first sent to | `v3.ts` (`topics`), `v3more.ts` (`committeeCards`) | `v3-bills.json`, `v3-committees.json` |
 | Committees, their members and who gave to them | `v3more.ts` | `v3-committees.json`, `v3-gifts.json` |
 | A ballot question, its result and the money on each side; and at the top of its topic's bills, "Decided by voters" (`asked`, `askedRow`) | `v3more.ts` | `v3-ballot.json` |
 | What a member asked for in the budget | `v3more.ts` | `v3/budget/` |

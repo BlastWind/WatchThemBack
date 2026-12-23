@@ -1,7 +1,7 @@
 """Page data for the site (static/index.html). Adds no new judgment: it only reshapes the public record
 that governments/us-va/normalize/build_db.py already loaded (app/trackva.db) and the bill histories and summaries of every session (governments/us-va/normalize/lis.py).
 Writes, under static/data/us-va/:
-  v3-bills.json         one row per bill: key, name, title, outcome, chief patron, topics, final tallies, first day, session
+  v3-bills.json         one row per bill: key, name, title, outcome, chief patron, topics, final tallies, first day, session, the committee it was first sent to
   v3/bill/<HB1>.json    one bill: summary, patrons, every history line, every roll call with each member's vote ('2025-HB1' for an earlier session's)
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
   v3-offices.json       what the holders of the statewide offices did in them (governments/us-va/offices.json, build_politicians.py)
@@ -119,7 +119,7 @@ def build():
         return [[r['yeas'], r['nays']] for r in sorted(calls, key=lambda r: r['date'])[-1:]]
 
     index = [[k, b['number'], b['title'], b['outcome'] and b['outcome']['outcome'], b['patron'] and b['patron']['id'], b['patron'] and b['patron']['name'],
-              sorted({t['id'] for t in b['topics']}), (final(b, 'House') or [None])[0], (final(b, 'Senate') or [None])[0], b['introduced'], b['session']]
+              sorted({t['id'] for t in b['topics']}), (final(b, 'House') or [None])[0], (final(b, 'Senate') or [None])[0], b['introduced'], b['session'], (b['referred'] or [''])[0]]
              for k, b in sorted(bills.items(), key=lambda kb: bill_sort(kb[1]))]
     return bills, index, {m: sorted([d, c, x] for d, (c, x) in ds.items() if d) for m, ds in days.items()}
 

@@ -36,7 +36,7 @@ export interface Meta { session: string; retrieved: string; source_name: string;
 /** What this government calls things, and where its records are (governments/<id>/names.json). The shared views name nothing themselves. */
 export interface NamesDTO { place: string; legislature: string; bills_site: string; law: string; elections_office: string; results_from: string; money: { name: string; gifts: string; payments: string; report: string }; budget: { name: string; url: string }; news: { since: string; outlets: string[] } }
 export type BillRow = [key: string, number: string, title: string, outcome: string | null, patronId: string | null, patronName: string | null,
-  topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string, session: string];
+  topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string, session: string, /** The committee it was first sent to, or ''. */ committee: string];
 export interface Roll { body: Body; stage: string; date: string; yeas: number; nays: number; url: string; committee: string; /** The count the record prints, when its list of names is one short. */ printed?: [number, number]; votes: Record<'Y' | 'N' | 'O', string[]>; by_party: Split }
 export interface BillPage { number: string; title: string; lis_url: string; summary: string; summary_kind: string; introduced: string; patron: { id: string | null; name: string } | null;
   outcome: { outcome: string; chamber: string; place: string; date: string; line: string } | null; topics: { id: string; end: string; reason: string; basis: string; centrality: 'main' | 'secondary' }[];

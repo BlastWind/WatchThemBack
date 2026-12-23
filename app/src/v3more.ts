@@ -1,7 +1,7 @@
 // The views beside the main ones: a committee and who gave to its members, a ballot question and the money on each side, what a member
 // asked for in the budget, what a donor's politicians did topic by topic, and a statewide office's own acts. Data: build/views.py.
-import { bar, billHref, box, cap, crumbsOf, day, db, entry, face, flat, fold, funderHref, get, govHref, h, label, link, moneyDates, num, out, pct, plural, seg, sourceMoney, sourceTopics, sourceVotes, title, topicHref, track, usd, usdK, visit,
-  type Body, type Committees, type Kid, type Member, type View } from './v3lib.js';
+import { bar, billHref, billRow, box, cap, crumbsOf, day, db, entry, face, flat, fold, funderHref, get, govHref, h, label, link, moneyDates, num, out, pct, plural, seg, sourceMoney, sourceTopics, sourceVotes, title, topicHref, track, usd, usdK, visit,
+  type Body, type Committees, type Kid, type Member, type TopicCard, type View } from './v3lib.js';
 
 import { byTopic, givenTo, type Dollars, type FunderId, type MemberId, type TopicVotesDTO } from './v3sums.js';
 type CommitteeId = string;
@@ -18,6 +18,15 @@ export async function committeesView(): Promise<View> {
   return { title: 'Committees', body: [head('Committees', 'Most bills are decided in a committee before the whole chamber sees them. Open one to see who sits on it and who gave to them.', ['Politicians', govHref('politicians')], ['Committees']),
     [...new Set(Object.values(coms).map(c => c[1]))].sort().map(body => box(h('b', null, body), h('ul', { class: 'list tight' }, list(body))))] };
 }
+/** The word in the address of the Topics page that puts committees in the place of topics. */
+export const BY_COMMITTEE = 'committees';
+/** Each committee as a card the Topics page can list bills under, with the chambers in the place of subjects. */
+export async function committeeCards(): Promise<{ cards: TopicCard[]; none: TopicCard; chambers: { id: string; name: string }[] }> {
+  const main = Object.entries(await get<Committees>('v3-committees')).filter(([, c]) => !c[2]), chamberId = (body: string): string => BY_COMMITTEE + '-' + body;
+  const card = (id: string, question: string, in_: string[]): TopicCard => ({ id, question, end_a: '', end_b: '', subject_ids: in_, parent_id: null, bills: {}, contested: {} });
+  const none = card('no-committee', 'No committee found by us', []);
+  return { cards: [...main.map(([id, c]) => card(id, c[1] + ' ' + c[0], [chamberId(c[1])])), none], none, chambers: [...new Set(main.map(([, c]) => c[1]))].sort().map(b => ({ id: chamberId(b), name: b })) };
+}
 export async function committeeView(id: CommitteeId): Promise<View> {
   const [coms, g] = await Promise.all([get<Committees>('v3-committees'), get<GiftsDTO>('v3-gifts')]), c = coms[id];
   if (!c) throw new Error('no committee ' + id);
@@ -31,6 +40,7 @@ export async function committeeView(id: CommitteeId): Promise<View> {
     box(h('b', null, 'Who sits on it now'), h('div', { class: 'faces' }, members.map(m => face(m))), h('p', { class: 'sub' }, ['D', 'R', 'I'].map(p => [p, members.filter(m => m.party === p).length] as const).filter(([, n]) => n).map(([p, n]) => plural(n, ({ D: 'Democrat', R: 'Republican', I: 'Independent' } as Record<string, string>)[p])).join(', ') + '. Which of them is the chair is not in the files we read.'),
       subs.length ? h('p', null, 'Subcommittees: ', subs.map(([i, x], n) => [n ? ', ' : '', link(committeeHref(i), x[0])])) : null,
       earlier.length ? h('details', null, h('summary', null, 'Who sat on it in earlier sessions'), h('ul', { class: 'plain' }, earlier.map(([s, when]) => h('li', null, h('b', null, when + ' '), before[s].map(i => db.member.get(i)).filter((m): m is Member => !!m).map((m, n) => [n ? ', ' : '', link(govHref('member/' + m.id), title(m))]))))) : null),
+    parent ? null : (sent => sent.length ? box([h('b', null, 'Bills sent here first ', h('span', { class: 'count' }, num(sent.length))), link(govHref('topics/' + BY_COMMITTEE), 'All committees\' bills')], h('ul', { class: 'list' }, fold(sent.map(b => billRow(b)), 10, 'bills'))) : null)(db.bills.filter(b => b[11] === id)),
     box(h('b', null, 'Who gave to its members'), h('p', { class: 'sub' }, usd(total) + ' to the campaigns of the members who sit on it now, ' + moneyDates() + '. Much of it was given before they joined. A member on several committees is counted on each, so do not add committees together. A gift is not evidence of a favour.'),
       h('ol', { class: 'list tight' }, fold(all.slice(0, 100).map(d => row(link(funderHref(d.id), nameOf(d.id)), d.total, all[0].total, 'to ' + d.to + ' of ' + members.length + ' members' + (g.industry[d.id] ? ' · ' + g.industries[g.industry[d.id]] : ''))), 15, 'donors')),
       all.length > 100 ? h('p', { class: 'sub' }, 'The 100 largest of ' + num(all.length) + ' named donors.') : null),

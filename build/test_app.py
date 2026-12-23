@@ -323,6 +323,8 @@ for _c, _x in _b["committees"].items():
     assert _x["side"] in ("yes", "no", "") and (not _x["side"] or _x["source"].startswith("http")), (_c, _x["side"])
     assert abs(sum(d[2] for d in _x["donors"]) + _x["small"] - _x["raised"]) < 2 + len(_x["donors"]), (_c, _x["raised"])
     assert abs(_x["raised"] - (one(f"SELECT SUM(total) FROM network_flow WHERE to_id = 'va-cf-{_c}'") or 0)) < 1, _c
+_rows, _coms = json.loads((server.OUT / "v3-bills.json").read_text()), json.loads((server.OUT / "v3-committees.json").read_text())
+assert all(not r[11] or (r[11] in _coms and not _coms[r[11]][2]) for r in _rows) and sum(bool(r[11]) for r in _rows) == one("SELECT COUNT(DISTINCT bill_id) FROM bill_committee")  # each bill under one full committee
 _tv = json.loads((server.OUT / "v3-topic-votes.json").read_text())
 _live, _mem = {i for i, in con.execute("SELECT id FROM topic")}, {i for i, in con.execute("SELECT id FROM member")}
 assert set(_tv) <= _mem and all(t in _live and a + b > 0 for rs in _tv.values() for t, a, b in rs)
