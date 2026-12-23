@@ -308,7 +308,7 @@ export async function money(arg: string): Promise<View> {
     const set = (v: T): void => [...el.children].forEach((b, i) => b.setAttribute('aria-pressed', String(options[i][0] === v))), el = seg<T>(name, options, now, v => { set(v); pick(v); });
     return { el, set };
   };
-  const sorter = choice<Order>('Sort politicians by', [['money', 'Money'], ['name', 'Name']], order, v => { order = v; paint(); });
+  const sorter = choice<Order>('Sort politicians by', [['money', 'Money'], ['name', 'Name']], order, v => { order = v; size(); paint(); });
   const filter = choice<'all' | 'won'>('Politicians shown', [['all', 'Everyone'], ['won', 'Winners']], 'all', v => showWinners(v === 'won'));
   const sizer = choice<Measure>('Size donors by', [['all', 'All giving'], ['politicians', 'To politicians'], ['groups', 'To groups'], ['received', 'Received']], by, v => sizeBy(v));
   const onWall = (x: { body: Place; people: Person[] }): number => x.body !== 'Lost' ? x.people.length : !lostToo ? 0 : allLost ? x.people.length : Math.min(FIRST_LOST, x.people.length);
@@ -318,7 +318,7 @@ export async function money(arg: string): Promise<View> {
     if (only && lost.some(p => pin === faceKey(p.id))) choose('');
     size(); paint();
   }
-  function sizeBy(v: Measure): void { by = v; ranked = rankBy(kinds, v); sizer.set(v); if (!seenPinned()) { pin = ''; panel.hidden = true; turn++; } draw(); settle(); }
+  function sizeBy(v: Measure): void { by = v; ranked = rankBy(kinds, v); sizer.set(v); if (!seenPinned()) { pin = ''; panel.hidden = true; turn++; } draw(); refit(); settle(); }
   const elements = new Map<Key, HTMLElement>();
   let drawn = new Map<Key, Bubble>(), circles = new Map<Key, Circle>();
 
@@ -353,8 +353,8 @@ export async function money(arg: string): Promise<View> {
     for (const [id, el] of cells) {
       const p = person.get(id)!, x = amounts.get(id) || 0;
       el.classList.toggle('lit', me ? id === me : x > 0); el.classList.toggle('me', id === me); el.setAttribute('aria-pressed', String(pin === faceKey(id)));
-      const text = !f.faces && order === 'name' ? surname(p) : x ? usdK(x) : f.faces ? '–' : 'no total';
-      el.lastElementChild!.textContent = text; el.title = `${nameOf(p)} (${p.party}): ${f.faces ? (x ? usdK(x) + ' from ' + f.name : 'nothing found from ' + f.name) : x ? usdK(x) + ' raised' : 'no total'}`; el.setAttribute('aria-label', el.title);
+      const text = x ? usdK(x) : f.faces ? '–' : 'no total';
+      el.lastElementChild!.replaceChildren(...flat(order === 'name' ? [h('span', null, surname(p)), text] : text)); el.title = `${nameOf(p)} (${p.party}): ${f.faces ? (x ? usdK(x) + ' from ' + f.name : 'nothing found from ' + f.name) : x ? usdK(x) + ' raised' : 'no total'}`; el.setAttribute('aria-label', el.title);
     }
     const held = new Set(drawn.get(key)?.inside?.map(b => b.key));
     field.classList.toggle('aimed', !!key);
@@ -366,7 +366,7 @@ export async function money(arg: string): Promise<View> {
       el.querySelector('small')!.textContent = usdK(b.amount);
     }
     const at = circles.get(key); // the words lie over the bubbles, in the half away from the one pointed at
-    about.hidden = !f.name; about.classList.toggle('upper', !!at && at.y * scale - donors.scrollTop > donors.clientHeight / 2);
+    about.hidden = !f.name; about.classList.toggle('upper', !!at && EDGE + spot.y + at.y * spot.scale > donors.clientHeight / 2);
     about.replaceChildren(h('p', null, h('b', null, f.name), ' ', f.text), h('div', { class: 'acts' }, f.entity && key === pin ? h('button', { type: 'button', class: 'btn primary', onclick: () => profile(f.entity!) }, 'Profile') : null, pin && key === pin ? h('button', { type: 'button', class: 'btn', onclick: () => choose('') }, 'Clear') : null));
     tags.replaceChildren(...[...drawn].flatMap(([k, b]) => {
       const x = f.bubbles.get(k), c = circles.get(k)!;
@@ -398,7 +398,7 @@ export async function money(arg: string): Promise<View> {
     else if (b?.does === 'adds') { if (kind) opened.set(kind, opened.get(kind)! + MORE); else shownKinds += MORE; }
     else pin = key;
     if (b && b.does !== 'pins') draw();
-    settle();
+    refit(); settle();
     const e = b && b.does !== 'pins' ? null : focusOf(pin).entity; // a group or a politician opens its profile at once; a kind opens its bubble
     if (pin && e) profile(e); else if (!b || b.does !== 'adds') { turn++; panel.hidden = true; }
     status.textContent = b?.does === 'adds' ? 'More names shown.' : b?.does === 'opens' ? b.name + ' opened.' : pin ? about.firstElementChild!.textContent! : '';
@@ -415,39 +415,56 @@ export async function money(arg: string): Promise<View> {
     if (fits !== by) sizeBy(fits);
     const at = ranked.findIndex(k => k.id === d.kind);
     shownKinds = Math.max(shownKinds, at + 1); opened.set(d.kind, Math.max(opened.get(d.kind) || FIRST, ranked[at].givers.indexOf(d) + 1));
-    hover = ''; pin = giverKey(d.id); draw(); settle();
-    elements.get(pin)?.scrollIntoView({ block: 'nearest' });
+    hover = ''; pin = giverKey(d.id); draw(); refit(); settle();
+    elements.get(pin)?.scrollIntoView({ block: 'nearest' }); // a phone's page
     return true;
   }
 
   /** Choose a name and open its profile; one with no bubble or face gets the profile alone. */
   function show(id: string, name: string): void { if (reveal(id)) profile(focusOf(pin).entity!); else { choose(''); history.replaceState(null, '', moneyHref(id)); profile({ tag: 'name', id, name }); } }
 
-  // -- zooming and panning: the field is scaled and its pane scrolls, so a wheel, a finger and the keyboard all pan --
-  let scale = 1, dragged = false;
-  const percent = h('span', { class: 'mono', role: 'status' }, '100%'), closerIn = h('button', { type: 'button', class: 'btn', 'aria-label': 'Zoom in', onclick: () => zoom(scale * 1.25) }, '+'), furtherOut = h('button', { type: 'button', class: 'btn', 'aria-label': 'Zoom out', onclick: () => zoom(scale / 1.25) }, '−');
-  const zooms = h('div', { class: 'nzoom', role: 'group', 'aria-label': 'Zoom the money web' }, furtherOut, percent, closerIn, h('button', { type: 'button', class: 'btn', onclick: () => { zoom(1); donors.scrollTo(0, 0); } }, 'Reset'));
-  /** Zoom to `z`, keeping the point (x, y) of the pane where it is. */
-  function zoom(z: number, x = donors.clientWidth / 2, y = donors.clientHeight / 2): void {
-    const low = matchMedia('(max-width: 900px)').matches ? 1 : 0.4, was = scale, left = donors.scrollLeft, top = donors.scrollTop; // on a phone the pane is as tall as its field, so there is nothing to zoom out for
-    scale = Math.min(5, Math.max(low, Math.abs(z - 1) < 0.02 ? 1 : z));
-    const spare = Math.max(0, 1 - scale);
-    field.style.transform = scale === 1 ? '' : `translateX(${field.clientWidth * spare / 2}px) scale(${scale})`; field.style.marginBottom = spare ? 16 - field.offsetHeight * spare + 'px' : '';
-    if (scale !== was) donors.scrollTo((left + x - 16) * scale / was + 16 - x, (top + y - 16) * scale / was + 16 - y);
-    donors.classList.toggle('zoomed', scale > 1); percent.textContent = Math.round(scale * 100) + '%';
+  // -- zooming and panning: the field moves and scales inside its pane, which itself never scrolls --
+  interface Spot { x: number; y: number; scale: number }
+  const HOME: Spot = { x: 0, y: 0, scale: 1 }, EDGE = 16, KEEP = 80; // the field's margin; the least of it, in px, that stays in sight
+  let spot = HOME, moved = false, dragged = false; // moved: by the reader, so the page no longer places it
+  const percent = h('span', { class: 'mono', role: 'status' }, '100%'), step = (by: number): void => { moved = true; zoom(by, donors.clientWidth / 2, donors.clientHeight / 2, true); };
+  const zooms = h('div', { class: 'nzoom', role: 'group', 'aria-label': 'Zoom the money web' }, h('button', { type: 'button', class: 'btn', 'aria-label': 'Zoom out', onclick: () => step(1 / 1.25) }, '−'), percent, h('button', { type: 'button', class: 'btn', 'aria-label': 'Zoom in', onclick: () => step(1.25) }, '+'),
+    h('button', { type: 'button', class: 'btn', onclick: () => { moved = false; place(HOME, true); } }, 'Reset'));
+  function place(to: Spot, glide = false): void {
+    const keep = (v: number, field_: number, pane: number): number => Math.min(pane - KEEP, Math.max(KEEP - field_ * to.scale, v));
+    spot = { scale: to.scale, x: keep(to.x, field.clientWidth, donors.clientWidth), y: keep(to.y, field.clientHeight, donors.clientHeight) };
+    field.style.transition = glide ? 'transform 0.25s' : ''; field.style.transform = `translate(${spot.x}px, ${spot.y}px) scale(${spot.scale})`;
+    donors.classList.toggle('zoomed', spot.scale > 1); percent.textContent = Math.round(spot.scale * 100) + '%';
+    quiet = performance.now() + (glide ? 350 : 100); // bubbles moving under a still pointer are not being pointed at
   }
-  donors.addEventListener('wheel', e => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); const o = donors.getBoundingClientRect(); zoom(scale * Math.exp(-Math.max(-50, Math.min(50, e.deltaY)) * 0.01), e.clientX - o.left, e.clientY - o.top); }, { passive: false }); // a trackpad's pinch arrives as Ctrl and the wheel
-  donors.addEventListener('pointerdown', e => {
-    dragged = false;
-    if (e.pointerType !== 'mouse' || e.button) return; // a finger pans by scrolling
-    const from = { x: e.clientX + donors.scrollLeft, y: e.clientY + donors.scrollTop }, begun = { x: e.clientX, y: e.clientY }, stop = new AbortController(), on = { signal: stop.signal };
-    donors.addEventListener('pointermove', m => {
-      if (!dragged && Math.hypot(m.clientX - begun.x, m.clientY - begun.y) < 5) return;
-      if (!dragged) { dragged = true; donors.setPointerCapture(m.pointerId); aim(''); }
-      quiet = performance.now() + 100; donors.scrollTo(from.x - m.clientX, from.y - m.clientY);
-    }, on);
-    for (const end of ['pointerup', 'pointercancel']) window.addEventListener(end, () => stop.abort(), on);
+  /** Zoom by a factor, keeping the point (x, y) of the pane where it is. */
+  function zoom(by: number, x: number, y: number, glide = false): void {
+    const scale = Math.min(5, Math.max(0.4, spot.scale * by)), k = scale / spot.scale;
+    place({ scale, x: x - EDGE - (x - EDGE - spot.x) * k, y: y - EDGE - (y - EDGE - spot.y) * k }, glide);
+  }
+  /** Move the field just enough for a bubble to be seen whole, smaller if it has to be. */
+  function bringIn(key: Key): void {
+    const c = circles.get(key), w = donors.clientWidth - 2 * EDGE, tall = donors.clientHeight - 2 * EDGE;
+    if (!c) return;
+    const scale = Math.min(spot.scale, w / (2 * c.r), tall / (2 * c.r)), k = scale / spot.scale, within = (v: number, mid: number, room: number): number => Math.min(room - (mid + c.r) * scale, Math.max(-(mid - c.r) * scale, v));
+    const to = { scale, x: within(spot.x * k, c.x, w), y: within(spot.y * k, c.y, tall) };
+    if (Math.abs(to.x - spot.x) + Math.abs(to.y - spot.y) > 1 || scale !== spot.scale) place(to, true);
+  }
+  /** After a redraw: back to the start unless the reader moved it, with what is chosen in sight. */
+  const refit = (): void => { if (!moved) place(HOME, spot !== HOME); else place(spot); bringIn(pin); };
+  donors.addEventListener('wheel', e => { e.preventDefault(); const o = donors.getBoundingClientRect(), px = e.deltaY * (e.deltaMode ? 16 : 1); moved = true; zoom(Math.exp(-Math.max(-60, Math.min(60, px)) * (e.ctrlKey ? 0.01 : 0.003)), e.clientX - o.left, e.clientY - o.top); }, { passive: false }); // a trackpad's pinch arrives as Ctrl and the wheel, in smaller steps
+  const fingers = new Map<number, { x: number; y: number }>(); // the mouse, or one or two fingers
+  donors.addEventListener('pointerdown', e => { if (e.button) return; if (!fingers.size) dragged = false; fingers.set(e.pointerId, { x: e.clientX, y: e.clientY }); });
+  donors.addEventListener('pointermove', e => {
+    const was = fingers.get(e.pointerId), now = { x: e.clientX, y: e.clientY };
+    if (!was || (!dragged && fingers.size < 2 && Math.hypot(now.x - was.x, now.y - was.y) < 5)) return;
+    if (!dragged) { dragged = moved = true; aim(''); for (const id of fingers.keys()) donors.setPointerCapture(id); }
+    const other = [...fingers].find(([id]) => id !== e.pointerId)?.[1], o = donors.getBoundingClientRect(), apart = (p: { x: number; y: number }): number => Math.max(20, Math.hypot(p.x - other!.x, p.y - other!.y));
+    fingers.set(e.pointerId, now);
+    if (other) zoom(apart(now) / apart(was), other.x - o.left, other.y - o.top); else place({ ...spot, x: spot.x + now.x - was.x, y: spot.y + now.y - was.y });
   });
+  for (const end of ['pointerup', 'pointercancel', 'lostpointercapture'] as const) donors.addEventListener(end, e => { if (end !== 'lostpointercapture' || e.target === donors) fingers.delete(e.pointerId); }); // a finger is first held by the bubble it touched; that one losing it to the pane is not the end
+  donors.addEventListener('pointerleave', e => { if (!dragged) fingers.delete(e.pointerId); }); // let go outside before a drag began
   donors.addEventListener('click', e => { if (dragged && e.detail) { e.stopPropagation(); e.preventDefault(); } dragged = false; }, true); // letting go after a drag is not a click
 
   // -- the bubbles --
@@ -457,7 +474,7 @@ export async function money(arg: string): Promise<View> {
     if (space.w <= 0) return;
     const holder = new Map(now.flatMap(b => (b.inside || []).map((c): [Key, Key] => [c.key, b.key]))), before = circles, holds = (document.activeElement as HTMLElement | null)?.dataset.key;
     const placed = nest(now, space, least);
-    circles = placed.circles; drawn = new Map(flat_.map(b => [b.key, b])); field.style.height = placed.height + 'px'; zoom(scale);
+    circles = placed.circles; drawn = new Map(flat_.map(b => [b.key, b])); field.style.height = placed.height + 'px';
     for (const [key, el] of [...elements]) if (!drawn.has(key)) { elements.delete(key); el.inert = true; if (lib && !still.matches) lib.animate(el, { opacity: 0, scale: 0.4 }, { duration: 0.18 }).then(() => el.remove()); else el.remove(); }
     for (const b of flat_) {
       const had = elements.get(b.key), el = had || h('button', { type: 'button', 'data-key': b.key, onclick: () => choose(b.key) }, h('span', null, h('b', null, ''), h('small', { class: 'mono' }, '')));
@@ -479,8 +496,8 @@ export async function money(arg: string): Promise<View> {
   }
   function size(): void {
     const narrow = matchMedia('(max-width: 900px)').matches, room = { w: groups[0].grid.getBoundingClientRect().width, /* not clientWidth: rounded up, it promises a face too many a row */ h: narrow ? Math.max(280, innerHeight * 0.44) : wall.clientHeight };
-    const cell = fitCell(groups.filter(x => lostToo || x.body !== 'Lost').map(x => x.body === 'Lost' ? Math.min(FIRST_LOST, x.people.length) : x.people.length), room, narrow ? 5 : 28, c => c >= 30 ? 14 : 0);
-    wall.style.setProperty('--cell', cell + 'px'); wall.classList.toggle('bare', cell < 30);
+    const named = order === 'name', cell = Math.max(named ? 46 : 34, fitCell(groups.filter(x => lostToo || x.body !== 'Lost').map(x => x.body === 'Lost' ? Math.min(FIRST_LOST, x.people.length) : x.people.length), room, narrow ? 5 : 28, () => named ? 26 : 14)); // never too narrow for a whole amount, or most surnames; past that the wall scrolls
+    wall.style.setProperty('--cell', cell + 'px'); wall.classList.toggle('named', named);
   }
 
   // -- the profile --
@@ -514,7 +531,7 @@ export async function money(arg: string): Promise<View> {
     pane.addEventListener('pointerover', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet) aim(keyAt(e)); });
     pane.addEventListener('pointermove', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet && !hover) aim(keyAt(e)); });
     pane.addEventListener('pointerleave', () => aim(''));
-    pane.addEventListener('focusin', e => { if (performance.now() > quiet && (e.target as Element).matches(':focus-visible')) aim(keyAt(e)); });
+    pane.addEventListener('focusin', e => { if (performance.now() > quiet && (e.target as Element).matches(':focus-visible')) { aim(keyAt(e)); bringIn(keyAt(e)); } });
     pane.addEventListener('focusout', () => aim(''));
   }
   body.addEventListener('keydown', e => { if (e.key !== 'Escape' || (e.target as Element).closest('.namebox')) return; if (!panel.hidden) close(); else if (pin) choose(''); });
@@ -524,7 +541,7 @@ export async function money(arg: string): Promise<View> {
     if (!donors.clientWidth || now === seen) return;
     const first = !seen;
     seen = now; size();
-    if (!first) { draw(); paint(); return; }
+    if (!first) { draw(); refit(); paint(); return; }
     draw();
     // An address may name a kind, a donor or a politician.
     const named = person.get(arg)?.name || givers.get(arg)?.name || resolveNodes(net, arg)[0]?.name || db.site.funders.find(f => f[0] === arg)?.[1], missing = arg && (arg.startsWith(INDUSTRY) ? !ranked.some(k => k.id === arg.slice(INDUSTRY.length)) : !named);
