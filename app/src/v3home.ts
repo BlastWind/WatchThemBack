@@ -1,6 +1,6 @@
 // The front page (/): what the site is, the map that opens a government, what is collected and how it links, how it is made,
 // what the record leaves out, and how to help. Its Virginia examples are named in static/governments.json.
-import { flat, h, icon, out, s, type Gov, type Kid, type View } from './v3lib.js';
+import { flat, h, out, s, type Gov, type Kid, type View } from './v3lib.js';
 
 const REPO = 'https://github.com/BlastWind/WatchThemBack';
 type YouTubeId = string;
@@ -18,7 +18,7 @@ interface StateDTO { id: Gov['id']; name: string; d: string }
 export const govName = (g: Gov): string => g.name + ' ' + g.level.charAt(0).toUpperCase() + g.level.slice(1);
 function map(states: StateDTO[], govs: Gov[]): Kid {
   if (!states.length) return null;
-  const note = h('p', { class: 'hnote', role: 'status' }, 'Pick a state. Virginia is the first one loaded.');
+  const note = h('p', { class: 'hnote', role: 'status' }, 'Highlighted areas are jurisdictions WatchThemBack has analyzed. Click to open.');
   const shape = (x: StateDTO): SVGElement => s('path', { d: x.d }, s('title', null, x.name));
   const open = (x: StateDTO): SVGElement => {
     const a = s('a', { href: '/' + x.id, 'aria-label': 'Open ' + x.name }, shape(x)), [xs, ys] = [0, 1].map(i => [...x.d.matchAll(/(\d+),(\d+)/g)].map(m => Number(m[i + 1])));
@@ -28,14 +28,13 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
   };
   const closed = (x: StateDTO): SVGElement => {
     const el = shape(x);
-    el.addEventListener('click', () => note.replaceChildren(...flat([x.name + ' is not loaded yet. ', h('a', { href: '#contribute' }, 'Help add it')])));
+    el.addEventListener('click', () => note.replaceChildren(...flat([x.name + ' is not analyzed yet. ', h('a', { href: '#contribute' }, 'Help add it')])));
     return el;
   };
   const loaded = (x: StateDTO): boolean => govs.some(g => g.id === x.id);
   return h('div', { class: 'map' }, s('svg', { viewBox: '0 0 1100 610', role: 'group', 'aria-label': 'Map of the United States' }, states.filter(x => !loaded(x)).map(closed), states.filter(loaded).map(open)), note);
 }
-const govRow = (g: Gov): HTMLElement => h('li', null, h('a', { class: 'go', href: '/' + g.id }, 'Open ' + g.name),
-  h('p', null, h('b', null, g.name + ' ' + g.body), h('small', null, 'Votes: ' + g.session + '. Money: ' + g.money + '. '), out(g.download, icon('down'), 'Download data')));
+const govRow = (g: Gov): HTMLElement => h('li', null, h('a', { class: 'go', href: '/' + g.id }, 'Open ' + g.name, s('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' }, s('path', { d: 'M4 12h15M13 5.5 19.5 12 13 18.5' }))));
 
 // ---- the matrix: the same six subjects down the side and across the top ----
 type Example = NonNullable<Gov['examples']>;
