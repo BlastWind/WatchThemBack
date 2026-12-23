@@ -1,0 +1,12 @@
+{
+ "name": "ballot questions on no topic",
+ "prompt": "data/axes/ballot_2/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 1,
+ "batch_size": 60,
+ "tools": "Read,Write",
+ "ext": "csv",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/ballot_2"
+}

@@ -1,7 +1,7 @@
 """Page data for the site (static/index.html). Adds no new judgment: it only reshapes the public record
 that governments/us-va/normalize/build_db.py already loaded (app/trackva.db) and the bill histories and summaries of every session (governments/us-va/normalize/lis.py).
 Writes, under static/data/us-va/:
-  v3-bills.json         one row per bill: key, name, title, outcome, chief patron, topics, final tallies, first day, session, the committee it was first sent to
+  v3-bills.json         one row per bill: key, name, title, outcome, chief patron, topics, final tallies, first day, session, the committee it was first sent to, the kind of routine business it is or null
   v3/bill/<HB1>.json    one bill: summary, patrons, every history line, every roll call with each member's vote ('2025-HB1' for an earlier session's)
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
   v3-offices.json       what the holders of the statewide offices did in them (governments/us-va/offices.json, build_politicians.py)
@@ -65,7 +65,7 @@ def build():
     bills = {k: {'id': i, 'number': lis.label(s, n), 'title': t, 'lis_url': u, 'session': s, 'patrons': []} for i, k, n, t, u, s in con.execute('SELECT id, key, number, title_raw, lis_url, session FROM bill')}
     by_id = {b['id']: k for k, b in bills.items()}
     for b in bills.values():
-        b.update(topics=[], history=[], rolls={}, outcome=None, patron=None, introduced='', summary='', summary_kind='', referred=[], governor=[], laws=None)
+        b.update(topics=[], history=[], rolls={}, outcome=None, patron=None, introduced='', summary='', summary_kind='', referred=[], governor=[], laws=None, routine=None)
     for bid, cid in con.execute('SELECT bill_id, committee_id FROM bill_committee ORDER BY rowid'):  # in history order, each committee once
         if cid not in bills[by_id[bid]]['referred']:
             bills[by_id[bid]]['referred'].append(cid)
@@ -82,6 +82,8 @@ def build():
         bills[by_id[bid]]['outcome'] = {'outcome': outcome, 'chamber': build_db.BODY.get(chamber, ''), 'place': place, 'date': iso(date), 'line': raw}
     for bid, topic, end, reason, basis, central in con.execute('SELECT bill_id, topic_id, end, reason, basis, centrality FROM assignment ORDER BY centrality'):  # main before secondary
         bills[by_id[bid]]['topics'].append({'id': topic, 'end': end, 'reason': reason, 'basis': basis, 'centrality': central})
+    for bid, kind in con.execute('SELECT bill_id, kind FROM bill_routine'):
+        bills[by_id[bid]]['routine'] = kind
 
     votes = defaultdict(lambda: {'Y': [], 'N': [], 'O': []})
     days = defaultdict(lambda: defaultdict(lambda: [0, 0]))
@@ -119,7 +121,7 @@ def build():
         return [[r['yeas'], r['nays']] for r in sorted(calls, key=lambda r: r['date'])[-1:]]
 
     index = [[k, b['number'], b['title'], b['outcome'] and b['outcome']['outcome'], b['patron'] and b['patron']['id'], b['patron'] and b['patron']['name'],
-              sorted({t['id'] for t in b['topics']}), (final(b, 'House') or [None])[0], (final(b, 'Senate') or [None])[0], b['introduced'], b['session'], (b['referred'] or [''])[0]]
+              sorted({t['id'] for t in b['topics']}), (final(b, 'House') or [None])[0], (final(b, 'Senate') or [None])[0], b['introduced'], b['session'], (b['referred'] or [''])[0], b['routine']]
              for k, b in sorted(bills.items(), key=lambda kb: bill_sort(kb[1]))]
     return bills, index, {m: sorted([d, c, x] for d, (c, x) in ds.items() if d) for m, ds in days.items()}
 

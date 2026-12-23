@@ -9,6 +9,8 @@
   place-prep   every unplaced bill against the topics and all drafts, for two raters -> data/axes/broad_placements/work/
   place-final  broad_placements/placements.csv, verdicts.csv (one line a bill) and summary.json: how much the drafts would take in
   coverage     both rounds together: broad_topics/placements.csv and coverage.json
+  accept       the drafts the user added get permanent ids in the registry; third-prep: a third rater on the split bills, two on
+               the ballot questions left; settle: what goes on the site, broad_topics/final_placements.csv and routine.csv, ballot_2/ballot.csv
   place-prep-2, place-final-2  the same for the bills round one left open, with two fresh raters -> data/axes/broad_placements_2/
 Between them: python3 -I raters/run_claude.py data/axes/<amendments|new_topics>/spec.json 6 haiku
 
@@ -23,6 +25,7 @@ import place_bills as P  # noqa: E402
 from build_partB import clean, norm, read_csv  # noqa: E402
 
 A, N, B = W / "data/axes/amendments", W / "data/axes/new_topics", W / "data/axes/broad_topics"
+T3, B2 = W / "data/axes/broad_third", W / "data/axes/ballot_2"
 C, C2 = W / "data/axes/broad_placements", W / "data/axes/broad_placements_2"  # the second round holds the bills the first left open
 KNOWN, SIZE, TEXT = 25, 135, 360
 
@@ -299,5 +302,93 @@ def coverage():
     print(json.dumps(out, indent=1), "dropped for too few bills:", sorted(d for d, g in group.items() if g == "broad" and d not in kept))
 
 
+def accept():
+    """The drafts the user added become topics with permanent ids. accepted.csv says which draft became which. Run once."""
+    path, said = W / "data/registry/topics.json", json.loads((W / "data/decisions/2026-12-23-us-va/answers.json").read_text())
+    reg, reach = json.loads(path.read_text()), {r["topic_id"] for r in read_csv(B / "placements.csv")}
+    assert not (B / "accepted.csv").exists(), "accepted already"
+    assert all(said[r]["value"] == "all" for r in ("rule_new_topics", "rule_broad_topics", "rule_housekeeping_topics"))
+    used, out = {t["id"] for t in reg["topics"]}, []
+    for r in drafts():
+        kind = "broadtopic_" if "group" in r else "newtopic_"
+        if ("group" in r and r["draft"] not in reach) or said.get(kind + r["draft"], {}).get("value") == "no":
+            continue
+        n = next(n for n in range(1, 1000) if f"{r['subject']}-{n:02d}" not in used)
+        i = f"{r['subject']}-{n:02d}"
+        used.add(i)
+        src = (B if "group" in r else N) / "drafts.csv"
+        reg["topics"].append({"id": i, "question": r["question"], "end_a": r["end_a"], "end_b": r["end_b"], "subjects": [r["subject"]], "status": "draft",
+                              "seen_in": [{"jurisdiction": "va", "session": s} for s in ("2023", "2024", "2025", "2026")], "source": str(src.relative_to(W)),
+                              "added": "2026-12-23, the user took the agent's suggestion to add them all"})
+        out.append({"draft": r["draft"], "topic_id": i, "question": r["question"]})
+    path.write_text(json.dumps(reg, indent=1))
+    P.write(B / "accepted.csv", list(out[0]), out)
+    print(len(out), "topics added")
+
+
+def verdicts():
+    first, second = [read_csv(c / "verdicts.csv") for c in (C, C2)]
+    return [r for r in first if r["item"] not in {x["item"] for x in second}] + second
+
+
+def third_prep():
+    """The bills on which both raters named a topic but did not agree, for a third; and the ballot questions on no topic, for two."""
+    ids, key = {r["draft"]: r["topic_id"] for r in read_csv(B / "accepted.csv")}, json.loads((C / "work/key.json").read_text())
+    live = {t["id"]: t for t in json.loads((W / "data/registry/topics.json").read_text())["topics"] if t["status"] != "merged"}
+    text = {r["item"]: r["summary"] for f in sorted((C / "work").glob("batch_*.jsonl")) for r in map(json.loads, open(f, encoding="utf-8"))}
+    items = []
+    for r in verdicts():
+        if r["verdict"] in ("different topics", "same topic, other end"):
+            names = sorted({ids.get(t, t) for t in (r["rater_1"] + " " + r["rater_2"]).split()} & {*live})
+            if names:
+                items.append({"item": r["item"], "title": key[r["item"]]["title"], "summary": text[r["item"]], "choices": [f"{t} | {live[t]['question']} | A: {live[t]['end_a']} | B: {live[t]['end_b']}" for t in names]})
+    batches(T3, items, 90, "a third rater on the split bills")
+    for b in range(-(-len(items) // 90)):
+        (T3 / f"work/batch_{b + 1:03d}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in items[b * 90:(b + 1) * 90]))
+        (T3 / f"work/prompt_r2_b{b + 1:03d}.md").unlink()  # one rater here: the other two have spoken
+    s = json.loads((T3 / "spec.json").read_text())
+    (T3 / "spec.json").write_text(json.dumps(dict(s, raters=1), indent=1) + "\n")
+    on = {r["question_id"] for r in read_csv(A / "ballot.csv")}
+    batches(B2, [{"item": r["id"], "title": r["title"], "summary": f"{r['question_text']} {r['explanation']}"} for r in read_csv(W / "data/ballot/us-va/questions.csv") if r["id"] not in on], 60, "ballot questions on no topic")
+
+
+def settle():
+    """Everything the user's answers of 2026-12-23 put on the site: broad_topics/final_placements.csv, broad_topics/routine.csv, ballot_2/ballot.csv."""
+    ids, key = {r["draft"]: r["topic_id"] for r in read_csv(B / "accepted.csv")}, json.loads((C / "work/key.json").read_text())
+    live, rows = {t["id"] for t in json.loads((W / "data/registry/topics.json").read_text())["topics"] if t["status"] != "merged"}, []
+
+    def put(item, topic, end, central, why, basis):
+        rows.extend(dict(session=b.split("-")[0], bill_number=b.split("-")[1], topic_id=topic, end=end, centrality=central, reason=why, basis=basis) for b in key[item]["bills"])
+    for r in read_csv(B / "placements.csv"):
+        put(r["item"], ids.get(r["topic_id"], r["topic_id"]), r["end"], r["centrality"], r["reason"], "agreed by two raters, not checked by a person")
+    before, third, tally = {}, {}, collections.Counter()  # {item: {(topic, end)}} of the raters who split; the later round speaks for a bill judged twice
+    for c in (C, C2):
+        for f in sorted(c.glob("rater_*/batch_*.csv")):
+            for r in read_csv(f):
+                before.setdefault((c.name, r["item"]), set()).add((ids.get(r["topic_id"], r["topic_id"]), r["end"]))
+    for f in sorted((T3 / "rater_1").glob("batch_*.csv")):
+        third.update({r["item"]: r for r in read_csv(f)})
+    later = {i for c, i in before if c == C2.name}
+    asked = {json.loads(x)["item"] for f in (T3 / "work").glob("batch_*.jsonl") for x in open(f, encoding="utf-8")}
+    for i in sorted(asked):
+        r = third.get(i)
+        got = "no answer" if not r else "none" if r["topic_id"] not in live else "settled" if (r["topic_id"], r["end"]) in before[(C2 if i in later else C).name, i] else "another end"
+        tally[got] += len(key[i]["bills"])
+        if got == "settled":
+            put(i, r["topic_id"], r["end"], "main", r["reason"], "two of three raters agreed, not checked by a person")
+    P.write(B / "final_placements.csv", P.COLS, sorted(rows, key=lambda r: (r["session"], r["bill_number"], r["topic_id"])))
+    placed = {(r["session"], r["bill_number"]) for r in rows}
+    kind = lambda v: v.removeprefix("routine: ") if ": " in v else ""  # '' when the raters agree it is routine but not on the kind
+    routine = [dict(session=b.split("-")[0], bill_number=b.split("-")[1], kind=kind(r["verdict"]), basis="agreed by two raters, not checked by a person") for r in verdicts() if r["verdict"].startswith("routine") for b in r["bills"].split()]
+    assert not placed & {(r["session"], r["bill_number"]) for r in routine}
+    P.write(B / "routine.csv", list(routine[0]), sorted(routine, key=lambda r: (r["session"], r["bill_number"])))
+    P.OUT, ballot, asked = B2, [], 0
+    a, b = [{k: v for n in range(1, json.loads((B2 / "spec.json").read_text())["batches"] + 1) for k, v in P.check(r, f"{n:03d}", live)[0].items()} for r in (1, 2)]
+    for q in sorted({*a} & {*b}):
+        ballot += [{"question_id": q, "topic_id": t, "end": e, "centrality": c, "reason": why, "basis": "agreed by two raters, not checked by a person"} for t, (e, c, why) in P.both(a[q], b[q]).items()]
+    P.write(B2 / "ballot.csv", ["question_id", "topic_id", "end", "centrality", "reason", "basis"], ballot)
+    print("bills placed", len(placed), "routine", len(routine), "third rater", dict(tally), "ballot questions", len({r["question_id"] for r in ballot}), "of", len(a))
+
+
 if __name__ == "__main__":
-    {"place-prep": place_prep, "place-final": place_final, "place-prep-2": place_prep_2, "coverage": coverage, "place-final-2": lambda: place_final(C2), "broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()
+    {"place-prep": place_prep, "place-final": place_final, "place-prep-2": place_prep_2, "coverage": coverage, "accept": accept, "third-prep": third_prep, "settle": settle, "place-final-2": lambda: place_final(C2), "broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()

@@ -17,13 +17,14 @@ import ledger as LG  # noqa: E402  (every merge and topic-tree ruling: data/ledg
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
 SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a second blind rater's verdict per placement
 RULINGS = W / "data/axes/session2026/second_rater/rulings.csv"  # the user's rulings where the two raters differed
-PLACEMENTS = [W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv"]  # every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
+PLACEMENTS = [W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv", W / "data/axes/broad_topics/final_placements.csv"]  # every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
 SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
 
 DIRECTIONS = W / "data/axes/directions/directions.json"  # cross-subject directions, each with two sides
 DIRECTION_TAGS = W / "data/axes/directions/two_raters/tags.csv"  # optional: (topic, direction) tags two raters agreed on
 WORDING_APPROVED = W / "data/axes/directions/wording_approved.csv"  # directions whose name and sides the user approved
 VOTE_TEST = W / "data/axes/directions/two_raters/vote_test.csv"  # optional: whether votes along each direction hang together
+ROUTINE = W / "data/axes/broad_topics/routine.csv"  # bills with no two ends, and what kind each is (raters/new_topics.py)
 REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (raters/topic_registry.py)
 OFFICIAL = W / "data/samples/08_rosters/official_districts.csv"  # district and party from the chambers' own member lists
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
@@ -72,6 +73,8 @@ CREATE TABLE topic_parent (child_id TEXT PRIMARY KEY, parent_id TEXT, ends TEXT,
 -- never counted in a member's score).
 CREATE TABLE assignment (bill_id TEXT, topic_id TEXT, jurisdiction TEXT, body TEXT, end TEXT, reason TEXT,
                          basis TEXT, centrality TEXT);
+-- Routine business: a bill two raters agreed has no two ends. A label, never a topic. kind is '' when they did not agree on it.
+CREATE TABLE bill_routine (bill_id TEXT PRIMARY KEY, kind TEXT, basis TEXT);
 CREATE TABLE roll_call (id TEXT, bill_id TEXT, jurisdiction TEXT, body TEXT, stage TEXT, history_raw TEXT,
                         date_raw TEXT, yeas INTEGER, nays INTEGER, printed_yeas INTEGER, printed_nays INTEGER,
                         lis_url TEXT, committee TEXT, motion TEXT, motion_raw TEXT, division TEXT,
@@ -397,11 +400,13 @@ def build():
     now = lambda n: f"{JUR}-{lis.NOW}-{norm(n)}"  # the placements made for the 2026 session name a bill by its number
     assigns = [dict(a, bill_number=now(a["bill_number"])) for a in assigns]
     carried = {(b["file"], b["number"]): i for i, b in bills.items()}  # a carried-over bill was read once in each file that has it
+
+    def held_as(a):
+        i = f"{JUR}-{a['session']}-{a['bill_number']}"
+        return i if i in bills else carried.get((a["session"], a["bill_number"])) or next(j for f in (lis.SAME_TERM.get(a["session"], ""), lis.FILED_BEFORE) for j in [f"{JUR}-{f}-{a['bill_number']}"] if j in bills)
     extra = {}
     for a in (r for p in PLACEMENTS for r in read_csv(p)):
-        i = f"{JUR}-{a['session']}-{a['bill_number']}"
-        i = i if i in bills else carried.get((a["session"], a["bill_number"])) or next(j for f in (lis.SAME_TERM.get(a["session"], ""), lis.FILED_BEFORE) for j in [f"{JUR}-{f}-{a['bill_number']}"] if j in bills)
-        extra.setdefault((i, a["topic_id"]), dict(a, bill_number=i))
+        extra.setdefault((held_as(a), a["topic_id"]), dict(a, bill_number=held_as(a)))
     assigns += extra.values()
     reports = []
     for p in REPORTS:
@@ -529,6 +534,9 @@ def build():
         b = a["bill_number"]
         con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?,?)",
                     (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))
+    con.executemany("INSERT INTO bill_routine VALUES (?,?,?)", [(held_as(r), r["kind"], r["basis"]) for r in read_csv(ROUTINE)])
+    both = con.execute("SELECT bill_id FROM bill_routine WHERE bill_id IN (SELECT bill_id FROM assignment)").fetchall()
+    assert not both, f"on a topic and called routine: {both[:5]}"
 
     # Floor votes first, then committee votes, each in history order: export_json.py reads roll calls in the order they were stored
     # to find a member's last committee vote on a bill.

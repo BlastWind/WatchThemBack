@@ -8034,6 +8034,4712 @@
     }
    ],
    "source": "data/axes/session2026/final/topics.json"
+  },
+  {
+   "id": "elections-22",
+   "question": "Who draws the lines of legislative districts, and by what rules",
+   "end_a": "Moves the power to draw districts from the legislature to a separate commission or court, or adds rules it must follow",
+   "end_b": "Moves the power to draw districts to the legislature, or removes rules it must follow",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-23",
+   "question": "How many terms an elected official may serve",
+   "end_a": "Adds a limit on terms, or shortens one",
+   "end_b": "Removes a limit on terms, or allows more",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-24",
+   "question": "How old a person must be to vote",
+   "end_a": "Lowers the voting age, for some or all elections",
+   "end_b": "Keeps or raises the voting age in law",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-25",
+   "question": "How close to an election a person may register to vote",
+   "end_a": "Allows registration closer to, or on, election day",
+   "end_b": "Ends registration earlier, or ends registration on election day",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-26",
+   "question": "What a person must show, or what records must be checked, to register to vote",
+   "end_a": "Adds a document or a records check",
+   "end_b": "Removes a document or a records check",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-27",
+   "question": "How a candidate gets on the ballot",
+   "end_a": "Adds signatures, filings, fees or grounds for challenge",
+   "end_b": "Reduces signatures, filings, fees or grounds for challenge",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-28",
+   "question": "How a vacancy in an elected office is filled",
+   "end_a": "Fills it by special election, or sooner",
+   "end_b": "Fills it by appointment, or later",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-29",
+   "question": "What a political advertisement or sample ballot must say about who paid for it",
+   "end_a": "Adds or widens the disclosure",
+   "end_b": "Removes or narrows the disclosure",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "ethics-transparency-12",
+   "question": "Whether a candidate may use campaign money for personal purposes",
+   "end_a": "Bans or limits personal use, or adds enforcement",
+   "end_b": "Allows personal use, or removes enforcement",
+   "subjects": [
+    "ethics-transparency"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "ethics-transparency-13",
+   "question": "Whether official notices must be printed in a newspaper",
+   "end_a": "Keeps or adds the newspaper requirement",
+   "end_b": "Allows notices online or elsewhere instead",
+   "subjects": [
+    "ethics-transparency"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "local-land-use-16",
+   "question": "When government may take private land, and what it must pay",
+   "end_a": "Limits takings, or adds payment or rights for the owner",
+   "end_b": "Widens takings, or reduces payment or rights for the owner",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "local-land-use-17",
+   "question": "How far a locality may restrict short-term rentals",
+   "end_a": "Allows a locality to restrict them more",
+   "end_b": "Limits a locality's restrictions on them",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "local-land-use-18",
+   "question": "What a locality may require of owners of vacant or derelict buildings",
+   "end_a": "Adds places, buildings, fees or penalties",
+   "end_b": "Removes places, buildings, fees or penalties",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "local-land-use-19",
+   "question": "How much a locality may penalize a zoning violation",
+   "end_a": "Raises penalties, or allows more kinds",
+   "end_b": "Lowers penalties, or allows fewer kinds",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "environment-19",
+   "question": "How strict stormwater and erosion rules are for construction",
+   "end_a": "Adds or tightens requirements",
+   "end_b": "Exempts projects or loosens requirements",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "environment-20",
+   "question": "Whether the state follows its own vehicle emission standards or the federal ones",
+   "end_a": "Adopts or keeps stricter state standards",
+   "end_b": "Ends state standards and follows the federal ones",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "environment-21",
+   "question": "What a drinking water supplier must test and report",
+   "end_a": "Adds testing, reporting or notice",
+   "end_b": "Removes testing, reporting or notice",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "agriculture-animals-17",
+   "question": "What a facility that tests on animals must report and release",
+   "end_a": "Adds reporting, release or penalties",
+   "end_b": "Removes reporting, release or penalties",
+   "subjects": [
+    "agriculture-animals"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "behavioral-social-20",
+   "question": "Which child care programs outside a home must hold a state license",
+   "end_a": "Requires a license of more programs",
+   "end_b": "Exempts more programs",
+   "subjects": [
+    "behavioral-social"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "behavioral-social-21",
+   "question": "Whether findings of adult abuse go into a registry or to the police",
+   "end_a": "Requires a registry entry or a police report in more cases",
+   "end_b": "Requires them in fewer cases",
+   "subjects": [
+    "behavioral-social"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-25",
+   "question": "Who may earn time off a prison sentence, and how much",
+   "end_a": "Lets more people earn credits, or more of them",
+   "end_b": "Lets fewer people earn credits, or fewer of them",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-26",
+   "question": "Whether the state Attorney General may prosecute crimes that local prosecutors handle",
+   "end_a": "Gives the Attorney General more power to prosecute",
+   "end_b": "Leaves more to local prosecutors",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-27",
+   "question": "How courts pay for and provide lawyers for people who cannot afford one",
+   "end_a": "Adds lawyers, pay or public defender offices",
+   "end_b": "Reduces lawyers, pay or public defender offices",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-28",
+   "question": "How theft and retail crime are punished",
+   "end_a": "Adds an offense or raises a penalty",
+   "end_b": "Removes an offense or lowers a penalty",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-29",
+   "question": "What police must do before questioning a child",
+   "end_a": "Adds a warning, a contact or a limit",
+   "end_b": "Removes a warning, a contact or a limit",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-30",
+   "question": "How long the state has to bring a criminal charge",
+   "end_a": "Gives the state more time",
+   "end_b": "Gives the state less time",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-31",
+   "question": "What victims of a crime are told and paid",
+   "end_a": "Adds notice, consultation or compensation",
+   "end_b": "Reduces notice, consultation or compensation",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-16",
+   "question": "How police may use license plate readers",
+   "end_a": "Allows more use, or longer storage of the data",
+   "end_b": "Limits use, storage or sharing of the data",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-17",
+   "question": "Whether a person who is not a citizen may be a police officer",
+   "end_a": "Allows it, or allows waivers",
+   "end_b": "Requires citizenship",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-18",
+   "question": "What help a prison must give people to obtain identity documents before release",
+   "end_a": "Adds help",
+   "end_b": "Removes help",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "courts-civil-21",
+   "question": "What a court-appointed guardian must do and report",
+   "end_a": "Adds training, visits or reports",
+   "end_b": "Removes training, visits or reports",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "family-07",
+   "question": "How much say and access parents have over their child's schooling and health care",
+   "end_a": "Adds a parent's right to know, see or decide",
+   "end_b": "Limits a parent's right to know, see or decide",
+   "subjects": [
+    "family"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-26",
+   "question": "What a school must tell parents about, or ask their consent for",
+   "end_a": "Adds a notice or a consent",
+   "end_b": "Removes a notice or a consent",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-27",
+   "question": "What medical equipment and emergency plans a school must have",
+   "end_a": "Adds equipment, medicine or a plan",
+   "end_b": "Removes equipment, medicine or a plan",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-28",
+   "question": "What condition school buildings must be kept in",
+   "end_a": "Adds an inspection or a standard",
+   "end_b": "Removes an inspection or a standard",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-29",
+   "question": "Whether home-schooled students may join public school teams",
+   "end_a": "Allows it, or bars rules against it",
+   "end_b": "Leaves it barred, or adds a limit",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "higher-ed-13",
+   "question": "Whether a public college may favor relatives of graduates or donors in admissions",
+   "end_a": "Bars the preference",
+   "end_b": "Allows the preference",
+   "subjects": [
+    "higher-ed"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-21",
+   "question": "Which exemptions from a required vaccine the law allows",
+   "end_a": "Adds or widens an exemption",
+   "end_b": "Removes or narrows an exemption",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-22",
+   "question": "Which prescriptions go into the state monitoring database, and who may see it",
+   "end_a": "Adds drugs, reporters or users",
+   "end_b": "Removes drugs, reporters or users",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "housing-18",
+   "question": "What a landlord must tell a tenant in writing about rent and fees",
+   "end_a": "Adds a notice or a statement",
+   "end_b": "Removes a notice or a statement",
+   "subjects": [
+    "housing"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "housing-19",
+   "question": "What a homeowners' or condominium association may forbid or charge its members",
+   "end_a": "Allows the association more",
+   "end_b": "Limits the association",
+   "subjects": [
+    "housing"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-23",
+   "question": "Which purchases are exempt from sales tax",
+   "end_a": "Adds, widens or extends an exemption",
+   "end_b": "Ends, narrows or lets lapse an exemption",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-24",
+   "question": "Which property owners pay less real estate tax",
+   "end_a": "Adds or widens an exemption or a reduced rate",
+   "end_b": "Ends or narrows an exemption or a reduced rate",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-25",
+   "question": "What a locality must do before raising the real estate tax rate",
+   "end_a": "Adds notice, a hearing or a vote",
+   "end_b": "Removes notice, a hearing or a vote",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-26",
+   "question": "Which equipment, boats and vehicles a locality may tax at a lower rate",
+   "end_a": "Adds a lower rate or an exemption",
+   "end_b": "Removes a lower rate or an exemption",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-27",
+   "question": "Whether pay or pensions of firefighters, police and the National Guard are taxed",
+   "end_a": "Taxes less of it",
+   "end_b": "Taxes more of it",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-28",
+   "question": "How large the tax credit for restoring historic buildings is",
+   "end_a": "Raises or widens the credit",
+   "end_b": "Lowers or narrows the credit",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-17",
+   "question": "How a government may choose a contractor for construction",
+   "end_a": "Allows more methods, or more freedom to use them",
+   "end_b": "Limits the methods, or adds conditions",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-18",
+   "question": "Whether government may contract with a business that boycotts a foreign country",
+   "end_a": "Bars or limits the contract",
+   "end_b": "Allows the contract",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-19",
+   "question": "Whether a public pension fund may weigh social or environmental goals when it invests",
+   "end_a": "Bars or limits it",
+   "end_b": "Allows or requires it",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "technology-privacy-17",
+   "question": "Where a drone may fly",
+   "end_a": "Bars or limits more flights",
+   "end_b": "Allows more flights",
+   "subjects": [
+    "technology-privacy"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-24",
+   "question": "How low a locality may set speed limits, and near schools",
+   "end_a": "Lets a locality set lower limits, or in more places",
+   "end_b": "Keeps higher limits, or in more places",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-25",
+   "question": "What a driver must do for a stopped school bus or a person crossing",
+   "end_a": "Adds a duty, or makes a violation easier to prove",
+   "end_b": "Removes a duty, or makes a violation harder to prove",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/new_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "agriculture-animals-18",
+   "question": "How freely people may hunt, fish and take wildlife",
+   "end_a": "Adds limits, permits or fees",
+   "end_b": "Removes limits, permits or fees",
+   "subjects": [
+    "agriculture-animals"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "agriculture-animals-19",
+   "question": "How strictly commercial fishing and seafood harvest are regulated",
+   "end_a": "Adds licenses, limits, fees or labels",
+   "end_b": "Removes licenses, limits, fees or labels",
+   "subjects": [
+    "agriculture-animals"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "agriculture-animals-20",
+   "question": "How much public support farms, fisheries and forests get",
+   "end_a": "Adds money, a program or a promotion board",
+   "end_b": "Reduces or ends money, a program or a promotion board",
+   "subjects": [
+    "agriculture-animals"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "agriculture-animals-21",
+   "question": "How strictly pets, pet businesses and animal care are regulated",
+   "end_a": "Adds a duty, license, inspection or penalty",
+   "end_b": "Removes a duty, license, inspection or penalty",
+   "subjects": [
+    "agriculture-animals"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "alcohol-cannabis-gaming-15",
+   "question": "Where the money from gambling goes",
+   "end_a": "Sends a larger share to the public, or taxes it more",
+   "end_b": "Leaves a larger share with operators, or taxes it less",
+   "subjects": [
+    "alcohol-cannabis-gaming"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "alcohol-cannabis-gaming-16",
+   "question": "How strictly gambling operators are regulated",
+   "end_a": "Adds a license, duty, limit or penalty",
+   "end_b": "Removes a license, duty, limit or penalty, or allows more gambling",
+   "subjects": [
+    "alcohol-cannabis-gaming"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "alcohol-cannabis-gaming-17",
+   "question": "How strictly alcohol sellers and makers are regulated",
+   "end_a": "Adds a duty, limit, fee or penalty",
+   "end_b": "Removes a duty, limit, fee or penalty, or allows more sales",
+   "subjects": [
+    "alcohol-cannabis-gaming"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "alcohol-cannabis-gaming-18",
+   "question": "How strictly tobacco, vapor and hemp products are regulated",
+   "end_a": "Adds a limit, license, tax or penalty",
+   "end_b": "Removes a limit, license, tax or penalty",
+   "subjects": [
+    "alcohol-cannabis-gaming"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "artificial-intelligence-01",
+   "question": "How much government must study or oversee artificial intelligence",
+   "end_a": "Adds a review, a body or a rule",
+   "end_b": "Removes a review, a body or a rule",
+   "subjects": [
+    "artificial-intelligence"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "behavioral-social-22",
+   "question": "Who gets public benefits, and how much",
+   "end_a": "Widens who qualifies or raises what they get",
+   "end_b": "Narrows who qualifies or lowers what they get",
+   "subjects": [
+    "behavioral-social"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "behavioral-social-23",
+   "question": "How closely child welfare and foster care are overseen",
+   "end_a": "Adds a duty, review, service or right",
+   "end_b": "Removes a duty, review, service or right",
+   "subjects": [
+    "behavioral-social"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "behavioral-social-24",
+   "question": "What mental health and crisis care the public system must provide",
+   "end_a": "Adds a service, a duty or money",
+   "end_b": "Removes a service, a duty or money",
+   "subjects": [
+    "behavioral-social"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "behavioral-social-25",
+   "question": "What services and protection older people and people with disabilities get",
+   "end_a": "Adds a service, right or protection",
+   "end_b": "Removes a service, right or protection",
+   "subjects": [
+    "behavioral-social"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "business-consumer-20",
+   "question": "How strictly insurers are regulated",
+   "end_a": "Adds a duty, a limit or a disclosure",
+   "end_b": "Removes a duty, a limit or a disclosure",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "business-consumer-21",
+   "question": "How strictly banks, lenders and payment firms are regulated",
+   "end_a": "Adds a license, duty or limit",
+   "end_b": "Removes a license, duty or limit",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "business-consumer-22",
+   "question": "How far the law protects buyers from a seller's practices or contract terms",
+   "end_a": "Adds a protection, disclosure or penalty",
+   "end_b": "Removes a protection, disclosure or penalty",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "business-consumer-23",
+   "question": "How much a manufacturer or franchisor may control its dealers",
+   "end_a": "Limits its control",
+   "end_b": "Allows it more control",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "business-consumer-24",
+   "question": "How sales calls, texts and home solicitation are limited",
+   "end_a": "Adds a limit or penalty",
+   "end_b": "Removes a limit or penalty",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "business-consumer-25",
+   "question": "How contractors and suppliers are paid, and protected when they are not",
+   "end_a": "Adds protection for the one owed money",
+   "end_b": "Reduces protection for the one owed money",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "business-consumer-26",
+   "question": "How corporations and other business entities are formed and run by law",
+   "end_a": "Adds a duty or a filing",
+   "end_b": "Gives more freedom, or drops a filing",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "courts-civil-22",
+   "question": "How long a person has to sue, and how easily a case may be brought",
+   "end_a": "Gives more time, or makes suing easier",
+   "end_b": "Gives less time, or makes suing harder",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "courts-civil-23",
+   "question": "When a person or business can be held liable for harm",
+   "end_a": "Widens liability or damages",
+   "end_b": "Narrows liability or damages, or adds immunity",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "courts-civil-24",
+   "question": "How estates, trusts and powers of attorney are run",
+   "end_a": "Adds a court step, notice or duty",
+   "end_b": "Removes a court step, notice or duty",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "courts-civil-25",
+   "question": "What people pay to use the courts",
+   "end_a": "Raises or adds fees and costs",
+   "end_b": "Lowers, waives or removes fees and costs",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "courts-civil-26",
+   "question": "What evidence and testimony a court may take",
+   "end_a": "Admits more, or eases how it is given",
+   "end_b": "Excludes more, or adds conditions",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-32",
+   "question": "What conduct is a crime, and how heavily it is punished",
+   "end_a": "Adds a crime or raises a penalty",
+   "end_b": "Removes a crime or lowers a penalty",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "criminal-33",
+   "question": "What protections an accused person has in a criminal case",
+   "end_a": "Adds a protection or a step for the accused",
+   "end_b": "Removes a protection or a step for the accused",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-30",
+   "question": "How ballots are made, counted, checked and reported",
+   "end_a": "Adds a check, step or deadline",
+   "end_b": "Removes a check, step or deadline",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-31",
+   "question": "How many polling places there are, and how they may change",
+   "end_a": "Requires more places, or limits changes",
+   "end_b": "Allows fewer places, or eases changes",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-32",
+   "question": "How election offices are staffed and run",
+   "end_a": "Adds staff, pay, training or state rules",
+   "end_b": "Reduces staff, pay, training or state rules",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-33",
+   "question": "What the ballot shows about candidates and questions",
+   "end_a": "Shows more, such as party or an explanation",
+   "end_b": "Shows less",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "elections-34",
+   "question": "How voter lists are kept, shared and cleaned",
+   "end_a": "Removes or checks more names, or shares more",
+   "end_b": "Removes or checks fewer names, or shares less",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "energy-utilities-01",
+   "question": "How closely utilities and their rates are regulated",
+   "end_a": "Adds a review, limit or duty",
+   "end_b": "Removes a review, limit or duty",
+   "subjects": [
+    "energy-utilities"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "energy-utilities-02",
+   "question": "How broadband and phone service is expanded and regulated",
+   "end_a": "Adds money, a duty or access to property",
+   "end_b": "Reduces money, a duty or access to property",
+   "subjects": [
+    "energy-utilities"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "environment-22",
+   "question": "What permits and reviews a project needs before it affects land or water",
+   "end_a": "Adds a permit, review or notice",
+   "end_b": "Removes a permit, review or notice",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "environment-23",
+   "question": "How strictly pollution, waste and mining are regulated",
+   "end_a": "Adds a limit, duty or penalty",
+   "end_b": "Removes a limit, duty or penalty, or gives more time",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "environment-24",
+   "question": "How much public money goes to clean water, flood protection and conservation",
+   "end_a": "Adds or widens money",
+   "end_b": "Reduces or narrows money",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "environment-25",
+   "question": "Whether public land is kept, sold or opened to use",
+   "end_a": "Sells, leases or grants more of it",
+   "end_b": "Keeps, buys or protects more of it",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "ethics-transparency-14",
+   "question": "What records and data the public may see",
+   "end_a": "Opens more records or data",
+   "end_b": "Closes more records or data, or adds cost or delay",
+   "subjects": [
+    "ethics-transparency"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "ethics-transparency-15",
+   "question": "How public bodies hold meetings and take public comment",
+   "end_a": "Allows more remote meetings or fewer steps",
+   "end_b": "Requires more meetings in person, or more notice and comment",
+   "subjects": [
+    "ethics-transparency"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "ethics-transparency-16",
+   "question": "How the conduct, gifts and lobbying of public officials are limited",
+   "end_a": "Adds a limit, disclosure or penalty",
+   "end_b": "Removes a limit, disclosure or penalty",
+   "subjects": [
+    "ethics-transparency"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "family-08",
+   "question": "Who may have custody of or visit a child",
+   "end_a": "Widens who may ask, or what a court must weigh",
+   "end_b": "Narrows who may ask, or what a court must weigh",
+   "subjects": [
+    "family"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-23",
+   "question": "How strictly hospitals and care facilities are regulated",
+   "end_a": "Adds a duty, standard or inspection",
+   "end_b": "Removes a duty, standard or inspection",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-24",
+   "question": "How strictly pharmacies and prescriptions are regulated",
+   "end_a": "Adds a duty, limit or report",
+   "end_b": "Removes a duty, limit or report, or lets pharmacists do more",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-25",
+   "question": "What patients must be told, asked or shown about their care",
+   "end_a": "Adds a disclosure, consent or access",
+   "end_b": "Removes a disclosure, consent or access",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-26",
+   "question": "What public health programs, screenings and campaigns the state runs",
+   "end_a": "Adds or widens one",
+   "end_b": "Ends or narrows one",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-27",
+   "question": "What health insurance must cover and how plans must treat patients",
+   "end_a": "Adds coverage or a duty",
+   "end_b": "Removes coverage or a duty",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-28",
+   "question": "How health workers are trained, recruited and kept",
+   "end_a": "Adds money, a program or an incentive",
+   "end_b": "Reduces money, a program or an incentive",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-29",
+   "question": "How deaths, burials and remains are handled",
+   "end_a": "Adds a duty or a limit",
+   "end_b": "Removes a duty or a limit",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "higher-ed-14",
+   "question": "How much the state directs what colleges teach and how they are run",
+   "end_a": "Adds a state rule or duty",
+   "end_b": "Leaves more to the college",
+   "subjects": [
+    "higher-ed"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "higher-ed-15",
+   "question": "What support and protection college students must be given",
+   "end_a": "Adds a service, right or policy",
+   "end_b": "Removes a service, right or policy",
+   "subjects": [
+    "higher-ed"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "housing-20",
+   "question": "What landlords and tenants owe each other",
+   "end_a": "Adds a protection for tenants",
+   "end_b": "Adds a protection for landlords, or removes one for tenants",
+   "subjects": [
+    "housing"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "housing-21",
+   "question": "How home and real estate sales are regulated",
+   "end_a": "Adds a disclosure, license or duty",
+   "end_b": "Removes a disclosure, license or duty",
+   "subjects": [
+    "housing"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "housing-22",
+   "question": "How strictly building and fire codes apply",
+   "end_a": "Adds or tightens a requirement",
+   "end_b": "Removes, eases or exempts from a requirement",
+   "subjects": [
+    "housing"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-30",
+   "question": "How much the state directs what schools teach",
+   "end_a": "Adds a course, topic or approval",
+   "end_b": "Leaves more to schools, or removes a requirement",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-31",
+   "question": "How much testing and rating of schools the state requires",
+   "end_a": "Adds a test, rating or report",
+   "end_b": "Removes a test, rating or report",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-32",
+   "question": "What schools must do to keep students safe",
+   "end_a": "Adds a duty, drill, plan or equipment",
+   "end_b": "Removes a duty, drill, plan or equipment",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-33",
+   "question": "What staff and services schools must have",
+   "end_a": "Requires more staff or services",
+   "end_b": "Requires fewer staff or services",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-34",
+   "question": "How freely a student may choose or change schools",
+   "end_a": "Allows more choice or transfers",
+   "end_b": "Allows less choice or fewer transfers",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-35",
+   "question": "How much freedom local school boards have to run schools",
+   "end_a": "Leaves more to local boards",
+   "end_b": "Adds a state rule for local boards",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-36",
+   "question": "How school staff are hired, paid, licensed and dismissed",
+   "end_a": "Adds pay, a right or an easier path to a license",
+   "end_b": "Reduces pay or a right, or adds a requirement",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-37",
+   "question": "What student information schools must keep, share or protect",
+   "end_a": "Requires more sharing or reporting",
+   "end_b": "Limits sharing or reporting",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-38",
+   "question": "How much public money goes to schools, their buildings and meals",
+   "end_a": "Adds or widens money",
+   "end_b": "Reduces or narrows money",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "labor-18",
+   "question": "What employers owe workers in pay, leave and safety",
+   "end_a": "Adds a right or a duty",
+   "end_b": "Removes a right or a duty",
+   "subjects": [
+    "labor"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "labor-19",
+   "question": "How much public support job training gets",
+   "end_a": "Adds money, a program or an incentive",
+   "end_b": "Reduces money, a program or an incentive",
+   "subjects": [
+    "labor"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "local-land-use-20",
+   "question": "What a locality may regulate, ban or charge for",
+   "end_a": "Gives localities more power",
+   "end_b": "Gives localities less power",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "local-land-use-21",
+   "question": "What the state requires of localities",
+   "end_a": "Adds a duty or a condition",
+   "end_b": "Removes a duty or a condition",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "local-land-use-22",
+   "question": "How much a locality may ask of a developer before it approves building",
+   "end_a": "Lets a locality ask more, or adds a step",
+   "end_b": "Lets a locality ask less, or removes a step",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "local-land-use-23",
+   "question": "How local governing bodies are chosen, paid and removed",
+   "end_a": "Adds a requirement, limit or ground for removal",
+   "end_b": "Removes a requirement, limit or ground for removal",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-19",
+   "question": "What training and rules police and jail staff must follow",
+   "end_a": "Adds training, a standard or a report",
+   "end_b": "Removes training, a standard or a report",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-20",
+   "question": "When police may search, stop or collect records",
+   "end_a": "Widens what police may do",
+   "end_b": "Narrows what police may do",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-21",
+   "question": "How people in jail or prison are treated, and what they are charged",
+   "end_a": "Adds care, rights or limits on staff, or lowers charges",
+   "end_b": "Reduces care, rights or limits on staff, or raises charges",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-22",
+   "question": "Who has the powers of a police officer",
+   "end_a": "Gives the powers to more people or places",
+   "end_b": "Gives the powers to fewer people or places",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-23",
+   "question": "How much public money goes to police, jails and emergency services",
+   "end_a": "Adds or widens money",
+   "end_b": "Reduces or narrows money",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "police-prisons-24",
+   "question": "How prisoners are considered for parole, probation and release",
+   "end_a": "Makes release easier or earlier",
+   "end_b": "Makes release harder or later",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "professions-13",
+   "question": "Who needs a license to do a job, and how hard it is to get",
+   "end_a": "Adds a license or a requirement",
+   "end_b": "Removes a license or a requirement, or accepts another place's",
+   "subjects": [
+    "professions"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "professions-14",
+   "question": "What a licensed worker may do, and how misconduct is handled",
+   "end_a": "Widens what they may do, or eases discipline",
+   "end_b": "Narrows what they may do, or tightens discipline",
+   "subjects": [
+    "professions"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-20",
+   "question": "How government buys goods and services",
+   "end_a": "Adds a rule, preference or condition",
+   "end_b": "Removes a rule, preference or condition",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-21",
+   "question": "How much public money goes to businesses and economic development",
+   "end_a": "Adds or widens money",
+   "end_b": "Reduces or narrows money",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-22",
+   "question": "How the state saves, borrows and invests its money",
+   "end_a": "Requires more saving or limits",
+   "end_b": "Allows more spending, borrowing or freedom",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-29",
+   "question": "How much income tax people pay",
+   "end_a": "Lowers it, or adds a credit or deduction",
+   "end_b": "Raises it, or removes a credit or deduction",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-30",
+   "question": "How much tax businesses pay",
+   "end_a": "Lowers it, or adds a credit or exemption",
+   "end_b": "Raises it, or removes a credit or exemption",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-31",
+   "question": "How much tax is added to fuel, lodging, vehicles and other single purchases",
+   "end_a": "Lowers or exempts",
+   "end_b": "Raises or adds",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-32",
+   "question": "How much taxing power localities have",
+   "end_a": "Gives localities more power or a new tax",
+   "end_b": "Limits local taxes, or requires an exemption",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-33",
+   "question": "How firmly unpaid taxes and debts to government are collected",
+   "end_a": "Adds a penalty or a way to collect",
+   "end_b": "Reduces a penalty, or gives relief or time",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "technology-privacy-18",
+   "question": "How personal data is collected, shared and protected",
+   "end_a": "Adds a protection or a limit",
+   "end_b": "Removes a protection, or allows more use",
+   "subjects": [
+    "technology-privacy"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "technology-privacy-19",
+   "question": "How government secures and manages its own technology",
+   "end_a": "Adds a rule, review or central control",
+   "end_b": "Removes a rule, review or central control",
+   "subjects": [
+    "technology-privacy"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-26",
+   "question": "What vehicles and equipment are allowed on the road",
+   "end_a": "Allows more",
+   "end_b": "Adds a limit or a requirement",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-27",
+   "question": "What road conduct is an offense, and how heavily it is punished",
+   "end_a": "Adds an offense or raises a penalty",
+   "end_b": "Removes an offense or lowers a penalty",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-28",
+   "question": "How impaired driving is punished and monitored",
+   "end_a": "Adds a penalty or a check",
+   "end_b": "Removes a penalty or a check",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-29",
+   "question": "What a person needs to get or keep a driver's license or vehicle registration",
+   "end_a": "Adds a requirement, check or fee",
+   "end_b": "Removes a requirement, check or fee",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-30",
+   "question": "How towing and the removal of vehicles are regulated",
+   "end_a": "Adds a limit or duty on towers",
+   "end_b": "Removes a limit or duty on towers, or lets them charge more",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-31",
+   "question": "How much public money goes to roads and transit, and who decides",
+   "end_a": "Adds or widens money, or gives more say to localities",
+   "end_b": "Reduces or narrows money, or gives more say to the state",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "transportation-32",
+   "question": "What a transportation agency must study, post or build for safety",
+   "end_a": "Adds a study, sign, standard or barrier",
+   "end_b": "Removes a study, sign, standard or barrier",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "veterans-emergency-15",
+   "question": "What support veterans and military families get",
+   "end_a": "Adds or widens it",
+   "end_b": "Reduces or narrows it",
+   "subjects": [
+    "veterans-emergency"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "veterans-emergency-16",
+   "question": "What government may and must do in an emergency",
+   "end_a": "Adds a duty, plan or power",
+   "end_b": "Removes a duty, plan or power",
+   "subjects": [
+    "veterans-emergency"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-23",
+   "question": "Whether the state creates, keeps or ends a board, commission or office",
+   "end_a": "Creates, keeps or enlarges one",
+   "end_b": "Ends or shrinks one, or folds it into another",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-24",
+   "question": "Who sits on a public board, and who chooses them",
+   "end_a": "Adds seats or a required member",
+   "end_b": "Removes seats or a required member",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-25",
+   "question": "What government agencies must report, count or publish",
+   "end_a": "Adds a report or a data duty",
+   "end_b": "Removes a report or a data duty",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-26",
+   "question": "Whether the state starts, funds or ends a program or grant",
+   "end_a": "Starts, funds or widens one",
+   "end_b": "Ends, cuts or narrows one",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-27",
+   "question": "What training the law requires of public employees and officials",
+   "end_a": "Adds required training",
+   "end_b": "Removes required training",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "courts-civil-27",
+   "question": "Which court or judge hears a case, and when a ruling can be appealed",
+   "end_a": "Widens a court's reach or the right to appeal",
+   "end_b": "Narrows a court's reach or the right to appeal",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "courts-civil-28",
+   "question": "How court clerks, courthouses and court records are run",
+   "end_a": "Adds a duty, a service or access",
+   "end_b": "Removes a duty, a service or access",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "housing-23",
+   "question": "How homeowner and condominium associations are run",
+   "end_a": "Adds a duty or limit on the association or its manager",
+   "end_b": "Removes a duty or limit, or gives the association more power",
+   "subjects": [
+    "housing"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-28",
+   "question": "How unclaimed property is held and returned",
+   "end_a": "Adds a duty to report it or return it",
+   "end_b": "Removes a duty to report it or return it",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "k12-39",
+   "question": "When a child must attend school, and how attendance and school days are counted",
+   "end_a": "Adds a day, hour or attendance rule",
+   "end_b": "Removes one, or allows more absences, home or remote days",
+   "subjects": [
+    "k12"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-29",
+   "question": "How the state hires, and who may hold a state job",
+   "end_a": "Widens who may be hired, or drops a degree or test",
+   "end_b": "Adds a requirement, check or preference",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-34",
+   "question": "How sales, lodging and other local tax money is shared out",
+   "end_a": "Sends more to localities",
+   "end_b": "Keeps more for the state, or limits its use",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "taxes-35",
+   "question": "How taxes are filed, collected and administered",
+   "end_a": "Adds a filing, check or duty for the payer or seller",
+   "end_b": "Removes one, or makes filing easier",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "health-care-30",
+   "question": "How restaurants, food makers and public places are kept safe and clean",
+   "end_a": "Adds a rule, permit or inspection",
+   "end_b": "Removes a rule, permit or inspection, or exempts someone",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-30",
+   "question": "How old buildings, cemeteries, museums and public history are kept",
+   "end_a": "Adds a protection, duty or money",
+   "end_b": "Removes a protection, duty or money",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "state-government-31",
+   "question": "What duties and powers a state board or agency is given",
+   "end_a": "Adds a duty or a power",
+   "end_b": "Removes a duty or a power",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2022"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2023"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2024"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2025"
+    },
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/broad_topics/drafts.csv",
+   "added": "2026-12-23, the user took the agent's suggestion to add them all"
   }
  ]
 }
