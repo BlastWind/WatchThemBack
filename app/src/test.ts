@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict';
 import { checkAddress, lisId, lookup, staticFile, Roster } from './server';
 import { checkAnswer, Item } from './decide';
-import { indexGraph, findRoutes, findNames, resolveNodes, step, Graph, GraphNode } from './v3graph';
-import { treemap, grouped, stack, closeness, spread, Spot } from './v3spot';
+import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
+import { latest, partyOf, politiciansOf, standing, statewideNow, SeatDTO } from './v3people';
 import { byName, fitCell, nest, pack } from './v3flow';
 import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
 
@@ -26,20 +26,15 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   assert.deepEqual(dropList(one, 'WATCH'), { stars: ['us-va'], lists: [] });
   assert.equal(toggleInList(one, 'nope', 'us-va'), one);
 
-  // Money paths: routes of one to three payments, direct first, then by smallest step; no name twice; nothing under the floor.
+  // The money network: payments under the floor and to oneself are left out; names are found by any of their words, largest first.
   const nodes = ['a', 'b', 'c', 'd', 'e', 'f'].map((id): GraphNode => ({ id, name: 'Name ' + id, kind: 'committee', ctype: '', code: '', funder_id: '', politician_id: '', member_id: id === 'd' || id === 'e' ? 'm1' : '', in: 0, out: id === 'e' ? 9 : 0, ends: '' }));
   const graph: Graph = { period: { from: '', to: '' }, source: '', floor: 100, nodes, edges: [
     [0, 3, 100, 1], [0, 1, 500, 1], [1, 3, 300, 1], [1, 2, 900, 1], [2, 3, 400, 1], [2, 1, 800, 1], [1, 0, 700, 1], [3, 0, 700, 1], [0, 0, 999, 1], [0, 4, 99, 1], [4, 3, 5000, 1]] };
-  const net = indexGraph(graph), names = (from: string, to: string) => findRoutes(net, from, to).map(r => nodes[r[0][0]].id + r.map(e => nodes[e[1]].id).join(''));
-  assert.deepEqual(names('a', 'd'), ['ad', 'abcd', 'abd']); // direct first though smallest; then 400 before 300; a-e is under the floor
-  assert.deepEqual(names('b', 'a'), ['ba', 'bcda', 'bda']); // two and three steps, around the b-c cycle
-  assert.deepEqual([names('a', 'f'), names('a', 'a'), names('a', 'zz'), names('a', 'e')], [[], [], [], []]);
-  assert.deepEqual(findRoutes(net, 'a', 'd')[2].map(e => e[2]), [500, 300]); // each step keeps its own amount
+  const net = indexGraph(graph);
+  assert.deepEqual([[...net.paid[0].keys()], [...net.got[3].keys()]], [[3, 1], [0, 1, 2, 4]]);
   assert.deepEqual([findNames(graph, 'E  name', 5).map(n => n.id), findNames(graph, ' ', 5), resolveNodes(net, 'm1').map(n => n.id), resolveNodes(net, '')], [['e', 'a', 'b', 'c', 'd'], [], ['e', 'd'], []]);
-  const [x, y, z] = ['x', 'y', 'z'].map(id => ({ id }));
-  assert.deepEqual([step([x, y, z], y, false), step([x], y, false), step([x, y], z, true)], [[x, y], [x, y], [z]]);
 
-  // New Money: bubbles never overlap, an opened one holds its own, nothing leaves the space, area follows dollars; every face fits.
+  // The money web: bubbles never overlap, an opened one holds its own, nothing leaves the space, area follows dollars; every face fits.
   assert.deepEqual(byName([{ id: 'p', total: 5, gifts: 1 }, { id: 'q', total: 1, gifts: 1 }, { id: 'p', total: 2, gifts: 3 }]), [{ id: 'p', total: 7, gifts: 4 }, { id: 'q', total: 1, gifts: 1 }]); // one donor, two committees of one politician
   type Ring = { x: number; y: number; r: number };
   const clear = (cs: Ring[]) => cs.every((c, i) => cs.slice(i + 1).every(d => Math.hypot(c.x - d.x, c.y - d.y) >= c.r + d.r + 3.99));
@@ -52,20 +47,15 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   assert.ok(nest(Array.from({ length: 40 }, (_, i) => bubble('n' + i, 1)), { w: 300, h: 100 }, 20).height > 100); // too many to fit: the space grows
   assert.equal(fitCell([10, 10], { w: 200, h: 200 }, 0, () => 0), 40); assert.equal(fitCell([151], { w: 100, h: 50 }, 0, () => 0), 20);
 
-  // Who funds whom: areas match dollars and fill the box; nothing is lost in "more"; shared donors put people near each other; faces do not overlap.
-  const tiles = treemap([6, 6, 4, 3, 2, 2, 1].map(size => ({ item: size, size })), { x: 10, y: 20, w: 600, h: 400 });
-  assert.ok(tiles.every(t => Math.abs(t.w * t.h - t.item * 10000) < 1e-6 && t.x >= 10 - 1e-6 && t.y >= 20 - 1e-6 && t.x + t.w <= 610.001 && t.y + t.h <= 420.001));
-  assert.ok(tiles.every((a, i) => tiles.slice(i + 1).every(b => a.x + a.w <= b.x + 1e-6 || b.x + b.w <= a.x + 1e-6 || a.y + a.h <= b.y + 1e-6 || b.y + b.h <= a.y + 1e-6)));
-  assert.deepEqual(treemap([{ item: 'x', size: 0 }], { x: 0, y: 0, w: 10, h: 10 }), []);
-  const spot = (id: string, amount: number, group: string): Spot => ({ id, name: id, amount, group });
-  const kinds = grouped([spot('a', 9, 'K'), spot('b', 5, 'L'), spot('c', 4, 'K'), spot('d', 1, 'K'), spot('e', 2, 'M'), spot('f', 2, 'N')], 3);
-  assert.deepEqual(kinds.map(g => [g.name, g.total, g.shown.map(x => x.id), g.more, g.moreAmount]), [['K', 14, ['a', 'c'], 1, 1], ['L', 5, ['b'], 0, 0], ['Other kinds', 4, [], 2, 4]]);
-  const rows = stack(kinds, 500, 30);
-  assert.ok(rows.height === 500 && rows.rows.flat().every((y, i, all) => y >= 30 && y <= 475 && (!i || y > all[i - 1]))); assert.ok(stack(kinds, 50, 30).height > 50);
-  const like = closeness([[[0, 100], [1, 100]], [[0, 50], [1, 80]], [[2, 100], [3, 100]], [[0, 10], [1, 10], [2, 10], [3, 10]]], 4);
-  assert.ok(like[0][1] > 0.9 && like[0][2] === 0 && like[2][3] > 0.9); // the donor who gave to all four says nothing
-  const at = spread(like, { w: 400, h: 300 }, { x: 50, y: 40 }), far = (i: number, j: number) => Math.hypot(at[i].x - at[j].x, at[i].y - at[j].y);
-  assert.ok(far(0, 1) < far(0, 2) && far(2, 3) < far(1, 3) && at.every((a, i) => at.slice(i + 1).every(b => Math.abs(a.x - b.x) >= 49 || Math.abs(a.y - b.y) >= 39)));
+  // Politicians: once each; in office beats a loss; the latest result decides, not a filing or an election still to come.
+  const ran = (id: string, result: string, member = ''): SeatDTO[3][0][2][0] => [id, id, 'D', member, result, null, '', null];
+  const seats: SeatDTO[] = [['Governor', 'statewide', '', [['2025-11', 'general', [ran('g', 'won'), ran('x', 'lost')]], ['2021-11', 'general', [ran('old', 'won')]]]],
+    ['Delegate', 'House', '1', [['2025-11', 'general', [ran('m', 'won', 'M1'), ran('out', 'lost')]], ['2023-11', 'general', [ran('out', 'won'), ran('m', 'lost', 'M1')]], ['2027-11', 'general', [ran('out', 'election not held yet'), ran('new', 'election not held yet')]]]]];
+  const folk = new Map(politiciansOf(seats).map(p => [p.id, p])), stand = (id: string, holds = false) => standing(folk.get(id)!, holds);
+  assert.deepEqual([...folk.keys()], ['g', 'x', 'old', 'm', 'out', 'new']); assert.deepEqual([...statewideNow(seats)], [['g', 'Governor']]);
+  assert.deepEqual([stand('g', true), stand('x'), stand('x', true), stand('old'), stand('m'), stand('out'), stand('new')], ['office', 'lost', 'office', 'other', 'other', 'lost', 'other']);
+  assert.deepEqual(['D', 'Democratic', 'Republican', 'Independent', 'Green', ''].map(partyOf), ['D', 'D', 'R', 'I', 'Green', '']);
+  assert.deepEqual([latest(folk.get('out')!).cycle, latest(folk.get('new')!).cycle], ['2025-11', '2027-11']);
 
   // Decision page: only a known question, one of its own answers or none, and a short note are stored.
   const qs = new Map<string, Item>([['pair_a_b', { id: 'pair_a_b', options: [{ value: 'same', label: 'Same' }] }]]);

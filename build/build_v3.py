@@ -7,7 +7,7 @@ Writes, under static/data/us-va/:
   v3-politicians.json   every candidate for the five offices, by seat and election (build_politicians.py)
   v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids]]})
   v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
-  v3-flows.json         what New Money adds to it: people who ran and lost, and each donor's payments to groups, other campaigns and ballot measures
+  v3-flows.json         what the money web adds to it: people who ran and lost, and each donor's payments to groups, other campaigns and ballot measures
 Not here: co-patrons (Sponsors.csv has not been downloaded) and bill text.
 Run: python3 -I build/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
 import csv, glob, html, json, os, re, shutil, sqlite3, sys
@@ -274,7 +274,7 @@ def candidates(con, seated):
 
 
 def flows(web):
-    """What New Money needs beyond v3-gifts.json (web), from every itemised payment to a Virginia committee (network_flow):
+    """What the money web needs beyond v3-gifts.json (web), from every itemised payment to a Virginia committee (network_flow):
       ran       candidates()
       donors    [[id, name, kind, to members, to statewide, to ran], ...] for each donor not named in web; the lists as in `more`
       ran_to    {donor id named in web: [[index into ran, dollars], ...]}

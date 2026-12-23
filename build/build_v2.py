@@ -3,7 +3,7 @@ what build/export_json.py, governments/us-va/normalize/build_money.py and build/
 Writes, under static/data/us-va/: v2.json (members, funders, directions), v2-bills.json (search index of bills)
 and v2/member/<id>.json (where each member voted against most of their own party, and their topics).
 Run: python3 -I build/build_v2.py   (after build_lab.py's inputs exist)"""
-import glob, json, os, sys
+import glob, json, os, sqlite3, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I leaves the script's folder off the path
 import build_lab  # noqa: E402
@@ -45,7 +45,11 @@ def build():
     lab = build_lab.build()
     out = os.path.join(D, 'v2', 'member')
     os.makedirs(out, exist_ok=True)
+    # The chambers' own lists name who serves now; a member whose seat comes from anything else has left.
+    left = {i for i, in sqlite3.connect(os.path.join(D, '..', '..', '..', 'trackva.db')).execute("SELECT id FROM member WHERE seat_source NOT LIKE 'official%'")}
     for m in lab['members']:
+        if m['id'] in left:
+            m['left'] = True
         compared, breaks, topics = member_record(load('member', m['id'] + '.json'))
         m['compared'], m['breaks'] = compared, len(breaks)
         json.dump({'breaks': breaks, 'topics': topics}, open(os.path.join(out, m['id'] + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))

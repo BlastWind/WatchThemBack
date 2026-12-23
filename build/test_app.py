@@ -116,7 +116,7 @@ assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senat
 app = Path(__file__).resolve().parents[1] / "app"
 # Checked in our own wording (the page and the topic wording), not in bill titles, which are LIS's text.
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
-PAGE = [app / "src" / n for n in ("v3.ts", "v3lib.ts", "v3web.ts", "v3stars.ts")]
+PAGE = [app / "src" / n for n in ("v3.ts", "v3lib.ts", "v3money.ts", "v3net.ts", "v3people.ts", "v3stars.ts")]
 for f in PAGE + [app / "static/index.html"]:
     assert not BANNED.search(f.read_text()), f
 import json  # noqa: E402
@@ -230,6 +230,12 @@ _voted = con.execute("""
 assert _voted[0] > 500 and _voted[1] >= 0.95 * _voted[0], _voted
 print(f"committees: {_voted[1]} of {_voted[0]} bill-committee votes have a referral line to that committee")
 
+# In office: the page shows whoever is on a chamber's own list, one for each seat, and nobody who left.
+_ms = json.loads((server.OUT / "v2.json").read_text())["members"]
+assert {m["id"] for m in _ms if not m.get("left")} == {i for i, in con.execute("SELECT id FROM member WHERE seat_source LIKE 'official%'")}
+_seats = [(m["body"], m["district"]) for m in _ms if not m.get("left")]
+assert len(_seats) == len(set(_seats)) >= 130, len(_seats)
+
 # Donors (build/build_v3.py): each is in one place, as a file, in `more`, or inside the one total; no person under the naming line is named.
 _g = json.loads((server.OUT / "v3-gifts.json").read_text())
 _more = {d[0]: d for d in _g["more"]}
@@ -252,7 +258,7 @@ for _i, (_file, _page, _credit, _licence, _) in _pics.items():
     assert _i not in _private and (_i.startswith("funder-") or _credit or _licence), (_i, "a portrait without its credit")
 print(f"pictures: {sum(i.startswith('va-') for i in _pics)} portraits, {sum(i.startswith('funder-') for i in _pics)} logos")
 
-# New Money (build_v3.py, flows()): one place for each donor, own payments only, ballot measures apart, people who lost named as such.
+# The money web (build_v3.py, flows()): one place for each donor, own payments only, ballot measures apart, people who lost named as such.
 _w = json.loads((server.OUT / "v3-flows.json").read_text())
 _new = {d[0]: d for d in _w["donors"]}
 assert len(_new) == len(_w["donors"]) and not set(_new) & (set(_g["gifts"]) | set(_more)) and set(_new) <= set(_w["flow"]), "a donor counted twice"
@@ -267,7 +273,7 @@ _dom = one("SELECT SUM(f.total) FROM network_flow f JOIN network_node b ON b.id 
 assert _dom > 30e6 > _by("funder-af132f4efa")[0], "a company paying its own PAC was counted"
 _act = [i for i, in con.execute("SELECT id FROM network_node WHERE code = 'PAC-12-00545'")]
 assert not any(i in _w["flow"] for i in _act) or all(_w["flow"][i][3] == 0 for i in _act if i in _w["flow"]), "gifts through the payment processor counted twice"
-print(f"new money: {len(_w['flow'])} donors ({len(_new)} who gave nothing to anyone in office or were too small there), {len(_lost)} people who lost")
+print(f"money web: {len(_w['flow'])} donors ({len(_new)} who gave nothing to anyone in office or were too small there), {len(_lost)} people who lost")
 
 # Politicians (governments/us-va/normalize/build_politicians.py): the five agreed offices are 143 seats; members are
 # linked through their own committees; every candidacy names an election of a known office.

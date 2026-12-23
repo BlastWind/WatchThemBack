@@ -22,7 +22,8 @@ export const s = (tag: string, attrs: Attrs, ...kids: Kid[]): SVGElement => make
 export type Body = 'House' | 'Senate';
 export type Split = Record<string, [number, number]>;
 export interface Dir { id: string; name: string; side_1: string; side_2: string }
-export interface Member { id: string; body: Body; party: string; district: string; name: string; photo: string | null; dirs: [number, number][];
+/** `left`: sat in the session but holds the seat no longer. */
+export interface Member { left?: boolean; id: string; body: Body; party: string; district: string; name: string; photo: string | null; dirs: [number, number][];
   raised: number | null; kinds: [number, number, number] | null; top: [string, string, number][]; compared: number; breaks: number }
 export type FunderRow = [id: string, name: string, kind: string, total: number, members: number, toD: number];
 export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; period: { from: string; to: string } }
@@ -100,11 +101,10 @@ export const govHref = (path = ''): string => '#/' + here.gov + (path ? '/' + pa
 export const memberHref = (m: { id: string }): string => govHref('member/' + encodeURIComponent(m.id));
 export const topicHref = (id: string): string => govHref('topic/' + encodeURIComponent(id));
 export const politicianHref = (id: string): string => govHref('politician/' + encodeURIComponent(id));
-export const funderHref = (id: string): string => govHref('funder/' + encodeURIComponent(id));
+/** The money web, with one name chosen: a donor, a member, a politician or a network node. */
+export const moneyHref = (id = ''): string => govHref(id && 'money/' + encodeURIComponent(id));
 export const billHref = (key: string): string => govHref('bill/' + encodeURIComponent(key.replace(/\s/g, '')));
 export const link = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href }, kids);
-/** Money paths around one name, or between two. Takes a network node's id, or a funder's, member's or politician's. */
-export const pathsHref = (from: string, to = ''): string => govHref('paths/' + encodeURIComponent(from) + (to ? '/' + encodeURIComponent(to) : ''));
 export const safeUrl = (href: unknown): href is string => typeof href === 'string' && /^https?:\/\//i.test(href);
 /** A link off the site. Addresses come from data, so anything but http or https stays plain text. */
 export const out = (href: string, ...kids: Kid[]): HTMLElement => safeUrl(href) ? h('a', { href, class: 'out', rel: 'noopener' }, kids) : h('span', null, kids);
@@ -152,12 +152,6 @@ export const mark = (name: string, ...ids: (string | null | undefined)[]): HTMLE
 };
 
 // ---- bars ----
-/** Money split by party as one bar: Democrats from the left, Republicans from the right. */
-export function partyBar(toD: number, total: number): HTMLElement {
-  const d = total ? toD / total : 0;
-  return h('span', { class: 'pbar', role: 'img', 'aria-label': pct(d) + ' to Democrats, ' + pct(1 - d) + ' to Republicans' },
-    h('i', { class: 'pD', style: 'flex:' + Math.max(d, 0.001) }), h('i', { class: 'pR', style: 'flex:' + Math.max(1 - d, 0.001) }));
-}
 /** A roll call as one bar: yes votes solid from the left, no votes striped on the right, each coloured by party. */
 export function tallyBar(t: { yeas: number; nays: number; by_party: Split }): HTMLElement {
   const parts = Object.entries(t.by_party).sort();
@@ -193,7 +187,7 @@ export async function related(a: string): Promise<(b: string) => boolean> {
 export async function familyLine(id: string, counted: string[] = []): Promise<Kid> {
   const all = await families(), f = all?.families[all.of[id] || ''], others = f?.members.filter(m => m.id !== id) || [], mixed = others.filter(m => counted.includes(m.id));
   return f && others.length ? h('p', { class: 'sub family' }, 'Part of: ', h('b', null, f.name), mixed.length ? '. Tied but separate groups: ' : '. Separate groups, each with its own money: ',
-    others.map((m, i) => [i ? ', ' : '', m.page ? link(pathsHref(m.id), m.name) : m.name]), '.', mixed.length ? ' The totals on this page still count gifts filed under the name of ' + mixed.map(m => m.name).join(' and ') + '.' : null) : null;
+    others.map((m, i) => [i ? ', ' : '', m.page ? link(moneyHref(m.id), m.name) : m.name]), '.', mixed.length ? ' The totals on this page still count gifts filed under the name of ' + mixed.map(m => m.name).join(' and ') + '.' : null) : null;
 }
 /** A direction as a track: side 2 on the left, side 1 on the right, with marks placed on it. */
 export function track(label: string, marks: [cls: string, at: number][], d: Dir): Kid {
