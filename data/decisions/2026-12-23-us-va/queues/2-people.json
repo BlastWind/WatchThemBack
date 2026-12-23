@@ -1,0 +1,964 @@
+{
+ "order": 2,
+ "title": "One person or two?",
+ "about": "33 pairs of politicians whose names fit, with nothing else in our records that ties them. We have not searched the web for most of these. Each side shows what the state's records say. Any you leave unanswered stay two people, as now, and I look for a page that settles them.",
+ "items": [
+  {
+   "id": "person_va-politician-aecc89dee2_va-politician-d768444d27",
+   "lines": [
+    {
+     "k": "A",
+     "v": "John Stirrup: Ran for: senate 13, 2015-11, R, committee: Stirrup for State Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/41845"
+    },
+    {
+     "k": "B",
+     "v": "John Thomas Stirrup: Ran for: house 21, 2025-11, R, committee: Stirrup for Delegate 21; house 21, 2023-11, R, committee: Stirrup for Delegate 21",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/433360"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-b5ede03705_va-politician-891fd78908",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Benito Loyola: Ran for: senate 6, 2015-11, R, committee: Friends of Ben Loyola; senate 6, 2013-11, R, committee: Friends of Ben Loyola",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/74260"
+    },
+    {
+     "k": "B",
+     "v": "Benito NMN Loyola: Ran for: house 98, 2026-03, R, committee: Friends of Ben Loyola Jr",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483041"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-545ec936f7_va-politician-d032b306e2",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Justin Edward Fairfax: Ran for: attorney general, 2013-11, D, committee: Justin Fairfax for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/49418"
+    },
+    {
+     "k": "B",
+     "v": "Justin Fairfax: Ran for: governor, 2025-11, D, committee: Fairfax for Governor; lieutenant governor, 2025-11, D, committee: Friends of Justin Fairfax; governor, 2021-11, D, committee: Fairfax for Governor; lieutenant governor, 2021-11, D, committee: Friends of Justin Fairfax",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/337384"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-6a785b2a4c_va-politician-9355b2f0c5",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Peter Allen Snyder: Ran for: lieutenant governor, 2013-11, R, committee: Pete Snyder for Lieutenant Governor",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/33885"
+    },
+    {
+     "k": "B",
+     "v": "Peter A Snyder: Ran for: governor, 2025-11, R, committee: Pete for Governor; governor, 2021-11, R, committee: Pete for Governor",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/296653"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-2a5be86883_va-politician-2945cc58e9",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Gary Price Miller: Ran for: house 14, 2013-11, D, committee: Miller for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/34717"
+    },
+    {
+     "k": "B",
+     "v": "Gary P Miller: Ran for: house 49, 2027-11, D, committee: Gary Miller for House of Delegates; house 49, 2025-11, D, committee: Gary Miller for House of Delegates",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/482743"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-298a74fba4_va-member-H0261",
+   "lines": [
+    {
+     "k": "A",
+     "v": "David Alfred LaRock: Ran for: governor, 2025-11, R, committee: Dave LaRock for VA",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/441677"
+    },
+    {
+     "k": "B",
+     "v": "Dave A. LaRock: Sat in the House (R). Ran for: senate 1, 2027-11, R, committee: Dave LaRock for Virginia; house 33, 2023-11, R, committee: Dave LaRock for Delegate; senate 1, 2023-11, R, committee: Dave LaRock for Virginia; house 33, 2021-11, R, committee: Dave LaRock for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/407520"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-dd25503301_va-politician-986866e4ff",
+   "lines": [
+    {
+     "k": "A",
+     "v": "William Haley: Ran for: senate 14, 2019-11, I, committee: Bill Haley for senate; senate 14, 2015-11, I, committee: Bill Haley for senate; senate 14, 2013-08, R, committee: Bill Haley for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/193911"
+    },
+    {
+     "k": "B",
+     "v": "William Haley P Haley: Ran for: house 21, 2019-11, I, committee: Bill Haley for Delegate; house 21, 2017-11, I, committee: Bill Haley for Delegate; house 21, 2015-11, I, committee: Bill Haley for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/193907"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-3ac47afd62_va-politician-daa6370b83",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Andria P. McClellan: Ran for: senate 6, 2015-11, D, committee: Andria McClellan for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/51074"
+    },
+    {
+     "k": "B",
+     "v": "Andria Padgett McClellan: Ran for: lieutenant governor, 2025-11, D, committee: Andria McClellan for Virginia; senate 21, 2023-11, D, committee: McClellan for VA Senate; lieutenant governor, 2021-11, D, committee: Andria McClellan for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/280686"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-2c607b4f79_va-politician-e865a39da7",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Ron Meyer: Ran for: senate 33, 2015-11, R, committee: Friends of Ron Meyer",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/55366"
+    },
+    {
+     "k": "B",
+     "v": "Ronald Allen Meyer Jr.: Ran for: senate 13, 2023-11, R, committee: Ron for Virginia; senate 13, 2019-11, R, committee: Ron for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/275353"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-member-S0095_va-politician-4823b164d5",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Amanda F. Chase: Sat in the Senate (R). Ran for: senate 11, 2023-11, R, committee: Friends of Amanda Chase; senate 12, 2023-11, Republican, committee: none found by us; senate 11, 2019-11, R, committee: Friends of Amanda Chase; senate 11, 2015-11, R, committee: Friends of Amanda Chase",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/410839"
+    },
+    {
+     "k": "B",
+     "v": "Amanda Freeman Chase: Ran for: governor, 2025-11, R, committee: Chase for Governor; governor, 2021-11, R, committee: Chase for Governor",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/347903"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-e4466368cf_va-member-H0373",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Ian Lovejoy: Ran for: senate 29, 2015-11, R, committee: Friends of Ian Lovejoy",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/45139"
+    },
+    {
+     "k": "B",
+     "v": "Ian T. Lovejoy: Sat in the House, district 22 (R). Ran for: house 22, 2027-11, R, committee: Friends of Ian Lovejoy for Delegate; house 22, 2025-11, R, committee: Friends of Ian Lovejoy for Delegate; house 22, 2023-11, R, committee: Friends of Ian Lovejoy for Delegate; senate 30, 2023-11, R, committee: Friends of Ian Lovejoy for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496461"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-45c22d33b2_va-politician-08e17f2059",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Preston Taylor Brown: Ran for: house 74, 2017-11, I, committee: Brown for House of Delegates.; senate 16, 2014-11, I, committee: Friends for Brown For Senator",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/129877"
+    },
+    {
+     "k": "B",
+     "v": "PRESTON T. BROWN: Ran for: house 69, 2015-11, D, committee: BROWN FOR HOUSE OF DELEGATES",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/65287"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-30d5a59a2d_va-politician-993dbd28f8",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Laurie Ann Buchwald: Ran for: house 12, 2017-11, D, committee: Laurie Buchwald for Delegate; house 12, 2015-11, D, committee: Laurie Buchwald for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/99157"
+    },
+    {
+     "k": "B",
+     "v": "Laurie Buchwald: Ran for: senate 38, 2021-03, D, committee: Laurie Buchwald for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/245952"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-5b8780a089_va-politician-04ec33226b",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Sheila Carol Bynum-Coleman: Ran for: house 62, 2019-11, D, committee: Friends of Sheila 4 Delegate.; house 62, 2017-11, D, committee: Friends of Sheila 4 Delegate.; house 62, 2015-11, D, committee: Friends of Sheila 4 Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/155143"
+    },
+    {
+     "k": "B",
+     "v": "Sheila Coleman: Ran for: house 66, 2021-11, D, committee: Friends of Sheila For Delegate; house 66, 2021-11, D, committee: Committee to elect Sheila Bynum-Coleman; house 66, 2019-11, D, committee: Friends of Sheila For Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/211436"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-63dadc64fe_va-politician-75b82df402",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Edward Seares Whitlock III: Ran for: senate 12, 2015-11, R, committee: Whitlock for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/68046"
+    },
+    {
+     "k": "B",
+     "v": "Edward S. Whitlock III: Ran for: house 72, 2023-11, R, committee: Friends of Eddie Whitlock; house 72, 2021-11, R, committee: Friends of Eddie Whitlock; house 72, 2019-11, R, committee: Friends of Eddie Whitlock; house 72, 2017-11, R, committee: Friends of Eddie Whitlock",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/350668"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-575612c475_va-politician-c305b0913f",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Stephen James Imholt: Ran for: house 71, 2015-11, I, committee: Imholt for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/82922"
+    },
+    {
+     "k": "B",
+     "v": "Stephen J. Imholt: Ran for: senate 9, 2023-11, R, committee: Imholt for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/334083"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-2beda20c71_va-politician-4ff5bdc4c0",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Cheryl Baldwin Turpin: Ran for: senate 7, 2023-11, D, committee: Turpin for Senate; house 85, 2019-11, D, committee: Cheryl Turpin for Virginia Beach; senate 7, 2019-11, D, committee: Turpin for Senate; house 85, 2017-11, D, committee: Cheryl Turpin for Virginia Beach",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/223736"
+    },
+    {
+     "k": "B",
+     "v": "Cheryl B Turpin: Ran for: senate 22, 2027-11, D, committee: Cheryl Turpin for VA Senate 22; senate 22, 2023-11, D, committee: Cheryl Turpin for VA Senate 22",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/400538"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-92780cf89c_va-politician-e8081859cc",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Flourette Marie Moore Ketner: Ran for: house 7, 2019-11, D, committee: Flo Ketner for Delegate; house 7, 2017-11, D, committee: Flo Ketner for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/155580"
+    },
+    {
+     "k": "B",
+     "v": "Flourette Ketner: Ran for: senate 19, 2027-11, D, committee: Friends of Flo Ketner; senate 19, 2023-11, D, committee: Friends of Flo Ketner; senate 19, 2019-11, D, committee: Friends of Flo Ketner",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/491312"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-99a0fc1ac1_va-politician-a25cd41204",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Jennifer Kay Woofter: Ran for: house 22, 2021-11, D, committee: Jennifer Woofter for Virginia; house 22, 2019-11, D, committee: Jennifer Woofter for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/272711"
+    },
+    {
+     "k": "B",
+     "v": "JENNIFER K WOOFTER: Ran for: house 52, 2027-11, D, committee: Jennifer Woofter for Delegate; house 52, 2025-11, D, committee: Jennifer Woofter for Delegate; house 52, 2023-11, D, committee: Jennifer Woofter for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/493678"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-382691c9f0_va-politician-9b77aa1b6e",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Michael Andrew Pudhorodsky: Ran for: lieutenant governor, 2021-11, D, committee: Mike for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/204029"
+    },
+    {
+     "k": "B",
+     "v": "Michael Pudhorodsky: Ran for: house 94, 2027-11, D, committee: Mikey for Virginia; house 94, 2025-11, D, committee: Mikey for Virginia; house 94, 2023-11, D, committee: Mikey for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/493607"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-ccc1af2512_va-politician-15906376b3",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Kurt Santini II: Ran for: lieutenant governor, 2021-11, R, committee: Santini for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/215232"
+    },
+    {
+     "k": "B",
+     "v": "Kurt wayne Santini II: Ran for: governor, 2021-11, R, committee: Santini for Virginia 2021",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/243492"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-8b1b20b693_va-member-S0117",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Jennifer Carroll Foy: Ran for: governor, 2021-11, D, committee: Jennifer Carroll Foy for Governor",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/280095"
+    },
+    {
+     "k": "B",
+     "v": "Jennifer D. Carroll Foy: Sat in the Senate, district 33 (D). Ran for: senate 33, 2023-11, D, committee: Jennifer Carroll Foy for State Senate; house 2, 2019-11, D, committee: Jennifer Carroll Foy for Delegate; house 2, 2017-11, D, committee: Jennifer Carroll Foy for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497413"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-2fdc1606c4_va-politician-6cb3f2cb37",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Victoria Ann Luevanos: Ran for: house 82, 2021-11, D, committee: Friends of Victoria Luevanos",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/244489"
+    },
+    {
+     "k": "B",
+     "v": "Victoria Luevanos: Ran for: senate 20, 2027-11, D, committee: Friends for Elect Victoria Luevanos; senate 20, 2023-11, D, committee: Friends for Elect Victoria Luevanos",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/425165"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-1355eb271d_va-politician-da863768d3",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Jolicia Aline Ward: Ran for: house 99, 2021-11, D, committee: Ward for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/252598"
+    },
+    {
+     "k": "B",
+     "v": "Jolicia A Ward: Ran for: senate 25, 2027-11, D, committee: JoliciaforVA; senate 25, 2023-11, D, committee: JoliciaforVA",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/495409"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-681d61ac07_va-politician-d729acc64f",
+   "lines": [
+    {
+     "k": "A",
+     "v": "William A Carico Jr: Ran for: governor, 2021-11, Write-In, committee: Rev. Bill Carico for Governor",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/265938"
+    },
+    {
+     "k": "B",
+     "v": "William Carico: Ran for: lieutenant governor, 2025-11, Write-In, committee: BILL CARICO - X4 Coalition - Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/469685"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-001ffa31f6_va-politician-891a6c8b91",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Tina Marie Ramirez: Ran for: house 7, 2023-11, R, committee: Ramirez for Virginia Inc.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/370800"
+    },
+    {
+     "k": "B",
+     "v": "Tina M. Ramirez: Ran for: senate 12, 2023-11, Republican, committee: none found by us",
+     "url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2023REPPRI"
+    },
+    {
+     "k": "Why open",
+     "v": "Only the name ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-7cb84328e7_va-member-H0362",
+   "lines": [
+    {
+     "k": "A",
+     "v": "T Scott Garrett: Ran for: house 23, 2023-11, R, committee: Friends of Scott Garrett; house 23, 2021-11, R, committee: Friends of Scott Garrett; house 23, 2019-11, R, committee: Friends of Scott Garrett; house 23, 2017-11, R, committee: Friends of Scott Garrett",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/322648"
+    },
+    {
+     "k": "B",
+     "v": "Thomas A. Garrett, Jr.: Sat in the House, district 56 (R). Ran for: house 56, 2027-11, R, committee: Tom Garrett for Delegate; house 56, 2025-11, R, committee: Tom Garrett for Delegate; house 56, 2023-11, R, committee: Tom Garrett for Delegate; senate 22, 2019-11, R, committee: GarrettforVirginiaSenate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497465"
+    },
+    {
+     "k": "Why open",
+     "v": "The middle names or Jr/Sr disagree, and nothing else ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-a5f8fbf20e_va-member-H0326",
+   "lines": [
+    {
+     "k": "A",
+     "v": "William Creed Wampler Jr: Ran for: senate 2, 2015-11, R, committee: Wampler for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/11269"
+    },
+    {
+     "k": "B",
+     "v": "William C. Wampler, III: Sat in the House (R). Ran for: house 44, 2023-11, R, committee: Wampler for Delegate; house 4, 2021-11, R, committee: Wampler for Delegate; house 4, 2019-11, R, committee: Wampler for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/328321"
+    },
+    {
+     "k": "Why open",
+     "v": "The middle names or Jr/Sr disagree, and nothing else ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-member-S0103_va-politician-c8931ab49e",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Lionell Spruill, Sr.: Sat in the Senate (D). Ran for: senate 18, 2023-11, D, committee: Spruill for Senate; senate 5, 2019-11, D, committee: Spruill for Senate; house 77, 2017-11, D, committee: Lionell Spruill, Sr. for House of Delegates; senate 5, 2016-11, D, committee: Spruill for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/346778"
+    },
+    {
+     "k": "B",
+     "v": "Lionell Spruill Jr.: Ran for: house 89, 2013-11, D, committee: Lionell Spruill Jr. for the 89th House of Delegates",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/13342"
+    },
+    {
+     "k": "Why open",
+     "v": "The middle names or Jr/Sr disagree, and nothing else ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-d7e65cf3ca_va-member-S0107",
+   "lines": [
+    {
+     "k": "A",
+     "v": "John Brandon Bell II: Ran for: senate 19, 2015-11, I, committee: Bell for Senate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/57184"
+    },
+    {
+     "k": "B",
+     "v": "John J. Bell: Sat in the Senate (D). Ran for: senate 13, 2027-11, D, committee: John Bell for State Senate; house 87, 2019-11, D, committee: John Bell for Delegate; senate 13, 2019-11, D, committee: John Bell for State Senate; house 87, 2017-11, D, committee: John Bell for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497004"
+    },
+    {
+     "k": "Why open",
+     "v": "The middle names or Jr/Sr disagree, and nothing else ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-ef28ae68ce_va-politician-a27a79ddf1",
+   "lines": [
+    {
+     "k": "A",
+     "v": "John Wilson Smith Jr.: Ran for: house 100, 2015-11, I, committee: John Smith For Equal Rights; house 100, 2013-11, I, committee: John Smith For Equal Rights",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/41606"
+    },
+    {
+     "k": "B",
+     "v": "John Quincy Smith: Ran for: house 67, 2025-11, D, committee: JohnQ for Virginia; house 67, 2023-11, D, committee: JohnQ for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/400627"
+    },
+    {
+     "k": "Why open",
+     "v": "The middle names or Jr/Sr disagree, and nothing else ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-179af019c1_va-member-H0399",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Kimberly Renee Adams: Ran for: house 89, 2013-11, I, committee: Friends of Kimberly Adams for Delegate",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/32983"
+    },
+    {
+     "k": "B",
+     "v": "Kimberly Pope Adams: Sat in the House, district 82 (D). Ran for: house 82, 2025-11, D, committee: Kim Adams for Virginia; house 82, 2023-11, D, committee: Kim Adams for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/496781"
+    },
+    {
+     "k": "Why open",
+     "v": "The middle names or Jr/Sr disagree, and nothing else ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  },
+  {
+   "id": "person_va-politician-432691e8b2_va-politician-9f61dbc107",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Holly Elisabeth Hazard: Ran for: house 38, 2025-11, D, committee: Holly Hazard for the House; house 38, 2023-11, D, committee: Holly Hazard for the House; house 38, 2021-11, D, committee: Holly Hazard for the House",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/443782"
+    },
+    {
+     "k": "B",
+     "v": "Holly H Hazard: Ran for: house 88, 2021-11, R, committee: Holly H Hazard for Virginia",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/245556"
+    },
+    {
+     "k": "Why open",
+     "v": "The middle names or Jr/Sr disagree, and nothing else ties them."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person"
+    },
+    {
+     "value": "different",
+     "label": "Two people"
+    }
+   ]
+  }
+ ]
+}

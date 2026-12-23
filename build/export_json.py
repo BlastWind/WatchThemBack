@@ -161,6 +161,7 @@ def api_meta(con, q):
     held = {r[0] for r in con.execute("SELECT DISTINCT session FROM bill")}
     out["sessions"] = [[s, n] for s, n in [*reversed(lis.SESSIONS.items()), (lis.FILED_BEFORE, "Carried over from 2022")] if s in held]
     out["basis"] = [r[0] for r in con.execute("SELECT DISTINCT basis FROM assignment ORDER BY basis")]
+    out["names"] = json.loads((Path(__file__).resolve().parents[1] / "governments/us-va/names.json").read_text(encoding="utf-8"))  # what the shared views call things here
     return out
 
 

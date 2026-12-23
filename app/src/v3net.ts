@@ -1,6 +1,6 @@
 // The money network as the pages use it: its names, one name's payments, and the box that finds a name.
 // Data: static/data/<government>/network/ (plan.md, "Money network and evidence search").
-import { h, get, usdK, cap, out, type FundedPart, type Kid } from './v3lib.js';
+import { h, get, usdK, cap, db, out, type FundedPart, type Kid } from './v3lib.js';
 import { indexGraph, findNames, type Graph, type GraphNode, type Net, type NodeId, type Dollars } from './v3graph.js';
 
 export interface Row { id: NodeId; name: string; kind: string; ends: string; total: Dollars; gifts: number; first: string; last: string; report: string }
@@ -14,7 +14,7 @@ export async function network(): Promise<Net | null> {
   return nets.get(graph)!;
 }
 export const kindOf = (n: { kind: string; ctype: string }): string => cap(n.ctype ? n.ctype + (/PAC|committee/i.test(n.ctype) ? '' : ' committee') : n.kind);
-export const sourcePayments = (g: Graph | null): Kid => h('p', { class: 'source' }, 'Payments: what each committee reported receiving, in its filings with the ', out('https://cfreports.elections.virginia.gov/', 'Virginia Department of Elections'),
+export const sourcePayments = (g: Graph | null): Kid => h('p', { class: 'source' }, 'Payments: what each committee reported receiving, in its filings with the ', out(db.meta.names.money.payments, db.meta.names.money.name),
   g ? ', ' + g.period.from + ' to ' + g.period.to : '', '. Names were matched by rule and have not been checked by a person.');
 
 // ---- choosing a name ----

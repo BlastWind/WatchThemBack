@@ -64,7 +64,7 @@ async function bill(key: string, tab: string): Promise<View> {
     const group = (heading: string, ids: string[]): Kid => ids.length ? h('div', { class: 'vgroup' }, h('h3', null, heading + ' ', h('span', { class: 'count' }, ids.length)),
       h('div', { class: 'faces' }, ids.map(id => db.member.get(id)).filter((m): m is Member => !!m).sort((x, y) => x.party.localeCompare(y.party) || x.name.localeCompare(y.name)).map(m => face(m)))) : null;
     const what = b.history.find(x => x[3] === ref)?.[2];
-    return box([h('span', null, h('b', null, r.body + ' · ' + stageName(r)), h('small', null, day(r.date, true) + (what ? ' · ' + what : ''))), out(r.url, 'Roll call on LIS', icon('ext'))],
+    return box([h('span', null, h('b', null, r.body + ' · ' + stageName(r)), h('small', null, day(r.date, true) + (what ? ' · ' + what : ''))), out(r.url, 'Roll call on ' + db.meta.names.bills_site, icon('ext'))],
       h('p', { class: 'tally wide' }, h('span', { class: 'mono big' }, r.yeas + '–' + r.nays), tallyBar(r)),
       h('p', { class: 'sub' }, Object.entries(r.by_party).sort().map(([p, [y, n]]) => partyWord(p) + 's ' + y + ' yes, ' + n + ' no').join(' · ')),
       group('Yes', r.votes.Y), group('No', r.votes.N), group('Not voting or abstaining', r.votes.O));
@@ -82,13 +82,13 @@ async function bill(key: string, tab: string): Promise<View> {
       h('li', null, cap(action) + (chapter ? ', Chapter ' + chapter : '') + ' · ' + day(date, true), h('p', { class: 'sub' }, name))))) : null,
     b.referred?.length ? h('section', null, h('h2', null, 'Referred to'), h('ul', { class: 'plain' }, b.referred.map(c => h('li', null, coms[c] ? link(committeeHref(c), coms[c][1] + ' ' + coms[c][0]) : c)))) : null,
     b.laws ? h('section', null, h('h2', null, 'Code sections changed'), b.laws.length ? h('ul', { class: 'plain' }, b.laws.map(([sec, heading, url]) => h('li', null, out(url, '§ ' + sec), h('small', null, ' ' + heading))))
-      : h('p', { class: 'sub' }, o?.outcome !== 'became law' ? 'None: it did not become law.' : b.session >= '20261' ? 'Not found by us yet: the Code of Virginia online does not yet cite this session\'s laws.' : 'None found by us. Some laws change no section of the Code, such as a budget or a one-time act.')) : null,
+      : h('p', { class: 'sub' }, o?.outcome !== 'became law' ? 'None: it did not become law.' : b.session >= '20261' ? 'Not found by us yet: ' + db.meta.names.law + ' online does not yet cite this session\'s laws.' : 'None found by us. Some laws change no section of the Code, such as a budget or a one-time act.')) : null,
     committees.length ? h('section', null, h('h2', null, 'Committees that voted'), h('ul', { class: 'plain' }, committees.map(c => h('li', null, c)))) : null,
     topics.length ? h('section', null, h('h2', null, 'Topics'), h('p', { class: 'labels' }, topics.map(t => label(t.t.question, topicHref(t.id))))) : null,
     patron?.top.length ? h('section', null, h('h2', null, 'Largest funders of the chief patron'),
       h('ol', { class: 'plain' }, patron.top.slice(0, 5).map(([id, fname, total]) => h('li', { class: 'line' }, link(moneyHref(id), fname), h('span', { class: 'mono' }, usdK(total))))),
       h('p', { class: 'sub' }, 'Given to the patron\'s campaign, ' + moneyDates() + '. Not tied to this bill.')) : null,
-    h('section', null, out(b.lis_url, 'This bill on LIS', icon('ext'))));
+    h('section', null, out(b.lis_url, 'This bill on ' + db.meta.names.bills_site, icon('ext'))));
 
   return { title: name + ': ' + b.title, body: [
     h('header', { class: 'head' }, crumbs(...topicPath(topics.map(t => t.id)), [name]),
@@ -181,7 +181,7 @@ async function legislator(m: Member): Promise<{ facts: [string, string][]; seats
   const seats = Object.entries(coms).filter(([, c]) => c[3].includes(m.id)), subsOf = (id: string): string[] => seats.filter(([, c]) => c[2] === id).map(([, c]) => c[0]);
   const seatList = seats.length ? h('section', null, h('h2', null, 'Committees'), h('ul', { class: 'plain' }, seats.filter(([, c]) => !c[2]).map(([id, c]) =>
       h('li', null, link(committeeHref(id), c[0]), subsOf(id).length ? h('small', null, ' · subcommittees: ' + subsOf(id).join(', ')) : null))),
-      h('p', { class: 'sub' }, 'Seats as LIS lists them; roles such as chair are not in its files.'))
+      h('p', { class: 'sub' }, 'Seats as ' + db.meta.names.bills_site + ' lists them; roles such as chair are not in its files.'))
       : h('section', null, h('h2', null, 'Committees'), h('p', { class: 'sub' }, m.left ? 'None now: they left the ' + m.body + '.' : 'No seat found by us.'));
   const before = db.meta.sessions.map(([s, name]) => ({ name, on: Object.values(coms).filter(c => !c[2] && c[4][s]?.includes(m.id)).map(c => c[0]) })).filter(x => x.on.length);
   if (before.length) seatList.append(h('details', null, h('summary', null, 'Earlier sessions'), h('ul', { class: 'plain' }, before.map(x => h('li', null, h('b', null, x.name), h('small', null, ' · ' + x.on.join(', ')))))));
@@ -210,7 +210,7 @@ async function legislator(m: Member): Promise<{ facts: [string, string][]; seats
       const [y, n] = b.by_party[m.party], t = db.topic.get(b.topic);
       return h('li', null, h('p', null, label('Voted ' + (b.vote === 'Y' ? 'yes' : 'no'), undefined, b.vote === 'Y' ? 'yes' : 'no'), ' ', link(billHref(b.number), h('b', null, b.number)), ' ', b.reason),
         h('small', null, 'Most ' + own + ' voted ' + (b.vote === 'Y' ? 'no' : 'yes') + ' (' + y + '–' + n + '). ', t ? ['Topic: ', link(topicHref(t.id), t.question), '.'] : null),
-        h('a', { class: 'tally', href: b.roll_url, rel: 'noopener', title: 'Roll call on LIS' }, h('span', { class: 'mono' }, b.body + ' ' + b.yeas + '–' + b.nays), tallyBar(b)));
+        h('a', { class: 'tally', href: b.roll_url, rel: 'noopener', title: 'Roll call on ' + db.meta.names.bills_site }, h('span', { class: 'mono' }, b.body + ' ' + b.yeas + '–' + b.nays), tallyBar(b)));
     });
     return [box(h('b', null, m.breaks ? 'Broke with ' + own + ' ' + times(m.breaks) : 'Never broke with ' + own),
       h('p', { class: 'sub' }, m.compared ? 'Out of ' + plural(m.compared, 'final vote') + ' where ' + agreed + ' of the party voted one way. You can change that share in Settings.' + (m.breaks ? ' The loneliest votes come first.' : '') : 'No final votes found by us.'),
@@ -301,7 +301,7 @@ async function politicians(): Promise<View> {
       h('label', { class: 'pick' }, h('span', { class: 'hide' }, 'Sort by'), h('select', { id: 'sort-by', onchange: (e: Event) => { st.sort = (e.target as HTMLSelectElement).value; refocus = 'sort-by'; route(); } }, SORTS.map(s => h('option', { value: s.id, selected: s.id === st.sort }, s.text + (s.id === 'raised' ? ' ' + db.site.period.from.slice(0, 4) : s.id === 'breaks' ? ' ' + db.meta.session.replace(' sessions', '') : '')))))),
     parts.map(x => h('section', { class: 'part' }, h('h2', null, x.name), h('div', { class: 'cards' }, x.cards))),
     h('p', { class: 'source' }, '“With party” counts the final votes where ' + cutWords(prefs.now.cut) + ' of the member\'s party voted one way. You can change that share in Settings.'),
-    st.show === 'office' ? null : h('p', { class: 'source' }, 'Results are the Department of Elections\' official results, 2023 onward; each person\'s page links to theirs. "Not on a ballot found by us" means a committee was opened but no ballot for that seat that year carries the name. Office, district and party come from the committee\'s reports. Somebody who filed under two slightly different names is listed twice until that is settled.')] };
+    st.show === 'office' ? null : h('p', { class: 'source' }, 'Results are ' + db.meta.names.elections_office + '\'s official results, ' + db.meta.names.results_from + ' onward; each person\'s page links to theirs. "Not on a ballot found by us" means a committee was opened but no ballot for that seat that year carries the name. Office, district and party come from the committee\'s reports. Somebody who filed under two slightly different names is listed twice until that is settled.')] };
 }
 const electionsView = (runs: Run[]): HTMLElement => h('ul', { class: 'list' }, runs.map(r => h('li', null,
   h('span', { class: 'line' }, h('b', null, seatName(r)), h('span', null, (r.kind === 'special' ? 'special election, ' : '') + new Date(r.cycle + '-15T12:00:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' }))),
@@ -328,7 +328,7 @@ async function topic(id: string): Promise<View> {
   const rows = d.bills.map(b => h('li', null,
     h('p', null, label(b.end === 'mixed' ? 'A and B' : 'Toward ' + b.end, undefined, 'e' + b.end), ' ', link(billHref(b.number), h('b', null, b.number)), ' ', b.reason),
     h('small', null, b.title, b.outcome ? ' · ' + cap(b.outcome) : '', b.via ? [' · from the narrower topic ', link(topicHref(b.via.id), b.via.question)] : null),
-    h('span', { class: 'tallies' }, (['House', 'Senate'] as Body[]).map(body => b.votes[body] ? h('a', { class: 'tally', href: b.votes[body]!.lis_url, rel: 'noopener', title: 'Roll call on LIS' }, h('span', { class: 'mono' }, body + ' ' + b.votes[body]!.yeas + '–' + b.votes[body]!.nays), tallyBar(b.votes[body]!)) : null))));
+    h('span', { class: 'tallies' }, (['House', 'Senate'] as Body[]).map(body => b.votes[body] ? h('a', { class: 'tally', href: b.votes[body]!.lis_url, rel: 'noopener', title: 'Roll call on ' + db.meta.names.bills_site }, h('span', { class: 'mono' }, body + ' ' + b.votes[body]!.yeas + '–' + b.votes[body]!.nays), tallyBar(b.votes[body]!)) : null))));
   return { title: t.question, body: [
     h('header', { class: 'head' }, crumbs(...topicPath([id]).slice(0, -1), [t.question]), h('h1', { tabindex: -1 }, t.question),
       h('p', { class: 'labels' }, d.subjects.map(x => label(x.name, govHref('topics/' + x.id))), d.parent ? h('span', null, 'Part of ', link(topicHref(d.parent.id), d.parent.question)) : null)),

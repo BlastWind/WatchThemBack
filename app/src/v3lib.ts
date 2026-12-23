@@ -32,7 +32,9 @@ export type FunderRow = [id: string, name: string, kind: string, total: number, 
 export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; /** One person who held two ids: the old id, and the one their page is under now. */ joined: Record<string, string>; period: { from: string; to: string } }
 export interface TopicCard { id: string; question: string; end_a: string; end_b: string; subject_ids: string[]; parent_id: string | null; bills: Record<string, number>; contested: Record<string, number> }
 export interface Topics { subjects: { id: string; name: string }[]; topics: TopicCard[] }
-export interface Meta { session: string; retrieved: string; source_name: string; source_url: string; /** Latest first. */ sessions: [code: string, name: string][] }
+export interface Meta { session: string; retrieved: string; source_name: string; source_url: string; /** Latest first. */ sessions: [code: string, name: string][]; names: NamesDTO }
+/** What this government calls things, and where its records are (governments/<id>/names.json). The shared views name nothing themselves. */
+export interface NamesDTO { place: string; legislature: string; bills_site: string; law: string; elections_office: string; results_from: string; money: { name: string; gifts: string; payments: string; report: string }; budget: { name: string; url: string }; news: { since: string; outlets: string[] } }
 export type BillRow = [key: string, number: string, title: string, outcome: string | null, patronId: string | null, patronName: string | null,
   topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string, session: string];
 export interface Roll { body: Body; stage: string; date: string; yeas: number; nays: number; url: string; committee: string; votes: Record<'Y' | 'N' | 'O', string[]>; by_party: Split }
@@ -266,8 +268,7 @@ export const moneyDates = (): string => month(db.site.period.from) + ' – ' + m
 /** The money is dated from later than the campaign that won someone their seat (missedWin). */
 export const missedNote = (cycle: string | null): Kid => cycle ? h('p', { class: 'sub' }, 'Not included: the campaign that elected them in ' + month(cycle) + '. Our money data starts in ' + month(db.site.period.from) + '.') : null;
 export const sourceVotes = (): HTMLElement => h('p', { class: 'source' }, 'Votes: roll calls of the ' + db.meta.session + ', from the ', out(db.meta.source_url, db.meta.source_name), ', retrieved ' + db.meta.retrieved + '.');
-// shortcut: names Virginia's money source; move it into each government's meta.json when a second government has money.
-export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out('https://apps.elections.virginia.gov/SBE_CSV/CF/', 'Virginia Department of Elections'),
+export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out(db.meta.names.money.gifts, db.meta.names.money.name),
   ', ' + db.site.period.from + ' to ' + db.site.period.to + '. Donor names were matched by rule and have not been checked by a person.');
 /** One news item: date, outlet, headline, address, about (subject or mentioned), the sentence that names the entity, who judged it. */
 export type NewsItem = [date: string, outlet: string, headline: string, url: string, about: string, quote: string, who: string, summary?: string];
@@ -288,5 +289,5 @@ export async function news(): Promise<Record<string, NewsItem[]>> {
 export const newsList = (items: NewsItem[], name: string): Kid => items.length ? [h('ul', { class: 'list' }, items.map(([date, outlet, headline, url, about, quote, , summary]) =>
     h('li', null, h('span', { class: 'line' }, out(url, headline), h('small', null, outlet + ' · ' + date)), h('small', null, (about === 'subject' ? 'About ' + name + '. ' : 'Names ' + name + '. ') + (quote ? '“' + quote + '”' : ''), summary != null ? 'Wider search. ' + (summary && 'Our summary: ' + summary) : '')))),
   items.some(x => x[7] != null) ? h('p', { class: 'source' }, 'Articles marked “Wider search” were found by a separate web search over more outlets. The note below is about the others.') : null, sourceNews()] : [h('p', { class: 'blank' }, 'No article found by us in the outlets we read.'), sourceNews()];
-export const sourceNews = (): HTMLElement => h('p', { class: 'source' }, 'News: articles since 2024 from Cardinal News, VPM, WRIC and Virginia Business that name this person or group, found through each site\'s own search. Two AI raters agreed that each is about this one and not a namesake; nobody has checked them yet. Other outlets were not searched, so this is not all the coverage.');
+export const sourceNews = (): HTMLElement => h('p', { class: 'source' }, 'News: articles since ' + db.meta.names.news.since + ' from ' + new Intl.ListFormat('en-GB').format(db.meta.names.news.outlets) + ' that name this person or group, found through each site\'s own search. Two AI raters agreed that each is about this one and not a namesake; nobody has checked them yet. Other outlets were not searched, so this is not all the coverage.');
 export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters and have not been checked by a person.');

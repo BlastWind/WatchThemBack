@@ -67,25 +67,26 @@ const recordTab = (d: TransparencyDTO, id: ItemId): Kid => [recordMap(d, id),
   h('p', { class: 'source' }, 'Checked by an AI agent on ' + day(d.checked, true) + '. A second agent answered five of the main questions without seeing the first answers, and agreed on all five. No person has checked every record.')];
 
 // ---- what we have built ----
-const FIRST = 2012, LAST = 2026, YEARS = Array.from({ length: LAST - FIRST + 1 }, (_, i) => FIRST + i); // shortcut: Virginia's span; work it out from the views when a second government has its own
+/** Every year from the first to the last that any view has loaded or could load. */
+const yearsOf = (views: ViewDTO[]): number[] => { const ys = views.flatMap(v => [...(v.loaded || []), ...(v.published || [])].map(Number)), from = Math.min(...ys); return ys.length ? Array.from({ length: Math.max(...ys) - from + 1 }, (_, i) => from + i) : []; };
 const within = (y: number, span?: Years): boolean => !!span && y >= Number(span[0]) && y <= Number(span[1]);
 const span = (x: Years): string => x[0] === x[1] ? x[0] : x[0] + ' to ' + x[1];
 /** One cell for each year: loaded, published but not loaded, or neither. The words under it say the same. */
-const yearBar = (v: ViewDTO): HTMLElement => v.published || v.loaded ? h('div', { class: 'ryears' },
-  h('div', { 'aria-hidden': 'true' }, YEARS.map(y => h('i', { class: within(y, v.loaded) ? 'on ' + (v.part ? 'in-part' : v.status) : within(y, v.published) ? 'off' : '', title: String(y) }))),
+const yearBar = (v: ViewDTO, years: number[]): HTMLElement => v.published || v.loaded ? h('div', { class: 'ryears' },
+  h('div', { 'aria-hidden': 'true' }, years.map(y => h('i', { class: within(y, v.loaded) ? 'on ' + (v.part ? 'in-part' : v.status) : within(y, v.published) ? 'off' : '', title: String(y) }))),
   h('small', null, v.loaded ? 'Loaded ' + (v.part ? 'part of ' : '') + span(v.loaded) : 'None loaded', v.published ? '. Published ' + span(v.published) : '')) : h('div', { class: 'ryears' }, h('small', null, 'No range of years'));
-const viewRow = (v: ViewDTO, records: Map<ItemId, RecordDTO>): HTMLElement => h('li', null,
+const viewRow = (v: ViewDTO, records: Map<ItemId, RecordDTO>, years: number[]): HTMLElement => h('li', null,
   h('div', null, h('b', null, v.page == null ? v.name : link(govHref(v.page), v.name)), chip(v.status, PROGRESS[v.status])),
-  yearBar(v),
+  yearBar(v, years),
   h('div', null, h('p', null, v.shows), v.missing ? h('p', { class: 'rmiss' }, h('b', null, 'Missing: '), v.missing) : null,
     h('p', { class: 'source' }, 'Needs: ', v.needs.map((n, i) => [i ? ', ' : '', link(gapHref(n), records.get(n)!.name)]))));
 const builtTab = (d: TransparencyDTO): Kid => {
-  const views = d.views.flatMap(g => g.items), records = new Map(d.groups.flatMap(g => g.items).map(r => [r.id, r]));
+  const views = d.views.flatMap(g => g.items), years = yearsOf(views), records = new Map(d.groups.flatMap(g => g.items).map(r => [r.id, r]));
   return [h('section', { class: 'rmap' },
       h('h2', null, plural(views.length, 'view') + ': ' + count(views, 'complete') + ' complete, ' + count(views, 'some') + ' built on part of the data, ' + count(views, 'not-built') + ' not built, ' + count(views, 'blocked') + ' out of reach'),
       h('p', { class: 'sub' }, 'Having the data is not the same as showing it. Each row says what the site shows today, which years are loaded, and what is still missing. The years count what is published as files a program can read.'),
-      h('ul', { class: 'rkey ryears', 'aria-label': 'What the years mean' }, h('li', null, h('i', { class: 'on complete' }), 'Loaded, and nothing more is published'), h('li', null, h('i', { class: 'on some' }), 'Loaded'), h('li', null, h('i', { class: 'on in-part' }), 'Loaded in part'), h('li', null, h('i', { class: 'off' }), 'Published, not loaded'), h('li', null, h('i', null), 'No file published'), h('li', null, 'Each bar runs from ' + FIRST + ' to ' + LAST + '.'))),
-    d.views.map(g => h('section', { class: 'box flush rviews' }, h('header', null, h('h3', null, g.name), h('small', null, (Object.keys(PROGRESS) as Progress[]).filter(s => count(g.items, s)).map(s => count(g.items, s) + ' ' + PROGRESS[s].toLowerCase()).join(' · '))), h('ul', null, g.items.map(v => viewRow(v, records))))),
+      h('ul', { class: 'rkey ryears', 'aria-label': 'What the years mean' }, h('li', null, h('i', { class: 'on complete' }), 'Loaded, and nothing more is published'), h('li', null, h('i', { class: 'on some' }), 'Loaded'), h('li', null, h('i', { class: 'on in-part' }), 'Loaded in part'), h('li', null, h('i', { class: 'off' }), 'Published, not loaded'), h('li', null, h('i', null), 'No file published'), years.length ? h('li', null, 'Each bar runs from ' + years[0] + ' to ' + years.at(-1) + '.') : null)),
+    d.views.map(g => h('section', { class: 'box flush rviews' }, h('header', null, h('h3', null, g.name), h('small', null, (Object.keys(PROGRESS) as Progress[]).filter(s => count(g.items, s)).map(s => count(g.items, s) + ' ' + PROGRESS[s].toLowerCase()).join(' · '))), h('ul', null, g.items.map(v => viewRow(v, records, years))))),
     h('p', { class: 'source' }, 'Counted from the site\'s own data and code on ' + day(d.checked, true) + '.')];
 };
 

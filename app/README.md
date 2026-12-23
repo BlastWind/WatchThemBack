@@ -16,3 +16,20 @@ Snapshots: `python3 -I build/snapshot.py make us-va <date>` writes Virginia's st
 - `src/v3more.ts` (sums in `src/v3sums.ts`): the views beside the main ones, from what `build/views.py` writes (`build/build_v3.py` runs it): `/us-va/committees` and `/us-va/committee/<id>` (who sits on it, who gave to them), `/us-va/ballot` and `/us-va/ballot/<id>` (each question, its result and the money on each side), a member's Budget requests tab, a donor's Topic by topic tab, and a Governor's or Attorney General's own acts.
 - The build order: `build_db.py`, `build_money.py`, `build_politicians.py`, `build_network.py --keep-ids`, `build_law.py`, `build_news.py build` (all in `governments/us-va/normalize/`), then `build/build_evidence.py`, `build/build_v2.py`, `build/build_v3.py`. `build_db.py` empties the page data, so run the rest after it.
 - `src/v3transparency.ts`: the Transparency tab. `/us-va/transparency` is the map of the public record (pointing at a tile shows its details; `/us-va/transparency/<record id>` opens at one), `/us-va/transparency/built` is every view: whether it is built, and which years are loaded and published. It reads `v3-transparency.json`, which `python3 -I build/transparency.py us-va` checks and writes from `governments/us-va/transparency.json` (`build/build_v3.py` runs it too).
+
+## Shared views
+
+Written once, for every government. A view shows up when its file is there; names, sources and dates come from `governments/<id>/names.json`.
+
+| View | Code | Data file |
+| --- | --- | --- |
+| The public record, and what is built | `v3transparency.ts` | `v3-transparency.json` |
+| Committees, their members and who gave to them | `v3more.ts` | `v3-committees.json`, `v3-gifts.json` |
+| A ballot question, its result and the money on each side | `v3more.ts` | `v3-ballot.json` |
+| What a member asked for in the budget | `v3more.ts` | `v3/budget/` |
+| An executive's orders, clemency, opinions and cases | `v3more.ts` | `v3-acts.json` |
+| How a donor's politicians voted, topic by topic | `v3more.ts`, `v3sums.ts` | `v3-topic-votes.json` |
+| Every payment behind a total | `v3money.ts` | `network/pay/` |
+
+Not shared yet: the politician, bill and money pages assume two chambers called House and Senate (`Body` in `v3lib.ts`), and one line in `v3.ts`
+(`noNames`) is about Virginia's Senate subcommittees. A government with one council needs `Body` to come from its data first.

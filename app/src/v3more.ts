@@ -16,7 +16,7 @@ export async function committeesView(): Promise<View> {
   const coms = await get<Committees>('v3-committees'), list = (body: Body): HTMLElement[] => Object.entries(coms).filter(([, c]) => c[1] === body && !c[2] && c[3].length).sort((a, b) => a[1][0].localeCompare(b[1][0]))
     .map(([id, c]) => h('li', null, h('span', { class: 'line' }, link(committeeHref(id), h('b', null, c[0])), h('span', { class: 'mono' }, plural(c[3].length, 'member')))));
   return { title: 'Committees', body: [head('Committees', 'Most bills are decided in a committee before the whole chamber sees them. Open one to see who sits on it and who gave to them.', ['Politicians', govHref('politicians')], ['Committees']),
-    (['House', 'Senate'] as Body[]).map(body => box(h('b', null, body), h('ul', { class: 'list tight' }, list(body))))] };
+    [...new Set(Object.values(coms).map(c => c[1]))].sort().map(body => box(h('b', null, body), h('ul', { class: 'list tight' }, list(body))))] };
 }
 export async function committeeView(id: CommitteeId): Promise<View> {
   const [coms, g] = await Promise.all([get<Committees>('v3-committees'), get<GiftsDTO>('v3-gifts')]), c = coms[id];
@@ -74,7 +74,7 @@ export async function ballotView(id: string): Promise<View> {
     h('div', { class: 'two' }, box(h('b', null, 'The vote'), votesOf(q), q.result_source ? h('p', { class: 'source' }, out(q.result_source, 'Results')) : null),
       box(h('b', null, 'The money'), paid ? versus([['Raised for yes', raisedFor(d, q, 'yes'), usd(raisedFor(d, q, 'yes'))], ['Raised for no', raisedFor(d, q, 'no'), usd(raisedFor(d, q, 'no'))]]) : h('p', { class: 'sub' }, 'No committee on this question found by us.'))),
     box(h('b', null, 'What it asked'), h('blockquote', null, q.question_text || 'Text not found by us.'), h('p', null, q.explanation), h('div', { class: 'ends' }, h('div', { class: 'box' }, label('Yes'), h('p', null, q.what_yes_does)), h('div', { class: 'box' }, label('No'), h('p', null, q.what_no_does))),
-      q.resolution_numbers ? h('p', { class: 'sub' }, 'Proposed by the General Assembly in ', q.resolution_numbers.split(';').map((r, i) => [i ? ', ' : '', resolution(r.trim())]), '.') : null, q.text_source ? h('p', { class: 'source' }, out(q.text_source, 'Text')) : null),
+      q.resolution_numbers ? h('p', { class: 'sub' }, 'Proposed by ' + db.meta.names.legislature + ' in ', q.resolution_numbers.split(';').map((r, i) => [i ? ', ' : '', resolution(r.trim())]), '.') : null, q.text_source ? h('p', { class: 'source' }, out(q.text_source, 'Text')) : null),
     SIDES.map(([side, what]) => { const cs = q.committees.map(c => d.committees[c]).filter(c => c.side === side); return cs.length ? box([h('b', null, what), h('span', { class: 'mono' }, usd(cs.reduce((a, c) => a + c.raised, 0)))], h('ul', { class: 'list' }, cs.map(c => ballotCommittee(c, q.id)))) : null; }), paid ? sourceBallot() : null] };
 }
 /** A note with its addresses made into links. */
@@ -107,7 +107,7 @@ export function budgetTab(rows: RequestDTO[], m: Member): Kid {
         h('p', null, text), h('small', null, billNameOf(bill) + (item && item !== '0' ? ', item ' + item : '') + (a == null && b == null ? '' : b == null ? ' · fiscal year ' + first : ' · fiscal years ' + first + ' and ' + (Number(first) + 1)) + ' · ', out(url, 'the request')))), 20, 'requests'))])); };
   show(years[0]);
   return [h('p', { class: 'sub' }, 'Changes to the state budget that ' + m.name + ' asked for as chief patron. Asking is not getting: the budget site does not link a request to what was approved, so we cannot say which ones were. A minus sign is a cut.'), list,
-    h('p', { class: 'source' }, 'From the member requests on the ', out('https://budget.lis.virginia.gov/', 'State Budget site'), '. Requests made during floor debate, and those a member only joined, are not here.')];
+    h('p', { class: 'source' }, 'From the member requests on the ', out(db.meta.names.budget.url, db.meta.names.budget.name), '. Requests made during floor debate, and those a member only joined, are not here.')];
 }
 const billNameOf = (b: string): string => b.replace(/^([A-Z]+)/, '$1 ');
 
@@ -130,7 +130,7 @@ export function officeTabs(x: OfficeActsDTO): Tab[] {
   const years = [...new Set((x.clemency || []).map(c => c[0]))].sort().reverse(), cases = [...(x.cases || []).reduce((m, [name, doc, url]) => m.set(name, [...(m.get(name) || []), [doc, url]]), new Map<string, [string, Url][]>())];
   const tabs: Tab[] = [
     ['orders', 'Orders', x.orders?.length || 0, () => list(x.orders!.map(([n, kind, date, name, url]) => h('li', null, h('span', { class: 'line' }, out(url, name), h('small', null, when(date))), h('small', null, cap(kind) + ' ' + n))), 'orders', 'Executive orders and directives. An order directs the state\'s agencies; it does not need a vote.')],
-    ['clemency', 'Clemency', years.length, () => [h('p', { class: 'sub' }, 'How many people received each kind of clemency, from the yearly report to the General Assembly. We do not list their names.'), years.map(y => box(h('b', null, y), h('ul', { class: 'plain' }, x.clemency!.filter(c => c[0] === y).map(([, kind, n, url]) => h('li', { class: 'line' }, out(url, cap(kind)), h('span', { class: 'mono' }, num(n)))))))]],
+    ['clemency', 'Clemency', years.length, () => [h('p', { class: 'sub' }, 'How many people received each kind of clemency, from the yearly report to ' + db.meta.names.legislature + '. We do not list their names.'), years.map(y => box(h('b', null, y), h('ul', { class: 'plain' }, x.clemency!.filter(c => c[0] === y).map(([, kind, n, url]) => h('li', { class: 'line' }, out(url, cap(kind)), h('span', { class: 'mono' }, num(n)))))))]],
     ['opinions', 'Opinions', x.opinions?.length || 0, () => list(x.opinions!.map(([n, date, by, subject, url]) => h('li', null, h('span', { class: 'line' }, out(url, 'Opinion ' + n), h('small', null, when(date))), h('p', null, subject), by ? h('small', null, 'Asked by ' + by) : null)), 'opinions', 'Official opinions, which say what the office thinks the law means. The summary is the office\'s own.')],
     ['cases', 'Cases', cases.length, () => list(cases.map(([name, docs]) => h('li', null, h('b', null, name), h('small', null, docs.map(([doc, url], i) => [i ? ' · ' : '', out(url, doc)])))), 'cases', 'Consumer protection cases on the office\'s own list. The list has no dates, so some were brought by earlier Attorneys General, and other cases are not on it.')]];
   return tabs.filter(t => t[2] > 0);

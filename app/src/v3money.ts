@@ -17,7 +17,7 @@ interface GiftsDTO { members: MemberId[]; gifts: Record<NodeId, [member: number,
   more?: [NodeId, string, string, [number, Dollars][], [number, Dollars][]][]; small?: { people: number; under: Dollars; gifts: [number, Dollars][]; gave: [number, Dollars][] } }
 type Run = [office: string, cycle: string, result: string, votes: number | null, source: string];
 type StatewideDTO = [id: string, name: string, party: string, raised: Dollars, runs: Run[], acts: Record<string, number>];
-/** Where a face stands: with those who hold the office, with members who left since 2023, or with those who ran and lost since 2023, where our results begin. */
+/** Where a face stands: with those who hold the office, with members who left, or with those who ran and lost, since our results begin. */
 type Place = 'Statewide' | 'House' | 'Senate' | 'Left' | 'Lost';
 const inOffice = (p: Place): boolean => p !== 'Left' && p !== 'Lost';
 /** A politician known by their elections, not by votes here: elected statewide or someone who lost or was elected after this session. */
@@ -73,7 +73,7 @@ function eachPayment(n: number, [from, to]: [NodeId, NodeId]): HTMLElement {
     if (inside.childNodes.length) return;
     inside.append('Loading…');
     const rows = await entry<Record<NodeId, PaymentDTO[]>>('network/pay', from).then(x => x[to] || []).catch((): PaymentDTO[] => []);
-    inside.replaceChildren(...flat(rows.length ? h('ol', { class: 'plain' }, fold(rows.map(([date, x, report]) => h('li', { class: 'line' }, out('https://cfreports.elections.virginia.gov/Report/Index/' + report, day(date, true)), h('span', { class: 'mono' }, usd(x)))), 20, 'payments')) : 'Could not be loaded.'));
+    inside.replaceChildren(...flat(rows.length ? h('ol', { class: 'plain' }, fold(rows.map(([date, x, report]) => h('li', { class: 'line' }, out(db.meta.names.money.report + report, day(date, true)), h('span', { class: 'mono' }, usd(x)))), 20, 'payments')) : 'Could not be loaded.'));
   };
   return h('details', { class: 'each', ontoggle: () => { void fill(); } }, h('summary', null, 'Each of the ' + plural(n, 'payment')), inside);
 }
@@ -93,7 +93,7 @@ function list(heading: string, rows: Listed[], open: (e: Entity) => void): Kid {
 }
 type PersonOf = (id: NodeId) => Person | undefined;
 const nameOf = (p: Person): string => p.body === 'Statewide' ? p.name : title(p);
-const SECTIONS: [keyof Omit<Evidence, 'checked_by' | 'date'>, string][] = [['who', 'Who is behind it'], ['stake', 'What it wants from Virginia'], ['did', 'What it did'],
+const SECTIONS: [keyof Omit<Evidence, 'checked_by' | 'date'>, string][] = [['who', 'Who is behind it'], ['stake', 'What it wants from the government'], ['did', 'What it did'],
   ['dispute', 'In dispute'], ['own_case', 'Its own case'], ['other_side', 'The other side']];
 const claim = (c: Claim): HTMLElement => h('li', null, c.text, h('small', null, out(c.url, c.outlet || 'Source'), c.date ? ' · ' + c.date : ''));
 /** What was researched about a funder, each claim with its source. Null: no evidence file yet; undefined: this one was not researched. */
@@ -203,7 +203,7 @@ export async function funderPage(id: NodeId, tab: string): Promise<View> {
 const industryProfile = (id: IndustryId, name: string, donors: number, x: Sums, byParty: [string, Dollars][], when: string): Kid => {
   const line = (what: string, amount: Dollars): Kid => amount > 0 ? h('li', { class: 'line' }, what, h('span', { class: 'mono' }, usd(amount))) : null;
   return [h('header', { class: 'phead' }, mark(name), h('div', null, h('h2', null, name), h('p', null, plural(donors, 'donor')))), h('p', { class: 'big mono' }, usd(measured(x, 'all'))), h('p', { class: 'sub' }, 'given ' + when + ', leaving out what these donors paid each other.'),
-    h('ul', { class: 'plain' }, line('To politicians shown here', x.politicians), line('To PACs and parties', x.groups), line('To other campaigns', x.campaigns), line('To ballot measures, not in the total', x.ballot), line('Received, where reported to Virginia', x.received || 0)),
+    h('ul', { class: 'plain' }, line('To politicians shown here', x.politicians), line('To PACs and parties', x.groups), line('To other campaigns', x.campaigns), line('To ballot measures, not in the total', x.ballot), line('Received, where reported to ' + db.meta.names.place, x.received || 0)),
     byParty.length ? h('h3', null, 'To politicians, by party') : null, h('ul', { class: 'recips' }, byParty.map(([p, x]) => h('li', null, h('span', { class: 'grow' }, h('span', { class: 'line' }, partyWord(p) + 's', h('span', { class: 'mono' }, usd(x))), bar(x, byParty[0][1], 'p' + p))))),
     h('p', { class: 'sub' }, id === NONE[0] ? 'We found no page that says what these donors are.' : id in { people: 1, committees: 1 } ? 'Grouped by how the state files them.' : 'Labelled by what each group openly is, not by who funds it. Two AI raters agreed or the site\'s editor decided; most labels have not been checked by a person.')];
 };
@@ -322,7 +322,7 @@ export async function money(arg: string): Promise<View> {
   const groups = [...(['Statewide', 'House', 'Senate'] as const).flatMap(body => parties.map(party => ({ body: body as Place, party, people: people.filter(p => placeOf(p) === body && p.party === party) }))), { body: 'Left' as Place, party: '', people: left }, { body: 'Lost' as Place, party: '', people: lost }].filter(x => x.people.length)
     .map(x => ({ ...x, grid: h('div', { class: 'ngrid' }) }));
   const allOf = h('button', { type: 'button', class: 'as-link', 'aria-expanded': 'false', onclick: () => showLost(!allLost) }, '');
-  const sections = groups.map(x => h('section', null, h('h2', null, x.body === 'Lost' ? ['Ran and lost ', h('span', null, 'since 2023 '), lost.length > FIRST_LOST ? allOf : null] : x.body === 'Left' ? ['Left the General Assembly ', h('span', null, 'since 2023')] : [x.body + ' ', h('span', null, x.body === 'Statewide' ? '' : partyWord(x.party) + 's')]), x.grid));
+  const sections = groups.map(x => h('section', null, h('h2', null, x.body === 'Lost' ? ['Ran and lost ', h('span', null, 'since ' + db.meta.names.results_from + ' '), lost.length > FIRST_LOST ? allOf : null] : x.body === 'Left' ? ['Left ' + db.meta.names.legislature + ' ', h('span', null, 'since ' + db.meta.names.results_from)] : [x.body + ' ', h('span', null, x.body === 'Statewide' ? '' : partyWord(x.party) + 's')]), x.grid));
   const wall = h('div', { class: 'nwall' }, sections);
   /** A row of choices that shows which one is on. */
   const choice = <T extends string>(name: string, options: [T, string][], now: T, pick: (v: T) => void): { el: HTMLElement; set: (v: T) => void } => {
@@ -378,7 +378,7 @@ export async function money(arg: string): Promise<View> {
     const parts = [x.politicians > 0 ? `${usdK(x.politicians)} to ${lostToo ? who : 'politicians, ' + who + ' among them'}` : '', x.groups > 0 ? `${usdK(x.groups)} to groups` : '', x.campaigns > 0 ? `${usdK(x.campaigns)} to other campaigns` : ''].filter(Boolean);
     const list = parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts.at(-1) : parts[0];
     return [all > 0 ? parts.length > 1 ? `gave ${usdK(all)}${inYear()}: ${list}.` : `gave ${list}${inYear()}.` : x.ballot > 0 ? '' : `gave nothing we found${inYear()}.`, x.ballot > 0 ? all > 0 ? `Also ${usdK(x.ballot)} to ballot measures, not in its size.` : `gave ${usdK(x.ballot)}${inYear()}, only to ballot measures, which are not in its size.` : '',
-      x.received == null ? '' : x.received === 0 ? 'No money in from others found.' : x.received < 0 ? `What ${they.toLowerCase()} received is not reported to Virginia.` : `Received ${usdK(x.received)}.`, b.small ? `${they} are ${plural(b.small.donors, 'donor')}, each too small to name.` : ''].filter(Boolean).join(' ');
+      x.received == null ? '' : x.received === 0 ? 'No money in from others found.' : x.received < 0 ? `What ${they.toLowerCase()} received is not reported to ${db.meta.names.place}.` : `Received ${usdK(x.received)}.`, b.small ? `${they} are ${plural(b.small.donors, 'donor')}, each too small to name.` : ''].filter(Boolean).join(' ');
   }
   const byRank = (amounts: Map<MemberId, Dollars>) => (a: Person, b: Person): number => (order === 'money' ? (amounts.get(b.id) || 0) - (amounts.get(a.id) || 0) || (raised.get(b.id) || 0) - (raised.get(a.id) || 0) : 0) || surname(a).localeCompare(surname(b)) || a.name.localeCompare(b.name);
   /** Everything that depends on what is pointed at: order, amounts and dimming of the faces, the glow, the words. */
