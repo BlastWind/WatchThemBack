@@ -98,8 +98,9 @@ function matrix(g: Gov, x: Example): Kid {
   const paras = (xs: Kid[]): Kid => xs.map(t => typeof t === 'string' ? p(t.replace('{money}', g.money.replace(' – ', ' to ')).replace('{session}', g.session)) : t);
   const subject = (i: number, scope: 'row' | 'col'): HTMLElement => { const it = SUBJECTS[i];
     return h('th', { scope }, h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: () => show('What we mean by ' + it.one, it.name, p(it.short), paras(it.more)) }, it.name, h('i', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'tip', 'aria-hidden': 'true' }, it.short))); };
-  const cell = (c: Pair | null, row: number, col: number): HTMLElement => !c ? h('td', { class: 'na' }, 'N/A') : h('td', null, h('button', { type: 'button', 'aria-haspopup': 'dialog',
-    onclick: () => show(row === col ? SUBJECTS[row].name : SUBJECTS[row].name + ' and ' + SUBJECTS[col].name.toLowerCase(), c.text, paras(c.more),
+  const both = (row: number, col: number): string => row === col ? SUBJECTS[row].name : SUBJECTS[row].name + ' and ' + SUBJECTS[col].name.toLowerCase(); // on a phone each box carries this, since the columns are gone
+  const cell = (c: Pair | null, row: number, col: number): HTMLElement => !c ? h('td', { class: 'na' }, 'N/A') : h('td', { class: col < row && PAIRS[col][row] === c ? 'twin' : '' }, h('button', { type: 'button', 'aria-haspopup': 'dialog', 'data-l': both(row, col),
+    onclick: () => show(both(row, col), c.text, paras(c.more),
       h('a', { class: 'enter', href: '/' + g.id + '/' + c.to(x) }, 'Go to ' + g.name + '\'s')) }, c.text));
   return [h('div', { class: 'scroll', tabindex: 0, role: 'region', 'aria-label': 'What each pair of subjects shows' }, h('table', { class: 'matrix' },
     h('thead', null, h('tr', null, h('td', null), SUBJECTS.map((_, i) => subject(i, 'col')))), h('tbody', null, PAIRS.map((row, i) => h('tr', null, subject(i, 'row'), row.map((c, j) => cell(c, i, j))))))), box];
