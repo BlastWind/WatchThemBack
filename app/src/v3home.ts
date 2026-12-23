@@ -108,7 +108,7 @@ export async function home(govs: Gov[]): Promise<View> {
   const states = await fetch('/us-states.json').then(r => r.json() as Promise<StateDTO[]>).catch((): StateDTO[] => []), demo = govs.find(g => g.examples); // without the map the list of governments still opens them
   return { title: 'Politicians, donors, bills, topics, elections and news in one place', wide: true, body: h('div', { class: 'home' },
     h('section', { class: 'band hero' },
-      h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, topics, elections and news, brought together and cross-referenced to reveal insights.'),
+      h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, topics, elections and news, aggregated in one platform and cross-referenced to reveal insights.'),
         h('p', null, 'Our tool is completely open-source and free. May we all live in the Sun.'),
         h('ul', { class: 'opens' }, govs.map(govRow)),
         h('p', { class: 'by' }, 'Brought to you by a candidate for Virginia State Senate, District 35.')),
