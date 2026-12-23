@@ -158,6 +158,7 @@ const ROADMAP: [status: string, heading: string, text: string][] = [
   ['Done', 'A method an AI agent can repeat', 'We wrote down every step, so an agent can take one government, collect its records, prepare the data and the charts, and report what is missing. Virginia is the first government we have run it on.'],
   ['Next', 'Updates that run by themselves', 'The agent will run on a schedule and pick up new votes, donations and news without anyone starting it. For that we need enough computing power to keep it going.'],
   ['After that', 'Comments from citizens and journalists', 'People will be able to comment on what they find here, add what they know and point out what we got wrong.'],
+  ['Later', 'Ask it anything', 'You will be able to type a question into an AI chat here and get the votes, donations and records that answer it, laid out in the clearest form. A WatchThemBack MCP server will let AI assistants you already use, such as Claude, look things up in the same data.'],
 ];
 
 const band = (id: string, heading: string, lede: Kid, ...kids: Kid[]): HTMLElement => h('section', { id, class: 'band ' + id }, h('header', null, h('h2', null, heading), h('p', null, lede)), kids);
