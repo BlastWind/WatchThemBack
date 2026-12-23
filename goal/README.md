@@ -5,7 +5,8 @@ The fixed part of TrackVA (AGENTS.md, "The scaffold is fixed"), in one place. Ea
 holes; `build/` turns the result into page data.
 
 **Top-level nouns:** Politician (anyone who holds or runs for one of the government's elected offices, losers
-included), Funder, Bill, Topic. The four-by-four grid of pairs between them is always shown, gaps included.
+included), Funder, Topic. The three-by-three grid of pairs between them is always shown, gaps included. A Bill sits under
+its topics (2026-12-22): it has its own table, permanent id and page, but is not a row or column of the grid.
 
 **Hidden nouns** (own tables and permanent ids, never a row or column of the grid): Committee, Industry, Office,
 Election, Law, News.

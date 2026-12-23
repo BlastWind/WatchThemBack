@@ -380,7 +380,7 @@ Scripts for fetching, processing, rating and building sit together in `scripts/`
 
 ### Decided by the user
 
-1. **Four top-level nouns:** Politician, Funder, Bill, Topic. The grid is four by four (10 distinct pairs).
+1. **Four top-level nouns:** Politician, Funder, Bill, Topic. The grid is four by four (10 distinct pairs). (Superseded 2026-12-22: Bill sits under Topic, so three nouns and a three-by-three grid; see `AGENTS.md`.)
    "Politician" replaces "Legislator": anyone who holds or runs for an elected office, candidates who lost included.
 2. **Hidden nouns:** Committee, Industry, Office, Election, Law, News. A hidden noun has its own table, permanent ids and
    rows in the names table. It links top-level nouns and can be filtered and sorted on, but it is never a row or
