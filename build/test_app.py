@@ -324,7 +324,7 @@ assert _gov["money"] == f"{_month(_lo)} – {_month(_hi)}", _gov["money"]
 _x, _ex = lambda f: json.loads((server.OUT / f).read_text()), _gov["examples"]
 assert _ex["bill"] in {b[0] for b in _x("v3-bills.json")} and _ex["topic"] in {t["id"] for t in _x("topics.json")["topics"]}
 assert _x("v3/bill/" + _ex["bill"] + ".json")["rolls"] and _x("v3/bill/" + _ex["bill"] + ".json")["topics"]
-assert all(_x("news.json").get(_ex[k]) for k in ("politician", "funder")), "an example with no news"
+assert _x("news.json").get(_ex["politician"]) and _x("evidence.json")["funders"].get(_ex["funder"]), "an example with no news or no research"
 _years = json.loads((server.OUT / "v3-flows.json").read_text())["years"]
 assert _years == [str(y) for y in range(int(_lo[:4]), int(_hi[:4]) + 1)]
 for _y in _years:

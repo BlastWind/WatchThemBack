@@ -1,8 +1,8 @@
 """The outline map on the front page: python3 -I build/us_map.py  ->  app/static/us-states.json
 
 Source: us-atlas 3.0.1 (ISC licence), the US Census Bureau's 2017 state boundaries (public domain), already projected
-onto a 975 x 610 sheet with Alaska and Hawaii moved in. Coordinates are rounded to whole units, which is finer than a
-screen shows. See data/map/SOURCES.md.
+onto a 975 x 610 sheet with Alaska and Hawaii moved in. Coordinates keep one decimal, so an outline
+stays smooth when the page zooms in on one state. See data/map/SOURCES.md.
 """
 import json, urllib.request
 from itertools import accumulate
@@ -16,9 +16,9 @@ IDS = dict(zip(
 
 
 def decode(topo):
-    """Every arc as whole-unit points; an arc is stored as steps from the point before."""
+    """Every arc as points with one decimal; an arc is stored as steps from the point before."""
     (kx, ky), (dx, dy) = topo["transform"]["scale"], topo["transform"]["translate"]
-    return [[(round(x * kx + dx), round(y * ky + dy)) for x, y in accumulate(arc, lambda a, b: (a[0] + b[0], a[1] + b[1]))] for arc in topo["arcs"]]
+    return [[(round(x * kx + dx, 1), round(y * ky + dy, 1)) for x, y in accumulate(arc, lambda a, b: (a[0] + b[0], a[1] + b[1]))] for arc in topo["arcs"]]
 
 
 def ring(arcs, ids):
@@ -30,7 +30,7 @@ def ring(arcs, ids):
 def path(arcs, shape):
     polygons = [shape["arcs"]] if shape["type"] == "Polygon" else shape["arcs"]
     rings = [ring(arcs, r) for polygon in polygons for r in polygon]
-    return "".join("M" + "L".join(f"{x},{y}" for x, y in r[:-1]) + "Z" for r in rings if len(r) > 3)
+    return "".join("M" + "L".join(f"{x:g},{y:g}" for x, y in r[:-1]) + "Z" for r in rings if len(r) > 3)
 
 
 assert ring([[(0, 0), (1, 0), (1, 0), (1, 1)], [(0, 0), (1, 1)]], [0, ~1]) == [(0, 0), (1, 0), (1, 1), (0, 0)]
