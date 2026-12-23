@@ -68,8 +68,14 @@ small { display: block; font-size: 12px; line-height: 1.45; color: var(--ink-2);
 .top .btn.star { height: 28px; background: none; border-color: rgb(255 255 255 / 0.25); color: #f0f6fc; }
 #settings { position: relative; } #settings > summary { display: flex; align-items: center; gap: 6px; height: 28px; list-style: none; cursor: pointer; background: none; border-color: rgb(255 255 255 / 0.25); color: #f0f6fc; }
 #settings > summary::-webkit-details-marker { display: none; }
-#settings .menu { position: absolute; z-index: 40; top: calc(100% + 10px); right: 0; width: 300px; max-width: calc(100vw - 32px); max-height: calc(100dvh - 80px); overflow-y: auto; display: grid; gap: 16px; padding: 16px; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
-#settings .menu > div { display: grid; justify-items: start; gap: 6px; } #settings .menu b { font-weight: 600; } #settings .menu small { color: var(--ink-2); } #settings .pick { width: 100%; }
+#settings .menu { position: absolute; z-index: 40; top: calc(100% + 10px); right: 0; width: 300px; max-width: calc(100vw - 32px); display: grid; gap: 16px; padding: 16px; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+#settings .menu > div { display: grid; justify-items: start; gap: 6px; } #settings .menu b { font-weight: 600; } #settings .menu small { color: var(--ink-2); }
+#settings .menu header { position: relative; display: flex; align-items: center; gap: 4px; width: 100%; }
+#settings .info, #settings .reset { border: 0; background: none; color: var(--ink-2); cursor: pointer; } #settings .info { display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border-radius: 50%; }
+#settings .reset { margin-left: auto; padding: 2px 6px; border-radius: 6px; font-size: 12px; } #settings .reset:hover, #settings .info:hover { background: var(--wash); color: var(--ink); } #settings .reset:disabled { visibility: hidden; }
+#settings .tip { position: absolute; z-index: 1; left: 0; right: 0; top: calc(100% + 4px); padding: 8px 10px; border-radius: 8px; background: var(--ink); color: var(--panel); font-size: 12.5px; line-height: 1.45; visibility: hidden; pointer-events: none; }
+#settings .info:hover + .tip, #settings .info:focus-visible + .tip { visibility: visible; }
+#settings .percent { display: flex; align-items: center; gap: 6px; } #settings .percent input { width: 72px; height: 32px; padding: 0 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); font: inherit; }
 @media (max-width: 760px) { #settings { position: static; } #settings .menu { right: var(--pad); } } /* hangs from the whole bar, so it cannot leave the screen */
 .btn.star[aria-pressed=true] .ic { color: #d4a72c; }
 .govs { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }

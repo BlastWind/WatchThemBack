@@ -7,7 +7,7 @@ import { h, flat, likeness, photoCredit, db, get, entry, load, news, newsList, u
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
 import { money as moneyWeb } from './v3money.js';
 import { latest, politiciansOf, standing, statewideNow, type Run, type SeatDTO, type Standing } from './v3people.js';
-import { prefs, readSettings, cutWords, CUTS, CLOSE, DEFAULTS, type Settings } from './v3settings.js';
+import { prefs, readSettings, cutWords, reaches, allowed, RANGE, DEFAULTS, type Settings } from './v3settings.js';
 import { readStars, toggleStar, addList, toggleInList, dropList, listName, type Stars } from './v3stars.js';
 
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | '';
@@ -156,7 +156,7 @@ async function member(id: string, tab: string): Promise<View> {
   const breaks = (): Kid => {
     // The loneliest votes first: the fewer of their own party voted the same way, the higher.
     const mates = (b: Break): number => (b.by_party[m.party] || [0, 0])[b.vote === 'Y' ? 0 : 1];
-    const rows = d.breaks.filter(b => { const split = b.by_party[m.party]; return Math.max(...split) >= prefs.now.cut * (split[0] + split[1]); }).sort((a, b) => mates(a) - mates(b)).map(b => {
+    const rows = d.breaks.filter(b => { const split = b.by_party[m.party]; return reaches(Math.max(...split), split[0] + split[1], prefs.now.cut); }).sort((a, b) => mates(a) - mates(b)).map(b => {
       const [y, n] = b.by_party[m.party], t = db.topic.get(b.topic);
       return h('li', null, h('p', null, label('Voted ' + (b.vote === 'Y' ? 'yes' : 'no'), undefined, b.vote === 'Y' ? 'yes' : 'no'), ' ', link(billHref(b.number), h('b', null, b.number)), ' ', b.reason),
         h('small', null, 'Most ' + own + ' voted ' + (b.vote === 'Y' ? 'no' : 'yes') + ' (' + y + '–' + n + '). ', t ? ['Topic: ', link(topicHref(t.id), t.question), '.'] : null),
@@ -295,7 +295,7 @@ async function topic(id: string): Promise<View> {
 const topicsState = { q: '', state: 'all' as 'all' | 'law' | 'not', origin: 'all' as 'all' | 'H' | 'S', open: new Set<string>() };
 const UNPLACED_NAME = 'Not on a topic yet';
 const UNPLACED: TopicCard = { id: 'unplaced', question: 'Bills we have not placed on a topic', end_a: '', end_b: '', subject_ids: ['unplaced'], parent_id: null, bills: {}, contested: {} };
-const splitVote = (v: [number, number] | null): boolean => !!v && v[0] + v[1] > 0 && Math.min(...v) >= prefs.now.close * (v[0] + v[1]);
+const splitVote = (v: [number, number] | null): boolean => !!v && v[0] + v[1] > 0 && reaches(Math.min(...v), v[0] + v[1], prefs.now.close);
 interface TopicHit { t: TopicCard; bills: BillRow[]; byBill: boolean }
 function topics(arg: string): View {
   const st = topicsState, on = new Map<string, BillRow[]>();
@@ -353,7 +353,7 @@ function topics(arg: string): View {
     render();
   };
   const law = db.bills.filter(b => b[3] === 'became law').length;
-  const panel = h('div', { class: 'slice' }, h('nav', { 'aria-label': 'Subjects' }, items.map(i => i.el)), h('div', { class: 'main' }, h('header', null, heading, count), list, h('p', { class: 'source' }, '“Split the chamber”: the losing side had at least ' + pct(prefs.now.close) + ' of the votes. You can change that share in Settings.'), sourceVotes(), sourceTopics()));
+  const panel = h('div', { class: 'slice' }, h('nav', { 'aria-label': 'Subjects' }, items.map(i => i.el)), h('div', { class: 'main' }, h('header', null, heading, count), list, h('p', { class: 'source' }, '“Split the chamber”: the losing side had at least ' + prefs.now.close + '% of the votes. You can change that share in Settings.'), sourceVotes(), sourceTopics()));
   render();
   return { title: 'Topics', body: [
     pageHead('Topics', num(db.topics.topics.length) + ' questions the ' + db.meta.session + ' voted on, and the ' + num(db.bills.length) + ' bills behind them. Open a topic to see its bills, or pick a subject to see fewer.'),
@@ -452,30 +452,39 @@ function change(x: Partial<Settings>): void {
   localStorage.setItem(SETTINGS, JSON.stringify(prefs.now));
   applyTheme();
   if (x.cut) countBreaks();
-  if (x.cut || x.close) route(); // the theme and the opening page change nothing that is drawn
+  if (x.cut || x.close) route(); // the theme changes nothing that is drawn
 }
-/** The menu at the right end of the top bar. Built once the governments are known, and again when everything is cleared. */
-function settingsMenu(open = false): HTMLElement {
-  const row = <T extends string>(name: string, note: string, options: [T, string][], now: T, pick: (v: T) => void): HTMLElement => {
-    const el = seg<T>(name, options, now, v => { [...el.children].forEach((b, i) => b.setAttribute('aria-pressed', String(options[i][0] === v))); pick(v); });
-    return h('div', null, h('b', null, name), el, note ? h('small', null, note) : null);
+/** The menu at the right end of the top bar. Every setting has its own Reset. */
+function settingsMenu(): HTMLElement {
+  const reset = (name: string, onclick: () => void): HTMLButtonElement => h('button', { type: 'button', class: 'reset', 'aria-label': 'Reset ' + name.toLowerCase(), onclick }, 'Reset') as HTMLButtonElement;
+  const row = (name: string, tip: HTMLElement | null, control: HTMLElement, back: HTMLElement): HTMLElement =>
+    h('div', null, h('header', null, h('b', null, name), tip ? h('button', { type: 'button', class: 'info', 'aria-label': 'What this means', 'aria-describedby': tip.id }, icon('info')) : null, tip, back), control);
+  const theme = (): HTMLElement => {
+    const options: [Settings['theme'], string][] = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']];
+    const show = (): void => { [...el.children].forEach((b, i) => b.setAttribute('aria-pressed', String(options[i][0] === prefs.now.theme))); back.disabled = prefs.now.theme === DEFAULTS.theme; };
+    const set = (v: Settings['theme']): void => { change({ theme: v }); show(); };
+    const el = seg('Theme', options, prefs.now.theme, set), back = reset('Theme', () => set(DEFAULTS.theme));
+    show();
+    return row('Theme', null, el, back);
   };
-  const share = (x: number): [string, string] => [String(x), x === 0.5 ? 'Over half' : pct(x)], st = prefs.now;
-  const start = h('select', { 'aria-label': 'Open on', onchange: () => change({ start: start.value }) }, h('option', { value: '' }, 'List of governments'), govs.map(g => h('option', { value: g.id, selected: g.id === st.start }, g.name))) as HTMLSelectElement;
-  const clear = (): void => {
-    if (!confirm('Clear your stars, lists and settings from this browser?')) return;
-    for (const key of [STARS, SETTINGS]) localStorage.removeItem(key);
-    prefs.now = DEFAULTS; applyTheme(); countBreaks();
-    menu.replaceWith(settingsMenu(true)); route();
+  const percent = (key: keyof typeof RANGE, name: string, words: (v: number) => string): HTMLElement => {
+    const [min, max] = RANGE[key], tip = h('span', { class: 'tip', role: 'tooltip', id: 'tip-' + key });
+    const show = (): void => { input.value = String(prefs.now[key]); tip.textContent = words(prefs.now[key]); back.disabled = prefs.now[key] === DEFAULTS[key]; };
+    const set = (v: number): void => { if (allowed(key, v) && v !== prefs.now[key]) change({ [key]: v }); show(); };
+    // A number outside the range becomes the nearest one inside it; an empty box goes back to what was in force.
+    const input = h('input', { type: 'number', min, max, step: 1, inputmode: 'numeric', 'aria-label': name + ', percent, ' + min + ' to ' + max, 'aria-describedby': tip.id,
+      onchange: () => set(input.value === '' ? prefs.now[key] : Math.min(max, Math.max(min, Math.round(Number(input.value))))) }) as HTMLInputElement;
+    const back = reset(name, () => set(DEFAULTS[key]));
+    show();
+    return row(name, tip, h('label', { class: 'percent' }, input, '%'), back);
   };
-  const menu = h('details', { id: 'settings', open, onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') { menu.removeAttribute('open'); menu.querySelector('summary')!.focus(); } } },
+  const share = (v: number): string => v === 50 ? 'More than half' : v + '%';
+  const menu = h('details', { id: 'settings', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') { menu.removeAttribute('open'); menu.querySelector('summary')!.focus(); } } },
     h('summary', { class: 'btn', title: 'Settings' }, icon('sliders'), h('span', null, 'Settings')),
-    h('div', { class: 'menu' },
-      row('Theme', '', [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']], st.theme, theme => change({ theme })),
-      row('Broke with party', 'How much of the party must vote the other way for a vote to count.', CUTS.map(share), String(st.cut), v => change({ cut: Number(v) as Settings['cut'] })),
-      row('Split the chamber', 'How many of the votes the losing side must have.', CLOSE.map(share), String(st.close), v => change({ close: Number(v) as Settings['close'] })),
-      h('div', null, h('b', null, 'Open on'), h('label', { class: 'pick' }, start)),
-      h('div', null, h('button', { type: 'button', class: 'btn', onclick: clear }, 'Clear my stars, lists and settings'), h('small', null, 'All of this is kept in this browser only.'))));
+    h('div', { class: 'menu' }, theme(),
+      percent('cut', 'Broke with party', v => share(v) + ' of the party must vote the other way for a politician\'s vote to be considered breaking with the party.'),
+      percent('close', 'Split the chamber', v => 'The losing side must have at least ' + v + '% of the votes for a bill to be considered to have split the chamber.'),
+      h('small', null, 'Saved in this browser only.')));
   return menu;
 }
 document.addEventListener('click', e => { const m = document.getElementById('settings'); if (m && !m.contains(e.target as Node) && (e.target as Node).isConnected) m.removeAttribute('open'); });
@@ -530,6 +539,5 @@ async function route(): Promise<void> {
   if ('startViewTransition' in document && !same && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap); else swap();
 }
 fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; where.after(settingsMenu());
-  if (/^#?\/?$/.test(location.hash) && govs.some(g => g.id === prefs.now.start)) history.replaceState(null, '', '#/' + prefs.now.start); // only on arrival: the brand still leads to the list
   addEventListener('hashchange', route); route(); },
   () => app.replaceChildren(h('header', { class: 'head' }, h('h1', null, 'The list of governments could not be loaded.'), h('p', { class: 'lede' }, 'Reload the page to try again.'))));

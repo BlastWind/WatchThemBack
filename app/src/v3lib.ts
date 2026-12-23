@@ -3,7 +3,7 @@
 
 // ---- DOM: every string reaches the page as a text node, never as markup ----
 import { slot, type PackIndexDTO } from './v3pack.js';
-import { CUTS, prefs } from './v3settings.js';
+import { countAt, prefs } from './v3settings.js';
 export type Kid = Node | string | number | null | false | undefined | Kid[];
 export type Attrs = Record<string, unknown> | null;
 export const flat = (k: Kid): (Node | string)[] => Array.isArray(k) ? k.flatMap(flat) : k == null || k === false ? [] : [typeof k === 'number' ? String(k) : k];
@@ -26,7 +26,7 @@ export type Split = Record<string, [number, number]>;
 export interface Dir { id: string; name: string; side_1: string; side_2: string }
 /** `left`: sat in the session but holds the seat no longer. */
 export interface Member { left?: boolean; id: string; body: Body; party: string; district: string; name: string; photo: string | null; dirs: [number, number][];
-  raised: number | null; kinds: [number, number, number] | null; top: [string, string, number][]; /** For each of CUTS: final votes that could be compared with the party, and votes against it. */ cuts: [of: number, broke: number][];
+  raised: number | null; kinds: [number, number, number] | null; top: [string, string, number][]; /** Final votes by how much of the party voted one way: that percent, votes compared, votes against it. */ unity: [percent: number, of: number, broke: number][];
   /** Those two at the cut-off now in force (countBreaks). */ compared: number; breaks: number }
 export type FunderRow = [id: string, name: string, kind: string, total: number, members: number, toD: number];
 export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; /** One person who held two ids: the old id, and the one their page is under now. */ joined: Record<string, string>; period: { from: string; to: string } }
@@ -72,7 +72,7 @@ export async function entry<X>(folder: 'network/node' | 'funder' | 'v3/bill' | '
 }
 const ENOUGH = 10; // a direction is shown only when the median member has this many counted votes on it
 /** Set every member's votes compared and breaks to the cut-off the reader chose. */
-export function countBreaks(): void { const i = CUTS.indexOf(prefs.now.cut); for (const m of db.site?.members || []) [m.compared, m.breaks] = m.cuts[i]; }
+export function countBreaks(): void { for (const m of db.site?.members || []) [m.compared, m.breaks] = countAt(m.unity, prefs.now.cut); }
 let loading = { gov: '', done: Promise.resolve() };
 /** Make `gov` the government in view and load its summary files; a no-op when it already is. */
 export function load(gov: string): Promise<void> {
@@ -133,6 +133,7 @@ const ICONS: Record<string, string> = {
   ext: 'M9 2.5h4.5V7h-1.4V4.9L7.7 9.3l-1-1 4.4-4.4H9V2.5ZM3.5 4h3v1.4H4.9v5.7h5.7V9.5H12v3H3.5V4Z',
   star: 'M8 1.2l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.9l-4.2 2.3.8-4.7-3.4-3.3 4.7-.7L8 1.2Z',
   down: 'M7.3 2h1.4v6.6l2.4-2.4 1 1L8 11.3 3.9 7.2l1-1 2.4 2.4V2ZM3 12.6h10V14H3v-1.4Z',
+  info: 'M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2A5.1 5.1 0 0 0 8 2.9ZM7.3 7h1.4v4H7.3V7Zm0-2.3h1.4v1.4H7.3V4.7Z',
   sliders: 'M2 4h5v1.4H2V4Zm9 0h3v1.4h-3V4ZM8 2.7h2v4H8v-4ZM2 10.6h2V12H2v-1.4Zm6 0h6V12H8v-1.4ZM5 9.3h2v4H5v-4Z',
   search: 'M7 2.5a4.5 4.5 0 0 1 3.6 7.2l3 3-1 1-3-3A4.5 4.5 0 1 1 7 2.5Zm0 1.4a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Z',
 };

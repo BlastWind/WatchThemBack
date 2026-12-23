@@ -1,7 +1,7 @@
 // Checks for the server, without touching the network. Run: npm test
 import assert from 'node:assert/strict';
 import { staticFile } from './server';
-import { CUTS, cutWords, DEFAULTS, readSettings } from './v3settings';
+import { countAt, cutWords, DEFAULTS, reaches, readSettings } from './v3settings';
 import { checkAnswer, Item } from './decide';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
@@ -23,9 +23,11 @@ import { readStars, toggleStar, addList, toggleInList, dropList } from './v3star
   assert.equal(toggleInList(one, 'nope', 'us-va'), one);
 
   // Settings: what is stored is checked, field by field.
-  for (const raw of [null, 'not json', 'null', '{"theme":"pink","cut":0.6,"close":"0.1","start":"<b>"}']) assert.deepEqual(readSettings(raw), DEFAULTS);
-  assert.deepEqual(readSettings('{"theme":"dark","cut":0.9,"start":"us-va"}'), { theme: 'dark', cut: 0.9, close: 0.1, start: 'us-va' });
-  assert.deepEqual(CUTS.map(cutWords), ['more than half', '75% or more', '90% or more']);
+  for (const raw of [null, 'not json', 'null', '{"theme":"pink","cut":0.75,"close":"40"}', '{"cut":49,"close":51}', '{"cut":101,"close":0}']) assert.deepEqual(readSettings(raw), DEFAULTS);
+  assert.deepEqual(readSettings('{"theme":"dark","cut":66}'), { theme: 'dark', cut: 66, close: 40 });
+  assert.deepEqual([50, 66, 100].map(cutWords), ['more than half', 'at least 66%', 'all']);
+  assert.ok(reaches(40, 100, 40) && reaches(16, 40, 40) && !reaches(39, 100, 40) && reaches(29, 100, 29));
+  assert.deepEqual([50, 75, 76, 100].map(c => countAt([[50, 4, 2], [75, 3, 1], [100, 9, 0]], c)), [[16, 3], [12, 1], [9, 0], [9, 0]]);
 
   // The money network: payments under the floor and to oneself are left out; names are found by any of their words, largest first.
   const nodes = ['a', 'b', 'c', 'd', 'e', 'f'].map((id): GraphNode => ({ id, name: 'Name ' + id, kind: 'committee', ctype: '', code: '', funder_id: '', politician_id: '', member_id: id === 'd' || id === 'e' ? 'm1' : '', in: 0, out: id === 'e' ? 9 : 0, ends: '' }));
