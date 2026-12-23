@@ -5,12 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Politicians, donors, bills, topics, elections and news, aggregated in one platform and cross-referenced to reveal insights. Starts with Virginia.">
 <title>WatchThemBack: how legislators voted and who funded them</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0C0C0E">
+<!-- No og:url: every address gets this file, and it would turn a shared bill or politician into a link to the front page. -->
+<meta property="og:title" content="WatchThemBack">
+<meta property="og:description" content="How legislators voted and who funded them">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://watchthemback.org/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WatchThemBack logo: an eye lighting up seats in a chamber">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/v3.css">
 </head>
 <body>
 <a class="skip" href="#app">Skip to the page</a>
 <header class="top">
-  <a class="brand" href="/" title="Front page">WatchThemBack</a>
+  <a class="brand" href="/" title="Front page"><picture><source media="(max-width: 700px)" srcset="/brand/mark-simple-on-dark.svg" width="336" height="230"><img src="/brand/logo-header-on-dark.svg" alt="WatchThemBack" width="1542" height="230"></picture></a>
   <nav id="nav" aria-label="Main" hidden><a data-p="">Money web</a><a data-p="politicians">Politicians</a><a data-p="topics">Topics</a></nav>
   <span id="where"></span>
   <form id="search" role="search" hidden>

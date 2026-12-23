@@ -68,6 +68,7 @@ import { byName, fitCell, nest, pack } from './v3flow';
 
   // Static files: only plain names with a known type, never outside app/static.
   assert.ok(staticFile('/')?.endsWith('index.html') && staticFile('/data/topic/T01.json') && staticFile('/v3.js'));
+  for (const p of ['/favicon.ico', '/favicon.svg', '/site.webmanifest', '/brand/logo-header-on-dark.svg']) assert.ok(staticFile(p), p);
   for (const p of ['/../package.json', '/data/../../package.json', '/.env', '/data/.x.json', '//etc/passwd', '/a%2e%2e/b.json', '/trackva.db', '', '/data/'])
     assert.equal(staticFile(p), null, p);
   assert.ok(isPage('/us-va') && isPage('/us-va/member/va-member-S0102/money') && isPage('/us-va/politicians/'));
