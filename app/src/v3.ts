@@ -7,7 +7,7 @@ import { h, flat, likeness, photoCredit, db, get, entry, load, news, newsList, u
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
 import { money as moneyWeb, funderPage } from './v3money.js';
 import { ACTS, billsBy, type ActKind, type OfficeDTO } from './v3office.js';
-import { latest, politiciansOf, standing, statewideNow, type Run, type SeatDTO, type Standing } from './v3people.js';
+import { latest, politiciansOf, standing, statewideNow, shareFrom, type Run, type SeatDTO, type Sources, type Standing } from './v3people.js';
 import { prefs, readSettings, cutWords, reaches, allowed, RANGE, DEFAULTS, type Settings } from './v3settings.js';
 import { readStars, toggleStar, addList, toggleInList, dropList, listName, type Stars } from './v3stars.js';
 
@@ -230,7 +230,7 @@ function moneyView(f: Money): Kid {
 
 // ---- politicians ----
 /** One card of the list. `m`: their record of votes, for whoever sat in this session. */
-interface Listed { id: string; name: string; party: string; seat: 'Statewide' | Body; line: string; raised: number | null; now: Standing; m?: Member }
+interface Listed { id: string; name: string; party: string; seat: 'Statewide' | Body; line: string; raised: number | null; from: Sources | null; now: Standing; m?: Member }
 const loadSeats = (): Promise<SeatDTO[]> => get<SeatDTO[]>('v3-politicians').catch(() => []);
 const seatName = (r: { office: string; district: string }): string => r.office + (r.district ? ', district ' + r.district : '');
 const upFirst = (t: string): string => cap(t.replace(/ \(.*/, ''));
@@ -239,12 +239,12 @@ function everyone(seats: SeatDTO[]): Listed[] {
   const all = politiciansOf(seats), wide = statewideNow(seats), known = new Map(all.filter(p => p.member).map(p => [p.member, p]));
   const members = db.site.members.map((m): Listed => {
     const p = known.get(m.id), office = p && wide.get(p.id);
-    return office ? { id: m.id, name: m.name, party: m.party, seat: 'Statewide', line: office, raised: p.raised, now: 'office', m }
-      : { id: m.id, name: m.name, party: m.party, seat: m.body, line: (m.left ? 'Left the ' : '') + m.body + ' ' + m.district, raised: m.raised, now: !m.left ? 'office' : p ? standing(p, false) : 'other', m };
+    return office ? { id: m.id, name: m.name, party: m.party, seat: 'Statewide', line: office, raised: p.raised, from: p.from, now: 'office', m }
+      : { id: m.id, name: m.name, party: m.party, seat: m.body, line: (m.left ? 'Left the ' : '') + m.body + ' ' + m.district, raised: m.raised, from: m.kinds, now: !m.left ? 'office' : p ? standing(p, false) : 'other', m };
   });
   return [...members, ...all.filter(p => !db.member.has(p.member)).map((p): Listed => {
     const r = latest(p), office = wide.get(p.id);
-    return { id: p.id, name: p.name, party: p.party, seat: r.office === 'Delegate' ? 'House' : r.office === 'Senator' ? 'Senate' : 'Statewide', line: office || upFirst(r.result) + ': ' + seatName(r) + ', ' + r.cycle.slice(0, 4), raised: p.raised, now: standing(p, !!office) };
+    return { id: p.id, name: p.name, party: p.party, seat: r.office === 'Delegate' ? 'House' : r.office === 'Senator' ? 'Senate' : 'Statewide', line: office || upFirst(r.result) + ': ' + seatName(r) + ', ' + r.cycle.slice(0, 4), raised: p.raised, from: p.from, now: standing(p, !!office) };
   })];
 }
 const partyText = (party: string): string => party ? partyWord(party) : 'No party given';
@@ -252,15 +252,18 @@ const partyText = (party: string): string => party ? partyWord(party) : 'No part
 const ringOf = (party: string): string => ' p' + (/^[DR]$/.test(party) ? party : 'I');
 /** How often a member voted with the party; never rounded up to 100% for somebody who broke with it. */
 const withParty = (m: Member): string => m.breaks && m.breaks / m.compared < 0.005 ? 'over 99%' : pct(1 - m.breaks / m.compared);
-const politicianCard = (p: Listed): HTMLElement => h('a', { class: 'card', href: p.m ? memberHref(p.m) : politicianHref(p.id), 'data-text': p.name + ' ' + partyText(p.party) + ' ' + p.line + ' ' + p.seat },
+/** The orders of the list. `kind`: which giver the share is of, shown on each card while it is the order. */
+const SORTS: { id: string; text: string; kind?: 0 | 1 | 2 }[] = [{ id: 'raised', text: 'Most raised' }, { id: 'people', text: '% from people', kind: 0 }, { id: 'groups', text: '% from organisations', kind: 1 },
+  { id: 'committees', text: '% from committees', kind: 2 }, { id: 'breaks', text: 'Broke with party most' }, { id: 'name', text: 'Last name' }];
+const politicianCard = (p: Listed, kind?: 0 | 1 | 2): HTMLElement => { const got = kind == null ? -1 : shareFrom(p.from, kind); return h('a', { class: 'card', href: pageOf(p.id), 'data-text': p.name + ' ' + partyText(p.party) + ' ' + p.line + ' ' + p.seat },
   p.m ? face(p.m, { link: false }) : h('span', { class: 'face' + ringOf(p.party), role: 'img', 'aria-label': p.name }, likeness(p)), h('span', null, h('b', null, p.name), h('small', null, partyText(p.party) + ' · ' + p.line)),
-  h('span', { class: 'stats mono' }, h('span', null, p.raised == null ? 'no money matched' : usdK(p.raised)), p.m?.compared ? h('span', null, withParty(p.m) + ' with party') : null));
+  h('span', { class: 'stats mono' }, h('span', null, p.raised == null ? 'no money matched' : usdK(p.raised)), kind != null ? got < 0 ? null : h('span', null, pct(got) + ' from ' + ['people', 'organisations', 'committees'][kind]) : p.m?.compared ? h('span', null, withParty(p.m) + ' with party') : null)); };
 const peopleState = { show: 'office' as 'office' | 'lost' | 'all', sort: 'raised', seat: 'All' as 'All' | Listed['seat'] };
 async function politicians(): Promise<View> {
-  const st = peopleState, all = everyone(await loadSeats());
+  const st = peopleState, all = everyone(await loadSeats()), sort = SORTS.find(s => s.id === st.sort)!;
   const last = (p: Listed): string => p.name.replace(/,.*$/, '').replace(/ (Jr|Sr|I{2,3}|IV)\.?$/i, '').split(' ').pop()!, share = (p: Listed): number => p.m?.compared ? p.m.breaks / p.m.compared : -1;
   const order: Record<string, (a: Listed, b: Listed) => number> = { name: (a, b) => last(a).localeCompare(last(b)) || a.name.localeCompare(b.name), raised: (a, b) => (b.raised || 0) - (a.raised || 0), breaks: (a, b) => share(b) - share(a) };
-  const shown = all.filter(p => st.show === 'all' || p.now === st.show), cards = shown.filter(p => st.seat === 'All' || p.seat === st.seat).sort(order[st.sort]).map(politicianCard), n = (now: Standing): string => num(all.filter(p => p.now === now).length);
+  const shown = all.filter(p => st.show === 'all' || p.now === st.show), cards = shown.filter(p => st.seat === 'All' || p.seat === st.seat).sort(sort.kind == null ? order[st.sort] : (a, b) => shareFrom(b.from, sort.kind!) - shareFrom(a.from, sort.kind!) || order.raised(a, b)).map(p => politicianCard(p, sort.kind)), n = (now: Standing): string => num(all.filter(p => p.now === now).length);
   const lede = { office: 'Everyone in office now: the General Assembly and the statewide offices.',
     lost: 'People who hold none of these offices and lost the latest election we have a result for.',
     all: 'Everyone in office, everyone defeated, and those who left office or opened a campaign committee with no result found by us.' }[st.show];
@@ -269,7 +272,7 @@ async function politicians(): Promise<View> {
     h('div', { class: 'toolbar' }, filterBox('Find a politician', () => cards),
       seg('Politicians shown', [['office', 'In office ' + n('office')], ['lost', 'Defeated ' + n('lost')], ['all', 'Everyone ' + num(all.length)]], st.show, v => { st.show = v; route(); }),
       seg('Office', [['All', 'All offices'], ['Statewide', 'Statewide'], ['House', 'House'], ['Senate', 'Senate']], st.seat, v => { st.seat = v; route(); }),
-      seg('Order', [['raised', 'Most raised'], ['name', 'Last name'], ['breaks', 'Broke with party most']], st.sort, v => { st.sort = v; route(); })),
+      h('label', { class: 'pick' }, h('span', { class: 'hide' }, 'Sort by'), h('select', { id: 'sort-by', onchange: (e: Event) => { st.sort = (e.target as HTMLSelectElement).value; refocus = 'sort-by'; route(); } }, SORTS.map(s => h('option', { value: s.id, selected: s.id === st.sort }, s.text))))),
     cards.length ? h('div', { class: 'cards' }, cards) : h('p', { class: 'blank' }, 'Nobody here matches.'),
     h('p', { class: 'source' }, '“With party” counts the final votes where ' + cutWords(prefs.now.cut) + ' of the member\'s party voted one way. You can change that share in Settings.'),
     st.show === 'office' ? null : h('p', { class: 'source' }, 'Results are the Department of Elections\' official results, 2023 onward; each person\'s page links to theirs. "Not on a ballot found by us" means a committee was opened but no ballot for that seat that year carries the name. Office, district and party come from the committee\'s reports. Somebody who filed under two slightly different names is listed twice until that is settled.')] };

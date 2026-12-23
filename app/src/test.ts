@@ -6,7 +6,7 @@ import { countAt, cutWords, DEFAULTS, reaches, readSettings } from './v3settings
 import { checkAnswer, Item } from './decide';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
-import { latest, partyOf, politiciansOf, standing, statewideNow, SeatDTO } from './v3people';
+import { latest, partyOf, politiciansOf, standing, shareFrom, statewideNow, SeatDTO } from './v3people';
 import { byName, fitCell, nest, pack } from './v3flow';
 import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
 
@@ -56,9 +56,10 @@ import { readStars, toggleStar, addList, toggleInList, dropList } from './v3star
   assert.equal(fitCell([10, 10], { w: 200, h: 200 }, 0, () => 0), 40); assert.equal(fitCell([151], { w: 100, h: 50 }, 0, () => 0), 20);
 
   // Politicians: once each; in office beats a loss; the latest result decides, not a filing or an election still to come.
-  const ran = (id: string, result: string, member = ''): SeatDTO[3][0][2][0] => [id, id, 'D', member, result, null, '', null];
+  const ran = (id: string, result: string, member = ''): SeatDTO[3][0][2][0] => [id, id, 'D', member, result, null, '', null, null];
   const seats: SeatDTO[] = [['Governor', 'statewide', '', [['2025-11', 'general', [ran('g', 'won'), ran('x', 'lost')]], ['2021-11', 'general', [ran('old', 'won')]]]],
     ['Delegate', 'House', '1', [['2025-11', 'general', [ran('m', 'won', 'M1'), ran('out', 'lost')]], ['2023-11', 'general', [ran('out', 'won'), ran('m', 'lost', 'M1')]], ['2027-11', 'general', [ran('out', 'election not held yet'), ran('new', 'election not held yet')]]]]];
+  assert.deepEqual([shareFrom([60, 30, 10], 0), shareFrom([60, 30, 10], 2), shareFrom([0, 0, 0], 1), shareFrom(null, 1)], [0.6, 0.1, -1, -1]);
   const folk = new Map(politiciansOf(seats).map(p => [p.id, p])), stand = (id: string, holds = false) => standing(folk.get(id)!, holds);
   assert.deepEqual([...folk.keys()], ['g', 'x', 'old', 'm', 'out', 'new']); assert.deepEqual([...statewideNow(seats)], [['g', 'Governor']]);
   assert.deepEqual([stand('g', true), stand('x'), stand('x', true), stand('old'), stand('m'), stand('out'), stand('new')], ['office', 'lost', 'office', 'other', 'other', 'lost', 'other']);
