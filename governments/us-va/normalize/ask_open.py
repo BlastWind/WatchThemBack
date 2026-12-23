@@ -73,6 +73,34 @@ def new_topics(con):
             "They are worded to fit other governments too. Nothing is added without your answer. After it, two raters place the bills.", "items": items}
 
 
+def broad_topics(con):
+    """The broader drafts, each with the bills two raters agreed on. A draft nobody's bills reached is not asked about."""
+    rows, placed = read("data/axes/broad_topics/drafts.csv"), {}
+    for r in read("data/axes/broad_placements/placements.csv"):
+        placed.setdefault(r["topic_id"], []).extend(r["bills"].split())
+    add = options(("add", "Add it"), ("no", "Do not add it"), ("change", "Add it, reworded", "put your wording in the note"))
+    rows, machinery = [r for r in rows if len(placed.get(r["draft"], [])) >= 5], [r for r in rows if r["group"] == "machinery" and r["draft"] in placed]
+    reach = lambda which: len({b for r in which for b in placed[r["draft"]]})
+    broad = [r for r in rows if r["group"] == "broad"]
+    said = json.loads((W / "data/axes/broad_placements/summary.json").read_text())
+    routine = sum(n for k, n in said["verdicts"].items() if k.startswith("routine"))
+    items = [{"id": "rule_broad_topics", "lines": [line("Rule", f"{len(broad)} broad topics are proposed below. Two raters agreed that they take in {reach(broad):,} bills that are on no topic now."),
+              line("My suggestion", "Add them all. Where a narrower topic fits a bill, the bill stays on the narrower one.")],
+              "options": options(("all", "Add them all", "except those refused or reworded below"), ("picked", "Only the ones I pick"))},
+             {"id": "rule_machinery_topics", "lines": [line("Rule", f"{len(machinery)} more topics are about how government runs itself, such as whether a board is created or a report is required. They take in {reach(machinery):,} bills."),
+              line("Why ask", "They have two ends, but few voters would look for them.")],
+              "options": options(("all", "Add them as topics"), ("label", "Only a label", "Government housekeeping"), ("no", "Leave these bills on no topic"))},
+             {"id": "rule_routine_label", "lines": [line("Rule", f"The raters call {routine:,} bills routine business with no two ends: studies, namings, judges elected, town charters."),
+              line("My suggestion", "Give them a label, such as \"Routine: a study\", and list them apart. They would not count as topics.")],
+              "options": options(("label", "Label them"), ("no", "Leave them as they are"))}]
+    for r in sorted(rows, key=lambda r: -len(placed[r["draft"]])):
+        ids = placed[r["draft"]]
+        items.append({"id": "broadtopic_" + r["draft"], "lines": [line("Topic", r["question"], num=r["subject"]), line("End A", r["end_a"]), line("End B", r["end_b"]), line("Bills", f"{len(ids)} that two raters agreed on, such as:")]
+                      + bills(con, [ids[0], ids[len(ids) // 2]]), "options": add})
+    return {"order": 0.5, "title": "Broader topics", "about": "Questions wide enough to take in most of the bills that fit no topic. Two AI readers went through the bills of each committee; an agent merged what they found, and two more raters placed the bills. "
+            "Nothing is added without your answer.", "items": items}
+
+
 def people(con):
     root = LG.people(W)
     root = root if isinstance(root, dict) else dict(root)
@@ -143,7 +171,7 @@ def checks(con, reg):
 def main():
     con = sqlite3.connect(f"file:{W / 'app/trackva.db'}?mode=ro", uri=True)
     reg = {t["id"]: t for t in json.load(open(W / "data/registry/topics.json"))["topics"]}
-    sections = {"0-new-topics": new_topics(con), "1-topics": topics(con, reg), "2-people": people(con), "3-ballot": ballot(), "4-spending": spending(), "5-checks": checks(con, reg)}
+    sections = {"0-new-topics": new_topics(con), "0b-broad-topics": broad_topics(con), "1-topics": topics(con, reg), "2-people": people(con), "3-ballot": ballot(), "4-spending": spending(), "5-checks": checks(con, reg)}
     ids = [i["id"] for s in sections.values() for i in s["items"]]
     assert len(ids) == len(set(ids)) and all(re.fullmatch(r"[A-Za-z0-9_-]+", i) for i in ids)
     text = json.dumps(sections)

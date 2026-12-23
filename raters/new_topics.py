@@ -6,6 +6,8 @@
   final        proposals.csv: every proposal of either reader, with the bills behind it
   broad-prep   every bill and resolution still on no topic, by the committee it was first sent to, for two readers who find broader topics -> data/axes/broad_topics/work/
   broad-final  broad_topics/proposals.csv and answers.csv (what each reader said of each bill)
+  place-prep   every unplaced bill against the topics and all drafts, for two raters -> data/axes/broad_placements/work/
+  place-final  broad_placements/placements.csv, verdicts.csv (one line a bill) and summary.json: how much the drafts would take in
 Between them: python3 -I raters/run_claude.py data/axes/<amendments|new_topics>/spec.json 6 haiku
 
 A proposal is not a topic. Its wording goes to the user first (AGENTS.md)."""
@@ -19,6 +21,7 @@ import place_bills as P  # noqa: E402
 from build_partB import clean, norm, read_csv  # noqa: E402
 
 A, N, B = W / "data/axes/amendments", W / "data/axes/new_topics", W / "data/axes/broad_topics"
+C = W / "data/axes/broad_placements"
 KNOWN, SIZE, TEXT = 25, 135, 360
 
 
@@ -143,10 +146,18 @@ def final():
 
 
 DRAFTS = [N / "drafts.csv"]  # proposed and not yet ruled on: a reader sees them, so nothing is proposed twice
+BLOCKED = "Your IT Admin has blocked this request"
+
+
+def drafts():
+    """Every topic proposed and not yet ruled on."""
+    return [r for f in (N / "drafts.csv", B / "drafts.csv") for r in csv.DictReader(open(f, encoding="utf-8"))]
+
+
 ROUTINE = ("appointment", "honor", "study", "procedure", "budget", "charter", "one-person", "wording")
 
 
-def unplaced():
+def unplaced(drafted_too=False):
     """Every bill and resolution on no topic: [{title, summary, bills, area}], one per distinct text, by the committee it was first sent to."""
     con = sqlite3.connect(f"file:{W / 'app/trackva.db'}?mode=ro", uri=True)
     texts = {}
@@ -158,7 +169,7 @@ def unplaced():
         sent.setdefault(b, name)
     seen = {}
     for i, n, s, t in con.execute("SELECT id, number, session, title_raw FROM bill WHERE id NOT IN (SELECT bill_id FROM assignment) ORDER BY id"):
-        if i[3:] not in drafted:
+        if drafted_too or i[3:] not in drafted:
             x = texts.get((s, n)) or texts.get(("20231" if s == "20221" else s, n)) or ""
             seen.setdefault((t.lower(), x.lower()), {"title": clean(t), "summary": x[:300], "bills": [], "area": sent.get(i, "")})["bills"].append(i[3:])
     return sorted(seen.values(), key=lambda r: (r["area"].split()[0] if r["area"] else "~", r["area"], r["title"].lower()))
@@ -178,7 +189,11 @@ def broad_final():
     for n in range(1, json.loads((B / "spec.json").read_text())["batches"] + 1):
         want = {json.loads(x)["item"] for x in open(B / f"work/batch_{n:03d}.jsonl", encoding="utf-8")}
         for r in (1, 2):
-            d = json.loads((B / f"rater_{r}/batch_{n:03d}.json").read_text())
+            path = B / f"rater_{r}/batch_{n:03d}.json"
+            if not path.exists():  # a batch the administrator blocked: the other reader's answers stand alone
+                print("no answers from reader", r, "for batch", n)
+                continue
+            d = json.loads(path.read_text())
             said = {i: str(a) for i, a in d["bills"].items() if i in want}
             missing += len(want - set(said))
             for q in d["questions"]:
@@ -191,5 +206,59 @@ def broad_final():
     print(len(rows), "proposals; not answered:", missing, collections.Counter("new" if "-N" in a["answer"] else a["answer"] if a["answer"] in (*ROUTINE, "none") else "existing topic" for a in answers))
 
 
+def place_prep():
+    """Every unplaced bill but those of a batch the administrator blocked, for two raters who see the drafts among the topics."""
+    done, held = json.loads((B / "work/key.json").read_text()), set()
+    for log in sorted((B / "work").glob("log_*.txt")):
+        if BLOCKED in log.read_text():
+            held |= {b for x in open(B / f"work/batch_{log.stem[-3:]}.jsonl", encoding="utf-8") for b in done[json.loads(x)["item"]]["bills"]}
+    pool = unplaced(True)
+    items = [dict(r, item=f"p{i:04d}") for i, r in enumerate((r for r in pool if not held & set(r["bills"])), 1)]
+    batches(C, items, 170, "every unplaced bill against the topics and the drafts")
+    with open(C / "work/topics_2.txt", "a", encoding="utf-8") as f:
+        f.writelines(f"{r['draft']} | {r['question']} | A: {r['end_a']} | B: {r['end_b']}\n" for r in drafts())
+    (C / "work/key.json").write_text(json.dumps({r["item"]: {k: r[k] for k in ("bills", "title", "area")} for r in items}))
+    P.write(C / "held_out.csv", ["bill"], [{"bill": b} for b in sorted(held)])
+    print(sum(len(r["bills"]) for r in items), "bills;", len(held), "held out")
+
+
+def place_final():
+    P.OUT, key = C, json.loads((C / "work/key.json").read_text())
+    live = {t["id"] for t in json.loads((W / "data/registry/topics.json").read_text())["topics"] if t["status"] != "merged"} | {r["draft"] for r in drafts()}
+    said, bad, why = ({}, {}), collections.Counter(), ({}, {})
+    for n in range(1, json.loads((C / "spec.json").read_text())["batches"] + 1):
+        for r in (1, 2):
+            if not (C / f"rater_{r}/batch_{n:03d}.csv").exists():
+                print("no answers from rater", r, "for batch", n)
+                continue
+            got, wrong = P.check(r, f"{n:03d}", live)
+            said[r - 1].update(got)
+            bad.update(wrong)
+            why[r - 1].update({x["item"]: (x.get("reason") or "").strip() for x in read_csv(C / f"rater_{r}/batch_{n:03d}.csv") if not (x.get("topic_id") or "").strip()})
+    rows, state = [], []
+    for i, k in key.items():
+        a, b = said[0].get(i), said[1].get(i)
+        if a is None or b is None:
+            verdict = "not answered by both"
+        elif agreed := P.both(a, b):
+            verdict = "placed"
+            rows += [{"item": i, "bills": " ".join(k["bills"]), "topic_id": t, "end": e, "centrality": c, "reason": why_} for t, (e, c, why_) in agreed.items()]
+        elif a and b:
+            verdict = "same topic, other end" if set(a) & set(b) else "different topics"
+        elif a or b:
+            verdict = "one rater only"
+        else:
+            x, y = why[0].get(i, ""), why[1].get(i, "")
+            verdict = "routine: " + x if x == y and x in ROUTINE else "routine, kind disputed" if x in ROUTINE and y in ROUTINE else "none"
+        state.append({"item": i, "bills": " ".join(k["bills"]), "count": len(k["bills"]), "title": k["title"], "verdict": verdict, "rater_1": " ".join(a or {}) or why[0].get(i, ""), "rater_2": " ".join(b or {}) or why[1].get(i, "")})
+    P.write(C / "placements.csv", list(rows[0]), rows)
+    P.write(C / "verdicts.csv", list(state[0]), state)
+    total = collections.Counter()
+    for r in state:
+        total[r["verdict"]] += r["count"]
+    (C / "summary.json").write_text(json.dumps({"bills": sum(total.values()), "verdicts": dict(total.most_common()), "bad_lines": dict(bad)}, indent=1) + "\n")
+    print((C / "summary.json").read_text())
+
+
 if __name__ == "__main__":
-    {"broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()
+    {"place-prep": place_prep, "place-final": place_final, "broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()

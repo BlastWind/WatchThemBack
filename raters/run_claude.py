@@ -13,6 +13,7 @@ from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
 TOOLS = "Read,Write,WebSearch,WebFetch"
+BLOCKED = "Your IT Admin has blocked this request"
 
 
 def out_of(prompt, ext="csv"):
@@ -36,6 +37,9 @@ def run(prompt, model, tools=None, ext="csv"):
     out = out_of(prompt, ext)
     if out.exists():
         return f"skip {out.name}"
+    log = prompt.parent / f"log_{prompt.stem[7:]}.txt"
+    if log.exists() and BLOCKED in log.read_text():  # an administrator's refusal is an answer: never sent again
+        return f"BLOCKED by the administrator, not sent again: {prompt.stem}"
     out.parent.mkdir(parents=True, exist_ok=True)
     ask = f"Your whole task is in this file; follow it exactly: {prompt}"
     try:
