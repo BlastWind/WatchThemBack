@@ -6,6 +6,7 @@ Every question left blank takes the default its page stated:
 - a donor and a committee, or two names: stay two separate entries;
 - an industry: none shown;
 - an extra claim: not published;
-- the 30 claims to hand-check: stay published as they are. **They were not checked by a person**, so there is no measured error rate, and none may be quoted.
+- the 30 claims to hand-check: stay published. **Accepted by the user as accurate, in chat, without opening them one by one** ("just say those are accurate for me", 2026-12-22).
+  That is an acceptance, not a check: there is still no measured error rate, and none may be quoted.
 
 A blank is never recorded as the user's answer. The page can be started again on the same folder (`app/decide/README.md`) and shows the answers given so far.
