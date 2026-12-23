@@ -152,6 +152,13 @@ function copyable(text: string, name: string): HTMLElement {
   return h('div', { class: 'code' }, button, h('pre', { tabindex: 0, 'aria-label': name }, text));
 }
 
+// ---- what comes next: the first is done, the others are plans and are worded as plans ----
+const ROADMAP: [status: string, heading: string, text: string][] = [
+  ['Done', 'A method an AI agent can repeat', 'We wrote down every step, so an agent can take one government, collect its records, prepare the data and the charts, and report what is missing. Virginia is the first government we have run it on.'],
+  ['Next', 'Updates that run by themselves', 'The agent will run on a schedule and pick up new votes, donations and news without anyone starting it. For that we need enough computing power to keep it going.'],
+  ['After that', 'Comments from citizens and journalists', 'People will be able to comment on what they find here, add what they know and point out what we got wrong.'],
+];
+
 const band = (id: string, heading: string, lede: Kid, ...kids: Kid[]): HTMLElement => h('section', { id, class: 'band ' + id }, h('header', null, h('h2', null, heading), h('p', null, lede)), kids);
 const step = (heading: string, ...text: Kid[]): HTMLElement => h('li', null, h('h3', null, heading), text.map(t => typeof t === 'string' ? h('p', null, t) : t));
 
@@ -195,5 +202,7 @@ export async function home(govs: Gov[]): Promise<View> {
         step('Get the project', h('p', null, 'You need ', out('https://claude.com/claude-code', 'Claude Code'), ' and a plan or API credit that pays for its tokens. This downloads the repository and starts the agent inside it.'), copyable(CLONE, 'the commands')),
         step('Tell it what you want to do', 'Paste this and keep one of the three choices. It makes the agent read the project\'s rules and ask you before it spends much.', copyable(PROMPT, 'the first message')),
         step('Send it back', h('p', null, 'Ask the agent to open a pull request with the instructions it used, its sources and its results. The maintainer reviews it before anything is published. ', out(REPO + '/pulls', 'See open pull requests')))),
-        video(VIDEOS.contribute)))) };
+        video(VIDEOS.contribute))),
+    band('roadmap', 'Roadmap', 'Where the project is today, and what we want to build next.', h('ol', { class: 'road' }, ROADMAP.map(([status, heading, text], i) =>
+      h('li', { class: i ? '' : 'done' }, h('span', { class: 'when' }, status), h('h3', null, heading), h('p', null, text)))))) };
 }
