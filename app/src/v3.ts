@@ -257,7 +257,7 @@ const SORTS: { id: string; text: string; kind?: 0 | 1 | 2 }[] = [{ id: 'raised',
   { id: 'committees', text: '% from committees', kind: 2 }, { id: 'breaks', text: 'Broke with party most' }, { id: 'name', text: 'Last name' }];
 const politicianCard = (p: Listed, kind?: 0 | 1 | 2): HTMLElement => { const got = kind == null ? -1 : shareFrom(p.from, kind); return h('a', { class: 'card', href: pageOf(p.id), 'data-text': p.name + ' ' + partyText(p.party) + ' ' + p.line + ' ' + p.seat },
   p.m ? face(p.m, { link: false }) : h('span', { class: 'face' + ringOf(p.party), role: 'img', 'aria-label': p.name }, likeness(p)), h('span', null, h('b', null, p.name), h('small', null, partyText(p.party) + ' · ' + p.line)),
-  h('span', { class: 'stats mono' }, h('span', null, p.raised == null ? 'no money matched' : usdK(p.raised)), kind != null ? got < 0 ? null : h('span', null, pct(got) + ' from ' + ['people', 'organisations', 'committees'][kind]) : p.m?.compared ? h('span', null, withParty(p.m) + ' with party') : null)); };
+  h('span', { class: 'stats mono' }, h('span', null, p.raised == null ? 'no money matched' : usdK(p.raised)), kind != null ? got < 0 ? null : h('span', null, pct(got), h('span', { class: 'hide' }, ' from ' + ['people', 'organisations', 'committees'][kind])) : p.m?.compared ? h('span', null, withParty(p.m) + ' with party') : null)); };
 const peopleState = { show: 'office' as 'office' | 'lost' | 'all', sort: 'raised', seat: 'All' as 'All' | Listed['seat'] };
 async function politicians(): Promise<View> {
   const st = peopleState, all = everyone(await loadSeats()), sort = SORTS.find(s => s.id === st.sort)!;
