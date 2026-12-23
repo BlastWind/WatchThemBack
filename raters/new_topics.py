@@ -8,6 +8,8 @@
   broad-final  broad_topics/proposals.csv and answers.csv (what each reader said of each bill)
   place-prep   every unplaced bill against the topics and all drafts, for two raters -> data/axes/broad_placements/work/
   place-final  broad_placements/placements.csv, verdicts.csv (one line a bill) and summary.json: how much the drafts would take in
+  coverage     both rounds together: broad_topics/placements.csv and coverage.json
+  place-prep-2, place-final-2  the same for the bills round one left open, with two fresh raters -> data/axes/broad_placements_2/
 Between them: python3 -I raters/run_claude.py data/axes/<amendments|new_topics>/spec.json 6 haiku
 
 A proposal is not a topic. Its wording goes to the user first (AGENTS.md)."""
@@ -21,7 +23,7 @@ import place_bills as P  # noqa: E402
 from build_partB import clean, norm, read_csv  # noqa: E402
 
 A, N, B = W / "data/axes/amendments", W / "data/axes/new_topics", W / "data/axes/broad_topics"
-C = W / "data/axes/broad_placements"
+C, C2 = W / "data/axes/broad_placements", W / "data/axes/broad_placements_2"  # the second round holds the bills the first left open
 KNOWN, SIZE, TEXT = 25, 135, 360
 
 
@@ -146,6 +148,7 @@ def final():
 
 
 DRAFTS = [N / "drafts.csv"]  # proposed and not yet ruled on: a reader sees them, so nothing is proposed twice
+FEWEST = 5  # a broad draft fewer bills than this reach is not put to the user
 BLOCKED = "Your IT Admin has blocked this request"
 
 
@@ -154,7 +157,7 @@ def drafts():
     return [r for f in (N / "drafts.csv", B / "drafts.csv") for r in csv.DictReader(open(f, encoding="utf-8"))]
 
 
-ROUTINE = ("appointment", "honor", "study", "procedure", "budget", "charter", "one-person", "wording")
+ROUTINE = ("appointment", "honor", "study", "procedure", "budget", "charter", "one-person", "wording", "statement")
 
 
 def unplaced(drafted_too=False):
@@ -222,7 +225,17 @@ def place_prep():
     print(sum(len(r["bills"]) for r in items), "bills;", len(held), "held out")
 
 
-def place_final():
+def place_prep_2():
+    key = json.loads((C / "work/key.json").read_text())
+    text = {r["item"]: r["summary"] for f in sorted((C / "work").glob("batch_*.jsonl")) for r in map(json.loads, open(f, encoding="utf-8"))}
+    items = [{"item": r["item"], "summary": text[r["item"]], **key[r["item"]]} for r in read_csv(C / "verdicts.csv") if r["verdict"] != "placed" and not r["verdict"].startswith("routine: ")]
+    batches(C2, items, 125, "second round: the bills the first left open")
+    with open(C2 / "work/topics_2.txt", "a", encoding="utf-8") as f:
+        f.writelines(f"{r['draft']} | {r['question']} | A: {r['end_a']} | B: {r['end_b']}\n" for r in drafts())
+    (C2 / "work/key.json").write_text(json.dumps({r["item"]: key[r["item"]] for r in items}))
+
+
+def place_final(C=C):
     P.OUT, key = C, json.loads((C / "work/key.json").read_text())
     live = {t["id"] for t in json.loads((W / "data/registry/topics.json").read_text())["topics"] if t["status"] != "merged"} | {r["draft"] for r in drafts()}
     said, bad, why = ({}, {}), collections.Counter(), ({}, {})
@@ -260,5 +273,31 @@ def place_final():
     print((C / "summary.json").read_text())
 
 
+def coverage():
+    """Both rounds as one: broad_topics/placements.csv, and coverage.json, which counts a bill as placed only on a topic we have or one worth asking about."""
+    first, second = [read_csv(c / "verdicts.csv") for c in (C, C2)]
+    later = {r["item"] for r in second}
+    state = [r for r in first if r["item"] not in later] + second
+    rows = read_csv(C / "placements.csv") + read_csv(C2 / "placements.csv")  # round two holds only bills round one did not place
+    size, group = collections.Counter(), {r["draft"]: r.get("group", "narrow") for r in drafts()}
+    for r in rows:
+        size[r["topic_id"]] += len(r["bills"].split())
+    kept = {t for t, n in size.items() if n >= FEWEST or group.get(t, "") != "broad"}
+    on = collections.defaultdict(set)
+    for r in rows:
+        if r["topic_id"] in kept:
+            on[r["item"]].add(group.get(r["topic_id"], "have"))
+    count = lambda test: sum(int(r["count"]) for r in state if test(r))
+    routine = lambda r: r["verdict"].startswith("routine")
+    out = {"unplaced_bills": count(lambda r: True) + len(read_csv(C / "held_out.csv")), "held_out": len(read_csv(C / "held_out.csv")), "judged": count(lambda r: True),
+           "placed": count(lambda r: on[r["item"]]), "placed_only_on_housekeeping": count(lambda r: on[r["item"]] == {"machinery"}),
+           "routine": count(routine), "both_raters_say_a_topic_fits_but_not_which": count(lambda r: not on[r["item"]] and r["verdict"] in ("different topics", "same topic, other end", "placed")),
+           "one_rater_only": count(lambda r: r["verdict"] == "one rater only"), "neither": count(lambda r: r["verdict"] == "none")}
+    assert out["judged"] == sum(out[k] for k in ("placed", "routine", "both_raters_say_a_topic_fits_but_not_which", "one_rater_only", "neither"))
+    (B / "coverage.json").write_text(json.dumps(out, indent=1) + "\n")
+    P.write(B / "placements.csv", list(rows[0]), [r for r in rows if r["topic_id"] in kept])
+    print(json.dumps(out, indent=1), "dropped for too few bills:", sorted(d for d, g in group.items() if g == "broad" and d not in kept))
+
+
 if __name__ == "__main__":
-    {"place-prep": place_prep, "place-final": place_final, "broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()
+    {"place-prep": place_prep, "place-final": place_final, "place-prep-2": place_prep_2, "coverage": coverage, "place-final-2": lambda: place_final(C2), "broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()

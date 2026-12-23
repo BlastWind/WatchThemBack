@@ -74,31 +74,29 @@ def new_topics(con):
 
 
 def broad_topics(con):
-    """The broader drafts, each with the bills two raters agreed on. A draft nobody's bills reached is not asked about."""
-    rows, placed = read("data/axes/broad_topics/drafts.csv"), {}
-    for r in read("data/axes/broad_placements/placements.csv"):
+    """The broader drafts, each with the bills two raters agreed on. A draft too few bills reached is not asked about."""
+    placed, far = {}, json.loads((W / "data/axes/broad_topics/coverage.json").read_text())
+    for r in read("data/axes/broad_topics/placements.csv"):
         placed.setdefault(r["topic_id"], []).extend(r["bills"].split())
-    add = options(("add", "Add it"), ("no", "Do not add it"), ("change", "Add it, reworded", "put your wording in the note"))
-    rows, machinery = [r for r in rows if len(placed.get(r["draft"], [])) >= 5], [r for r in rows if r["group"] == "machinery" and r["draft"] in placed]
+    rows = sorted((r for r in read("data/axes/broad_topics/drafts.csv") if r["draft"] in placed), key=lambda r: -len(placed[r["draft"]]))
+    broad, house = [r for r in rows if r["group"] == "broad"], [r for r in rows if r["group"] == "machinery"]
     reach = lambda which: len({b for r in which for b in placed[r["draft"]]})
-    broad = [r for r in rows if r["group"] == "broad"]
-    said = json.loads((W / "data/axes/broad_placements/summary.json").read_text())
-    routine = sum(n for k, n in said["verdicts"].items() if k.startswith("routine"))
-    items = [{"id": "rule_broad_topics", "lines": [line("Rule", f"{len(broad)} broad topics are proposed below. Two raters agreed that they take in {reach(broad):,} bills that are on no topic now."),
-              line("My suggestion", "Add them all. Where a narrower topic fits a bill, the bill stays on the narrower one.")],
+    add = options(("add", "Add it"), ("no", "Do not add it"), ("change", "Add it, reworded", "put your wording in the note"))
+    rules = [{"id": "rule_broad_topics", "lines": [line("Rule", f"{len(broad)} broad topics are proposed below. Two raters agreed that they take in {reach(broad):,} bills that are on no topic now."),
+              line("My suggestion", "Add them all. Where a narrower topic fits a bill, the bill goes on the narrower one.")],
               "options": options(("all", "Add them all", "except those refused or reworded below"), ("picked", "Only the ones I pick"))},
-             {"id": "rule_machinery_topics", "lines": [line("Rule", f"{len(machinery)} more topics are about how government runs itself, such as whether a board is created or a report is required. They take in {reach(machinery):,} bills."),
-              line("Why ask", "They have two ends, but few voters would look for them.")],
-              "options": options(("all", "Add them as topics"), ("label", "Only a label", "Government housekeeping"), ("no", "Leave these bills on no topic"))},
-             {"id": "rule_routine_label", "lines": [line("Rule", f"The raters call {routine:,} bills routine business with no two ends: studies, namings, judges elected, town charters."),
-              line("My suggestion", "Give them a label, such as \"Routine: a study\", and list them apart. They would not count as topics.")],
-              "options": options(("label", "Label them"), ("no", "Leave them as they are"))}]
-    for r in sorted(rows, key=lambda r: -len(placed[r["draft"]])):
-        ids = placed[r["draft"]]
-        items.append({"id": "broadtopic_" + r["draft"], "lines": [line("Topic", r["question"], num=r["subject"]), line("End A", r["end_a"]), line("End B", r["end_b"]), line("Bills", f"{len(ids)} that two raters agreed on, such as:")]
-                      + bills(con, [ids[0], ids[len(ids) // 2]]), "options": add})
-    return {"order": 0.5, "title": "Broader topics", "about": "Questions wide enough to take in most of the bills that fit no topic. Two AI readers went through the bills of each committee; an agent merged what they found, and two more raters placed the bills. "
-            "Nothing is added without your answer.", "items": items}
+             {"id": "rule_housekeeping_topics", "lines": [line("Rule", f"{len(house)} more topics, at the end of this list, are about how government runs itself: whether a board is created, who sits on it, what an agency must report. They take in {reach(house):,} bills, {far['placed_only_on_housekeeping']} of which fit nothing else."),
+              line("Why I ask", "They have two ends, so they are real topics, but few voters would look for them."), line("My suggestion", "Add them, under State government.")],
+              "options": options(("all", "Add them as topics"), ("label", "Only a label", "\"Government housekeeping\""), ("no", "Leave these bills on no topic"))},
+             {"id": "rule_routine_label", "lines": [line("Rule", f"The raters call {far['routine']:,} bills routine business with no two ends: studies ordered, roads and days named, judges elected, town charters."),
+              line("My suggestion", "Label each with its kind, such as \"Routine: study\", and list them apart from the topics.")],
+              "options": options(("label", "Label them"), ("no", "Leave them as they are"))},
+             {"id": "rule_broad_disputes", "lines": [line("Rule", f"On {far['both_raters_say_a_topic_fits_but_not_which']} bills both raters found a topic, but not the same topic or not the same end."),
+              line("My suggestion", "A third rater picks between the two, and the bill is marked as decided that way.")],
+              "options": options(("third", "A third rater decides"), ("off", "Leave them on no topic"))}]
+    ask = lambda r, ids: {"id": "broadtopic_" + r["draft"], "lines": [line("Topic", r["question"], num=r["subject"]), line("End A", r["end_a"]), line("End B", r["end_b"]), line("Bills", f"{len(ids)} that two raters agreed on, such as:")] + bills(con, [ids[0], ids[len(ids) // 2]]), "options": add}
+    return {"order": 0.5, "title": "Broader topics", "about": "Questions wide enough to take in most of the bills that fit no topic. Two AI readers went through each committee's bills, an agent merged and worded what they found, and other raters placed the bills. "
+            "Nothing is added without your answer.", "items": rules + [ask(r, placed[r["draft"]]) for r in broad + house]}
 
 
 def people(con):

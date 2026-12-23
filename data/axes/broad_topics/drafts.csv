@@ -61,7 +61,7 @@ w059,broad,health-care,What health insurance must cover and how plans must treat
 w060,broad,health-care,"How health workers are trained, recruited and kept","Adds money, a program or an incentive","Reduces money, a program or an incentive"
 w061,broad,health-care,What Medicaid covers and pays,Covers or pays more,Covers or pays less
 w062,broad,health-care,"How deaths, burials and remains are handled",Adds a duty or a limit,Removes a duty or a limit
-w063,broad,higher-ed,How much the state directs what colleges teach and how they run,Adds a state rule or duty,Leaves more to the college
+w063,broad,higher-ed,How much the state directs what colleges teach and how they are run,Adds a state rule or duty,Leaves more to the college
 w064,broad,higher-ed,What support and protection college students must be given,"Adds a service, right or policy","Removes a service, right or policy"
 w065,broad,higher-ed,"What students pay for college, and what aid they get",Lowers cost or adds aid,Raises cost or reduces aid
 w066,broad,housing,What landlords and tenants owe each other,Adds a protection for tenants,"Adds a protection for landlords, or removes one for tenants"
@@ -78,7 +78,7 @@ w076,broad,k12,"How school staff are hired, paid, licensed and dismissed","Adds 
 w077,broad,k12,"What student information schools must keep, share or protect",Requires more sharing or reporting,Limits sharing or reporting
 w078,broad,k12,"How much public money goes to schools, their buildings and meals",Adds or widens money,Reduces or narrows money
 w079,broad,labor,"What employers owe workers in pay, leave and safety",Adds a right or a duty,Removes a right or a duty
-w080,broad,labor,What a worker who is hurt or out of work is paid,"Pays more, or more people","Pays less, or fewer people"
+w080,broad,labor,"What a worker who is hurt or out of work is paid, and how a claim is handled","Pays more, or makes a claim easier","Pays less, or makes a claim harder"
 w081,broad,labor,How much public support job training gets,"Adds money, a program or an incentive","Reduces money, a program or an incentive"
 w082,broad,labor,"What pay, pension and benefits public employees get",Adds or widens them,Reduces or narrows them
 w083,broad,local-land-use,"What a locality may regulate, ban or charge for",Gives localities more power,Gives localities less power
@@ -99,7 +99,7 @@ w097,broad,state-government,"How the state saves, borrows and invests its money"
 w098,broad,state-government,What powers a governor or an agency has to act alone,Widens the power,"Limits the power, or adds a check"
 w099,broad,taxes,How much income tax people pay,"Lowers it, or adds a credit or deduction","Raises it, or removes a credit or deduction"
 w100,broad,taxes,How much tax businesses pay,"Lowers it, or adds a credit or exemption","Raises it, or removes a credit or exemption"
-w101,broad,taxes,"How much people pay in sales, fuel, lodging and other purchase taxes",Lowers or exempts,Raises or adds
+w101,broad,taxes,"How much tax is added to fuel, lodging, vehicles and other single purchases",Lowers or exempts,Raises or adds
 w102,broad,taxes,How much taxing power localities have,Gives localities more power or a new tax,"Limits local taxes, or requires an exemption"
 w103,broad,taxes,How firmly unpaid taxes and debts to government are collected,Adds a penalty or a way to collect,"Reduces a penalty, or gives relief or time"
 w104,broad,technology-privacy,"How personal data is collected, shared and protected",Adds a protection or a limit,"Removes a protection, or allows more use"
@@ -119,3 +119,19 @@ w117,machinery,state-government,"Who sits on a public board, and who chooses the
 w118,machinery,state-government,"What government agencies must report, count or publish",Adds a report or a data duty,Removes a report or a data duty
 w119,machinery,state-government,"Whether the state starts, funds or ends a program or grant","Starts, funds or widens one","Ends, cuts or narrows one"
 w120,machinery,state-government,What training the law requires of public employees and officials,Adds required training,Removes required training
+w121,broad,courts-civil,"Which court or judge hears a case, and when a ruling can be appealed",Widens a court's reach or the right to appeal,Narrows a court's reach or the right to appeal
+w122,broad,courts-civil,"How court clerks, courthouses and court records are run","Adds a duty, a service or access","Removes a duty, a service or access"
+w123,broad,courts-civil,"How debts, liens and property claims are recorded and enforced",Makes them easier to enforce,"Makes them harder to enforce, or protects more property"
+w124,broad,housing,How homeowner and condominium associations are run,Adds a duty or limit on the association or its manager,"Removes a duty or limit, or gives the association more power"
+w125,broad,state-government,How unclaimed property is held and returned,Adds a duty to report it or return it,Removes a duty to report it or return it
+w126,broad,k12,"When a child must attend school, and how attendance and school days are counted","Adds a day, hour or attendance rule","Removes one, or allows more absences, home or remote days"
+w127,broad,k12,"What student athletes may do, earn and be asked for",Allows athletes more,Limits athletes more
+w128,broad,state-government,"How the state hires, and who may hold a state job","Widens who may be hired, or drops a degree or test","Adds a requirement, check or preference"
+w129,broad,business-consumer,How groups that ask the public for donations are regulated,"Adds a registration, fee, report or limit","Removes a registration, fee, report or limit"
+w130,broad,taxes,"How sales, lodging and other local tax money is shared out",Sends more to localities,"Keeps more for the state, or limits its use"
+w131,broad,taxes,"How taxes are filed, collected and administered","Adds a filing, check or duty for the payer or seller","Removes one, or makes filing easier"
+w132,broad,civil-rights,"How the law defines sex and gender, and what follows from it","Defines them by sex at birth, or limits care or access by it","Recognizes gender identity, or widens care or access by it"
+w133,broad,health-care,"How restaurants, food makers and public places are kept safe and clean","Adds a rule, permit or inspection","Removes a rule, permit or inspection, or exempts someone"
+w134,broad,state-government,"How old buildings, cemeteries, museums and public history are kept","Adds a protection, duty or money","Removes a protection, duty or money"
+w135,broad,elections,"How candidates are nominated, listed and seated",Adds a requirement or an earlier deadline,Removes a requirement or allows more time
+w136,machinery,state-government,What duties and powers a state board or agency is given,Adds a duty or a power,Removes a duty or a power

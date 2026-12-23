@@ -1,0 +1,23 @@
+{
+ "bills": 4537,
+ "verdicts": {
+  "placed": 1942,
+  "none": 575,
+  "one rater only": 570,
+  "routine: study": 438,
+  "different topics": 437,
+  "routine: honor": 148,
+  "routine: appointment": 135,
+  "routine: charter": 73,
+  "routine: wording": 63,
+  "routine: procedure": 59,
+  "same topic, other end": 44,
+  "routine: budget": 34,
+  "routine: one-person": 10,
+  "routine, kind disputed": 9
+ },
+ "bad_lines": {
+  "bill not answered": 0,
+  "unusable line": 3
+ }
+}
