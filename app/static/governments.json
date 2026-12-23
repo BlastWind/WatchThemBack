@@ -10,7 +10,7 @@
       "session": "2023 to 2026 sessions",
       "money": "Jan 2012 – Dec 2026",
       "download": "https://github.com/BlastWind/WatchThemBack/releases/download/data/data-us-va.tar.gz",
-      "examples": { "bill": "HB1", "topic": "labor-01", "politician": "va-politician-c3c87d5feb", "funder": "funder-2035762271" }
+      "examples": { "bill": "HB1", "legislator": "va-member-H0173", "topic": "labor-01", "politician": "va-politician-c3c87d5feb", "funder": "funder-2035762271" }
     }
   ]
 }
