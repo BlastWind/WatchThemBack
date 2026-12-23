@@ -9,6 +9,7 @@ const STATIC = resolve(__dirname, '..', 'static');
 const TYPES: Record<string, string> = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2',
+  '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.webmanifest': 'application/manifest+json',
 };
 
 /** The file a URL path names inside app/static, or null. Only plain names: no dot files, no climbing out. */
@@ -25,7 +26,7 @@ export const isPage = (urlPath: string): boolean => /^(\/[^/.]+)+\/?$/.test(urlP
 function send(res: ServerResponse, status: number, body: Buffer | object, type = TYPES['.json']): void {
   const data = Buffer.isBuffer(body) ? body : Buffer.from(JSON.stringify(body));
   res.writeHead(status, {
-    'Content-Type': type, 'Content-Length': data.length, 'Content-Security-Policy': "default-src 'self'",
+    'Content-Type': type, 'Content-Length': data.length, 'Content-Security-Policy': "default-src 'self'; frame-src https://www.youtube-nocookie.com",
     'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'no-store',
   });
   res.end(data);

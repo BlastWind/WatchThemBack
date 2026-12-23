@@ -5,6 +5,7 @@ import { routineCards, routineName, routineHref, ROUTINE_ID, visit, missedNote, 
   memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, tallyBar, bar, track, statePill, tone, label, billRow,
   countBreaks, tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   crumbsOf as crumbs, type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
+import { about, govName, home, homeLinks } from './v3home.js';
 import { money as moneyWeb, funderPage } from './v3money.js';
 import { gapHref, transparency } from './v3transparency.js';
 import { ACTS, billsBy, type ActKind, type OfficeDTO } from './v3office.js';
@@ -421,21 +422,7 @@ async function topics(arg: string): Promise<View> {
     panel] };
 }
 
-// ---- governments ----
 let refocus = ''; // the id to put focus back on after a redraw
-/** 'Virginia State' */
-const govName = (g: Gov): string => g.name + ' ' + cap(g.level);
-function governments(): View {
-  const cards = govs.map(g => h('article', { class: 'box gov', 'data-text': g.name + ' ' + g.level + ' ' + (g.parent?.name || '') + ' ' + g.body },
-    h('header', null, h('span', null, link('/' + g.id, h('b', null, govName(g))), h('small', null, g.parent ? ' within ' + g.parent.name : ''))),
-    h('p', null, g.body), h('p', { class: 'sub' }, 'Votes: ' + g.session + '. Money: ' + g.money + '.'),
-    h('p', { class: 'govbar' }, out(g.download, icon('down'), 'Download data'))));
-  return { title: 'Governments', body: [
-    pageHead('Governments', 'Pick a government to see how its legislators voted and who funded them. Each is analysed on its own, and only the one you open is downloaded.'),
-    h('div', { class: 'toolbar' }, filterBox('Find a government', () => cards)),
-    h('div', { class: 'govs' }, cards),
-    h('p', { class: 'source' }, 'Downloads are the files this site shows for that government, as one .tar.gz from the project\'s GitHub releases.')] };
-}
 
 // ---- search ----
 const q = document.getElementById('q') as HTMLInputElement, results = document.getElementById('results')!;
@@ -531,19 +518,20 @@ function settingsMenu(): HTMLElement {
 document.addEventListener('click', e => { const m = document.getElementById('settings'); if (m && !m.contains(e.target as Node) && (e.target as Node).isConnected) m.removeAttribute('open'); });
 
 // ---- shell ----
-// Addresses: / lists the governments; /<government>/<page>/<id>/<tab> is a page of one government. The host answers each with index.html.
+// Addresses: / is the front page, with the governments, and /about says who we are (v3home.ts); /<government>/<page>/<id>/<tab> is a page of one government. The host answers each with index.html.
 // Until 2026-12-23 they began with '#/'; those still work.
 const app = document.getElementById('app')!, nav = document.getElementById('nav')!, search = document.getElementById('search')!, where = document.getElementById('where')!;
 const HOME: Record<string, string> = { '': '', money: '', funder: '', bill: 'topics', member: 'politicians', politicians: 'politicians', politician: 'politicians', committee: 'politicians', committees: 'politicians', ballot: 'topics', topic: 'topics', topics: 'topics', transparency: 'transparency' };
 /** Pages that were folded into others on 2026-12-22, and where their old addresses lead now. */
 const MOVED: Record<string, string> = { funders: '', paths: 'money', who: 'money', members: 'politicians', bills: 'topics' };
-let govs: Gov[] = [], turn = 0, last = '';
+let govs: Gov[] = [], turn = 0, last = '', drawn = ''; // drawn: the path of the page on screen
 const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, lede)) });
-/** The top bar: a government's views and search inside one, nothing but the brand on the list of governments. */
+const menu = settingsMenu();
+/** The top bar: a government's views and search inside one, who we are and the code everywhere else. */
 function topBar(gov: Gov | undefined, name: string): void {
-  nav.hidden = search.hidden = !gov;
+  nav.hidden = search.hidden = menu.hidden = !gov;
   for (const a of nav.querySelectorAll<HTMLAnchorElement>('a')) { a.href = govHref(a.dataset.p); a.setAttribute('aria-current', String(a.dataset.p === (HOME[name] ?? 'none'))); }
-  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, govName(gov))] : []));
+  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, govName(gov))] : [homeLinks(location.pathname.split('/')[1])]));
 }
 /** Show another address in place of this one: the reader's Back button skips the old one. */
 const moveTo = (href: string): Promise<void> => { history.replaceState(null, '', href); return route(); };
@@ -555,7 +543,8 @@ async function route(): Promise<void> {
   const gov = govs.find(x => x.id === g);
   let view: View, loaded = false;
   try {
-    if (!g) view = governments();
+    if (!g) view = await home(govs);
+    else if (g === 'about') view = about();
     else if (!gov) view = notFound(['No government with that id. ', link('/', 'See every government'), '.']);
     else {
       await load(gov.id);
@@ -572,13 +561,14 @@ async function route(): Promise<void> {
   topBar(gov, name);
   const page = g + '/' + name + '/' + arg;
   const same = last === page; // a tab or a filter of the same page: stay where the reader is
-  last = page;
+  last = page; drawn = location.pathname;
   const swap = (): void => {
     results.hidden = true;
     app.classList.toggle('wide', !!view.wide);
     app.replaceChildren(...flat(view.body));
     document.title = view.title + ' | WatchThemBack';
     if (!same) { scrollTo(0, 0); app.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true }); }
+    if (!same && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView(); // the part of the page a link names was not drawn yet when the browser looked for it
     if (refocus) { document.getElementById(refocus)?.focus(); refocus = ''; }
   };
   if ('startViewTransition' in document && !same && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap); else swap();
@@ -589,7 +579,7 @@ document.addEventListener('click', e => { // the site's own links change the pag
   e.preventDefault();
   if (a.pathname !== location.pathname) visit(a.pathname);
 });
-fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; search.after(settingsMenu());
-  addEventListener('popstate', () => { if (!location.hash || location.hash.startsWith('#/')) void route(); }); // any other # is a place on this page, such as 'Skip to the page'
+fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; search.after(menu);
+  addEventListener('popstate', () => { if (!location.hash || location.hash.startsWith('#/') || location.pathname !== drawn) void route(); }); // any other # is a place on this page, such as 'Skip to the page'
   void route(); },
   () => app.replaceChildren(h('header', { class: 'head' }, h('h1', null, 'The list of governments could not be loaded.'), h('p', { class: 'lede' }, 'Reload the page to try again.'))));

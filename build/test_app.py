@@ -344,6 +344,13 @@ _lo, _hi = one("SELECT MIN(date) || ' ' || MAX(date) FROM contribution").split()
 _month = lambda d: datetime.date.fromisoformat(d).strftime("%b %Y")
 _gov = next(g for g in json.loads((app / "static/governments.json").read_text())["governments"] if g["id"] == "us-va")
 assert _gov["money"] == f"{_month(_lo)} – {_month(_hi)}", _gov["money"]
+# The front page's examples are pages that exist, with votes, topics and news behind them.
+_x, _ex = lambda f: json.loads((server.OUT / f).read_text()), _gov["examples"]
+_gaps = re.findall(r"\{ record: '([^']+)'", (server.OUT.parents[2] / "src/v3home.ts").read_text(encoding="utf-8"))
+assert len(_gaps) == 4 and set(_gaps) <= {i for g in _x("v3-transparency.json")["gaps"] for i in g["items"]}, _gaps
+assert _ex["bill"] in {b[0] for b in _x("v3-bills.json")} and _ex["topic"] in {t["id"] for t in _x("topics.json")["topics"]}
+assert _x("v3/bill/" + _ex["bill"] + ".json")["rolls"] and _x("v3/bill/" + _ex["bill"] + ".json")["topics"]
+assert _x("news.json").get(_ex["politician"]) and _x("evidence.json")["funders"].get(_ex["funder"]), "an example with no news or no research"
 _years = json.loads((server.OUT / "v3-flows.json").read_text())["years"]
 assert _years == [str(y) for y in range(int(_lo[:4]), int(_hi[:4]) + 1)]
 for _y in _years:
