@@ -1,0 +1,58 @@
+item,topic_id,end,centrality,reason
+i02051,,none,,
+i02052,,none,,
+i02053,,none,,
+i02054,,none,,
+i02055,,none,,
+i02056,,none,,
+i02057,,none,,
+i02058,,none,,
+i02059,,none,,
+i02060,,none,,
+i02061,,none,,
+i02062,,none,,
+i02063,elections-05,A,main,"Bars list-maintenance use of data files that lack unique identifiers and requires an annual audit of list-maintenance data before registrations are cancelled"
+i02063,elections-07,A,secondary,"Places any proceeding challenging a voter's registration in the Richmond Circuit Court, limiting where challenges may be made"
+i02064,state-government-02,B,main,"Cuts the required break in service after retirement from six months to one month for teachers, bus drivers and police officers returning to work"
+i02065,behavioral-social-07,A,main,"Creates an employer child care matching fund and program that adds state funding for child care assistance"
+i02066,police-prisons-04,A,main,"Requires public bodies, including law enforcement, to run impact assessments, file annual reports and keep an inventory of the AI systems they use"
+i02067,firearms-10,A,main,"Requires a state-issued firearm purchaser license before any firearm sale, with application, safety course and revocation rules"
+i02067,firearms-05,A,secondary,"Bars issuing the purchaser license to anyone under 21, which raises the minimum age to buy a handgun"
+i02068,,none,,
+i02069,,none,,
+i02070,,none,,
+i02071,criminal-08,A,main,"Replaces automatic expungement and automatic sealing for marijuana and underage alcohol offenses with sealing and petition-based processes"
+i02072,alcohol-cannabis-gaming-05,B,main,"Allows mixed beverage carrier licences for financial institutions and their contractors operating airport passenger lounges"
+i02073,k12-20,A,main,"Applies the school-employee background check and fingerprinting requirement to applicants at the Virginia School for the Deaf and the Blind"
+i02074,,none,,
+i02075,T08,A,main,"Requires a public hearing, a site assessment and a second hearing before a locality approves a large data center"
+i02075,T12,A,secondary,"Requires the site assessment to address noise, light, water use and air emissions, with state standards and civil penalties"
+i02075,environment-14,A,secondary,"Requires review of water usage by large data centers in the site assessment"
+i02076,k12-15,A,main,"Requires each school division to provide an annual Internet safety education program to students in grades three through 12"
+i02077,ethics-transparency-01,A,main,"Requires campaign advertisements to name the three largest contributors and requires independent expenditure reports to be filed electronically"
+i02078,civil-rights-09,A,main,"Adds anti-Semitism to the state policy against discrimination in employment and public accommodations"
+i02078,criminal-21,A,main,"Raises the penalty for assault, battery and trespass when the victim is selected because of anti-Semitism"
+i02078,courts-civil-11,A,secondary,"Creates a civil action to recover damages for intimidation, violence or vandalism motivated by anti-Semitism"
+i02079,,none,,
+i02080,,none,,
+i02081,reproductive-07,A,main,"Directs the state to seek presumptive eligibility for pregnant individuals, letting qualified entities enroll them in medical assistance"
+i02082,police-prisons-05,B,main,"Permits law enforcement to use unmanned aircraft without a search warrant when surveying crime scenes, locating fleeing persons or observing large gatherings"
+i02083,professions-08,B,main,"Lets clinical psychologists fill school psychologist vacancies under a provisional license while working toward full licensure"
+i02084,transportation-20,B,main,"Adds mine rescue team vehicles to the emergency vehicles that may show warning lights and disregard certain traffic rules"
+i02085,technology-privacy-01,A,main,"Requires verifiable parental consent before collecting children's data, bars targeted advertising and data sales for minors, and defines a child as anyone under 18"
+i02086,T18,A,main,"Creates a grant program that funds 70 percent of non-utility costs for electric vehicle charging stations in distressed localities"
+i02087,transportation-01,A,main,"Lets any locality place photo speed monitoring devices in any location it deems necessary, not only school crossing and work zones"
+i02087,transportation-03,A,secondary,"Requires two warning signs for speed monitoring devices placed outside school crossing and work zones"
+i02088,,none,,
+i02089,,none,,
+i02090,,none,,
+i02091,,none,,
+i02092,,none,,
+i02093,health-care-15,B,main,"Directs the Board of Pharmacy to allow prescribing, dispensing and possession of COMP360 once it is FDA-approved and rescheduled"
+i02094,criminal-21,A,main,"Expands the predicate felonies for gang crimes to all felonies and increases penalties for gang crimes"
+i02095,reproductive-07,A,main,"Directs the Medicaid state plan to add payment for comprehensive dental care for pregnant women"
+i02096,alcohol-cannabis-gaming-09,A,main,"Imposes a 10 percent tax and a permit requirement on fantasy contests and narrows the definition of fantasy contest"
+i02097,business-consumer-17,B,main,"Extends a tow operator's lien to whole vehicle combinations and cargo and allows sale of other property subject to the lien"
+i02098,environment-10,B,main,"Lets a permit applicant buy wetland and stream mitigation credits from the locality where the site is located when credits are unavailable or too costly elsewhere"
+i02099,k12-09,B,main,"Counts data center revenue toward local required effort, which raises the local share and lowers state school funding"
+i02100,,none,,

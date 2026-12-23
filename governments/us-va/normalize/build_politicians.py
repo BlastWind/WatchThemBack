@@ -22,13 +22,15 @@ ledger says so (join_people.py proposes; possible_same_politician in the printou
 
 Run: python3 -I governments/us-va/normalize/build_politicians.py
 """
-import collections, hashlib, json, re, sqlite3, sys
+import collections, csv, hashlib, json, re, sqlite3, sys
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(W / "raters")]  # -I leaves the script's folder off the path
 import ledger as LG  # noqa: E402
+import lis  # noqa: E402
 import money_load as L  # noqa: E402
+import people as PE  # noqa: E402
 from offices_research import office  # noqa: E402
 
 DB = W / "app/trackva.db"
@@ -51,7 +53,7 @@ CREATE TABLE result (contest TEXT, date TEXT, stage TEXT, primary_party TEXT, of
                      votes INTEGER, contest_votes INTEGER, winner INTEGER, official INTEGER, source TEXT, winner_basis TEXT);
 """
 RESULTS = W / "data/samples/11_results/raw"
-HISTORY = W / "data/samples/06_bill_text/2026_csv/History.csv"
+TERMS = W / "governments/us-va/terms.csv"  # who held a statewide office from when to when, each with its page
 RESULTS_URL = "https://enr.elections.virginia.gov/results/public/virginia/elections/"
 SUFFIX = {"jr", "sr", "ii", "iii", "iv"}
 
@@ -168,6 +170,8 @@ def outcome(cand, office_id, cyc, results, last_date):
     """(result, votes, source) for one candidacy; see the module notes."""
     if cyc > last_date[:7]:
         return "election not held yet", None, ""
+    if cyc < min(r[1] for r in results)[:7]:  # the state's results site begins in 2023, and its older one refuses AI readers
+        return "result not found by us", None, ""
     here = [r for r in results if r[4] == office_id and r[1][:4] == cyc[:4] and r[1][:7] <= cyc]
     hit = [r for r in here if matches(cand, [x[5] for x in here if x[0] == r[0] and x[1] == r[1]]) == [r[5]]]
     if not hit:
@@ -202,22 +206,33 @@ assert governor_act("Approved by Governor - Chapter 7 (effective - see bill)") =
 assert governor_act("Governor's Action Deadline 11:59 p.m., April 13, 2026") is None and inauguration(2025) == "2026-01-17" and inauguration(2021) == "2022-01-15"
 
 
+def terms(con, as_listed=False, named=False):
+    """[(office, first day, politician id)], oldest first (or in the file's order): every holder of a statewide office in terms.csv. named: with the name terms.csv gives."""
+    won = {(o, inauguration(int(c[:4]))): p for o, p, c in con.execute("""SELECT o.name, c.politician_id, e.cycle FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id
+           WHERE o.body = 'statewide' AND c.result = 'won'""")}
+    out = []
+    for r in csv.DictReader(open(TERMS, encoding="utf-8", newline="")):
+        fitting = {p for p, n in con.execute("SELECT DISTINCT p.id, p.name FROM politician p JOIN candidacy c ON c.politician_id = p.id JOIN election e ON e.id = c.election_id WHERE e.office_id = ?",
+                                           ("us-va-office-" + STATEWIDE[r["office"]],)) if PE.fits(r["name"], n)}
+        who = {won[r["office"], r["from"]]} if (r["office"], r["from"]) in won else fitting  # results decide where we have them: a ballot may say Jay and a filing Jerrauld
+        assert len(who) == 1, ("a holder in terms.csv must be one politician we know", r["name"], who)
+        out.append((r["office"], r["from"], who.pop(), *([r["name"]] if named else [])))
+    assert {(o, d, p) for (o, d), p in won.items()} <= {t[:3] for t in out}, "terms.csv lacks a winner of our results, or gives another first day"
+    return out if as_listed else sorted(out, key=lambda t: t[1])
+
+
 def governor_actions(con):
-    """The governor's acts on this session's bills into governor_action, each tied to the governor then in office."""
-    terms = sorted((inauguration(int(c[:4])), p) for p, c in con.execute("""SELECT c.politician_id, e.cycle FROM candidacy c JOIN election e ON e.id = c.election_id
-                   WHERE e.office_id = 'us-va-office-governor' AND c.result = 'won'"""))
-    bills = {r[0] for r in con.execute("SELECT id FROM bill")}
+    """The governor's acts on every bill we hold into governor_action, each tied to the governor then in office."""
+    held = [t for t in terms(con) if t[0] == "Governor"]
     rows = []
-    import csv
-    for r in csv.DictReader(open(HISTORY, encoding="utf-8-sig", errors="replace", newline="")):  # LIS files are UTF-8
-        act = governor_act(re.sub(r"^[HS] ", "", r["History_description"]))
-        bid = f"va-20261-{r['Bill_id'].strip()}"
-        if act and bid in bills:
-            m, d, y = r["History_date"].split("/")
-            date = f"{y}-{int(m):02d}-{int(d):02d}"
-            holder = [p for start, p in terms if start <= date]
-            assert holder, ("no governor in our results took office before", date)
-            rows.append((bid, date, act[0], act[1], r["History_description"].strip(), holder[-1]))
+    for bid, b in lis.bills().items():
+        for day, line, *_ in b["lines"]:
+            if act := governor_act(re.sub(r"^[HSG] ", "", line)):
+                y, m, d = lis.iso_year(day)
+                date = f"{y}-{m:02d}-{d:02d}"
+                holder = [p for _, start, p in held if start <= date]
+                assert holder, ("no governor we know took office before", date)
+                rows.append((bid, date, act[0], act[1], line, holder[-1]))
     con.executemany("INSERT INTO governor_action VALUES (?,?,?,?,?,?)", rows)
     return collections.Counter(r[2] for r in rows)
 
@@ -251,7 +266,7 @@ def five(office_sought, committee_name):
 
 def build():
     reports = []
-    for f in sorted(RAW.glob("202[456]_[0-9][0-9]/Report.csv")):
+    for f in sorted(p / "Report.csv" for p in RAW.iterdir() if L.MONTHS.match(p.name)):
         for r in L.read_cols(f, COLS):
             if r and r["CommitteeType"].strip().lower().startswith("candidate") and office(r["OfficeSought"]) in ("Senator", "Delegate", "not named", *STATEWIDE):
                 reports.append(r)
@@ -269,7 +284,7 @@ def build():
     for r in reports:
         if L.district_no(r["District"]):
             any_district.setdefault((r["CommitteeCode"], r["ElectionCycle"].strip()), r["District"])
-    lis_name = dict(con.execute("SELECT id, name FROM names WHERE kind = 'legislator'"))  # a member is shown under the LIS name
+    lis_name = dict(con.execute("SELECT id, name FROM names WHERE kind = 'legislator' AND valid_to IS NULL"))  # a member is shown under the LIS name
     con.executescript(SCHEMA)
     offices, elections, people, rows, skipped = {}, {}, {}, [], collections.Counter()
     for (code, _), r in sorted(latest.items()):
@@ -304,7 +319,7 @@ def build():
     ballot = {}  # (politician, election) -> the ballot's spelling, when one person filed under another
     last_date = max(r[1] for r in results)
     # Everyone on an official ballot is a politician, a committee found or not (2023 candidates often filed nothing
-    # in the 2024-2026 files): a ballot name no candidacy for the same seat and year matches becomes one.
+    # in the files since): a ballot name no candidacy for the same seat and year matches becomes one.
     filed = collections.defaultdict(list)
     for r in rows:
         filed[(elections[r[1]][1], elections[r[1]][2][:4])].append(r[5])
@@ -325,7 +340,7 @@ def build():
             pid = pid if pid in lis_name else member[0]
             people.setdefault(pid, (pid, JUR, lis_name[pid], pid, "a member, matched to the ballot by name"))
         else:
-            people.setdefault(pid, (pid, JUR, name, "", "on an official ballot; no campaign committee found in the 2024-2026 filings"))
+            people.setdefault(pid, (pid, JUR, name, "", "on an official ballot; no campaign committee found in the filings since 2012"))
             if name_id(name) == pid:  # a person joined from several records shows the name of the one kept
                 people[pid] = (*people[pid][:2], name, *people[pid][3:])
         if any(x[:2] == (pid, eid) for x in rows):
@@ -341,6 +356,9 @@ def build():
     ends = [outcome(ballot.get(r[:2], r[5]), *cycles[r[1]], results, last_date) for r in rows]
     rows = [(*r[:6], end[0], r[7], *end[1:]) for r, end in zip(rows, ends)]
     con.executemany("INSERT INTO candidacy VALUES (?,?,?,?,?,?,?,?,?,?)", rows)
+    for r, (held, since, pid) in zip(csv.DictReader(open(TERMS, encoding="utf-8", newline="")), terms(con, True)):  # someone in office before our results begin was elected all the same
+        con.execute("UPDATE candidacy SET result = 'took office', result_source = ? WHERE politician_id = ? AND result = 'result not found by us' AND election_id = ?",
+                    (r["source_url"], pid, f"us-va-election-{STATEWIDE[held]}-{int(since[:4]) - 1}-11"))
     con.commit()
     tally = collections.Counter(r[6] for r in rows)
     acts = governor_actions(con)

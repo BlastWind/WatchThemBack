@@ -1,0 +1,613 @@
+item,bills,topic_id,end,centrality,reason
+p0003,20231-HB2244,w134,A,main,Requires state money for African American cemeteries and graves to be allocated by marker count and other bases
+p0005,20251-HB1798,w116,B,main,Eliminates the Pork Board and changes appointment and terms for agricultural commodity boards
+p0006,20251-HB2267,w043,A,main,Requires DEQ to set up an air quality monitoring program for pollution-affected fenceline communities
+p0007,20231-HB2453,civil-rights-14,A,main,Creates a two-year pilot to add all-terrain power wheelchairs in state parks to expand access
+p0008,20231-HB2331,w004,B,main,Exempts animals at zoos and petting zoos from the standards for seizing companion animals
+p0009,20221-HB53,w004,B,main,Raises the probable-cause standard for warrants in animal cruelty cases and exempts zoo animals from seizure standards
+p0046,20241-HB804,w004,B,main,"Lengthens the time for a dangerous dog hearing, loosening the process for dog owners"
+p0047,20251-HB2379,w004,B,main,"Lets a court find an animal not dangerous when it acted to protect its kennel, offspring or owner's property"
+p0048,20261-HB1160,w004,A,main,Makes an owner who accepts a deferral and then fails its conditions waive the right to appeal a dangerous dog finding
+p0052,20251-HB2273,w001,B,main,"Makes the DWR director the only authority to issue deer, elk and bear kill permits and bars localities from limiting them"
+p0072,20261-HB749 20261-HB761,w093,B,main,Adds a licensed distributor to those allowed to sell bulk lime under the permit rules
+p0094,20251-HB2709,w134,B,main,Removes DHR's duty to give written notice to neighboring owners before a historic landmark is designated or nominated
+p0098,20231-HB2470,w001,B,main,Reimburses DWR for license revenue lost to new hunting and fishing license exemptions
+p0113,20261-HB52,w043,A,main,Requires the Marine Resources Commission to require beneficial use of dredged material unless exceptions apply
+p0122,20251-HB1887,w043,B,main,Excludes excavation and grading for onsite farming from the surface mineral mine definition
+p0130,20261-HB487,w045,A,main,Authorizes a state-owned bottomlands easement to be conveyed to a city or county
+p0138,20261-HB1356,d15,A,main,Requires state agencies and localities to use climate-adjusted precipitation design standards for stormwater
+p0142,20241-HB656 20241-SB365,d15,A,main,Bars land-disturbing activity until an erosion and sediment control plan is submitted and approved
+p0159,20231-HB2126 20231-SB1178,d15,B,main,Exempts permanent gravel access roads for transmission lines from general stormwater permit requirements
+p0160,20231-HB1848 20231-SB1376,d15,B,main,Adds farm buildings to the agreements in lieu of an erosion and stormwater plan
+p0161,20251-HB2212 20251-SB1365,d15,A,main,Applies minimum stormwater design criteria to localities outside the Chesapeake Bay watershed
+p0178,20251-HB2170,w044,A,main,Sets up a reserve within the water quality fund to keep money available for the Natural Resources Commitment Fund
+p0179,20261-HB1466,w044,A,main,Gives 30 more days to apply to the Virginia Natural Resources Commitment Fund
+p0187,20241-HB1196,w044,A,main,Clarifies when the Port Authority may award grants for dredged material waterway projects
+p0189,20241-HB1472,w043,A,main,Requires water certificates and permits to comply with water quality standards
+p0194,20261-HB1081,environment-06,A,main,Requires in-lieu fees for small renewable energy projects to fund conservation easements held in trust
+p0207,20231-SB1129,w043,B,main,Lets the Bay plan's effective date rest on pollution reduction efforts other than agricultural practices
+p0223,20261-SB68,w134,B,main,Removes DHR's duty to give written notice to neighboring owners before a historic landmark is designated
+p0227,20251-SB1000,w003,A,main,Raises state compensation for livestock and poultry killed or injured by dogs
+p0237,20241-SB730,environment-10,B,main,Directs regulations exempting certain repairs and maintenance of existing nonliving shoreline structures
+p0252,20241-SB289,d15,A,main,Requires specified stormwater management techniques for enterprise data center construction and operation
+p0260,20251-SB958,w044,A,main,Sets up a reserve within the water quality fund to keep money available for the Natural Resources Commitment Fund
+p0305,20251-HB1695,d34,A,main,Requires public elementary and secondary schools to develop cardiac emergency response or athletic emergency action plans
+p0316,20241-HB162,w118,A,main,Requires retirement systems to disclose how third-party managers and advisers are selected
+p0317,20231-HB1841,w097,mixed,main,Eliminates some required Revenue Stabilization Fund deposits while adding new required deposits
+p0318,20231-HB1618 20241-HB542,w097,B,main,Redirects revenues that would go to the Revenue Stabilization Fund into a new Taxpayer Relief Fund
+p0337,20241-HB1514 20241-SB718,w096,A,main,Establishes a sports and entertainment authority and financing fund to finance a sports campus
+p0350,20231-HB1855,w016,A,main,"Bans selling or manufacturing children's products that contain PFAS, a new seller-side protection under the Consumer Protection Act."
+p0354,20231-HB2305,T14,A,main,"Requires a utility's zero-carbon renewable capacity to be acquired through competitive procurement, opening supply to third parties."
+p0357,20231-HB2333,T15,A,main,States a policy to develop small modular nuclear reactors and directs the SCC to set up a pilot program to support them.
+p0359,20231-HB1873 20241-SB391,alcohol-cannabis-gaming-04,B,main,"Amends the employer nondiscrimination protection for lawful medical cannabis oil use, widening how patients may use it without penalty."
+p0361,20231-HB2116,w079,A,main,"Bars employers from using or requesting credit reports for employment decisions, a new worker protection."
+p0371,20231-HB1640 20231-SB1409,w059,A,main,Requires insurers issuing Medicare supplement policies to offer enrollment to certain people under age 65.
+p0381,20231-HB2403,w116,B,main,"Dissolves the Smyth-Washington Regional Industrial Facilities Authority at its board's request, ending a body."
+p0392,20231-HB2473,w113,A,main,Directs the Department of Labor and Industry to create a poster describing veterans benefits and services for employers to display.
+p0407,20261-SB782,w020,B,main,Creates a limited liability decentralized autonomous organization entity with its own legal framework.
+p0415,20241-SB578,T14,A,main,Requires utility purchases of offshore wind energy to go through a competitive procurement process open to outside suppliers.
+p0416,20261-SB458,T14,A,main,"Permits Appalachian Power and Dominion Energy Virginia to join a regional energy market, expanding wholesale purchases and sales outside the incumbent utility."
+p0423,20241-SB87,w059,A,main,Requires provider panel contracts to include incentives for primary care providers to refer patients to mental health services.
+p0436,20251-SB1199,w059,A,main,Requires insurers issuing Medicare supplement policies to offer an annual open enrollment period to insured individuals.
+p0462,20241-SB241,w080,A,main,Requires insurers to tell workers in denial letters that they may dispute the denial before the Workers' Compensation Commission.
+p0463,20231-SB1037,w080,A,main,Requires employers to notify covered employees of their right to dispute a claim denial before the Workers' Compensation Commission.
+p0469,20251-HB1796,w020,B,main,Creates a regulatory framework for decentralized autonomous organizations as a form of limited liability company.
+p0480,20241-HB666,w105,A,main,Requires state agencies to notify affected citizens promptly of breaches of their electronic information systems.
+p0485,20261-HB1250,w009,A,main,Directs the Attorney General to establish a program to support the state's response to emerging technologies such as artificial intelligence.
+p0488,20261-HB798,w125,A,main,"Creates a framework for treating unclaimed digital financial assets, including their disposition and return."
+p0489,20261-HB83,w105,A,main,Lets VITA select and deploy Cyber Civilian Corps volunteers and advisors to the Commonwealth's technology response.
+p0494,20231-HB2243,civil-rights-04,A,main,Creates a fund to help localities translate essential documents into other languages.
+p0503,20241-HB1501,w085,B,main,"Lets cash proffers be used to extinguish development rights elsewhere in the locality, reducing what a developer must provide in place."
+p0504,20251-HB2184,w085,B,main,"Lets cash proffers and land transfers be used to extinguish development rights elsewhere, reducing what a developer must provide in place."
+p0516,20251-HB1819,T15,A,main,Extends the C-PACE clean energy financing program to leasehold owners who meet consent conditions.
+p0518,20241-HB478 20241-SB49,w119,A,main,"Extends the community revitalization fund to all localities, widening a state-funded program."
+p0519,20261-HB1011,environment-15,A,main,Lets localities require certain large generators of organic waste to take part in composting or diversion programs.
+p0520,20231-HB2446,w122,A,main,Requires every county and city courthouse to accept mail at its physical address.
+p0527,20241-HB378 20251-HB2349,w085,B,main,"Requires release of developer performance guarantees for erosion and stormwater measures, lessening what localities may hold back."
+p0528,20241-HB539,w085,B,main,Bars localities from refusing periodic partial or final release of developer performance guarantees for actions of uncontracted parties.
+p0529,20251-HB1764,w130,A,main,Sends a share of county disposable plastic bag tax revenue to towns within the county.
+p0531,20241-HB128,w018,B,main,"Exempts political activity by door-to-door vendors from local ordinances regulating them, removing a limit."
+p0553,20261-HB771,w085,B,main,"Reduces the security a developer must post before a locality may approve a subdivision, lessening what a locality may ask."
+p0570,20241-HB867,w079,A,main,Protects local government employees from penalties for expressing opinions on public body actions at open meetings.
+p0579,20231-HB1665,local-land-use-10,A,main,"Extends the sunset date for local land use approvals valid as of 2020, so development rights stay vested longer."
+p0580,20231-HB1667,local-land-use-10,A,main,"Extends the sunset date for local land use approvals valid as of 2020, so development rights stay vested longer."
+p0617,20241-HB634,d12,B,main,"Bars localities from banning rentals of residential dwelling units for 30 consecutive days or longer, limiting local restrictions."
+p0635,20261-HB727,w086,B,main,Raises from two to three the consecutive terms local social services board members may serve.
+p0667,20261-HB1149,d17,A,main,"Permits localities and water authorities to inspect water service lines for lead status, adding testing of drinking water supplies."
+p0677,20241-HB377,w085,B,main,"Bars localities from requiring a traffic impact statement for rezoning of fewer than 50 residential units, letting them ask less."
+p0678,20251-HB2480,w085,B,main,"Bars localities from requiring a traffic study for rezoning of fewer than 50 residential units, letting them ask less."
+p0681,20251-SB1145,w023,A,main,"Lets the owner or operator of a GPS system relied on for a trespass be added as a party, widening liability."
+p0683,20251-HB2146,civil-rights-05,A,main,Gives a 20-year limitations period for malpractice suits by people who were minors when gender transition procedures were performed on them.
+p0692,20251-SB1191,w118,A,main,Adds collection and reporting of data on adults charged with jailable offenses to the state longitudinal data system
+p0693,20231-HB2474 20231-SB1534,w118,A,main,Adds collection and reporting of data on adults charged with jailable offenses to the state longitudinal data system
+p0694,20261-HB1084 20261-SB480,w118,A,main,Adds collection and reporting of data on adults charged with jailable offenses to the state longitudinal data system
+p0696,20241-SB236,w046,A,main,"Lets faculty request aggregated, nonconfidential court case data for academic research, opening more court data"
+p0698,20241-HB303,w121,A,main,"Lets a court certify ancillary traffic infractions to circuit court along with a felony, widening that court's reach"
+p0699,20261-HB128,w121,A,main,"Lets a court certify ancillary traffic infractions to circuit court along with a felony, widening that court's reach"
+p0707,20261-SB227,w016,A,main,"Regulates high-volume arbitration providers, including arbitrator selection and civil remedies, adding protections for parties"
+p0716,20241-HB893,w011,A,main,Sets qualification and performance standards for attorneys representing parents in child dependency cases
+p0720,20251-HB2652,criminal-05,B,main,Bars requiring a new bond for a person convicted in district court who has noted an appeal
+p0723,20231-HB2349,w029,B,main,Repeals the procedure for proceedings to adjudicate books and films obscene
+p0725,20241-HB182,w023,A,main,"Lets courts award reasonable attorney fees for breach of contracts that provide for fee awards, widening recoverable damages"
+p0728,20241-HB1217,w104,B,main,"Lets a court order providers to disclose subscriber records in missing-person investigations, allowing more sharing of personal data"
+p0731,20241-HB1542 20241-HB449,behavioral-social-02,A,main,Adds aggravated sexual battery of a child and attempted rape to the offenses covered by child abuse mandatory reporting provisions
+p0732,20231-HB1550,behavioral-social-04,A,main,"Lets a licensed teacher contest a local social services finding of child abuse or neglect, adding a review step"
+p0734,20251-HB2705,w049,A,main,Lets a court transfer custody to a person with a legitimate interest and requires notice to that person
+p0754,20261-SB369,w121,A,main,Creates a business and complex litigation docket that routes certain civil actions to specialized circuit court handling
+p0756,20261-HB1500,w028,A,main,Eases how subpoenas for electronic records are served on corporations in civil proceedings
+p0760,20241-HB1396 20241-SB736,w122,B,main,"Lets a clerk close the office on set days and when conditions are unsafe, reducing days of public service"
+p0765,20231-HB2054 20231-SB1267,w012,A,main,Requires courts to give certain defendants found not guilty information on community services board services
+p0767,20261-HB528,w021,B,main,Lets a court approve a wrongful death claim compromise without a hearing when the parties agree
+p0774,20241-HB484,w029,B,main,"Authorizes use of consumer fireworks, removing the ban on their use"
+p0777,20241-SB214,courts-civil-04,A,main,"Sets how garnishment summons are served on corporations and adds a garnishment designee, easing collection"
+p0779,20261-SB412,w030,A,main,Adds counsel-related protections at bail hearings for persons not free on bail
+p0780,20261-HB885,w119,A,main,Establishes a court date reminder program run by the Supreme Court's executive secretary
+p0781,20261-SB442 20261-SB475,w119,A,main,Establishes a court date reminder program run by the Supreme Court's executive secretary
+p0782,20241-SB509,w121,B,main,Bars appeal of certain interlocutory orders to the Court of Appeals unless the circuit court certifies them
+p0785,20221-HB1340,w120,A,main,Directs DCJS and a council to set training standards for counsel interacting with sexual assault victims
+p0797,20261-HB981,w030,A,main,Lets a defendant recover costs and attorney fees when a case is dismissed over prosecutorial misconduct
+p0798,20241-HB63,w030,A,main,Lets an accused withdraw a request for jury sentencing until the sentencing proceeding begins
+p0799,20261-HB172,w030,A,main,"Lets an accused withdraw a request for jury sentencing until sentencing begins, and gives counsel juror examination rights"
+p0803,20241-HB1369,w087,B,main,Lets training academies use alternative curricula without a DCJS waiver if minimum standards are met
+p0820,20241-HB1515 20241-HB851,criminal-17,A,main,Requires prosecutors to deliver discovery materials to defense counsel electronically
+p0824,20251-SB965,w122,A,main,Lets a party or counsel make an audio recording of district court proceedings
+p0856,20251-SB1405,w030,A,main,Adds a second competency evaluation step for an accused whose competency is questioned
+p0877,20251-SB1420,w091,A,main,Lets agencies use forfeited asset proceeds for law-enforcement equipment and training
+p0878,20261-SB559,w121,B,main,Limits where forgery may be prosecuted to the forms of forgery listed
+p0882,20241-HB1147,criminal-10,A,main,"Makes threats to General Assembly members a felony, adding an enhanced penalty for threats against officials"
+p0883,20241-HB1343,courts-civil-13,B,main,Requires transfer to circuit court when a claim in general district court is increased beyond that court's limit
+p0888,20231-HB2063 20231-SB1144,courts-civil-17,A,main,Requires agencies and others holding relevant records to provide them in guardianship and conservatorship proceedings
+p0893,20241-SB292,courts-civil-17,A,main,Requires a guardian ad litem report to address further suitability factors before a guardian is appointed
+p0902,20241-HB1413,w104,A,main,Applies existing subpoena protections for anonymous internet users to social media platforms
+p0905,20251-SB802,w121,A,main,Lets distribution cases with an overdose death be prosecuted in any county where a furthering act occurred
+p0909,20231-HB1562,w128,B,main,Bars anyone convicted of insurrection from positions of public trust
+p0910,20231-HB1386,w121,B,main,Prohibits appeal of certain interlocutory domestic relations decrees
+p0911,20241-HB901,w121,A,main,Preserves a right to appeal without requiring the litigant to move for reconsideration
+p0917,20261-HB1302,w121,A,main,Lets an adult family-member assault victim petition to transfer the case to juvenile and domestic relations court
+p0920,20241-HB1521,w026,A,main,Shifts payment of civil jurors onto the parties at the judge's discretion
+p0922,20261-SB35,w033,A,main,Lets juvenile courts order mental health or disability evaluations of delinquent juveniles before disposition
+p0925,20241-HB837,w122,A,main,Lets a party or counsel make an audio recording of juvenile and domestic relations court proceedings
+p0929,20231-HB1992,w021,A,main,Requires serving a copy of a notice of appeal from juvenile court on the other party within 10 days
+p0943,20231-HB1429,d23,A,main,Requires localities that supplement prosecutor pay to proportionally supplement public defender pay
+p0946,20241-HB110,w029,B,main,Repeals the prohibition on brokers accepting compensation for arranging surrogacy
+p0949,20251-HB2505,w121,A,main,Makes final orders in child abuse and parental rights termination cases appealable
+p0970,20261-HB548,w057,A,main,Replaces the health care decisions law with a new advance directive process and a civil penalty
+p0978,20261-HB845,w021,A,main,Requires contested rent and damages in an unlawful detainer case to be decided in the same hearing
+p0981,20241-HB926,criminal-21,A,main,Raises unlawful dissemination of another's images to a Class 4 felony and removes an intent element
+p0989,20231-HB2077,veterans-emergency-09,A,main,Requires accredited attorneys to give veterans written notice of free claims assistance
+p0994,20241-HB1228,w046,A,main,Extends secure remote access to nonconfidential court records to case management systems
+p1001,20241-SB573,w091,A,main,Establishes a public safety communications infrastructure fund that makes loans and grants to localities
+p1002,20251-SB1296,w091,A,main,Establishes a public-private safety communications infrastructure fund for loans and grants to localities
+p1003,20261-SB539,w091,A,main,Establishes a public-private safety communications infrastructure fund for loans and grants to localities
+p1006,20231-HB2128,w024,B,main,"Lets a funeral home obtain a small asset on affidavit, removing a court step for estate payments"
+p1009,20251-HB2120,w088,A,main,"Creates a procedure to seize property tied to financial exploitation of vulnerable adults, widening police power"
+p1010,20251-SB825,w088,A,main,Lets a law-enforcement officer seek a warrant to seize money and property linked to financial exploitation of vulnerable adults
+p1016,20241-HB438,w030,A,main,"Requires a written complaint for any felony offense, whoever the complainant is, adding a step before charges"
+p1017,20251-HB1748,w022,A,main,"Lets immediate family members, not only the personal representative, bring wrongful death suits"
+p1018,20231-HB1549 20241-HB1104,courts-civil-11,A,main,Adds child support as recoverable damages in wrongful death suits where a parent or guardian is killed by an impaired driver
+p1019,20231-HB1586,w119,A,main,Adds state compensation for people wrongfully incarcerated on a felony
+p1020,20241-HB640,w119,A,main,Adds state compensation for people wrongfully incarcerated on a felony
+p1021,20261-HB197,w121,A,main,"Sends appeals from circuit courts on zoning board decisions straight to the Supreme Court, widening its reach"
+p1023,20241-HB1357,w081,A,main,Requires the Institute to develop and deliver noncredit workforce training
+p1032,20261-HB263 20261-SB110,w073,A,main,Requires the Department of Education to employ a certified school library specialist with listed duties
+p1033,20261-HB178 20261-SB190,w093,A,main,Requires nonprofits that provide student support programs in public schools to register and be certified
+p1034,20241-HB408,behavioral-social-07,A,main,"Requires reimbursement of child care vendors on enrollment, with a proviso for absent enrolled children"
+p1043,20231-HB1929,w074,A,main,Applies the military children's education compact to children of certain federal civilian and foreign service employees
+p1045,20251-HB1769,w126,B,main,Excludes certain excused absences from the chronic absenteeism measure
+p1056,20231-HB2490,w074,A,main,Sets up a framework for division laboratory schools as new public alternatives
+p1068,20231-HB1371 20231-HB1396 20231-SB1191,k12-08,B,main,Creates an education savings account program and scholarship tax credits that fund private school costs
+p1069,20241-HB1076,w071,B,main,Lets school boards use locally developed assessments in place of the state growth assessment for 2024-2025
+p1070,20261-HB288,k12-05,A,main,Requires DOE to post links to resources on the history of Indigenous people of the Commonwealth
+p1071,20231-HB2264,behavioral-social-13,A,main,Requires DOE to develop written guidance for school counseling services
+p1074,20261-HB653,w126,B,main,Requires at least five excused absences for visiting immediate family members on military deployment
+p1084,20251-HB2287,d33,A,main,Adds required content to guidelines on school-connected overdose response and parental notification
+p1085,20261-HB706,w047,B,main,Requires the Gunston Hall Board of Regents to meet in person at least once a year
+p1086,20261-HB1283,k12-14,B,main,"Keeps graduation requirements from changing mid-cohort, so new requirements do not reach current students"
+p1092,20241-HB617,w127,A,main,"Sets rights for high school students to use their name, image and likeness and creates an ombudsman"
+p1103,20241-HB1008,w064,A,main,Requires students to sign a financial value transparency acknowledgment when enrolling
+p1104,20251-HB2186 20251-SB1247,w063,A,main,Bars public colleges from grants and partnerships with foreign countries of concern without approval
+p1115,20251-HB2608,k12-05,A,main,Creates an advisory board to advise on teaching the history of minority groups in schools
+p1120,20251-HB2240 20251-SB1016,w119,A,main,Creates a Hunger-Free Campus Food Pantry Grant Program
+p1121,20241-HB207 20241-HB881,w119,A,main,Creates a Hunger-Free Campus Grant Program
+p1122,20251-HB2420,w120,A,main,Requires intercollegiate coaches to complete Mental Health First Aid or similar training
+p1124,20241-HB1505,w127,A,main,"Makes changes to compensation of student-athletes for use of name, image or likeness"
+p1132,20241-HB1445,w081,A,main,Requires the New College Institute to design and run workforce programs with state partners
+p1134,20231-HB2272 20231-SB1448,higher-ed-02,B,main,Lets two universities charge reduced tuition to certain non-Virginia students
+p1135,20241-HB1206,w029,B,main,Exempts publicly supported schools from restrictions on obscene materials
+p1144,20251-HB2155,k12-18,A,main,Permits private schools to enter memoranda of understanding with local law enforcement
+p1146,20261-HB195 20261-SB33,w078,A,main,Widens permitted uses of at-risk program funds to nurses and mental and physical health
+p1152,20231-HB1909,w074,A,main,Requires school boards to establish opportunity classrooms with alternative curricula on request
+p1153,20251-HB1910 20251-SB1289,w133,A,main,Prohibits certain color additives in school meals and sets nutrition standards
+p1159,20261-HB1503,w120,A,main,Requires high school coaches to complete sickle cell trait instruction
+p1160,20241-HB929,w071,A,main,Requires high school students to take a civics benchmark assessment
+p1161,20241-HB931,w071,A,main,Requires high school students to take an economics and financial literacy benchmark assessment
+p1164,20241-HB677,w073,A,main,Requires the Department of Education to employ a certified school library specialist
+p1173,20231-HB2426,w077,A,main,Prohibits schools from withholding postsecondary information from pupils and parents
+p1175,20251-HB2190,w118,A,main,Requires principals to develop and maintain a catalog of library materials
+p1194,20231-HB1666,w126,B,main,Lets school divisions declare unscheduled remote learning days instead of closing for in-person instruction
+p1207,20241-HB1373,w081,A,main,Requires the Roanoke Higher Education Authority to coordinate noncredit workforce training
+p1212,20251-HB2013,w104,A,main,Allows a post office box for students in the Address Confidentiality Program instead of a street address
+p1214,20241-HB498 20241-SB225,d33,A,main,Requires school boards to notify parents annually about safe firearm storage
+p1216,20261-HB786,w075,A,main,Lets school boards prohibit caffeinated beverage sales to high school students
+p1222,20251-HB1678,d33,A,main,Requires school boards to notify parents annually about safe storage of prescription drugs and firearms
+p1230,20231-HB2137,w118,A,main,Requires school boards to submit divisionwide literacy plans and reading intervention descriptions
+p1232,20241-HB979,w075,A,main,Requires school boards to appoint and oversee the division superintendent and clarifies their authority
+p1233,20241-HB1148,w075,A,main,Lets school boards employ the Commonwealth's attorney or other counsel
+p1234,20251-HB2584,w075,A,main,Lets school boards employ the Commonwealth's attorney or other counsel
+p1239,20261-HB1017,w126,B,main,Requires school boards to excuse absences for verified medical reasons up to 30 school days
+p1246,20221-HB1315,d33,A,main,Requires schools to notify parents within four hours of certain threat determinations
+p1247,20261-HB410,w071,A,main,Requires school boards to participate in the SAT School Day program
+p1249,20231-HB2052,w126,B,main,Requires school boards to excuse absences for religious reasons
+p1251,20261-HB201,d33,A,main,Requires school boards to notify parents annually about safe storage of prescription drugs and firearms
+p1253,20231-HB2021,k12-12,A,main,Requires schools to provide free or reduced-price meal applications at events for parents
+p1262,20221-HB1246,civil-rights-14,A,main,Adds accessibility provisions for digital tools used in public schools
+p1268,20251-HB1788,w126,B,main,Excludes certain unexpected excused absences from the chronic absenteeism calculation
+p1273,20241-HB1504,d33,A,main,Adds to guidelines on school-connected overdose parental notification
+p1274,20241-HB1048,d33,A,main,Requires division superintendents to notify parents of school-connected overdoses
+p1275,20251-HB2424,d33,A,main,Expands parental notification and response requirements for school-connected overdoses
+p1276,20251-HB2774,d33,A,main,Requires school policies on responding to student overdoses and on notifying parents
+p1277,20261-HB1037,k12-15,A,main,Requires the Board of Education to make climate change and environmental literacy instructional materials available to local school boards
+p1281,20251-HB1679,civil-rights-04,A,main,Requires each SOL assessment to be available in the most common native language for English learners
+p1284,20231-HB2367,w060,A,main,Requires a statewide plan for recruiting and retaining speech-language pathologists
+p1286,20231-HB2145,d33,A,main,Requires schools to notify parents of English learners of the option to opt their child out of SOL tests
+p1290,20231-HB1851,w047,B,main,Requires the Board of Education to publish proposed standards and give notice before public hearings on revised SOL
+p1301,20241-HB536,k12-17,A,main,"Adjusts the legal definition of bullying, including the characteristics of the victim, which governs school discipline"
+p1303,20241-HB1477,w075,A,main,Permits local school divisions to adopt alternative instructional time models
+p1319,20231-HB1884,k12-23,B,main,Lets students with disabilities take SOL or alternative assessments less frequently
+p1324,20261-HB613,w119,A,main,Establishes a pilot mentorship program for teacher recruitment and retention
+p1328,20241-HB506,w119,A,main,Creates a grant program that school boards may apply for
+p1336,20261-HB85,w119,A,main,Requires SCHEV to develop a certificate program for postsecondary transition counselors
+p1342,20231-HB1629 20231-SB1329,d32,A,main,Requires the Board of Education to create a portal giving parents individualized student assessment data
+p1360,20231-SB1487,w062,A,main,Requires registration of alkaline hydrolysis providers and adds alkaline hydrolysis to the cremation statutes
+p1365,20221-SB750,w012,A,main,Creates a Behavioral Health Hospital Authority to deliver and finance public acute inpatient psychiatric services
+p1373,20241-SB13,w069,B,main,Directs the Board of Education to allow child day programs in office buildings and to waive related zoning requirements
+p1374,20251-SB1384,w057,A,main,Requires birthing facilities to allow a doula or companion to be present during birth
+p1377,20251-SB771,w047,A,main,Reduces from four to one the annual meetings the Christopher Newport Board of Visitors must hold at the university
+p1384,20241-SB287,w063,B,main,Authorizes community colleges to offer and confer certain baccalaureate degrees
+p1385,20231-SB792 20231-SB833,d38,A,main,Prohibits requiring COVID-19 immunization and bars discrimination based on it
+p1386,20231-SB826,w090,A,main,Authorizes the Virginia School for the Deaf and the Blind board to establish a campus police department with officers
+p1387,20231-SB1232,w062,A,main,Clarifies that deaths of people receiving state hospital or training center services are covered by death investigation rules
+p1388,20251-SB1475,professions-08,A,main,Requires dental licensure-by-credentials applicants to have been in active practice for two of the last five years
+p1389,20231-SB1041,w076,B,main,"Requires superintendents in localities over 140,000 people to hold a master's degree and an endorsement"
+p1390,20261-SB213,w076,B,main,Caps the annual salary a school board may pay a division superintendent
+p1392,20241-SB119,w056,A,main,Requires drug manufacturers to certify they do not limit contract pharmacies for 340B-covered drugs
+p1393,20251-SB1391,w117,A,main,Adds a Department of Veterans Services member to the Commission on Early Childhood Care and Education
+p1398,20241-SB435,w071,B,main,Lets school boards use alternatives to the through-year growth assessment during 2024-2025
+p1399,20221-SB430,w071,A,main,Requires a value-added system to assess individual student growth and each school board to use it
+p1400,20231-SB926,w058,A,main,Establishes an emergency department care management grant program and fund
+p1403,20231-SB1146,w072,B,main,Narrows the epinephrine policy requirement for early childhood care and education entities
+p1405,20261-SB278,w056,A,main,Requires drug manufacturers to certify they do not limit contract pharmacies for 340B-covered drugs
+p1409,20231-SB1475,w133,B,main,Requires the Board of Health to bar revoking or denying a food establishment permit for failing certain requirements
+p1410,20251-SB1360,professions-08,B,main,Repeals the sunset on licensing foreign dental program graduates to teach without examination
+p1412,20221-SB340,w055,A,main,Requires the Board of Health to adopt regulations for freestanding emergency departments
+p1421,20231-SB1280,w063,A,main,Requires four of the 120 semester hours for a bachelor's degree at public institutions to be earned through internships
+p1422,20251-SB1217,w063,A,main,Adds state rules on how public institutions allocate athletics revenue and subsidies
+p1425,20251-SB1187,w063,A,main,Prohibits public institutions from denying transfer credit solely based on the sending school's accreditor
+p1426,20241-SB506,w063,B,main,Gives each public institution's governing board authority over employing its legal counsel
+p1428,20241-SB717,w063,B,main,"Lets governing boards of public institutions accept, hold and use donations"
+p1431,20231-SB991,d38,A,main,Declares only the General Assembly may impose immunization requirements on students at public institutions
+p1434,20251-SB1018,w010,A,main,Requires DSS to help public institutions promote and assist SNAP applications
+p1444,20241-SB318,w065,A,main,Establishes a grant program to address student food insecurity at public institutions
+p1445,20261-SB97,w065,A,main,Establishes a student meal plan credit donation program to address food insecurity
+p1449,20231-SB945,w013,A,main,Directs DMAS to amend waivers to give people with developmental disabilities financial flexibility
+p1450,20241-SB678,w127,A,main,"Allows student-athletes compensation and representation for their name, image or likeness"
+p1459,20251-SB978,w070,A,main,Establishes an Office of Mathematics Improvement and new math instruction policies and programs
+p1464,20251-SB1328,w013,A,main,Lets consumer-directed Medicaid waiver recipients act as their own employer of record
+p1465,20231-SB1474,w133,B,main,Allows mobile food units to perform up to 20 percent of sanitation and food preparation activities off site
+p1466,20241-SB62,w119,A,main,Requires the New College Institute to design and implement programs with state agencies
+p1474,20231-SB1281,k12-25,A,main,Directs guidelines to prioritize funding for dual enrollment courses
+p1478,20251-SB1253,professions-07,A,main,Adds D.P.T. and Doctor of Physical Therapy to the titles that require a license
+p1486,20251-SB817,w072,A,main,Requires each public school to develop a cardiac emergency response plan or emergency action plan
+p1488,20231-SB1453,w072,A,main,Requires an automated external defibrillator in every public school
+p1489,20241-SB181,w072,A,main,Requires each public school to develop a cardiac emergency response plan
+p1491,20231-SB876,d38,A,main,Prohibits denying school admission for lack of a COVID-19 vaccination and bars a state regulation requiring it
+p1492,20241-SB387,w072,A,main,Requires each school board to develop policies on naloxone
+p1495,20231-SB1463,k12-03,A,main,Requires a parental advisory label on sexually explicit materials in public libraries
+p1498,20251-SB1441,w070,A,main,Establishes a Middle School Mathematics Innovation Program to assist school divisions in instruction
+p1503,20251-SB1032,w076,B,main,Requires teachers to give written notice of non-continuation by June 15 or the contract continues
+p1506,20231-SB1072,d33,A,main,Requires principals to notify parents of students in alleged bullying incidents within a set time
+p1512,20251-SB1230,k12-19,B,main,Extends from 90 to 180 teaching days how long a temporarily employed teacher may fill a vacancy
+p1513,20241-SB484,w072,A,main,Creates a Community Builders pilot program to reduce youth involvement in gun violence in certain school divisions
+p1519,20231-SB1546,w133,B,main,Exempts establishments holding a restaurant license from food establishment inspection and permit requirements
+p1524,20241-SJ49,w132,A,main,"Affirms that, for Virginia law, sex means biological differences between the sexes"
+p1525,20261-SB242,w117,B,main,Reduces the Roanoke Higher Education Authority board from 19 to 18 members by removing presidents' seats
+p1533,20261-SB109,d33,A,main,Requires annual parental notice on safe storage of prescription drugs and firearms in the household
+p1534,20231-SB1045,w078,A,main,Requires school boards to set a building maintenance reserve target of at least 1.5 percent of replacement value
+p1536,20251-SB968,w118,A,main,Requires school boards to collect and report annual data on support services staff salaries
+p1538,20221-SB662,w118,A,main,Requires School Quality Profiles to include data on teachers' race and proficiency in languages other than English
+p1570,20241-SB445,k12-10,A,main,Requires local school boards to credit veteran and active-duty teachers' military service toward their salary scale
+p1580,20231-SB1356,w064,A,main,Creates the Virginia Promise to Veterans Act to remove barriers to higher education for veterans and support them in enrolling
+p1605,20251-HB2663,w101,B,main,Raises the electricity consumption tax rates on commercial and industrial electricity use
+p1613,20241-HB35,w099,A,main,Widens which firearm safety devices qualify for the income tax credit
+p1623,20261-HB458 20261-SB380,w099,A,main,Makes public grant awards for broadband infrastructure a subtraction from state and corporate income tax
+p1625,20231-HB1405,w131,B,main,Eases the rule for affiliated corporations to change their corporate income tax filing status
+p1630,20261-HB1155,w099,A,main,Makes public grant awards for broadband infrastructure a subtraction from state and corporate income tax
+p1646,20231-HB2353,w099,A,main,Creates an income tax subtraction for professional firefighter pension benefits
+p1648,20231-HB2387,w099,A,main,Creates a refundable income tax credit for buyers of firearm safety devices
+p1649,20261-HB1180 20261-SB591,w131,B,main,Directs the Tax Commissioner to offer a free state income tax filing program
+p1660,20241-HB1292,w099,A,main,"Creates an income tax subtraction of up to $20,000 to $40,000 for firefighter pension benefits"
+p1666,20261-HB1230,T15,A,main,Creates an income tax credit for producers of sustainable aviation fuel
+p1679,20251-HB1743,w100,A,main,Extends the local license tax deduction for out-of-state receipts to taxes on gross receipts
+p1682,20261-HB956,w100,A,main,Changes how out-of-state receipts are measured for the local license tax deduction
+p1685,20261-HB1199,w100,A,main,Lets localities exempt health-regulated businesses from the local license tax
+p1687,20241-HB1262,w130,A,main,Gives a Stafford County blighted retail district the local sales tax revenue from a qualifying project
+p1690,20241-HB619 20241-SB343,w083,A,main,Lets localities designate military centered community zones by ordinance
+p1692,20241-HB447,w111,B,main,Redirects motor vehicle rental and vehicle sharing tax revenue away from the Commonwealth Transportation Fund
+p1705,20261-HB341,w130,A,main,Distributes plastic bag tax revenue to towns within counties that impose the tax
+p1711,20251-HB2245,taxes-18,A,main,"Requires assessors to value affordable rental housing by the income approach, lowering its assessment"
+p1712,20241-HB1380 20241-HB1446,taxes-18,A,main,"Requires assessors to value affordable rental housing by the income approach, lowering its assessment"
+p1745,20251-HB1560,w101,B,main,Applies sales tax to accommodations sold to transients for 30 to 89 days
+p1749,20241-HB695,w131,A,main,"Requires short-term rental accommodations providers to register with the Department of Taxation, with civil penalties"
+p1750,20251-HB1557,w131,A,main,"Requires short-term rental accommodations providers to register with the Department of Taxation, with civil penalties"
+p1775,20251-HB2264 20251-SB1306,w131,B,main,Ends the Virginia Free File program and requires a free state income tax filing program
+p1780,20251-HB2383,w131,B,main,Excuses accommodations providers from transmitting a transient occupancy tax return when an intermediary facilitates their sales
+p1781,20241-HB1328,w131,A,main,Moves transient occupancy tax collection to the Department of Taxation and requires intermediaries to file aggregated returns
+p1782,20251-HB2232,w005,A,main,Creates a commission to receive and spend casino gaming tax revenue for four cities and counties
+p1785,20231-HB2245,w131,B,main,Requires the Tax Commissioner to end the Virginia Free File program and offer a similar free filing program
+p1789,20251-HB2703,w101,A,main,Credits tax paid on aircraft bought from a broker for noncommercial use against the aircraft sales and use tax
+p1792,20231-HB2445 20231-SB1525,w003,A,main,Renews the wholesome food donation tax credit for farmers
+p1793,20241-SB297,w003,A,main,Extends the agricultural best management practices tax credit to 2030
+p1806,20231-SB1032,taxes-22,A,main,Requires the state to subsidize property tax exemptions for disabled veterans and surviving spouses of service members killed in action
+p1807,20221-SB360,taxes-22,A,main,Requires the state to subsidize property tax exemptions for disabled veterans and surviving spouses
+p1816,20242-SB6003,higher-ed-03,B,main,Removes appropriation act conditions on financial aid waivers and stipends for the military survivors education program
+p1823,20231-SB796,w131,B,main,Eases the rule for affiliated corporations to change their corporate income tax filing status
+p1831,20241-SB61,d46,A,main,"Adds an income tax subtraction for firefighter benefits, so less of such pay is taxed."
+p1832,20231-SB1403,d46,A,main,Adds an income tax subtraction for firefighter pension benefits.
+p1837,20231-SB1210,d46,A,main,Raises the income tax subtraction for National Guard pay and widens who qualifies.
+p1838,20241-SB662,d46,A,main,Adds an income tax subtraction for state police retirement benefits.
+p1843,20261-SB750,w082,A,main,Makes Fort Monroe Authority employees eligible for transitional severance benefits.
+p1846,20251-SB816,d43,B,main,"Lets localities require delinquent taxes to be paid before the elderly and disabled exemption applies, narrowing it."
+p1847,20251-SB1312,d43,A,main,"Has the state reimburse localities half the value of high-exemption tax relief, easing the cost of exemptions."
+p1848,20241-SB677,d44,A,main,Adds notice of real property rate and assessment changes that localities must give.
+p1849,20231-SB1161,w130,A,main,Raises the annual share of recordation tax distributed to cities and counties from $20 million to $60 million.
+p1851,20241-SB116,d42,A,main,"Creates an annual August sales tax holiday exempting school supplies, clothing and footwear."
+p1852,20231-SB985,d42,A,main,Exempts structural construction materials for commercial greenhouses from sales and use tax.
+p1855,20241-SB58 20241-SB64,d42,A,main,"Creates an annual August sales tax holiday exempting school supplies, clothing and footwear."
+p1856,20251-SB1001,d42,A,main,Exempts Appalachian Power electric utility equipment from sales and use tax through 2030.
+p1857,20261-SB572,d42,A,main,Exempts property used by contractors on public improvements from sales and use tax.
+p1858,20251-SB871,d42,A,main,Extends the sales tax exemption for certain printed advertising materials from 2025 to 2028.
+p1864,20251-SB942,d42,A,main,Removes the 2025 sunset on the sales tax exemption for aircraft maintenance parts and supplies.
+p1865,20251-SB1369,d42,A,main,Extends the sales tax exemption for veterinarians' prescription drugs.
+p1870,20231-SB853,w091,A,main,Appropriates at least $2.5 million a year for the Southern Virginia Internet Crimes Against Children program.
+p1879,20251-SB1402,w131,B,main,Relieves accommodations providers of filing a tax return where an intermediary facilitates all their sales.
+p1884,20241-SB631,w113,A,main,Directs the Adjutant General to promote participation in Guard group term life insurance.
+p1887,20261-HB228 20261-HB870,w093,B,main,Creates inactive and emeritus CPA statuses for those no longer serving the public.
+p1914,20261-HB1237,w062,A,main,Lets adjacent owners petition for a license to maintain an abandoned graveyard.
+p1917,20241-HB526 20241-SB408,w129,B,main,Reduces registration fees for charities that solicit contributions.
+p1919,20251-HB1606 20251-SB996,w125,A,main,"Lets the Treasurer pay unclaimed cash to a sole owner without a claim, making return easier."
+p1920,20251-HB2542,w124,A,main,Bars associations from prohibiting amateur radio antennas on owners' roofs.
+p1921,20231-HB2098,w124,B,main,Lets association boards suspend members' use of certain facilities.
+p1922,20241-HB1209,w124,A,main,Removes associations' power to rescind or reduce certain special assessments.
+p1923,20241-HB214,w079,B,main,Presumes a resident who provides bookkeeping for pay to an association is an independent contractor.
+p1924,20231-HB1558,w079,B,main,Presumes a resident who provides bookkeeping for pay to an association is an independent contractor.
+p1925,20231-HB1519,w124,A,main,Requires managers to give associations notice before automatic management contract renewals.
+p1926,20251-HB2292,w124,A,main,Requires managers to transfer association books and records after contract termination.
+p1927,20251-HB2750,w124,A,main,Requires managers to transfer association books and records after contract termination.
+p1928,20231-HB1837,w124,A,main,Bars associations from using nominating committees.
+p1929,20231-HB1627 20231-SB1042,w124,A,main,Requires associations to act within 30 days of a Board decision on continuing violations.
+p1948,20251-HB2572,w128,A,main,Requires a statewide policy to drop degree requirements from state hiring.
+p1954,20231-HB2048,housing-13,A,main,Requires 20 percent of units in VHDA-financed mixed projects to be held at affordable rents.
+p1956,20251-HB2747,w006,A,main,"Regulates electronic gaming devices with licensing, taxes, placement rules and penalties."
+p1964,20231-HB2011,w062,A,main,Lets family members petition for interment rights on cemeteries on private property.
+p1974,20241-HB652,w062,A,main,Requires proof of a designated person's authority to make funeral arrangements.
+p1977,20241-HB855,T16,A,main,Requires HEAP applications to be accepted in all months of the year.
+p1985,20231-HB1614,w066,A,main,Requires housing authorities to let tenants keep common household pets.
+p1987,20251-HB1611,w128,A,main,Requires a statewide policy to drop degree requirements from state hiring.
+p1988,20241-HB1193 20241-HB680,w128,A,main,Requires a statewide policy to drop degree requirements from state hiring.
+p1989,20251-HB2589,w058,A,main,Lets nonprofits supply trafficking awareness materials to ABC for distribution.
+p2003,20241-HB815,alcohol-cannabis-gaming-04,B,main,Extends the allowable expiration of medical cannabis products from six to 12 months.
+p2006,20241-HB502,w132,B,main,Requires forms to offer a nonbinary sex or gender designation.
+p2014,20241-HB843 20241-SB426,w005,A,main,Directs an added share of historical horse racing retained amounts to a distribution.
+p2015,20251-HB1742,w005,A,main,Directs an added share of historical horse racing retained amounts to a distribution.
+p2016,20251-HB2432,w005,A,main,Directs an added share of historical horse racing retained amounts to a distribution.
+p2017,20261-HB49 20261-SB159,w005,A,main,Directs an added share of historical horse racing retained amounts to a distribution.
+p2018,20241-HB575,w087,A,main,"Requires forensic science training, certification and reporting policies."
+p2028,20241-HB528,w124,A,main,Bars associations from prohibiting managed conservation landscaping unless the prohibition is recorded.
+p2029,20261-HB1196 20261-SB746,d11,A,main,"Requires condemnation valuation of association common areas to consider physical characteristics, raising pay owed."
+p2039,20251-HB1684 20251-SB1309,w067,A,main,Repeals an exemption so that written brokerage agreements are required for buyer-engaged licensees.
+p2047,20261-HB765,w016,A,main,Regulates rental home marketplace guarantees with registration requirements and penalties.
+p2051,20241-HB57,w133,B,main,Exempts certain fundraising organizations from restaurant rules.
+p2054,20251-HB2031,environment-11,B,main,Eliminates the $1 filing fee for site visit reports by operators of alternative onsite sewage systems.
+p2058,20261-HB460,state-government-07,A,main,Lets the Department of Small Business and Supplier Diversity implement remedies for employment services organizations.
+p2059,20251-HB1802,state-government-07,A,main,Directs the Department of Small Business and Supplier Diversity to support employment services organizations.
+p2061,20231-HB1748,w129,A,main,Expands the definition of solicitation to cover email and internet requests for contributions.
+p2066,20231-HB1810,w079,A,main,Protects state and local employees from penalties for expressing opinions on regulations and policies.
+p2068,20251-HB2761,w082,A,main,Gives state employees up to 24 hours of paid leave a month for VA medical appointments.
+p2080,20251-HB1681,w132,B,main,Requires state forms to offer an X option for sex or gender.
+p2105,20241-HB1125 20241-SB217,w042,B,main,Creates expedited permitting that removes review steps for designated sites and projects.
+p2116,20251-HB1640,w125,A,main,Requires the Treasurer to exercise due diligence to locate owners of unclaimed property.
+p2118,20251-HB1567,w118,A,main,Requires the annual report of the Virginia Economic Development Partnership Authority to include the latest audit report.
+p2130,20251-HB1963,w113,A,main,Requires guidance and criteria for grants under a military community infrastructure grant program.
+p2132,20261-HB494,w128,A,main,"Gives a state hiring preference to people terminated from federal jobs in workforce reductions after April 1, 2025."
+p2136,20241-HB242 20241-SB242,w095,A,main,Lets public bodies require offerors to state exceptions to liability terms in requests for proposals.
+p2142,20231-HB2450,d48,A,main,Lets construction managers bid on certain construction management contracts.
+p2154,20231-HB1955,w067,B,main,Removes a requirement that time-share instruments state whether the developer may change alternative purchases.
+p2156,20251-HB1671 20251-SB807,w067,B,main,Removes a reseller's duty to keep copies of time-share contact information.
+p2161,20251-HB2151,w068,A,main,"Drops a membership requirement from the definition of a community land trust, so more organizations qualify."
+p2170,20241-HB814,w136,A,main,"Requires the Virginia Tourism Authority to ensure historically accurate advertising, a new duty."
+p2174,20251-HB2091 20251-SB1180,w136,A,main,Requires the Workforce Development Department to ensure programs address high-demand industry needs.
+p2182,20231-SB1062,w134,A,main,Sets how state appropriations for African American cemeteries are allocated.
+p2194,20251-SB1118,w134,A,main,Requires localities to adopt a register of cemeteries on private property.
+p2197,20251-SB922,w125,A,main,Lets the State Treasurer pay unclaimed cash to an identified owner without a claim.
+p2204,20261-SB530,w048,A,main,Requires local officers and employees to file annual conflict disclosures electronically.
+p2208,20261-SB165,w019,B,main,Lets a contractor post a retainage bond in place of withheld retainage.
+p2213,20221-SB615,w116,A,main,Creates a Secretary of Disability Services Coordination in the Governor's office.
+p2214,20231-SB1060,w046,A,main,Allows licensing boards to disclose examination and licensure information.
+p2217,20251-SB1387,w114,A,main,Directs development of an emergency resource management system.
+p2227,20241-SB584,w116,A,main,Establishes a General Services Board to oversee the Department of General Services.
+p2234,20231-SB1384,w066,A,main,Requires housing authorities to let tenants keep common household pets.
+p2235,20251-SB1014,w128,A,main,"Bars state agencies from requiring a bachelor's degree for hiring, with an exception."
+p2255,20251-SB889,w005,A,main,Adds a distribution of retained historical horse racing wagering amounts to public recipients.
+p2258,20241-SB322,w112,A,main,Adds maintenance of primary evacuation routes to road project prioritization factors.
+p2261,20251-SB1364,w117,B,main,Lowers the years of experience required for some board appointments.
+p2262,20241-SB672,w124,B,main,Lets associations use assessments to pay their legal obligations.
+p2263,20221-SB217,w124,A,main,Requires association financial records to follow generally accepted accounting principles.
+p2264,20251-SB866,w117,A,main,Raises the years of experience required for Real Estate Board membership.
+p2265,20221-SB712,w116,A,main,Creates a Department of Regulatory Innovation and a regulatory sandbox.
+p2274,20261-SB286,w136,A,main,Requires DHRM to appoint a State Government Internship Coordinator.
+p2277,20251-SB934,w125,A,main,"Presumes unclaimed benefit fund property abandoned, which triggers reporting and return."
+p2290,20251-SB1059,w019,A,main,Raises the per-claim limit on the Contractor Transaction Recovery Fund.
+p2291,20261-SB565,w019,A,main,Extends a prior claim-limit increase to additional claimants.
+p2292,20251-SB867,w125,A,main,Requires the State Treasurer to exercise due diligence to find owners of unclaimed funds.
+p2302,20241-SB647,labor-09,A,main,Requires apprenticeship criteria in certain public contract invitations to bid.
+p2303,20231-SB912,w095,B,main,Prohibits public bodies from requiring offerors to state exceptions to contract terms.
+p2309,20231-SB969,w067,B,main,Removes a requirement that time-share instruments state whether the developer may change alternative purchases.
+p2310,20231-SB1469,w066,A,main,Extends tenant protections to people who live permanently in hotels and similar lodging.
+p2311,20251-SB884,w066,A,main,Lets tenants who are victims of abuse or trafficking end leases early.
+p2312,20241-SB596,housing-02,B,main,Shortens from 15 to seven days the notice before a landlord may end a tenancy for certain illegal activity.
+p2313,20231-SB891,w066,B,main,"Gives landlords 30 days, not 15, to itemize damages that exceed a security deposit."
+p2314,20231-SB870,w024,A,main,Requires a holder of a small estate asset to pay the funeral service establishment handling the funeral.
+p2323,20241-HB188,w057,A,main,Adds documents to the Advance Health Care Planning Registry.
+p2325,20241-HB327,w068,A,main,Directs DBHDS to amend the State Rental Assistance Program to improve housing access for people with disabilities.
+p2332,20261-HB465,w117,A,main,Requires three members of the Advisory Board on Behavior Analysis to be licensed behavior analysts.
+p2333,20251-HB2290,technology-privacy-09,B,main,Authorizes exchange of medical and mental health records with correctional facilities.
+p2334,20251-HB2655 20251-HB2752 20251-HB2754,technology-privacy-09,B,main,Authorizes exchange of medical and mental health records with correctional facilities.
+p2339,20261-HB380,w133,A,main,Adds celiac disease to the training materials for restaurant personnel.
+p2347,20251-HB1733 20251-SB1372,w011,A,main,Requires local social services to investigate petitions for relief of custody and sets a work group.
+p2353,20241-HB503,behavioral-social-10,B,main,Broadens the definition of credentialed addiction professionals to include licensed behavior analysts.
+p2360,20251-HB2714,behavioral-social-17,A,main,Lets DBHDS reallocate unused developmental disability waiver slots.
+p2363,20251-HB2300 20251-SB1090,w044,A,main,Creates a residential well water testing and treatment program and fund.
+p2364,20241-HB1295,w044,A,main,Creates a rural water supply program and fund.
+p2378,20261-HB782,w018,A,main,"Requires health care providers' phone caller ID to identify the practice, with a civil penalty."
+p2393,20251-HB2255 20251-SB1484,w055,A,main,Requires state licence and inspection fees for hospitals and nursing homes to cover regulatory costs.
+p2395,20261-HB1318 20261-SB738,behavioral-social-10,A,main,Requires hospitals with psychiatric emergency departments to have transfer agreements.
+p2405,20261-HB335,w119,A,main,Establishes an independent pharmacy access pilot program.
+p2406,20251-HB2023,w119,A,main,Establishes an independent pharmacy support program to fund pharmacies in underserved areas.
+p2411,20241-HB504,behavioral-social-10,B,main,Broadens the definition of licensed professionals to include licensed behavior analysts.
+p2413,20241-HB1052,environment-11,A,main,Requires quarterly reports to localities on private properties with onsite sewage systems.
+p2426,20251-HB1811,behavioral-social-15,A,main,Directs an income exemption for licensed personal care assistant providers.
+p2427,20241-HB620,behavioral-social-15,A,main,Directs Medicaid payment for essential hygiene products.
+p2431,20241-HB964,w128,A,main,Allows an attorney to serve as executive director of the Board of Medicine.
+p2436,20241-HB1204,w133,B,main,Loosens rules so mobile food units may carry out part of their sanitation and food preparation elsewhere.
+p2469,20261-HB222,w133,A,main,Directs the Board of Health to adopt regulations governing public swimming pools
+p2473,20251-HB1931,w012,A,main,Requires community services boards in central and eastern Virginia to set up a regional team serving older adults
+p2484,20241-HB1366,w128,B,main,Requires background checks for local social services employees and bars hiring anyone convicted of listed crimes
+p2489,20241-HB313 20241-SB178,w055,A,main,Directs the Inspector General to plan and fully investigate abuse and neglect complaints at state psychiatric hospitals
+p2494,20261-HB376,w118,A,main,Requires the Chief Medical Examiner to publish information and follow a protocol on sudden unexpected death in epilepsy
+p2495,20241-HB689,w118,A,main,Requires the Chief Medical Examiner to publish information and follow a protocol on sudden unexpected death in epilepsy
+p2497,20241-HB1194 20251-HB2378,w056,A,main,Requires drug manufacturers to provide for pharmacies to return expired drugs in order for their products to be dispensed as equivalents
+p2514,20261-HB450,ethics-transparency-07,B,main,Permits a fee of up to $17 for certified copies of vital records
+p2517,20251-HB2407,d17,A,main,Requires waterworks owners to report operational anomalies that could affect water quality within 24 hours
+p2518,20251-HB2749,d17,A,main,Requires waterworks owners to report anomalies and sets rules on negligence
+p2522,20231-HB1744,w011,B,main,Makes foster and adoptive home studies transferable between localities so they need not be repeated
+p2529,20231-HB2173,w133,B,main,Exempts bedding and upholstered furniture 75 years old or older from Board of Health regulation
+p2554,20231-HB1963,w013,A,main,Directs the Medicaid agency to amend developmental disability waivers to give individuals financial flexibility
+p2558,20231-HB1831,health-care-10,A,main,Allows completed LTSS screenings to be shared with local social services so eligibility need not be re-screened
+p2559,20231-HB2190,w118,A,main,Requires Medicaid managed care contracts to include data collection and reporting provisions
+p2560,20231-HB1598,w116,B,main,Transfers the medical cannabis program from the Board of Pharmacy to the Virginia Cannabis Control Authority
+p2561,20231-HB1597 20231-SB788,w116,B,main,Transfers medical cannabis oversight from the Board of Pharmacy into the Virginia Cannabis Control Authority
+p2563,20231-HB1573 20231-SB970,w093,B,main,Directs licensing boards to remove questions about mental health conditions from license applications
+p2575,20231-HB2374,w056,A,main,Bars pharmacists from refusing prescriptions solely because the prescriber used a telemedicine platform
+p2582,20231-HB2430,w058,A,main,Directs the Department of Social Services to start a three-year produce incentive pilot for eligible individuals
+p2585,20231-HB1917 20241-HB354,w133,A,main,Directs the Board of Health to adopt regulations governing public swimming pools
+p2590,20231-HB2380,w010,A,main,Directs the Department of Social Services to inform food banks so they can help people complete SNAP applications
+p2593,20231-HB2337,w133,A,main,Requires a working automated external defibrillator at every sports facility
+p2597,20231-HB1659,k12-23,A,main,Directs DBHDS and the Department of Education to set best practice standards for transferring records and services for students with disabilities
+p2599,20221-HB392,w118,A,main,Requires the Chief Medical Examiner to publish SUDEP information and a protocol
+p2600,20231-HB2402,w118,A,main,Requires the Chief Medical Examiner to publish SUDEP information and provide training
+p2607,20231-SB817,w123,B,main,Sets notice deadlines and validity rules for liens for attorney fees
+p2610,20231-SB1472,criminal-21,A,main,Makes violation of a permanent child protective order a Class 1 misdemeanor
+p2612,20231-SB801,w090,A,main,"Gives military criminal investigators conservator of the peace powers, including serving search warrants"
+p2623,20231-SB939,w030,A,main,Requires a written explanation for sentencing departures and provides an appeal for failures to follow the rules
+p2624,20231-SB1040,w104,A,main,Bars employers from using an employee's Social Security number as an identification number
+p2634,20231-SB810,w121,B,main,Removes permanent injunctions from the interlocutory orders that may be petitioned for review
+p2635,20231-SB895,w121,B,main,"Bars appeals of certain interlocutory decrees on marriage, custody and support"
+p2637,20231-SB814,civil-rights-14,A,main,Lets courts appoint a certified interpreter for deaf or hard-of-hearing persons without going through the state agency
+p2643,20231-SB1298,w114,A,main,Allows liquefied petroleum gas to be refilled or delivered to residential customers during a qualifying emergency
+p2644,20231-SB971,w120,A,main,Requires magistrates to ride along with on-duty law enforcement for six hours each year
+p2662,20221-SB299,w119,A,main,Directs guidelines for using the Sexual and Domestic Violence Victim Fund to support prosecutions
+p2664,20231-SB1025,w028,A,main,Exempts officers and agents of governmental agencies and entities from the rule excluding witnesses in civil cases
+p2669,20241-HB1153 20251-HB2585,w083,A,main,Lets three or more localities form a benefits consortium for self-funded employee plans
+p2676,20241-HB1265,w016,A,main,Bars consumer reporting agencies from reporting medical debt
+p2677,20241-HB1417,labor-08,B,main,Removes the locality certification and Commission audits of contractors' workers' compensation coverage
+p2681,20251-HB2323,w040,A,main,Requires utilities to advise controlled-environment agriculture facilities of available time-of-use rate structures
+p2682,20251-HB2266,w040,A,main,Directs the SCC to establish a distribution cost-sharing program for generation projects interconnecting to the grid
+p2689,20251-HB2697,w042,A,main,Adds military and national security review to DEQ permitting by rule for small wind energy projects
+p2691,20241-HB149 20241-SB529,w079,A,main,Amends the employee protection for lawful medicinal cannabis oil use
+p2694,20241-HB61 20241-SB722,w096,A,main,"Sets renewal periods for enterprise zones, which carry state business incentives"
+p2705,20241-HB1370,w016,A,main,Bars certain health care providers from reporting medical debt to consumer reporting agencies
+p2707,20241-HB114,w117,A,main,Adds two legislative members to the Health Insurance Reform Commission
+p2719,20241-HB915,w118,A,main,Requires quarterly financial reports from roadway operators to the SCC and transportation committee chairs
+p2720,20241-HB1390,ethics-transparency-06,A,main,Requires DHRM to give recognized employee associations a list of state employees' names and work addresses
+p2725,20241-HB595,w014,B,main,Lets a plan sponsor agree on an enrollee's behalf to conduct business by electronic means
+p2727,20261-HB670,w079,A,main,Ends the state exemption so labor and employment protections apply to public bodies where the law provides
+p2733,20261-HB358,w014,A,main,"Adds minimum standards for Medicare supplement policies, including risk adjustment"
+p2741,20241-HB4,w130,A,main,Sends a share of county plastic bag tax revenue to the towns within that county
+p2744,20241-HB723,w124,A,main,Requires board and committee meetings of a property owners association to be open to members
+p2745,20241-HB1205,w097,B,main,"Lets credit unions hold public deposits, widening where public money may be kept"
+p2755,20251-HB1672,T01,A,main,Requires competitive electric suppliers to meet all customer needs from PJM-region generation and certificates
+p2771,20241-HB1103,w104,B,main,Lets the Virginia Employment Commission share confidential employment information with the Port Authority
+p2794,20231-SB1455,w114,A,main,Lets a locality's chief law-enforcement officer impose a curfew during a civil disturbance
+p2808,20241-SB305 20251-SB1171,local-land-use-09,A,main,"Lets localities prohibit or regulate gas-powered leaf blowers, with civil penalties"
+p2817,20231-SB1151,d10,A,main,Standardizes how often and how long local notices must be published in newspapers and print media
+p2840,20221-SB132,w008,B,main,Allows localities to designate smoking areas near playgrounds and sports fields in outdoor parks
+p2854,20261-SB711,w021,A,main,Allows discovery in certiorari review of zoning board of appeals decisions
+p2856,20261-SB781,housing-11,B,main,Lets localities reject or defer rezoning for housing based on the adequacy of public facilities
+p2868,20231-HB1910,elections-03,A,main,Requires instructions and adds a penalty for groups that send unsolicited absentee ballot applications
+p2926,20221-SJ3 20231-SJ226,w045,A,main,Allows perpetual easements on public property to be granted to public bodies and the United States
+p2961,20231-SB1092,elections-18,B,main,Keeps election officials' home addresses off voter registration records as protected voters
+p2962,20231-SB907,elections-18,B,main,Keeps election officials' home addresses off voter registration records as protected voters
+p2970,20261-HB1528,w135,A,main,Requires parties to nominate special-election candidates within seven days of the writ
+p3001,20241-HB189,w079,A,main,Requires employers to grant leave to officers of elections without loss of seniority or benefits
+p3019,20231-HB1530,w135,B,main,Extends the time parties have to nominate special-election candidates by methods other than a primary
+p3026,20231-HB1377,w039,A,main,Requires cancellation of registrations of deceased or disqualified voters within seven days of discovery
+p3036,20241-HB943,elections-18,B,main,Adds local electoral board members and registrar staff to protected voter status
+p3070,20231-HB1993 20231-SB905,w090,B,main,Withholds fire marshals' police powers until they finish a law-enforcement course
+p3071,20241-HB945,w099,A,main,Widens the firearm safety device tax credit by expanding the definition of the device
+p3072,20241-HB602,w119,A,main,Creates a center and a fund for firearm violence intervention and prevention
+p3073,20241-HB1325,firearms-10,B,main,Drops the requirement to mail consent forms to State Police for firearm transfer checks
+p3077,20231-HB1536,w079,A,main,Requires the grievance procedure manual to add provisions for Corrections and Juvenile Justice employees
+p3078,20261-HB927,w118,A,main,Creates reporting platforms for suspected human trafficking and quarterly reports
+p3091,20261-HB1421,w116,B,main,Transfers the State Board of Local and Regional Jails' administrative authority to another body
+p3097,20261-HB1333,labor-14,A,main,Encourages employers to keep paid firefighters' scheduled shifts within 42 hours a week
+p3142,20241-SB26,alcohol-cannabis-gaming-05,B,main,Exempts campgrounds from the ban on public drinking of alcohol
+p3145,20251-SB870,w104,B,main,Lets Medicaid and social services agencies access inmates' medical and mental health information
+p3149,20251-SB770,police-prisons-11,B,main,Consolidates the Board's separate reports on inmate deaths into a single report
+p3172,20261-SB833,w107,A,main,Prohibits consumption and possession of open containers in the passenger area of motor vehicles
+p3180,20251-SB1273,w119,A,main,Establishes a Subsidized Work Experience Program for people eligible for TANF
+p3181,20251-SB1054,alcohol-cannabis-gaming-01,B,main,"Directs the Cannabis Control Authority to draft rules for adult-use marijuana cultivation, sale and delivery"
+p3203,20231-HB1606,civil-rights-09,A,main,Adopts a definition of anti-Semitism for the Code's discrimination provisions
+p3251,20231-HB2477,w116,A,main,Creates the Care Economy Business Council as an advisory council
+p3261,20261-HB485,w116,A,main,Creates a Children's Cabinet to advise the Governor
+p3352,20251-HB2192,d21,B,main,Repeals the four-level earned sentence credit system and caps credits at 4.5 for every 30 days served.
+p3474,20231-HB2174,w053,A,main,Makes marriage between two parties lawful regardless of their sex or gender.
+p3483,20261-HB203,w116,A,main,Establishes the Middle Eastern and North African Advisory Board.
+p3494,20261-HB433,w058,A,main,Directs the Department of Health to evaluate additional disorders for newborn screening.
+p3503,20231-HB2260,w117,A,main,Adds members to the Peninsula Airport Commission.
+p3504,20231-HB2492,w117,A,main,Adds the Health Commissioner or a designee to the Board for People with Disabilities.
+p3530,20241-HB626,w119,A,main,Establishes a pilot program and fund to reduce youth involvement in gun violence.
+p3533,20231-HB2391 20231-SB913,w117,A,main,Makes the Secretary of Finance a permanent member of the Public-Private Partnership Advisory Commission.
+p3552,20241-HJ86,w132,A,main,Defines a person's sex for purposes of Virginia law as biological sex at birth.
+p3576,20251-SB1005,w057,A,main,Requires health care facilities to provide information to sexual assault patients.
+p3577,20241-HB369,w064,A,main,"Requires a task force and a campus sexual misconduct climate survey, with a civil penalty for institutions."
+p3580,20231-HB2086 20241-HB239,w116,A,main,Establishes the Advisory Council on Sickle Cell Disease.
+p3589,20241-HB178,w116,A,main,Establishes the Social Work Advisory Board.
+p3617,20241-HB1540,w116,A,main,"Establishes the Virginia African American, Asian American, Pacific Islander, Latino, and Indigenous Education Advisory Board."
+p3636,20241-HB1233,w111,A,main,Lets localities spend unpaved secondary highway funds on enhanced maintenance and other improvements besides paving.
+p3640,20261-HB814 20261-SB757,w116,A,main,"Establishes the Virginia African American, Asian American, Pacific Islander, Latino, and Indigenous Education Advisory Board."
+p3650,20261-HB1188 20261-SB447,w116,A,main,Establishes the Virginia Boys and Men Advisory Commission.
+p3651,20261-HB918 20261-SB510,w116,A,main,Establishes the Virginia Clean Energy Research and Support Center.
+p3655,20261-HB179,w116,A,main,Establishes the Virginia Fleet Modernization Advisory Council.
+p3659,20261-HB1498,w116,A,main,Establishes the Virginia Interagency Council on Homelessness.
+p3660,20241-HB374,w116,A,main,Establishes the Virginia Minority Business Commission.
+p3661,20241-HB132,w116,A,main,Establishes the Virginia Minority Business Commission.
+p3670,20241-HB1480 20261-HB1192,w116,A,main,Establishes the Virginia-Ireland Advisory Board.
+p3679,20251-HB2617 20251-SB1120,w116,A,main,Establishes a permanent Commission on Women's Health in the legislative branch.
+p3684,20251-SB1131,w045,B,main,Requires localities in Planning District 8 to consider trail and bicycle use before abandoning a highway.
+p3688,20231-HB1772,w083,A,main,Authorizes local governing bodies to provide for seizure and impounding of illegally operated all-terrain vehicles.
+p3689,20241-HB234,w083,A,main,Authorizes a city to provide by ordinance for seizure and impounding of illegally operated all-terrain vehicles.
+p3690,20241-SB516,w083,A,main,Authorizes localities to provide for seizure and impounding of all-terrain vehicles and off-road motorcycles.
+p3712,20231-HB1620,transportation-23,B,main,"Lets the owner at the time of a crash, not only the current owner, inspect the crash report."
+p3713,20231-SB1028,transportation-23,B,main,"Lets the owner at the time of a crash, not only the current owner, inspect the crash report."
+p3716,20261-HB608,w106,A,main,Lets dealer plates be used for delivering vehicle parts and small amounts of fuel.
+p3718,20251-HB1750,w095,B,main,"Lets the Department of Transportation do nonemergency Interstate maintenance with its own employees, removing a contracting rule."
+p3721,20241-HB661,w095,B,main,"Lets design-build contractors bid without keeping a professional engineer on staff, removing a condition."
+p3728,20261-HB1097,w120,A,secondary,Requires law-enforcement and EMS training on communicating with drivers with autism.
+p3729,20231-HB2247,professions-09,B,main,Raises license costs for driver training schools and lengthens license validity to two years.
+p3730,20231-SB1063,professions-09,B,main,Raises license costs for driver training schools and lengthens license validity to two years.
+p3750,20261-HB343,w083,A,main,Lets localities require children to wear helmets on motorized and nonmotorized scooters.
+p3753,20251-HB2020 20251-SB1288,w111,A,main,Adds the Town of New Market to the localities that may receive highway maintenance funds.
+p3754,20231-SB862,w101,A,main,Eliminates the highway use fee and mileage-based user fee program.
+p3756,20231-SB865,w101,A,main,Exempts registered low-speed vehicles from the highway use fee.
+p3757,20231-HB2254,w101,A,main,Lets owners contest the highway use fee and be reimbursed for any amount found improper.
+p3760,20231-SB1165,transportation-02,A,main,Authorizes law-enforcement devices in the highway right-of-way at a locality's request.
+p3761,20231-HB1437,transportation-02,A,main,Authorizes law-enforcement devices and public-safety uses in the highway right-of-way.
+p3765,20241-HB1037,transportation-02,A,main,Authorizes law-enforcement devices in the highway right-of-way.
+p3766,20241-SB206,transportation-02,A,main,Authorizes law-enforcement devices in the highway right-of-way.
+p3792,20251-HB2256,w118,B,main,"Raises from $1,500 to $5,000 the damage threshold for forwarding accident reports to DMV."
+p3794,20261-SB376,w104,B,main,Lets an attorney require a phone provider to preserve an injured person's mobile phone data after a collision.
+p3795,20241-HB1107,professions-09,B,main,Lets the Motor Vehicle Dealer Board set the cost of examinations of licensee records.
+p3796,20231-SB864,professions-07,A,main,"Presumes out-of-state businesses selling five or more vehicles to be dealers, subject to dealer licensing."
+p3803,20261-HB1386,w016,A,main,Lets holders of judgments for breach of extended service contracts recover from the Motor Vehicle Transaction Recovery Fund.
+p3810,20241-HB1526,w106,A,main,Requires DMV to issue overweight permits for electric utility trucks.
+p3812,20261-HB545 20261-SB15,w119,A,main,Creates a Motorcycle Driver Improvement Clinic Fund and motorcycle driver improvement clinics.
+p3818,20241-HB557,w045,B,main,"Directs the Northern Virginia Transportation Authority to prioritize preserving public parklands, natural beauty and wildlife refuges"
+p3824,20261-HB409,d53,B,main,"Clarifies the exemption from stopping for a stopped school bus on the far side of a divided highway, on an access road or in certain driveways"
+p3825,20231-HB1723,d53,A,main,"Makes evidence that a bus stopped with warning devices activated is prima facie proof it stopped to load or unload children, easing proof of violations"
+p3826,20231-HB1995,d53,A,main,Extends from 10 days to 30 business days the time to issue a summons for passing a stopped school bus
+p3827,20231-SB1069,d53,A,main,Requires a driver approaching a pedestrian crossing a highway to stop for the pedestrian rather than merely yield
+p3831,20231-HB1883,transportation-15,B,main,Repeals the requirement to obtain a nontransferable permanent farm use placard for vehicles claiming the farm use exemption from registration and decal requirements
+p3843,20241-HB305,w111,A,main,Directs regional fuels tax revenue to localities outside the regional authorities for improving secondary roads
+p3857,20231-HB1537,w072,A,main,"Increases the distance before a stop at which a school bus must activate its warning devices, from 100 to 200 feet or from 200 to 500 feet"
+p3863,20251-HB2141,w107,A,main,Raises the civil penalty for placing signs or advertisements within the limits of a highway from $100 to $250
+p3864,20251-SB1458,transportation-15,B,main,Lets an owner whose car must carry two plates display one plate for an added $100 annual fee
+p3883,20241-SB94,w110,A,main,Bars tow truck drivers and towing operators from soliciting or offering services at a law-enforcement-requested tow
+p3884,20231-HB1745,w110,A,main,Bars tow truck drivers and towing operators from monitoring law-enforcement communications to locate wrecked or disabled vehicles
+p3885,20261-SB455,w110,A,main,Bars towing and recovery operators from employing tow truck drivers who are not registered with the Department of Criminal Justice Services
+p3886,20241-HB1073,w110,A,main,Bars tow truck drivers from driving by the scene of a law-enforcement-requested tow in order to solicit the owner
+p3890,20231-HB2392,w110,B,main,Lets towing and recovery operators recover reasonable attorney fees and costs in civil actions to collect towing costs or enforce liens
+p3891,20231-HB1516,w110,A,main,Requires towing operators to let owners recover personal items from their place of business without retrieving the vehicle or paying a fee
+p3894,20231-HB1649,w110,B,main,Bars localities from setting towing-fee limits for trespassing passenger cars below the statewide maximum charges
+p3895,20231-SB979,w110,B,main,Bars localities from setting towing-fee limits for trespassing passenger cars below the statewide maximum charges
+p3897,20241-SB66,w110,A,main,Lowers the maximum hookup and initial fee for a passenger car towed without the owner's consent from $150 to $50
+p3898,20261-SB124,w119,A,main,"Clarifies that the Commonwealth owes payments or reimbursements to vehicle owners or lienholders for towing, impounding, immobilizing or storing certain vehicles"
+p3901,20251-HB2261,w017,B,main,"Limits trailer franchise requirements to new trailers over 30,000 pounds gross vehicle weight rating, narrowing rules on how manufacturers deal with dealers"
+p3902,20251-SB1004,w017,B,main,"Limits trailer franchise requirements to new trailers over 30,000 pounds gross vehicle weight rating, narrowing rules on how manufacturers deal with dealers"
+p3904,20261-HB200,w111,A,main,Changes the purposes and geographic reach of the Transit Ridership Incentive Program and removes administrative requirements on its funds
+p3909,20261-HB762,w111,A,main,Allows sidewalks and new sidewalk projects to be weighed in statewide and Northern Virginia transportation project prioritization
+p3911,20231-HB1495,w014,B,main,Removes the requirement that transportation network companies maintain $1 million of uninsured and underinsured motorist coverage
+p3912,20231-SB1216,w014,B,main,"Sets transportation network companies' uninsured and underinsured motorist coverage at the $30,000 minimum required for other motor vehicle policies"
+p3924,20241-HB143,w046,A,main,Requires a publicly accessible database and map of approved utility work in highway rights-of-way
+p3927,20241-HB883,w106,B,main,Expands the places where operating a vehicle or scooter without compliant mufflers or exhaust systems is prohibited
+p3928,20221-SB368,w016,A,main,Requires vehicle history report companies to notify owners and lienholders when a vehicle is deemed nonrepairable
+p3934,20231-SB1051,w110,A,main,"Allows utility service vehicles to be left temporarily on private property without the owner's consent during utility work, limiting towing"

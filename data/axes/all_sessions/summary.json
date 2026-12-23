@@ -1,0 +1,25 @@
+{
+ "items": 6593,
+ "placements agreed": 3346,
+ "bills placed": 3166,
+ "disagreements": 762,
+ "bills not answered by a rater": 2,
+ "bills placed by session": {
+  "20251": 1171,
+  "20241": 1004,
+  "20231": 912,
+  "20261": 72,
+  "20242": 5,
+  "20262": 2
+ },
+ "lines set aside": {
+  "bill not answered": 1
+ },
+ "blind test (2026 bills already agreed by two raters)": {
+  "bills": 180,
+  "right topic and end": 161,
+  "agreed on another topic": 9,
+  "right topic, opposite end": 2,
+  "placements agreed": 174
+ }
+}

@@ -16,6 +16,9 @@ SCHED_D_COLS = ("ReportId", "FirstName", "MiddleName", "LastOrCompanyName", "Suf
                 "Amount", "ItemOrService", "ScheduleDId")  # payments made; the payee's address is never read
 
 
+MONTHS = re.compile(r"20(1[2-9]|2\d)_\d\d$")  # the monthly folders of the bulk files: they start in March 2012, and the older ones (1999 to 2011) hold no gifts to candidates
+
+
 def read_cols(path, cols):
     """Yield one dict per row holding only `cols`. A row with the wrong number of fields (the source has a few
     with unescaped quotes) is yielded as None so the caller can count it."""
@@ -186,6 +189,14 @@ def _words(text):
     t = re.sub(r"(?<=[a-z])\?(?=[a-z])", "", t)  # the source prints some apostrophes as '?': O?Connor, America?s
     t = re.sub(r"political action committee", " pac ", t)
     return re.sub(r"[^a-z0-9]+", " ", t).split()
+
+
+def purpose_key(text):
+    """A payment's purpose with case, punctuation and spacing ignored: 'Media-buy.' and 'media buy' are one purpose."""
+    return re.sub(r"[^a-z0-9$%#&+]+", " ", text.lower()).strip()
+
+
+assert purpose_key(" Media-buy. ") == purpose_key("media  BUY") == "media buy" and purpose_key("--") == ""
 
 
 def norm_org(name):

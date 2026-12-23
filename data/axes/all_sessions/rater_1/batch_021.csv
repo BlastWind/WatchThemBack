@@ -1,0 +1,53 @@
+item,topic_id,end,centrality,reason
+i01001,criminal-06,B,main,"Requires courts to tell defendants whose only income is Social Security that no payment is due, and caps payment plans at the garnishable amount for others, which limits collection of court costs"
+i01002,labor-03,A,main,"Creates a state paid family and medical leave insurance program funded by employer and employee premiums"
+i01003,,none,,
+i01004,,none,,
+i01005,,none,,
+i01006,higher-ed-04,A,main,"Establishes a new state grant program at public colleges to address student hunger"
+i01007,higher-ed-08,A,main,"Requires public school and college athletic teams to be designated by biological sex and bars students whose biological sex is male from teams designated for females"
+i01008,,none,,
+i01009,,none,,
+i01010,civil-rights-05,A,main,"Prohibits gender transition procedures for minors and bars public funds and health plan coverage for them"
+i01011,taxes-01,B,main,"Creates a refundable income tax credit that repays car tax paid to localities by lower-income taxpayers, lowering their vehicle tax cost"
+i01012,,none,,
+i01013,,none,,
+i01014,,none,,
+i01015,,none,,
+i01016,technology-privacy-12,A,main,"Requires every school board to adopt and each school to implement policies restricting student cell phone possession and use during school hours"
+i01017,,none,,
+i01018,,none,,
+i01019,health-care-02,A,main,"Requires health insurers and HMOs to cover acupuncture treatments"
+i01019,professions-03,B,main,"Expands the statutory definition of acupuncture to add dry needling and gua sha, widening the acts acupuncturists may perform"
+i01020,,none,,
+i01021,ethics-transparency-06,B,secondary,"Exempts the Children's Ombudsman from the Virginia Freedom of Information Act, a side provision in a bill mainly about the Office"
+i01022,,none,,
+i01023,health-care-02,A,main,"Requires insurers to cover at-home blood pressure monitors with no copayment or fee for eligible individuals"
+i01024,,none,,
+i01025,taxes-03,A,main,"Adds a seven percent income tax bracket for income above $600,000"
+i01025,taxes-02,A,main,"Raises the state income tax standard deduction for 2023 through 2025 and indexes it to inflation thereafter"
+i01026,labor-06,B,main,"Repeals the provisions that bar agreements making union membership a condition of employment"
+i01027,,none,,
+i01028,,none,,
+i01029,,none,,
+i01030,,none,,
+i01031,,none,,
+i01032,,none,,
+i01033,,none,,
+i01034,local-land-use-14,A,main,"Lets localities adopt a healthy communities strategy in their comprehensive plan that addresses pollution and health risks in neighborhoods"
+i01035,courts-civil-10,A,main,"Lets a person depicted in synthetic digital content sue for its use in fraud and makes such use a misdemeanor"
+i01036,reproductive-04,A,main,"Requires health insurers to cover contraceptive drugs and devices, including over-the-counter ones, without copayment or fee in most cases"
+i01037,,none,,
+i01038,veterans-emergency-10,A,main,"Bars deployment of the Virginia National Guard into active duty combat unless Congress declares war or authorizes the action"
+i01039,,none,,
+i01040,k12-15,A,main,"Requires local school boards to provide literacy instruction and reading intervention to students in grades four through eight"
+i01041,,none,,
+i01042,,none,,
+i01043,ethics-transparency-06,B,main,"Excludes from public disclosure personal information about minors who take part in state-run internship or apprenticeship programs"
+i01044,,none,,
+i01045,,none,,
+i01046,,none,,
+i01047,technology-privacy-10,A,main,"Creates operating standards for AI developers and deployers, including risk avoidance, disclosures and impact assessments, enforced by the Attorney General"
+i01048,,none,,
+i01049,,none,,
+i01050,criminal-24,A,main,"Makes it a crime to obstruct health care facility entrances and to approach people within eight feet in a 40-foot zone around them"

@@ -32,17 +32,19 @@ export type FunderRow = [id: string, name: string, kind: string, total: number, 
 export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; /** One person who held two ids: the old id, and the one their page is under now. */ joined: Record<string, string>; period: { from: string; to: string } }
 export interface TopicCard { id: string; question: string; end_a: string; end_b: string; subject_ids: string[]; parent_id: string | null; bills: Record<string, number>; contested: Record<string, number> }
 export interface Topics { subjects: { id: string; name: string }[]; topics: TopicCard[] }
-export interface Meta { session: string; retrieved: string; source_name: string; source_url: string }
+export interface Meta { session: string; retrieved: string; source_name: string; source_url: string; /** Latest first. */ sessions: [code: string, name: string][]; names: NamesDTO }
+/** What this government calls things, and where its records are (governments/<id>/names.json). The shared views name nothing themselves. */
+export interface NamesDTO { place: string; legislature: string; bills_site: string; law: string; elections_office: string; results_from: string; money: { name: string; gifts: string; payments: string; report: string }; budget: { name: string; url: string }; news: { since: string; outlets: string[] } }
 export type BillRow = [key: string, number: string, title: string, outcome: string | null, patronId: string | null, patronName: string | null,
-  topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string];
-export interface Roll { body: Body; stage: string; date: string; yeas: number; nays: number; url: string; committee: string; votes: Record<'Y' | 'N' | 'O', string[]>; by_party: Split }
+  topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string, session: string, /** The committee it was first sent to, or ''. */ committee: string, /** What kind of routine business it is, '' if not settled, null if it is not routine. */ routine: string | null];
+export interface Roll { body: Body; stage: string; date: string; yeas: number; nays: number; url: string; committee: string; /** The count the record prints, when its list of names is one short. */ printed?: [number, number]; votes: Record<'Y' | 'N' | 'O', string[]>; by_party: Split }
 export interface BillPage { number: string; title: string; lis_url: string; summary: string; summary_kind: string; introduced: string; patron: { id: string | null; name: string } | null;
-  outcome: { outcome: string; chamber: string; place: string; date: string; line: string } | null; topics: { id: string; end: string; reason: string; basis: string }[];
-  history: [date: string, chamber: string, text: string, roll: string][]; rolls: Record<string, Roll>; referred: string[];
+  outcome: { outcome: string; chamber: string; place: string; date: string; line: string } | null; topics: { id: string; end: string; reason: string; basis: string; centrality: 'main' | 'secondary' }[];
+  history: [date: string, chamber: string, text: string, roll: string][]; rolls: Record<string, Roll>; referred: string[]; session: string; routine: string | null; patrons: [member: string, role: string][];
   laws?: [section: string, heading: string, url: string][] | null;
   governor?: [date: string, action: string, chapter: string, name: string][] }
-/** Every committee and subcommittee (v3-committees.json): id -> [name, chamber, parent committee id or '', member ids]. */
-export type Committees = Record<string, [name: string, body: Body, parent: string, members: string[]]>;
+/** Every committee and subcommittee (v3-committees.json): id -> [name, chamber, parent committee id or '', member ids now, {earlier session: member ids then}]. */
+export type Committees = Record<string, [name: string, body: Body, parent: string, members: string[], before: Record<string, string[]>]>;
 export interface FunderPage { id: string; name: string; kind: string; industry: { id: string; name: string; behind: string; source: string } | null; about?: { text: string; source: string; decided_by: string } | null; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 export type View = { title: string; body: Kid; wide?: boolean };
 /** One government the site has data for (static/governments.json). */
@@ -64,7 +66,7 @@ export function get<X>(path: string): Promise<X> {
   return cache.get(url) as Promise<X>;
 }
 /** One donor, bill, topic or person, out of the pack that holds it (build/pack.py). Fails when there is none with that id. */
-export async function entry<X>(folder: 'network/node' | 'funder' | 'v3/bill' | 'money' | 'topic' | 'v2/member', id: string): Promise<X> {
+export async function entry<X>(folder: 'network/node' | 'network/pay' | 'funder' | 'v3/bill' | 'money' | 'topic' | 'v2/member' | 'v3/budget', id: string): Promise<X> {
   const packs = (await get<PackIndexDTO>('pack/index'))[folder], dir = 'pack/' + folder.replace('/', '-') + '/';
   if (packs?.own.includes(id)) return get<X>(dir + 'own/' + id);
   const all = packs ? await get<Record<string, X>>(dir + slot(id, packs.n)) : {};
@@ -104,9 +106,11 @@ export const ROLE: Record<Body, string> = { House: 'Delegate', Senate: 'Senator'
 export const KIND_WORDS = ['people', 'businesses and groups', 'political committees'];
 /** '2026-02-03' as 'Feb 3' (or 'Feb 3, 2026' with the year). Blank stays blank. */
 export const day = (iso: string, year = false): string => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('en-US', year ? { month: 'short', day: 'numeric', year: 'numeric' } : { month: 'short', day: 'numeric' }) : '';
-/** 'HB19' as 'HB 19'. */
-export const billName = (key: string): string => key.replace(/^([A-Z]+)(\d+)$/, '$1 $2');
-console.assert(billName('HB19') === 'HB 19' && day('2026-02-03') === 'Feb 3' && usdK(275000) === '$275k', 'formats');
+/** 'HB19' as 'HB 19', and '2025-HB19', a bill of an earlier session, as 'HB 19 (2025)'. */
+export const billName = (key: string): string => key.replace(/^(?:(\d{4})-)?([A-Z]+)(\d+)$/, (_, year, letters, n) => letters + ' ' + n + (year ? ' (' + year + ')' : ''));
+/** The way back: a bill's name, or its key, as its key. */
+export const billKey = (name: string): string => name.replace(/^([A-Z]+) ?(\d+)(?: ?\((\d{4})\))?$/, (_, letters, n, year) => (year ? year + '-' : '') + letters + n);
+console.assert(billName('HB19') === 'HB 19' && billName('2025-HB19') === 'HB 19 (2025)' && ['HB19', '2025-HB19'].every(k => billKey(billName(k)) === k && billKey(k) === k) && day('2026-02-03') === 'Feb 3' && usdK(275000) === '$275k', 'formats');
 export const share = (m: Member, d: number): number | null => { const [a, b] = m.dirs[d]; return a + b ? a / (a + b) : null; };
 export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.site.members.filter(keep).map(m => share(m, d)).filter((v): v is number => v != null);
 
@@ -119,7 +123,7 @@ export const funderHref = (id: string): string => govHref('funder/' + encodeURIC
 export const politicianHref = (id: string): string => govHref('politician/' + encodeURIComponent(id));
 /** The money web, with one name chosen: a donor, a member, a politician or a network node. */
 export const moneyHref = (id = ''): string => govHref(id && 'money/' + encodeURIComponent(id));
-export const billHref = (key: string): string => govHref('bill/' + encodeURIComponent(key.replace(/\s/g, '')));
+export const billHref = (key: string): string => govHref('bill/' + encodeURIComponent(billKey(key)));
 /** Open one of the site's own pages without loading the site again; the router in v3.ts listens for popstate. */
 export const visit = (href: string): void => { history.pushState(null, '', href); dispatchEvent(new PopStateEvent('popstate')); };
 export const link = (href: string, ...kids: Kid[]): HTMLElement => h('a', { href }, kids);
@@ -215,24 +219,32 @@ export function track(label: string, marks: [cls: string, at: number][], d: Dir)
 }
 
 // ---- bills ----
-const TONE: Record<string, string> = { 'became law': 'done', vetoed: 'fail', 'defeated on the floor': 'fail', 'died in committee': 'fail', 'died in conference': 'fail' };
+const TONE: Record<string, string> = { 'became law': 'done', 'agreed to': 'done', vetoed: 'fail', 'died without a final vote': 'fail', 'defeated on the floor': 'fail', 'died in committee': 'fail', 'died in conference': 'fail' };
 export const tone = (outcome: string | null): string => outcome ? TONE[outcome] || 'muted' : 'muted';
 export const statePill = (outcome: string | null): HTMLElement => h('span', { class: 'state ' + tone(outcome) }, icon(tone(outcome)), cap(outcome || 'no outcome found'));
 export const label = (text: Kid, href?: string, cls = ''): HTMLElement => h(href ? 'a' : 'span', { class: 'label ' + cls, href }, text);
 /** One bill as a row of a list, in the manner of an issue list. `tagged`: name its topics, for lists that are not already under one. */
+/** Routine business: bills with no two ends. A label, never a topic. The kinds are the raters' words, for every government. */
+const ROUTINE: Record<string, string> = { study: 'orders a study or report', honor: 'names, honors or marks a day', appointment: 'elects a judge or confirms an official', procedure: 'the legislature\'s own rules and schedule', budget: 'the budget or bonds',
+  charter: 'one place\'s charter or boundary', 'one-person': 'a claim or relief for one person or body', wording: 'changes wording only', statement: 'states a view, or asks Congress to act', '': 'kind not settled' };
+export const routineName = (kind: string): string => 'Routine: ' + ROUTINE[kind];
+export const ROUTINE_ID = 'routine', routineHref = (): string => govHref('topics/' + ROUTINE_ID);
+/** Each kind as a card the Topics page can list bills under. */
+export const routineCards: TopicCard[] = Object.keys(ROUTINE).map(k => ({ id: ROUTINE_ID + '-' + k, question: routineName(k), end_a: '', end_b: '', subject_ids: [ROUTINE_ID], parent_id: null, bills: {}, contested: {} }));
 export function billRow(b: BillRow, tagged = true): HTMLElement {
   const patron = b[4] ? db.member.get(b[4]) : null, topics = b[6].map(id => db.topic.get(id)).filter((t): t is TopicCard => !!t);
   return h('li', { class: 'brow', 'data-text': b[0] + ' ' + billName(b[0]) + ' ' + b[2] + ' ' + (b[5] || '') },
     h('span', { class: 'st ' + tone(b[3]), title: cap(b[3] || '') }, icon(tone(b[3]))),
     h('div', null,
       h('a', { class: 'btitle', href: billHref(b[0]) }, b[2]),
-      h('p', null, h('span', { class: 'mono' }, billName(b[0])), ' · ', cap(b[3] || 'no outcome found'), b[9] ? ' · introduced ' + day(b[9]) : '',
+      h('p', null, h('span', { class: 'mono' }, billName(b[0])), ' · ', cap(b[3] || 'no outcome found'), b[9] ? ' · introduced ' + day(b[9], true) : '',
         patron ? [' by ', link(memberHref(patron), title(patron))] : b[5] ? ' by ' + b[5] : ''),
-      tagged && topics.length ? h('p', { class: 'labels' }, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : null),
+      tagged && topics.length ? h('p', { class: 'labels' }, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : tagged && b[12] != null ? h('p', { class: 'labels' }, label(routineName(b[12]), routineHref())) : null),
     h('span', { class: 'bvotes mono' }, b[7] ? h('span', null, 'House ' + b[7][0] + '–' + b[7][1]) : null, b[8] ? h('span', null, 'Senate ' + b[8][0] + '–' + b[8][1]) : null));
 }
 
 // ---- page furniture ----
+export const crumbsOf = (...path: [text: string, href?: string][]): HTMLElement => h('nav', { class: 'crumbs', 'aria-label': 'You are here' }, path.map(([text, href], i) => [i ? h('span', { 'aria-hidden': 'true' }, '/') : null, h(href ? 'a' : 'b', { href, title: text }, text)]));
 export function tabs(base: string, current: string, names: [id: string, text: string, count?: number][]): HTMLElement {
   return h('nav', { class: 'tabs', 'aria-label': 'Views' }, names.map(([id, text, count]) =>
     h('a', { href: base + (id ? '/' + id : ''), 'aria-current': id === current ? 'page' : null }, text, count == null ? null : h('span', { class: 'count' }, num(count)))));
@@ -259,13 +271,12 @@ export function seg<T extends string>(name: string, options: [T, string][], curr
 }
 export const box = (heading: Kid, ...kids: Kid[]): HTMLElement => h('section', { class: 'box' }, heading ? h('header', null, heading) : null, kids);
 const month = (date: string): string => new Date(date.slice(0, 7) + '-01T00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
-/** 'Jan 2024 – Dec 2026': the months the money covers, said beside every total. The votes cover one session. */
+/** 'Jan 2024 – Dec 2026': the months the money covers, said beside every total. */
 export const moneyDates = (): string => month(db.site.period.from) + ' – ' + month(db.site.period.to);
 /** The money is dated from later than the campaign that won someone their seat (missedWin). */
 export const missedNote = (cycle: string | null): Kid => cycle ? h('p', { class: 'sub' }, 'Not included: the campaign that elected them in ' + month(cycle) + '. Our money data starts in ' + month(db.site.period.from) + '.') : null;
 export const sourceVotes = (): HTMLElement => h('p', { class: 'source' }, 'Votes: roll calls of the ' + db.meta.session + ', from the ', out(db.meta.source_url, db.meta.source_name), ', retrieved ' + db.meta.retrieved + '.');
-// shortcut: names Virginia's money source; move it into each government's meta.json when a second government has money.
-export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out('https://apps.elections.virginia.gov/SBE_CSV/CF/', 'Virginia Department of Elections'),
+export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money: itemised contributions reported to the ', out(db.meta.names.money.gifts, db.meta.names.money.name),
   ', ' + db.site.period.from + ' to ' + db.site.period.to + '. Donor names were matched by rule and have not been checked by a person.');
 /** One news item: date, outlet, headline, address, about (subject or mentioned), the sentence that names the entity, who judged it. */
 export type NewsItem = [date: string, outlet: string, headline: string, url: string, about: string, quote: string, who: string, summary?: string];
@@ -286,5 +297,5 @@ export async function news(): Promise<Record<string, NewsItem[]>> {
 export const newsList = (items: NewsItem[], name: string): Kid => items.length ? [h('ul', { class: 'list' }, items.map(([date, outlet, headline, url, about, quote, , summary]) =>
     h('li', null, h('span', { class: 'line' }, out(url, headline), h('small', null, outlet + ' · ' + date)), h('small', null, (about === 'subject' ? 'About ' + name + '. ' : 'Names ' + name + '. ') + (quote ? '“' + quote + '”' : ''), summary != null ? 'Wider search. ' + (summary && 'Our summary: ' + summary) : '')))),
   items.some(x => x[7] != null) ? h('p', { class: 'source' }, 'Articles marked “Wider search” were found by a separate web search over more outlets. The note below is about the others.') : null, sourceNews()] : [h('p', { class: 'blank' }, 'No article found by us in the outlets we read.'), sourceNews()];
-export const sourceNews = (): HTMLElement => h('p', { class: 'source' }, 'News: articles since 2024 from Cardinal News, VPM, WRIC and Virginia Business that name this person or group, found through each site\'s own search. Two AI raters agreed that each is about this one and not a namesake; nobody has checked them yet. Other outlets were not searched, so this is not all the coverage.');
-export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters and have not been checked by a person.');
+export const sourceNews = (): HTMLElement => h('p', { class: 'source' }, 'News: articles since ' + db.meta.names.news.since + ' from ' + new Intl.ListFormat('en-GB').format(db.meta.names.news.outlets) + ' that name this person or group, found through each site\'s own search. Two AI raters agreed that each is about this one and not a namesake; nobody has checked them yet. Other outlets were not searched, so this is not all the coverage.');
+export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters, or two of three, and have not been checked by a person.');

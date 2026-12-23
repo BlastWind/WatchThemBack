@@ -1,0 +1,3104 @@
+{
+ "order": 1,
+ "title": "Which topic, and which end?",
+ "stack": true,
+ "about": "The two raters split 762 times on bills of 2023 to 2026. The first question settles 711 of them. Below it are the 51 where both put the bill on the topic but at different ends, after {len(late)} on constitutional amendments and ballot questions. Any you leave unanswered stay off that topic, as now.",
+ "items": [
+  {
+   "id": "rule_topics_one",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "For 711 bill and topic pairs, one rater put the bill on the topic and the other did not."
+    },
+    {
+     "k": "Now",
+     "v": "These bills are not shown on those topics."
+    },
+    {
+     "k": "My suggestion",
+     "v": "Leave them off. A bill missing from a topic misleads less than a bill counted there wrongly."
+    }
+   ],
+   "options": [
+    {
+     "value": "off",
+     "label": "Leave them off"
+    },
+    {
+     "value": "place",
+     "label": "Put them on",
+     "sub": "marked \"one rater, unchecked\""
+    },
+    {
+     "value": "third",
+     "label": "A third rater decides",
+     "sub": "one more run on Haiku"
+    },
+    {
+     "value": "show",
+     "label": "Ask me one by one",
+     "sub": "711 more questions"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_1",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment (second reference); qualifications of voters and the right to vote; persons not entitled to vote."
+    },
+    {
+     "k": "Bill",
+     "v": "SJ2: Constitutional amendment (second reference); qualifications of voters and the right to vote; persons not entitled to vote.",
+     "num": "2026",
+     "url": "https://lis.virginia.gov/bill-details/20261/SJ2"
+    },
+    {
+     "k": "Topic",
+     "v": "What court finding takes away a person's right to vote for mental incapacity"
+    },
+    {
+     "k": "End A",
+     "v": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Limits the disqualifying finding to an adjudication of lacking capacity to understand the act of voting, instead of mental incompetence"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_2",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote."
+    },
+    {
+     "k": "Bill",
+     "v": "HJ2: Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HJ2"
+    },
+    {
+     "k": "Bill",
+     "v": "SJ2: Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SJ2"
+    },
+    {
+     "k": "Bill",
+     "v": "HJ2: Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HJ2"
+    },
+    {
+     "k": "Bill",
+     "v": "SJ2: Constitutional amendment; qualifications of voters, right to vote, persons not entitled to vote.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SJ2"
+    },
+    {
+     "k": "Topic",
+     "v": "What court finding takes away a person's right to vote for mental incapacity"
+    },
+    {
+     "k": "End A",
+     "v": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Limits the disqualifying finding to an adjudication of lacking capacity to understand the act of voting, instead of mental incompetence"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_3",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Local option: property tax exemption for surviving spouses of first responders"
+    },
+    {
+     "k": "Topic",
+     "v": "Property tax exemptions for surviving spouses of service members and of disabled veterans"
+    },
+    {
+     "k": "End A",
+     "v": "Widens the exemption or credit: covers more spouses or more of a home's value"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows the exemption or credit: covers fewer spouses or less of a home's value"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Lets localities exempt from property tax the main home of the surviving spouse of a first responder killed in the line of duty"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Widens the exemption or credit: covers more spouses or more of a home's value"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows the exemption or credit: covers fewer spouses or less of a home's value"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_4",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment; fundamental right to reproductive freedom (first reference)."
+    },
+    {
+     "k": "Bill",
+     "v": "SJ247: Constitutional amendment; fundamental right to reproductive freedom (first reference).",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SJ247"
+    },
+    {
+     "k": "Topic",
+     "v": "Legal right to obtain and use contraception"
+    },
+    {
+     "k": "End A",
+     "v": "Limits who may obtain or use contraceptives, or removes a legal right to them"
+    },
+    {
+     "k": "End B",
+     "v": "Adds a legal right to obtain and use contraceptives, or a way to enforce it in court"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Writes a fundamental right to reproductive freedom into the Constitution, which would reach obtaining contraception as well as abortion"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits who may obtain or use contraceptives, or removes a legal right to them"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds a legal right to obtain and use contraceptives, or a way to enforce it in court"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_5",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment (first reference); qualifications of voters; right to vote; persons not entitled to vote."
+    },
+    {
+     "k": "Bill",
+     "v": "SJ248: Constitutional amendment (first reference); qualifications of voters; right to vote; persons not entitled to vote.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SJ248"
+    },
+    {
+     "k": "Topic",
+     "v": "What court finding takes away a person's right to vote for mental incapacity"
+    },
+    {
+     "k": "End A",
+     "v": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "k": "Rater 1",
+     "v": "not on this topic: "
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Limits the disqualifying finding to an adjudication of lacking capacity to understand the act of voting, instead of mental incompetence"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Broadens the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows the court findings that disqualify a person from voting"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_6",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Constitutional amendment; K-12 funding (first reference)."
+    },
+    {
+     "k": "Bill",
+     "v": "SJ20: Constitutional amendment; K-12 funding (first reference).",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+SJ20"
+    },
+    {
+     "k": "Topic",
+     "v": "How localities may raise money to build and renovate schools"
+    },
+    {
+     "k": "End A",
+     "v": "Expands the taxes, bonds or grant uses available to localities for school construction"
+    },
+    {
+     "k": "End B",
+     "v": "Limits the taxes, bonds or grant uses available to localities for school construction"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Shifts Lottery Proceeds from operating costs to a fund restricted to local school construction and renovation"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not on this topic: "
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Expands the taxes, bonds or grant uses available to localities for school construction"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Limits the taxes, bonds or grant uses available to localities for school construction"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_am_7",
+   "lines": [
+    {
+     "k": "Item",
+     "v": "Fundamental right to reproductive freedom"
+    },
+    {
+     "k": "Topic",
+     "v": "Requirements on providers who perform abortions"
+    },
+    {
+     "k": "End A",
+     "v": "Adds duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "k": "End B",
+     "v": "Removes duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Protects doctors and nurses from being punished for these decisions, removing penalties on abortion providers"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not on this topic: "
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_3",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2537: Energy storage requirements; Department of Energy, et al., to develop model ordinances, reports.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2537"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1394: Energy storage requirements; Department of Energy, et al., to develop model ordinances, reports.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1394"
+    },
+    {
+     "k": "Topic",
+     "v": "Amount and timing of renewable energy and storage that electric utilities must procure"
+    },
+    {
+     "k": "End A",
+     "v": "raises the required amounts, adds required categories, or moves deadlines earlier"
+    },
+    {
+     "k": "End B",
+     "v": "repeals, suspends or delays the requirements, or lowers the payments owed for missing them"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Raises the required short- and long-duration energy storage targets but pushes the deadlines back to 2040 and 2050"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Raises the required short- and long-duration energy storage capacity that Phase I and Phase II utilities must procure and extends the deadlines"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "raises the required amounts, adds required categories, or moves deadlines earlier"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "repeals, suspends or delays the requirements, or lowers the payments owed for missing them"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_9",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1454: Voter registration; systematic citizenship verification program.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1454"
+    },
+    {
+     "k": "Topic",
+     "v": "What the state must do before cancelling a voter's registration"
+    },
+    {
+     "k": "End A",
+     "v": "Adds limits, required steps or waiting periods before a registration may be cancelled"
+    },
+    {
+     "k": "End B",
+     "v": "Removes limits, required steps or waiting periods before a registration may be cancelled"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Adds a monthly systematic review and list maintenance procedure to remove noncitizens from the voter rolls, with no added pre-cancellation steps."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Requires registrars to run monthly noncitizen reviews and start list maintenance for voters who no longer qualify."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds limits, required steps or waiting periods before a registration may be cancelled"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes limits, required steps or waiting periods before a registration may be cancelled"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_15",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2309: Local health districts and health departments; guidance for septic and well permits.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2309"
+    },
+    {
+     "k": "Topic",
+     "v": "Permit and approval requirements for septic and other onsite sewage systems"
+    },
+    {
+     "k": "End A",
+     "v": "Adds permit, review or supervision requirements for onsite sewage systems and sewage hauling"
+    },
+    {
+     "k": "End B",
+     "v": "Removes or shortens permit, review or supervision requirements for onsite sewage systems and sewage hauling"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Directs guidance requiring local health districts to evaluate administrative fixes before revoking a valid septic or well permit"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Directs health departments to try administrative fixes before revoking a valid septic or well permit"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds permit, review or supervision requirements for onsite sewage systems and sewage hauling"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes or shortens permit, review or supervision requirements for onsite sewage systems and sewage hauling"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_45",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1477: Electric utility; offshore wind affiliate.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1477"
+    },
+    {
+     "k": "Topic",
+     "v": "Which costs and returns electric and gas utilities may collect from customers through rates"
+    },
+    {
+     "k": "End A",
+     "v": "limits or conditions what a utility may recover, or shifts costs to the utility"
+    },
+    {
+     "k": "End B",
+     "v": "authorizes or extends recovery of additional costs from customers"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Limits cost recovery for an offshore wind affiliate to the utility's capital structure and credits any gain on transfer to customers."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Lets the offshore wind affiliate's costs be recovered from customers using the utility's capital structure while crediting gains to customers."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "limits or conditions what a utility may recover, or shifts costs to the utility"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "authorizes or extends recovery of additional costs from customers"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_72",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1405: Evaluation and determination of competency; raising question of competency to stand trial or plead.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1405"
+    },
+    {
+     "k": "Topic",
+     "v": "How criminal courts treat defendants with mental illness or an intellectual or developmental disability"
+    },
+    {
+     "k": "End A",
+     "v": "Limits defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "k": "End B",
+     "v": "Expands defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Lets the Commonwealth obtain its own competency evaluation of a defendant to present at a competency hearing"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Lets the Commonwealth obtain its own competency evaluation to present at a hearing on a defendant's competency to stand trial"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Expands defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_73",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1884: Students with disabilities; assessment frequency.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1884"
+    },
+    {
+     "k": "Topic",
+     "v": "State requirements on schools for students with disabilities"
+    },
+    {
+     "k": "End A",
+     "v": "Adds state-law rights, procedures or limits that schools must follow for students with disabilities"
+    },
+    {
+     "k": "End B",
+     "v": "Removes or loosens state-law rights, procedures or limits for students with disabilities"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Lets students with disabilities take assessments less often, with IEP team approval, adding a state-law procedure schools must follow"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Lets students with disabilities take Standards of Learning assessments less often than otherwise required, loosening a state requirement for them"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds state-law rights, procedures or limits that schools must follow for students with disabilities"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes or loosens state-law rights, procedures or limits for students with disabilities"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_75",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1979: Wage garnishment; recovery of certain improper payment, etc., state tax debt.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1979"
+    },
+    {
+     "k": "Topic",
+     "v": "Limits on collecting overdue taxes from a person's wages and property"
+    },
+    {
+     "k": "End A",
+     "v": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "End B",
+     "v": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Applies the cap on wage garnishment per pay period to state tax debts, which were previously excluded from it"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Removes the state tax debt exclusion from the limits on how much of a person's wages may be garnished per pay period"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_91",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1028: Crash reports; inspection by certain persons.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1028"
+    },
+    {
+     "k": "Topic",
+     "v": "Who may obtain driver, vehicle-owner and crash-report information"
+    },
+    {
+     "k": "End A",
+     "v": "Limits release of this information or adds consent requirements"
+    },
+    {
+     "k": "End B",
+     "v": "Adds recipients or purposes for which this information may be released"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Limits crash report inspection to the owner at the time of the crash rather than the present owner."
+    },
+    {
+     "k": "Rater 2",
+     "v": "both ends (mixed): Changes who may inspect a crash report from the current owner of the vehicle or property to its owner at the time of the crash"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits release of this information or adds consent requirements"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds recipients or purposes for which this information may be released"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_114",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB491: Noxious weeds; amends definition to exclude plants that are commercially significant.",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB491"
+    },
+    {
+     "k": "Topic",
+     "v": "How strictly the sale and planting of invasive plants and noxious weeds is regulated"
+    },
+    {
+     "k": "End A",
+     "v": "Widens which plants can be designated or raises the penalty for violations"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows which plants can be designated or lowers the penalty for violations"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Excludes commercially significant plants from the noxious weed definition, while adding phase-out periods, nursery signage and permits for moving noxious weeds"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Excludes commercially significant plants from the noxious weed definition and adds a phase-out period for new listings, narrowing which plants can be designated"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Widens which plants can be designated or raises the penalty for violations"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows which plants can be designated or lowers the penalty for violations"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_145",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1178: Authorized septic system inspectors; scope of services and requirements for performance, etc.",
+     "num": "2026",
+     "url": "https://lis.virginia.gov/bill-details/20261/HB1178"
+    },
+    {
+     "k": "Bill",
+     "v": "SB401: Authorized septic system inspectors; scope of services and requirements for performance, etc.",
+     "num": "2026",
+     "url": "https://lis.virginia.gov/bill-details/20261/SB401"
+    },
+    {
+     "k": "Topic",
+     "v": "Permit and approval requirements for septic and other onsite sewage systems"
+    },
+    {
+     "k": "End A",
+     "v": "Adds permit, review or supervision requirements for onsite sewage systems and sewage hauling"
+    },
+    {
+     "k": "End B",
+     "v": "Removes or shortens permit, review or supervision requirements for onsite sewage systems and sewage hauling"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Sets review, permit and written-contract steps for authorized septic inspectors while expanding the inspection methods, including excavation, they may use."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Adds scope limits, a permit review step and written contract requirements for authorized septic system inspections"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds permit, review or supervision requirements for onsite sewage systems and sewage hauling"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes or shortens permit, review or supervision requirements for onsite sewage systems and sewage hauling"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_149",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB307: Electronic gaming devices; regulation, penalties.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB307"
+    },
+    {
+     "k": "Topic",
+     "v": "Which forms of gambling are legal and where"
+    },
+    {
+     "k": "End A",
+     "v": "Prohibits or narrows a form of gambling, or the places where it may be offered"
+    },
+    {
+     "k": "End B",
+     "v": "Authorizes a new form of gambling, or adds places where it may be offered"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Authorizes licensed manufacture, operation and play of electronic gaming devices and sets a 34 percent tax on their gross profits"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Authorizes and licenses electronic gaming devices as a new form of gambling, taxed at 34 percent"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Prohibits or narrows a form of gambling, or the places where it may be offered"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Authorizes a new form of gambling, or adds places where it may be offered"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_151",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB443: Local government; standardization of public notice requirements for certain meetings, hearings, etc.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB443"
+    },
+    {
+     "k": "Topic",
+     "v": "What public bodies must do in the open when they meet"
+    },
+    {
+     "k": "End A",
+     "v": "Adds open-meeting requirements (advance agendas, livestreams, recordings) or widens which gatherings count as public meetings"
+    },
+    {
+     "k": "End B",
+     "v": "Adds grounds for closed meetings or narrows which gatherings count as public meetings"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Standardizes the timing and number of published notices required before local meetings, hearings and intended actions, lengthening some and shortening others"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Sets standard advance publication requirements for notices of local public meetings and hearings"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds open-meeting requirements (advance agendas, livestreams, recordings) or widens which gatherings count as public meetings"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds grounds for closed meetings or narrows which gatherings count as public meetings"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_158",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB839: Electric utilities; recovery of costs, rate adjustment clause proceedings, etc.",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB839"
+    },
+    {
+     "k": "Topic",
+     "v": "Which costs and returns electric and gas utilities may collect from customers through rates"
+    },
+    {
+     "k": "End A",
+     "v": "limits or conditions what a utility may recover, or shifts costs to the utility"
+    },
+    {
+     "k": "End B",
+     "v": "authorizes or extends recovery of additional costs from customers"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Bars recovery of costs for solar, wind and storage facilities built after July 1, 2022 unless necessary and lowest-cost, and lets the Commission recover costs through base rates."
+    },
+    {
+     "k": "Rater 2",
+     "v": "both ends (mixed): Lets the SCC allow cost recovery through base rates instead of a rate adjustment clause, while barring recovery of certain renewable and storage costs unless they are necessary and lowest-cost"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "limits or conditions what a utility may recover, or shifts costs to the utility"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "authorizes or extends recovery of additional costs from customers"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_160",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2284: Wage garnishment; state tax debt.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2284"
+    },
+    {
+     "k": "Topic",
+     "v": "Limits on collecting overdue taxes from a person's wages and property"
+    },
+    {
+     "k": "End A",
+     "v": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "End B",
+     "v": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Removes the exclusion of state tax debt from the limits on wages that may be garnished per pay period"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Removes the exclusion for state tax debt from the limits on wage garnishment, so more wages can be garnished for overdue taxes"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_161",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB6003: General appropriation act; repeal of modifications to the Virginia Military Survivors and Dependents Education Program and related financial aid waivers; stakeholder work group.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?242+sum+SB6003"
+    },
+    {
+     "k": "Topic",
+     "v": "Who qualifies for tuition waivers and in-state tuition as a military family member"
+    },
+    {
+     "k": "End A",
+     "v": "Expands which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Removes additional requirements the appropriation act imposed on tuition waivers and stipends for the military survivors and dependents education program"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Removes added requirements on financial aid waivers and stipends for the Virginia Military Survivors and Dependents Education Program; creates a work group, which is not counted"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Expands which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_163",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB572: Manufactured home parks; resident rights.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB572"
+    },
+    {
+     "k": "Bill",
+     "v": "SB232: Manufactured home parks; resident rights.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB232"
+    },
+    {
+     "k": "Topic",
+     "v": "Reasons for which a landlord may end a tenancy or act against a tenant"
+    },
+    {
+     "k": "End A",
+     "v": "Adds limits on when a landlord may terminate or adds conduct counted as prohibited retaliation"
+    },
+    {
+     "k": "End B",
+     "v": "Removes limits on when a landlord may terminate or narrows what counts as retaliation"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Removes a landlord's right to evict for repeated rule violations and lengthens notice rules for ending manufactured home rental agreements"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Removes the landlord's right to evict a manufactured home tenant for repeated rule violations and lets tenants decline renewal after a change in terms"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds limits on when a landlord may terminate or adds conduct counted as prohibited retaliation"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes limits on when a landlord may terminate or narrows what counts as retaliation"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_164",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1853: Public utilities; shared solar, minimum bill.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1853"
+    },
+    {
+     "k": "Topic",
+     "v": "Customer-owned and shared solar (net metering, shared solar, plug-in solar)"
+    },
+    {
+     "k": "End A",
+     "v": "expands eligibility, raises caps or removes limits and charges on customers"
+    },
+    {
+     "k": "End B",
+     "v": "narrows eligibility, lowers caps or adds limits and charges on customers"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Expands the shared solar program to 10 percent of peak load with a 30 percent low-income set-aside and caps the minimum bill at twice the basic customer charge"
+    },
+    {
+     "k": "Rater 2",
+     "v": "both ends (mixed): Expands the shared solar program to 10 percent of peak load and to all customer classes, while letting a minimum bill of up to twice the basic customer charge apply to subscribers"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "expands eligibility, raises caps or removes limits and charges on customers"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "narrows eligibility, lowers caps or adds limits and charges on customers"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_169",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2013: Probation, revocation, and suspension of sentence; penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2013"
+    },
+    {
+     "k": "Topic",
+     "v": "How long probation lasts and what counts as a violation that can bring jail time"
+    },
+    {
+     "k": "End A",
+     "v": "Lengthens probation or expands the conduct that can lead to revocation and confinement"
+    },
+    {
+     "k": "End B",
+     "v": "Shortens probation or limits the conduct that can lead to revocation and confinement"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Expands the maximum probation and suspension periods and the sentences a court may impose after technical violations."
+    },
+    {
+     "k": "Rater 2",
+     "v": "both ends (mixed): Limits the revocation response to first technical probation violations and caps misdemeanor probation at two years, while letting felony probation and suspension run to the full statutory maximum and lengthening a mandatory suspension for crimes against nature."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Lengthens probation or expands the conduct that can lead to revocation and confinement"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Shortens probation or limits the conduct that can lead to revocation and confinement"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_179",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB720: Sanctuary policies; prohibited.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB720"
+    },
+    {
+     "k": "Bill",
+     "v": "HB2389: Sanctuary policies; prohibited.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2389"
+    },
+    {
+     "k": "Topic",
+     "v": "How far state and local agencies may assist federal immigration enforcement"
+    },
+    {
+     "k": "End A",
+     "v": "Prohibits or limits state and local agencies and officers from assisting federal immigration enforcement, entering enforcement agreements, asking about immigration status, or notifying federal authorities of a release from custody"
+    },
+    {
+     "k": "End B",
+     "v": "Permits or requires state and local agencies and officers to assist federal immigration enforcement, enter enforcement agreements, or notify federal authorities"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Bars localities from adopting sanctuary policies and requires jail custody transfers to ICE on receipt of a detainer"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Bars localities from adopting sanctuary policies and requires jail officials to transfer detained persons to ICE on a detainer."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Prohibits or limits state and local agencies and officers from assisting federal immigration enforcement, entering enforcement agreements, asking about immigration status, or notifying federal authorities of a release from custody"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Permits or requires state and local agencies and officers to assist federal immigration enforcement, enter enforcement agreements, or notify federal authorities"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_201",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2434: Orders for involuntary outpatient evaluations & services; evidence of defendant's mental condition.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2434"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1510: Orders for involuntary outpatient evaluations & services; evidence of defendant's mental condition.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1510"
+    },
+    {
+     "k": "Topic",
+     "v": "How criminal courts treat defendants with mental illness or an intellectual or developmental disability"
+    },
+    {
+     "k": "End A",
+     "v": "Limits defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "k": "End B",
+     "v": "Expands defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Adds court-ordered outpatient evaluation and services after a not guilty finding, and clarifies that evidence of mental condition may be offered to show lack of intent"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Lets courts order outpatient evaluation and services after a not-guilty finding on mental-condition evidence, and clarifies that defendants may offer mental-condition evidence to show lack of intent"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Expands defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_202",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1583: Threats to discharge a firearm within or at buildings or means of transportation; penalties.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1583"
+    },
+    {
+     "k": "Topic",
+     "v": "How severely assault, homicide, stalking and threats are punished"
+    },
+    {
+     "k": "End A",
+     "v": "Creates an offense against the person or raises its penalty"
+    },
+    {
+     "k": "End B",
+     "v": "Removes an offense against the person or lowers its penalty"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Extends the threat offense to discharging a firearm at or within buildings and vehicles and makes it a felony for all ages, with a misdemeanor for under-18s."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Makes threats to bomb or damage buildings by a person under 18 a Class 1 misdemeanor instead of a felony for ages 15 to 17, lowering the penalty"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Creates an offense against the person or raises its penalty"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes an offense against the person or lowers its penalty"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_209",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1620: Crash reports; inspection by certain persons.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1620"
+    },
+    {
+     "k": "Topic",
+     "v": "Who may obtain driver, vehicle-owner and crash-report information"
+    },
+    {
+     "k": "End A",
+     "v": "Limits release of this information or adds consent requirements"
+    },
+    {
+     "k": "End B",
+     "v": "Adds recipients or purposes for which this information may be released"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Replaces the present owner of the vehicle or property with the owner at the time of the crash as the person who may inspect a crash report."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Changes who may inspect a crash report from the current owner to the owner at the time of the crash, narrowing access for some requesters"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits release of this information or adds consent requirements"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds recipients or purposes for which this information may be released"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_212",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1966: Workers' compensation; failure to timely pay compensation.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1966"
+    },
+    {
+     "k": "Topic",
+     "v": "What workers' compensation covers and pays"
+    },
+    {
+     "k": "End A",
+     "v": "Adds conditions, occupations or payments covered by workers' compensation, or raises amounts payable"
+    },
+    {
+     "k": "End B",
+     "v": "Removes conditions, occupations or payments covered by workers' compensation, or lowers amounts payable"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Replaces the 20 percent late-payment penalty on workers' compensation with flat penalties of $100 to $500 for repeat failures."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Raises the penalty added to unpaid workers' compensation for each repeated late payment"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds conditions, occupations or payments covered by workers' compensation, or raises amounts payable"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes conditions, occupations or payments covered by workers' compensation, or lowers amounts payable"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_231",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2069: Insurance; additional purposes for Fire Programs Fund Aid to Localities Grant Program established.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2069"
+    },
+    {
+     "k": "Topic",
+     "v": "What localities may spend state fire and emergency medical services funds on"
+    },
+    {
+     "k": "End A",
+     "v": "Limits the purposes for which localities may spend state fire or EMS funds, or adds conditions for receiving them"
+    },
+    {
+     "k": "End B",
+     "v": "Adds purposes for which localities may spend state fire or EMS funds, or removes conditions for receiving them"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Adds purposes for which localities may spend Fire Programs Fund money, such as fire station construction and recruitment, while barring other uses."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Adds fire station construction, mental health and fire staffing as purposes for local fire program funds"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits the purposes for which localities may spend state fire or EMS funds, or adds conditions for receiving them"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds purposes for which localities may spend state fire or EMS funds, or removes conditions for receiving them"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_271",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB146: Early childhood care and education; publicly funded providers, exemption from licensure.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB146"
+    },
+    {
+     "k": "Bill",
+     "v": "SB75: Early childhood care and education; publicly funded providers, exemption from licensure.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB75"
+    },
+    {
+     "k": "Topic",
+     "v": "Which home-based child care providers must hold a state license"
+    },
+    {
+     "k": "End A",
+     "v": "Requires more home-based providers to be licensed"
+    },
+    {
+     "k": "End B",
+     "v": "Exempts more home-based providers from licensure"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Keeps certain child day programs that receive military child care subsidies exempt from licensure."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Keeps military child care fee assistance from making a child day program publicly funded, so such programs are not exempt from licensure"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Requires more home-based providers to be licensed"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Exempts more home-based providers from licensure"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_274",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1633: Health insurance; coverage for speech therapy as a treatment for stuttering.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1633"
+    },
+    {
+     "k": "Topic",
+     "v": "Rules health insurers must follow when deciding prior authorization requests and claims"
+    },
+    {
+     "k": "End A",
+     "v": "Adds requirements or prohibitions on how carriers review, time, deny or reduce prior authorization requests and claims"
+    },
+    {
+     "k": "End B",
+     "v": "Removes such requirements or prohibitions, or lengthens the time carriers have to decide"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Exempts speech therapy for stuttering from utilization review and prior authorization, a side provision of a coverage mandate."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Exempts stuttering speech therapy coverage from utilization review and prior authorization requirements."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds requirements or prohibitions on how carriers review, time, deny or reduce prior authorization requests and claims"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes such requirements or prohibitions, or lengthens the time carriers have to decide"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_277",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB876: Resale Disclosure Act; delivery of resale certificate, remedies.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB876"
+    },
+    {
+     "k": "Topic",
+     "v": "What a seller, lender or settlement agent must tell a home buyer or owner"
+    },
+    {
+     "k": "End A",
+     "v": "Adds required disclosures or notices"
+    },
+    {
+     "k": "End B",
+     "v": "Removes required disclosures or notices"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Adds a three-day cancellation right and a deemed-unavailable rule for late resale certificates, but excludes some initial lot dispositions from the certificate requirement"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Adds a three-day cancellation right when a resale certificate is not delivered, strengthening the seller's disclosure duty, though it exempts some initial dispositions"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds required disclosures or notices"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes required disclosures or notices"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_286",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1371: Education Savings Account Program; established, Education Improvement Scholarships tax credits.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1371"
+    },
+    {
+     "k": "Bill",
+     "v": "HB1396: Education Savings Account Program; established, Education Improvement Scholarships tax credits.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1396"
+    },
+    {
+     "k": "Bill",
+     "v": "SB1191: Education Savings Account Program; established, Education Improvement Scholarships tax credits.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1191"
+    },
+    {
+     "k": "Topic",
+     "v": "Public money for private school and home education costs"
+    },
+    {
+     "k": "End A",
+     "v": "Limits public funding of private or home education, or adds conditions on private schools that receive it"
+    },
+    {
+     "k": "End B",
+     "v": "Expands public funding of private or home education, or removes conditions on it"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Expands Education Savings Accounts and scholarship tax credits that pay for private and home education"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Expands public funding for private school costs through uncapped scholarship tax credits and wider student eligibility"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits public funding of private or home education, or adds conditions on private schools that receive it"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Expands public funding of private or home education, or removes conditions on it"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_313",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB978: Mathematics Improvement, Office of; established, mathematics improvement/advancement policies, etc.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB978"
+    },
+    {
+     "k": "Topic",
+     "v": "Qualifications required to teach in public schools"
+    },
+    {
+     "k": "End A",
+     "v": "Adds or raises the licensure requirements for teaching"
+    },
+    {
+     "k": "End B",
+     "v": "Adds alternative routes to teach or lowers licensure requirements"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Loosens the Algebra I add-on endorsement and adds a mathematics specialist microcredential and staffing ratios"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Directs the Board of Education to increase flexibility for the Algebra I add-on endorsement, lowering a route to teach mathematics."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds or raises the licensure requirements for teaching"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds alternative routes to teach or lowers licensure requirements"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_314",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB346: Net energy metering; solar interconnection, cost recovery.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB346"
+    },
+    {
+     "k": "Bill",
+     "v": "SB346: Net energy metering; solar interconnection, cost recovery.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB346"
+    },
+    {
+     "k": "Topic",
+     "v": "Customer-owned and shared solar (net metering, shared solar, plug-in solar)"
+    },
+    {
+     "k": "End A",
+     "v": "expands eligibility, raises caps or removes limits and charges on customers"
+    },
+    {
+     "k": "End B",
+     "v": "narrows eligibility, lowers caps or adds limits and charges on customers"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Requires customer-generators to bear interconnection equipment costs while requiring utilities to pay for delays in net metering"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Requires the customer-generator to bear all reasonable equipment costs for interconnection, and adds other charges on net metering customers."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "expands eligibility, raises caps or removes limits and charges on customers"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "narrows eligibility, lowers caps or adds limits and charges on customers"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_333",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2438: Solar facilities; local regulation, special exceptions.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2438"
+    },
+    {
+     "k": "Topic",
+     "v": "Approval of solar and battery storage projects"
+    },
+    {
+     "k": "End A",
+     "v": "limits the grounds or steps for refusing a project, makes projects permitted uses, or shortens permitting"
+    },
+    {
+     "k": "End B",
+     "v": "adds review steps, fees, restrictions or conditions a project must meet"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Makes ground-mounted solar a permitted use in certain zoning districts, subject to local ordinance criteria such as setbacks, fencing and decommissioning plans."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Makes ground-mounted solar facilities on agricultural, commercial, industrial or institutional land a permitted use, subject to local criteria"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "limits the grounds or steps for refusing a project, makes projects permitted uses, or shortens permitting"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "adds review steps, fees, restrictions or conditions a project must meet"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_359",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2606: Special education due process hearings; dismissal of certain vexatious and repetitive complaints.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2606"
+    },
+    {
+     "k": "Topic",
+     "v": "State requirements on schools for students with disabilities"
+    },
+    {
+     "k": "End A",
+     "v": "Adds state-law rights, procedures or limits that schools must follow for students with disabilities"
+    },
+    {
+     "k": "End B",
+     "v": "Removes or loosens state-law rights, procedures or limits for students with disabilities"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Requires a verified statement before a special education due process hearing, adding a procedural limit on complaints."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Requires a verified statement before a special education due process hearing, limiting when families may obtain a hearing"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds state-law rights, procedures or limits that schools must follow for students with disabilities"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes or loosens state-law rights, procedures or limits for students with disabilities"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_364",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB684: Issuing citations; certain traffic offenses.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB684"
+    },
+    {
+     "k": "Topic",
+     "v": "Grounds on which an officer may stop or search a vehicle"
+    },
+    {
+     "k": "End A",
+     "v": "Adds offenses or observations for which an officer may stop or search a vehicle"
+    },
+    {
+     "k": "End B",
+     "v": "Removes offenses or observations for which an officer may stop or search a vehicle"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Removes the grounds for stopping a vehicle for equipment defects such as missing plate lights and defective brake lights"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Removes the bar on stopping vehicles for defective lights, equipment, tinting and similar defects, so officers may stop for them"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds offenses or observations for which an officer may stop or search a vehicle"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes offenses or observations for which an officer may stop or search a vehicle"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_397",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB350: Virginia Human Rights Act; right to sue.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB350"
+    },
+    {
+     "k": "Topic",
+     "v": "How much time and which employers a discrimination complaint can reach"
+    },
+    {
+     "k": "End A",
+     "v": "Lengthens the time to file a discrimination complaint, covers smaller employers, or requires employers to tell employees about filing deadlines"
+    },
+    {
+     "k": "End B",
+     "v": "Shortens the time to file, exempts more employers, or removes notice requirements"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Lets a complainant sue under the Human Rights Act 180 days after filing, without waiting for a right-to-sue notice"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Lets a complainant file a civil action after 180 days without a right-to-sue notice."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Lengthens the time to file a discrimination complaint, covers smaller employers, or requires employers to tell employees about filing deadlines"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Shortens the time to file, exempts more employers, or removes notice requirements"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_416",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2096: Intelligent Speed Assistance Program; established, penalty.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2096"
+    },
+    {
+     "k": "Topic",
+     "v": "Loss of a driver's licence or vehicle registration for unpaid debts or non-driving conduct"
+    },
+    {
+     "k": "End A",
+     "v": "Adds or requires suspension or refusal of a licence or registration for unpaid amounts or non-driving conduct"
+    },
+    {
+     "k": "End B",
+     "v": "Removes such suspensions, narrows them, or makes them discretionary"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Makes license suspension for speed offenses optional through an interlock-type program while requiring enrollment for reckless driving over 100 mph"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Makes enrollment in an Intelligent Speed Assistance Program an alternative to license suspension for certain speed-related convictions."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds or requires suspension or refusal of a licence or registration for unpaid amounts or non-driving conduct"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes such suspensions, narrows them, or makes them discretionary"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_448",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB145: Special conservators of peace; armed security officer registration.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB145"
+    },
+    {
+     "k": "Topic",
+     "v": "Which subjects license holders must be trained in to get or keep a license"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a required training course or continuing education requirement on a named subject"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a required training course or continuing education requirement, or makes it optional"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Requires patrol rifle classroom training in the training standards for armed special conservators of the peace"
+    },
+    {
+     "k": "Rater 2",
+     "v": "both ends (mixed): Adds patrol rifle classroom training to the required training for armed special conservators and lets some university-employed conservators complete it in place of the usual route."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds a required training course or continuing education requirement on a named subject"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes a required training course or continuing education requirement, or makes it optional"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_456",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB563: Regional career and technical education program; establishing in Planning District 2.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB563"
+    },
+    {
+     "k": "Bill",
+     "v": "SB563: Regional career and technical education program; establishing in Planning District 2.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB563"
+    },
+    {
+     "k": "Topic",
+     "v": "What students must complete, apart from tests, to graduate from high school"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a course, training or task that students must complete to graduate"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a graduation requirement or permits a substitute or waiver for one"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Removes the required virtual course for graduation but limits the career and technical credentials that count toward graduation to high-demand ones."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Removes the required virtual course for high school graduation and limits the career and technical credentials that count toward graduation"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds a course, training or task that students must complete to graduate"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes a graduation requirement or permits a substitute or waiver for one"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_497",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB875: Tangible personal property; automobile assessment.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB875"
+    },
+    {
+     "k": "Topic",
+     "v": "The local personal property tax on personal vehicles (the car tax)"
+    },
+    {
+     "k": "End A",
+     "v": "Raises the tax a locality may charge on personal vehicles, or reduces the share the state pays for"
+    },
+    {
+     "k": "End B",
+     "v": "Lowers or removes the tax a locality may charge on personal vehicles, or increases the share the state pays for"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Fixes the taxable value of gasoline-engine cars at their 2023 or purchase-year value, so depreciation does not lower the tax"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Fixes the assessed value of combustion-engine vehicles at their 2023 or purchase-year value, lowering the personal vehicle tax base"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Raises the tax a locality may charge on personal vehicles, or reduces the share the state pays for"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Lowers or removes the tax a locality may charge on personal vehicles, or increases the share the state pays for"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_517",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB489: Fire Programs Fund; increases annual assessment used to fund.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB489"
+    },
+    {
+     "k": "Bill",
+     "v": "HB489: Fire Programs Fund; increases annual assessment used to fund.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB489"
+    },
+    {
+     "k": "Topic",
+     "v": "What localities may spend state fire and emergency medical services funds on"
+    },
+    {
+     "k": "End A",
+     "v": "Limits the purposes for which localities may spend state fire or EMS funds, or adds conditions for receiving them"
+    },
+    {
+     "k": "End B",
+     "v": "Adds purposes for which localities may spend state fire or EMS funds, or removes conditions for receiving them"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Lets localities spend Fire Programs Fund allocations on fire station construction and on hiring additional fire personnel"
+    },
+    {
+     "k": "Rater 2",
+     "v": "both ends (mixed): Adds fire station construction and fire personnel hiring as permitted uses of locality fire funds while barring investments, operating costs, debt, taxes and fees."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits the purposes for which localities may spend state fire or EMS funds, or adds conditions for receiving them"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds purposes for which localities may spend state fire or EMS funds, or removes conditions for receiving them"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_527",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1492: Special education and related services; certain deadlines.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1492"
+    },
+    {
+     "k": "Topic",
+     "v": "State requirements on schools for students with disabilities"
+    },
+    {
+     "k": "End A",
+     "v": "Adds state-law rights, procedures or limits that schools must follow for students with disabilities"
+    },
+    {
+     "k": "End B",
+     "v": "Removes or loosens state-law rights, procedures or limits for students with disabilities"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Allows local school divisions to shorten the evaluation deadline for special education and extends the IEP deadline from 30 calendar days to 30 business days"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Lets schools shorten the evaluation deadline but extends the IEP deadline from 30 calendar days to 30 business days, loosening the state timeline."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds state-law rights, procedures or limits that schools must follow for students with disabilities"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes or loosens state-law rights, procedures or limits for students with disabilities"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_552",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2044: Criminal and traffic cases; fines and costs assessed against juveniles, report.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2044"
+    },
+    {
+     "k": "Topic",
+     "v": "Court fines, fees and costs owed by defendants and how they are collected"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a fee or cost, or lengthens or widens collection"
+    },
+    {
+     "k": "End B",
+     "v": "Removes, waives or defers a fee or cost, or shortens or limits collection"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Makes juvenile fines discretionary and removes fines as a disposition, while requiring courts to assess fees and attorney costs against parents"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Gives courts discretion over fines and fees for juveniles and removes fines as a disposition for delinquency, while adding a parental fee hearing"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds a fee or cost, or lengthens or widens collection"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes, waives or defers a fee or cost, or shortens or limits collection"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_562",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1369: Income tax, state; installment agreements for payment of taxes.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1369"
+    },
+    {
+     "k": "Topic",
+     "v": "Limits on collecting overdue taxes from a person's wages and property"
+    },
+    {
+     "k": "End A",
+     "v": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "End B",
+     "v": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end A: Requires the Tax Commissioner to offer five-year installment agreements to individuals and removes the Commissioner's power to modify or end them."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Requires offering individual taxpayers installment agreements of up to five years and removes the commissioner's power to modify or terminate them"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_573",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2167: Charitable gaming; conduct of athletic event drawings.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2167"
+    },
+    {
+     "k": "Topic",
+     "v": "Which organizations may run charitable games and which games they may run"
+    },
+    {
+     "k": "End A",
+     "v": "Narrows who may conduct charitable gaming, or the games, locations or play allowed"
+    },
+    {
+     "k": "End B",
+     "v": "Adds organizations that may conduct charitable gaming, or games, locations or play allowed"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Authorizes affiliated nonprofits to hold athletic event drawings while placing limits on when and where they may be held"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Authorizes affiliated nonprofit organizations to conduct athletic event drawings under Department rules."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Narrows who may conduct charitable gaming, or the games, locations or play allowed"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Adds organizations that may conduct charitable gaming, or games, locations or play allowed"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_577",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1989: Medical cannabis program; changes requirements for product labels, dispensing cannabis products.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1989"
+    },
+    {
+     "k": "Topic",
+     "v": "Where and how patients may receive or use medical cannabis"
+    },
+    {
+     "k": "End A",
+     "v": "Limits the places or ways patients may receive or use medical cannabis"
+    },
+    {
+     "k": "End B",
+     "v": "Expands the places or ways patients may receive or use medical cannabis"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Allows medical cannabis delivery to residences and businesses while barring delivery to public gathering places"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Allows medical cannabis to be delivered to residences, though not to public gathering places"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits the places or ways patients may receive or use medical cannabis"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Expands the places or ways patients may receive or use medical cannabis"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_598",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1625: Taxes; period of limitations on collection.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1625"
+    },
+    {
+     "k": "Topic",
+     "v": "Limits on collecting overdue taxes from a person's wages and property"
+    },
+    {
+     "k": "End A",
+     "v": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "End B",
+     "v": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Suspends the collection limitation period during tax proceedings and removes the suspension for taxpayers outside Virginia, which extends collection"
+    },
+    {
+     "k": "Rater 2",
+     "v": "both ends (mixed): Adds a suspension of the collection period during certain proceedings and removes the suspension for time a taxpayer is outside Virginia"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_628",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB347: Virginia Military Survivors and Dependents Education Program; work group to evaluate, etc., Program.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB347"
+    },
+    {
+     "k": "Topic",
+     "v": "Who qualifies for tuition waivers and in-state tuition as a military family member"
+    },
+    {
+     "k": "End A",
+     "v": "Expands which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition"
+    },
+    {
+     "k": "End B",
+     "v": "Narrows which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Adds stepchildren as eligible for the survivors tuition waiver but limits the waiver to undergraduate programs and to last-dollar cost after other aid"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Limits the military survivor and dependent tuition waiver to undergraduate programs and last-dollar cost, while adding a stepchild category"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Expands which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Narrows which spouses and children of service members and veterans qualify for tuition waivers or in-state tuition"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_633",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB870: Behavioral health services; correctional facilities, exchange of medical/mental health information.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB870"
+    },
+    {
+     "k": "Topic",
+     "v": "When government agencies may release personal information they hold"
+    },
+    {
+     "k": "End A",
+     "v": "Limits or adds conditions (consent, public notice) on agencies releasing personal information"
+    },
+    {
+     "k": "End B",
+     "v": "Authorizes or requires agencies to release personal information in more cases"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Authorizes DMAS and social services agencies to access medical and mental health records of people committed to correctional facilities for reentry planning."
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Authorizes DMAS, DSS and local social services to access medical and mental health records of persons committed to correctional facilities for reentry planning."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Limits or adds conditions (consent, public notice) on agencies releasing personal information"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Authorizes or requires agencies to release personal information in more cases"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_644",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1182: Capitol Sq. or building owned/leased by the Commonwealth, carrying firearm/explosive material, etc.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1182"
+    },
+    {
+     "k": "Topic",
+     "v": "Places where carrying a firearm is prohibited"
+    },
+    {
+     "k": "End A",
+     "v": "Adds places where carrying a firearm is prohibited, or narrows an exemption from such a prohibition"
+    },
+    {
+     "k": "End B",
+     "v": "Removes places where carrying a firearm is prohibited, or adds an exemption from such a prohibition"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Narrows the building-wide carry exemption for public colleges to weapons used in curricula or approved activities, lets governing boards ban carrying in campus buildings, and exempts those activities from board policy"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Limits the state-building exemption for public college campuses to approved uses and lets governing boards ban firearms in campus buildings, adding places where carrying is prohibited."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds places where carrying a firearm is prohibited, or narrows an exemption from such a prohibition"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes places where carrying a firearm is prohibited, or adds an exemption from such a prohibition"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_669",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2110: Delinquent tax lands; extends maximum duration of an installment agrmt. between locality/landlord.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2110"
+    },
+    {
+     "k": "Topic",
+     "v": "Limits on collecting overdue taxes from a person's wages and property"
+    },
+    {
+     "k": "End A",
+     "v": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "End B",
+     "v": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Lengthens the installment plan for delinquent taxes and lets owners redeem land sold for taxes for up to 365 days after sale"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end A: Lengthens the installment agreement term for delinquent taxes and allows up to 365 days to redeem land sold for taxes"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes limits or waiting periods on tax liens and wage garnishment for overdue taxes"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_683",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1527: Cats; trap, neuter, and return programs, civil penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1527"
+    },
+    {
+     "k": "Topic",
+     "v": "Which acts toward dogs and cats are crimes and what follows a conviction"
+    },
+    {
+     "k": "End A",
+     "v": "Adds offenses, raises penalties or adds consequences after conviction for acts toward companion animals"
+    },
+    {
+     "k": "End B",
+     "v": "Removes offenses, lowers penalties or removes consequences after conviction for acts toward companion animals"
+    },
+    {
+     "k": "Rater 1",
+     "v": "end B: Exempts trap, neuter and return volunteers from cat abandonment and licensing provisions, removing those consequences for them"
+    },
+    {
+     "k": "Rater 2",
+     "v": "both ends (mixed): Exempts trap-neuter-return volunteers from abandonment and licensing rules and adds a civil penalty for violating program provisions."
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds offenses, raises penalties or adds consequences after conviction for acts toward companion animals"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes offenses, lowers penalties or removes consequences after conviction for acts toward companion animals"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  },
+  {
+   "id": "topic_716",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2338: Public education; changes relating to graduation from a public high school, etc.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2338"
+    },
+    {
+     "k": "Topic",
+     "v": "What students must complete, apart from tests, to graduate from high school"
+    },
+    {
+     "k": "End A",
+     "v": "Adds a course, training or task that students must complete to graduate"
+    },
+    {
+     "k": "End B",
+     "v": "Removes a graduation requirement or permits a substitute or waiver for one"
+    },
+    {
+     "k": "Rater 1",
+     "v": "both ends (mixed): Removes the virtual course graduation requirement and requires certain career credentials used for graduation to be high-demand"
+    },
+    {
+     "k": "Rater 2",
+     "v": "end B: Removes the virtual course requirement for high school graduation and narrows which career credentials satisfy graduation requirements"
+    }
+   ],
+   "options": [
+    {
+     "value": "A",
+     "label": "End A",
+     "sub": "Adds a course, training or task that students must complete to graduate"
+    },
+    {
+     "value": "B",
+     "label": "End B",
+     "sub": "Removes a graduation requirement or permits a substitute or waiver for one"
+    },
+    {
+     "value": "mixed",
+     "label": "Both ends (mixed)"
+    },
+    {
+     "value": "off",
+     "label": "Not on this topic"
+    }
+   ]
+  }
+ ]
+}

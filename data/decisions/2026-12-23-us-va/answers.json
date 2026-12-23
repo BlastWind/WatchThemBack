@@ -1,0 +1,42 @@
+{
+ "rule_new_topics": {
+  "value": "all",
+  "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
+  "at": "2026-12-23T20:04:00.314Z"
+ },
+ "rule_broad_topics": {
+  "value": "all",
+  "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
+  "at": "2026-12-23T18:25:44.944Z"
+ },
+ "rule_housekeeping_topics": {
+  "value": "all",
+  "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
+  "at": "2026-12-23T18:25:44.946Z"
+ },
+ "rule_routine_label": {
+  "value": "label",
+  "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
+  "at": "2026-12-23T18:25:44.948Z"
+ },
+ "rule_broad_disputes": {
+  "value": "third",
+  "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
+  "at": "2026-12-23T18:25:44.949Z"
+ },
+ "rule_topics_one": {
+  "value": "off",
+  "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
+  "at": "2026-12-23T18:25:44.951Z"
+ },
+ "rule_ballot_one": {
+  "value": "keep",
+  "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
+  "at": "2026-12-23T18:25:44.953Z"
+ },
+ "rule_spend_rest": {
+  "value": "unclear",
+  "note": "Accepted in chat, 2026-12-23: \"I am going to say yes to all of your suggestions\"",
+  "at": "2026-12-23T18:25:44.955Z"
+ }
+}

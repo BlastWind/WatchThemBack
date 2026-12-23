@@ -126,13 +126,13 @@ These three are one idea. Phase 0 asked ten questions of Virginia's public data.
 `FINDINGS.md` is the first filled-in copy, for Virginia. Start the checklist from its ten rows and split a row where chambers or years differ.
 
 **The gaps view.** Two places.
-- In context: wherever a view would be blank, show a gap marker that says why, in one sentence, and links to the checklist item. "No vote recorded: the Senate does not record subcommittee votes." A gap must look different from "absent", "abstained" and "unrelated".
-- One page per jurisdiction: the checklist as a report on the record itself. Lead with what a voter cannot find out, then the office, then the ask.
+- In context: wherever a view would be blank, show a gap marker that says why, in one sentence, and links to the checklist item. "No vote found by us: the Senate's published files show no subcommittee votes." A gap must look different from "absent", "abstained" and "unrelated".
+- One page per jurisdiction, the **Transparency** tab (the user chose the name, 2026-12-23; built for Virginia from `governments/us-va/transparency.json`): the checklist as a report on the record itself. Lead with what a voter cannot find out, then the office, then the ask.
 
 Rules for it:
 - Separate three causes and never blur them: the government does not record it; the government records it but does not publish it usably; we have not reached it. The third is our gap, not theirs, and the page must say so.
 - Say what the record shows, not why. "Not recorded", never "hidden".
-- Where one body already does what another does not, say so. It is the strongest and fairest form of the ask. Example: the House records subcommittee votes by name; the Senate does not.
+- Where one body already does what another does not, say so. It is the strongest and fairest form of the ask. Example: the House publishes subcommittee votes by name; the Senate's published files show none.
 - Every item links to evidence and can be corrected by the office concerned.
 - Do not build anything that contacts officials. The page states the ask; sending it is the reader's choice.
 
@@ -140,7 +140,7 @@ Virginia items already known from Phase 0, as seeds:
 
 | Gap | Cause | Effect |
 |---|---|---|
-| Senate subcommittee votes | Not recorded | No names on Senate subcommittee action |
+| Senate subcommittee votes | Not found by us | No names on Senate subcommittee action |
 | House bills left in committee with no vote | Not recorded | 78 of 441 such bills in 2026 have no named vote anywhere |
 | Lobbying filings | Recorded; behind a CAPTCHA, free-text subject, kept five years | Cannot link a funder to a bill |
 | Donor identity | No donor ID; employer uninformative for about half of individuals | Same donor under many spellings; industry unknown |
@@ -392,7 +392,7 @@ Scripts for fetching, processing, rating and building sit together in `scripts/`
 4. **News** is tracked for each person and for each PAC.
 5. **Every PAC is found and labelled with AI**, and carries an industry, so PACs can be sorted by industry.
 6. **Shared lists.** One topic registry for every government (already so) and one industry list.
-7. **Two raters is the default, and the agent still asks before each run.** This replaces "one by default" above.
+7. **Two raters is the default, and the agent still asks before each run.** This replaces "one by default" above. Superseded 2026-12-23 by the user: always two (one for logos), without asking.
 8. **What is published.** Raw downloads never. The processed tables and the page data are. The code is open source.
    Each government's terms decide what may be published from its record.
 9. **Decisions through a small page.** When the user has rulings to make, the agent serves a page, the answers are
@@ -676,6 +676,7 @@ Decided since (the user, 2026-12-20):
   - 2026-12-23 (the user): the top search finds every politician, those who lost or left included, with office holders first; a statewide office's name finds its holder. Someone who ran statewide is shown everywhere under the ballot's name (Jay C. Jones), not the filing's (Jerrauld Charles Corey Jones).
   - 2026-12-23, address search deleted (the user): the search, the two services it called, the Cloudflare Worker and the saved legislators. This supersedes every earlier mention of finding one's legislators by address, "address to district" in the core checklist included.
   - 2026-12-23, HB 19: the final vote rule took "Recede from Senate substitute defeated by Senate" (18-22) for the vote on the bill (22-18). Votes to recede are no longer final passage.
+  - 2026-12-23 (the user: "figure out building out everything that we have the data for in VA ... I pre-approve everything"): votes of the 2023, 2024, 2025 and 2026 sessions and their special sessions are loaded, bills on no topic and resolutions included (resolutions that only honour someone are left out), and money from March 2012. A bill of an earlier session carries its year: `HB 19 (2025)`, at `/us-va/bill/2025-HB19`. Two raters placed bills of every session on the existing topics; no topic was added (`data/axes/all_sessions/`). New views: a committee and who gave to its members; ballot questions with the money on each side; a member's budget requests; a donor's politicians topic by topic; a Governor's orders and clemency; an Attorney General's opinions and cases. This supersedes "waits for the user" above.
   - 2026-12-22, one politician with several records (asked for and agreed by the user, for every government): `data/people/METHOD.md`. The names must fit and something else must tie them, or a page settles it.
   - 2026-12-22, files and a database (the user asked; the agent's advice, not yet decided): page data is packed (`build/pack.py`), about 1,100 files a government. The record stays as files built from the pipeline. A database is for what readers write: comments would go in one of their own (Cloudflare D1, beside the site), keyed by the permanent ids and never mixed into the record. It would also be needed if readers could filter every payment freely, or if the data had to change between builds.
   - Two raters for each of the next runs: spending categories, industry list and PAC labels, re-checking the 240

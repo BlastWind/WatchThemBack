@@ -1,0 +1,6 @@
+done
+
+Note: the Workplace Freedom Committee row (RC-16-00342) quotes a search-result snippet from Ballotpedia. The page itself returned an empty response when I tried to open it, so that row has not been checked against the page. Seven committees are "not found" (rows 4, 5, 7, 9, 10 and the Fairfax and Pulaski local ones are blank), and the Richmond guess for RC-17-00633 was not confirmed, so I left it blank.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 3 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

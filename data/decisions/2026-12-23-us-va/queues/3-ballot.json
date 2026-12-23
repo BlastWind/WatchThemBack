@@ -1,0 +1,1555 @@
+{
+ "order": 3,
+ "title": "Which side was this ballot committee on?",
+ "about": "Committees that raised money on a ballot question. Real disagreements come first. If the question is wrong and not the side, say so in the note. Any you leave unanswered follow the first answer, or stay as they are.",
+ "items": [
+  {
+   "id": "rule_ballot_one",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "For 33 of these 41 committees only one rater found a side, usually on the committee's own state registration."
+    },
+    {
+     "k": "Now",
+     "v": "We show that side, marked \"one rater, unchecked\", with a link to the page."
+    },
+    {
+     "k": "My suggestion",
+     "v": "Keep showing it: the registration is the committee's own statement."
+    }
+   ],
+   "options": [
+    {
+     "value": "keep",
+     "label": "Keep showing the side"
+    },
+    {
+     "value": "hide",
+     "label": "Show \"side not settled\" instead"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-20-00006",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Fair Accurate Informed Redistricting Referendum Committee",
+     "num": "RC-20-00006"
+    },
+    {
+     "k": "Open",
+     "v": "Opposite sides. The registration ticks Oppose; rater 2 relied on another site's page."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Create the Virginia Redistricting Commission (2020-11-03). “The process for redistricting state and federal legislative districts [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/5130d94e-9450-4576-bf49-389ec222fdfe/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "yes, on: Create the Virginia Redistricting Commission (2020-11-03). “Virginia QUESTION 001 : Virginia Redistricting Commission Amendment. Support. $130,545. Fair accurate informed redistricting referendum cmte.”",
+     "url": "https://opensecrets.org/ballot-measures/VA/2020/49741593/summary"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00006",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Virginia Catholic Conference, LLC",
+     "num": "RC-26-00006"
+    },
+    {
+     "k": "Open",
+     "v": "Both have no on Questions 1 and 2. Rater 1 also has yes on Question 3 (https://www.vpm.org/elections/2026-07-27/constitutional-amendment-referendum-committees-alcorn-va-catholic-conference); rater 2 names 1 and 2 only."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Fundamental right to reproductive freedom (2026-11-03);Right to marry; remove the ban on same-sex marriage (2026-11-03). “Defending Catholic values [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/3159fa08-a455-4d1a-892c-cb807fe547c2/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "no, on: Fundamental right to reproductive freedom (2026-11-03);Right to marry; remove the ban on same-sex marriage (2026-11-03). “The Virginia Catholic Conference, for instance, has campaign materials on its website for all three amendments, encouraging Virginians to vote \"no\" for the marriage and reproductive amendments, but \"yes\" for the voter restoration amendment.”",
+     "url": "https://www.vpm.org/elections/2026-07-27/constitutional-amendment-referendum-committees-alcorn-va-catholic-conference/"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00041",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Virginia Voters For Freedom, Inc",
+     "num": "RC-26-00041"
+    },
+    {
+     "k": "Open",
+     "v": "Both have no on Question 1. The registration also names Questions 2 and 3; rater 2 names 1 only."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Fundamental right to reproductive freedom (2026-11-03);Right to marry; remove the ban on same-sex marriage (2026-11-03);Right to vote, and its return after prison (2026-11-03). “Proposed Constitutional Amendments, Question 1, 2 and 3 [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/2e19b1cf-aef2-4b29-8c7a-ea0a1556b050/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "no, on: Fundamental right to reproductive freedom (2026-11-03). “Virginia Voters for Freedom, Inc. $10,500”",
+     "url": "https://weelect.org/measures/virginia-question-1"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00042",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Richmond Association of REALTORS® Communities of Opportunity",
+     "num": "RC-26-00042"
+    },
+    {
+     "k": "Open",
+     "v": "Same side, different place: the registration quotes the Chesterfield County question; rater 2 says Richmond."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Chesterfield County, a 1% sales tax for schools. ““Shall the County of Chesterfield, Virginia, be authorized to levy a local general retail sales tax at a rate not to exceed one percent (1%), the revenues of which shall be used solely for capital projects for the construction or renovation of public schools s”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/95f2390a-c8f1-4c9b-aeea-72bb875d7d50/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "yes, on: Richmond City, a 1% sales tax for school construction and repairs. “Supported the 1% school sales tax referendum on the ballot in City of Richmond and Chesterfield County,”",
+     "url": "https://rarealtors.com/2026memberbenefits/"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-12-01409",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Richmond County Community Pride",
+     "num": "RC-12-01409"
+    },
+    {
+     "k": "Open",
+     "v": "Richmond County, November 2012: neither the question nor the side was found."
+    },
+    {
+     "k": "Rater 1",
+     "v": "not found",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/4bcc803d-1508-e211-8891-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-12-01444",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Better Wait and See",
+     "num": "RC-12-01444"
+    },
+    {
+     "k": "Open",
+     "v": "Spent its money on a radio ad about light rail; no page says which side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "not found, on: Virginia Beach, extending light rail into the city",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/d83ffc1d-ef19-e211-8a8e-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-12-01447",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Referendum  Committee 2012",
+     "num": "RC-12-01447"
+    },
+    {
+     "k": "Open",
+     "v": "Richmond County, November 2012: neither the question nor the side was found."
+    },
+    {
+     "k": "Rater 1",
+     "v": "not found",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/e2f0280e-221a-e211-8a8e-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-13-00436",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Citizens for Chesterfield Students",
+     "num": "RC-13-00436"
+    },
+    {
+     "k": "Open",
+     "v": "Chesterfield County, 2013 (bonds and a meals tax were on the ballot); no page found."
+    },
+    {
+     "k": "Rater 1",
+     "v": "not found",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/8dd33755-f000-e311-a92f-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-12-01367",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Arlington Bond Campaign",
+     "num": "RC-12-01367"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side. Weak evidence."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Arlington County, bonds. “Arlington Bond Campaign”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/7bd4e99e-a5e8-e111-a665-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-13-00448",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Fairfax Citizens for Better Schools",
+     "num": "RC-13-00448"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side. Weak evidence."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Fairfax County, school bonds. “Fairfax Citizens for Better Schools”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/03552f6b-620b-e311-a92f-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Fairfax County, a $250 million school bond"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-21-00016",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Richmond Referendum Committee",
+     "num": "RC-21-00016"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side. The registration contradicts itself: the subject says Opposition, the box says Support."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Richmond, a casino. “Opposition to the Casino Referendum [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/1820aba2-1171-475b-b15d-f491ed52512c/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00012",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Virginia For Real Elections",
+     "num": "RC-26-00012"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side. The registration ticks Support for the April 21 question, but its subject is vague."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Let the General Assembly redraw congressional districts before 2031 (2026-04-21). “The referendum addresses the redistricting process in Virginia, specifically seeking to change or influence how legislative district boundaries are drawn. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/a96424cd-82dc-46fc-80d4-adbe84164625/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-12-01393",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Light Rail Now, Inc.",
+     "num": "RC-12-01393"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Virginia Beach, extending light rail into the city. “Light Rail Now, a grassroots coalition”",
+     "url": "https://realtorparty.realtor/news/valiterail-html"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-14-00063",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Norfolk Citizens for an Elected School Board PAC",
+     "num": "RC-14-00063"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Norfolk, electing the school board. “Norfolk Citizens for an Elected School Board announced that nearly 17,000 signatures have been obtained and submitted for the placement of the question on the ballot.”",
+     "url": "https://blog.vivianpaige.com/2014/07/16/norfolk-elected-school-board-nearly-17000-signatures/"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Norfolk, an elected school board"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-16-00371",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Vote No on One",
+     "num": "RC-16-00371"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Right to work: ban on requiring union membership for a job (2016-11-08). “Vote No on One”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/2a995c6d-c180-e611-849f-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-17-00633",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "VOTE YES For School Modernization",
+     "num": "RC-17-00633"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Richmond, a school modernization charter change. “VOTE YES For School Modernization”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/616c741e-b18d-e711-b259-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-17-00710",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Fairfax County Citizens for Better Schools",
+     "num": "RC-17-00710"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Fairfax County, a $315 million school bond. “In Favor of Fairfax County Public School Bond Referendum [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/ab01566a-75b3-e711-b6b9-984be103f032/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Fairfax County, school construction bond of $315 million"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-19-00005",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Citizens for Affordable Courthouse Access",
+     "num": "RC-19-00005"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Washington County, moving the courthouse. “Remove courthouse to Towne Center Drive [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/d80a7b39-c13a-44fa-a06e-2434870888ca/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-19-00007",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Holding Court Committee",
+     "num": "RC-19-00007"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Washington County, moving the courthouse. “Relocation of the Courthouse for Washington County, Virginia [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/8f8298f4-7c61-42d9-9bc6-f1d50d580d7b/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-20-00008",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Yes for Schools",
+     "num": "RC-20-00008"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Northampton County, a sales tax for schools. “Sales tax increase to fund public school system. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/1b407de8-3d0d-44f8-9266-60fab3edc0ee/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-20-00012",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "A Better Front Royal Warren County Virginia",
+     "num": "RC-20-00012"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Warren County, moving the Confederate statue at the courthouse. “Per circuit court order: \"Should the confederate statue at the Warren County courthouse be relocated?\" Response: We believe it should be removed and relocated. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/20714e25-12b1-45d0-b947-6464d84e4d02/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-20-00014",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Support the School Bond 2020",
+     "num": "RC-20-00014"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Arlington County, school bonds. “Ballot Referendum to approve issuing bonds for school construction and related purposes. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/6a46854b-2cc0-4ce6-83b9-3d2780acb133/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-21-00003",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "VoteYes4DPS1",
+     "num": "RC-21-00003"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Danville, a 1% sales tax for schools. “1% increase in sales tax for funding of infrastructure to Danville Public Schools. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/bafcd914-dc30-4ec6-9cd6-a333956a95f1/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Danville, school sales tax and bonds"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-21-00005",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Emporia Wins with Pari-mutuel",
+     "num": "RC-21-00005"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Emporia, pari-mutuel wagering. “Pari-mutuel wagering [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/1a742b00-574b-45a8-b221-dd04e26dd771/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Emporia, pari-mutuel wagering"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-21-00006",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "VoteYes4DPS2",
+     "num": "RC-21-00006"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Danville, school bonds. “Issue general obligation public improvement bonds to provide funds for capital improvement projects for Danville Public schools. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/2ae99124-74ab-4c54-923c-3a52c7494714/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Danville, school sales tax and bonds"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-21-00011",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Amherst County Wins with Pari-Mutuel",
+     "num": "RC-21-00011"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Amherst County, pari-mutuel wagering at satellite facilities. “Pari-mutuel wagering [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/033fd51b-6859-4862-ac09-7dc4f137675d/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Amherst County, pari-mutuel wagering at satellite facilities"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-21-00013",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Support The School Bond 2021",
+     "num": "RC-21-00013"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Arlington County, school bonds. “Ballot Referendum to approve issuing bonds for school construction and related purposes. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/f6d7f056-e855-479a-97d8-0eed2a9ee743/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-21-00017",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Intergalactic Tacos",
+     "num": "RC-21-00017"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Richmond, a casino. “Referendum was 11/2/2021 but that date creates an error in the system because it is in the past. The referendum was to decide whether a casino would be allowed in Richmond City. [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/d42a0493-0724-46ce-83f9-1eb7d3add538/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-22-00003",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Citizens for Relocating Augusta Courts",
+     "num": "RC-22-00003"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Augusta County, moving the courthouse to Verona. “The referendum is to decide whether to relocate Augusta Co.'s courts to Verona or to keep them in Staunton. There will be two choices: Vote to relocate or Vote to keep the courts in Staunton. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/d390c847-1096-4a12-88e0-654d4ea437d7/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Augusta County, moving the courthouse to Verona"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-23-00009",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Keep Hanover Students First",
+     "num": "RC-23-00009"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Hanover County, electing the school board. “Direct Election of School Board [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/f002f4c4-bdd4-4e28-944c-14c78b1f9633/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-23-00010",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Manassas Park Wins with Pari-Mutuel",
+     "num": "RC-23-00010"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Manassas Park, pari-mutuel wagering at satellite facilities. “Voters will decide if pari-mutuel wagering shall be permitted in the City of Manassas Park. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/8520a0bb-6960-43f1-8f45-2622882087d8/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Manassas Park, pari-mutuel wagering at satellite facilities"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-23-00012",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Students Against Unconscionable Casino Exploitation",
+     "num": "RC-23-00012"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Richmond, casino resort. “Casino Gambling [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/627b1ab6-514f-4664-bd3d-7f99aa340b1d/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found, on: Richmond, casino resort"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-25-00002",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Greene Water Authority",
+     "num": "RC-25-00002"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Greene County, revenue bonds for water and sewer. “To require the Board of Supervisors of Greene County to use revenue bonds to fund the the Reservoir Projects, current Water and Sewer Debt, and future Water and Sewer Capital projects [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/1783f9a8-50a1-4cca-aa1a-3646ca95a2c0/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00007",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Protect Your Vote",
+     "num": "RC-26-00007"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Let the General Assembly redraw congressional districts before 2031 (2026-04-21). “redistricting amendment [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/c793123f-4fda-4972-a649-a0fc29b14b55/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00019",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Working America Virginia",
+     "num": "RC-26-00019"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Let the General Assembly redraw congressional districts before 2031 (2026-04-21). “The referendum will ask voters whether the Constitution of Virginia may be modified to allow for temporary adoption of new congressional districts. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/0043c908-bd2f-46a7-8105-ac2235c94616/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00029",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Feminists for Reproductive Freedom",
+     "num": "RC-26-00029"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Fundamental right to reproductive freedom (2026-11-03). “The Committee supports the proposed Amendment 1 to the Virginia Constitution [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/a997f58e-53ea-4163-9e0e-56c4693e5b20/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00032",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Feminists for Marriage Equality",
+     "num": "RC-26-00032"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Right to marry; remove the ban on same-sex marriage (2026-11-03). “The Committee supports proposed Amendment 2 to the Virginia Constitution [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/efb4112e-3aa3-42c3-b1c0-3cbc477510fd/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00033",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Feminists for Voting Rights",
+     "num": "RC-26-00033"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Right to vote, and its return after prison (2026-11-03). “This Referendum Committee supports proposed Amendment 3 to the Virginia Constitution. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/9fbe9966-b80b-4cf4-9ceb-d0d19f2e59f5/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00034",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Commonwealth Wins",
+     "num": "RC-26-00034"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Amherst County and the Town of Pulaski, pari-mutuel wagering. “Allowing pari-mutuel wagering at satellite facilities. [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/b1c5521a-6e98-4f27-94db-416028591712/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00035",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "Defend Virginia's Sons and Daughters, Inc.",
+     "num": "RC-26-00035"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "no, on: Fundamental right to reproductive freedom (2026-11-03);Right to marry; remove the ban on same-sex marriage (2026-11-03). “Conservatives opposing the referendum to change the definition of marriage as well as the reproductive referendum [Position on Referendum: Oppose]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/9df9629c-e38e-461c-b92d-ee2bb731b2d1/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  },
+  {
+   "id": "ballot_RC-26-00036",
+   "lines": [
+    {
+     "k": "Committee",
+     "v": "VB Vote Yes Committee",
+     "num": "RC-26-00036"
+    },
+    {
+     "k": "Open",
+     "v": "Only rater 1 found a side."
+    },
+    {
+     "k": "Rater 1",
+     "v": "yes, on: Fundamental right to reproductive freedom (2026-11-03);Right to marry; remove the ban on same-sex marriage (2026-11-03);Right to vote, and its return after prison (2026-11-03). “restoration of voting rights reproductive freedom marriage rights [Position on Referendum: Support]”",
+     "url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/a55ef025-e7e0-4db3-a622-84687d189e63/pdf/cfreports"
+    },
+    {
+     "k": "Rater 2",
+     "v": "not found"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "For a yes vote"
+    },
+    {
+     "value": "no",
+     "label": "For a no vote"
+    },
+    {
+     "value": "unsettled",
+     "label": "Not settled"
+    }
+   ]
+  }
+ ]
+}

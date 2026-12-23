@@ -1,0 +1,166 @@
+draft,topic_id,question
+d01,elections-22,"Who draws the lines of legislative districts, and by what rules"
+d02,elections-23,How many terms an elected official may serve
+d03,elections-24,How old a person must be to vote
+d04,elections-25,How close to an election a person may register to vote
+d05,elections-26,"What a person must show, or what records must be checked, to register to vote"
+d06,elections-27,How a candidate gets on the ballot
+d07,elections-28,How a vacancy in an elected office is filled
+d08,elections-29,What a political advertisement or sample ballot must say about who paid for it
+d09,ethics-transparency-12,Whether a candidate may use campaign money for personal purposes
+d10,ethics-transparency-13,Whether official notices must be printed in a newspaper
+d11,local-land-use-16,"When government may take private land, and what it must pay"
+d12,local-land-use-17,How far a locality may restrict short-term rentals
+d13,local-land-use-18,What a locality may require of owners of vacant or derelict buildings
+d14,local-land-use-19,How much a locality may penalize a zoning violation
+d15,environment-19,How strict stormwater and erosion rules are for construction
+d16,environment-20,Whether the state follows its own vehicle emission standards or the federal ones
+d17,environment-21,What a drinking water supplier must test and report
+d18,agriculture-animals-17,What a facility that tests on animals must report and release
+d19,behavioral-social-20,Which child care programs outside a home must hold a state license
+d20,behavioral-social-21,Whether findings of adult abuse go into a registry or to the police
+d21,criminal-25,"Who may earn time off a prison sentence, and how much"
+d22,criminal-26,Whether the state Attorney General may prosecute crimes that local prosecutors handle
+d23,criminal-27,How courts pay for and provide lawyers for people who cannot afford one
+d24,criminal-28,How theft and retail crime are punished
+d25,criminal-29,What police must do before questioning a child
+d26,criminal-30,How long the state has to bring a criminal charge
+d27,criminal-31,What victims of a crime are told and paid
+d28,police-prisons-16,How police may use license plate readers
+d29,police-prisons-17,Whether a person who is not a citizen may be a police officer
+d30,police-prisons-18,What help a prison must give people to obtain identity documents before release
+d31,courts-civil-21,What a court-appointed guardian must do and report
+d32,family-07,How much say and access parents have over their child's schooling and health care
+d33,k12-26,"What a school must tell parents about, or ask their consent for"
+d34,k12-27,What medical equipment and emergency plans a school must have
+d35,k12-28,What condition school buildings must be kept in
+d36,k12-29,Whether home-schooled students may join public school teams
+d37,higher-ed-13,Whether a public college may favor relatives of graduates or donors in admissions
+d38,health-care-21,Which exemptions from a required vaccine the law allows
+d39,health-care-22,"Which prescriptions go into the state monitoring database, and who may see it"
+d40,housing-18,What a landlord must tell a tenant in writing about rent and fees
+d41,housing-19,What a homeowners' or condominium association may forbid or charge its members
+d42,taxes-23,Which purchases are exempt from sales tax
+d43,taxes-24,Which property owners pay less real estate tax
+d44,taxes-25,What a locality must do before raising the real estate tax rate
+d45,taxes-26,"Which equipment, boats and vehicles a locality may tax at a lower rate"
+d46,taxes-27,"Whether pay or pensions of firefighters, police and the National Guard are taxed"
+d47,taxes-28,How large the tax credit for restoring historic buildings is
+d48,state-government-17,How a government may choose a contractor for construction
+d49,state-government-18,Whether government may contract with a business that boycotts a foreign country
+d50,state-government-19,Whether a public pension fund may weigh social or environmental goals when it invests
+d51,technology-privacy-17,Where a drone may fly
+d52,transportation-24,"How low a locality may set speed limits, and near schools"
+d53,transportation-25,What a driver must do for a stopped school bus or a person crossing
+w001,agriculture-animals-18,"How freely people may hunt, fish and take wildlife"
+w002,agriculture-animals-19,How strictly commercial fishing and seafood harvest are regulated
+w003,agriculture-animals-20,"How much public support farms, fisheries and forests get"
+w004,agriculture-animals-21,"How strictly pets, pet businesses and animal care are regulated"
+w005,alcohol-cannabis-gaming-15,Where the money from gambling goes
+w006,alcohol-cannabis-gaming-16,How strictly gambling operators are regulated
+w007,alcohol-cannabis-gaming-17,How strictly alcohol sellers and makers are regulated
+w008,alcohol-cannabis-gaming-18,"How strictly tobacco, vapor and hemp products are regulated"
+w009,artificial-intelligence-01,How much government must study or oversee artificial intelligence
+w010,behavioral-social-22,"Who gets public benefits, and how much"
+w011,behavioral-social-23,How closely child welfare and foster care are overseen
+w012,behavioral-social-24,What mental health and crisis care the public system must provide
+w013,behavioral-social-25,What services and protection older people and people with disabilities get
+w014,business-consumer-20,How strictly insurers are regulated
+w015,business-consumer-21,"How strictly banks, lenders and payment firms are regulated"
+w016,business-consumer-22,How far the law protects buyers from a seller's practices or contract terms
+w017,business-consumer-23,How much a manufacturer or franchisor may control its dealers
+w018,business-consumer-24,"How sales calls, texts and home solicitation are limited"
+w019,business-consumer-25,"How contractors and suppliers are paid, and protected when they are not"
+w020,business-consumer-26,How corporations and other business entities are formed and run by law
+w022,courts-civil-22,"How long a person has to sue, and how easily a case may be brought"
+w023,courts-civil-23,When a person or business can be held liable for harm
+w024,courts-civil-24,"How estates, trusts and powers of attorney are run"
+w026,courts-civil-25,What people pay to use the courts
+w028,courts-civil-26,What evidence and testimony a court may take
+w029,criminal-32,"What conduct is a crime, and how heavily it is punished"
+w030,criminal-33,What protections an accused person has in a criminal case
+w035,elections-30,"How ballots are made, counted, checked and reported"
+w036,elections-31,"How many polling places there are, and how they may change"
+w037,elections-32,How election offices are staffed and run
+w038,elections-33,What the ballot shows about candidates and questions
+w039,elections-34,"How voter lists are kept, shared and cleaned"
+w040,energy-utilities-01,How closely utilities and their rates are regulated
+w041,energy-utilities-02,How broadband and phone service is expanded and regulated
+w042,environment-22,What permits and reviews a project needs before it affects land or water
+w043,environment-23,"How strictly pollution, waste and mining are regulated"
+w044,environment-24,"How much public money goes to clean water, flood protection and conservation"
+w045,environment-25,"Whether public land is kept, sold or opened to use"
+w046,ethics-transparency-14,What records and data the public may see
+w047,ethics-transparency-15,How public bodies hold meetings and take public comment
+w048,ethics-transparency-16,"How the conduct, gifts and lobbying of public officials are limited"
+w049,family-08,Who may have custody of or visit a child
+w055,health-care-23,How strictly hospitals and care facilities are regulated
+w056,health-care-24,How strictly pharmacies and prescriptions are regulated
+w057,health-care-25,"What patients must be told, asked or shown about their care"
+w058,health-care-26,"What public health programs, screenings and campaigns the state runs"
+w059,health-care-27,What health insurance must cover and how plans must treat patients
+w060,health-care-28,"How health workers are trained, recruited and kept"
+w062,health-care-29,"How deaths, burials and remains are handled"
+w063,higher-ed-14,How much the state directs what colleges teach and how they are run
+w064,higher-ed-15,What support and protection college students must be given
+w066,housing-20,What landlords and tenants owe each other
+w067,housing-21,How home and real estate sales are regulated
+w069,housing-22,How strictly building and fire codes apply
+w070,k12-30,How much the state directs what schools teach
+w071,k12-31,How much testing and rating of schools the state requires
+w072,k12-32,What schools must do to keep students safe
+w073,k12-33,What staff and services schools must have
+w074,k12-34,How freely a student may choose or change schools
+w075,k12-35,How much freedom local school boards have to run schools
+w076,k12-36,"How school staff are hired, paid, licensed and dismissed"
+w077,k12-37,"What student information schools must keep, share or protect"
+w078,k12-38,"How much public money goes to schools, their buildings and meals"
+w079,labor-18,"What employers owe workers in pay, leave and safety"
+w081,labor-19,How much public support job training gets
+w083,local-land-use-20,"What a locality may regulate, ban or charge for"
+w084,local-land-use-21,What the state requires of localities
+w085,local-land-use-22,How much a locality may ask of a developer before it approves building
+w086,local-land-use-23,"How local governing bodies are chosen, paid and removed"
+w087,police-prisons-19,What training and rules police and jail staff must follow
+w088,police-prisons-20,"When police may search, stop or collect records"
+w089,police-prisons-21,"How people in jail or prison are treated, and what they are charged"
+w090,police-prisons-22,Who has the powers of a police officer
+w091,police-prisons-23,"How much public money goes to police, jails and emergency services"
+w092,police-prisons-24,"How prisoners are considered for parole, probation and release"
+w093,professions-13,"Who needs a license to do a job, and how hard it is to get"
+w094,professions-14,"What a licensed worker may do, and how misconduct is handled"
+w095,state-government-20,How government buys goods and services
+w096,state-government-21,How much public money goes to businesses and economic development
+w097,state-government-22,"How the state saves, borrows and invests its money"
+w099,taxes-29,How much income tax people pay
+w100,taxes-30,How much tax businesses pay
+w101,taxes-31,"How much tax is added to fuel, lodging, vehicles and other single purchases"
+w102,taxes-32,How much taxing power localities have
+w103,taxes-33,How firmly unpaid taxes and debts to government are collected
+w104,technology-privacy-18,"How personal data is collected, shared and protected"
+w105,technology-privacy-19,How government secures and manages its own technology
+w106,transportation-26,What vehicles and equipment are allowed on the road
+w107,transportation-27,"What road conduct is an offense, and how heavily it is punished"
+w108,transportation-28,How impaired driving is punished and monitored
+w109,transportation-29,What a person needs to get or keep a driver's license or vehicle registration
+w110,transportation-30,How towing and the removal of vehicles are regulated
+w111,transportation-31,"How much public money goes to roads and transit, and who decides"
+w112,transportation-32,"What a transportation agency must study, post or build for safety"
+w113,veterans-emergency-15,What support veterans and military families get
+w114,veterans-emergency-16,What government may and must do in an emergency
+w116,state-government-23,"Whether the state creates, keeps or ends a board, commission or office"
+w117,state-government-24,"Who sits on a public board, and who chooses them"
+w118,state-government-25,"What government agencies must report, count or publish"
+w119,state-government-26,"Whether the state starts, funds or ends a program or grant"
+w120,state-government-27,What training the law requires of public employees and officials
+w121,courts-civil-27,"Which court or judge hears a case, and when a ruling can be appealed"
+w122,courts-civil-28,"How court clerks, courthouses and court records are run"
+w124,housing-23,How homeowner and condominium associations are run
+w125,state-government-28,How unclaimed property is held and returned
+w126,k12-39,"When a child must attend school, and how attendance and school days are counted"
+w128,state-government-29,"How the state hires, and who may hold a state job"
+w130,taxes-34,"How sales, lodging and other local tax money is shared out"
+w131,taxes-35,"How taxes are filed, collected and administered"
+w133,health-care-30,"How restaurants, food makers and public places are kept safe and clean"
+w134,state-government-30,"How old buildings, cemeteries, museums and public history are kept"
+w136,state-government-31,What duties and powers a state board or agency is given

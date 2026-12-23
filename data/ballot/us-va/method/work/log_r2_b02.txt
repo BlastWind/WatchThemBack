@@ -1,0 +1,9 @@
+done
+
+Not verified: 6 of 10 committees are "not found", and 4 rows rest on pages I read.
+- Chesterfield, Norfolk, and Fairfax Citizens for Better Schools have no readable page. Their search snippets were not enough to rely on, and the vpap page returned 403.
+- The Charles City page does not name the committee.
+- The No Meals Tax.net, Vote Yes Committee, and Support the School Bond! searches found nothing.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 3 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

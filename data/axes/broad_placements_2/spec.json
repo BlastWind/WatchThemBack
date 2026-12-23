@@ -1,0 +1,12 @@
+{
+ "name": "second round: the bills the first left open",
+ "prompt": "data/axes/broad_placements_2/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 12,
+ "batch_size": 125,
+ "tools": "Read,Write",
+ "ext": "csv",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/broad_placements_2"
+}

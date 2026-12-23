@@ -1,0 +1,137 @@
+draft,group,subject,question,end_a,end_b
+w001,broad,agriculture-animals,"How freely people may hunt, fish and take wildlife","Adds limits, permits or fees","Removes limits, permits or fees"
+w002,broad,agriculture-animals,How strictly commercial fishing and seafood harvest are regulated,"Adds licenses, limits, fees or labels","Removes licenses, limits, fees or labels"
+w003,broad,agriculture-animals,"How much public support farms, fisheries and forests get","Adds money, a program or a promotion board","Reduces or ends money, a program or a promotion board"
+w004,broad,agriculture-animals,"How strictly pets, pet businesses and animal care are regulated","Adds a duty, license, inspection or penalty","Removes a duty, license, inspection or penalty"
+w005,broad,alcohol-cannabis-gaming,Where the money from gambling goes,"Sends a larger share to the public, or taxes it more","Leaves a larger share with operators, or taxes it less"
+w006,broad,alcohol-cannabis-gaming,How strictly gambling operators are regulated,"Adds a license, duty, limit or penalty","Removes a license, duty, limit or penalty, or allows more gambling"
+w007,broad,alcohol-cannabis-gaming,How strictly alcohol sellers and makers are regulated,"Adds a duty, limit, fee or penalty","Removes a duty, limit, fee or penalty, or allows more sales"
+w008,broad,alcohol-cannabis-gaming,"How strictly tobacco, vapor and hemp products are regulated","Adds a limit, license, tax or penalty","Removes a limit, license, tax or penalty"
+w009,broad,artificial-intelligence,How much government must study or oversee artificial intelligence,"Adds a review, a body or a rule","Removes a review, a body or a rule"
+w010,broad,behavioral-social,"Who gets public benefits, and how much",Widens who qualifies or raises what they get,Narrows who qualifies or lowers what they get
+w011,broad,behavioral-social,How closely child welfare and foster care are overseen,"Adds a duty, review, service or right","Removes a duty, review, service or right"
+w012,broad,behavioral-social,What mental health and crisis care the public system must provide,"Adds a service, a duty or money","Removes a service, a duty or money"
+w013,broad,behavioral-social,What services and protection older people and people with disabilities get,"Adds a service, right or protection","Removes a service, right or protection"
+w014,broad,business-consumer,How strictly insurers are regulated,"Adds a duty, a limit or a disclosure","Removes a duty, a limit or a disclosure"
+w015,broad,business-consumer,"How strictly banks, lenders and payment firms are regulated","Adds a license, duty or limit","Removes a license, duty or limit"
+w016,broad,business-consumer,How far the law protects buyers from a seller's practices or contract terms,"Adds a protection, disclosure or penalty","Removes a protection, disclosure or penalty"
+w017,broad,business-consumer,How much a manufacturer or franchisor may control its dealers,Limits its control,Allows it more control
+w018,broad,business-consumer,"How sales calls, texts and home solicitation are limited",Adds a limit or penalty,Removes a limit or penalty
+w019,broad,business-consumer,"How contractors and suppliers are paid, and protected when they are not",Adds protection for the one owed money,Reduces protection for the one owed money
+w020,broad,business-consumer,How corporations and other business entities are formed and run by law,Adds a duty or a filing,"Gives more freedom, or drops a filing"
+w021,broad,courts-civil,How many steps a court must take before it decides a civil case,"Adds a notice, hearing, filing or finding","Removes a notice, hearing, filing or finding"
+w022,broad,courts-civil,"How long a person has to sue, and how easily a case may be brought","Gives more time, or makes suing easier","Gives less time, or makes suing harder"
+w023,broad,courts-civil,When a person or business can be held liable for harm,Widens liability or damages,"Narrows liability or damages, or adds immunity"
+w024,broad,courts-civil,"How estates, trusts and powers of attorney are run","Adds a court step, notice or duty","Removes a court step, notice or duty"
+w025,broad,courts-civil,"How judges, clerks and magistrates are chosen, paid and assigned","Adds positions, pay or requirements","Reduces positions, pay or requirements"
+w026,broad,courts-civil,What people pay to use the courts,Raises or adds fees and costs,"Lowers, waives or removes fees and costs"
+w027,broad,courts-civil,How jurors are chosen and paid,"Adds pay, or widens who may be excused","Reduces pay, or narrows who may be excused"
+w028,broad,courts-civil,What evidence and testimony a court may take,"Admits more, or eases how it is given","Excludes more, or adds conditions"
+w029,broad,criminal,"What conduct is a crime, and how heavily it is punished",Adds a crime or raises a penalty,Removes a crime or lowers a penalty
+w030,broad,criminal,What protections an accused person has in a criminal case,Adds a protection or a step for the accused,Removes a protection or a step for the accused
+w031,broad,criminal,Whether an offender may be given treatment or supervision in place of prison,Allows it for more people,Allows it for fewer people
+w032,broad,criminal,How sexual offenses are punished and offenders tracked,"Adds an offense, penalty or duty to register","Removes an offense, penalty or duty to register"
+w033,broad,criminal,How young people are treated in the justice system,"Adds services, rights or limits on confinement","Allows more confinement, or treats more as adults"
+w034,broad,criminal,Who can have a criminal record sealed or cleared,Lets more people or records qualify,Lets fewer people or records qualify
+w035,broad,elections,"How ballots are made, counted, checked and reported","Adds a check, step or deadline","Removes a check, step or deadline"
+w036,broad,elections,"How many polling places there are, and how they may change","Requires more places, or limits changes","Allows fewer places, or eases changes"
+w037,broad,elections,How election offices are staffed and run,"Adds staff, pay, training or state rules","Reduces staff, pay, training or state rules"
+w038,broad,elections,What the ballot shows about candidates and questions,"Shows more, such as party or an explanation",Shows less
+w039,broad,elections,"How voter lists are kept, shared and cleaned","Removes or checks more names, or shares more","Removes or checks fewer names, or shares less"
+w040,broad,energy-utilities,How closely utilities and their rates are regulated,"Adds a review, limit or duty","Removes a review, limit or duty"
+w041,broad,energy-utilities,How broadband and phone service is expanded and regulated,"Adds money, a duty or access to property","Reduces money, a duty or access to property"
+w042,broad,environment,What permits and reviews a project needs before it affects land or water,"Adds a permit, review or notice","Removes a permit, review or notice"
+w043,broad,environment,"How strictly pollution, waste and mining are regulated","Adds a limit, duty or penalty","Removes a limit, duty or penalty, or gives more time"
+w044,broad,environment,"How much public money goes to clean water, flood protection and conservation",Adds or widens money,Reduces or narrows money
+w045,broad,environment,"Whether public land is kept, sold or opened to use","Sells, leases or grants more of it","Keeps, buys or protects more of it"
+w046,broad,ethics-transparency,What records and data the public may see,Opens more records or data,"Closes more records or data, or adds cost or delay"
+w047,broad,ethics-transparency,How public bodies hold meetings and take public comment,Allows more remote meetings or fewer steps,"Requires more meetings in person, or more notice and comment"
+w048,broad,ethics-transparency,"How the conduct, gifts and lobbying of public officials are limited","Adds a limit, disclosure or penalty","Removes a limit, disclosure or penalty"
+w049,broad,family,Who may have custody of or visit a child,"Widens who may ask, or what a court must weigh","Narrows who may ask, or what a court must weigh"
+w050,broad,family,How much support a parent or former spouse must pay,"Requires more, or from more people","Requires less, or from fewer people"
+w051,broad,family,"Who can get a protective order, and what it does","Widens who qualifies, or what it covers","Narrows who qualifies, or what it covers"
+w052,broad,family,"How a parent's legal rights begin, pass to others or end",Makes a change of parental rights easier,Makes a change of parental rights harder
+w053,broad,family,"Who may marry, and who may perform a marriage",Allows more people,Allows fewer people
+w054,broad,firearms,"Who may carry or own a weapon, and where",Adds a limit or a penalty,Removes a limit or a penalty
+w055,broad,health-care,How strictly hospitals and care facilities are regulated,"Adds a duty, standard or inspection","Removes a duty, standard or inspection"
+w056,broad,health-care,How strictly pharmacies and prescriptions are regulated,"Adds a duty, limit or report","Removes a duty, limit or report, or lets pharmacists do more"
+w057,broad,health-care,"What patients must be told, asked or shown about their care","Adds a disclosure, consent or access","Removes a disclosure, consent or access"
+w058,broad,health-care,"What public health programs, screenings and campaigns the state runs",Adds or widens one,Ends or narrows one
+w059,broad,health-care,What health insurance must cover and how plans must treat patients,Adds coverage or a duty,Removes coverage or a duty
+w060,broad,health-care,"How health workers are trained, recruited and kept","Adds money, a program or an incentive","Reduces money, a program or an incentive"
+w061,broad,health-care,What Medicaid covers and pays,Covers or pays more,Covers or pays less
+w062,broad,health-care,"How deaths, burials and remains are handled",Adds a duty or a limit,Removes a duty or a limit
+w063,broad,higher-ed,How much the state directs what colleges teach and how they are run,Adds a state rule or duty,Leaves more to the college
+w064,broad,higher-ed,What support and protection college students must be given,"Adds a service, right or policy","Removes a service, right or policy"
+w065,broad,higher-ed,"What students pay for college, and what aid they get",Lowers cost or adds aid,Raises cost or reduces aid
+w066,broad,housing,What landlords and tenants owe each other,Adds a protection for tenants,"Adds a protection for landlords, or removes one for tenants"
+w067,broad,housing,How home and real estate sales are regulated,"Adds a disclosure, license or duty","Removes a disclosure, license or duty"
+w068,broad,housing,How much public support there is for affordable housing,"Adds money, land or incentives","Reduces money, land or incentives"
+w069,broad,housing,How strictly building and fire codes apply,Adds or tightens a requirement,"Removes, eases or exempts from a requirement"
+w070,broad,k12,How much the state directs what schools teach,"Adds a course, topic or approval","Leaves more to schools, or removes a requirement"
+w071,broad,k12,How much testing and rating of schools the state requires,"Adds a test, rating or report","Removes a test, rating or report"
+w072,broad,k12,What schools must do to keep students safe,"Adds a duty, drill, plan or equipment","Removes a duty, drill, plan or equipment"
+w073,broad,k12,What staff and services schools must have,Requires more staff or services,Requires fewer staff or services
+w074,broad,k12,How freely a student may choose or change schools,Allows more choice or transfers,Allows less choice or fewer transfers
+w075,broad,k12,How much freedom local school boards have to run schools,Leaves more to local boards,Adds a state rule for local boards
+w076,broad,k12,"How school staff are hired, paid, licensed and dismissed","Adds pay, a right or an easier path to a license","Reduces pay or a right, or adds a requirement"
+w077,broad,k12,"What student information schools must keep, share or protect",Requires more sharing or reporting,Limits sharing or reporting
+w078,broad,k12,"How much public money goes to schools, their buildings and meals",Adds or widens money,Reduces or narrows money
+w079,broad,labor,"What employers owe workers in pay, leave and safety",Adds a right or a duty,Removes a right or a duty
+w080,broad,labor,"What a worker who is hurt or out of work is paid, and how a claim is handled","Pays more, or makes a claim easier","Pays less, or makes a claim harder"
+w081,broad,labor,How much public support job training gets,"Adds money, a program or an incentive","Reduces money, a program or an incentive"
+w082,broad,labor,"What pay, pension and benefits public employees get",Adds or widens them,Reduces or narrows them
+w083,broad,local-land-use,"What a locality may regulate, ban or charge for",Gives localities more power,Gives localities less power
+w084,broad,local-land-use,What the state requires of localities,Adds a duty or a condition,Removes a duty or a condition
+w085,broad,local-land-use,How much a locality may ask of a developer before it approves building,"Lets a locality ask more, or adds a step","Lets a locality ask less, or removes a step"
+w086,broad,local-land-use,"How local governing bodies are chosen, paid and removed","Adds a requirement, limit or ground for removal","Removes a requirement, limit or ground for removal"
+w087,broad,police-prisons,What training and rules police and jail staff must follow,"Adds training, a standard or a report","Removes training, a standard or a report"
+w088,broad,police-prisons,"When police may search, stop or collect records",Widens what police may do,Narrows what police may do
+w089,broad,police-prisons,"How people in jail or prison are treated, and what they are charged","Adds care, rights or limits on staff, or lowers charges","Reduces care, rights or limits on staff, or raises charges"
+w090,broad,police-prisons,Who has the powers of a police officer,Gives the powers to more people or places,Gives the powers to fewer people or places
+w091,broad,police-prisons,"How much public money goes to police, jails and emergency services",Adds or widens money,Reduces or narrows money
+w092,broad,police-prisons,"How prisoners are considered for parole, probation and release",Makes release easier or earlier,Makes release harder or later
+w093,broad,professions,"Who needs a license to do a job, and how hard it is to get",Adds a license or a requirement,"Removes a license or a requirement, or accepts another place's"
+w094,broad,professions,"What a licensed worker may do, and how misconduct is handled","Widens what they may do, or eases discipline","Narrows what they may do, or tightens discipline"
+w095,broad,state-government,How government buys goods and services,"Adds a rule, preference or condition","Removes a rule, preference or condition"
+w096,broad,state-government,How much public money goes to businesses and economic development,Adds or widens money,Reduces or narrows money
+w097,broad,state-government,"How the state saves, borrows and invests its money",Requires more saving or limits,"Allows more spending, borrowing or freedom"
+w098,broad,state-government,What powers a governor or an agency has to act alone,Widens the power,"Limits the power, or adds a check"
+w099,broad,taxes,How much income tax people pay,"Lowers it, or adds a credit or deduction","Raises it, or removes a credit or deduction"
+w100,broad,taxes,How much tax businesses pay,"Lowers it, or adds a credit or exemption","Raises it, or removes a credit or exemption"
+w101,broad,taxes,"How much tax is added to fuel, lodging, vehicles and other single purchases",Lowers or exempts,Raises or adds
+w102,broad,taxes,How much taxing power localities have,Gives localities more power or a new tax,"Limits local taxes, or requires an exemption"
+w103,broad,taxes,How firmly unpaid taxes and debts to government are collected,Adds a penalty or a way to collect,"Reduces a penalty, or gives relief or time"
+w104,broad,technology-privacy,"How personal data is collected, shared and protected",Adds a protection or a limit,"Removes a protection, or allows more use"
+w105,broad,technology-privacy,How government secures and manages its own technology,"Adds a rule, review or central control","Removes a rule, review or central control"
+w106,broad,transportation,What vehicles and equipment are allowed on the road,Allows more,Adds a limit or a requirement
+w107,broad,transportation,"What road conduct is an offense, and how heavily it is punished",Adds an offense or raises a penalty,Removes an offense or lowers a penalty
+w108,broad,transportation,How impaired driving is punished and monitored,Adds a penalty or a check,Removes a penalty or a check
+w109,broad,transportation,What a person needs to get or keep a driver's license or vehicle registration,"Adds a requirement, check or fee","Removes a requirement, check or fee"
+w110,broad,transportation,How towing and the removal of vehicles are regulated,Adds a limit or duty on towers,"Removes a limit or duty on towers, or lets them charge more"
+w111,broad,transportation,"How much public money goes to roads and transit, and who decides","Adds or widens money, or gives more say to localities","Reduces or narrows money, or gives more say to the state"
+w112,broad,transportation,"What a transportation agency must study, post or build for safety","Adds a study, sign, standard or barrier","Removes a study, sign, standard or barrier"
+w113,broad,veterans-emergency,What support veterans and military families get,Adds or widens it,Reduces or narrows it
+w114,broad,veterans-emergency,What government may and must do in an emergency,"Adds a duty, plan or power","Removes a duty, plan or power"
+w115,broad,civil-rights,"Who is protected from discrimination, and how","Adds a protected group, right or remedy","Removes a protected group, right or remedy"
+w116,machinery,state-government,"Whether the state creates, keeps or ends a board, commission or office","Creates, keeps or enlarges one","Ends or shrinks one, or folds it into another"
+w117,machinery,state-government,"Who sits on a public board, and who chooses them",Adds seats or a required member,Removes seats or a required member
+w118,machinery,state-government,"What government agencies must report, count or publish",Adds a report or a data duty,Removes a report or a data duty
+w119,machinery,state-government,"Whether the state starts, funds or ends a program or grant","Starts, funds or widens one","Ends, cuts or narrows one"
+w120,machinery,state-government,What training the law requires of public employees and officials,Adds required training,Removes required training
+w121,broad,courts-civil,"Which court or judge hears a case, and when a ruling can be appealed",Widens a court's reach or the right to appeal,Narrows a court's reach or the right to appeal
+w122,broad,courts-civil,"How court clerks, courthouses and court records are run","Adds a duty, a service or access","Removes a duty, a service or access"
+w123,broad,courts-civil,"How debts, liens and property claims are recorded and enforced",Makes them easier to enforce,"Makes them harder to enforce, or protects more property"
+w124,broad,housing,How homeowner and condominium associations are run,Adds a duty or limit on the association or its manager,"Removes a duty or limit, or gives the association more power"
+w125,broad,state-government,How unclaimed property is held and returned,Adds a duty to report it or return it,Removes a duty to report it or return it
+w126,broad,k12,"When a child must attend school, and how attendance and school days are counted","Adds a day, hour or attendance rule","Removes one, or allows more absences, home or remote days"
+w127,broad,k12,"What student athletes may do, earn and be asked for",Allows athletes more,Limits athletes more
+w128,broad,state-government,"How the state hires, and who may hold a state job","Widens who may be hired, or drops a degree or test","Adds a requirement, check or preference"
+w129,broad,business-consumer,How groups that ask the public for donations are regulated,"Adds a registration, fee, report or limit","Removes a registration, fee, report or limit"
+w130,broad,taxes,"How sales, lodging and other local tax money is shared out",Sends more to localities,"Keeps more for the state, or limits its use"
+w131,broad,taxes,"How taxes are filed, collected and administered","Adds a filing, check or duty for the payer or seller","Removes one, or makes filing easier"
+w132,broad,civil-rights,"How the law defines sex and gender, and what follows from it","Defines them by sex at birth, or limits care or access by it","Recognizes gender identity, or widens care or access by it"
+w133,broad,health-care,"How restaurants, food makers and public places are kept safe and clean","Adds a rule, permit or inspection","Removes a rule, permit or inspection, or exempts someone"
+w134,broad,state-government,"How old buildings, cemeteries, museums and public history are kept","Adds a protection, duty or money","Removes a protection, duty or money"
+w135,broad,elections,"How candidates are nominated, listed and seated",Adds a requirement or an earlier deadline,Removes a requirement or allows more time
+w136,machinery,state-government,What duties and powers a state board or agency is given,Adds a duty or a power,Removes a duty or a power

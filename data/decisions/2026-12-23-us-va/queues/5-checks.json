@@ -1,0 +1,2767 @@
+{
+ "order": 5,
+ "title": "Optional: spot-check what the raters agreed on",
+ "about": "90 random picks from what both raters agreed on. They measure how often agreement is right. Skipping them changes nothing; the site keeps saying no person has checked.",
+ "items": [
+  {
+   "id": "check_topic_1",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB627: Early childhood care; Child Care Subsidy Program expansion, provision of free child care.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB627"
+    },
+    {
+     "k": "Topic",
+     "v": "Public funding and eligibility for child care and early education assistance"
+    },
+    {
+     "k": "Placed at",
+     "v": "Expands eligibility or adds state funding or programs for child care and early education"
+    },
+    {
+     "k": "Reason",
+     "v": "Expands the Child Care Subsidy Program to provide free child care to eligible employees of licensed child care providers"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_2",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1923: Health insurance; reimbursement for services rendered by certain practitioners, etc.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1923"
+    },
+    {
+     "k": "Topic",
+     "v": "Which treatments and services health insurance plans are required to cover"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds a treatment, service, drug or device that plans must cover"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires plans that cover services midwives may perform to cover those services with reimbursement equal to that paid for the same service by a physician"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_3",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1587: Drug Control Act; Schedule I; Schedule IV.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1587"
+    },
+    {
+     "k": "Topic",
+     "v": "Criminal penalties for possessing or distributing drugs"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds a substance to the criminal law or raises a drug penalty"
+    },
+    {
+     "k": "Reason",
+     "v": "Adds chemicals to Schedules I and IV of the Drug Control Act"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_4",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB486: Virginia Higher Education Scholarship Act Fund and Program; created and established.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB486"
+    },
+    {
+     "k": "Topic",
+     "v": "Whether public colleges must limit the share of out-of-state students they admit"
+    },
+    {
+     "k": "Placed at",
+     "v": "Sets or lowers a cap on the percentage of non-Virginia students in an entering class"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires public baccalaureate institutions to keep non-Virginia freshmen at or below 45 percent of each entering class"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_5",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1950: Wetlands; Virginia Marine Resources Commission to review certain guidelines.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1950"
+    },
+    {
+     "k": "Topic",
+     "v": "Limits on building in and altering wetlands and Chesapeake Bay shoreline protection areas"
+    },
+    {
+     "k": "Placed at",
+     "v": "Removes or loosens limits, or adds exemptions, for development affecting wetlands or Resource Protection Areas"
+    },
+    {
+     "k": "Reason",
+     "v": "Expands the wetland mitigation credits and enhancement work that may be used to offset wetland impacts."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_6",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1972: Early childhood care & education; statewide unified public-private system, capacity & family choice.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1972"
+    },
+    {
+     "k": "Topic",
+     "v": "Public funding and eligibility for child care and early education assistance"
+    },
+    {
+     "k": "Placed at",
+     "v": "Expands eligibility or adds state funding or programs for child care and early education"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires a universally accessible early childhood slot for each three- and four-year-old, with free or reduced-rate slots for some families, and creates a free online early education program"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_7",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1421: Unauthorized use of voice or likeness; punitive damages, statute of limitations.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1421"
+    },
+    {
+     "k": "Topic",
+     "v": "Right to sue over use of a person's voice or likeness"
+    },
+    {
+     "k": "Placed at",
+     "v": "Expands the uses of a person's name, voice, likeness or digital replica for which that person can sue, or lengthens the time to sue"
+    },
+    {
+     "k": "Reason",
+     "v": "Extends the right to sue over unauthorized use of a person's voice or likeness, with punitive damages and a statute of limitations"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_8",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB921: Large animal veterinary grant program; State Veterinarian to establish, report.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB921"
+    },
+    {
+     "k": "Topic",
+     "v": "State financial incentives for health professionals to work in underserved areas"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds or enlarges loans-for-service, scholarships or tax credits tied to practising in underserved areas"
+    },
+    {
+     "k": "Reason",
+     "v": "Creates a grant program to increase large animal veterinarians practicing in identified shortage areas"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_9",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2278: Abortion; when lawful, 15-week gestational age, exceptions, penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2278"
+    },
+    {
+     "k": "Topic",
+     "v": "Requirements on providers who perform abortions"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds duties, required disclosures or penalties for providers who perform abortions"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires abortions performed after 15 weeks to take place in a licensed hospital or a state behavioral health hospital"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_10",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2268: Income tax, state; individual tax brackets, deductions, and exemptions.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2268"
+    },
+    {
+     "k": "Topic",
+     "v": "The size of the state income tax standard deduction"
+    },
+    {
+     "k": "Placed at",
+     "v": "Raises the standard deduction, or keeps the current higher amounts in place past their expiration date"
+    },
+    {
+     "k": "Reason",
+     "v": "Raises the state income tax standard deduction for 2023 through 2025 and indexes it to inflation thereafter"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_11",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2409: Virginia College Savings Plan; renamed Commonwealth Savers Plan, duties of governing board.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2409"
+    },
+    {
+     "k": "Topic",
+     "v": "Whether the state creates new scholarship and loan-forgiveness programs for college students"
+    },
+    {
+     "k": "Placed at",
+     "v": "Establishes a new state scholarship, grant or loan-for-service program, or enlarges the money set aside for one"
+    },
+    {
+     "k": "Reason",
+     "v": "Directs the plan board to establish or fund scholarship, grant and mentoring programs to expand college access."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_12",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1268: School psychologists; staffing flexibility.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1268"
+    },
+    {
+     "k": "Topic",
+     "v": "What examination, education or supervised experience an applicant must complete to enter a licensed occupation"
+    },
+    {
+     "k": "Placed at",
+     "v": "Removes or waives an examination, education or experience requirement for entry, or adds an alternative route (such as on-the-job training or a different credential) to the same license"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets school boards employ clinical psychologists under a provisional license as an alternative route to school psychologist positions"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_13",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1951: Workers' compensation; post-traumatic stress, anxiety, or depressive disorders, dispatchers.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1951"
+    },
+    {
+     "k": "Topic",
+     "v": "What workers' compensation covers and pays"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds conditions, occupations or payments covered by workers' compensation, or raises amounts payable"
+    },
+    {
+     "k": "Reason",
+     "v": "Extends workers' compensation coverage for PTSD, anxiety and depressive disorders to dispatchers"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_14",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB270: Commonwealth Comprehensive Gun Safety Program; established, etc.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB270"
+    },
+    {
+     "k": "Topic",
+     "v": "Restrictions on assault firearms and large-capacity magazines"
+    },
+    {
+     "k": "Placed at",
+     "v": "Prohibits or limits the sale, possession or public carrying of assault firearms or large-capacity magazines"
+    },
+    {
+     "k": "Reason",
+     "v": "Makes it a felony to import, sell, transfer, manufacture or purchase restricted rifles or large-capacity magazines."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_15",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1311: Divorce; cruelty, reasonable apprehension of bodily hurt, or willful desertion or abandonment.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1311"
+    },
+    {
+     "k": "Topic",
+     "v": "What a spouse must show, and how long they must have lived in Virginia, to obtain a divorce"
+    },
+    {
+     "k": "Placed at",
+     "v": "Removes or shortens waiting periods or residency requirements, or adds a ground on which a divorce may be granted"
+    },
+    {
+     "k": "Reason",
+     "v": "Eliminates the one-year waiting period for divorce on grounds of cruelty, reasonable apprehension of bodily hurt, or desertion."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_16",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1623: Eviction Diversion Pilot Program; name change, expiration repealed.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1623"
+    },
+    {
+     "k": "Topic",
+     "v": "Availability of court eviction diversion and state eviction reduction programs"
+    },
+    {
+     "k": "Placed at",
+     "v": "Creates such a program or widens who may take part"
+    },
+    {
+     "k": "Reason",
+     "v": "Makes the Eviction Diversion Program available in all general district courts and removes its expiration date."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_17",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1589: Pedestrian control signals; applicability to persons riding bicycles and other devices.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1589"
+    },
+    {
+     "k": "Topic",
+     "v": "Exceptions to traffic rules for bicycle riders, motorcyclists and pedestrians"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds exceptions, such as treating stop signs as yield signs or passing stopped traffic within a lane"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets bicyclists and other riders follow pedestrian Walk signals and makes an exception to the traffic rules"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_18",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1218: L&E; covenants not to compete prohibited, low-wage employees, exceptions, civil penalty.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1218"
+    },
+    {
+     "k": "Topic",
+     "v": "Contracts that restrict an employee from leaving for or working in another job"
+    },
+    {
+     "k": "Placed at",
+     "v": "Prohibits or limits enforcement of non-compete, stay-or-pay or similar agreements for more employees or situations"
+    },
+    {
+     "k": "Reason",
+     "v": "Bans most non-compete covenants with employees, allowing them only for non-low-wage employees given specialized training."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_19",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB511: Out-of-state health care practitioners; temp. authorization to practice in assisted living fac.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB511"
+    },
+    {
+     "k": "Topic",
+     "v": "How much prior licensure or Virginia-specific qualification a person licensed or trained in another state or country needs to be licensed in Virginia (outside compacts)"
+    },
+    {
+     "k": "Placed at",
+     "v": "Shortens the time a license must have been held elsewhere, or removes examinations or conditions for applicants licensed or trained in another state or country"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets assisted living facilities employ out-of-state licensed practitioners under a temporary authorization to practice"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_20",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1770: Virginia Electric Utility Regulation Act; retail competitiveness, review proceedings, etc.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1770"
+    },
+    {
+     "k": "Topic",
+     "v": "Building, running and retiring power plants that emit carbon dioxide"
+    },
+    {
+     "k": "Placed at",
+     "v": "adds conditions or limits on building or running such plants, or requires their retirement"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires Commission approval before an investor-owned utility permanently retires a generation facility"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_21",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2662: Hospital Oversight Fund, etc.; established, health care credentialing and billing oversight.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2662"
+    },
+    {
+     "k": "Topic",
+     "v": "The ban on retaliating against employees who report violations of law"
+    },
+    {
+     "k": "Placed at",
+     "v": "Widens the reports or employees covered by the retaliation ban, lengthens the time to sue or raises damages"
+    },
+    {
+     "k": "Reason",
+     "v": "Adds whistleblower protection for people who report unsafe medical practices, fraudulent billing or credentialing noncompliance to the Department of Health"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_22",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB192: Landlord and Tenant Fairness Act; established.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB192"
+    },
+    {
+     "k": "Topic",
+     "v": "Reasons for which a landlord may end a tenancy or act against a tenant"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds limits on when a landlord may terminate or adds conduct counted as prohibited retaliation"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires large landlords to meet conditions on the terms of rental agreements and on termination"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_23",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1588: Public utilities; rate increases during certain months prohibited.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1588"
+    },
+    {
+     "k": "Topic",
+     "v": "Which costs and returns electric and gas utilities may collect from customers through rates"
+    },
+    {
+     "k": "Placed at",
+     "v": "limits or conditions what a utility may recover, or shifts costs to the utility"
+    },
+    {
+     "k": "Reason",
+     "v": "Bars regulated utilities from increasing operating revenues in November through February, limiting what they may recover through rates"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_24",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1710: Real property; additional tax on commercial and industrial property in certain localities.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1710"
+    },
+    {
+     "k": "Topic",
+     "v": "Regional taxes and fees to fund transportation and transit"
+    },
+    {
+     "k": "Placed at",
+     "v": "Imposes or raises regional sales taxes, delivery fees or other regional charges dedicated to transportation"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets counties and cities in Planning Districts 3 to 7 impose an added commercial and industrial property tax of up to 10 cents per 100 dollars of assessed value, dedicated to transportation."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_25",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2026: Renewable energy; biomass-fired facilities, Department of Forestry advisory panel, report.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2026"
+    },
+    {
+     "k": "Topic",
+     "v": "Building, running and retiring power plants that emit carbon dioxide"
+    },
+    {
+     "k": "Placed at",
+     "v": "removes such limits, exempts plants from retirement deadlines, or prohibits retirement until other conditions are met"
+    },
+    {
+     "k": "Reason",
+     "v": "Removes the requirement that utilities retire biomass-fired units that do not co-fire with coal by December 31, 2028"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_26",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB81: Voter identification; identification containing a photograph required.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB81"
+    },
+    {
+     "k": "Topic",
+     "v": "What identification a voter must show to cast a regular ballot"
+    },
+    {
+     "k": "Placed at",
+     "v": "Requires more identification or identifying information from a voter"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires a photo identification to vote and replaces the affidavit option with a provisional ballot"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_27",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1655: Alcoholic beverage control; limitation on manufacturers, etc., restrictions on employment.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1655"
+    },
+    {
+     "k": "Topic",
+     "v": "What alcohol manufacturers and wholesalers may give to retailers and event hosts"
+    },
+    {
+     "k": "Placed at",
+     "v": "Allows more sponsorships, gifts or support from manufacturers and wholesalers"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets alcohol manufacturers, bottlers and wholesalers employ people who work for retail licensees, and the reverse, with limits on designated managers and exclusive-sale agreements"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_28",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1635: Certified nurse midwives; licensed certified midwives; independent practice; organized medical staff.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1635"
+    },
+    {
+     "k": "Topic",
+     "v": "Whether advanced practice nurses and physician assistants must have a practice agreement with a physician"
+    },
+    {
+     "k": "Placed at",
+     "v": "Removes the practice agreement requirement, or shortens or widens the ways to qualify to practice without one"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets licensed certified midwives with 1,000 hours of practice work without a practice agreement after a physician or midwife attests, and allows practice agreements between midwives."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_29",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1797: Concealed handgun permits; reciprocity with other states.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB1797"
+    },
+    {
+     "k": "Topic",
+     "v": "What is required to carry a concealed handgun"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds requirements for carrying a concealed handgun, or narrows which permits Virginia recognizes"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires the State Police to review other states' concealed handgun permits and bars Virginia residents from carrying on another state's permit, narrowing which permits Virginia recognizes"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_30",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1634: Comprehensive plan; encouraged to consider strategies to address resilience.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1634"
+    },
+    {
+     "k": "Topic",
+     "v": "What a locality must consider in its comprehensive plan"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds subjects a locality must or is asked to address when reviewing its comprehensive plan"
+    },
+    {
+     "k": "Reason",
+     "v": "Asks localities to consider resilience strategies in their comprehensive plans."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_31",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2552: Electric utilities; State Corporation Commission to establish an emissions intensity target program.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2552"
+    },
+    {
+     "k": "Topic",
+     "v": "Building, running and retiring power plants that emit carbon dioxide"
+    },
+    {
+     "k": "Placed at",
+     "v": "adds conditions or limits on building or running such plants, or requires their retirement"
+    },
+    {
+     "k": "Reason",
+     "v": "Creates an emissions intensity target program requiring Dominion and AEP to reach net-zero emissions"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_32",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1479: Health professions; universal licensure, requirements.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1479"
+    },
+    {
+     "k": "Topic",
+     "v": "How much prior licensure or Virginia-specific qualification a person licensed or trained in another state or country needs to be licensed in Virginia (outside compacts)"
+    },
+    {
+     "k": "Placed at",
+     "v": "Shortens the time a license must have been held elsewhere, or removes examinations or conditions for applicants licensed or trained in another state or country"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires health regulatory boards to recognize other U.S. jurisdictions' licenses and work experience toward Virginia licensure, excluding physicians and dentists"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_33",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB525: Casino gaming; limits on required local referendums.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB525"
+    },
+    {
+     "k": "Topic",
+     "v": "Which forms of gambling are legal and where"
+    },
+    {
+     "k": "Placed at",
+     "v": "Prohibits or narrows a form of gambling, or the places where it may be offered"
+    },
+    {
+     "k": "Reason",
+     "v": "Bars a host city from holding another casino referendum for three years after a failed one, delaying authorization of casino gaming."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_34",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB500: Electric utilities; integrated resource plans, grid-enhancing technologies and advanced conductors.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB500"
+    },
+    {
+     "k": "Topic",
+     "v": "Contents and process of the long-term resource plans electric utilities file with the State Corporation Commission"
+    },
+    {
+     "k": "Placed at",
+     "v": "adds required analyses or content, extends the plans to more utilities, or adds stakeholder access and review steps"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires integrated resource plans to include an assessment of grid-enhancing technologies and advanced conductors."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_35",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2005: Haymarket, Town of; amending charter, municipal elections.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2005"
+    },
+    {
+     "k": "Topic",
+     "v": "Whether elections must be held on the same date as other elections"
+    },
+    {
+     "k": "Placed at",
+     "v": "Requires more elections to be held on one shared date"
+    },
+    {
+     "k": "Reason",
+     "v": "Moves Haymarket's municipal elections from May to November so they share the general election date; the rest of the bill is charter updating"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_36",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1285: Professional & Occupational Reg., Dept. of; deregulation of residential building energy analysts.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1285"
+    },
+    {
+     "k": "Topic",
+     "v": "Which occupations and workers must hold a state license or certification to do the work"
+    },
+    {
+     "k": "Placed at",
+     "v": "Exempts an occupation or group of workers from a license requirement, or widens an exemption"
+    },
+    {
+     "k": "Reason",
+     "v": "Repeals licensing of residential building energy analysts and instead bars unlicensed paid inspections without $100,000 of insurance."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_37",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1432: Juvenile secure detention facilities; closure or consolidation, funding contributions.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1432"
+    },
+    {
+     "k": "Topic",
+     "v": "Education and work programs required in prisons and detention homes"
+    },
+    {
+     "k": "Placed at",
+     "v": "Requires more education, training or program hours for people in custody, or more teachers"
+    },
+    {
+     "k": "Reason",
+     "v": "Changes the education staffing ratio in regional and local detention homes to one program employee per six students and requires a principal or lead teacher."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_38",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1342: Anesthesiologist assistants; establishes criteria for licensure.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB1342"
+    },
+    {
+     "k": "Topic",
+     "v": "Which occupations and workers must hold a state license or certification to do the work"
+    },
+    {
+     "k": "Placed at",
+     "v": "Requires a license or certification for an occupation or group of workers not required to hold one now, or removes an exemption"
+    },
+    {
+     "k": "Reason",
+     "v": "Creates a licence for anesthesiologist assistants and bars anyone from using the title without one."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_39",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1122: Affordable housing; City of Richmond has authority to provide.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1122"
+    },
+    {
+     "k": "Topic",
+     "v": "Local authority to require affordable units in new development"
+    },
+    {
+     "k": "Placed at",
+     "v": "Expands which localities may require affordable units or payments from developers, or what they may require"
+    },
+    {
+     "k": "Reason",
+     "v": "Adds Richmond to the localities authorized to run an affordable dwelling unit program, which can require affordable units."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_40",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB1061: Registration decals; discontinued.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/SB1061"
+    },
+    {
+     "k": "Topic",
+     "v": "Inspection, plate and decal requirements for registered vehicles"
+    },
+    {
+     "k": "Placed at",
+     "v": "Removes inspection, plate or decal requirements, or makes inspections less frequent"
+    },
+    {
+     "k": "Reason",
+     "v": "Discontinues the requirement to display registration expiration decals on license plates"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_41",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB258: Substantial risk orders or factors.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB258"
+    },
+    {
+     "k": "Topic",
+     "v": "Who may ask a court for a substantial risk order and which courts may issue one"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds eligible petitioners, courts or grounds for a substantial risk order"
+    },
+    {
+     "k": "Reason",
+     "v": "Sets factors a judge or magistrate must weigh for a substantial risk order, which widens the grounds for issuing one"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_42",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB267: Assault or assault and battery; affirmative defense, penalty.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB267"
+    },
+    {
+     "k": "Topic",
+     "v": "How criminal courts treat defendants with mental illness or an intellectual or developmental disability"
+    },
+    {
+     "k": "Placed at",
+     "v": "Expands defenses, evidence, diversion or dismissal based on the defendant's mental condition or disability"
+    },
+    {
+     "k": "Reason",
+     "v": "Bars arrest or prosecution for assault on an officer by a person in a mental health emergency or meeting emergency custody criteria, and shields good-faith officers from false-arrest liability"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_43",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1521: Kratom products; prohibited acts, civil penalty.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1521"
+    },
+    {
+     "k": "Topic",
+     "v": "Whether and how kratom products may be sold"
+    },
+    {
+     "k": "Placed at",
+     "v": "Prohibits sale of kratom or adds limits on its contents, form, labeling, placement or buyer age"
+    },
+    {
+     "k": "Reason",
+     "v": "Bars selling kratom products with excess alkaloids, synthetic compounds, unlisted substances, excess solvents or missing labeling, with civil penalties."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_44",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2214: Virginia Residential Property Disclosure Act; required disclosures, resource protection areas.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2214"
+    },
+    {
+     "k": "Topic",
+     "v": "What a seller, lender or settlement agent must tell a home buyer or owner"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds required disclosures or notices"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires sellers with actual knowledge of a Chesapeake Bay resource protection area on residential property to disclose it, and requires localities to send yearly notices to owners"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_45",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2651: Charitable gaming; definition of poker events.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2651"
+    },
+    {
+     "k": "Topic",
+     "v": "Which organizations may run charitable games and which games they may run"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds organizations that may conduct charitable gaming, or games, locations or play allowed"
+    },
+    {
+     "k": "Reason",
+     "v": "Defines poker events to allow unlimited rebuys, reentries, cash-value chips and concurrent tournaments for charitable games."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_46",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB315: Voter registration; registration of DMV customers, updates to existing registration.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB315"
+    },
+    {
+     "k": "Topic",
+     "v": "Whether eligible people are registered to vote automatically from motor-vehicle records"
+    },
+    {
+     "k": "Placed at",
+     "v": "Registers an eligible person automatically unless the person declines afterward"
+    },
+    {
+     "k": "Reason",
+     "v": "Transmits DMV information to update existing voter registrations automatically, without first offering the person a chance to decline."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_47",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB82: Concealed handgun permit; changes to a concealed weapons permit.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB82"
+    },
+    {
+     "k": "Topic",
+     "v": "What is required to carry a concealed handgun"
+    },
+    {
+     "k": "Placed at",
+     "v": "Removes or eases requirements for carrying a concealed handgun, including fees, application steps and the permit itself"
+    },
+    {
+     "k": "Reason",
+     "v": "Converts the concealed handgun permit to a concealed weapons permit covering additional weapon types, carried in the same places."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_48",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2499: Comprehensive plan; subdivision ordinance, local approvals, report.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2499"
+    },
+    {
+     "k": "Topic",
+     "v": "Deadlines for local decisions on development applications"
+    },
+    {
+     "k": "Placed at",
+     "v": "Sets or shortens the time a locality has to act on a land use application"
+    },
+    {
+     "k": "Reason",
+     "v": "Shortens the timeframes for local approval of subdivision plats and site plans"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_49",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB57: Concealed handgun; carrying onto the premises of any restaurant, penalty.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB57"
+    },
+    {
+     "k": "Topic",
+     "v": "Places where carrying a firearm is prohibited"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds places where carrying a firearm is prohibited, or narrows an exemption from such a prohibition"
+    },
+    {
+     "k": "Reason",
+     "v": "Makes carrying a concealed handgun onto the premises of a restaurant licensed to serve alcohol a misdemeanor for permit holders"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_50",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1379: Public elementary and secondary school libraries; catalog of printed and audiovisual materials, etc.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379"
+    },
+    {
+     "k": "Topic",
+     "v": "Parents' notice of, and ability to opt children out of, lessons and materials on sexuality and gender"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds or expands the lessons and materials for which parents must be notified or may opt their child out"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets parents restrict children's access to library items with graphic sexual content and request notations"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_51",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1630: Virginia Retirement System; return to work.",
+     "num": "2023",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1630"
+    },
+    {
+     "k": "Topic",
+     "v": "When a retired public employee may return to work and keep drawing a pension"
+    },
+    {
+     "k": "Placed at",
+     "v": "Shortens the required break in service or adds jobs a retiree may return to while drawing a pension"
+    },
+    {
+     "k": "Reason",
+     "v": "Shortens from 12 months to one the break in service before a teacher, bus driver or school administrator may return and keep a pension"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_52",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB500: Electric utilities; integrated resource plans, grid-enhancing technologies and advanced conductors.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB500"
+    },
+    {
+     "k": "Topic",
+     "v": "Contents and process of the long-term resource plans electric utilities file with the State Corporation Commission"
+    },
+    {
+     "k": "Placed at",
+     "v": "adds required analyses or content, extends the plans to more utilities, or adds stakeholder access and review steps"
+    },
+    {
+     "k": "Reason",
+     "v": "Requires integrated resource plans to include an assessment of grid-enhancing technologies and advanced conductors."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_53",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB713: Emergency custody order; duration.",
+     "num": "2022",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB713"
+    },
+    {
+     "k": "Topic",
+     "v": "Who may hold, transport or evaluate a person under emergency custody or temporary detention"
+    },
+    {
+     "k": "Placed at",
+     "v": "Widens who may hold, transport or evaluate the person, or the circumstances in which they may"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets officers transfer emergency custody subjects to more authorized facilities and extends the custody order to 23 hours at crisis stabilization facilities."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_54",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2107: Health insurance; pharmacies, freedom of choice, delivery of prescription drugs, penalties.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2107"
+    },
+    {
+     "k": "Topic",
+     "v": "Rules on how pharmacy benefits managers are paid and how they deal with pharmacies"
+    },
+    {
+     "k": "Placed at",
+     "v": "Adds requirements or prohibitions on pharmacy benefits managers' pricing, fees, reimbursement of pharmacies or pharmacy networks"
+    },
+    {
+     "k": "Reason",
+     "v": "Bars insurers and pharmacy benefit managers from requiring or incentivizing particular prescription delivery arrangements as a condition of benefits"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_55",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB658: Elections; allows for any local or constitutional office to be conducted by ranked choice voting.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB658"
+    },
+    {
+     "k": "Topic",
+     "v": "Which offices may be elected by ranked choice voting"
+    },
+    {
+     "k": "Placed at",
+     "v": "Expands the offices or the period for which ranked choice voting may be used"
+    },
+    {
+     "k": "Reason",
+     "v": "Allows any local or constitutional office to be elected by ranked choice voting."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_56",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB2660: Subdivision ordinance; shortens timeframe for local approvals.",
+     "num": "2025",
+     "url": "https://lis.virginia.gov/bill-details/20251/HB2660"
+    },
+    {
+     "k": "Topic",
+     "v": "Deadlines for local decisions on development applications"
+    },
+    {
+     "k": "Placed at",
+     "v": "Sets or shortens the time a locality has to act on a land use application"
+    },
+    {
+     "k": "Reason",
+     "v": "Shortens the timeframes in which localities must act on subdivision plats and site plans."
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_57",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB240: Property tax; exemption for surviving spouses of armed forces members who died in the line of duty.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB240"
+    },
+    {
+     "k": "Topic",
+     "v": "Property tax exemptions for surviving spouses of service members and of disabled veterans"
+    },
+    {
+     "k": "Placed at",
+     "v": "Widens the exemption or credit: covers more spouses or more of a home's value"
+    },
+    {
+     "k": "Reason",
+     "v": "Extends the real property tax exemption to surviving spouses of service members who died in the line of duty"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_58",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1406: Foreign divorce decrees; exercise of power by courts of the Commonwealth, non-domiciled party.",
+     "num": "2026",
+     "url": "https://lis.virginia.gov/bill-details/20261/HB1406"
+    },
+    {
+     "k": "Topic",
+     "v": "What a spouse must show, and how long they must have lived in Virginia, to obtain a divorce"
+    },
+    {
+     "k": "Placed at",
+     "v": "Removes or shortens waiting periods or residency requirements, or adds a ground on which a divorce may be granted"
+    },
+    {
+     "k": "Reason",
+     "v": "Lets a Virginia court act on a foreign divorce decree sought by a non-domiciled party where the domiciled spouse remains a Virginia domiciliary"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_59",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "HB1546: Data centers; sales and use tax exemption for certain equipment or enabling software.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1546"
+    },
+    {
+     "k": "Topic",
+     "v": "Taxes and tax exemptions for data centers"
+    },
+    {
+     "k": "Placed at",
+     "v": "creates, widens or extends an exemption, or lowers a tax"
+    },
+    {
+     "k": "Reason",
+     "v": "Adds a sales and use tax exemption for certain data center equipment or enabling software"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_topic_60",
+   "lines": [
+    {
+     "k": "Bill",
+     "v": "SB349: Vehicle inspections; extends timeframe for new motor vehicles.",
+     "num": "2024",
+     "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB349"
+    },
+    {
+     "k": "Topic",
+     "v": "Inspection, plate and decal requirements for registered vehicles"
+    },
+    {
+     "k": "Placed at",
+     "v": "Removes inspection, plate or decal requirements, or makes inspections less frequent"
+    },
+    {
+     "k": "Reason",
+     "v": "Extends the first inspection interval for new vehicles to 36 months or 36,000 miles"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q04515",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Fundraising Luncheon"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q04123",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Data Purchase  and  Services"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q03538",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Salary bonus"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q02118",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Invoice #3292 - Food and Beverage Charges for Golf Tournament May 15th"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q03389",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Radio Ad and run time"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q01594",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Mail production, shipping, postage"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q00255",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Teletown Hall"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Canvassing, texts and calls"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q04918",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "BVD sponsorship"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05459",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Invoice for Services"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05046",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Leading Edge Circle"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q04410",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Campaign Banners"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q02887",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Live Survey costs"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Polling and research"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q00955",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Campaign Management/Consulting Services"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05329",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Dranesville Fall Festival"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Events and food"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q04651",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "VAN Services"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Software, web and data"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05733",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "digital fundraising expense"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05354",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "homestead dem gala 54-1971319"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05373",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "TEXT MESSAGES TO VOTERS"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Canvassing, texts and calls"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05269",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Walk card-door hangers"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q01024",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "BALLOT ACCESS FEE"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q03141",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Legal Svcs"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q02795",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Mail Design and Postage"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q01933",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Campaign mailer-print postage"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05111",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Venue Payment_5/24 Fundraiser"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q02544",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Reimbursement for signs"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q05629",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Utility Service"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q01197",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Remaining costs"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q04295",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Rent - Winchester Office"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q01851",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Invoice 4365"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  },
+  {
+   "id": "check_spend_q00594",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Campaign Promotion Advertising"
+    },
+    {
+     "k": "Sorted as",
+     "v": "Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong",
+     "sub": "say what it should be in the note"
+    }
+   ]
+  }
+ ]
+}

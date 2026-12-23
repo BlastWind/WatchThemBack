@@ -129,15 +129,16 @@ const CAUSES: [Cause, string][] = [
   ['Out of reach', 'The government has it, but keeps it where a program can\'t read it, so nobody can study all of it at once.'],
   ['Incomplete', 'Some of it is published, without the piece that would answer the question.'],
 ];
-const GAPS: { what: string; cause: Cause; where: string; ask: string }[] = [
-  { what: 'Who voted to advance or stop a bill in a Senate subcommittee', cause: 'Not found by us', where: 'Clerk of the Senate', ask: 'List these votes in the legislature\'s files, as the House does.' },
-  { what: 'Which bills a lobbyist was paid to work on', cause: 'Out of reach', where: 'Virginia Conflict of Interest and Ethics Advisory Council', ask: 'Offer the filings as one download, and add a bill number to the form.' },
-  { what: 'Whether two spellings of a name are one donor', cause: 'Incomplete', where: 'Department of Elections', ask: 'Give each donor one ID across all campaigns.' },
-  { what: 'Which law a failed 2025 or 2026 bill would have changed', cause: 'Incomplete', where: 'Legislative Information System', ask: 'Bring back the file it published for earlier years.' },
+/** `record`: its id on Virginia's Transparency tab; build/test_app.py checks it is there. */
+const GAPS: { record: string; what: string; cause: Cause; where: string; ask: string }[] = [
+  { record: 'C4-senate', what: 'Who voted to advance or stop a bill in a Senate subcommittee', cause: 'Not found by us', where: 'Clerk of the Senate', ask: 'List these votes in the legislature\'s files, as the House does.' },
+  { record: 'N3', what: 'Which bills a lobbyist was paid to work on', cause: 'Out of reach', where: 'Virginia Conflict of Interest and Ethics Advisory Council', ask: 'Offer the filings as one download, and add a bill number to the form.' },
+  { record: 'M7', what: 'Whether two spellings of a name are one donor', cause: 'Incomplete', where: 'Department of Elections', ask: 'Give each donor one ID across all campaigns.' },
+  { record: 'B7', what: 'Which law a failed 2025 or 2026 bill would have changed', cause: 'Incomplete', where: 'Legislative Information System', ask: 'Bring back the file it published for earlier years.' },
 ];
 const gapTable = (): HTMLElement => h('table', { class: 'gaps' }, h('caption', { class: 'hide' }, 'Examples of what Virginia\'s record does not show'),
   h('thead', null, h('tr', null, ['What voters can\'t see', 'Why', 'Who can fix it', 'What to ask them for'].map(t => h('th', { scope: 'col' }, t)))),
-  h('tbody', null, GAPS.map(g => h('tr', null, h('th', { scope: 'row' }, g.what), h('td', { 'data-l': 'Why' }, h('span', { class: 'cause c' + CAUSES.findIndex(c => c[0] === g.cause) }, g.cause)), h('td', { 'data-l': 'Who can fix it' }, g.where), h('td', { 'data-l': 'What to ask them for' }, g.ask)))));
+  h('tbody', null, GAPS.map(g => h('tr', null, h('th', { scope: 'row' }, h('a', { href: '/us-va/transparency/' + g.record }, g.what)), h('td', { 'data-l': 'Why' }, h('span', { class: 'cause c' + CAUSES.findIndex(c => c[0] === g.cause) }, g.cause)), h('td', { 'data-l': 'Who can fix it' }, g.where), h('td', { 'data-l': 'What to ask them for' }, g.ask)))));
 
 // ---- how to help ----
 const CLONE = 'git clone ' + REPO + '.git\ncd WatchThemBack\nclaude';
@@ -196,7 +197,7 @@ export async function home(govs: Gov[]): Promise<View> {
         h('p', null, h('b', null, 'A link is not a motive. '), 'Donors often give to people who already agree with them. The site shows what was given and how people voted, and never says one caused the other.'))),
     band('missing', 'A check on how open government is', 'WatchThemBack is also a transparency check. We go looking for everything a government should be able to show its voters, and when a record isn\'t there we write down what is missing, which office keeps it and what would fix it. Here are four of the gaps we found in Virginia, checked in December 2026.',
       h('dl', { class: 'causes' }, CAUSES.map(([name, text], i) => h('div', null, h('dt', { class: 'cause c' + i }, name), h('dd', null, text)))), gapTable(),
-      h('p', { class: 'more' }, out(REPO + '/blob/main/FINDINGS.md', 'Read our notes on Virginia\'s record'))),
+      h('p', { class: 'more' }, h('a', { class: 'enter', href: '/us-va/transparency' }, 'See Virginia\'s full transparency check'))),
     band('contribute', 'Help with your own AI tokens', 'Reading a government\'s record takes a lot of AI work, and tokens are what we run short of. You can give yours by running an AI agent on your computer. The repository tells it what to do.',
       h('div', { class: 'help' }, h('ol', { class: 'steps' },
         step('Get the project', h('p', null, 'You need ', out('https://claude.com/claude-code', 'Claude Code'), ' and a plan or API credit that pays for its tokens. This downloads the repository and starts the agent inside it.'), copyable(CLONE, 'the commands')),

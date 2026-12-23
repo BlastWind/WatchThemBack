@@ -1,0 +1,29 @@
+{
+ "name": "spending categories: purposes of 2012 to 2023",
+ "items": 6000,
+ "agreed": 5750,
+ "disagreed": 250,
+ "agreed_by_value": {
+  "staff": 501,
+  "consultants": 658,
+  "events": 439,
+  "travel": 210,
+  "canvassing": 240,
+  "giving": 532,
+  "office": 418,
+  "fundraising": 184,
+  "mail": 1162,
+  "advertising": 610,
+  "unclear": 336,
+  "software": 254,
+  "polling": 135,
+  "refunds": 22,
+  "fees": 42,
+  "loans": 7
+ },
+ "blind_test": {
+  "split, -": 9,
+  "agreed, right": 131,
+  "agreed, wrong": 10
+ }
+}

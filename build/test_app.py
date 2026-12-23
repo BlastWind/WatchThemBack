@@ -57,9 +57,9 @@ assert all(kind(d) == "other" for d in (
     "H Subcommittee failed to recommend laying on the table (7-Y 3-N)", "S Incorporated by Rules (12-Y 0-N)",
     "H Stricken from docket by General Laws (19-Y 0-N)", "S Stricken at request of Patron in Rules (15-Y 0-N)",
     "H Subcommittee recommends striking from the docket (8-Y 0-N)"))
-m = build_db.COMMITTEE_VOTE.fullmatch
-assert m("H14V2610034").groups() == ("H", "14", None) and m("H14003V2610048").groups() == ("H", "14", "003")
-assert m("S2V1869").groups() == ("S", "2", None) and not m("SV77") and not m("2619841") and not m("H14")
+import lis  # noqa: E402
+assert lis.floor_chamber("SV77") == "S" and lis.floor_chamber("2619841") == lis.floor_chamber("HV120_H0021") == "H" and not lis.floor_chamber("H14V2610034")
+assert lis.committee_of("20261", "H14V2610034")[0] == "H" and not lis.committee_of("20261", "SV77") and not lis.committee_of("20261", "H14")
 
 # The contested rule: the smaller side is at least 10% of the sum.
 assert server.contested(90, 10) and server.contested(10, 90) and server.contested(21, 19)
@@ -118,7 +118,7 @@ app = Path(__file__).resolve().parents[1] / "app"
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
 PAGE = sorted((app / "src").glob("v3*.ts"))
 assert len(PAGE) > 5
-for f in PAGE + [app / "static/index.html", app.parent / "governments/us-va/offices.json"]:
+for f in PAGE + [app / "static/index.html", app.parent / "governments/us-va/offices.json", app.parent / "governments/us-va/transparency.json"]:
     assert not BANNED.search(f.read_text()), f
 import json  # noqa: E402
 for t in json.loads((server.OUT / "topics.json").read_text())["topics"]:
@@ -138,17 +138,17 @@ printed = one("SELECT COUNT(*) FROM roll_call WHERE printed_yeas IS NOT NULL")
 wrong = con.execute(
     "SELECT r.id, r.history_raw, SUM(v.vote = 'Y'), SUM(v.vote = 'N') FROM roll_call r JOIN member_vote v ON v.roll_call_id = r.id "
     "WHERE r.printed_yeas IS NOT NULL GROUP BY r.id, r.bill_id "
-    "HAVING SUM(v.vote = 'Y') != r.printed_yeas OR SUM(v.vote = 'N') != r.printed_nays OR SUM(v.vote = 'Y') != r.yeas OR SUM(v.vote = 'N') != r.nays").fetchall()
+    "HAVING (r.printed_yeas - SUM(v.vote = 'Y'), r.printed_nays - SUM(v.vote = 'N')) NOT IN (VALUES (0, 0), (1, 0), (0, 1)) OR SUM(v.vote = 'Y') != r.yeas OR SUM(v.vote = 'N') != r.nays").fetchall()
 # LIS's own files sometimes disagree: the tally printed in the history line against the named votes in the
-# vote file (4 of 4,863 in 2026: 2 floor, 2 subcommittee). The page shows the named votes. More than 1% would mean our loader is wrong.
-assert printed > 0 and len(wrong) * 100 <= printed, wrong
+# vote file, because two votes share one id. Those calls are left out. A list one name short of the count is kept.
+assert printed > 20000 and not wrong, wrong
 print(f"roll calls where LIS's printed tally differs from its named votes: {len(wrong)} of {printed}", [w[0] for w in wrong])
 # Committee and subcommittee roll calls: each names its committee and its motion; floor votes carry neither.
-assert one("SELECT COUNT(*) FROM roll_call WHERE stage NOT IN ('final passage', 'committee', 'subcommittee')") == 0
+assert one("SELECT COUNT(*) FROM roll_call WHERE stage NOT IN ('final passage', 'floor', 'committee', 'subcommittee')") == 0
 assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'committee'") > 0 and one("SELECT COUNT(*) FROM roll_call WHERE stage = 'subcommittee'") > 0
-assert one("SELECT COUNT(*) FROM roll_call WHERE stage != 'final passage' AND "
+assert one("SELECT COUNT(*) FROM roll_call WHERE stage IN ('committee', 'subcommittee') AND "
            "(committee = '' OR motion NOT IN ('report', 'kill', 'other') OR motion_raw = '')") == 0
-assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'final passage' AND (committee != '' OR motion != '')") == 0
+assert one("SELECT COUNT(*) FROM roll_call WHERE stage IN ('final passage', 'floor') AND (committee != '' OR motion != '')") == 0
 assert one("SELECT COUNT(*) FROM roll_call WHERE stage = 'subcommittee' AND (body = 'Senate' OR committee NOT LIKE '%, subcommittee %')") == 0
 # Every vote sits in the chamber it was cast in, and in the voter's own chamber unless the ledger joined their ids from both.
 import ledger as LG  # noqa: E402
@@ -176,7 +176,7 @@ if _rul.exists():
     import csv as _csv
     for _r in _csv.DictReader(open(_rul, encoding="utf-8")):
         _got = con.execute("SELECT a.end, a.centrality, a.basis FROM assignment a JOIN bill b ON b.id = a.bill_id "
-                           "WHERE b.number = ? AND a.topic_id = ?", (_r["bill_number"], _r["topic_id"])).fetchone()
+                           "WHERE b.session = '20261' AND b.number = ? AND a.topic_id = ?", (_r["bill_number"], _r["topic_id"])).fetchone()
         assert (_got is None) == (_r["action"] == "drop"), _r
         assert _got is None or (_got[:2] == (_r["end"], _r["centrality"]) and "ruled by" in _got[2]), (_r, _got)
 assert one("SELECT COUNT(*) FROM topic_subject WHERE subject_id NOT IN (SELECT id FROM subject)") == 0
@@ -225,9 +225,9 @@ for _f in (server.OUT / "member").glob("*.json"):
 assert _sum == {(d["id"], b, p): [c["members"], c["side_1"], c["side_2"]] for d in _dirs for b, ps in d["parties"].items() for p, c in ps.items()}
 print("direction counts add up")
 
-# Committee (a hidden noun): the LIS files' 25 committees and 71 subcommittees, every subcommittee under a committee,
+# Committee (a hidden noun): the 29 committees and 92 subcommittees of the LIS files of 2023 to 2026 (a renamed one is a new one), every subcommittee under a committee,
 # every member seated somewhere, and a bill voted on in a committee was referred to that committee (or rereferred).
-assert one("SELECT COUNT(*) FROM committee WHERE parent_id IS NULL") == 25 and one("SELECT COUNT(*) FROM committee WHERE parent_id IS NOT NULL") == 71
+assert one("SELECT COUNT(*) FROM committee WHERE parent_id IS NULL") == 29 and one("SELECT COUNT(*) FROM committee WHERE parent_id IS NOT NULL") == 92
 assert one("SELECT COUNT(*) FROM committee c WHERE parent_id IS NOT NULL AND parent_id NOT IN (SELECT id FROM committee)") == 0
 # LIS's seat files list members serving now: those who left have no seat (9 in 2026), plus H0364, seated late.
 assert one("SELECT COUNT(*) FROM member WHERE id NOT IN (SELECT member_id FROM committee_seat) AND seat_source LIKE 'official%'") <= 1
@@ -286,7 +286,7 @@ _new = {d[0]: d for d in _w["donors"]}
 assert len(_new) == len(_w["donors"]) and not set(_new) & (set(_g["gifts"]) | set(_more)) and set(_new) <= set(_w["flow"]), "a donor counted twice"
 assert all(x >= -1 for f in _w["flow"].values() for x in f if x is not None)
 _lost = [p for p in _w["ran"] if p[6] == "Lost"]
-assert len(_lost) > 100 and not {p[0] for p in _w["ran"]} & set(_g["members"]) and all(any(r[1] >= "2024" and r[2].startswith("lost") for r in p[4]) for p in _lost)
+assert len(_lost) > 100 and not {p[0] for p in _w["ran"]} & set(_g["members"]) and all(any(r[1] >= "2023" and r[2].startswith("lost") for r in p[4]) for p in _lost)
 assert {r for r in con.execute("SELECT DISTINCT politician_id FROM committee_politician WHERE code IN ('CC-24-00253', 'CC-24-00242')")} == {("va-member-S0108",), ("va-member-S0113",)}  # one person each (the user, 2026-12-22)
 _by = lambda n: next(f for i, f in _w["flow"].items() if i == n)
 _hmf = con.execute("SELECT id FROM network_node WHERE name = 'House Majority Forward'").fetchone()[0]
@@ -306,13 +306,37 @@ if one("SELECT COUNT(*) FROM sqlite_master WHERE name = 'politician'"):
             WHERE e.cycle = '2025-11' AND e.office_id IN ('us-va-office-governor', 'us-va-office-lieutenant-governor', 'us-va-office-attorney-general') AND c.result = 'won'""")} \
         == {("Abigail Spanberger",), ("Ghazala F. Hashmi",), ("Jerrauld Charles Corey Jones",)}
     assert one("SELECT COUNT(*) FROM result WHERE winner IS NULL AND official = 1") == 0
-    # the governor's actions: every approval matches a bill that became law; all acts are Governor Spanberger's (2026 session)
+    # the governor's actions: every approval matches a bill that became law; each act belongs to the governor of its day
     assert one("SELECT COUNT(*) FROM governor_action g WHERE g.action = 'approved' AND g.bill_id NOT IN (SELECT bill_id FROM outcome WHERE outcome = 'became law')") == 0
-    assert one("SELECT COUNT(DISTINCT politician_id) FROM governor_action") == 1
+    assert one("SELECT COUNT(DISTINCT politician_id) FROM governor_action") == 2  # Governor Youngkin until 2026-01-17, Governor Spanberger since
+    assert one("SELECT COUNT(*) FROM governor_action g JOIN politician p ON p.id = g.politician_id WHERE (g.date < '2026-01-17') != (p.name LIKE '%Youngkin%')") == 0
     assert one("SELECT COUNT(DISTINCT member_id) FROM politician WHERE member_id != ''") >= 140
     assert one("SELECT COUNT(*) FROM candidacy WHERE election_id NOT IN (SELECT id FROM election)") == 0
     assert one("SELECT COUNT(*) FROM election WHERE office_id NOT IN (SELECT id FROM office)") == 0
     print("politicians:", one("SELECT COUNT(*) FROM politician"), "in", one("SELECT COUNT(*) FROM election"), "elections")
+
+# The views beside the main ones (build/views.py): money for a ballot question is what its committees received, every side is one of the two or left open,
+# every topic vote belongs to a member and a live topic, and no address, phone or email is in them.
+_b = json.loads((server.OUT / "v3-ballot.json").read_text())
+assert len(_b["questions"]) >= 14 and all(c in _b["committees"] for q in _b["questions"] for c in q["committees"])
+for _c, _x in _b["committees"].items():
+    assert _x["side"] in ("yes", "no", "") and (not _x["side"] or _x["source"].startswith("http")), (_c, _x["side"])
+    assert abs(sum(d[2] for d in _x["donors"]) + _x["small"] - _x["raised"]) < 2 + len(_x["donors"]), (_c, _x["raised"])
+    assert abs(_x["raised"] - (one(f"SELECT SUM(total) FROM network_flow WHERE to_id = 'va-cf-{_c}'") or 0)) < 1, _c
+assert one("SELECT COUNT(*) FROM bill_routine WHERE bill_id IN (SELECT bill_id FROM assignment)") == 0
+_rows, _coms = json.loads((server.OUT / "v3-bills.json").read_text()), json.loads((server.OUT / "v3-committees.json").read_text())
+assert all(not r[11] or (r[11] in _coms and not _coms[r[11]][2]) for r in _rows) and sum(bool(r[11]) for r in _rows) == one("SELECT COUNT(DISTINCT bill_id) FROM bill_committee")  # each bill under one full committee
+_tv = json.loads((server.OUT / "v3-topic-votes.json").read_text())
+_live, _mem = {i for i, in con.execute("SELECT id FROM topic")}, {i for i, in con.execute("SELECT id FROM member")}
+assert set(_tv) <= _mem and all(t in _live and a + b > 0 for rs in _tv.values() for t, a, b in rs)
+assert sum(bool(q["topics"]) for q in _b["questions"]) >= 9 and all(t[0] in _live and t[1] in ("A", "B", "mixed") for q in _b["questions"] for t in q["topics"])
+assert one("SELECT COUNT(DISTINCT a.bill_id) FROM assignment a JOIN bill b ON b.id = a.bill_id WHERE b.kind = 'resolution'") >= 45  # the constitutional amendments (raters/new_topics.py)
+assert one("SELECT COUNT(DISTINCT b.id) FROM bill b JOIN roll_call r ON r.bill_id = b.id WHERE b.session = '20261' AND b.number IN ('HJ1', 'HJ2', 'HJ3') AND r.stage = 'final passage' AND r.body = 'House'") == 3
+_CONTACT = re.compile(r"[\w.+-]+@[\w-]+\.[a-z]{2,}|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b", re.I)
+for _f in [server.OUT / "v3-ballot.json", server.OUT / "v3-acts.json", *(server.OUT / "v3/budget").glob("*.json")]:
+    _hit = _CONTACT.search(re.sub(r"https?://[^\s\"]+", "", _f.read_text()))
+    assert not _hit, (_f.name, _hit.group(0))
+print(f"other views: {len(_b['questions'])} ballot questions, {len(_b['committees'])} committees on them, {len(_tv)} members with topic votes")
 
 # Years: the list of governments states the months the money covers, and each year's file holds what the database holds.
 import datetime  # noqa: E402
@@ -322,6 +346,8 @@ _gov = next(g for g in json.loads((app / "static/governments.json").read_text())
 assert _gov["money"] == f"{_month(_lo)} – {_month(_hi)}", _gov["money"]
 # The front page's examples are pages that exist, with votes, topics and news behind them.
 _x, _ex = lambda f: json.loads((server.OUT / f).read_text()), _gov["examples"]
+_gaps = re.findall(r"\{ record: '([^']+)'", (server.OUT.parents[2] / "src/v3home.ts").read_text(encoding="utf-8"))
+assert len(_gaps) == 4 and set(_gaps) <= {i for g in _x("v3-transparency.json")["gaps"] for i in g["items"]}, _gaps
 assert _ex["bill"] in {b[0] for b in _x("v3-bills.json")} and _ex["topic"] in {t["id"] for t in _x("topics.json")["topics"]}
 assert _x("v3/bill/" + _ex["bill"] + ".json")["rolls"] and _x("v3/bill/" + _ex["bill"] + ".json")["topics"]
 assert _x("news.json").get(_ex["politician"]) and _x("evidence.json")["funders"].get(_ex["funder"]), "an example with no news or no research"

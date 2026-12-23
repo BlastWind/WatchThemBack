@@ -1,0 +1,12 @@
+{
+ "name": "broader topics for the bills on none",
+ "prompt": "data/axes/broad_topics/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 23,
+ "batch_size": 170,
+ "tools": "Read,Write",
+ "ext": "json",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/broad_topics"
+}

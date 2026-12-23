@@ -123,7 +123,7 @@ def all_gifts(spellings):
         a["key"] = L.funder_key(a, a["rep"]["CommitteeCode"])
     for a in M.drop_large_report_repeats(lines, counts):  # a gift told of at once and again in the regular report counts once
         fid = spellings.get(a["key"][1])
-        if fid and a["date"] >= M.PERIOD_FROM:
+        if fid and a["date"] >= M.RECENT:
             out[fid].append((a["rep"]["CommitteeName"].strip(), a["rep"]["CommitteeType"], a["date"], a["amount"], a["ReportId"]))
     return out
 

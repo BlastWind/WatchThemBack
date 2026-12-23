@@ -1,0 +1,12 @@
+{
+ "name": "every unplaced bill against the topics and the drafts",
+ "prompt": "data/axes/broad_placements/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 24,
+ "batch_size": 170,
+ "tools": "Read,Write",
+ "ext": "csv",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/broad_placements"
+}

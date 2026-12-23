@@ -1,5 +1,10 @@
 # The money network: the rules as run, what was measured, what was not verified
 
+> **Updated 2026-12-23: the money of 2012 to 2023 is loaded too** (`PERIOD_FROM` is 2012-01-01). The figures below describe the first
+> build, of 2024 to 2026, and are kept as they were measured; today's are in `measurements.json`. What changed in the method:
+> the graph shows edges of $25,001 or more (`FLOOR`), names have a page from a total over $5,000 to one name (`PAGED`), and
+> `network/pay/<id>.json` holds every single payment behind a total of more than one.
+
 Built on 2026-12-21 by `governments/us-va/normalize/build_network.py`, checked by `test_network.py`. Inputs are the same
 files as `data/money/SOURCES.md`; nothing new was fetched. No model judged any record: every step is a fixed rule or a
 ruling already in the ledger. Numbers are from `measurements.json`, which each build rewrites, unless marked "one-off".

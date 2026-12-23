@@ -1,0 +1,40 @@
+{
+ "name": "spending categories: purposes of 2012 to 2023",
+ "input": "data/money/spending/more/items.csv",
+ "id": "purpose_id",
+ "show": [
+  "purpose",
+  "dollars",
+  "payments"
+ ],
+ "prompt": "data/money/spending/more/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 20,
+ "fields": {
+  "category": [
+   "advertising",
+   "mail",
+   "canvassing",
+   "polling",
+   "consultants",
+   "staff",
+   "fundraising",
+   "fees",
+   "events",
+   "software",
+   "travel",
+   "office",
+   "giving",
+   "refunds",
+   "unclear",
+   "loans"
+  ]
+ },
+ "agree_on": [
+  "category"
+ ],
+ "free": [],
+ "out": "data/money/spending/more",
+ "known": "data/money/spending/more/known.csv",
+ "tools": "Read,Write"
+}

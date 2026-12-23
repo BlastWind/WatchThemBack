@@ -1,0 +1,6 @@
+done
+
+Caveat: 8 of 10 rows are "not found". Hound returned nothing (engines rate-limited), so I used the built-in search. Only two rows have a source that settles the side: RC-20-00015 (the quote is the page title, not body text) and RC-21-00014 (verbatim). The Richmond "Vote Yes" side rests on search snippets and was not read on a page, so I left it not found.
+
+[stderr]
+Warning: this sign-in ends between 2026-12-26 and 2026-12-29 (in 3 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.

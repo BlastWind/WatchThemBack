@@ -30,9 +30,10 @@ with tempfile.TemporaryDirectory() as tmp:
                                           line("3", "70", "02/03/2025"), line("3", "70", "02/03/2025"), line("4", "900", "04/02/2025"),
                                           line("5", "1", "02/03/2025")])
     put("ScheduleD.csv", L.SCHED_D_COLS, [])
-    raw, B.RAW = B.RAW, Path(tmp)
+    raw, B.RAW, together = B.RAW, Path(tmp), B.each_month
+    B.each_month = lambda folders, name, cols, kept: (B._month((fo / name, cols, frozenset(kept))) for fo in folders)  # in this process: a pool would run this file again
     got = N.load(Counter())[2]
-    B.RAW = raw
+    B.RAW, B.each_month = raw, together
     assert sorted((a["ReportId"], a["amount"]) for a in got) == [("3", 70.0), ("3", 70.0), ("3", 5000.0), ("4", 900.0)], got
 
 # Ties: the user's ruling ties; a company never becomes its PAC by name.
@@ -92,8 +93,8 @@ assert all(r[5] in funders or not r[5] for r in nodes.values()) and not merged &
 g = json.loads((N.PAGE / "graph.json").read_text(encoding="utf-8"))
 assert set(g) == {"period", "source", "floor", "nodes", "edges"} and (N.PAGE / "graph.json").stat().st_size < 1_500_000
 ids = [n["id"] for n in g["nodes"]]
-assert len(set(ids)) == len(ids) and {p.stem for p in (N.PAGE / "node").iterdir()} == set(ids)
-files = {i: json.loads((N.PAGE / "node" / f"{i}.json").read_text(encoding="utf-8")) for i in ids}
+files = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (N.PAGE / "node").iterdir()}
+assert len(set(ids)) == len(ids) and set(ids) <= set(files) == {i for (f, t), r in flows.items() if f != N.SMALL and r[0] >= N.PAGED for i in (f, t)}
 rows = {way: {i: {r["id"]: r for r in f[way]["rows"]} for i, f in files.items()} for way in ("in", "out")}
 for n in g["nodes"]:
     f = files[n["id"]]
@@ -109,6 +110,8 @@ for n in g["nodes"]:
 for fid, cs in json.loads((N.PAGE / "funded_by.json").read_text(encoding="utf-8")).items():
     for c in cs:
         assert nodes[c["id"]][5] == fid and near(sum(p["total"] for p in c["parts"]), nodes[c["id"]][8], 0.05), c["id"]
+pays = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (N.PAGE / "pay").iterdir()}
+assert all(near(sum(x for _, x, _ in rs), flows[f, t][0], 0.05) and len(rs) == flows[f, t][1] for f, to in pays.items() for t, rs in to.items())  # the single payments add up to the total
 kin = json.loads((N.PAGE / "families.json").read_text(encoding="utf-8"))
 assert set(kin["of"].values()) == set(kin["families"]) and all(set(f) == {"name", "members"} and len(f["members"]) > 1 for f in kin["families"].values())  # a label: no money
 assert all(m["name"] == nodes[m["id"]][1] and m["page"] == (m["id"] in files) and kin["of"][m["id"]] == k for k, f in kin["families"].items() for m in f["members"])

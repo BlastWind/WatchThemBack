@@ -1,0 +1,28 @@
+{"questions": [
+{"key": "N1", "subject": "taxes", "question": "How much state tax is charged on motor fuel", "end_a": "Imposes, keeps or raises the state tax on motor fuel", "end_b": "Suspends, lowers or removes the state tax on motor fuel"},
+{"key": "N2", "subject": "energy-utilities", "question": "How much the state promotes cleaner alternative transportation fuels", "end_a": "Adds state goals, incentives or duties to increase use of cleaner alternative transportation fuels", "end_b": "Removes or declines such goals, incentives or duties for alternative transportation fuels"},
+{"key": "N3", "subject": "transportation", "question": "How strictly vehicle owners and drivers must meet vehicle-law duties, and where violations may be charged", "end_a": "Adds duties, penalties, owner liability or places where a vehicle-law violation may be charged", "end_b": "Removes or narrows such duties, penalties, owner liability or places where a violation may be charged"},
+{"key": "N4", "subject": "transportation", "question": "How much vehicles may be removed or towed from private property without the owner's consent", "end_a": "Requires owner consent, notice or other limits before a vehicle may be removed or towed from private property", "end_b": "Allows more vehicles to be left on or removed from private property without owner consent"},
+{"key": "N5", "subject": "state-government", "question": "How much of any budget surplus must be set aside for named programs or funds", "end_a": "Requires surplus revenue to be set aside for named programs or funds", "end_b": "Leaves surplus revenue free of set-asides for named programs or funds"},
+{"key": "N6", "subject": "state-government", "question": "Whether the state creates new public entities, such as authorities, museums or governing boards", "end_a": "Creates new state public bodies or institutions", "end_b": "Declines to create, or abolishes, state public bodies or institutions"},
+{"key": "N7", "subject": "taxes", "question": "How much the state supports transportation, freight, port and rail businesses through tax credits and grants", "end_a": "Creates or extends tax credits or grant programs for transportation, freight, port or rail businesses", "end_b": "Ends, reduces or lets expire tax credits or grant programs for transportation, freight, port or rail businesses"}
+],
+"bills": {
+"b3741": "N3", "b3742": "N3", "b3743": "N3", "b3744": "N4", "b3745": "N3",
+"b3746": "N5", "b3747": "N5", "b3748": "N6", "b3749": "N7",
+"b3750": "transportation-20", "b3751": "transportation-20",
+"b3752": "honor", "b3753": "honor", "b3754": "appointment", "b3755": "honor",
+"b3756": "appointment", "b3757": "honor", "b3758": "procedure", "b3759": "procedure",
+"b3760": "procedure", "b3761": "procedure", "b3762": "procedure", "b3763": "procedure",
+"b3764": "procedure", "b3765": "procedure", "b3766": "procedure",
+"b3767": "appointment", "b3768": "appointment", "b3769": "appointment", "b3770": "appointment",
+"b3771": "appointment", "b3772": "appointment", "b3773": "appointment", "b3774": "appointment",
+"b3775": "appointment", "b3776": "appointment", "b3777": "appointment", "b3778": "appointment",
+"b3779": "appointment", "b3780": "appointment", "b3781": "appointment", "b3782": "appointment",
+"b3783": "appointment", "b3784": "appointment",
+"b3785": "honor", "b3786": "procedure", "b3787": "honor", "b3788": "study", "b3789": "honor",
+"b3790": "honor", "b3791": "appointment", "b3792": "appointment", "b3793": "procedure", "b3794": "honor",
+"b3795": "N1", "b3796": "honor", "b3797": "honor", "b3798": "appointment",
+"b3799": "N1", "b3800": "N1", "b3801": "N2", "b3802": "honor", "b3803": "appointment",
+"b3804": "honor", "b3805": "honor"
+}}

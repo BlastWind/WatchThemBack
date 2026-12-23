@@ -7,8 +7,9 @@ them) as data only. Drops and recreates its own tables (funder, campaign_committ
 rows in names (kind 'funder'); touches nothing else in the database. Also writes the review files in
 data/money/. Rules and measurements: data/money/METHOD.md.
 """
-import csv, datetime, difflib, json, random, re, shutil, sqlite3, sys
+import csv, datetime, difflib, functools, json, random, re, shutil, sqlite3, sys
 from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[3]  # governments/<id>/<stage>/ -> the repository
@@ -24,13 +25,15 @@ OUT = W / "data/money"
 DB = W / "app/trackva.db"
 PAGE = W / "app/static/data/us-va"  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
 SOURCE = "https://apps.elections.virginia.gov/SBE_CSV/CF/"
-MONTHS = re.compile(r"202[456]_\d\d$")
-PERIOD_FROM = "2024-01-01"  # gifts dated earlier reach us only through late amendments, so they are left out
+MONTHS = L.MONTHS
+PERIOD_FROM = "2012-01-01"  # gifts dated earlier reach us only through late amendments, so they are left out
+RECENT = "2024-01-01"  # the first period loaded: the ids and names given then stay as they were
 JUR = "va"
 STATUS = "matched by rule, not checked by a person"
 SMALL = "funder-individuals-under-100"  # one aggregate funder: individuals whose gifts total under $100
 SMALL_NAME = "Individuals giving under $100 in total"
 FLOOR = 100.0
+WORTH_ASKING = 25000.0  # a donor of earlier years only is looked at for possible duplicates from here up
 SAFE_ID = re.compile(r"[A-Za-z0-9-]+")
 # an email, phone, street address or "VA 24112" typed into a name or purpose field
 CONTACT = re.compile(r"\S+@\S+\.\w+|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b"
@@ -72,6 +75,7 @@ CREATE INDEX payment_member ON payment (member_id);
 CREATE INDEX payment_politician ON payment (politician_id);
 CREATE INDEX contribution_member ON contribution (member_id);
 CREATE INDEX contribution_funder ON contribution (funder_id);
+CREATE INDEX contribution_politician ON contribution (politician_id);
 """
 
 
@@ -98,6 +102,7 @@ def in_full(name, spellings):
     return min(better, key=lambda s: (short(s), s.isupper(), -better[s], s)) if better else name
 
 
+@functools.cache
 def iso(mdy):
     """'06/11/2025' -> '2025-06-11'; '' if it is not a date."""
     try:
@@ -140,49 +145,52 @@ def load_reports(folders):
     return reports, bad
 
 
+def _month(job):
+    """One month's file in a worker process: (rows of the kept reports, {what was counted}, whether the file exists)."""
+    path, cols, ids = job
+    if not path.exists():
+        return [], 0, 0, False
+    rows = list(L.read_cols(path, cols))
+    return [r for r in rows if r and r["ReportId"] in ids], len(rows), sum(r is None for r in rows), True
+
+
+def each_month(folders, name, cols, kept):
+    """_month() for every folder, in the folders' order; read by several processes, since most of the build's time is parsing."""
+    with ProcessPoolExecutor(8) as pool:
+        yield from pool.map(_month, [(fo / name, cols, frozenset(kept)) for fo in folders])
+
+
 def load_contributions(folders, kept, m):
     """Schedule A lines of the kept reports. kept: {ReportId: report row}. Returns the list of line dicts."""
     lines = []
-    for fo in folders:
-        for a in L.read_cols(fo / "ScheduleA.csv", L.SCHED_A_COLS):
-            if a is None:
-                m["schedule_a_rows_unparseable"] += 1
-                continue
-            m["schedule_a_rows_read"] += 1
-            rep = kept.get(a["ReportId"])
-            if rep is None:
-                continue
+    for rows, n, bad, _ in each_month(folders, "ScheduleA.csv", L.SCHED_A_COLS, kept):
+        m["schedule_a_rows_unparseable"] += bad
+        m["schedule_a_rows_read"] += n - bad
+        for a in rows:
             try:
                 amount = float(a["Amount"])
             except ValueError:
                 m["lines_dropped_amount_not_a_number"] += 1
                 continue
-            a["amount"], a["date"], a["rep"] = amount, iso(a["TransactionDate"]), rep
+            a["amount"], a["date"], a["rep"] = amount, iso(a["TransactionDate"]), kept[a["ReportId"]]
             lines.append(a)
     return lines
 
 
 def load_payments(folders, kept, m):
     """Schedule D lines (payments made) of the kept reports. A month without ScheduleD.csv on disk is counted, not
-    guessed (governments/us-va/fetch/money_fetch.py 2024_01 2026_12 ScheduleD.csv fetches them)."""
+    guessed (governments/us-va/fetch/money_fetch.py 2012_03 2026_12 ScheduleD.csv fetches them)."""
     lines = []
-    for fo in folders:
-        if not (fo / "ScheduleD.csv").exists():
-            m["payment_months_not_on_disk"] += 1
-            continue
-        for d in L.read_cols(fo / "ScheduleD.csv", L.SCHED_D_COLS):
-            if d is None:
-                m["schedule_d_rows_unparseable"] += 1
-                continue
-            rep = kept.get(d["ReportId"])
-            if rep is None:
-                continue
+    for rows, _, bad, there in each_month(folders, "ScheduleD.csv", L.SCHED_D_COLS, kept):
+        m["payment_months_not_on_disk"] += not there
+        m["schedule_d_rows_unparseable"] += bad
+        for d in rows:
             try:
                 d["amount"] = float(d["Amount"])
             except ValueError:
                 m["payments_dropped_amount_not_a_number"] += 1
                 continue
-            d["date"], d["rep"] = iso(d["TransactionDate"]), rep
+            d["date"], d["rep"] = iso(d["TransactionDate"]), kept[d["ReportId"]]
             lines.append(d)
     return lines
 
@@ -260,13 +268,15 @@ def assign_ids(groups, base=None, register=REGISTER):
             ids[key] = held[(key[1], key[2])]
         else:
             new[key[1]].append(key)
-    top = defaultdict(int)
-    for (name, _), i in held.items():
-        top[name] = max(top[name], int(i.rsplit("-", 1)[1]))
+    top = defaultdict(int)  # by the hash, not the name: among some hundred thousand names two can share one
+    for i in held.values():
+        of, n = i.rsplit("-", 1)
+        top[of] = max(top[of], int(n))
     for name, keys in new.items():
-        keys.sort(key=lambda k: (min(a["date"] for a in groups[k]), k[2]))
-        for n, k in enumerate(keys, top[name] + 1):
-            ids[k] = held[(k[1], k[2])] = f"funder-{L.name_hash('i', name)}-{n}"
+        of = f"funder-{L.name_hash('i', name)}"
+        for k in sorted(keys, key=lambda k: (min(a["date"] for a in groups[k]), k[2])):
+            top[of] += 1
+            ids[k] = held[(k[1], k[2])] = f"{of}-{top[of]}"
     assert len(set(held.values())) == len(held), "two individuals given one id"
     register.parent.mkdir(parents=True, exist_ok=True)
     with open(register, "w", encoding="utf-8", newline="") as f:
@@ -353,8 +363,12 @@ def _person_alike(a, b):
     """Two individuals' names worth a look: same number of words and each word close (O'Neill/ONeil), so that
     William Murray does not meet William Ray or William Murdy."""
     wa, wb = a.split(), b.split()
-    return len(wa) == len(wb) and all(x == y or difflib.SequenceMatcher(None, x, y).ratio() >= 0.8 and x[0] == y[0]
-                                      for x, y in zip(wa, wb))
+    return len(wa) == len(wb) and all(x == y or x[0] == y[0] and _close(x, y) for x, y in zip(wa, wb))
+
+
+@functools.lru_cache(1 << 20)
+def _close(x, y):
+    return 2 * min(len(x), len(y)) >= 0.8 * (len(x) + len(y)) and difflib.SequenceMatcher(None, x, y).ratio() >= 0.8
 
 
 def _ratio(x, y):
@@ -425,16 +439,29 @@ def build():
     display = dict(con.execute("SELECT id, name FROM names WHERE kind = 'legislator' AND valid_to IS NULL"))
 
     # ---- step 2: committees to members
-    confirmed = {}  # the user's rulings on members the name rule would not match
+    confirmed, older = {}, {}  # the user's rulings on members the name rule would not match
     if (OUT / "confirmed_committees.csv").exists():
         with open(OUT / "confirmed_committees.csv", encoding="utf-8", newline="") as f:
-            confirmed = {r["committee_code"]: r["member_id"].split("-")[-1] for r in csv.DictReader(f)}
+            for r in csv.DictReader(f):
+                lis_id = P.KEPT.get(r["member_id"], r["member_id"]).split("-")[-1]
+                confirmed[r["committee_code"]] = lis_id
+                older[r["committee_code"]] = (lis_id, r["evidence"] or f"by the {r['decided_by']}")
     for r in reports:  # a candidate the ledger says is a member: the committee is that member's, whatever office it is for
         if r["CommitteeType"].strip().lower().startswith("candidate") and P.five(r["OfficeSought"], r["CommitteeName"]):
             pid = P.politician_id(re.sub(r"\s+", " ", r["CandidateName"]).strip())
             if pid.startswith(f"{JUR}-member-"):
                 confirmed.setdefault(r["CommitteeCode"], pid.split("-")[-1])
-    matches, unmatched = L.match_committees([(i, n) for i, n, _, _ in members], reports, confirmed)
+                older.setdefault(r["CommitteeCode"], (pid.split("-")[-1], "the ledger says this candidate is the member"))
+    matches, unmatched = [], [{"lis_id": i, "name": n} for i, n, _, _ in members]
+    for since in (RECENT, "2022-01-01", PERIOD_FROM):  # a seat's number changed in 2022, and names repeat over the years: the newest filings that name a member decide
+        taken = {x["committee_code"] for x in matches}
+        rows = [r for r in reports if r["folder"] >= since[:7].replace("-", "_") and r["CommitteeCode"] not in taken]
+        found, unmatched = L.match_committees([(u["lis_id"], u["name"]) for u in unmatched], rows, {c: i for c, i in confirmed.items() if i in {u["lis_id"] for u in unmatched}})
+        matches += found
+    last = {r["CommitteeCode"]: r for r in sorted(reports, key=lambda r: int(r["ReportId"]))}
+    taken, of = {x["committee_code"] for x in matches}, {x["lis_id"]: x for x in matches}
+    matches += [{**of[i], "committee_code": c, "committee_name": last[c]["CommitteeName"].strip(), "candidate_name": last[c]["CandidateName"].strip(), "evidence": "confirmed: " + why, "chamber": L.chamber(last[c]["OfficeSought"], last[c]["CommitteeName"]),
+                 "rows": sum(r["CommitteeCode"] == c for r in reports)} for c, (i, why) in older.items() if c not in taken and i in of]  # an earlier committee of a member matched above
     owner = {}
     for x in matches:
         assert x["committee_code"] not in owner, f"{x['committee_code']} matched two members"
@@ -534,7 +561,9 @@ def build():
         f["parts"] = [{"id": f["id"], "name": f["name"], "kind": f["kind"], "detail": f["detail"],
                        "total": round(f["total"], 2)}]
     # the user's "same funder" rulings: fold each merged funder into the one kept
-    merged = merge_plan(*rulings(OUT / "possible_same_funder.csv", LG.path(W)), {i: f["total"] for i, f in funders.items()})
+    # Among merged ids, the one kept is the one with the most dollars since RECENT, as when the ids were first published; older gifts change no id.
+    lately = {i: sum(a["amount"] for a in f["rows"] if a["date"] >= RECENT) for i, f in funders.items()}
+    merged = merge_plan(*rulings(OUT / "possible_same_funder.csv", LG.path(W)), {i: f["total"] + 1e9 * max(0, lately[i]) for i, f in funders.items()})
     for old, (keep, _) in merged.items():
         f, g = funders.pop(old), funders[keep]
         g["rows"] += f["rows"]
@@ -566,7 +595,7 @@ def build():
 
     # review files: fuzzy near-matches, my own 50-group inspection sample, 40 groups for the user
     named = {i: f for i, f in funders.items() if not f["small"]}
-    near = near_matches(named)
+    near = near_matches({i: f for i, f in named.items() if lately.get(i, 0) >= FLOOR or f["total"] >= WORTH_ASKING})
     pair_cols = ["funder_a_id", "name_a", "kind_a", "total_a", "funder_b_id", "name_b", "kind_b", "total_b", "why_listed",
                  "same_funder_your_decision"]
     held = LG.current(LG.load(LG.path(W)), "funder")
@@ -643,6 +672,10 @@ def build():
     payments = load_payments(folders, kept, m)
     with open(W / "data/money/spending/assignments.csv", newline="", encoding="utf-8") as f:
         category = {r["key"]: r["category"] for r in csv.DictReader(f)}
+    alike = defaultdict(set)  # the same words with other punctuation or spacing: one category, when all spellings sorted so far agree on it
+    for k, c in category.items():
+        alike[L.purpose_key(k)].add(c)
+    alike = {k: next(iter(cs)) for k, cs in alike.items() if k and len(cs) == 1}
     with open(W / "data/money/spending/categories.csv", newline="", encoding="utf-8") as f:
         category_name = {r["category_id"]: r["name"] for r in csv.DictReader(f)} | {"": "Not yet sorted"}
     for d in payments:
@@ -652,7 +685,7 @@ def build():
                     (f"{JUR}-cf-{d['rep']['CommitteeCode']}", member, JUR, body, d["date"], d["amount"], payee,
                      int(d["IsIndividual"].strip().lower() == "true"), "" if d["IsIndividual"].strip().lower() == "true" else registered.get(L.norm_org(payee), ""),
                      purpose, d["ReportId"],
-                     f"https://cfreports.elections.virginia.gov/Report/Index/{d['ReportId']}", pid, category.get(purpose.lower(), "")))
+                     f"https://cfreports.elections.virginia.gov/Report/Index/{d['ReportId']}", pid, category.get(purpose.lower()) or alike.get(L.purpose_key(purpose), "")))
     m["payments"], m["payment_dollars"] = len(payments), round(sum(d["amount"] for d in payments), 2)
     m["payments_not_sorted"] = con.execute("SELECT COUNT(*) FROM payment WHERE category = ''").fetchone()[0]
     m["payments_to_registered_committees"] = con.execute("SELECT COUNT(*) FROM payment WHERE payee_committee != ''").fetchone()[0]

@@ -7,6 +7,7 @@ import { checkAnswer, Item } from './decide';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
 import { latest, missedWin, partyOf, politiciansOf, standing, shareFrom, statewideNow, SeatDTO } from './v3people';
+import { byTopic, givenTo } from './v3sums';
 import { byName, fitCell, nest, pack } from './v3flow';
 
 (async () => {
@@ -42,6 +43,11 @@ import { byName, fitCell, nest, pack } from './v3flow';
   assert.ok(nest(Array.from({ length: 40 }, (_, i) => bubble('n' + i, 1)), { w: 300, h: 100 }, 20).height > 100); // too many to fit: the space grows
   assert.equal(fitCell([10, 10], { w: 200, h: 200 }, 0, () => 0), 40); assert.equal(fitCell([151], { w: 100, h: 50 }, 0, () => 0), 20);
 
+  // A committee: each donor once, only its members' money. A donor's topics: only where three of its members voted, widest gap first.
+  assert.deepEqual(givenTo({ f: [[0, 5], [1, 7]], g: [[1, 9]], h: [[0, 20], [2, 1]] }, ['a', 'b', 'c'], new Set(['a', 'c'])), [{ id: 'h', total: 21, to: 2 }, { id: 'f', total: 5, to: 1 }]);
+  const side = (t: string, a: number, b: number): [string, number, number] => [t, a, b], votes = { a: [side('t', 4, 0), side('u', 2, 2)], b: [side('t', 4, 0), side('u', 2, 2)], c: [side('t', 4, 0), side('u', 2, 2)], d: [side('t', 0, 12), side('v', 9, 9)] };
+  assert.deepEqual(byTopic(votes, new Set(['a', 'b', 'c'])).map(x => [x.topic, x.a, x.b, x.allB]), [['t', 12, 0, 12], ['u', 6, 6, 6]]);
+  assert.deepEqual(byTopic(votes, new Set(['a', 'b'])), []);
   // Politicians: once each; in office beats a loss; the latest result decides, not a filing or an election still to come.
   const ran = (id: string, result: string, member = ''): SeatDTO[3][0][2][0] => [id, id, 'D', member, result, null, '', null, null];
   const seats: SeatDTO[] = [['Governor', 'statewide', '', [['2025-11', 'general', [ran('g', 'won'), ran('x', 'lost')]], ['2021-11', 'general', [ran('old', 'won')]]]],

@@ -1,0 +1,1427 @@
+{
+ "order": 4,
+ "title": "What was this money spent on?",
+ "about": "Descriptions campaigns wrote on their spending reports, largest first. Any you leave unanswered follow the first answer.",
+ "items": [
+  {
+   "id": "rule_spend_rest",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "The raters split on 250 spending descriptions worth $2,697,627. The 40 largest are below ($1,698,942)."
+    },
+    {
+     "k": "Now",
+     "v": "All of them show as Unclear, which is what your last page set for small splits."
+    },
+    {
+     "k": "My suggestion",
+     "v": "Keep the smaller ones as Unclear."
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Keep them as Unclear"
+    },
+    {
+     "value": "third",
+     "label": "A third rater decides",
+     "sub": "one more run on Haiku"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00027",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Advertising Consulting"
+    },
+    {
+     "k": "Spent",
+     "v": "$473,575 in 9 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Advertising / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00103",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Campaign Messaging"
+    },
+    {
+     "k": "Spent",
+     "v": "$151,070 in 31 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Unclear / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00225",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Political Canvassing Consulting Services"
+    },
+    {
+     "k": "Spent",
+     "v": "$69,139 in 14 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Canvassing, texts and calls / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "canvassing",
+     "label": "Canvassing, texts and calls"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00256",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Golf Tournament Fees"
+    },
+    {
+     "k": "Spent",
+     "v": "$58,051 in 11 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Events and food / Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00267",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Week 2 Add On."
+    },
+    {
+     "k": "Spent",
+     "v": "$55,357 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Advertising / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00271",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Fundraising Texts"
+    },
+    {
+     "k": "Spent",
+     "v": "$54,515 in 6 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Canvassing, texts and calls / Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "canvassing",
+     "label": "Canvassing, texts and calls"
+    },
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00293",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Event Consulting and Supplies"
+    },
+    {
+     "k": "Spent",
+     "v": "$51,062 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Events and food / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00307",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Digital Plan"
+    },
+    {
+     "k": "Spent",
+     "v": "$50,000 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Consultants and campaign services / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00333",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Production, travel expenses"
+    },
+    {
+     "k": "Spent",
+     "v": "$45,748 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Unclear / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00417",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Design and Production"
+    },
+    {
+     "k": "Spent",
+     "v": "$35,662 in 4 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Mail, printing and signs / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "mail",
+     "label": "Mail, printing and signs"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00418",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Golf Tournament Expenses"
+    },
+    {
+     "k": "Spent",
+     "v": "$35,651 in 9 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Events and food / Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00438",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Media Planning"
+    },
+    {
+     "k": "Spent",
+     "v": "$34,592 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Consultants and campaign services / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00443",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Digital Media Plan"
+    },
+    {
+     "k": "Spent",
+     "v": "$34,000 in 3 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Consultants and campaign services / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00456",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Online Consulting; Advertising"
+    },
+    {
+     "k": "Spent",
+     "v": "$32,433 in 5 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Consultants and campaign services / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00507",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Debt Payment for: 01/05/2021 Campaign Mgr."
+    },
+    {
+     "k": "Spent",
+     "v": "$29,310 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Consultants and campaign services / Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00519",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "golf tournament fee"
+    },
+    {
+     "k": "Spent",
+     "v": "$28,785 in 6 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Events and food / Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00521",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Coordinated Campaign"
+    },
+    {
+     "k": "Spent",
+     "v": "$28,715 in 11 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Unclear / Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00573",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Candidate Services Fund"
+    },
+    {
+     "k": "Spent",
+     "v": "$26,000 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Unclear / Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00607",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Dues and Subscriptions"
+    },
+    {
+     "k": "Spent",
+     "v": "$24,889 in 12 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Giving to other campaigns and groups / Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00611",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Candidate campaign"
+    },
+    {
+     "k": "Spent",
+     "v": "$24,781 in 28 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Unclear / Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00613",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Debt Payment for: 10/01/2017 Production Costs"
+    },
+    {
+     "k": "Spent",
+     "v": "$24,552 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Advertising / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00645",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Campaign finance consulting"
+    },
+    {
+     "k": "Spent",
+     "v": "$23,087 in 9 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Office, legal and administration / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00646",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Closed account - and disbursement and resolution of campaign (taxes)"
+    },
+    {
+     "k": "Spent",
+     "v": "$23,043 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Unclear / Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00704",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "DPVA"
+    },
+    {
+     "k": "Spent",
+     "v": "$21,000 in 2 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Unclear / Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00751",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Golf Tournament and Clambake"
+    },
+    {
+     "k": "Spent",
+     "v": "$19,917 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Events and food / Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00752",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Voter ID"
+    },
+    {
+     "k": "Spent",
+     "v": "$19,913 in 4 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Software, web and data / Canvassing, texts and calls"
+    }
+   ],
+   "options": [
+    {
+     "value": "software",
+     "label": "Software, web and data"
+    },
+    {
+     "value": "canvassing",
+     "label": "Canvassing, texts and calls"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00762",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Campaign Ads, Palm Cards, Yard Signs, Mailer, Consulting Fees"
+    },
+    {
+     "k": "Spent",
+     "v": "$19,680 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Mail, printing and signs / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "mail",
+     "label": "Mail, printing and signs"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00800",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Web Consulting"
+    },
+    {
+     "k": "Spent",
+     "v": "$18,500 in 7 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Software, web and data / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "software",
+     "label": "Software, web and data"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00808",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "digital optics"
+    },
+    {
+     "k": "Spent",
+     "v": "$18,120 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Advertising / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00834",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "campaign manager retainer"
+    },
+    {
+     "k": "Spent",
+     "v": "$17,544 in 5 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Staff pay / Consultants and campaign services"
+    }
+   ],
+   "options": [
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "consultants",
+     "label": "Consultants and campaign services"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00886",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Mailing List Rental"
+    },
+    {
+     "k": "Spent",
+     "v": "$16,418 in 9 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Software, web and data / Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "software",
+     "label": "Software, web and data"
+    },
+    {
+     "value": "mail",
+     "label": "Mail, printing and signs"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00925",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Caucus Expense"
+    },
+    {
+     "k": "Spent",
+     "v": "$15,750 in 3 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Unclear / Giving to other campaigns and groups"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00929",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Field organizer"
+    },
+    {
+     "k": "Spent",
+     "v": "$15,585 in 13 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Canvassing, texts and calls / Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "canvassing",
+     "label": "Canvassing, texts and calls"
+    },
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00945",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Debt Payment for: 10/04/2017 Production Costs"
+    },
+    {
+     "k": "Spent",
+     "v": "$15,304 in 2 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Advertising / Unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00965",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Digital and Mail"
+    },
+    {
+     "k": "Spent",
+     "v": "$15,000 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Mail, printing and signs / Advertising"
+    }
+   ],
+   "options": [
+    {
+     "value": "mail",
+     "label": "Mail, printing and signs"
+    },
+    {
+     "value": "advertising",
+     "label": "Advertising"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00971",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Payment to Virginia for Everyone PAC- Dook knocking staff"
+    },
+    {
+     "k": "Spent",
+     "v": "$15,000 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Giving to other campaigns and groups / Canvassing, texts and calls"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "canvassing",
+     "label": "Canvassing, texts and calls"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q00991",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Online Store Merchandise"
+    },
+    {
+     "k": "Spent",
+     "v": "$14,786 in 7 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Fundraising costs / Mail, printing and signs"
+    }
+   ],
+   "options": [
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "mail",
+     "label": "Mail, printing and signs"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q01008",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Deposit for Fundraiser"
+    },
+    {
+     "k": "Spent",
+     "v": "$14,606 in 5 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Events and food / Fundraising costs"
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events and food"
+    },
+    {
+     "value": "fundraising",
+     "label": "Fundraising costs"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q01039",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "2021 Convention Filing Fee"
+    },
+    {
+     "k": "Spent",
+     "v": "$14,000 in 1 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Giving to other campaigns and groups / Office, legal and administration"
+    }
+   ],
+   "options": [
+    {
+     "value": "giving",
+     "label": "Giving to other campaigns and groups"
+    },
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  },
+  {
+   "id": "spend_q01054",
+   "lines": [
+    {
+     "k": "Description",
+     "v": "Tax Performance System"
+    },
+    {
+     "k": "Spent",
+     "v": "$13,803 in 7 payments"
+    },
+    {
+     "k": "Raters 1 / 2",
+     "v": "Office, legal and administration / Staff pay"
+    }
+   ],
+   "options": [
+    {
+     "value": "office",
+     "label": "Office, legal and administration"
+    },
+    {
+     "value": "staff",
+     "label": "Staff pay"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "other",
+     "label": "Another category",
+     "sub": "name it in the note"
+    }
+   ]
+  }
+ ]
+}
