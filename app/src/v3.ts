@@ -9,7 +9,6 @@ import { money as moneyWeb, funderPage } from './v3money.js';
 import { ACTS, billsBy, type ActKind, type OfficeDTO } from './v3office.js';
 import { latest, politiciansOf, standing, statewideNow, shareFrom, type Run, type SeatDTO, type Sources, type Standing } from './v3people.js';
 import { prefs, readSettings, cutWords, reaches, allowed, RANGE, DEFAULTS, type Settings } from './v3settings.js';
-import { readStars, toggleStar, addList, toggleInList, dropList, listName, type Stars } from './v3stars.js';
 
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | '';
 interface Tally { yeas: number; nays: number; by_party: Split; date: string; lis_url: string }
@@ -264,7 +263,7 @@ async function politicians(): Promise<View> {
   const last = (p: Listed): string => p.name.replace(/,.*$/, '').replace(/ (Jr|Sr|I{2,3}|IV)\.?$/i, '').split(' ').pop()!, share = (p: Listed): number => p.m?.compared ? p.m.breaks / p.m.compared : -1;
   const order: Record<string, (a: Listed, b: Listed) => number> = { name: (a, b) => last(a).localeCompare(last(b)) || a.name.localeCompare(b.name), raised: (a, b) => (b.raised || 0) - (a.raised || 0), breaks: (a, b) => share(b) - share(a) };
   const shown = all.filter(p => st.show === 'all' || p.now === st.show), cards = shown.filter(p => st.seat === 'All' || p.seat === st.seat).sort(sort.kind == null ? order[st.sort] : (a, b) => shareFrom(b.from, sort.kind!) - shareFrom(a.from, sort.kind!) || order.raised(a, b)).map(p => politicianCard(p, sort.kind)), n = (now: Standing): string => num(all.filter(p => p.now === now).length);
-  const lede = { office: 'Everyone in office now: the General Assembly and the statewide offices.',
+  const lede = { office: '',
     lost: 'People who hold none of these offices and lost the latest election we have a result for.',
     all: 'Everyone in office, everyone defeated, and those who left office or opened a campaign committee with no result found by us.' }[st.show];
   return { title: 'Politicians', body: [
@@ -389,44 +388,17 @@ function topics(arg: string): View {
 }
 
 // ---- governments ----
-// Stars and lists live in this browser only (v3stars.ts). Each change redraws the page and puts focus back where it was.
-const STARS = 'trackva-stars';
-const govState = { show: 'all' };
-let menuOpen = '', refocus = '';
-const stars = (): Stars => readStars(localStorage.getItem(STARS));
-function keep(s: Stars, focus: string): void { localStorage.setItem(STARS, JSON.stringify(s)); refocus = focus; route(); }
-const starButton = (g: Gov, st: Stars, id: string): HTMLElement => {
-  const on = st.stars.includes(g.id);
-  return h('button', { type: 'button', class: 'btn star', id, 'aria-pressed': String(on), title: on ? 'Unstar ' + g.name : 'Star ' + g.name, onclick: () => keep(toggleStar(stars(), g.id), id) }, icon('star'), on ? 'Starred' : 'Star');
-};
-function listMenu(g: Gov, st: Stars): HTMLElement {
-  const make = (e: Event): void => {
-    e.preventDefault();
-    const name = listName(((e.target as HTMLFormElement).elements.namedItem('list') as HTMLInputElement).value);
-    const s = addList(stars(), name), has = s.lists.some(l => l.name.toLowerCase() === name.toLowerCase() && l.ids.includes(g.id));
-    if (name) keep(has ? s : toggleInList(s, name, g.id), 'new-' + g.id);
-  };
-  return h('details', { class: 'lists', open: menuOpen === g.id, ontoggle: (e: Event) => { const open = (e.target as HTMLDetailsElement).open; if (open || menuOpen === g.id) menuOpen = open ? g.id : ''; } },
-    h('summary', { class: 'btn' }, 'Lists'),
-    h('div', { class: 'menu' }, h('p', { class: 'sub' }, 'Add ' + g.name + ' to a list'),
-      st.lists.map((l, i) => h('label', null, h('input', { type: 'checkbox', id: 'in-' + g.id + '-' + i, checked: l.ids.includes(g.id), onchange: () => keep(toggleInList(stars(), l.name, g.id), 'in-' + g.id + '-' + i) }), ' ' + l.name)),
-      h('form', { onsubmit: make }, h('input', { name: 'list', id: 'new-' + g.id, maxlength: 40, placeholder: 'New list', 'aria-label': 'Name of a new list' }), h('button', { type: 'submit', class: 'btn' }, 'Create'))));
-}
+let refocus = ''; // the id to put focus back on after a redraw
 function governments(): View {
-  const st = stars(), list = st.lists.find(l => 'list:' + l.name === govState.show);
-  if (govState.show !== 'all' && govState.show !== 'starred' && !list) govState.show = 'all';
-  const shown = govs.filter(g => govState.show === 'all' || (govState.show === 'starred' ? st.stars : list!.ids).includes(g.id));
-  const cards = shown.map(g => h('article', { class: 'box gov', 'data-text': g.name + ' ' + g.level + ' ' + (g.parent?.name || '') + ' ' + g.body },
+  const cards = govs.map(g => h('article', { class: 'box gov', 'data-text': g.name + ' ' + g.level + ' ' + (g.parent?.name || '') + ' ' + g.body },
     h('header', null, h('span', null, link('#/' + g.id, h('b', null, g.name)), h('small', null, ' ' + cap(g.level) + (g.parent ? ' · within ' + g.parent.name : '')))),
     h('p', null, g.body + ', ' + g.session),
-    h('p', { class: 'govbar' }, starButton(g, st, 'star-' + g.id), listMenu(g, st), out(g.download, icon('down'), 'Download data'))));
+    h('p', { class: 'govbar' }, out(g.download, icon('down'), 'Download data'))));
   return { title: 'Governments', body: [
     pageHead('Governments', 'Pick a government to see how its legislators voted and who funded them. Each is analysed on its own, and only the one you open is downloaded.'),
-    h('div', { class: 'toolbar' }, filterBox('Find a government', () => cards),
-      seg('Show', [['all', 'All ' + govs.length], ['starred', 'Starred ' + st.stars.length], ...st.lists.map(l => ['list:' + l.name, l.name + ' ' + l.ids.length] as [string, string])], govState.show, v => { govState.show = v; route(); }),
-      list ? h('button', { type: 'button', class: 'btn', onclick: () => { if (confirm('Delete the list "' + list.name + '"? The stars stay.')) { govState.show = 'all'; keep(dropList(stars(), list.name), ''); } } }, 'Delete this list') : null),
-    cards.length ? h('div', { class: 'govs' }, cards) : h('p', { class: 'blank' }, govState.show === 'starred' ? 'Nothing starred yet. Press Star on a government.' : 'This list is empty. Add a government to it from its Lists button.'),
-    h('p', { class: 'source' }, 'Stars and lists are kept in this browser only. Downloads are the files this site shows for that government, as one .tar.gz from the project\'s GitHub releases.')] };
+    h('div', { class: 'toolbar' }, filterBox('Find a government', () => cards)),
+    h('div', { class: 'govs' }, cards),
+    h('p', { class: 'source' }, 'Downloads are the files this site shows for that government, as one .tar.gz from the project\'s GitHub releases.')] };
 }
 
 // ---- search ----
@@ -469,7 +441,7 @@ const SETTINGS = 'trackva-settings';
 const applyTheme = (): void => { const t = prefs.now.theme; if (t === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t; };
 prefs.now = readSettings(localStorage.getItem(SETTINGS));
 applyTheme();
-localStorage.removeItem('trackva-pin'); // the two legislators an address search used to save; that search is gone
+for (const gone of ['trackva-pin', 'trackva-stars']) localStorage.removeItem(gone); // saved by features that were removed: address search, stars and lists
 function change(x: Partial<Settings>): void {
   prefs.now = { ...prefs.now, ...x };
   localStorage.setItem(SETTINGS, JSON.stringify(prefs.now));
@@ -524,7 +496,7 @@ const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', {
 function topBar(gov: Gov | undefined, name: string): void {
   nav.hidden = search.hidden = !gov;
   for (const a of nav.querySelectorAll<HTMLAnchorElement>('a')) { a.href = govHref(a.dataset.p); a.setAttribute('aria-current', String(a.dataset.p === (HOME[name] ?? 'none'))); }
-  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, gov.session + ' · ' + gov.name), starButton(gov, stars(), 'star-top')] : []));
+  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, gov.session + ' · ' + gov.name)] : []));
 }
 async function route(): Promise<void> {
   const mine = ++turn, [, g = '', name = '', arg = '', extra = ''] = location.hash.split('/').map(decodeURIComponent);

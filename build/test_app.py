@@ -116,8 +116,9 @@ assert match([row("Jane Doe", "Republican", "Member, Senate Of Virginia", "Senat
 app = Path(__file__).resolve().parents[1] / "app"
 # Checked in our own wording (the page and the topic wording), not in bill titles, which are LIS's text.
 BANNED = re.compile(r"\b(pro\b(?! quo| rata)|anti\b(?!-discrimination))", re.I)
-PAGE = [app / "src" / n for n in ("v3.ts", "v3lib.ts", "v3money.ts", "v3net.ts", "v3people.ts", "v3stars.ts")]
-for f in PAGE + [app / "static/index.html"]:
+PAGE = sorted((app / "src").glob("v3*.ts"))
+assert len(PAGE) > 5
+for f in PAGE + [app / "static/index.html", app.parent / "governments/us-va/offices.json"]:
     assert not BANNED.search(f.read_text()), f
 import json  # noqa: E402
 for t in json.loads((server.OUT / "topics.json").read_text())["topics"]:

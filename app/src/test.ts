@@ -8,21 +8,8 @@ import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph
 import { slot } from './v3pack';
 import { latest, partyOf, politiciansOf, standing, shareFrom, statewideNow, SeatDTO } from './v3people';
 import { byName, fitCell, nest, pack } from './v3flow';
-import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
 
 (async () => {
-  // Stars and lists of governments, as on GitHub. What localStorage holds is checked, not trusted.
-  assert.deepEqual(readStars(null), { stars: [], lists: [] });
-  assert.deepEqual(readStars('not json'), { stars: [], lists: [] });
-  assert.deepEqual(readStars('{"stars":["us-va","us-va","<b>",3],"lists":[{"name":" Mine ","ids":["us-va"]},{"name":"mine","ids":[]},{"name":"","ids":[]},null]}'),
-    { stars: ['us-va'], lists: [{ name: 'Mine', ids: ['us-va'] }] });
-  const one = toggleInList(addList(addList({ stars: [], lists: [] }, 'Watch'), 'watch'), 'Watch', 'us-va');
-  assert.deepEqual(one, { stars: ['us-va'], lists: [{ name: 'Watch', ids: ['us-va'] }] }); // a list name once, case aside; filing it stars it
-  assert.deepEqual(toggleInList(one, 'Watch', 'us-va').stars, ['us-va']); // out of the list, still starred
-  assert.deepEqual(toggleStar(one, 'us-va'), { stars: [], lists: [{ name: 'Watch', ids: [] }] }); // unstarring empties it from every list
-  assert.deepEqual(dropList(one, 'WATCH'), { stars: ['us-va'], lists: [] });
-  assert.equal(toggleInList(one, 'nope', 'us-va'), one);
-
   // Settings: what is stored is checked, field by field.
   for (const raw of [null, 'not json', 'null', '{"theme":"pink","cut":0.75,"close":"40"}', '{"cut":49,"close":51}', '{"cut":101,"close":0}']) assert.deepEqual(readSettings(raw), DEFAULTS);
   assert.deepEqual(readSettings('{"theme":"dark","cut":66}'), { theme: 'dark', cut: 66, close: 40 });

@@ -51,4 +51,3 @@ export function nameBox(id: string, text: string, net: Net, start: GraphNode | u
   });
   return h('div', { class: 'namebox' }, h('label', { for: id }, text), h('div', null, input, list));
 }
-export const NOTE = 'Money mixes inside a committee, so a path does not show that one donor\'s dollars reached the end.';

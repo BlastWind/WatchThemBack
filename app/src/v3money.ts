@@ -4,7 +4,7 @@
 import type * as MotionLib from 'motion';
 import { h, flat, likeness, photoCredit, db, get, entry, news, newsList, usd, usdK, pct, num, plural, cap, share, shares, bar, face, mark, title, partyChip, partyWord, kindsBar, fundedBy, familyLine, track, link, out, evidence, seg, tabs, funderHref,
   govHref, memberHref, politicianHref, moneyHref, sourceVotes, safeUrl, day, related, type Claim, type Dir, type Evidence, type FunderPage, type Kid, type Member, type View } from './v3lib.js';
-import { network, nameBox, kindOf, sourcePayments, NOTE, type NodePage, type Row as PaidRow } from './v3net.js';
+import { network, nameBox, kindOf, sourcePayments, type NodePage, type Row as PaidRow } from './v3net.js';
 import { partyOf } from './v3people.js';
 import { resolveNodes, siblings, type Dollars, type GraphNode, type Net, type NodeId } from './v3graph.js';
 import { cutWords, prefs } from './v3settings.js';
@@ -460,7 +460,8 @@ export async function money(arg: string): Promise<View> {
   const keyAt = (e: Event): Key => (e.target as Element).closest<HTMLElement>('[data-key]')?.dataset.key || '';
   const body = h('div', { class: 'money' }, h('header', { class: 'nhead' }, h('div', null, h('h1', { tabindex: -1 }, 'Money web'), h('p', { class: 'sub' }, 'Donors, and the politicians they gave to. Open a kind of donor to see who is in it.')),
       nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (n) show(n.id, n.name); }),
-      h('div', { class: 'nsize' }, h('span', { 'aria-hidden': 'true' }, 'Size by'), sizer.el)),
+      h('div', { class: 'nsize' }, h('span', { 'aria-hidden': 'true' }, 'Size by'), sizer.el),
+      h('p', { class: 'wkey' }, h('span', null, 'Money to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats'), h('span', { class: 'none' }, h('i', { class: 'nplain', 'aria-hidden': 'true' }), 'none to politicians'))),
     donors, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, about, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Show'), filter.el, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter.el)), wall), panel, status);
   for (const pane of [field, wall]) {
     pane.addEventListener('pointerover', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet) aim(keyAt(e)); });
@@ -486,7 +487,5 @@ export async function money(arg: string): Promise<View> {
     if (missing) about.prepend(h('p', null, 'That name has no place on this page, so here is everyone.'));
   });
   watch.observe(donors); watch.observe(wall); // not the page: a profile opening beside them changes only these
-  return { title: 'Money web', wide: true, body: h('div', null, body, h('div', { class: 'nfoot' }, h('p', { class: 'wkey' }, h('i', { class: 'nkind', 'aria-hidden': 'true' }), h('span', null, 'A kind of donor: click to open it'), h('i', { class: 'ngroup', 'aria-hidden': 'true' }), h('span', null, 'One donor: click for its profile')), h('p', { class: 'wkey' }, h('span', null, 'Money went to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats'), h('i', { class: 'nplain', 'aria-hidden': 'true' }), h('span', null, 'none to politicians')), h('p', { class: 'wkey' }, h('b', { class: 'ntag out' }, 'Giving'), h('span', null, 'money going out'), h('b', { class: 'ntag' }, 'Received'), h('span', null, 'money coming in; a brighter glow is more')),
-    h('p', { class: 'sub' }, 'A bubble’s area is its dollars; the smallest are drawn larger so they can be read and tapped. A donor’s size is its own payments, one step only, so the bubbles cannot be added up: money a donor gave to a PAC, and that the PAC then gave to a candidate, is in both. “Groups” are PACs and parties. Left out of the size: gifts to ballot measures, gifts through ActBlue Virginia (a payment processor: the campaigns report the donor themselves), what a donor paid its own PAC or its own family of groups and, for a kind of donor, what its donors paid each other. ' +
-      `Every itemised cash gift to a Virginia committee is counted. People are named if they are among some politician’s 25 largest donors or gave ${usd(g.small?.under || 0)} or more in all, groups from ${usd(net.graph.floor)}; the rest are one total for each kind. Tags between bubbles count where two names total ${usd(net.graph.floor)} or more. ` + NOTE + ' Kinds are what each group openly is, set by AI raters and mostly not checked by a person. “Other campaigns” are candidates not shown here, most of them for local office or not on a ballot we found, and inaugurations. ', link(govHref('politicians'), 'Every politician is listed here'), '.'), sourcePayments(net.graph))) };
+  return { title: 'Money web', wide: true, body };
 }
