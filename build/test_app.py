@@ -330,3 +330,10 @@ for _y in _years:
     assert abs(sum(x for to in _f["to"].values() for _, x in to) + sum(x for _, to, _w in _f["small"].values() for _, x in to) - sum(_f["raised"])) < 5000, _y
 _q = json.loads((server.OUT / "v3-quarters.json").read_text())
 assert abs(sum(map(sum, _q["of"].values())) - one("SELECT SUM(amount) FROM contribution")) < 5000
+
+# One name for a politician on every page, and the top search reads this list: the statewide office holders are in it.
+_seats = json.loads((server.OUT / "v3-politicians.json").read_text())
+_named = {p[0]: p[1] for s in _seats for e in s[3] for p in e[2]}
+_wide = {p[0]: p[1] for p in json.loads((server.OUT / "v3-gifts.json").read_text())["statewide"]}
+assert not {(n, _named[i]) for i, n in _wide.items() if not i.startswith("va-member-") and _named[i] != n}
+assert {"Abigail D. Spanberger", "Jay C. Jones"} <= set(_named.values())

@@ -135,13 +135,13 @@ def politicians():
         split[pid][('individual', 'business or organisation', 'political committee').index(kind)] += x
     assert all(abs(sum(split[p]) - x) < 1 for p, x in raised.items())
     split = {p: [round(x) for x in xs] for p, xs in split.items()}
-    seats = {}
+    seats, ballot = {}, {p[0]: p[1] for p in statewide(raised)}  # one name on every page: "Jay C. Jones", not the filing's "Jerrauld Charles Corey Jones"
     for oid, oname, body, district, cyc, kind, pid, name, party, mid, result, votes, src in con.execute("""
             SELECT o.id, o.name, o.body, o.district, e.cycle, e.kind, p.id, p.name, c.party, p.member_id, c.result, c.votes, c.result_source
             FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
             ORDER BY c.result = 'election not held yet', e.cycle DESC, c.result LIKE 'won%' DESC, c.votes IS NULL, c.votes DESC, p.name"""):
         seat = seats.setdefault(oid, [oname, body, district, {}])
-        seat[3].setdefault((cyc, kind), []).append([pid, name, party, mid, result, votes, src or "", raised.get(pid), split.get(pid)])
+        seat[3].setdefault((cyc, kind), []).append([pid, name if mid else ballot.get(pid, name), party, mid, result, votes, src or "", raised.get(pid), split.get(pid)])
     rank = {'Governor': 0, 'Lieutenant Governor': 1, 'Attorney General': 2, 'Senator': 3, 'Delegate': 4}
     order = lambda s: (rank[s[0]], int(s[2] or 0))
     return [[s[0], s[1], s[2], [[c, k, ps] for (c, k), ps in s[3].items()]] for s in sorted(seats.values(), key=order)]

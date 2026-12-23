@@ -417,12 +417,19 @@ function governments(): View {
 
 // ---- search ----
 const q = document.getElementById('q') as HTMLInputElement, results = document.getElementById('results')!;
+let folk: Listed[] = [], folkOf = ''; // every politician of the government in view, those in office first; read when the search box is first used
+async function readFolk(): Promise<void> {
+  if (folkOf === here.gov) return;
+  folkOf = here.gov; folk = [];
+  folk = everyone(await loadSeats()).sort((a, b) => Number(b.now === 'office') - Number(a.now === 'office') || (b.raised || 0) - (a.raised || 0));
+  if (q.value.trim()) showResults(); // typed before the list arrived
+}
 type Hit = { href: string; kind: string; text: string; sub?: string };
 function find(text: string): Hit[] {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean), has = (t: string): boolean => words.every(w => t.toLowerCase().includes(w));
   if (!words.length) return [];
   const compact = text.toUpperCase().replace(/\s+/g, ''), hits: Hit[] = [];
-  hits.push(...db.site.members.filter(m => has(m.name)).slice(0, 5).map(m => ({ href: memberHref(m), kind: ROLE[m.body], text: m.name, sub: partyWord(m.party) + ', district ' + m.district })));
+  hits.push(...folk.filter(p => has(p.name + (p.seat === 'Statewide' && p.now === 'office' ? ' ' + p.line : ''))).slice(0, 8).map(p => ({ href: pageOf(p.id), kind: p.seat !== 'Statewide' && p.now === 'office' ? ROLE[p.seat] : 'Politician', text: p.name, sub: partyText(p.party) + ' · ' + p.line })));
   hits.push(...db.bills.filter(b => b[0] === compact).concat(db.bills.filter(b => b[0] !== compact && has(b[2])).slice(0, 3)).slice(0, 4).map(b => ({ href: billHref(b[0]), kind: 'Bill', text: billName(b[0]), sub: b[2] })));
   hits.push(...db.topics.topics.filter(t => has(t.question)).slice(0, 4).map(t => ({ href: topicHref(t.id), kind: 'Topic', text: t.question })));
   hits.push(...db.site.funders.filter(f => has(f[1])).slice(0, 4).map(f => ({ href: moneyHref(f[0]), kind: 'Funder', text: f[1], sub: usdK(f[3]) + ' to ' + plural(f[4], 'member') })));
@@ -430,6 +437,7 @@ function find(text: string): Hit[] {
 }
 function closeSearch(): void { results.hidden = true; q.value = ''; }
 function showResults(): void {
+  void readFolk();
   const hits = find(q.value);
   results.hidden = !q.value.trim();
   results.replaceChildren(...flat(hits.length ? hits.map(x => h('li', null, h('a', { href: x.href, onclick: closeSearch },
@@ -437,7 +445,7 @@ function showResults(): void {
     : h('li', { class: 'none' }, 'Nothing matches. Try a last name, a bill number like HB 19, or a donor.')));
 }
 q.addEventListener('input', showResults);
-q.addEventListener('focus', () => { if (q.value.trim()) showResults(); });
+q.addEventListener('focus', () => { void readFolk(); if (q.value.trim()) showResults(); });
 document.getElementById('search')!.addEventListener('submit', e => { e.preventDefault(); results.querySelector<HTMLElement>('a, button')?.click(); });
 document.getElementById('search')!.addEventListener('keydown', e => {
   const items = [...results.querySelectorAll<HTMLElement>('a, button')], i = items.indexOf(document.activeElement as HTMLElement);
