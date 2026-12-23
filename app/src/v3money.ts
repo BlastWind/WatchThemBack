@@ -7,6 +7,7 @@ import { h, flat, likeness, photoCredit, db, get, entry, news, newsList, usd, us
 import { network, nameBox, kindOf, sourcePayments, NOTE, type NodePage, type Row as PaidRow } from './v3net.js';
 import { partyOf } from './v3people.js';
 import { resolveNodes, siblings, type Dollars, type GraphNode, type Net, type NodeId } from './v3graph.js';
+import { cutWords, prefs } from './v3settings.js';
 import { addUp, byName, fitCell, nest, type Circle, type Key, type MemberId } from './v3flow.js';
 
 type IndustryId = string;
@@ -106,7 +107,7 @@ async function memberProfile(m: Member, open: (e: Entity) => void): Promise<Kid>
     h('p', { class: 'big mono' }, m.raised == null ? 'No total' : usd(m.raised)), h('p', { class: 'sub' }, m.raised == null ? 'We matched no campaign committee to this member. That is a gap in our matching.' : 'raised ' + since()),
     h('p', { class: 'acts' }, h('a', { class: 'btn', href: memberHref(m) }, 'Full record')),
     m.kinds && m.raised ? kindsBar(m.kinds, m.raised) : null, list('Largest donors', m.top.map(([id, name, x]) => ({ id, name, total: x })), open),
-    lean.length ? [h('h3', null, 'How they vote'), h('p', { class: 'sub' }, 'The topics where they sit furthest from the average member. The dot is this member, the ring is all members.' + (m.compared ? ' They broke with most of their party on ' + m.breaks + ' of ' + num(m.compared) + ' final votes.' : '')),
+    lean.length ? [h('h3', null, 'How they vote'), h('p', { class: 'sub' }, 'The topics where they sit furthest from the average member. The dot is this member, the ring is all members.' + (m.compared ? ' They broke with their party on ' + m.breaks + ' of the ' + num(m.compared) + ' final votes where ' + cutWords(prefs.now.cut) + ' of it voted one way.' : '')),
       h('ul', { class: 'leanings' }, lean.map(o => h('li', null, h('b', null, o.d.name), track(m.name + ' ' + pct(o.v) + ' toward ' + o.d.side_1 + ', all members ' + pct(o.base), [['ring', o.base], ['at', o.v]], o.d)))), sourceVotes()] : null,
     h('h3', null, 'In the news'), newsList(said.slice(0, 5), m.name), said.length > 5 ? h('p', null, link(memberHref(m) + '/news', 'All ' + said.length + ' articles')) : null];
 }

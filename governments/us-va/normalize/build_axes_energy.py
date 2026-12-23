@@ -39,7 +39,8 @@ CATCH_TERMS = [
 ]
 # Sentences LIS appends to a summary that name another bill; removed from the blind file only.
 CROSS_REF = re.compile(r"\s*This bill (?:is identical to|was incorporated into|incorporates) [^.]*\.", re.I)
-PASSAGE = re.compile(r"\b(passed|defeated by) (House|Senate)\b", re.I)
+# Not "Recede from Senate substitute defeated by Senate" (HB 19, 2026): that vote is on the other version, not on the bill.
+PASSAGE = re.compile(r"^(?!.*\b(?:Reconsideration|Recede)\b).*\b(passed|defeated by) (House|Senate)\b", re.I)
 
 
 def hits(terms, text):
@@ -114,7 +115,7 @@ def floor_votes(rows, src):
         # Final passage: the last line in each chamber that says the bill passed or was defeated there.
         last = {}
         for ch, ref, _, desc in lines[b]:
-            if PASSAGE.search(desc) and "Reconsideration" not in desc:
+            if PASSAGE.search(desc):
                 last[ch] = ref
         for ch, ref, date, desc in lines[b]:
             for m, v in members[ref]:
@@ -202,5 +203,8 @@ if __name__ == "__main__":
     assert not floor_chamber("H14V2610186") and not floor_chamber("S2V1872") and not floor_chamber("VSV12")
     assert CROSS_REF.sub("", "Does X. This bill was incorporated into SB 12.") == "Does X."
     assert PASSAGE.search("S Passed Senate with substitute (21-Y 19-N 0-A)")
+    assert PASSAGE.search("S Defeated by Senate (18-Y 22-N 0-A)")
+    assert not PASSAGE.search("S Recede from Senate substitute defeated by Senate (18-Y 22-N 0-A)")
+    assert not PASSAGE.search("S Reconsideration of Defeated by Senate (38-Y 2-N 0-A)")
     assert not PASSAGE.search("S Constitutional reading dispensed Block Vote (40-Y 0-N 0-A)")
     main(sys.argv[1])

@@ -1,18 +1,13 @@
 // Checks for the server, without touching the network. Run: npm test
 import assert from 'node:assert/strict';
-import { checkAddress, lisId, lookup, staticFile, Roster } from './server';
+import { staticFile } from './server';
+import { CUTS, cutWords, DEFAULTS, readSettings } from './v3settings';
 import { checkAnswer, Item } from './decide';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
 import { latest, partyOf, politiciansOf, standing, statewideNow, SeatDTO } from './v3people';
 import { byName, fitCell, nest, pack } from './v3flow';
 import { readStars, toggleStar, addList, toggleInList, dropList } from './v3stars';
-
-const CAPITOL = '1000 Bank St, Richmond, VA 23219';
-const roster: Roster = { H0212: { id: 'va-member-H0212', name: 'Betsy B. Carr' }, S0114: { id: 'va-member-S0114', name: 'Lamont Bagby' } };
-const geo = (state: string) => ({ result: { addressMatches: [{ addressComponents: { state }, coordinates: { x: -77.43, y: 37.54 } }] } });
-const upstream = (state: string, whosmy: unknown) => async (url: string) => (url.includes('census.gov') ? geo(state) : whosmy);
-const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' } };
 
 (async () => {
   // Stars and lists of governments, as on GitHub. What localStorage holds is checked, not trusted.
@@ -26,6 +21,11 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   assert.deepEqual(toggleStar(one, 'us-va'), { stars: [], lists: [{ name: 'Watch', ids: [] }] }); // unstarring empties it from every list
   assert.deepEqual(dropList(one, 'WATCH'), { stars: ['us-va'], lists: [] });
   assert.equal(toggleInList(one, 'nope', 'us-va'), one);
+
+  // Settings: what is stored is checked, field by field.
+  for (const raw of [null, 'not json', 'null', '{"theme":"pink","cut":0.6,"close":"0.1","start":"<b>"}']) assert.deepEqual(readSettings(raw), DEFAULTS);
+  assert.deepEqual(readSettings('{"theme":"dark","cut":0.9,"start":"us-va"}'), { theme: 'dark', cut: 0.9, close: 0.1, start: 'us-va' });
+  assert.deepEqual(CUTS.map(cutWords), ['more than half', '75% or more', '90% or more']);
 
   // The money network: payments under the floor and to oneself are left out; names are found by any of their words, largest first.
   const nodes = ['a', 'b', 'c', 'd', 'e', 'f'].map((id): GraphNode => ({ id, name: 'Name ' + id, kind: 'committee', ctype: '', code: '', funder_id: '', politician_id: '', member_id: id === 'd' || id === 'e' ? 'm1' : '', in: 0, out: id === 'e' ? 9 : 0, ends: '' }));
@@ -74,21 +74,5 @@ const both = { delegate: { member_key: 'H0212' }, senator: { member_key: 'S114' 
   for (const p of ['/../package.json', '/data/../../package.json', '/.env', '/data/.x.json', '//etc/passwd', '/a%2e%2e/b.json', '/trackva.db', '', '/data/'])
     assert.equal(staticFile(p), null, p);
 
-  // Address input and the member_key mapping.
-  assert.equal(checkAddress('  1000 Bank St,  Richmond, VA 23219 '), CAPITOL);
-  for (const a of [null, 5, '', 'abc', 'x'.repeat(201), '1 Main St <script>', '1 Main St\x00']) assert.equal(checkAddress(a), null);
-  assert.deepEqual([lisId('H0212'), lisId('S114'), lisId('X1'), lisId('__proto__')], ['H0212', 'S0114', '', '']);
-
-  // Lookup outcomes, with stubbed upstreams.
-  const never = async () => { throw new Error('must not be called'); };
-  assert.equal((await lookup('<bad>', roster, never))[0], 400);
-  const down = await lookup(CAPITOL, roster, async () => { throw new Error('down'); });
-  assert.equal(down[0], 502);
-  assert.ok('error' in down[1] && down[1].error.includes('Census') && !down[1].error.includes('Bank'));
-  assert.deepEqual(await lookup(CAPITOL, roster, upstream('VA', both)), [200, { delegate: roster.H0212, senator: roster.S0114 }]);
-  assert.equal((await lookup(CAPITOL, roster, upstream('MD', both)))[0], 404);
-  assert.equal((await lookup(CAPITOL, roster, upstream('VA', {})))[0], 502);
-  assert.equal((await lookup(CAPITOL, roster, upstream('VA', { delegate: { member_key: 'H9999' }, senator: { member_key: 'S114' } })))[0], 404);
-  assert.equal((await lookup(CAPITOL, roster, async () => ({ result: { addressMatches: [] } })))[0], 404);
   console.log('all server checks pass');
 })();

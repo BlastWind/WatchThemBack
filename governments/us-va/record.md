@@ -18,7 +18,6 @@ Governor, Lieutenant Governor, Attorney General, Senator (40 districts), Delegat
 | Pictures of other politicians; logos of organisations | the statewide offices' own pages, Wikipedia and Wikimedia Commons (free licences only), organisations' own home pages | `fetch/pictures.py` | public pages; `data/pictures/us-va/METHOD.md` |
 | Contributions (Schedule A), payments (Schedule D), reports | Department of Elections bulk folder, https://apps.elections.virginia.gov/SBE_CSV/CF/ | `fetch/money_fetch.py` (the host's robots.txt disallows every agent; allowed as files the Department publishes for download, AGENTS.md, 2026-12-20) | public; files hold street addresses, phones and emails, which are never read into the tables |
 | Election results: every candidate, votes, winner (2023 onward) | Department of Elections results site, https://enr.elections.virginia.gov/results/public/virginia | `fetch/results_fetch.py` | public; no robots.txt (see data/samples/11_results/SOURCES.md) |
-| Address to district | U.S. Census geocoder, Virginia's Who's My Legislator | `app/src/lookup.ts`, at the reader's request | public, no key |
 | The law naming the elected offices | https://law.lis.virginia.gov (approved 2026-12-20) | not fetched yet | public |
 | News | the eight sites approved 2026-12-20 (plan.md) and any public site since | not fetched yet | Virginia Mercury and VPM bar AI crawlers by name in robots.txt, which the user ruled a refusal (2026-12-20): not fetched |
 

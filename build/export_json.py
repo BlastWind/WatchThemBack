@@ -309,9 +309,6 @@ def export():
     write("topics.json", index)
     write("members.json", members)
     write("directions.json", api_directions(con, {}))
-    # For the address lookup: LIS member id to the member's permanent id and current name.
-    write("roster.json", {r["lis_id"]: {"id": r["id"], "name": r["name"]}
-                          for r in con.execute(MEMBER_SQL.replace("m.id,", "m.id, m.lis_id,", 1))})
     for kind, rows, make in (("topic", topics, api_topic), ("member", members, api_member)):
         for r in rows:
             assert SAFE_ID.fullmatch(r["id"]), r["id"]

@@ -14,6 +14,11 @@ D = build_lab.D
 load = build_lab.load
 
 
+# How much of a party must vote one way before a vote against it counts as a break. The reader picks one (Settings);
+# app/src/v3settings.ts has the same list in the same order. 0.5 is "more than half": a tie has no side.
+CUTS = (0.5, 0.75, 0.9)
+
+
 def party_side(split):
     """'Y' or 'N': how most of a party's voting members voted; None on a tie or with no votes."""
     y, n = split
@@ -21,8 +26,8 @@ def party_side(split):
 
 
 def member_record(page):
-    """Final passage votes of one member, each bill once in each chamber they sat in: how many could be compared with the party, and the breaks."""
-    party, seen, compared, breaks, topics = page['member']['party'], set(), 0, [], []
+    """Final passage votes of one member, each bill once in each chamber they sat in: for each of CUTS how many could be compared with the party and how many broke with it; and every break at the lowest cut."""
+    party, seen, counts, breaks, topics = page['member']['party'], set(), [[0, 0] for _ in CUTS], [], []
     for t in page['topics']:
         a = sum(1 for b in t['bills'] if b.get('toward') == 'A')
         b_ = sum(1 for b in t['bills'] if b.get('toward') == 'B')
@@ -36,11 +41,15 @@ def member_record(page):
             side = party_side(tally['by_party'][party])
             if not side:
                 continue
-            compared += 1
+            split = tally['by_party'][party]
+            for count, cut in zip(counts, CUTS):
+                if max(split) >= cut * sum(split):
+                    count[0] += 1
+                    count[1] += side != b['vote']
             if side != b['vote']:
                 breaks.append({'number': b['number'], 'body': tally['body'], 'lis_url': b['lis_url'], 'roll_url': tally['lis_url'], 'date': tally['date'], 'vote': b['vote'],
                                'by_party': tally['by_party'], 'yeas': tally['yeas'], 'nays': tally['nays'], 'topic': t['id'], 'reason': b['reason']})
-    return compared, breaks, topics
+    return counts, breaks, topics
 
 
 def build():
@@ -52,8 +61,8 @@ def build():
     for m in lab['members']:
         if m['id'] in left:
             m['left'] = True
-        compared, breaks, topics = member_record(load('member', m['id'] + '.json'))
-        m['compared'], m['breaks'] = compared, len(breaks)
+        m['cuts'], breaks, topics = member_record(load('member', m['id'] + '.json'))
+        assert m['cuts'][0][1] == len(breaks)
         json.dump({'breaks': breaks, 'topics': topics}, open(os.path.join(out, m['id'] + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
     index = {m['id']: i for i, m in enumerate(lab['members'])}
     funders = []
@@ -76,9 +85,10 @@ def build():
 if __name__ == '__main__':
     assert party_side([61, 0]) == 'Y' and party_side([4, 18]) == 'N' and party_side([3, 3]) is None
     site, bills = build()
-    assert all(0 <= m['breaks'] <= m['compared'] for m in site['members'])
+    assert all(0 <= broke <= of for m in site['members'] for of, broke in m['cuts'])
+    assert all(a[0] >= b[0] and a[1] >= b[1] for m in site['members'] for a, b in zip(m['cuts'], m['cuts'][1:]))  # a stricter cut never counts more
     for name, data in (('v2.json', site), ('v2-bills.json', bills)):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
-    ms = sorted(site['members'], key=lambda m: -m['breaks'] / max(1, m['compared']))
-    print(len(site['funders']), 'funders,', len(bills), 'bills; most breaks:', [(m['name'], m['party'], m['breaks'], m['compared']) for m in ms[:4]])
+    ms = sorted(site['members'], key=lambda m: -m['cuts'][1][1] / max(1, m['cuts'][1][0]))
+    print(len(site['funders']), 'funders,', len(bills), 'bills; most breaks:', [(m['name'], m['party'], *m['cuts'][1]) for m in ms[:4]])

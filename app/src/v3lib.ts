@@ -3,6 +3,7 @@
 
 // ---- DOM: every string reaches the page as a text node, never as markup ----
 import { slot, type PackIndexDTO } from './v3pack.js';
+import { CUTS, prefs } from './v3settings.js';
 export type Kid = Node | string | number | null | false | undefined | Kid[];
 export type Attrs = Record<string, unknown> | null;
 export const flat = (k: Kid): (Node | string)[] => Array.isArray(k) ? k.flatMap(flat) : k == null || k === false ? [] : [typeof k === 'number' ? String(k) : k];
@@ -25,7 +26,8 @@ export type Split = Record<string, [number, number]>;
 export interface Dir { id: string; name: string; side_1: string; side_2: string }
 /** `left`: sat in the session but holds the seat no longer. */
 export interface Member { left?: boolean; id: string; body: Body; party: string; district: string; name: string; photo: string | null; dirs: [number, number][];
-  raised: number | null; kinds: [number, number, number] | null; top: [string, string, number][]; compared: number; breaks: number }
+  raised: number | null; kinds: [number, number, number] | null; top: [string, string, number][]; /** For each of CUTS: final votes that could be compared with the party, and votes against it. */ cuts: [of: number, broke: number][];
+  /** Those two at the cut-off now in force (countBreaks). */ compared: number; breaks: number }
 export type FunderRow = [id: string, name: string, kind: string, total: number, members: number, toD: number];
 export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; /** One person who held two ids: the old id, and the one their page is under now. */ joined: Record<string, string>; period: { from: string; to: string } }
 export interface TopicCard { id: string; question: string; end_a: string; end_b: string; subject_ids: string[]; parent_id: string | null; bills: Record<string, number>; contested: Record<string, number> }
@@ -44,7 +46,7 @@ export type Committees = Record<string, [name: string, body: Body, parent: strin
 export interface FunderPage { id: string; name: string; kind: string; industry: { id: string; name: string; behind: string; source: string } | null; about?: { text: string; source: string; decided_by: string } | null; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 export type View = { title: string; body: Kid; wide?: boolean };
 /** One government the site has data for (static/governments.json). */
-export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; lookup: boolean; download: string }
+export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; download: string }
 
 /** A picture that does not come from the legislature's member list (v3-pictures.json): a politician's portrait or an organisation's own logo.
  *  `credit` and `licence` are blank for a logo. */
@@ -69,6 +71,8 @@ export async function entry<X>(folder: 'network/node' | 'funder' | 'v3/bill' | '
   return all[id];
 }
 const ENOUGH = 10; // a direction is shown only when the median member has this many counted votes on it
+/** Set every member's votes compared and breaks to the cut-off the reader chose. */
+export function countBreaks(): void { const i = CUTS.indexOf(prefs.now.cut); for (const m of db.site?.members || []) [m.compared, m.breaks] = m.cuts[i]; }
 let loading = { gov: '', done: Promise.resolve() };
 /** Make `gov` the government in view and load its summary files; a no-op when it already is. */
 export function load(gov: string): Promise<void> {
@@ -77,6 +81,7 @@ export function load(gov: string): Promise<void> {
   const done = Promise.all([get<Site>('v2'), get<Topics>('topics'), get<Meta>('meta'), get<BillRow[]>('v3-bills'), get<Record<string, PictureDTO>>('v3-pictures').catch(() => ({}))]).then(([site, topics, meta, bills, pictures]) => {
     if (here.gov !== gov) return; // another government was opened while this one loaded
     Object.assign(db, { site, topics, meta, bills, pictures });
+    countBreaks();
     db.member = new Map(site.members.map(m => [m.id, m])); db.topic = new Map(topics.topics.map(t => [t.id, t])); db.bill = new Map(bills.map(b => [b[0], b]));
     db.usable = site.directions.map((_, d) => median(site.members.map(m => m.dirs[d][0] + m.dirs[d][1])) >= ENOUGH);
   });
@@ -128,6 +133,7 @@ const ICONS: Record<string, string> = {
   ext: 'M9 2.5h4.5V7h-1.4V4.9L7.7 9.3l-1-1 4.4-4.4H9V2.5ZM3.5 4h3v1.4H4.9v5.7h5.7V9.5H12v3H3.5V4Z',
   star: 'M8 1.2l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.9l-4.2 2.3.8-4.7-3.4-3.3 4.7-.7L8 1.2Z',
   down: 'M7.3 2h1.4v6.6l2.4-2.4 1 1L8 11.3 3.9 7.2l1-1 2.4 2.4V2ZM3 12.6h10V14H3v-1.4Z',
+  sliders: 'M2 4h5v1.4H2V4Zm9 0h3v1.4h-3V4ZM8 2.7h2v4H8v-4ZM2 10.6h2V12H2v-1.4Zm6 0h6V12H8v-1.4ZM5 9.3h2v4H5v-4Z',
   search: 'M7 2.5a4.5 4.5 0 0 1 3.6 7.2l3 3-1 1-3-3A4.5 4.5 0 1 1 7 2.5Zm0 1.4a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Z',
 };
 export const icon = (name: string): SVGElement => s('svg', { class: 'ic', viewBox: '0 0 16 16', 'aria-hidden': 'true' }, s('path', { d: ICONS[name], 'fill-rule': 'evenodd' }));

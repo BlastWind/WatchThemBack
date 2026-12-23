@@ -196,7 +196,7 @@ assert server.api_topic(server.db(), {"id": "nope' OR 1=1"}) is None
 # The exported files are what the functions above return.
 data = server.OUT
 assert json.loads((data / "topic/T01.json").read_text()) == server.plain(server.api_topic(server.db(), {"id": "T01"}))
-assert len(list((data / "member").iterdir())) == one("SELECT COUNT(*) FROM member") == len(json.loads((data / "roster.json").read_text()))
+assert len(list((data / "member").iterdir())) == one("SELECT COUNT(*) FROM member")
 print(f"all checks pass ({printed} roll calls with a printed tally compared)")
 
 # The party split shown beside each tally adds up to the tally (it is counted from the same named votes).

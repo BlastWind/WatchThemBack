@@ -3,10 +3,11 @@
 // Wording stays neutral: what was voted, what was given, never why.
 import { h, flat, likeness, photoCredit, db, get, entry, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, tallyBar, bar, track, statePill, tone, label, billRow,
-  tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
+  countBreaks, tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
 import { money as moneyWeb } from './v3money.js';
 import { latest, politiciansOf, standing, statewideNow, type Run, type SeatDTO, type Standing } from './v3people.js';
+import { prefs, readSettings, cutWords, CUTS, CLOSE, DEFAULTS, type Settings } from './v3settings.js';
 import { readStars, toggleStar, addList, toggleInList, dropList, listName, type Stars } from './v3stars.js';
 
 type Cell = 'A' | 'B' | 'y' | 'n' | '-' | '';
@@ -19,9 +20,9 @@ interface MemberVotes { breaks: Break[]; topics: [id: string, a: number, b: numb
 interface Money { total_raised: number; contributions: number; committees: { name: string }[]; by_kind: Record<'individuals' | 'businesses_and_organisations' | 'political_committees', { total: number }>; top_funders: { id: string; name: string; kind: string; industry?: string; total: number; gifts: number }[];
   spent?: { total: number; payments: number; to_committees: number; by_category: { id: string; name: string; total: number; payments: number }[]; top_payees: { name: string; total: number; payments: number; committee: string; purposes: string[] }[] } }
 type Days = Record<string, [date: string, cast: number, missed: number][]>;
-interface Pin { delegate: { id: string; name: string }; senator: { id: string; name: string } }
 
-const readPin = (): Pin | null => { try { const p = JSON.parse(localStorage.getItem('trackva-pin') || 'null'); return p?.delegate?.id && p?.senator?.id ? p : null; } catch { return null; } };
+
+
 const crumbs = (...path: [text: string, href?: string][]): HTMLElement => h('nav', { class: 'crumbs', 'aria-label': 'You are here' }, path.map(([text, href], i) => [i ? h('span', { 'aria-hidden': 'true' }, '/') : null, h(href ? 'a' : 'b', { href, title: text }, text)]));
 /** The subject and topic the reader last came through. One topic can be in several subjects, and one bill on several topics. */
 const came = { subject: '', topic: '' };
@@ -118,14 +119,14 @@ function calendar(days: [string, number, number][]): Kid {
 async function member(id: string, tab: string): Promise<View> {
   const m = db.member.get(id);
   if (!m) throw new Error('No member with that id.');
-  const pin = readPin(), mine = pin && (pin.delegate.id === id || pin.senator.id === id), own = partyWord(m.party) + 's';
+  const own = partyWord(m.party) + 's', agreed = cutWords(prefs.now.cut);
   const [d, coms, seatsRun] = await Promise.all([entry<MemberVotes>('v2/member', m.id), get<Committees>('v3-committees'), loadSeats()]), ran = politiciansOf(seatsRun).find(p => p.member === m.id), introduced = db.bills.filter(b => b[4] === m.id);
   const seats = Object.entries(coms).filter(([, c]) => c[3].includes(m.id)), subsOf = (id: string): string[] => seats.filter(([, c]) => c[2] === id).map(([, c]) => c[0]);
   const col = h('aside', { class: 'pcol' }, face(m, { link: false }),
-    photoCredit(m), h('h1', { tabindex: -1 }, m.name), h('p', { class: 'lede' }, (m.left ? 'Former ' + ROLE[m.body].toLowerCase() : ROLE[m.body]) + ' for district ' + m.district), h('p', null, partyChip(m), mine ? label('Your ' + ROLE[m.body].toLowerCase()) : null),
+    photoCredit(m), h('h1', { tabindex: -1 }, m.name), h('p', { class: 'lede' }, (m.left ? 'Former ' + ROLE[m.body].toLowerCase() : ROLE[m.body]) + ' for district ' + m.district), h('p', null, partyChip(m)),
     h('dl', { class: 'facts' },
       h('div', null, h('dt', null, 'Raised since ' + db.site.period.from.slice(0, 4)), h('dd', { class: 'mono' }, m.raised == null ? 'Not found' : usd(m.raised))),
-      h('div', null, h('dt', null, 'Voted with most ' + own), h('dd', { class: 'mono' }, m.compared ? pct(1 - m.breaks / m.compared) : 'No votes')),
+      h('div', null, h('dt', null, 'Voted with ' + own + ' when ' + agreed + ' agreed'), h('dd', { class: 'mono' }, m.compared ? withParty(m) : 'No votes')),
       h('div', null, h('dt', null, 'Bills introduced'), h('dd', { class: 'mono' }, introduced.length))),
     seats.length ? h('section', null, h('h2', null, 'Committees'), h('ul', { class: 'plain' }, seats.filter(([, c]) => !c[2]).map(([id, c]) =>
       h('li', null, c[0], subsOf(id).length ? h('small', null, ' · subcommittees: ' + subsOf(id).join(', ')) : null))),
@@ -155,14 +156,14 @@ async function member(id: string, tab: string): Promise<View> {
   const breaks = (): Kid => {
     // The loneliest votes first: the fewer of their own party voted the same way, the higher.
     const mates = (b: Break): number => (b.by_party[m.party] || [0, 0])[b.vote === 'Y' ? 0 : 1];
-    const rows = [...d.breaks].sort((a, b) => mates(a) - mates(b)).map(b => {
+    const rows = d.breaks.filter(b => { const split = b.by_party[m.party]; return Math.max(...split) >= prefs.now.cut * (split[0] + split[1]); }).sort((a, b) => mates(a) - mates(b)).map(b => {
       const [y, n] = b.by_party[m.party], t = db.topic.get(b.topic);
       return h('li', null, h('p', null, label('Voted ' + (b.vote === 'Y' ? 'yes' : 'no'), undefined, b.vote === 'Y' ? 'yes' : 'no'), ' ', link(billHref(b.number), h('b', null, b.number)), ' ', b.reason),
         h('small', null, 'Most ' + own + ' voted ' + (b.vote === 'Y' ? 'no' : 'yes') + ' (' + y + '–' + n + '). ', t ? ['Topic: ', link(topicHref(t.id), t.question), '.'] : null),
         h('a', { class: 'tally', href: b.roll_url, rel: 'noopener', title: 'Roll call on LIS' }, h('span', { class: 'mono' }, b.body + ' ' + b.yeas + '–' + b.nays), tallyBar(b)));
     });
-    return [box(h('b', null, m.breaks ? 'Broke with most ' + own + ' ' + times(m.breaks) : 'Never broke with most ' + own),
-      h('p', { class: 'sub' }, m.compared ? 'Out of ' + plural(m.compared, 'final vote') + ' where most of the party voted one way.' + (m.breaks ? ' The loneliest votes come first.' : '') : 'No final votes on record this session.'),
+    return [box(h('b', null, m.breaks ? 'Broke with ' + own + ' ' + times(m.breaks) : 'Never broke with ' + own),
+      h('p', { class: 'sub' }, m.compared ? 'Out of ' + plural(m.compared, 'final vote') + ' where ' + agreed + ' of the party voted one way. You can change that share in Settings.' + (m.breaks ? ' The loneliest votes come first.' : '') : 'No final votes on record this session.'),
       rows.length ? h('ul', { class: 'list' }, fold(rows, 12, 'votes')) : null), sourceVotes()];
   };
   const money = async (): Promise<Kid> => {
@@ -219,26 +220,28 @@ function everyone(seats: SeatDTO[]): Listed[] {
 const partyText = (party: string): string => party ? partyWord(party) : 'No party given';
 /** The colour class of a party: only the two large ones have a colour of their own. */
 const ringOf = (party: string): string => ' p' + (/^[DR]$/.test(party) ? party : 'I');
+/** How often a member voted with the party; never rounded up to 100% for somebody who broke with it. */
+const withParty = (m: Member): string => m.breaks && m.breaks / m.compared < 0.005 ? 'over 99%' : pct(1 - m.breaks / m.compared);
 const politicianCard = (p: Listed): HTMLElement => h('a', { class: 'card', href: p.m ? memberHref(p.m) : politicianHref(p.id), 'data-text': p.name + ' ' + partyText(p.party) + ' ' + p.line + ' ' + p.seat },
   p.m ? face(p.m, { link: false }) : h('span', { class: 'face' + ringOf(p.party), role: 'img', 'aria-label': p.name }, likeness(p)), h('span', null, h('b', null, p.name), h('small', null, partyText(p.party) + ' · ' + p.line)),
-  h('span', { class: 'stats mono' }, h('span', null, p.raised == null ? 'no money matched' : usdK(p.raised)), p.m?.compared ? h('span', null, pct(1 - p.m.breaks / p.m.compared) + ' with party') : null));
+  h('span', { class: 'stats mono' }, h('span', null, p.raised == null ? 'no money matched' : usdK(p.raised)), p.m?.compared ? h('span', null, withParty(p.m) + ' with party') : null));
 const peopleState = { show: 'office' as 'office' | 'lost' | 'all', sort: 'raised', seat: 'All' as 'All' | Listed['seat'] };
 async function politicians(): Promise<View> {
-  const st = peopleState, all = everyone(await loadSeats()), pin = readPin(), mine = pin ? all.filter(p => p.id === pin.delegate.id || p.id === pin.senator.id) : [];
+  const st = peopleState, all = everyone(await loadSeats());
   const last = (p: Listed): string => p.name.replace(/,.*$/, '').replace(/ (Jr|Sr|I{2,3}|IV)\.?$/i, '').split(' ').pop()!, share = (p: Listed): number => p.m?.compared ? p.m.breaks / p.m.compared : -1;
   const order: Record<string, (a: Listed, b: Listed) => number> = { name: (a, b) => last(a).localeCompare(last(b)) || a.name.localeCompare(b.name), raised: (a, b) => (b.raised || 0) - (a.raised || 0), breaks: (a, b) => share(b) - share(a) };
   const shown = all.filter(p => st.show === 'all' || p.now === st.show), cards = shown.filter(p => st.seat === 'All' || p.seat === st.seat).sort(order[st.sort]).map(politicianCard), n = (now: Standing): string => num(all.filter(p => p.now === now).length);
-  const lede = { office: 'Everyone in office now: the General Assembly and the statewide offices. To find your own two legislators, type your street address in the search box.',
+  const lede = { office: 'Everyone in office now: the General Assembly and the statewide offices.',
     lost: 'People who hold none of these offices and lost the latest election we have a result for.',
     all: 'Everyone in office, everyone defeated, and those who left office or opened a campaign committee with no result found by us.' }[st.show];
   return { title: 'Politicians', body: [
     pageHead('Politicians', lede),
-    mine.length ? box([h('b', null, 'Your legislators'), h('button', { type: 'button', class: 'btn', onclick: () => { localStorage.removeItem('trackva-pin'); route(); } }, 'Forget them')], h('div', { class: 'cards' }, mine.map(politicianCard))) : null,
     h('div', { class: 'toolbar' }, filterBox('Find a politician', () => cards),
       seg('Politicians shown', [['office', 'In office ' + n('office')], ['lost', 'Defeated ' + n('lost')], ['all', 'Everyone ' + num(all.length)]], st.show, v => { st.show = v; route(); }),
       seg('Office', [['All', 'All offices'], ['Statewide', 'Statewide'], ['House', 'House'], ['Senate', 'Senate']], st.seat, v => { st.seat = v; route(); }),
       seg('Order', [['raised', 'Most raised'], ['name', 'Last name'], ['breaks', 'Broke with party most']], st.sort, v => { st.sort = v; route(); })),
     cards.length ? h('div', { class: 'cards' }, cards) : h('p', { class: 'blank' }, 'Nobody here matches.'),
+    h('p', { class: 'source' }, '“With party” counts the final votes where ' + cutWords(prefs.now.cut) + ' of the member\'s party voted one way. You can change that share in Settings.'),
     st.show === 'office' ? null : h('p', { class: 'source' }, 'Results are the Department of Elections\' official results, 2023 onward; each person\'s page links to theirs. "Not on a ballot found by us" means a committee was opened but no ballot for that seat that year carries the name. Office, district and party come from the committee\'s reports. Somebody who filed under two slightly different names is listed twice until that is settled.')] };
 }
 const electionsView = (runs: Run[]): HTMLElement => h('ul', { class: 'list' }, runs.map(r => h('li', null,
@@ -292,7 +295,7 @@ async function topic(id: string): Promise<View> {
 const topicsState = { q: '', state: 'all' as 'all' | 'law' | 'not', origin: 'all' as 'all' | 'H' | 'S', open: new Set<string>() };
 const UNPLACED_NAME = 'Not on a topic yet';
 const UNPLACED: TopicCard = { id: 'unplaced', question: 'Bills we have not placed on a topic', end_a: '', end_b: '', subject_ids: ['unplaced'], parent_id: null, bills: {}, contested: {} };
-const splitVote = (v: [number, number] | null): boolean => !!v && v[0] + v[1] > 0 && Math.min(...v) >= 0.1 * (v[0] + v[1]); // the "contested" rule of build/export_json.py
+const splitVote = (v: [number, number] | null): boolean => !!v && v[0] + v[1] > 0 && Math.min(...v) >= prefs.now.close * (v[0] + v[1]);
 interface TopicHit { t: TopicCard; bills: BillRow[]; byBill: boolean }
 function topics(arg: string): View {
   const st = topicsState, on = new Map<string, BillRow[]>();
@@ -350,7 +353,7 @@ function topics(arg: string): View {
     render();
   };
   const law = db.bills.filter(b => b[3] === 'became law').length;
-  const panel = h('div', { class: 'slice' }, h('nav', { 'aria-label': 'Subjects' }, items.map(i => i.el)), h('div', { class: 'main' }, h('header', null, heading, count), list, sourceVotes(), sourceTopics()));
+  const panel = h('div', { class: 'slice' }, h('nav', { 'aria-label': 'Subjects' }, items.map(i => i.el)), h('div', { class: 'main' }, h('header', null, heading, count), list, h('p', { class: 'source' }, '“Split the chamber”: the losing side had at least ' + pct(prefs.now.close) + ' of the votes. You can change that share in Settings.'), sourceVotes(), sourceTopics()));
   render();
   return { title: 'Topics', body: [
     pageHead('Topics', num(db.topics.topics.length) + ' questions the ' + db.meta.session + ' voted on, and the ' + num(db.bills.length) + ' bills behind them. Open a topic to see its bills, or pick a subject to see fewer.'),
@@ -404,13 +407,12 @@ function governments(): View {
 }
 
 // ---- search ----
-const q = document.getElementById('q') as HTMLInputElement, results = document.getElementById('results')!, said = document.getElementById('said')!;
-type Hit = { href?: string; run?: () => void; kind: string; text: string; sub?: string };
+const q = document.getElementById('q') as HTMLInputElement, results = document.getElementById('results')!;
+type Hit = { href: string; kind: string; text: string; sub?: string };
 function find(text: string): Hit[] {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean), has = (t: string): boolean => words.every(w => t.toLowerCase().includes(w));
   if (!words.length) return [];
   const compact = text.toUpperCase().replace(/\s+/g, ''), hits: Hit[] = [];
-  if (govs.find(g => g.id === here.gov)?.lookup && /^\d+\s+\S+.*\s\S+/.test(text.trim())) hits.push({ run: () => lookup(text), kind: 'Address', text: 'Find the legislators for ' + text.trim(), sub: 'Sent to the U.S. Census geocoder and Virginia\'s Who\'s My Legislator. Not saved.' });
   hits.push(...db.site.members.filter(m => has(m.name)).slice(0, 5).map(m => ({ href: memberHref(m), kind: ROLE[m.body], text: m.name, sub: partyWord(m.party) + ', district ' + m.district })));
   hits.push(...db.bills.filter(b => b[0] === compact).concat(db.bills.filter(b => b[0] !== compact && has(b[2])).slice(0, 3)).slice(0, 4).map(b => ({ href: billHref(b[0]), kind: 'Bill', text: billName(b[0]), sub: b[2] })));
   hits.push(...db.topics.topics.filter(t => has(t.question)).slice(0, 4).map(t => ({ href: topicHref(t.id), kind: 'Topic', text: t.question })));
@@ -421,19 +423,9 @@ function closeSearch(): void { results.hidden = true; q.value = ''; }
 function showResults(): void {
   const hits = find(q.value);
   results.hidden = !q.value.trim();
-  results.replaceChildren(...flat(hits.length ? hits.map(x => h('li', null, h(x.href ? 'a' : 'button', { href: x.href, type: x.href ? null : 'button', onclick: () => { closeSearch(); x.run?.(); } },
+  results.replaceChildren(...flat(hits.length ? hits.map(x => h('li', null, h('a', { href: x.href, onclick: closeSearch },
     h('small', null, x.kind), h('span', null, h('b', null, x.text), x.sub ? h('small', null, x.sub) : null))))
-    : h('li', { class: 'none' }, 'Nothing matches. Try a last name, a bill number like HB 19, a donor, or a street address with city.')));
-}
-async function lookup(address: string): Promise<void> {
-  said.textContent = 'Looking up that address…';
-  let got: { error?: string; delegate?: Pin['delegate']; senator?: Pin['senator'] };
-  try { got = await (await fetch('/api/lookup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ address }) })).json(); }
-  catch { got = { error: 'The lookup service could not be reached. Search for your legislator by name instead.' }; }
-  if (got.error || !got.delegate || !got.senator) { said.textContent = got.error || 'The lookup gave an answer we could not read. Search by name instead.'; return; }
-  localStorage.setItem('trackva-pin', JSON.stringify({ delegate: got.delegate, senator: got.senator })); // the two members only; the address is never stored
-  said.textContent = 'Found: ' + got.delegate.name + ' and ' + got.senator.name + '.';
-  if (location.hash === govHref('politicians')) route(); else location.hash = govHref('politicians');
+    : h('li', { class: 'none' }, 'Nothing matches. Try a last name, a bill number like HB 19, or a donor.')));
 }
 q.addEventListener('input', showResults);
 q.addEventListener('focus', () => { if (q.value.trim()) showResults(); });
@@ -448,6 +440,45 @@ document.addEventListener('click', e => { if (!(e.target as Element).closest('#s
 document.addEventListener('keydown', e => { // "/" jumps to the search box, as on most tools
   if (e.key === '/' && !/^(INPUT|SELECT|TEXTAREA)$/.test((e.target as Element).tagName)) { e.preventDefault(); q.focus(); }
 });
+
+// ---- settings ----
+const SETTINGS = 'trackva-settings';
+const applyTheme = (): void => { const t = prefs.now.theme; if (t === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t; };
+prefs.now = readSettings(localStorage.getItem(SETTINGS));
+applyTheme();
+localStorage.removeItem('trackva-pin'); // the two legislators an address search used to save; that search is gone
+function change(x: Partial<Settings>): void {
+  prefs.now = { ...prefs.now, ...x };
+  localStorage.setItem(SETTINGS, JSON.stringify(prefs.now));
+  applyTheme();
+  if (x.cut) countBreaks();
+  if (x.cut || x.close) route(); // the theme and the opening page change nothing that is drawn
+}
+/** The menu at the right end of the top bar. Built once the governments are known, and again when everything is cleared. */
+function settingsMenu(open = false): HTMLElement {
+  const row = <T extends string>(name: string, note: string, options: [T, string][], now: T, pick: (v: T) => void): HTMLElement => {
+    const el = seg<T>(name, options, now, v => { [...el.children].forEach((b, i) => b.setAttribute('aria-pressed', String(options[i][0] === v))); pick(v); });
+    return h('div', null, h('b', null, name), el, note ? h('small', null, note) : null);
+  };
+  const share = (x: number): [string, string] => [String(x), x === 0.5 ? 'Over half' : pct(x)], st = prefs.now;
+  const start = h('select', { 'aria-label': 'Open on', onchange: () => change({ start: start.value }) }, h('option', { value: '' }, 'List of governments'), govs.map(g => h('option', { value: g.id, selected: g.id === st.start }, g.name))) as HTMLSelectElement;
+  const clear = (): void => {
+    if (!confirm('Clear your stars, lists and settings from this browser?')) return;
+    for (const key of [STARS, SETTINGS]) localStorage.removeItem(key);
+    prefs.now = DEFAULTS; applyTheme(); countBreaks();
+    menu.replaceWith(settingsMenu(true)); route();
+  };
+  const menu = h('details', { id: 'settings', open, onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') { menu.removeAttribute('open'); menu.querySelector('summary')!.focus(); } } },
+    h('summary', { class: 'btn', title: 'Settings' }, icon('sliders'), h('span', null, 'Settings')),
+    h('div', { class: 'menu' },
+      row('Theme', '', [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']], st.theme, theme => change({ theme })),
+      row('Broke with party', 'How much of the party must vote the other way for a vote to count.', CUTS.map(share), String(st.cut), v => change({ cut: Number(v) as Settings['cut'] })),
+      row('Split the chamber', 'How many of the votes the losing side must have.', CLOSE.map(share), String(st.close), v => change({ close: Number(v) as Settings['close'] })),
+      h('div', null, h('b', null, 'Open on'), h('label', { class: 'pick' }, start)),
+      h('div', null, h('button', { type: 'button', class: 'btn', onclick: clear }, 'Clear my stars, lists and settings'), h('small', null, 'All of this is kept in this browser only.'))));
+  return menu;
+}
+document.addEventListener('click', e => { const m = document.getElementById('settings'); if (m && !m.contains(e.target as Node) && (e.target as Node).isConnected) m.removeAttribute('open'); });
 
 // ---- shell ----
 // Addresses: #/ lists the governments; #/<government>/<page>/<id>/<tab> is a page of one government.
@@ -498,5 +529,7 @@ async function route(): Promise<void> {
   };
   if ('startViewTransition' in document && !same && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap); else swap();
 }
-fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; addEventListener('hashchange', route); route(); },
+fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; where.after(settingsMenu());
+  if (/^#?\/?$/.test(location.hash) && govs.some(g => g.id === prefs.now.start)) history.replaceState(null, '', '#/' + prefs.now.start); // only on arrival: the brand still leads to the list
+  addEventListener('hashchange', route); route(); },
   () => app.replaceChildren(h('header', { class: 'head' }, h('h1', null, 'The list of governments could not be loaded.'), h('p', { class: 'lede' }, 'Reload the page to try again.'))));
