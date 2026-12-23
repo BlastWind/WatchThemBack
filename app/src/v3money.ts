@@ -281,7 +281,7 @@ export async function money(arg: string): Promise<View> {
   // -- the elements --
   const tags = h('div', { class: 'ntags', 'aria-hidden': 'true' }), // over every bubble
      field = h('div', { class: 'nfield' }), donors = h('section', { class: 'ndonors', 'aria-label': 'Donors' }, field);
-  const about = h('div', { class: 'nabout' }), status = h('p', { class: 'hide', role: 'status' }), panel = h('aside', { class: 'panel', 'aria-label': 'Profile', tabindex: -1, hidden: true });
+  const about = h('div', { class: 'nabout', hidden: true }), status = h('p', { class: 'hide', role: 'status' }), panel = h('aside', { class: 'panel', 'aria-label': 'Profile', tabindex: -1, hidden: true });
   const cells = new Map(people.map(p => [p.id, h('button', { type: 'button', class: 'nface p' + p.party, 'data-key': faceKey(p.id), 'aria-pressed': 'false', onclick: () => choose(faceKey(p.id)) }, portrait(p), h('small', null, ''))]));
   const parties = [...new Set(people.map(p => p.party))].sort(), lost = people.filter(p => placeOf(p) === 'Lost');
   const groups = [...(['Statewide', 'House', 'Senate'] as const).flatMap(body => parties.map(party => ({ body: body as Place, party, people: people.filter(p => placeOf(p) === body && p.party === party) }))), { body: 'Lost' as Place, party: '', people: lost }].filter(x => x.people.length)
@@ -317,7 +317,7 @@ export async function money(arg: string): Promise<View> {
       const best = from.sort((x, y) => y.to.get(p.id)! - x.to.get(p.id)!)[0];
       return { name: nameOf(p), text: `raised ${usdK(p.raised || 0)}. ` + (best ? `Largest donor: ${best.name}, ${usdK(best.to.get(p.id)!)}. The bubbles marked Gave paid them.` : 'None of the named donors gave to them.'), faces: null, bubbles: gave, word: 'Gave', entity: entityFor(p) };
     }
-    if (!b) return { name: lostToo ? 'Everyone here' : 'Everyone in office', text: `raised ${usdK(people.filter(x => lostToo || placeOf(x) !== 'Lost').reduce((a, x) => a + (x.raised || 0), 0))} ${since()}. Point at a donor to see who it paid.`, faces: null, bubbles: new Map(), word: 'Received', entity: null };
+    if (!b) return { name: '', text: '', faces: null, bubbles: new Map(), word: 'Received', entity: null };
     const own = new Set(b.group.map(d => d.id)), paid = addUp(b.group.flatMap(d => [...d.paid]).filter(([to]) => !own.has(to) && measured(givers.get(to)!.sums, by) > 0).map(([to, x]): [Key, Dollars] => [at(givers.get(to)!), x]));
     paid.delete(key);
     const one = b.group.length === 1 && key.startsWith('d:') ? b.group[0] : null;
@@ -351,6 +351,8 @@ export async function money(arg: string): Promise<View> {
       el.classList.toggle('glow', x != null); el.classList.toggle('gave', x != null && f.word === 'Gave'); if (x != null) el.style.setProperty('--g', (15 + 85 * Math.sqrt(x / strongest)).toFixed(0) + '%'); el.classList.toggle('me', k === key); el.classList.toggle('held', held.has(k)); if (b.does === 'pins') el.setAttribute('aria-pressed', String(k === pin));
       el.querySelector('small')!.textContent = usdK(b.amount);
     }
+    const at = circles.get(key); // the words lie over the bubbles, in the half away from the one pointed at
+    about.hidden = !f.name; about.classList.toggle('upper', !!at && at.y - donors.scrollTop > donors.clientHeight / 2);
     about.replaceChildren(h('p', null, h('b', null, f.name), ' ', f.text), h('div', { class: 'acts' }, f.entity && key === pin ? h('button', { type: 'button', class: 'btn primary', onclick: () => profile(f.entity!) }, 'Profile') : null, pin && key === pin ? h('button', { type: 'button', class: 'btn', onclick: () => choose('') }, 'Clear') : null));
     tags.replaceChildren(...[...drawn].flatMap(([k, b]) => {
       const x = f.bubbles.get(k), c = circles.get(k)!;
@@ -458,11 +460,11 @@ export async function money(arg: string): Promise<View> {
   const close = (): void => { turn++; panel.hidden = true; (elements.get(pin) || cells.get(pin.slice(2)))?.focus({ preventScroll: true }); };
 
   const keyAt = (e: Event): Key => (e.target as Element).closest<HTMLElement>('[data-key]')?.dataset.key || '';
-  const body = h('div', { class: 'money' }, h('header', { class: 'nhead' }, h('div', null, h('h1', { tabindex: -1 }, 'Money web'), h('p', { class: 'sub' }, 'Donors, and the politicians they gave to. Open a kind of donor to see who is in it.')),
-      nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (n) show(n.id, n.name); }),
+  const body = h('div', { class: 'money' }, h('header', { class: 'nhead' }, h('h1', { class: 'hide', tabindex: -1 }, 'Money web'),
       h('div', { class: 'nsize' }, h('span', { 'aria-hidden': 'true' }, 'Size by'), sizer.el),
+      nameBox('money-find', 'Find a donor or a politician', net, undefined, n => { if (n) show(n.id, n.name); }),
       h('p', { class: 'wkey' }, h('span', null, 'Money to Republicans'), h('i', { 'aria-hidden': 'true' }), h('span', null, 'to Democrats'), h('span', { class: 'none' }, h('i', { class: 'nplain', 'aria-hidden': 'true' }), 'none to politicians'))),
-    donors, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, about, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Show'), filter.el, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter.el)), wall), panel, status);
+    donors, about, h('section', { class: 'npeople', 'aria-label': 'Politicians' }, h('div', { class: 'nbar' }, h('div', { class: 'nsort' }, h('span', { 'aria-hidden': 'true' }, 'Show'), filter.el, h('span', { 'aria-hidden': 'true' }, 'Sort by'), sorter.el)), wall), panel, status);
   for (const pane of [field, wall]) {
     pane.addEventListener('pointerover', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet) aim(keyAt(e)); });
     pane.addEventListener('pointermove', e => { if ((e as PointerEvent).pointerType === 'mouse' && performance.now() > quiet && !hover) aim(keyAt(e)); });
@@ -484,7 +486,7 @@ export async function money(arg: string): Promise<View> {
     if (arg.startsWith(INDUSTRY) && !missing) { const id = arg.slice(INDUSTRY.length); shownKinds = Math.max(shownKinds, ranked.findIndex(k => k.id === id) + 1); draw(); choose(kindKey(id)); }
     paint();
     if (named) show(arg, named);
-    if (missing) about.prepend(h('p', null, 'That name has no place on this page, so here is everyone.'));
+    if (missing) { about.hidden = false; about.replaceChildren(h('p', null, 'That name has no place on this page, so here is everyone.')); }
   });
   watch.observe(donors); watch.observe(wall); // not the page: a profile opening beside them changes only these
   return { title: 'Money web', wide: true, body };
