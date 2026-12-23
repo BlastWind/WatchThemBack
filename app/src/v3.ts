@@ -222,7 +222,7 @@ const ringOf = (party: string): string => ' p' + (/^[DR]$/.test(party) ? party :
 const politicianCard = (p: Listed): HTMLElement => h('a', { class: 'card', href: p.m ? memberHref(p.m) : politicianHref(p.id), 'data-text': p.name + ' ' + partyText(p.party) + ' ' + p.line + ' ' + p.seat },
   p.m ? face(p.m, { link: false }) : h('span', { class: 'face' + ringOf(p.party), role: 'img', 'aria-label': p.name }, likeness(p)), h('span', null, h('b', null, p.name), h('small', null, partyText(p.party) + ' · ' + p.line)),
   h('span', { class: 'stats mono' }, h('span', null, p.raised == null ? 'no money matched' : usdK(p.raised)), p.m?.compared ? h('span', null, pct(1 - p.m.breaks / p.m.compared) + ' with party') : null));
-const peopleState = { show: 'office' as 'office' | 'lost' | 'all', sort: 'name', seat: 'All' as 'All' | Listed['seat'] };
+const peopleState = { show: 'office' as 'office' | 'lost' | 'all', sort: 'raised', seat: 'All' as 'All' | Listed['seat'] };
 async function politicians(): Promise<View> {
   const st = peopleState, all = everyone(await loadSeats()), pin = readPin(), mine = pin ? all.filter(p => p.id === pin.delegate.id || p.id === pin.senator.id) : [];
   const last = (p: Listed): string => p.name.replace(/,.*$/, '').replace(/ (Jr|Sr|I{2,3}|IV)\.?$/i, '').split(' ').pop()!, share = (p: Listed): number => p.m?.compared ? p.m.breaks / p.m.compared : -1;
@@ -237,7 +237,7 @@ async function politicians(): Promise<View> {
     h('div', { class: 'toolbar' }, filterBox('Find a politician', () => cards),
       seg('Politicians shown', [['office', 'In office ' + n('office')], ['lost', 'Defeated ' + n('lost')], ['all', 'Everyone ' + num(all.length)]], st.show, v => { st.show = v; route(); }),
       seg('Office', [['All', 'All offices'], ['Statewide', 'Statewide'], ['House', 'House'], ['Senate', 'Senate']], st.seat, v => { st.seat = v; route(); }),
-      seg('Order', [['name', 'Last name'], ['raised', 'Most raised'], ['breaks', 'Broke with party most']], st.sort, v => { st.sort = v; route(); })),
+      seg('Order', [['raised', 'Most raised'], ['name', 'Last name'], ['breaks', 'Broke with party most']], st.sort, v => { st.sort = v; route(); })),
     cards.length ? h('div', { class: 'cards' }, cards) : h('p', { class: 'blank' }, 'Nobody here matches.'),
     st.show === 'office' ? null : h('p', { class: 'source' }, 'Results are the Department of Elections\' official results, 2023 onward; each person\'s page links to theirs. "Not on a ballot found by us" means a committee was opened but no ballot for that seat that year carries the name. Office, district and party come from the committee\'s reports. Somebody who filed under two slightly different names is listed twice until that is settled.')] };
 }
@@ -299,7 +299,7 @@ function topics(arg: string): View {
   for (const b of db.bills) for (const id of b[6].length ? b[6] : [UNPLACED.id]) on.set(id, [...(on.get(id) || []), b]);
   const all = [...db.topics.topics, ...(on.has(UNPLACED.id) ? [UNPLACED] : [])];
   const subjects = [{ id: 'all', name: 'All subjects' }, ...db.topics.subjects, ...(on.has(UNPLACED.id) ? [{ id: UNPLACED.id, name: UNPLACED_NAME }] : [])];
-  let sub = arg || subjects[1].id, limit = 40;
+  let sub = arg || 'all', limit = 40;
   if (!subjects.some(x => x.id === sub)) throw new Error('no subject');
   const within = (t: TopicCard, id: string): boolean => id === 'all' || t.subject_ids.includes(id), nameOf = (id: string): string => subjects.find(x => x.id === id)!.name;
   const subjectHref = (id: string): string => govHref('topics/' + encodeURIComponent(id));
@@ -333,12 +333,13 @@ function topics(arg: string): View {
     e.preventDefault(); choose(x.id);
   } }, h('span', null, x.name), n) }; });
   const pick = h('select', { onchange: () => choose(pick.value) }, subjects.map(x => h('option', { value: x.id }, x.name))) as HTMLSelectElement;
+  const real = (xs: TopicHit[]): number => xs.filter(x => x.t !== UNPLACED).length; // the unplaced bills are listed like a topic but are not one
   const render = (): void => {
     const found = hits(), mine = found.filter(x => within(x.t, sub)), bills = new Set(mine.flatMap(x => x.bills));
-    for (const i of items) { const n = found.filter(x => within(x.t, i.id)).length; i.n.textContent = num(n); i.el.classList.toggle('none', !n); i.el.setAttribute('aria-current', String(i.id === sub)); }
+    for (const i of items) { const n = i.id === UNPLACED.id ? found.find(x => x.t === UNPLACED)?.bills.length || 0 : real(found.filter(x => within(x.t, i.id))); i.n.textContent = num(n); i.el.classList.toggle('none', !n); i.el.setAttribute('aria-current', String(i.id === sub)); }
     pick.value = came.subject = sub;
     heading.textContent = nameOf(sub);
-    count.textContent = plural(mine.length, 'topic') + ', ' + plural(bills.size, 'bill') + (mine.length > limit ? '. First ' + limit + ' topics shown.' : '');
+    count.textContent = (sub === UNPLACED.id ? '' : plural(real(mine), 'topic') + ', ') + plural(bills.size, 'bill') + (mine.length > limit ? '. First ' + limit + ' topics shown.' : '');
     list.replaceChildren(...flat([mine.slice(0, limit).map(topicRow), mine.length ? null : h('p', { class: 'blank' }, 'Nothing here matches. Try another subject, a bill number like HB 19, a word from a title, or a patron\'s last name.'),
       mine.length > limit ? h('p', { class: 'morerow' }, h('button', { type: 'button', class: 'btn', onclick: () => { limit += 60; render(); } }, 'Show more')) : null]));
   };
@@ -352,7 +353,7 @@ function topics(arg: string): View {
   const panel = h('div', { class: 'slice' }, h('nav', { 'aria-label': 'Subjects' }, items.map(i => i.el)), h('div', { class: 'main' }, h('header', null, heading, count), list, sourceVotes(), sourceTopics()));
   render();
   return { title: 'Topics', body: [
-    pageHead('Topics', num(db.topics.topics.length) + ' questions the ' + db.meta.session + ' voted on, and the ' + num(db.bills.length) + ' bills behind them. Pick a subject, then open a topic to see its bills.'),
+    pageHead('Topics', num(db.topics.topics.length) + ' questions the ' + db.meta.session + ' voted on, and the ' + num(db.bills.length) + ' bills behind them. Open a topic to see its bills, or pick a subject to see fewer.'),
     h('div', { class: 'toolbar' },
       h('label', { class: 'filter grow' }, icon('search'), h('span', { class: 'hide' }, 'Find a topic or bill'), h('input', { type: 'search', value: st.q, placeholder: 'Find a topic, or a bill by number, title or patron', oninput: search })),
       h('label', { class: 'pick narrow' }, h('span', { class: 'hide' }, 'Subject'), pick),
