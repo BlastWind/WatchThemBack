@@ -6,7 +6,7 @@ funder-24c9c3398d,law-lobbying,business,,two raters agreeing,data/money/industry
 funder-ec447107a0,finance-insurance,business,services company of Capital One,two raters agreeing,data/money/industry/described.csv,https://www.fdic.gov/resolutions/2025-capital-one-interim-resolution-plan-public-section.pdf
 funder-70d40591c2,labour-unions,union,,two raters agreeing,data/money/industry/described.csv,https://www.iaff.org/about-us/
 funder-ed916340b0,multi-issue,cause group,national group backing state legislative candidates,two raters agreeing,data/money/industry/described.csv,https://statesproject.org/eenq
-funder-4512007542,energy-utilities,business,"Reworld (formerly Covanta), waste-to-energy company",two raters agreeing,data/money/industry/described.csv,https://www.reworldwaste.com/what-we-do/waste-to-energy
+funder-4512007542,energy-utilities-environment,business,"Reworld (formerly Covanta), waste-to-energy company",two raters agreeing,data/money/industry/described.csv,https://www.reworldwaste.com/what-we-do/waste-to-energy
 funder-869d670af8,party-candidate,party or candidate group,PAC of the Republican State Leadership Committee,two raters agreeing,data/money/industry/described.csv,https://rslc.gop/rslc-pac-launches-six-figure-television-ad-campaign-in-targeted-virginia-house-districts/
 funder-cd9921e2cc,manufacturing,business,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Koch_Industries
 funder-baaea0ed15,multi-issue,cause group,"501(c)(4) arm of The Next 50, which backs next-generation Democratic candidates",two raters agreeing,data/money/industry/described.csv,https://thenext50.substack.com/p/a-vision-for-the-next-50-for-2026
@@ -14,11 +14,11 @@ funder-78927a8b6e,health,association,"PAC of the Medical Society of Virginia, th
 funder-ed61e8f34c,real-estate,business,"title insurer, subsidiary of First American Financial Corporation",two raters agreeing,data/money/industry/described.csv,https://www.firstam.com/company-history
 funder-6d74500802,guns,cause group,Everytown for Gun Safety's 501(c)(4) action fund,two raters agreeing,data/money/industry/described.csv,https://everytown.org/
 funder-52858515a3,multi-issue,cause group,,two raters agreeing,data/money/industry/described.csv,https://thenext50.substack.com/p/the-next-50s-2024-impact-report
-funder-d8a0b0aef5,environment-energy-policy,cause group,501(c)(4) nonprofit based in Washington state,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/843565108
-funder-80e4fb5bee,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://seia.org/directory/strata-solar-llc
+funder-d8a0b0aef5,energy-utilities-environment,cause group,501(c)(4) nonprofit based in Washington state,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/843565108
+funder-80e4fb5bee,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://seia.org/directory/strata-solar-llc
 funder-76d624c5fc,alcohol,business,Total Wine & More,two raters agreeing,data/money/industry/described.csv,https://lobbying.wi.gov/Who/PrincipalInformation/2025REG/Information/11465
-funder-592c96e050,energy-utilities,business,"Strata Clean Energy, solar and storage company",two raters agreeing,data/money/industry/described.csv,https://builtin.com/company/strata-clean-energy
-funder-0efdbead91,energy-utilities,business,Tenaska partnership owning a Virginia gas-fired power plant,two raters agreeing,data/money/industry/described.csv,https://www.tenaska.com/wp-content/uploads/2026/05/Virginia-Generating-Station.pdf
+funder-592c96e050,energy-utilities-environment,business,"Strata Clean Energy, solar and storage company",two raters agreeing,data/money/industry/described.csv,https://builtin.com/company/strata-clean-energy
+funder-0efdbead91,energy-utilities-environment,business,Tenaska partnership owning a Virginia gas-fired power plant,two raters agreeing,data/money/industry/described.csv,https://www.tenaska.com/wp-content/uploads/2026/05/Virginia-Generating-Station.pdf
 funder-fd87d0b8ec,defense-contracting,business,a defense technology company in Leesburg,two raters agreeing,data/money/industry/described.csv,https://craft.co/quantum-leap-research
 funder-5d4245d22a,party-candidate,party or candidate group,leadership PAC of Delegate Dan Helmer,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00890939/
 funder-26afc4a45d,finance-insurance,association,state PAC of the Virginia Credit Union League,two raters agreeing,data/money/industry/described.csv,https://www.vacul.org/advocate/vacupac
@@ -44,7 +44,7 @@ funder-96ba8fe411,party-candidate,party or candidate group,"PAC of Jay Jones, ca
 funder-c71c7f5b74,health,business,subsidiary of Merck & Co.,two raters agreeing,data/money/industry/described.csv,https://www.merck.com/media/company-fact-sheet/
 funder-9074565107,technology-media,business,"employee PAC of Motorola Solutions, Inc.",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Motorola_Solutions
 funder-bc45c7649f,gambling,business,casino developed by The Cordish Companies and Bruce Smith Enterprise,two raters agreeing,data/money/industry/described.csv,https://www.cordish.com/news/articles/20260123_livecasinovirginiaopening
-funder-6dbf91c362,energy-utilities,business,Northern Virginia Electric Cooperative,two raters agreeing,data/money/industry/described.csv,https://www.novec.com/About_NOVEC
+funder-6dbf91c362,energy-utilities-environment,business,Northern Virginia Electric Cooperative,two raters agreeing,data/money/industry/described.csv,https://www.novec.com/About_NOVEC
 funder-15568fc36e,tobacco-cannabis,business,US corporate services arm of Philip Morris International,two raters agreeing,data/money/industry/described.csv,https://lobbying.wi.gov/Who/PrincipalInformation/2025REG/Information/11080
 funder-63a7889355,law-lobbying,business,national law firm,two raters agreeing,data/money/industry/described.csv,https://nelsonmullins.com/firm
 funder-c252a32373,retail-hospitality,business,supermarket chain,two raters agreeing,data/money/industry/described.csv,https://corporate.publix.com/about-publix/company-overview/facts-figures
@@ -52,7 +52,7 @@ funder-f33c48385b,manufacturing,business,,two raters agreeing,data/money/industr
 funder-f53cfdbb57,defense-contracting,business,employee PAC of RTX Corporation,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00097568/
 funder-b7de4d1685,labour-unions,union,political action league of the SMART union,two raters agreeing,data/money/industry/described.csv,https://www.smart-union.org/get-involved/pal/
 funder-dc85ac86e7,law-lobbying,business,Richmond-based law firm,two raters agreeing,data/money/industry/described.csv,https://www.williamsmullen.com/offices/richmond-va
-funder-e0394685d0,environment-energy-policy,cause group,advocacy arm of the Chesapeake Climate Action Network,two raters agreeing,data/money/industry/described.csv,https://www.actionnetwork.org/groups/ccan
+funder-e0394685d0,energy-utilities-environment,cause group,advocacy arm of the Chesapeake Climate Action Network,two raters agreeing,data/money/industry/described.csv,https://www.actionnetwork.org/groups/ccan
 funder-142ef29c2b,tobacco-cannabis,business,PAC of Universal Leaf Tobacco Company,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/ab2e5008-b179-e111-bf23-984be103f032
 funder-124ac9e95e,gambling,business,"Caesars Entertainment, Inc.",two raters agreeing,data/money/industry/described.csv,https://newsroom.caesars.com/press-releases/press-release-details/2023/Danville-Casino-Future-Home-of-Caesars-is-Now-Open/default.aspx
 funder-59d38a0095,health,association,trade association of research-based drug companies,two raters agreeing,data/money/industry/described.csv,https://ballotpedia.org/Pharmaceutical_Research_and_Manufacturers_of_America_(PhRMA)
@@ -84,7 +84,7 @@ funder-03a49e0e97,multi-issue,cause group,"Vote Mama, a group backing mothers as
 funder-0e3b1d09b5,tobacco-cannabis,business,subsidiary of Altria Group,two raters agreeing,data/money/industry/described.csv,https://lobbying.wi.gov/Who/PrincipalInformation/2025REG/Information/11064
 funder-9f03f2fc22,transport-automotive,business,employee PAC of General Motors,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00076810/
 funder-335fab9075,agriculture-food,association,PAC of the Virginia Farm Bureau Federation,two raters agreeing,data/money/industry/described.csv,https://www.vafb.com/membership-at-work/farmers-in-action/vfbf-agpac
-funder-8cb0b3f516,environment-energy-policy,cause group,PAC of the Virginia League of Conservation Voters,two raters agreeing,data/money/industry/described.csv,https://valcv.org/virginia-lcv-pac-announces-seven-figure-field-program-for-statewide-ticket-legislative-and-statewide-endorsements-in-pursuit-of-a-2026-conservation-majority/
+funder-8cb0b3f516,energy-utilities-environment,cause group,PAC of the Virginia League of Conservation Voters,two raters agreeing,data/money/industry/described.csv,https://valcv.org/virginia-lcv-pac-announces-seven-figure-field-program-for-statewide-ticket-legislative-and-statewide-endorsements-in-pursuit-of-a-2026-conservation-majority/
 funder-f44e1f762e,construction,association,PAC of Virginia highway contractors (paving and road-building firms),two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/committees/137581/old-dominion-highway-contractors-assn
 funder-c584e9f23c,party-candidate,party or candidate group,"Virginia committee named for GOPAC, a Republican group",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/106490
 funder-5fffa10e8e,health,association,PAC of the Virginia Association of Nurse Anesthetists,two raters agreeing,data/money/industry/described.csv,https://donorbox.org/crna-pac
@@ -93,30 +93,30 @@ funder-7e8084a5cb,labour-unions,union,political committee of the Service Employe
 funder-4420212efe,party-candidate,party or candidate group,political committee of the Republican Governors Association,two raters agreeing,data/money/industry/described.csv,https://ballotpedia.org/Republican_Governors_Association
 funder-b7b64ad639,health,business,employee PAC of Acadia Healthcare,two raters agreeing,data/money/industry/described.csv,https://acadiahealthcare.com/about
 funder-a7358fed8e,labour-unions,union,PAC of the SMART union's Transportation Division (formerly UTU PAC),two raters agreeing,data/money/industry/described.csv,https://www.smart-union.org/get-involved/transportation-pac/
-funder-ec3d4857c4,energy-utilities,business,PAC of American Electric Power (Appalachian Power) and its employees,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/26fa1055-f183-e111-9bed-984be103f032
+funder-ec3d4857c4,energy-utilities-environment,business,PAC of American Electric Power (Appalachian Power) and its employees,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/26fa1055-f183-e111-9bed-984be103f032
 funder-a3e80fb9a2,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://www.capresults.net/governmentrelations
 funder-14140fe6b0,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://sunflowerstatejournal.com/lawsuit-pits-consultant-against-consultant/
 funder-e40fcedef8,health,association,PAC of the Virginia Optometric Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/f2c5424a-8c72-e111-86d3-984be103f032
 funder-050280f299,party-candidate,party or candidate group,campaign committee of state Senator L. Louise Lucas,two raters agreeing,data/money/industry/described.csv,https://apps.senate.virginia.gov/Senator/memberpage.php?id=S19
 funder-19dd5fb036,health,association,PAC of the Virginia Assisted Living Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/b12d6cf3-f783-e111-9bed-984be103f032
 funder-2ef7c7d213,health,business,"Maxim Healthcare Services, Inc.",two raters agreeing,data/money/industry/described.csv,https://www.maximhealthcare.com/about-us
-funder-ffdca2a0f9,energy-utilities,business,Mountain Valley Pipeline,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/351591
+funder-ffdca2a0f9,energy-utilities-environment,business,Mountain Valley Pipeline,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/351591
 funder-9ddc2248a5,finance-insurance,association,American Property Casualty Insurance Association,two raters agreeing,data/money/industry/described.csv,https://www.insurancebusinessmag.com/us/companies/american-property-casualty-insurance-association/587380/
 funder-ffd3516230,health,business,employee PAC of Pfizer Inc.,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00016683/?cycle=2022
 funder-dd09af0016,alcohol,business,,two raters agreeing,data/money/industry/described.csv,https://bbb.org/us/va/norton/category/food-manufacturer
 funder-9056d83413,alcohol,business,"Anheuser-Busch, the beer company",two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/anheuser-busch-to-invest-5-8m-to-expand-williamsburg-brewery/
 funder-aca221b7b8,labour-unions,union,PAC of the International Brotherhood of Electrical Workers,two raters agreeing,data/money/industry/described.csv,https://local3ibew.org/node/6038
 funder-f258b21d6f,labour-unions,union,political committee of the American Federation of Teachers,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00028860/
-funder-fb4750927e,environment-energy-policy,cause group,"Virginia PAC of EDF Action, the advocacy partner of Environmental Defense Fund",two raters agreeing,data/money/industry/described.csv,https://www.edfaction.org/about
+funder-fb4750927e,energy-utilities-environment,cause group,"Virginia PAC of EDF Action, the advocacy partner of Environmental Defense Fund",two raters agreeing,data/money/industry/described.csv,https://www.edfaction.org/about
 funder-6059d4ce70,labour-unions,union,political fund of AFSCME,two raters agreeing,data/money/industry/described.csv,https://cf.elections.virginia.gov/Printable/StatementOfOrganization/4627f888-ddc6-e111-b0b8-984be103f032/pdf/cfreports
 funder-f1539501a4,labour-unions,union,"steamfitters' union local for Virginia, Maryland and Washington, DC",two raters agreeing,data/money/industry/described.csv,https://marylandmatters.org/wp-content/uploads/2026/08/SF602_Data-Center_Official-Statement_.pdf
-funder-94eccc1069,environment-energy-policy,cause group,climate PAC founded by Jane Fonda,two raters agreeing,data/money/industry/described.csv,https://commondreams.org/news/2022/03/18/fonda-launches-climate-pac-break-big-oils-stranglehold-us-politicians
+funder-94eccc1069,energy-utilities-environment,cause group,climate PAC founded by Jane Fonda,two raters agreeing,data/money/industry/described.csv,https://commondreams.org/news/2022/03/18/fonda-launches-climate-pac-break-big-oils-stranglehold-us-politicians
 funder-bb63dbee14,transport-automotive,business,state political account of CSX Transportation,two raters agreeing,data/money/industry/described.csv,https://www.CSX.com/share/wwwcsx15/assets/File/About_Us/State_Facts/Virginia_StateFactSheet.pdf
 funder-6d184e8044,labour-unions,union,"United Association, plumbers' and pipefitters' union",two raters agreeing,data/money/industry/described.csv,https://ua.org/about/
 funder-a06cdf449e,health,business,,two raters agreeing,data/money/industry/described.csv,https://deltadentalva.com/about-us.html
 funder-22c93808fa,labour-unions,union,federal PAC of the National Education Association,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00003251/
 funder-b02166b49f,construction,association,PAC of the Richmond Area Municipal Contractors Association,two raters agreeing,data/money/industry/described.csv,https://cegltd.com/ramca-holds-fifth-annual-construction-rodeo-and-expo/67860
-funder-4f94c5e17c,environment-energy-policy,cause group,political arm of the Chesapeake Climate Action Network,two raters agreeing,data/money/industry/described.csv,https://ccanactionfund.org/about/mission/
+funder-4f94c5e17c,energy-utilities-environment,cause group,political arm of the Chesapeake Climate Action Network,two raters agreeing,data/money/industry/described.csv,https://ccanactionfund.org/about/mission/
 funder-5dc89c1c3e,health,association,PAC of the Virginia Association of Health Plans,two raters agreeing,data/money/industry/described.csv,https://vahp.glueup.com/org/vahp/about
 funder-73c1543447,health,business,U.S. arm of Novartis AG,two raters agreeing,data/money/industry/described.csv,https://www.novartis.com/us-en/about
 funder-ea1b5d6bcb,real-estate,association,Virginia Land Title Association,two raters agreeing,data/money/industry/described.csv,https://issuu.com/vlta/docs/examiner-22.1
@@ -126,23 +126,23 @@ funder-7149729486,agriculture-food,business,Suffolk-based peanut sheller,two rat
 funder-7a4ad7a40f,retail-hospitality,association,PAC of the Virginia Retail Federation,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/d4947735-5a7e-e111-9bed-984be103f032
 funder-f1a9f17bb5,labour-unions,union,Baltimore Washington Laborers' District Council of LiUNA,two raters agreeing,data/money/industry/described.csv,https://liunamidatlantic.org/news/story/baltimore-washington-laborers-district-council-announces-district-of-columbia-candidate-endorsements
 funder-9976b2693f,finance-insurance,business,,two raters agreeing,data/money/industry/described.csv,https://www.geico.com/about/corporate/at-a-glance/
-funder-6c252f8dc4,energy-utilities,association,PAC of the Virginia Petroleum and Convenience Marketers Association,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.com/wiki/Virginia_Petroleum_Convenience_and_Grocery_Association
+funder-6c252f8dc4,energy-utilities-environment,association,PAC of the Virginia Petroleum and Convenience Marketers Association,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.com/wiki/Virginia_Petroleum_Convenience_and_Grocery_Association
 funder-3124f94002,agriculture-food,association,PAC of the Virginia Poultry Federation,two raters agreeing,data/money/industry/described.csv,https://www.poultrytimes.com/virginia-poultry-federation-celebrates-100-years-of-service/
-funder-7033dc3e01,energy-utilities,association,trade association of Virginia's oil and natural gas industry,two raters agreeing,data/money/industry/described.csv,https://cardinalnews.org/?p=146484
+funder-7033dc3e01,energy-utilities-environment,association,trade association of Virginia's oil and natural gas industry,two raters agreeing,data/money/industry/described.csv,https://cardinalnews.org/?p=146484
 funder-f6f1556c1e,labour-unions,union,"political fund of the Virginia Professional Fire Fighters, the state IAFF affiliate",two raters agreeing,data/money/industry/described.csv,https://www.iaff.org/?p=3034
-funder-608eda99f5,energy-utilities,business,"CNX Resources, a natural gas producer",two raters agreeing,data/money/industry/described.csv,https://www.cnx.com/about-us/
+funder-608eda99f5,energy-utilities-environment,business,"CNX Resources, a natural gas producer",two raters agreeing,data/money/industry/described.csv,https://www.cnx.com/about-us/
 funder-f4ee640cfa,retail-hospitality,association,PAC of an association of Asian American convenience-store owners,two raters agreeing,data/money/industry/described.csv,https://cardinalnews.org/2024/04/03/skill-game-legislation-supports-the-american-dream/
 funder-bbd9392d83,labour-unions,union,"PAC of International Association of Fire Fighters Local 2068, Fairfax",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/469788
 funder-e18b98cef5,transport-automotive,business,Mercedes-Benz car dealership in Virginia Beach,two raters agreeing,data/money/industry/described.csv,https://www.edmunds.com/dealerships/all/virginia/virginiabeach/mercedesbenzofvirginiabeach/
 funder-484b1f3da5,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://www.builderonline.com/firms/stanley-martin-homes
-funder-560a9cb7c1,energy-utilities,business,Chesapeake Utilities Corporation,two raters agreeing,data/money/industry/described.csv,https://www.chpk.com/about
-funder-a6206fd979,energy-utilities,business,solar developer reported care of AES Renewable Holdings,two raters agreeing,data/money/industry/described.csv,https://www.pjm.com/pjmfiles/pub/planning/project-queues/TC2/PHASE_2/AG2-182/AG2-182_imp_PHASE_2.htm
+funder-560a9cb7c1,energy-utilities-environment,business,Chesapeake Utilities Corporation,two raters agreeing,data/money/industry/described.csv,https://www.chpk.com/about
+funder-a6206fd979,energy-utilities-environment,business,solar developer reported care of AES Renewable Holdings,two raters agreeing,data/money/industry/described.csv,https://www.pjm.com/pjmfiles/pub/planning/project-queues/TC2/PHASE_2/AG2-182/AG2-182_imp_PHASE_2.htm
 funder-631ad225fc,gambling,association,trade group of fantasy sports operators (Coalition for Fantasy Sports),two raters agreeing,data/money/industry/described.csv,https://www.saturdaydownsouth.com/sports/coalition-for-fantasy-sports-disagrees-with-virginia-attorney-generals-recent-opinion/
 funder-46227187ff,technology-media,business,"All Points Broadband, internet provider owned by Searchlight Capital Partners",two raters agreeing,data/money/industry/described.csv,https://searchlightcap.com/portfolio/all-points-broadband
 funder-6c9967393a,agriculture-food,business,,two raters agreeing,data/money/industry/described.csv,https://www.agweb.com/news/business/farmland/first-generation-virginia-farmers-path-success
 funder-ca473e9760,health,association,PAC of the Virginia Hospital & Healthcare Association,two raters agreeing,data/money/industry/described.csv,https://www.vhha.com/advocacy-general-assembly/
 funder-cee81db4d1,business-professional,association,PAC of the Commissioners of the Revenue Association of Virginia,two raters agreeing,data/money/industry/described.csv,https://www.vacomrev.com/get-involved/corpac
-funder-7633cd29b8,energy-utilities,association,PAC of the Metallurgical Coal Producers Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/6756f91e-f57f-e111-9bed-984be103f032
+funder-7633cd29b8,energy-utilities-environment,association,PAC of the Metallurgical Coal Producers Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/6756f91e-f57f-e111-9bed-984be103f032
 funder-b0f5ee854b,health,business,PAC of LifePoint hospitals in Virginia,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/d37ca8e9-5277-e111-86d3-984be103f032
 funder-6e2830e040,construction,business,,two raters agreeing,data/money/industry/described.csv,https://improve81.vdot.virginia.gov/news/bristol-district/roundabout-projects-coming-soon-in-smyth-county-and-abingdon.html
 funder-9f2d5a1c31,construction,business,,two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/blog/tag/s-b-ballard
@@ -153,7 +153,7 @@ funder-05b6600c08,gambling,business,The Cordish Companies and Bruce Smith Enterp
 funder-53c0f80a20,labour-unions,union,regional council of the carpenters' union,two raters agreeing,data/money/industry/described.csv,https://eascarpenters.org/
 funder-fd7d6304aa,health,association,"PAC of the Virginia Society of Anesthesiologists, its largest donor",two raters agreeing,data/money/industry/described.csv,https://www.vsahq.org/
 funder-498f9b411c,transport-automotive,association,"PAC of the Virginia Maritime Association, the port industry's trade association",two raters agreeing,data/money/industry/described.csv,https://vma.imiscloud.com/Web/About/Mission.aspx
-funder-a9d6b1a8af,energy-utilities,business,member-owned electric cooperative,two raters agreeing,data/money/industry/described.csv,https://www.novec.com/About_NOVEC
+funder-a9d6b1a8af,energy-utilities-environment,business,member-owned electric cooperative,two raters agreeing,data/money/industry/described.csv,https://www.novec.com/About_NOVEC
 funder-a7c4b8d8d4,gambling,association,trade association of the U.S. casino industry,two raters agreeing,data/money/industry/described.csv,https://americangaming.org/our-impact/
 funder-e61c4758d2,party-candidate,,Virginia General Assembly's Asian American and Pacific Islander Caucus,two raters agreeing,data/money/industry/described.csv,https://www.npr.org/local/305/2021/03/29/982279622/virginia-state-legislators-create-asian-american-and-pacific-islander-caucus
 funder-0ee4964d20,labour-unions,union,Virginia PAC of UFCW Local 400,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/416537
@@ -161,7 +161,7 @@ funder-39d8760368,party-candidate,party or candidate group,legislative caucus of
 funder-7914d5b172,guns,cause group,political action committee of the National Rifle Association,two raters agreeing,data/money/industry/described.csv,https://www.wikipedia.org/wiki/Political_Victory_Fund
 funder-50affdbe4a,party-candidate,party or candidate group,leadership PAC; politician not identified,two raters agreeing,data/money/industry/tag1/agreed.csv,name
 funder-1b9561f2dd,health,business,,two raters agreeing,data/money/industry/described.csv,https://incfact.com/company/treatmentcentersholdco-greenville-sc/
-funder-709d639b16,energy-utilities,business,"PAC of Virginia Natural Gas, a Southern Company Gas utility",two raters agreeing,data/money/industry/described.csv,https://virginianaturalgas.com/about-us
+funder-709d639b16,energy-utilities-environment,business,"PAC of Virginia Natural Gas, a Southern Company Gas utility",two raters agreeing,data/money/industry/described.csv,https://virginianaturalgas.com/about-us
 funder-bbf34841f7,labour-unions,union,political action committee of the International Brotherhood of Electrical Workers,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00027342/
 funder-5e71d4ac84,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://www.tailwind.com/?p=2236
 funder-0fb07d0cfb,real-estate,association,PAC of the Virginia Apartment Management Association,two raters agreeing,data/money/industry/described.csv,https://www.verticalrent.com/apartment-associations/va/virginia-apartment-management-association
@@ -175,8 +175,8 @@ funder-829c1e17ba,alcohol,association,PAC of the Virginia Wine Wholesalers Assoc
 funder-f66c427fad,retail-hospitality,business,restaurant group,two raters agreeing,data/money/industry/described.csv,https://northernvirginiamag.com/food-and-drink/2019/06/10/how-the-norton-family-built-a-northern-virginia-restaurant-empire/
 funder-811294564b,manufacturing,association,PAC of the Virginia Manufacturers Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/6594c8db-3982-e111-9bed-984be103f032
 funder-2035762271,transport-automotive,association,Virginia Automobile Dealers Association and its PAC,two raters agreeing,data/money/industry/described.csv,https://vada.com/pac
-funder-9309c5eb15,energy-utilities,business,"employee PAC of Washington Gas and SEMCO Energy, gas utilities owned by AltaGas",two raters agreeing,data/money/industry/described.csv,https://www.washingtongas.com/about
-funder-05ece5fa23,energy-utilities,business,natural gas pipeline company,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Mountain_Valley_Pipeline
+funder-9309c5eb15,energy-utilities-environment,business,"employee PAC of Washington Gas and SEMCO Energy, gas utilities owned by AltaGas",two raters agreeing,data/money/industry/described.csv,https://www.washingtongas.com/about
+funder-05ece5fa23,energy-utilities-environment,business,natural gas pipeline company,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Mountain_Valley_Pipeline
 funder-aa4189d451,health,business,therapeutic massage business in Virginia Beach,two raters agreeing,data/money/industry/described.csv,https://www.bbb.org/us/va/virginia-beach/profile/therapeutic-massage/fusion-therapeutics-llc-0583-90540291
 funder-58191ff98a,labour-unions,union,political account of UA Plumbers and Gasfitters Local 5,two raters agreeing,data/money/industry/described.csv,https://explore.skillup.org/all/training/plumbers-and-gasfitters-local-5-washington-dc/apprenticeship-training
 funder-0c2fdaaa1d,law-lobbying,business,lobbying firm in Virginia,two raters agreeing,data/money/industry/described.csv,https://online.pr/agency/principle-advantage-government-relations-group-llc-united-states
@@ -188,7 +188,7 @@ funder-4bf742f462,labour-unions,union,political action program of AFSCME (PEOPLE
 funder-c58d43d344,health,association,PAC of the Virginia Dental Association,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/527-explorer/orgs/541026787
 funder-ab00467bee,gambling,business,PAC of the backers of the Hard Rock casino in Bristol,two raters agreeing,data/money/industry/described.csv,https://ggbnews.com/article/virginia-casino-officials-form-pac
 funder-c1ca60013e,health,business,health plan of Sentara Health,two raters agreeing,data/money/industry/described.csv,https://www.sentarahealthplans.com/en/sentara-health-plans
-funder-f52889d1b1,energy-utilities,business,company PAC of Roanoke Gas Company,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/71b8ab53-d3e1-443e-99db-2e7898b4a3fb
+funder-f52889d1b1,energy-utilities-environment,business,company PAC of Roanoke Gas Company,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/71b8ab53-d3e1-443e-99db-2e7898b4a3fb
 funder-5158faf2c8,party-candidate,party or candidate group,Caucus of Black members of the Virginia General Assembly,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Virginia_Legislative_Black_Caucus
 funder-c1137206c8,labour-unions,union,property service workers' local of the Service Employees International Union,two raters agreeing,data/money/industry/described.csv,https://www.seiu32bj.org/about-us/
 funder-c94c4b3e76,party-candidate,party or candidate group,association of Democratic state attorneys general,two raters agreeing,data/money/industry/described.csv,https://dems.ag/about/
@@ -201,7 +201,7 @@ funder-f7d3dc8e90,transport-automotive,association,PAC of Virginia's independent
 funder-0d72d1d841,labour-unions,union,super PAC of the Communications Workers of America,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00488486/
 funder-ad5f645588,real-estate,association,PAC of the Virginia Manufactured and Modular Housing Association,two raters agreeing,data/money/industry/described.csv,https://www.mhvillage.com/StateAssociations/MHAssociation.php?Key=56
 funder-edd95830e9,business-professional,association,PAC of the Virginia Sheriffs' Association,two raters agreeing,data/money/industry/described.csv,https://vasheriff.org/?p=97
-funder-958e77c83d,environment-energy-policy,cause group,PAC of the Virginia League of Conservation Voters; largest giver the national League of Conservation Voters,two raters agreeing,data/money/industry/described.csv,https://www.idealist.org/en/nonprofit/d345fe95e5a54afe87d8e1aebe235a4b-virginia-league-of-conservation-voters-richmond
+funder-958e77c83d,energy-utilities-environment,cause group,PAC of the Virginia League of Conservation Voters; largest giver the national League of Conservation Voters,two raters agreeing,data/money/industry/described.csv,https://www.idealist.org/en/nonprofit/d345fe95e5a54afe87d8e1aebe235a4b-virginia-league-of-conservation-voters-richmond
 funder-307046befb,health,association,PAC of the Virginia Orthopaedic Society,two raters agreeing,data/money/industry/described.csv,https://www.tsnn.com/node/958276
 funder-fb405f6501,gambling,association,association of charitable gaming,two raters agreeing,data/money/industry/described.csv,https://vcgaonline.org/
 funder-04dc6a4e03,finance-insurance,association,PAC of the Virginia Society of CPAs,two raters agreeing,data/money/industry/described.csv,https://www.vscpa.com/vscpa-pac
@@ -212,7 +212,7 @@ funder-7e2259761a,party-candidate,party or candidate group,Democratic Attorneys 
 funder-53015744af,party-candidate,party or candidate group,Democratic Lieutenant Governors Association,two raters agreeing,data/money/industry/described.csv,https://demlgs.org/about/
 funder-2c95fea188,multi-issue,cause group,federal political committee backing Democratic candidates,two raters agreeing,data/money/industry/described.csv,https://insidepoliticalmoney.com/news/government-that-works-is-betting-on-democratic-reach-races-whos-funding-it/
 funder-34ff40ac34,party-candidate,party or candidate group,PAC of Governor Glenn Youngkin,two raters agreeing,data/money/industry/described.csv,https://www.axios.com/local/richmond/2023/07/19/glenn-youngkin-fundraising-virginia-republicans
-funder-968cd53ee1,environment-energy-policy,cause group,,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/814823798
+funder-968cd53ee1,energy-utilities-environment,cause group,,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/814823798
 funder-70beadaf1a,multi-issue,cause group,"PAC of VoteVets, a Democratic-aligned veterans group",two raters agreeing,data/money/industry/described.csv,https://votevets.org/about
 funder-cff88de829,health,business,PAC of HCA Healthcare's Virginia hospitals,two raters agreeing,data/money/industry/described.csv,https://www.vhi.org/Parent/profile.asp?id=240
 funder-3af8848402,labour-unions,union,carpenters' union in Virginia (Eastern Atlantic States Regional Council of Carpenters),two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/356418
@@ -241,7 +241,7 @@ funder-ad01f3378a,labour-unions,union,non-federal political fund of the National
 funder-44b66994ff,law-lobbying,business,state PAC of the law firm McGuireWoods,two raters agreeing,data/money/industry/described.csv,https://www.mcguirewoods.com/locations/richmond/
 funder-864a276e26,party-candidate,party or candidate group,leadership PAC of Attorney General Jay Jones,two raters agreeing,data/money/industry/described.csv,https://www.virginiascope.com/?p=7692
 funder-335c44ec74,gambling,business,"Accel Entertainment Gaming LLC, Illinois gaming-terminal operator",two raters agreeing,data/money/industry/described.csv,https://www.businesswire.com/news/home/20260804216922/en/
-funder-760cd232e6,environment-energy-policy,cause group,501(c)(4) nonprofit started by Advanced Energy United,two raters agreeing,data/money/industry/described.csv,https://www.offshoresource.com/business-wire/counterspark-launched-to-empower-americans-to-advocate-for-clean-energy-solutions
+funder-760cd232e6,energy-utilities-environment,cause group,501(c)(4) nonprofit started by Advanced Energy United,two raters agreeing,data/money/industry/described.csv,https://www.offshoresource.com/business-wire/counterspark-launched-to-empower-americans-to-advocate-for-clean-energy-solutions
 funder-4cb267304a,law-lobbying,business,law firm McGuireWoods and its state PAC,two raters agreeing,data/money/industry/described.csv,https://Www.wikipedia.org/wiki/McGuireWoods
 funder-dada8d7485,health,business,,two raters agreeing,data/money/industry/described.csv,https://www.careadvantageinc.com/
 funder-891c4e0576,law-lobbying,business,law firm with a government relations affiliate in Richmond,two raters agreeing,data/money/industry/described.csv,https://copublicstrategies.com/offices/virginia/
@@ -252,7 +252,7 @@ funder-93b8866421,technology-media,business,"employee PAC (DashPAC) of DoorDash,
 funder-db9e31512a,finance-insurance,association,PAC of The League of Credit Unions and its member credit unions,two raters agreeing,data/money/industry/described.csv,https://donorbox.org/vacupac
 funder-7c00a4bd96,finance-insurance,business,payments company,two raters agreeing,data/money/industry/described.csv,https://corporate.visa.com/en/about-visa.html
 funder-89c5bbfd2e,transport-automotive,business,"Transurban, toll-road operator",two raters agreeing,data/money/industry/described.csv,https://transurban.com/about-us
-funder-af072a192c,environment-energy-policy,cause group,"NRDC Action Fund, affiliate of the Natural Resources Defense Council",two raters agreeing,data/money/industry/described.csv,https://www.nrdcactionfund.org/about/
+funder-af072a192c,energy-utilities-environment,cause group,"NRDC Action Fund, affiliate of the Natural Resources Defense Council",two raters agreeing,data/money/industry/described.csv,https://www.nrdcactionfund.org/about/
 funder-6e78a45333,finance-insurance,business,online lender,two raters agreeing,data/money/industry/described.csv,https://www.preqin.com/data/profile/asset/enova-international--inc-/385343
 funder-040b9588ab,finance-insurance,association,PAC of the Virginia Bankers Association,two raters agreeing,data/money/industry/described.csv,https://www.vabankers.org/sites/main/files/file-attachments/2024bankerflyerandformnopayroll.pdf
 funder-cdee3123c7,transport-automotive,business,"car dealership group in Christiansburg, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.dealerrater.com/dealer/shelor-motor-mile-review-36106
@@ -264,13 +264,13 @@ funder-2f78ba33e6,transport-automotive,business,"PAC of CP&O LLC, a stevedoring 
 funder-22ab61f814,health,business,"CVS Health, the pharmacy and health insurance company",two raters agreeing,data/money/industry/described.csv,https://www.sec.gov/Archives/edgar/data/64803/000006480321000011/cvs-20201231.htm
 funder-502226ef29,health,business,for-profit division of the Virginia Hospital & Healthcare Association,two raters agreeing,data/money/industry/described.csv,https://www.vhha.com/pressroom/rebranded-vhha-solutions-offers-products-services-resources-to-support-health-care-organizations
 funder-80e460cfee,party-candidate,party or candidate group,PAC set up by former state Senator Dick Saslaw,two raters agreeing,data/money/industry/described.csv,https://cardinalnews.org/2025/07/01/saslaw-is-back-and-he-has-a-new-pac/
-funder-d91871e533,energy-utilities,business,natural gas pipeline company,two raters agreeing,data/money/industry/described.csv,https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/wmb-20251231.htm
+funder-d91871e533,energy-utilities-environment,business,natural gas pipeline company,two raters agreeing,data/money/industry/described.csv,https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/wmb-20251231.htm
 funder-3e4cc6cba6,alcohol,business,"Virginia wine and spirits wholesaler, part of Breakthru Beverage Group",two raters agreeing,data/money/industry/described.csv,https://www.unisco.com/importers/breakthru-beverage-virginia
 funder-0bf3a84edf,law-lobbying,business,national law firm with a large Richmond office,two raters agreeing,data/money/industry/described.csv,https://www.troutman.com/insights/troutman-pepper-officially-launches/
 funder-395c7336cd,gambling,business,skill-game and amusement-machine company,two raters agreeing,data/money/industry/described.csv,https://cdcgaming.com/brief/pennsylvania-skill-games-company-to-lay-off-81-workers-after-machines-become-illegal-statewide/
 funder-73d830e150,health,business,,two raters agreeing,data/money/industry/described.csv,https://mfa.net/about
 funder-16cb9d71f7,gambling,business,,two raters agreeing,data/money/industry/described.csv,https://www.prizepicks.com/helpcenter/vpn
-funder-cbf4d8c603,environment-energy-policy,cause group,"Climate Cabinet, a climate political organisation",two raters agreeing,data/money/industry/described.csv,https://www.prweb.com/releases/climate-cabinet-action-fund-announces-the-climate-cabinet-40--859282053.html
+funder-cbf4d8c603,energy-utilities-environment,cause group,"Climate Cabinet, a climate political organisation",two raters agreeing,data/money/industry/described.csv,https://www.prweb.com/releases/climate-cabinet-action-fund-announces-the-climate-cabinet-40--859282053.html
 funder-254b77d731,finance-insurance,business,Charlottesville asset management company,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/345527
 funder-5227a8a0ea,health,business,CareFirst BlueCross BlueShield,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/CareFirst
 funder-f08f5bceec,business-professional,business,"Fairfax, Virginia company in recycling",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/331450
@@ -289,11 +289,11 @@ funder-87d4b05df2,technology-media,business,PAC of AT&T,two raters agreeing,data
 funder-8cd83b2a11,labour-unions,union,PAC of the Communications Workers of America,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00002089/
 funder-0c38a8cb60,gambling,business,MGM Resorts International,two raters agreeing,data/money/industry/described.csv,https://patch.com/virginia/mclean/755k-spent-defeat-tysons-casino-referendum-bill-mgm-resorts
 funder-91455ef284,multi-issue,cause group,"Vote Save America PAC, started at Crooked Media",two raters agreeing,data/money/industry/described.csv,https://votesaveamerica.com/about
-funder-ec416c5e50,energy-utilities,business,"Energy Transfer, pipeline company",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Energy_Transfer_LP
+funder-ec416c5e50,energy-utilities-environment,business,"Energy Transfer, pipeline company",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Energy_Transfer_LP
 funder-3e4eccba35,construction,business,electrical and systems contractor,two raters agreeing,data/money/industry/described.csv,"https://en.wikipedia.org/wiki/M.C._Dean,_Inc."
 funder-81bd5f8a60,construction,business,,two raters agreeing,data/money/industry/described.csv,https://www.allanmyers.com/about/
 funder-95759d6ba1,labour-unions,union,political committee of the American Federation of Teachers,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/itemizer/committee/C00028860/2024/pac-donations
-funder-b5577cb649,energy-utilities,business,The AES Corporation,two raters agreeing,data/money/industry/described.csv,https://www.pv-tech.org/main_street_power_acquired_by_aes_corporation/
+funder-b5577cb649,energy-utilities-environment,business,The AES Corporation,two raters agreeing,data/money/industry/described.csv,https://www.pv-tech.org/main_street_power_acquired_by_aes_corporation/
 funder-d5d264a15b,tobacco-cannabis,business,,two raters agreeing,data/money/industry/described.csv,https://www.fda.gov/tobacco-products/advertising-and-promotion/swedish-match-usa-inc-modified-risk-tobacco-product-mrtp-applications-zyn-products
 funder-45865ba018,law-lobbying,business,"Deloitte Consulting, the consulting arm of Deloitte",two raters agreeing,data/money/industry/described.csv,https://www.deloitte.com/us/en/industries/government-public/about/federal-government-consulting-advisory-services.html
 funder-8957655708,retail-hospitality,business,"Food City supermarket chain, Abingdon, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.foodcity.com/content/aboutus/
@@ -317,7 +317,7 @@ funder-86eb8ba4ca,business-professional,business,"subsidiary of Stride, Inc. (fo
 funder-58973714e4,manufacturing,association,trade association of U.S. chemical companies (American Chemistry Council),two raters agreeing,data/money/industry/described.csv,https://americanchemistry.com/About
 funder-e6117b92f0,real-estate,association,Virginia PAC of the Apartment and Office Building Association of Metropolitan Washington (AOBA),two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/441806
 funder-a09ebb7052,alcohol,business,,two raters agreeing,data/money/industry/described.csv,https://source.reevol.com/en/suppliers/hoffman-beverage/ai-card.md
-funder-b51a3f283b,energy-utilities,business,employee PAC of NiSource Inc.,two raters agreeing,data/money/industry/described.csv,https://nisource.com/
+funder-b51a3f283b,energy-utilities-environment,business,employee PAC of NiSource Inc.,two raters agreeing,data/money/industry/described.csv,https://nisource.com/
 funder-bd61c72aad,defense-contracting,business,contractor running school-bus camera programs for governments,two raters agreeing,data/money/industry/described.csv,https://buspatrol.com/about-us/
 funder-1db523b103,alcohol,business,"Johnson Brothers, a wine, beer and spirits distributor",two raters agreeing,data/money/industry/described.csv,https://www.johnsonbrothers.com/news/johnson-brothers-announces-agreement-to-acquire-service-distributing-inc-of-virginia/
 funder-4ff7ae14d7,finance-insurance,business,,two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/lobbying/client/236116
@@ -328,9 +328,9 @@ funder-8985a8d201,party-candidate,party or candidate group,campaign committee of
 funder-9a45fd0bfe,health,business,UnitedHealth Group,two raters agreeing,data/money/industry/described.csv,https://unitedhealthgroup.com/uhg/businesses.html
 funder-2d808c77b5,real-estate,business,"The Emerson Companies, a developer in Chester, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.businesswire.com/news/home/20260512181674/en/
 funder-e8146820ba,technology-media,business,Charter Communications (Spectrum),two raters agreeing,data/money/industry/described.csv,https://corporate.charter.com/about-charter
-funder-534a4aa0bd,energy-utilities,business,community solar company,two raters agreeing,data/money/industry/described.csv,https://www.pv-tech.org/dimension-renewable-energy-unveils-new-name-plans-to-operate-500mw-community-solar-projects
+funder-534a4aa0bd,energy-utilities-environment,business,community solar company,two raters agreeing,data/money/industry/described.csv,https://www.pv-tech.org/dimension-renewable-energy-unveils-new-name-plans-to-operate-500mw-community-solar-projects
 funder-7744011055,technology-media,association,trade association of the U.S. video game industry,two raters agreeing,data/money/industry/described.csv,https://Www.Wikipedia.org/wiki/Entertainment_Software_Association
-funder-2a3d9cc1b6,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/apex-clean-energy-will-build-a-new-headquarters-in-downtown-charlottesville/
+funder-2a3d9cc1b6,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/apex-clean-energy-will-build-a-new-headquarters-in-downtown-charlottesville/
 funder-5f1a4ec2bc,retail-hospitality,business,operator of the Food City supermarket chain,two raters agreeing,data/money/industry/described.csv,https://www.foodcity.com/content/aboutus/
 funder-65a3d938fd,business-professional,association,PAC of the National Federation of Independent Business in Virginia,two raters agreeing,data/money/industry/described.csv,https://nfib.com/nfib-give-virginia-pac
 funder-b5246ead80,guns,cause group,PAC of the Virginia Citizens Defense League,two raters agreeing,data/money/industry/described.csv,https://vcdl.org
@@ -346,7 +346,7 @@ funder-ca29255063,technology-media,business,,two raters agreeing,data/money/indu
 funder-e7e7bef602,finance-insurance,business,,two raters agreeing,data/money/industry/described.csv,https://chubb.com/us-en/about-chubb/chubb-history.html
 funder-d1c32b4871,health,association,PAC of the Virginia Pharmacists Association (Rx Care PAC),two raters agreeing,data/money/industry/described.csv,"https://www.causeiq.com/organizations/virginia-pharmacists-association,540420448/"
 funder-187e2ed2f6,retail-hospitality,business,Sheetz convenience store chain,two raters agreeing,data/money/industry/described.csv,https://www.wsls.com/news/local/2024/08/22/new-sheetz-location-coming-to-roanoke/
-funder-08e10f29b2,energy-utilities,business,Chicago clean-energy services company,two raters agreeing,data/money/industry/described.csv,https://srechelp.carbonsolutionsgroup.com/hc/en-us/articles/26707936976148-Virginia-GREC-Market-Overview
+funder-08e10f29b2,energy-utilities-environment,business,Chicago clean-energy services company,two raters agreeing,data/money/industry/described.csv,https://srechelp.carbonsolutionsgroup.com/hc/en-us/articles/26707936976148-Virginia-GREC-Market-Overview
 funder-314c2c3074,gambling,business,coin-operated games company in Colorado,two raters agreeing,data/money/industry/described.csv,https://e2amusements.com
 funder-9dedb16ba1,technology-media,business,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Instructure
 funder-5be4748d8b,multi-issue,cause group,"Tides Advocacy, a 501(c)(4) nonprofit in the Tides network",two raters agreeing,data/money/industry/described.csv,https://www.influencewatch.org/non-profit/advocacy-fund/
@@ -358,7 +358,7 @@ funder-9df7a6336a,gambling,,trade group of social and sweepstakes gaming compani
 funder-acdced4b15,finance-insurance,business,,two raters agreeing,data/money/industry/described.csv,https://www.premieralts.com/investors/sj-strategic-investments/team
 funder-ba65a80cf2,finance-insurance,business,private equity firm,two raters agreeing,data/money/industry/described.csv,https://www.privateequityinternational.com/new-firm-alert-succession-capital-partners/
 funder-faa3729a9e,tobacco-cannabis,business,medical cannabis company owned by Green Thumb Industries,two raters agreeing,data/money/industry/described.csv,https://www.cannabisbusinesstimes.com/dispensary/news/15689814/dharma-pharmaceuticals-first-day-of-sales-marks-opening-of-virginia-medical-cannabis-market
-funder-6b6e80b592,energy-utilities,business,employee PAC of TC Energy,two raters agreeing,data/money/industry/described.csv,https://www.tcenergy.com/siteassets/pdfs/about/governance/tcenergy-lobbying-infosheet.pdf
+funder-6b6e80b592,energy-utilities-environment,business,employee PAC of TC Energy,two raters agreeing,data/money/industry/described.csv,https://www.tcenergy.com/siteassets/pdfs/about/governance/tcenergy-lobbying-infosheet.pdf
 funder-c4e2cd5b0e,finance-insurance,association,PAC of the Virginia Association of Mutual Insurance Companies,two raters agreeing,data/money/industry/described.csv,https://vamic.wildapricot.org
 funder-052e806818,defense-contracting,business,,two raters agreeing,data/money/industry/described.csv,https://www.virginiashiprepair.org/MemberProfile/119/QED-Systems-Inc
 funder-4f8dfdf0ab,finance-insurance,business,mortgage and home-services company based in Detroit,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Rocket_Companies
@@ -366,9 +366,9 @@ funder-949cbf3510,real-estate,business,real estate management company,two raters
 funder-b68ac719c3,manufacturing,business,paper and packaging company,two raters agreeing,data/money/industry/described.csv,https://smurfitwestrock.com/about
 funder-ffd0ff79f7,real-estate,business,Charlottesville real-estate developer and manager,two raters agreeing,data/money/industry/described.csv,https://www.cvillepedia.org/Great_Eastern_Management
 funder-49e1f26c9f,defense-contracting,business,,two raters agreeing,data/money/industry/described.csv,https://www.schoolbusfleet.com/news/american-traffic-solutions-rebrands-as-verra-mobility
-funder-53df61d2f3,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://www.aes.com/about
-funder-2bef691584,energy-utilities,association,trade association of clean power companies,two raters agreeing,data/money/industry/described.csv,https://cleanpower.org/about
-funder-c5ca5872d8,energy-utilities,association,PAC of the community solar industry's trade association,two raters agreeing,data/money/industry/described.csv,https://www.energysage.com/community-solar/coalition-for-community-solar-access/
+funder-53df61d2f3,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://www.aes.com/about
+funder-2bef691584,energy-utilities-environment,association,trade association of clean power companies,two raters agreeing,data/money/industry/described.csv,https://cleanpower.org/about
+funder-c5ca5872d8,energy-utilities-environment,association,PAC of the community solar industry's trade association,two raters agreeing,data/money/industry/described.csv,https://www.energysage.com/community-solar/coalition-for-community-solar-access/
 funder-fe920d1bd5,finance-insurance,association,PAC of the Virginia Association of Mutual Insurance Companies,two raters agreeing,data/money/industry/described.csv,https://vamic.wildapricot.org
 funder-80dbdb7f84,party-candidate,party or candidate group,PAC started by Governor Terry McAuliffe,two raters agreeing,data/money/industry/described.csv,https://www.washingtontimes.com/news/2014/apr/15/mcauliffes-pac-off-to-fast-start-with-25400-raised/
 funder-f3114b1d6e,transport-automotive,business,electric school bus fleet company,two raters agreeing,data/money/industry/described.csv,https://highlandfleets.com/projects
@@ -379,7 +379,7 @@ funder-839ec06577,manufacturing,business,"Cedar Mountain Stone Corp, quarry oper
 funder-27d175b0ba,multi-issue,cause group,PAC backing Black candidates,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.com/wiki/Collective_PAC
 funder-1b8fd803dc,construction,business,,two raters agreeing,data/money/industry/described.csv,https://patrickchamber.com/profile.cfm?ID=1233
 funder-1d5ff7623a,construction,business,Chemung Contracting Corp. of the Dalrymple Companies,two raters agreeing,data/money/industry/described.csv,https://members.culpeperchamber.com/news/details/chemung-contracting-to-host-local-job-fair-at-germanna-daniel-technology-center
-funder-1fd97d37f8,energy-utilities,business,employee PAC of Atmos Energy,two raters agreeing,data/money/industry/described.csv,https://www.atmosenergy.com/company/utility-operations
+funder-1fd97d37f8,energy-utilities-environment,business,employee PAC of Atmos Energy,two raters agreeing,data/money/industry/described.csv,https://www.atmosenergy.com/company/utility-operations
 funder-2806e5e366,public-safety-justice,cause group,,two raters agreeing,data/money/industry/described.csv,https://conservativehq.com/post/businessman-anti-crime-advocate-doug-deason-launches-americans-for-public-safety
 funder-34457d5ee9,defense-contracting,business,,two raters agreeing,data/money/industry/described.csv,https://vaco.org/?p=61249
 funder-6d3143f17a,multi-issue,cause group,PAC backing young candidates,two raters agreeing,data/money/industry/described.csv,https://rollcall.com/2023/08/09/new-pac-wants-more-people-under-35-in-congress-legislatures/
@@ -407,7 +407,7 @@ funder-8db844f8f3,gambling,business,"casino in Portsmouth, Virginia owned by Rus
 funder-fa953ce265,real-estate,business,A Virginia Beach real estate business,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/381905
 funder-2f6cc0b17e,health,association,trade association of pharmacy benefit managers,two raters agreeing,data/money/industry/described.csv,https://www.pcmanet.org/
 funder-914db471ac,finance-insurance,business,U.S. arm of Visa Inc.,two raters agreeing,data/money/industry/described.csv,https://www.plunkettresearch.com/company-profile/visa-usa-inc/
-funder-9255626e74,energy-utilities,business,employee PAC of Appalachian Power (American Electric Power),two raters agreeing,data/money/industry/described.csv,https://www.appalachianpower.com/lib/docs/company/about/APCoFactSheet.pdf
+funder-9255626e74,energy-utilities-environment,business,employee PAC of Appalachian Power (American Electric Power),two raters agreeing,data/money/industry/described.csv,https://www.appalachianpower.com/lib/docs/company/about/APCoFactSheet.pdf
 funder-ea1c55586d,transport-automotive,business,"Copart, Inc.",two raters agreeing,data/money/industry/described.csv,https://www.copart.com/aboutus
 funder-05194f371b,multi-issue,cause group,,two raters agreeing,data/money/industry/described.csv,https://www.savedemocracypac.com/
 funder-1cc273e980,real-estate,business,"company at the address of the Dragas Companies, a home builder",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/244752
@@ -423,7 +423,7 @@ funder-916d6d765d,health,business,,two raters agreeing,data/money/industry/descr
 funder-91ba56b1eb,party-candidate,party or candidate group,PAC of former House Speaker Eileen Filler-Corn,two raters agreeing,data/money/industry/described.csv,https://secure.actblue.com/donate/efc-pac
 funder-f6caaa9711,health,business,vision insurance company,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.com/wiki/VSP_Vision_Care
 funder-14b886e449,health,association,PAC of the American Society of Anesthesiologists,two raters agreeing,data/money/industry/described.csv,https://www.asahq.org/advocacy-and-asapac/asapac
-funder-21933cd9b8,energy-utilities,association,"probably Advanced Energy United, a national association of advanced energy businesses",two raters agreeing,data/money/industry/described.csv,https://advancedenergyunited.org/about/
+funder-21933cd9b8,energy-utilities-environment,association,"probably Advanced Energy United, a national association of advanced energy businesses",two raters agreeing,data/money/industry/described.csv,https://advancedenergyunited.org/about/
 funder-3bddfcb0f8,gambling,business,fantasy sports and sports betting company,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Underdog_Fantasy_Sports
 funder-55e62d03d8,multi-issue,cause group,,two raters agreeing,data/money/industry/described.csv,https://bluevirginia.us/?p=125086
 funder-5822a02318,technology-media,business,voter-data company,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Catalist
@@ -438,7 +438,7 @@ funder-f65da89dd6,defense-contracting,business,employee PAC of The Boeing Compan
 funder-d5b8b7dd1f,health,business,employee PAC of McKesson Corporation,two raters agreeing,data/money/industry/described.csv,https://mckesson.com/commitments/public-policy/political-engagement/
 funder-8bcf6fe7b5,business-professional,business,national lawn care company,two raters agreeing,data/money/industry/described.csv,https://www.trugreen.com/local-lawn-care/tennessee/memphis-metro
 funder-a75c3ba67d,gambling,business,"gaming company in South Chesterfield, Virginia",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/307947
-funder-e65adac0da,energy-utilities,business,subsidiary of NextEra Energy Transmission (NextEra Energy),two raters agreeing,data/money/industry/described.csv,https://www.oca.pa.gov/wp-content/uploads/NEET-MARL-PROJECT-NEET-Statement-No.-2-Pawlowski-Direct-w-exhibits.pdf
+funder-e65adac0da,energy-utilities-environment,business,subsidiary of NextEra Energy Transmission (NextEra Energy),two raters agreeing,data/money/industry/described.csv,https://www.oca.pa.gov/wp-content/uploads/NEET-MARL-PROJECT-NEET-Statement-No.-2-Pawlowski-Direct-w-exhibits.pdf
 funder-0fca8913a2,labour-unions,union,PAC of the rail and transit workers' union formerly called the United Transportation Union (now SMART Transportation Division),two raters agreeing,data/money/industry/described.csv,https://www.smart-union.org/a-new-name-for-utu-pac-but-the-same-support-for-labor-friendly-legislators
 funder-7d55187abe,agriculture-food,association,trade association of Virginia's forest products industry,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/540638279
 funder-94c16439cf,law-lobbying,business,"Commonwealth Connections, Inc., a lobbying firm in Big Stone Gap",two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/lobbying/firm/272654-commonwealth-connections/
@@ -453,7 +453,7 @@ funder-010598a576,transport-automotive,business,,two raters agreeing,data/money/
 funder-1d8b030438,manufacturing,business,employee and shareholder PAC of Caterpillar Inc.,two raters agreeing,data/money/industry/described.csv,https://www.caterpillar.com/en/company/governance/political-engagement.html
 funder-23684d2c2d,party-candidate,party or candidate group,Political dinner club in Virginia's Second Congressional District,two raters agreeing,data/money/industry/described.csv,https://tuskandtrunkclub.com/
 funder-e0c7c07319,manufacturing,business,employee PAC of International Paper,two raters agreeing,data/money/industry/described.csv,https://www.internationalpaper.com/sites/default/files/file/2025-02/Lobbying%20Political%20Donations%20and%20Activities%20Policy.pdf
-funder-df5b7413c1,energy-utilities,business,"Sun Tribe, a Charlottesville solar company",two raters agreeing,data/money/industry/described.csv,https://www.cvilleclimate.org/sun-tribe
+funder-df5b7413c1,energy-utilities-environment,business,"Sun Tribe, a Charlottesville solar company",two raters agreeing,data/money/industry/described.csv,https://www.cvilleclimate.org/sun-tribe
 funder-f03908703b,agriculture-food,business,snack food company Mondelez International,two raters agreeing,data/money/industry/described.csv,https://www.mondelezinternational.com/about-us/
 funder-1b0db1db00,labour-unions,union,IAFF local of Virginia Beach firefighters and EMS workers,two raters agreeing,data/money/industry/described.csv,"https://causeiq.com/organizations/international-association-of-fire-fighters-l2924-v,541294504"
 funder-249585e06a,transport-automotive,business,ride-hailing and delivery company,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Uber
@@ -500,7 +500,7 @@ funder-c02163e04d,labour-unions,union,political fund of SEIU Local 32BJ,two rate
 funder-c4275f09eb,health,business,"UnitedHealth Group, health insurer",two raters agreeing,data/money/industry/described.csv,https://uhc.com/about-us
 funder-f40df8be27,gambling,business,Caesars Entertainment,two raters agreeing,data/money/industry/described.csv,https://www.sec.gov/Archives/edgar/data/858339/000085833916000207/a2015q4cecform10-k.htm
 funder-4ace164612,law-lobbying,business,public affairs subsidiary of the McGuireWoods law firm,two raters agreeing,data/money/industry/described.csv,https://www.mcguirewoods.com/client-tools/public-affairs
-funder-69159c587d,energy-utilities,association,PAC of the Virginia Propane Gas Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/9923001a-c67d-e111-9bed-984be103f032
+funder-69159c587d,energy-utilities-environment,association,PAC of the Virginia Propane Gas Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/9923001a-c67d-e111-9bed-984be103f032
 funder-b99f2d1dc7,health,association,professional association of nurse practitioners in Virginia,two raters agreeing,data/money/industry/described.csv,https://sites.google.com/virginianurses.com/legislativesummit/vcnp-exhibitor
 funder-f388aa7349,law-lobbying,business,political media and consulting firm,two raters agreeing,data/money/industry/described.csv,https://www.idealist.org/en/consultant/4e9feb72007d423fa2ba7df55984921e-sway-bethesda
 funder-11827b9013,party-candidate,party or candidate group,leadership PAC of U.S. Rep. Eugene Vindman,two raters agreeing,data/money/industry/described.csv,https://docquery.fec.gov/pdf/087/202507319780959087/202507319780959087.pdf
@@ -523,7 +523,7 @@ funder-5523fd1e7b,labour-unions,union,,two raters agreeing,data/money/industry/d
 funder-676e91be5e,health,association,PAC of the Virginia Hospital & Healthcare Association,two raters agreeing,data/money/industry/described.csv,https://www.vhha.com/about/
 funder-6af894c5cb,finance-insurance,business,employee PAC of Wells Fargo & Co.,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/40252b2f-787a-e111-bf23-984be103f032
 funder-7103008b6a,retail-hospitality,business,restaurant group in Northern Virginia,two raters agreeing,data/money/industry/described.csv,https://www.greatamericanrestaurants.com/
-funder-71e3478af0,energy-utilities,business,Florida fuel distributor and convenience-store operator,two raters agreeing,data/money/industry/described.csv,https://cstoredecisions.com/chain/sunshine-gasoline-distributors/
+funder-71e3478af0,energy-utilities-environment,business,Florida fuel distributor and convenience-store operator,two raters agreeing,data/money/industry/described.csv,https://cstoredecisions.com/chain/sunshine-gasoline-distributors/
 funder-7375fecd05,party-candidate,party or candidate group,leadership PAC of U.S. Senator Tim Scott (South Carolina),two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00495887/
 funder-7630086f8a,defense-contracting,business,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/GEO_Group
 funder-7d9c670905,party-candidate,party or candidate group,leadership PAC of Nikki Haley,two raters agreeing,data/money/industry/described.csv,https://www.axios.com/2021/01/14/nikki-haley-pac-avoids-trump-brand
@@ -531,7 +531,7 @@ funder-869ec7b766,retail-hospitality,business,,two raters agreeing,data/money/in
 funder-8f89163b0a,health,business,,two raters agreeing,data/money/industry/described.csv,https://aaoinfo.org/locator/dr-chad-westfall
 funder-8fe58e3aad,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://bbtrial.com/about-us
 funder-9adbd12828,party-candidate,party or candidate group,leadership PAC of former Arkansas Governor Mike Huckabee,two raters agreeing,data/money/industry/described.csv,https://www.arkansasonline.com/news/2021/mar/28/pac-free-with-cash-for-gop-hopefuls/
-funder-9cb435c79c,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/james-river-petroleum-inc-ashland-va-23005
+funder-9cb435c79c,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/james-river-petroleum-inc-ashland-va-23005
 funder-ab51734539,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/60905
 funder-b0e587299c,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://www.hirschlerlaw.com/team-charlie-payne
 funder-b2498632f4,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://www.apartments.com/the-edge-richmond-va/88xevw0/
@@ -541,7 +541,7 @@ funder-e1aa2f0a1c,gambling,business,operating company of Rivers Casino Portsmout
 funder-f36ea563fa,party-candidate,party or candidate group,Democratic leadership PAC; its largest donor is Mark Herring's campaign committee,two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/committees/250470
 funder-f509550207,health,business,Medical Facilities of America,two raters agreeing,data/money/industry/described.csv,https://mfa.net/about
 funder-fca4273255,multi-issue,cause group,"PAC of March On, a national grassroots group",two raters agreeing,data/money/industry/described.csv,https://augustafreepress.com/news/jennifer-carroll-foy-picks-up-endorsement-from-march-on/
-funder-febb44e51f,energy-utilities,business,"fuel services company in Ashburn, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.fuelmanagement.com/
+funder-febb44e51f,energy-utilities-environment,business,"fuel services company in Ashburn, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.fuelmanagement.com/
 funder-d1daee45a0,party-candidate,party or candidate group,leadership PAC of Oklahoma Lt. Gov. Matt Pinnell,two raters agreeing,data/money/industry/described.csv,https://docquery.fec.gov/pdf/292/201905179149726292/201905179149726292.pdf
 funder-b0dd237b08,multi-issue,cause group,political action committee backing women candidates,two raters agreeing,data/money/industry/described.csv,https://bluevoterguide.org/endorser-org/Womens_Political_Committee/VA/8670
 funder-7484021261,construction,business,,two raters agreeing,data/money/industry/described.csv,https://m.richmondfreepress.com/news/2022/jul/21/construction-leader-langston-r-davis-sr-dies
@@ -579,8 +579,8 @@ funder-4fd8f41a3e,finance-insurance,business,,two raters agreeing,data/money/ind
 funder-6f9898ddf7,health,business,U.S. arm of the drug maker Novo Nordisk,two raters agreeing,data/money/industry/described.csv,https://www.novonordisk-us.com/about/what-we-do.html
 funder-7199bcea9f,agriculture-food,business,,two raters agreeing,data/money/industry/described.csv,https://origin.vpap.org/lobbying/client/267661
 funder-810cab30fa,health,business,Amgen Inc. and its employee PAC,two raters agreeing,data/money/industry/described.csv,https://www.amgen.com/about
-funder-a393055017,environment-energy-policy,cause group,"EDF Action, advocacy affiliate of Environmental Defense Fund",two raters agreeing,data/money/industry/described.csv,https://www.edfaction.org/edf-action-pac/
-funder-bef96d952b,energy-utilities,business,Invenergy LLC,two raters agreeing,data/money/industry/described.csv,https://invenergy.com/
+funder-a393055017,energy-utilities-environment,cause group,"EDF Action, advocacy affiliate of Environmental Defense Fund",two raters agreeing,data/money/industry/described.csv,https://www.edfaction.org/edf-action-pac/
+funder-bef96d952b,energy-utilities-environment,business,Invenergy LLC,two raters agreeing,data/money/industry/described.csv,https://invenergy.com/
 funder-e049e45c94,law-lobbying,business,Winchester law firm,two raters agreeing,data/money/industry/described.csv,https://www.correllfirm.com
 funder-f74f52c089,business-professional,association,PAC of the Northern Virginia Chamber of Commerce,two raters agreeing,data/money/industry/described.csv,https://novachamber.org/novabizpac/
 funder-2e50f8be4f,transport-automotive,business,towing and auto repair business,two raters agreeing,data/money/industry/described.csv,https://bbb.org/us/va/shawsville/category/auto-repair
@@ -596,11 +596,11 @@ funder-95636fdf14,labour-unions,union,Virginia state federation of the AFL-CIO,t
 funder-a6ada0a2c2,transport-automotive,business,"Sheehy Auto Stores, a family-owned car dealer group",two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/retail-wholesale-food-beverage-2026-vince-sheehy-iv/
 funder-d6aa4fae40,retail-hospitality,business,employee PAC of Lowe's Companies,two raters agreeing,data/money/industry/described.csv,https://corporate.lowes.com/sites/lowes-corp/files/2025-06/2024/Final_LOWPAC_2024.pdf
 funder-f4ffa477f6,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://compass.amlandhold.com/d2d
-funder-f95d65e596,energy-utilities,business,subsidiary of NextEra Energy,two raters agreeing,data/money/industry/described.csv,"https://newsroom.nexteraenergy.com/Far-from-nuclear-submarine,-U-S-veteran-leads-mission-to-build-missing-links-in-Americas-electricity-puzzle"
+funder-f95d65e596,energy-utilities-environment,business,subsidiary of NextEra Energy,two raters agreeing,data/money/industry/described.csv,"https://newsroom.nexteraenergy.com/Far-from-nuclear-submarine,-U-S-veteran-leads-mission-to-build-missing-links-in-Americas-electricity-puzzle"
 funder-bae65afbdf,construction,business,"excavating contractor in Lexington, Virginia",two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/randy-hostetter-excavating-llc-lexington-va-24450
 funder-8c1547ad19,labour-unions,union,United Food and Commercial Workers International Union,two raters agreeing,data/money/industry/described.csv,https://www.ufcw.org/about/
 funder-d034f1b4cb,transport-automotive,business,Safelite Group (auto glass),two raters agreeing,data/money/industry/described.csv,https://www.safelite.com/about-safelite/safelite-autoglass-companies
-funder-3294107029,environment-energy-policy,cause group,PAC of the Virginia Chapter of the Sierra Club,two raters agreeing,data/money/industry/described.csv,https://sierraclub.org/virginia/political-programs
+funder-3294107029,energy-utilities-environment,cause group,PAC of the Virginia Chapter of the Sierra Club,two raters agreeing,data/money/industry/described.csv,https://sierraclub.org/virginia/political-programs
 funder-e07a2b609c,party-candidate,party or candidate group,caucus of the Democratic Party of Virginia,two raters agreeing,data/money/industry/described.csv,https://secure.actblue.com/donate/daavnow
 funder-085e299967,transport-automotive,association,trade association of Virginia's franchised new car and truck dealers,two raters agreeing,data/money/industry/described.csv,https://www.vada.com
 funder-5def1d07b6,guns,cause group,"political committee of Giffords, a national group on gun violence",two raters agreeing,data/money/industry/described.csv,https://giffords.org/about/
@@ -609,7 +609,7 @@ funder-78d87ab9ef,business-professional,association,"PAC of Virginia Law Enforce
 funder-a420100850,defense-contracting,business,"employee PAC of RTX, formerly Raytheon Technologies",two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00097568/
 funder-066165b62a,gambling,business,,two raters agreeing,data/money/industry/described.csv,https://virginiamercury.com/?p=39074
 funder-0524121363,business-professional,business,family-owned coin-operated equipment company,two raters agreeing,data/money/industry/described.csv,https://www.dnb.com/business-directory/company-profiles.h_betti_industries_inc.23b7b2917264635e39db8bcd22d62794.html
-funder-11533bad0e,energy-utilities,business,subsidiary of Essential Utilities,two raters agreeing,data/money/industry/described.csv,https://www.aquawater.com/partner-us/business-development/our-states/virginia
+funder-11533bad0e,energy-utilities-environment,business,subsidiary of Essential Utilities,two raters agreeing,data/money/industry/described.csv,https://www.aquawater.com/partner-us/business-development/our-states/virginia
 funder-b38c3b5356,transport-automotive,business,"CSX Corporation, freight railroad",two raters agreeing,data/money/industry/described.csv,https://www.CSX.com/share/wwwcsx15/assets/File/About_Us/State_Facts/Virginia_StateFactSheet.pdf
 funder-fb71160456,construction,business,water and sewer line contractor,two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/a-w-contractors-inc-chesapeake-va-23320
 funder-0f3b44693c,party-candidate,party or candidate group,"Democratic Party committee for Northampton County, Virginia",two raters agreeing,data/money/industry/described.csv,https://secure.actblue.com/donate/northampton-county-democratic-committee-1
@@ -617,16 +617,16 @@ funder-0a5f9fb5ef,multi-issue,cause group,political committee of Leadership for 
 funder-0fa00a268f,transport-automotive,business,Carter Myers Automotive,two raters agreeing,data/money/industry/described.csv,https://www.dealerrater.com/dealer/CMA-s-Valley-Subaru-review-36261
 funder-170bf4d05a,construction,business,"plumbing, heating and electrical contractor in Bristow, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.bestprosintown.com/va/manassas/reddick-and-sons-inc-/
 funder-1987996a17,alcohol,business,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Niagara_Bottling
-funder-294f0fe3db,energy-utilities,business,employee PAC of FirstEnergy Corp.,two raters agreeing,data/money/industry/described.csv,https://www.firstenergycorp.com/investor/corporate_governance/responsibility/corporate_political_activity_policy.html
+funder-294f0fe3db,energy-utilities-environment,business,employee PAC of FirstEnergy Corp.,two raters agreeing,data/money/industry/described.csv,https://www.firstenergycorp.com/investor/corporate_governance/responsibility/corporate_political_activity_policy.html
 funder-29f8188d4b,labour-unions,union,PAC of the International Brotherhood of Electrical Workers,two raters agreeing,data/money/industry/described.csv,https://ibew.org/about-ibew/
 funder-2a8132aa54,defense-contracting,business,,two raters agreeing,data/money/industry/described.csv,https://saic.com/about/about-saic
-funder-3254e1d471,energy-utilities,association,regional trade association of solar and storage companies,two raters agreeing,data/money/industry/described.csv,https://www.idealist.org/en/nonprofit/a9929e0f0a944fbc974d72ec796b4b9f-chesapeake-solar-and-storage-association-washington
+funder-3254e1d471,energy-utilities-environment,association,regional trade association of solar and storage companies,two raters agreeing,data/money/industry/described.csv,https://www.idealist.org/en/nonprofit/a9929e0f0a944fbc974d72ec796b4b9f-chesapeake-solar-and-storage-association-washington
 funder-332114a28a,health,business,assisted-living residence in Richmond,two raters agreeing,data/money/industry/described.csv,https://assistedlivingmagazine.com/assisted-living/hawkins-residential/
 funder-43c815a614,labour-unions,union,AFL-CIO central labor council for Northern Virginia,two raters agreeing,data/money/industry/described.csv,https://va-aflcio.org/northern-virginia-labor-federation-afl-cio/about-us
 funder-491ca026cc,health,business,"Neurocrine Biosciences, a drug company",two raters agreeing,data/money/industry/described.csv,https://neurocrine.com/about-us/
 funder-5ffea6d56a,multi-issue,cause group,Virginia PAC of Americans4Hindus,two raters agreeing,data/money/industry/described.csv,https://www.tribuneindia.com/news/jalandhar/a4h-broadens-reach-as-hindu-american-engagement-grows
 funder-b81faa8727,health,business,dental practice,two raters agreeing,data/money/industry/described.csv,https://npifinder.com/1972786523/marlon-a-goad-dds-pc
-funder-dce019094f,energy-utilities,business,"coal company, a subsidiary of United Coal Co.",two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/wellmore-energy-virginia-coal-layoffs-2025
+funder-dce019094f,energy-utilities-environment,business,"coal company, a subsidiary of United Coal Co.",two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/wellmore-energy-virginia-coal-layoffs-2025
 funder-e2f7e0e619,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/experience-sponsor-cvi-international/
 funder-e6aaccf16e,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/cmg-leasing-inc-blacksburg-va-24060
 funder-c9af2e30d1,party-candidate,party or candidate group,PAC linked to former U.S. Rep. Bob Goodlatte,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00257956/
@@ -695,7 +695,7 @@ funder-54ac3d4a6f,manufacturing,business,Canadian aircraft manufacturer,two rate
 funder-56105439ac,construction,business,,two raters agreeing,data/money/industry/described.csv,https://www.buildzoom.com/contractor/bruce-ward-electric
 funder-5a142fc337,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://dealerrater.com/dealer/Priority-Lexus-Virginia-Beach-dealer-reviews-3043/page1/
 funder-5a72e43ca2,transport-automotive,business,Estes Express Lines,two raters agreeing,data/money/industry/described.csv,https://www.estes-express.com/about/
-funder-5eb1cd18d6,energy-utilities,business,employee PAC of Virginia Natural Gas,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/440461
+funder-5eb1cd18d6,energy-utilities-environment,business,employee PAC of Virginia Natural Gas,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/440461
 funder-5ec0a158f9,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://www.greatamericanrestaurants.com/
 funder-61640d1320,real-estate,business,self-storage facility,two raters agreeing,data/money/industry/described.csv,https://www.storagecafe.com/storage/va/fairfax/fairfax-city-self-storage-3980-pickett-road/
 funder-665c1be015,real-estate,business,Richmond-area home builder,two raters agreeing,data/money/industry/described.csv,https://www.builderonline.com/firms/eagle-construction-of-virginia/
@@ -718,7 +718,7 @@ funder-8f2445136e,real-estate,business,,two raters agreeing,data/money/industry/
 funder-8f3b2cf13d,party-candidate,party or candidate group,campaign committee of Delegate Terry Austin,two raters agreeing,data/money/industry/described.csv,https://ballotpedia.org/Terry_Austin
 funder-90d7b2e0ec,construction,business,industrial contractor,two raters agreeing,data/money/industry/described.csv,https://picontractors.com/about-pic/
 funder-91bcfd1b62,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://pohanka.com/about-us
-funder-91c7604113,environment-energy-policy,cause group,"Environmental Defense Fund, a national nonprofit",two raters agreeing,data/money/industry/described.csv,https://www.edf.org/our-mission-and-values
+funder-91c7604113,energy-utilities-environment,cause group,"Environmental Defense Fund, a national nonprofit",two raters agreeing,data/money/industry/described.csv,https://www.edf.org/our-mission-and-values
 funder-91cc71a5fa,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://rss.globenewswire.com/news-release/2015/06/02/741472/24785/en/Capital-Square-Realty-Advisors-Expands-Finance-Team-With-Industry-Veteran-Adam-Levinson.html
 funder-935c53785a,health,business,dental and medical practice support company,two raters agreeing,data/money/industry/described.csv,https://www.pdshealth.com/who-we-are/
 funder-9549ce970f,labour-unions,union,PAC of the air traffic controllers' union,two raters agreeing,data/money/industry/described.csv,https://natca.org/about-us/
@@ -748,14 +748,14 @@ funder-db4fc63e73,finance-insurance,business,,two raters agreeing,data/money/ind
 funder-de314c952d,construction,business,S.B. Ballard Construction Company,two raters agreeing,data/money/industry/described.csv,https://www.vassonline.org/component/zoo/item/sb-ballard-construction
 funder-dfbc27e6d9,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://lawyers.law.cornell.edu/lawyer/anthony-t-dipietro-1256245
 funder-e59d3eaea7,labour-unions,union,PAC of the Brotherhood of Railroad Signalmen,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Brotherhood_of_Railroad_Signalmen
-funder-eb483614ae,energy-utilities,business,"AES Clean Energy, renewable developer of the AES Corporation",two raters agreeing,data/money/industry/described.csv,https://www.cleanview.co/power-projects/developers/aes-clean-energy
+funder-eb483614ae,energy-utilities-environment,business,"AES Clean Energy, renewable developer of the AES Corporation",two raters agreeing,data/money/industry/described.csv,https://www.cleanview.co/power-projects/developers/aes-clean-energy
 funder-eb6dc437d0,construction,business,paving and hauling contractor in Richmond,two raters agreeing,data/money/industry/described.csv,https://www.thebluebook.com/iProView/308366/ty-s-hauling-paving-inc/subcontractors/
 funder-f0f30f222b,elections-representation,cause group,PAC of Unite America,two raters agreeing,data/money/industry/described.csv,https://uniteamerica.org/about
 funder-f2584fecc1,finance-insurance,business,part of OneMain Financial,two raters agreeing,data/money/industry/described.csv,https://sosnc.gov/online_services/search/Business_Registration_profile/10274689
 funder-f747d2021f,labour-unions,union,"IAFF Local 2141, Alexandria firefighters' union",two raters agreeing,data/money/industry/described.csv,https://afdlocal2141.org/about
 funder-f8c3ba2758,party-candidate,party or candidate group,Democratic-aligned PAC; not a party committee,two raters agreeing,data/money/industry/described.csv,https://www.influencewatch.org/political-party/democratic-victory-pac/
 funder-fe79afcd04,construction,business,,two raters agreeing,data/money/industry/described.csv,https://cdrecycling.org/member-spotlight-usa-materials-richmond-va/
-funder-ff01397af2,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://members.ooga.org/activememberdirectory/Details/gas-field-services-llc-3047047
+funder-ff01397af2,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://members.ooga.org/activememberdirectory/Details/gas-field-services-llc-3047047
 funder-ffba74ce9b,health,association,PAC of the American College of Obstetricians and Gynecologists,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00364158/
 funder-65eb928f8b,party-candidate,party or candidate group,Democratic women's club in the Roanoke Valley,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/413489
 funder-afcb1b8ed9,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://online.pr/agency/principle-advantage-government-relations-group-llc-united-states
@@ -763,12 +763,12 @@ funder-f13c3ebbe9,party-candidate,party or candidate group,local Republican wome
 funder-f916d42aa9,business-professional,association,,two raters agreeing,data/money/industry/described.csv,https://ballotpedia.org/National_Conference_of_State_Legislatures
 funder-57d40e54f4,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://lantern.llc/b/alleman-law-group-plc-verona
 funder-02bf7452cf,transport-automotive,business,employee PAC of FedEx Corporation,two raters agreeing,data/money/industry/described.csv,https://www.fedex.com/content/dam/fedex/us-united-states/cic/Policy-on-Political-Contributions.pdf
-funder-1aaa639c0c,energy-utilities,business,employee PAC of FirstEnergy Corp.,two raters agreeing,data/money/industry/described.csv,https://www.firstenergycorp.com/about/transmission_projects/virginia.html
+funder-1aaa639c0c,energy-utilities-environment,business,employee PAC of FirstEnergy Corp.,two raters agreeing,data/money/industry/described.csv,https://www.firstenergycorp.com/about/transmission_projects/virginia.html
 funder-24dca8f68d,health,association,PAC of the Virginia Society of Health-System Pharmacists,two raters agreeing,data/money/industry/described.csv,https://vshp.wildapricot.org/Advocate
-funder-26912d751e,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://www.polityus.org/politicians/terry-kilgore/donors/2013?view=receipts&dir=asc
+funder-26912d751e,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://www.polityus.org/politicians/terry-kilgore/donors/2013?view=receipts&dir=asc
 funder-712b639995,transport-automotive,business,towing company,two raters agreeing,data/money/industry/described.csv,https://www.merchantcircle.com/shanks-towing-fredericksburg-va
 funder-7ad651bb9b,retail-hospitality,business,employee PAC of Walmart,two raters agreeing,data/money/industry/described.csv,https://corporate.walmart.com/purpose/esgreport/governance/engagement-in-public-policy
-funder-9e82c7e989,energy-utilities,business,subsidiary of Berkshire Hathaway Energy,two raters agreeing,data/money/industry/described.csv,https://www.gem.wiki/Eastern_Gas_Transmission_and_Storage_System_(EGTS)
+funder-9e82c7e989,energy-utilities-environment,business,subsidiary of Berkshire Hathaway Energy,two raters agreeing,data/money/industry/described.csv,https://www.gem.wiki/Eastern_Gas_Transmission_and_Storage_System_(EGTS)
 funder-ac9fc30d2a,alcohol,association,"Virginia beer or wine wholesalers' trade association; the beer and wine wholesalers have separate PACs, and the reported name does not say which",two raters agreeing,data/money/industry/described.csv,https://vbwa.wildapricot.org/page-18057
 funder-b421149809,finance-insurance,business,"credit union in Martinsville, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.cuinsight.com/companies/valleystar-credit-union/
 funder-b66fb4880e,law-lobbying,business,personal-injury law firm,two raters agreeing,data/money/industry/described.csv,https://lawyers.uslegal.com/attorney/lantz-and-robins-pc-12230411/
@@ -788,8 +788,8 @@ funder-0e6f74103f,labour-unions,union,"PAC of the Loudoun Career Firefighters As
 funder-1663dfc969,construction,association,American Institute of Architects; the record does not say whether the national body or a chapter,two raters agreeing,data/money/industry/described.csv,https://www.aia.org/about
 funder-1a53bf7611,health,association,PAC of the Virginia Society of Eye Physicians and Surgeons,two raters agreeing,data/money/industry/described.csv,https://vseps.wildapricot.org/About-Us
 funder-1fcd61c7a6,gambling,business,Caesars Entertainment,two raters agreeing,data/money/industry/described.csv,https://newsroom.caesars.com/press-releases/press-release-details/2023/Danville-Casino-Future-Home-of-Caesars-is-Now-Open/default.aspx
-funder-31b0f3c646,energy-utilities,business,"AES Corporation, a power company",two raters agreeing,data/money/industry/described.csv,https://www.aes.com/about
-funder-44618449b6,energy-utilities,association,"Virginia's electric cooperatives, likely through their state trade association",two raters agreeing,data/money/industry/described.csv,https://www.co-opliving.com/15949/honoring-our-past-energizing-our-future/
+funder-31b0f3c646,energy-utilities-environment,business,"AES Corporation, a power company",two raters agreeing,data/money/industry/described.csv,https://www.aes.com/about
+funder-44618449b6,energy-utilities-environment,association,"Virginia's electric cooperatives, likely through their state trade association",two raters agreeing,data/money/industry/described.csv,https://www.co-opliving.com/15949/honoring-our-past-energizing-our-future/
 funder-4507c1127f,elections-representation,cause group,"VaOurWay, a Richmond-based nonprofit",two raters agreeing,data/money/industry/described.csv,https://irp.cdn-website.com/d72a51a2/files/uploaded/VOW%20Agenda_GyqBBg6OSPahW5oC6zRU.pdf
 funder-5ad7b094cf,multi-issue,cause group,political committee of the Latino Victory organisation,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Latino_Victory
 funder-5e68302b6f,labour-unions,union,"IAFF Local 2800, Arlington County fire fighters",two raters agreeing,data/money/industry/described.csv,https://www.iaff2800.com/about
@@ -801,7 +801,7 @@ funder-894f775ade,finance-insurance,association,PAC of the National Association 
 funder-90e82fae28,multi-issue,cause group,,two raters agreeing,data/money/industry/described.csv,https://theampac.org/
 funder-ab53c189ab,real-estate,association,PAC of the Home Builders Association of Virginia (name as reported),two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/460239
 funder-bc868574ca,manufacturing,business,Eastman Chemical Company,two raters agreeing,data/money/industry/described.csv,https://www.eastman.com/en/who-we-are/our-organization/company-profile
-funder-be9ee9773a,energy-utilities,business,"AES Corporation, power company",two raters agreeing,data/money/industry/described.csv,https://www.aes.com/virginia
+funder-be9ee9773a,energy-utilities-environment,business,"AES Corporation, power company",two raters agreeing,data/money/industry/described.csv,https://www.aes.com/virginia
 funder-c8857794c6,technology-media,association,trade association of data center owners and operators,two raters agreeing,data/money/industry/described.csv,https://www.datacentercoalition.org/about
 funder-db87ec7dc7,health,business,employee PAC of CSL Behring,two raters agreeing,data/money/industry/described.csv,https://www.csl.com/we-are-csl/our-businesses-and-products/csl-behring
 funder-df31843c18,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://www.visitvirginiabeach.com/listing/andersons/2247/
@@ -811,7 +811,7 @@ funder-3b4d0fae58,law-lobbying,business,Virginia PAC of the law firm Reed Smith 
 funder-91f77e9db0,labour-unions,union,PAC of IAFF Local 2498 (York County area fire fighters),two raters agreeing,data/money/industry/described.csv,https://www.govserv.org/US/Williamsburg/177943632240656/York-Poquoson-Williamsburg-James-City-Fire-Fighters-Paramedics-Dispatchers
 funder-d7647436cc,construction,business,"highway and bridge contractor in Ashland, Virginia",two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/stanley-construction-company-inc-ashland-va-23005
 funder-c6309966bd,business-professional,association,association of state government officials,two raters agreeing,data/money/industry/described.csv,https://ballotpedia.org/Council_of_State_Governments
-funder-02024fc37e,energy-utilities,association,"appears to be the political fund of Advanced Energy Economy, now Advanced Energy United",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/128368
+funder-02024fc37e,energy-utilities-environment,association,"appears to be the political fund of Advanced Energy Economy, now Advanced Energy United",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/128368
 funder-0e1a45b987,law-lobbying,business,"Aristotle, a political technology and consulting company",two raters agreeing,data/money/industry/described.csv,https://aristotle.com/
 funder-1f17346dc5,real-estate,business,"apartment complex in Yorktown, Virginia",two raters agreeing,data/money/industry/described.csv,https://apartments.com/grafton-station-apartments-yorktown-va/jwm3hv5
 funder-255d2ce0a7,construction,business,"industrial general contractor in Suffolk, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.doli.virginia.gov/wp-content/uploads/2018/04/Allfirst-for-Sponsor-Corner.pdf
@@ -837,7 +837,7 @@ funder-69135b13fe,multi-issue,cause group,Virginia PAC of Humane World Action Fu
 funder-6d7cf09259,health,business,corporate PAC of GlaxoSmithKline (GSK),two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00199703/
 funder-d9d03f3f33,finance-insurance,business,CNA Financial's main property and casualty insurer,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/CNA_Financial
 funder-742a4ba84b,labour-unions,union,Norfolk local of the International Longshoremen's Association,two raters agreeing,data/money/industry/described.csv,https://startpage.mapquest.com/us/virginia/ila-local-1248-387962915
-funder-b7b8a3af07,energy-utilities,business,"fuel oil dealer in Harrisonburg, Virginia",two raters agreeing,data/money/industry/described.csv,https://directory.yext.com/en/c-l-custer-llc-494301886
+funder-b7b8a3af07,energy-utilities-environment,business,"fuel oil dealer in Harrisonburg, Virginia",two raters agreeing,data/money/industry/described.csv,https://directory.yext.com/en/c-l-custer-llc-494301886
 funder-cec0ed950b,law-lobbying,business,Virginia Beach law firm,two raters agreeing,data/money/industry/described.csv,https://www.lawyers.com/virginia-beach/virginia/jeremiah-jake-a-denton-iv-158458841-a
 funder-bd3bbf407f,party-candidate,party or candidate group,caucus within the Democratic Party of Virginia,two raters agreeing,data/money/industry/described.csv,https://vademocrats.org/your-party/party-organizations-and-networks/
 funder-02e4fbf98a,finance-insurance,business,employee PAC of MetLife,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/itemizer/committee/C00040923/2024
@@ -847,17 +847,17 @@ funder-11eb2b836e,manufacturing,business,WestRock Company,two raters agreeing,da
 funder-486b3a8acf,construction,business,specialty door and equipment subcontractor,two raters agreeing,data/money/industry/described.csv,https://thebluebook.com/iProView/9023/modern-door-equipment-sales-inc/subcontractors
 funder-5131984113,health,business,,two raters agreeing,data/money/industry/described.csv,https://gene.com/about-us
 funder-5c0d9c12ef,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://datacenterdynamics.com/en/news/jk-land-holdings-buys-108-acres-for-data-center-development-in-ashburn-virginia
-funder-62c421010e,environment-energy-policy,cause group,"Sierra Club, environmental organization",two raters agreeing,data/money/industry/described.csv,https://sierraclub.org/about
+funder-62c421010e,energy-utilities-environment,cause group,"Sierra Club, environmental organization",two raters agreeing,data/money/industry/described.csv,https://sierraclub.org/about
 funder-6431b8f2e0,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://rebusinessonline.com/the-simpson-organization-purchased-office-portfolio-in-richmond-for-22m/
 funder-6663058c51,law-lobbying,business,law firm,two raters agreeing,data/money/industry/described.csv,https://www.lawyers.com/blacksburg/virginia/the-mitchell-law-firm-aplc-158811023-f/
-funder-6e621d282a,energy-utilities,business,"Probably Strata Solar, a North Carolina solar company",two raters agreeing,data/money/industry/described.csv,https://www.canarymedia.com/articles/enn/north-carolina-solar-company-seeks-veterans-for-virginia-expansion
+funder-6e621d282a,energy-utilities-environment,business,"Probably Strata Solar, a North Carolina solar company",two raters agreeing,data/money/industry/described.csv,https://www.canarymedia.com/articles/enn/north-carolina-solar-company-seeks-veterans-for-virginia-expansion
 funder-711bcb8ff8,transport-automotive,business,Alphabet subsidiary,two raters agreeing,data/money/industry/described.csv,https://www.waymo.com/about/
 funder-7174bd4bd0,multi-issue,cause group,political arm of Indian American Impact,two raters agreeing,data/money/industry/described.csv,https://iaimpact.org/about/
 funder-7d3491bb37,law-lobbying,business,lobbying firm in Richmond,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleB/294814
 funder-8eae2d019e,law-lobbying,business,law firm in Richmond,two raters agreeing,data/money/industry/described.csv,https://practicefinder.newpatientsinc.com/lawyer/commonwealth-law-group-richmond-va/
 funder-97024fb263,manufacturing,business,stone quarry in Lee County,two raters agreeing,data/money/industry/described.csv,https://mineralresourcemap.com/detail/10276731
 funder-9715502393,finance-insurance,business,"EarnIn, an earned wage access company",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Earnin
-funder-9771258c3b,energy-utilities,association,PAC of the Metallurgical Coal Producers Association,two raters agreeing,data/money/industry/described.csv,https://vpap.org/committees/370505/metallurgical-coal-producers-assn-pac
+funder-9771258c3b,energy-utilities-environment,association,PAC of the Metallurgical Coal Producers Association,two raters agreeing,data/money/industry/described.csv,https://vpap.org/committees/370505/metallurgical-coal-producers-assn-pac
 funder-9e6089c6d1,party-candidate,party or candidate group,a candidate's Senate campaign,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportXML/474447
 funder-a0a798fe0c,health,business,employee PAC of Genentech,two raters agreeing,data/money/industry/described.csv,https://www.gene.com/about-us/policy-advocacy
 funder-a4514e2317,party-candidate,party or candidate group,local Republican women's club,two raters agreeing,data/money/industry/described.csv,https://pcpatriot.com/republican-womens-group-celebrates-65-years/
@@ -865,7 +865,7 @@ funder-b1d2680b13,construction,business,"company in Bristol, Virginia, at the ad
 funder-b892199778,construction,business,"W.M. Jordan Company, contractor",two raters agreeing,data/money/industry/described.csv,https://www.enr.com/blogs/11-mid-atlantic-monitor/post/44657-wm-jordan-selected-as-enr-midatlantic-contractor-of-the-year
 funder-b9f1eecfbf,multi-issue,cause group,,two raters agreeing,data/money/industry/described.csv,https://www.federationforchildren.org/about
 funder-c3c835b267,construction,business,,two raters agreeing,data/money/industry/described.csv,https://vicoconstruction.com/
-funder-c442e9b7d8,energy-utilities,business,coal mining company,two raters agreeing,data/money/industry/described.csv,https://cardinalnews.org/2026/12/18/buchanan-county-mines-impacted-as-united-coal-shutters-operations-in-virginia-tennessee-and-west-virginia/
+funder-c442e9b7d8,energy-utilities-environment,business,coal mining company,two raters agreeing,data/money/industry/described.csv,https://cardinalnews.org/2026/12/18/buchanan-county-mines-impacted-as-united-coal-shutters-operations-in-virginia-tennessee-and-west-virginia/
 funder-c6cc8770e0,finance-insurance,business,,two raters agreeing,data/money/industry/described.csv,https://www.townebank.com/about-towne/
 funder-cf5bd2e82d,elections-representation,cause group,National Popular Vote Inc.,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/National_Popular_Vote_Inc.
 funder-d47858c483,health,business,PAC of Philips North America,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00239780/
@@ -910,7 +910,7 @@ funder-255ed05624,labour-unions,union,,two raters agreeing,data/money/industry/d
 funder-284718a7cd,manufacturing,business,"Electro-Mechanical, Bristol, Virginia manufacturer",two raters agreeing,data/money/industry/described.csv,https://vedp.org/press-release/2024-10/electro-mechanical-washington-county
 funder-32f6552abf,construction,business,Roanoke electrical and utility construction contractor,two raters agreeing,data/money/industry/described.csv,https://www.thebluebook.com/iProView/401464/richardson-wayland-electrical-co/subcontractors/
 funder-3a5d773c84,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://www.nissanusa.com/parts-service/en/dealer/lynchburg-nissan--3469
-funder-3acfb8f7f4,energy-utilities,business,Virginia employee PAC of American Electric Power (Appalachian Power),two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/428124
+funder-3acfb8f7f4,energy-utilities-environment,business,Virginia employee PAC of American Electric Power (Appalachian Power),two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/428124
 funder-3cd64fc590,transport-automotive,business,employee PAC of Enterprise Mobility (Enterprise Holdings),two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00219642/
 funder-4715eadf38,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://www.401khunter.com/plan/223623367/001
 funder-48c59eb240,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://www.storeopeninghours.com/food-lion-lovingston-va
@@ -950,7 +950,7 @@ funder-7954860171,manufacturing,business,commercial printer PXI (The Printing Ex
 funder-7a12dcaa55,party-candidate,party or candidate group,federal leadership PAC (sponsor not named on its FEC page),two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00787317/
 funder-7ac1fa462e,labour-unions,union,The Iron Workers union,two raters agreeing,data/money/industry/described.csv,"https://en.wikipedia.org/wiki/International_Association_of_Bridge,_Structural,_Ornamental_and_Reinforcing_Iron_Workers"
 funder-7d59ff9dc5,multi-issue,cause group,Hindu American political committee,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00729574/
-funder-7f4df56611,environment-energy-policy,cause group,nonprofit Permit Power,two raters agreeing,data/money/industry/described.csv,https://pv-magazine-usa.com/2026/11/24/permit-power-promotes-priority-state-policies-to-advance-home-solar-and-storage/
+funder-7f4df56611,energy-utilities-environment,cause group,nonprofit Permit Power,two raters agreeing,data/money/industry/described.csv,https://pv-magazine-usa.com/2026/11/24/permit-power-promotes-priority-state-policies-to-advance-home-solar-and-storage/
 funder-803dd9dd52,real-estate,business,Virginia Beach real estate company,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/461273?page=85
 funder-8617d77cf3,labour-unions,union,Hampton Roads Building and Construction Trades Council,two raters agreeing,data/money/industry/described.csv,https://nabtu.org/councils/virginia/?type=local
 funder-88d1907946,tobacco-cannabis,business,cigarette maker owned by Altria Group,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Philip_Morris_USA
@@ -970,7 +970,7 @@ funder-abd3aaceff,construction,business,"Fredericksburg, Virginia surveying firm
 funder-aeacc246e3,construction,business,,two raters agreeing,data/money/industry/described.csv,https://m.richmondfreepress.com/news/2022/jul/21/construction-leader-langston-r-davis-sr-dies
 funder-afd8ebc528,finance-insurance,business,"OneMain Financial, consumer lender",two raters agreeing,data/money/industry/described.csv,https://www.onemainfinancial.com/about-us
 funder-bb948e4f4e,finance-insurance,business,"Corpay, a business payments company",two raters agreeing,data/money/industry/described.csv,https://corpay.com/about
-funder-bcc5b7c10e,energy-utilities,business,coalbed methane gas operator,two raters agreeing,data/money/industry/described.csv,https://energy.virginia.gov/BoardDockets/VGOB_4235/4235_Board%20Transfer%20Order_Appalachian%20Energy%20-%20Coronado%20VA%20LLC.pdf
+funder-bcc5b7c10e,energy-utilities-environment,business,coalbed methane gas operator,two raters agreeing,data/money/industry/described.csv,https://energy.virginia.gov/BoardDockets/VGOB_4235/4235_Board%20Transfer%20Order_Appalachian%20Energy%20-%20Coronado%20VA%20LLC.pdf
 funder-be64457340,transport-automotive,business,"Hall MileOne Autogroup, a car dealer group",two raters agreeing,data/money/industry/described.csv,https://www.mileone.com/dealership/about.htm
 funder-c873f8486b,retail-hospitality,association,political committee of the Asian American Hotel Owners Association,two raters agreeing,data/money/industry/described.csv,https://aahoa.com/advocacy/government-affairs/about-aahoa-pac
 funder-c98eb645ff,tobacco-cannabis,association,Virginia association of small cannabis businesses,two raters agreeing,data/money/industry/described.csv,https://studiesvirginiageneralassembly.s3.amazonaws.com/meeting_docs/documents/000/002/878/original/Cannabis_Small_Business_Association.pdf
@@ -996,7 +996,7 @@ funder-ec2616cbb6,real-estate,business,,two raters agreeing,data/money/industry/
 funder-4f79d0d9aa,retail-hospitality,business,outdoor power equipment dealer,two raters agreeing,data/money/industry/described.csv,https://www.toro.com/en/toro-location/A000002957
 funder-61579c3a31,health,association,PAC of Virginia home care and hospice agencies,two raters agreeing,data/money/industry/described.csv,https://www.localcandidates.org/donors/org-virginia-home-care-and-hospice-pac
 funder-160c971791,guns,cause group,,two raters agreeing,data/money/industry/described.csv,https://www.americanhunter.org/articles/2011/2/2/virginia-hunting-dog-alliance-betrays-hunters
-funder-4183dca308,environment-energy-policy,cause group,PAC of the Virginia Chapter of the Sierra Club,two raters agreeing,data/money/industry/described.csv,https://sierraclub.org/virginia/political-programs
+funder-4183dca308,energy-utilities-environment,cause group,PAC of the Virginia Chapter of the Sierra Club,two raters agreeing,data/money/industry/described.csv,https://sierraclub.org/virginia/political-programs
 funder-8ea717deed,multi-issue,cause group,PAC backing Democratic women candidates in Virginia,two raters agreeing,data/money/industry/described.csv,https://cawp.rutgers.edu/node/4496
 funder-d6d78bc8b6,real-estate,association,apparently the Apartment and Office Building Association of Metropolitan Washington (same address),two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/7ea90939-a385-e111-9bed-984be103f032
 funder-f0b9b5f9a0,party-candidate,party or candidate group,"PAC formed by Kenneth Alexander, then a state senator",two raters agreeing,data/money/industry/described.csv,https://thenewjournalandguide.com/state-sen-alexander-gearing-up-for-norfolk-mayoral-race
@@ -1024,7 +1024,7 @@ funder-53ff6282b2,finance-insurance,business,federal PAC of State Farm insurance
 funder-5452353d54,transport-automotive,business,car dealership,two raters agreeing,data/money/industry/described.csv,https://www.cars.com/dealers/5243772/mercedes-benz-of-virginia-beach
 funder-5458fc76f2,real-estate,association,PAC of the Northern Virginia Building Industry Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/b51df1c6-c487-e111-9bed-984be103f032
 funder-56b4b1592f,party-candidate,party or candidate group,local Republican women's club,two raters agreeing,data/money/industry/described.csv,https://www.nfrw.org/news/ArtMID/10689/ArticleID/10460/Virginia-Beach-Republican-Women%e2%80%99s-Club-VA
-funder-58ec8de474,energy-utilities,business,employee PAC of RWE Clean Energy,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00761858/
+funder-58ec8de474,energy-utilities-environment,business,employee PAC of RWE Clean Energy,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00761858/
 funder-5afc1faa73,tobacco-cannabis,association,"PAC of the Cigar Association of Virginia, a trade association",two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/205729895
 funder-6357ce6f81,defense-contracting,business,employee PAC of RTX Corporation,two raters agreeing,data/money/industry/described.csv,https://www.rtx.com/en/who-we-are
 funder-6c745987fa,real-estate,association,PAC of the Virginia Apartment Management Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/e9e792a5-1003-e611-b6dc-984be103f032
@@ -1035,7 +1035,7 @@ funder-789f897960,real-estate,business,"employee PAC of Associa, a community ass
 funder-794e7b9259,health,association,PAC of the Virginia Assisted Living Association,two raters agreeing,data/money/industry/described.csv,https://virginianavigator.org/node/76809
 funder-7c5dd5b732,agriculture-food,association,PAC of the Virginia Farm Bureau Federation,two raters agreeing,data/money/industry/described.csv,https://www.vafb.com/membership-at-work/farmers-in-action/vfbf-agpac
 funder-7d47f17f70,labour-unions,union,PAC of the Communications Workers of America,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00002089/
-funder-7e120b09be,energy-utilities,business,"political committee of Virginia Natural Gas, Inc.",two raters agreeing,data/money/industry/described.csv,https://virginianaturalgas.com/about-us
+funder-7e120b09be,energy-utilities-environment,business,"political committee of Virginia Natural Gas, Inc.",two raters agreeing,data/money/industry/described.csv,https://virginianaturalgas.com/about-us
 funder-7edc7e2d31,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://www.virginia.org/listing/tobacco-company/957/amp/
 funder-81bd504c43,party-candidate,party or candidate group,local Republican men's club,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/245127
 funder-877b2c9ea7,health,business,"True Recovery RVA, addiction treatment provider",two raters agreeing,data/money/industry/described.csv,https://rehab.com/true-recovery-rva
@@ -1054,19 +1054,19 @@ funder-aebe52c5a0,real-estate,business,,two raters agreeing,data/money/industry/
 funder-b2c1f2ec13,health,association,PAC of the Virginia Health Care Association,two raters agreeing,data/money/industry/described.csv,https://www.vhca.org/about/
 funder-c7947516b8,party-candidate,party or candidate group,leadership PAC of U.S. Representative Elizabeth Fletcher of Texas,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/itemizer/committee/C00765198/2022
 funder-c81b5a6207,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/410390?page=12
-funder-cc6267a80b,energy-utilities,business,PAC of Enbridge (U.S.) Inc.,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00429662/
+funder-cc6267a80b,energy-utilities-environment,business,PAC of Enbridge (U.S.) Inc.,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00429662/
 funder-cffc70423d,health,business,"medical practice in Alexandria, Virginia",two raters agreeing,data/money/industry/described.csv,https://npifinder.com/1801115589/ama-medical-pllc
 funder-d9536786af,agriculture-food,business,small family farm,two raters agreeing,data/money/industry/described.csv,https://www.localharvest.org/burkeville-va/empyrean-acres-M63902
 funder-db5a8cf736,gambling,business,"Boyd Gaming and the Pamunkey Indian Tribe, developers of the Norfolk casino",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/771616a9-c8f2-4293-9e22-994042497af5
 funder-dcd113a2dc,transport-automotive,business,"trucking carrier in Emporia, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.lanefinder.com/c/rawlings_brothers_garage/858637
 funder-ddc7315035,party-candidate,party or candidate group,campaign committee of Maryland Delegate Chao Wu,two raters agreeing,data/money/industry/described.csv,https://chaowu.org/tag/delegate/
 funder-df89e4baec,defense-contracting,business,"Huntington Ingalls Industries, military shipbuilder",two raters agreeing,data/money/industry/described.csv,https://hii.com/our-history/
-funder-e288b7f358,environment-energy-policy,cause group,"PAC of Energy Right, a Richmond clean-energy advocacy nonprofit",two raters agreeing,data/money/industry/described.csv,https://www.canarymedia.com/articles/enn/conservative-clean-energy-advocate-wants-virginia-to-get-solar-right
+funder-e288b7f358,energy-utilities-environment,cause group,"PAC of Energy Right, a Richmond clean-energy advocacy nonprofit",two raters agreeing,data/money/industry/described.csv,https://www.canarymedia.com/articles/enn/conservative-clean-energy-advocate-wants-virginia-to-get-solar-right
 funder-e4cfb04436,labour-unions,union,local of the Amalgamated Transit Union,two raters agreeing,data/money/industry/described.csv,https://actionnetwork.org/groups/atu-local-689-union-2
 funder-e6df2e5563,agriculture-food,business,logging contractor,two raters agreeing,data/money/industry/described.csv,https://dof.virginia.gov/forest-management-health/landowner-assistance/business-directory/name/tapscott-bros-logging-inc/
 funder-ec2c38f5dc,real-estate,association,PAC of the Virginia Association of Realtors,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/05d69a09-d684-e111-9bed-984be103f032
 funder-f19ec9f00c,real-estate,business,"The Dragas Companies, a home builder",two raters agreeing,data/money/industry/described.csv,https://www.dragas.com/dragas-difference
-funder-f2091b5d4b,energy-utilities,business,renewable energy developer,two raters agreeing,data/money/industry/described.csv,https://new-leaf-energy.squarespace.com/what-we-do
+funder-f2091b5d4b,energy-utilities-environment,business,renewable energy developer,two raters agreeing,data/money/industry/described.csv,https://new-leaf-energy.squarespace.com/what-we-do
 funder-f7221ce960,labour-unions,union,PAC of the International Brotherhood of Teamsters,two raters agreeing,data/money/industry/described.csv,https://teamster.org/about-drive/
 funder-f9259b9de8,construction,business,"contracting company in Buchanan, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.buildzoom.com/contractor/ar-coffey-and-sons-inc
 funder-fbdfb119ec,finance-insurance,business,"Capital One (services company; reported as ""Capitol"")",two raters agreeing,data/money/industry/described.csv,https://www.fdic.gov/resources/resolutions/resolution-authority/resplans/plans/capitalone-1312.pdf
@@ -1101,7 +1101,7 @@ funder-23ffc27997,party-candidate,party or candidate group,local Republican wome
 funder-24401f9ede,law-lobbying,business,"law firm in Richmond, Virginia",two raters agreeing,data/money/industry/described.csv,https://lawyers.justia.com/lawyer/w-edward-riley-iv-1489547
 funder-286b10b6d8,construction,business,,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/443053
 funder-29430fa933,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://www.sec.gov/Archives/edgar/data/1065696/000106569623000008/lkq-20221231.htm
-funder-29b21aee48,energy-utilities,business,gas well drilling contractor in southwest Virginia,two raters agreeing,data/money/industry/described.csv,https://bbb.org/us/va/blue-ridge/category/gas-well-drilling
+funder-29b21aee48,energy-utilities-environment,business,gas well drilling contractor in southwest Virginia,two raters agreeing,data/money/industry/described.csv,https://bbb.org/us/va/blue-ridge/category/gas-well-drilling
 funder-2a42080886,health,association,a Virginia dentists' PAC,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/49105082-b079-e111-bf23-984be103f032
 funder-32bc1290be,technology-media,business,"Google, subsidiary of Alphabet",two raters agreeing,data/money/industry/described.csv,https://datacenters.google/locations/virginia/
 funder-3597171021,law-lobbying,business,law firm in Newport News,two raters agreeing,data/money/industry/described.csv,https://www.martindale.com/organization/patten-wornom-hatten-diamonstein-lc-1391733
@@ -1210,14 +1210,14 @@ funder-17921247fd,construction,business,masonry contractor,two raters agreeing,d
 funder-1880e1641a,law-lobbying,business,law firm in Southside Virginia,two raters agreeing,data/money/industry/described.csv,https://lawyers.justia.com/lawyer/mr-derrick-p-fellows-1494641
 funder-18cb450ba6,transport-automotive,business,towing company in central Virginia,two raters agreeing,data/money/industry/described.csv,https://runsignup.com/Race/61097/Sponsor/397787
 funder-194515af02,transport-automotive,business,Ford dealership in Fairfax,two raters agreeing,data/money/industry/described.csv,https://patch.com/virginia/chantilly/ted-britt-ford-s-ties-to-community-run-deep
-funder-1a2a1859ae,energy-utilities,association,Chesapeake Solar and Storage Association (CHESSA),two raters agreeing,data/money/industry/described.csv,https://www.idealist.org/en/nonprofit/a9929e0f0a944fbc974d72ec796b4b9f-chesapeake-solar-and-storage-association-washington
+funder-1a2a1859ae,energy-utilities-environment,association,Chesapeake Solar and Storage Association (CHESSA),two raters agreeing,data/money/industry/described.csv,https://www.idealist.org/en/nonprofit/a9929e0f0a944fbc974d72ec796b4b9f-chesapeake-solar-and-storage-association-washington
 funder-1a54f752f1,labour-unions,union,Iron Workers union,two raters agreeing,data/money/industry/described.csv,"https://en.wikipedia.org/wiki/International_Association_of_Bridge,_Structural,_Ornamental_and_Reinforcing_Iron_Workers"
 funder-1a56f2a1e3,law-lobbying,business,lobbying arm of BGR Group,two raters agreeing,data/money/industry/described.csv,https://legistorm.com/organization/summary/100826/BGR_Government_Affairs_LLC.html
 funder-1af4b920eb,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://petersenfirm.com/about/
 funder-1b4cc1330e,business-professional,business,,two raters agreeing,data/money/industry/described.csv,http://www.evergreenlawn.org/
 funder-1bb7c436e9,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://uscarjunker.com/junk-yards/meeks-recycling-and-salvage-martinsville
-funder-1c2df16dbf,environment-energy-policy,cause group,connected PAC of the Environmental Defense Action Fund (EDF Action),two raters agreeing,data/money/industry/described.csv,https://www.edfaction.org/edf-action-pac/
-funder-1cb4e3ca7e,environment-energy-policy,cause group,"PAC of Clean Virginia, a 501(c)(4) group",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Clean_Virginia
+funder-1c2df16dbf,energy-utilities-environment,cause group,connected PAC of the Environmental Defense Action Fund (EDF Action),two raters agreeing,data/money/industry/described.csv,https://www.edfaction.org/edf-action-pac/
+funder-1cb4e3ca7e,energy-utilities-environment,cause group,"PAC of Clean Virginia, a 501(c)(4) group",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Clean_Virginia
 funder-1cd9a2101e,retail-hospitality,association,PAC of the Virginia Asian American Store Owners Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/a23cf22e-ff3d-4b1c-88c6-541e04504103
 funder-1d0ba9d686,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://www.chamberofcommerce.com/business-directory/virginia/portsmouth/tool-store/2000539930-grimsley-s-house-of-tools
 funder-1e2ab39b73,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://ai.fmcsa.dot.gov/SMS/Carrier/732768/CompleteProfile.aspx
@@ -1232,7 +1232,7 @@ funder-2b4b9ad0ba,labour-unions,union,"AFL-CIO, the federation of labor unions",
 funder-2b7672b294,real-estate,business,"Eastwood Homes, a home builder",two raters agreeing,data/money/industry/described.csv,https://www.eastwoodhomes.com/richmond
 funder-2ef95820ad,manufacturing,business,employee PAC of AdvanSix Inc.,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/AdvanSix
 funder-3088cacf1c,construction,association,association of contractors in Virginia,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/292627?page=17
-funder-3371f537b4,energy-utilities,business,Northern Virginia Electric Cooperative (NOVEC),two raters agreeing,data/money/industry/described.csv,https://www.novec.com/About_NOVEC
+funder-3371f537b4,energy-utilities-environment,business,Northern Virginia Electric Cooperative (NOVEC),two raters agreeing,data/money/industry/described.csv,https://www.novec.com/About_NOVEC
 funder-3441175a17,finance-insurance,business,Morgan Stanley (company),two raters agreeing,data/money/industry/described.csv,https://www.morganstanley.com/about-us.html
 funder-35b1a354b4,finance-insurance,business,,two raters agreeing,data/money/industry/described.csv,https://builtin.com/company/lendmark-financial-services
 funder-365afd36b9,party-candidate,party or candidate group,"leadership PAC sponsored by Jared Moskowitz, Democrat of Florida",two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00831362/?cycle=2026&tab=about-committee
@@ -1256,7 +1256,7 @@ funder-49f61edc08,real-estate,business,,two raters agreeing,data/money/industry/
 funder-4aef8d93b9,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/lobbying/firm/319770
 funder-4bc40f9b95,finance-insurance,association,PAC of the National Association of Mutual Insurance Companies,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/National_Association_of_Mutual_Insurance_Companies
 funder-4bf5d1bee3,technology-media,business,,two raters agreeing,data/money/industry/described.csv,https://clutch.co/profile/dpr-solutions
-funder-4e73889f5f,environment-energy-policy,cause group,,two raters agreeing,data/money/industry/described.csv,https://chesapeakeclimate.org/about-us/
+funder-4e73889f5f,energy-utilities-environment,cause group,,two raters agreeing,data/money/industry/described.csv,https://chesapeakeclimate.org/about-us/
 funder-4fc2c9c489,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://phoenix.aws.mapquest.com/us/virginia/bricker-anderson-johnson-266169460
 funder-512cc74191,technology-media,business,Vantage Data Centers (name as reported appears misspelled),two raters agreeing,data/money/industry/described.csv,https://vantage-dc.com/company/
 funder-5372da5913,manufacturing,business,"septic products maker, part of Advanced Drainage Systems",two raters agreeing,data/money/industry/described.csv,https://adspipe.com/infiltrator
@@ -1267,7 +1267,7 @@ funder-5dd764ec7e,retail-hospitality,business,,two raters agreeing,data/money/in
 funder-5e285d8e3b,multi-issue,cause group,"PAC of Pro-Choice Virginia, now REPRO Rising Virginia",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/20dbd705-b687-e111-9bed-984be103f032
 funder-5e35a370fe,transport-automotive,business,a car dealership,two raters agreeing,data/money/industry/described.csv,https://cars.com/dealers/151498/richmond-ford-lincoln
 funder-5ecf635779,business-professional,association,PAC of Virginia's Commissioners of the Revenue,two raters agreeing,data/money/industry/described.csv,https://vacomrev.com/get-involved/corpac/
-funder-5fe1b4b3f8,environment-energy-policy,cause group,PAC of Clean Virginia,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Clean_Virginia
+funder-5fe1b4b3f8,energy-utilities-environment,cause group,PAC of Clean Virginia,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Clean_Virginia
 funder-6063729774,construction,business,general contractor,two raters agreeing,data/money/industry/described.csv,https://thebluebook.com/iProView/1713272
 funder-62e84ca1b5,alcohol,business,"probably Diageo North America, the U.S. arm of the spirits company (name as reported differs)",two raters agreeing,data/money/industry/described.csv,https://opencorporates.com/companies/us_ct/0134374
 funder-64595a1cb7,party-candidate,party or candidate group,Rockingham County Democratic Committee,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/434310
@@ -1296,11 +1296,11 @@ funder-7a1661634f,party-candidate,party or candidate group,PAC created to suppor
 funder-7b3047c0ba,party-candidate,party or candidate group,"Democratic women's club in Orange County, California",two raters agreeing,data/money/industry/described.csv,https://secure.actblue.com/donate/2026membership
 funder-7c30c20f71,health,business,a dentist's practice in Pulaski,two raters agreeing,data/money/industry/described.csv,https://www.vadental.org/home/2022/09/23/9-23-2022-1-29-PM-The-Virginia-Dental-Association-Welcomes-New-Leaders
 funder-7c66dda03b,construction,business,"structural steel detailing firm in Carrollton, Virginia",two raters agreeing,data/money/industry/described.csv,https://governmentbidders.com/government-bidders/contractor-5426136-CAD-STRUCTURAL-DETAILIN.htm
-funder-7d5747555f,energy-utilities,business,Berkshire Hathaway Energy,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Berkshire_Hathaway_Energy
+funder-7d5747555f,energy-utilities-environment,business,Berkshire Hathaway Energy,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Berkshire_Hathaway_Energy
 funder-7dc14e86bc,party-candidate,party or candidate group,Orange County Democratic Committee,two raters agreeing,data/money/industry/described.csv,https://secure.actblue.com/donate/ocdc-donate
 funder-7f3658ab2a,construction,business,paving company in Manassas,two raters agreeing,data/money/industry/described.csv,https://www.virginiaresources.gov/board-highlight-david-branscome/
 funder-7fbb8add41,alcohol,business,"division of the Sheehan Family Companies, a beverage distribution network",two raters agreeing,data/money/industry/described.csv,https://www.specialtybevva.com/?p=305
-funder-8036c1d293,environment-energy-policy,cause group,Natural Resources Defense Council (environmental nonprofit),two raters agreeing,data/money/industry/described.csv,https://www.nrdc.org/about
+funder-8036c1d293,energy-utilities-environment,cause group,Natural Resources Defense Council (environmental nonprofit),two raters agreeing,data/money/industry/described.csv,https://www.nrdc.org/about
 funder-80594acfed,health,business,an independent pharmacy in Williamsburg,two raters agreeing,data/money/industry/described.csv,https://wydaily.com/local-news/2021/04/06/williamsburg-drug-co-brings-specialized-care/
 funder-81f1fc2b4e,finance-insurance,business,"Brigit, financial app company",two raters agreeing,data/money/industry/described.csv,https://www.hellobrigit.com/about
 funder-83116f35cf,labour-unions,union,a local of the SMART union,two raters agreeing,data/money/industry/described.csv,https://www.smart-union.org/who-we-are/
@@ -1351,9 +1351,9 @@ funder-bcc751df47,health,business,employee PAC of Sanofi US Services Inc.,two ra
 funder-bd3a4d21a1,manufacturing,business,,two raters agreeing,data/money/industry/described.csv,https://cardinalnews.org/2024/07/09/tazewell-based-mining-equipment-manufacturer-expanding-into-russell-county-creating-75-jobs/
 funder-bfb7640491,gambling,business,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/DraftKings
 funder-c14d7ad4d1,health,business,employee PAC of Abbott Laboratories,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00040279/
-funder-c39b565217,energy-utilities,business,Employee PAC of Washington Gas Light Company,two raters agreeing,data/money/industry/described.csv,https://www.washingtongas.com/about
+funder-c39b565217,energy-utilities-environment,business,Employee PAC of Washington Gas Light Company,two raters agreeing,data/money/industry/described.csv,https://www.washingtongas.com/about
 funder-c4b3e01a5d,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://www.cars.com/dealers/8768/steven-toyota/
-funder-c56c3ebc01,energy-utilities,business,"NextEra Energy, Inc.",two raters agreeing,data/money/industry/described.csv,https://www.nexteraenergy.com/company.html
+funder-c56c3ebc01,energy-utilities-environment,business,"NextEra Energy, Inc.",two raters agreeing,data/money/industry/described.csv,https://www.nexteraenergy.com/company.html
 funder-c60a3302f8,law-lobbying,business,law firm,two raters agreeing,data/money/industry/described.csv,https://www.bangelaw.com/about-us
 funder-c7d6ff8582,party-candidate,party or candidate group,a party's 8th congressional district committee (party not stated),two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/198797
 funder-c7f477d18a,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://holtzmanvogel.com/firm/about
@@ -1389,13 +1389,13 @@ funder-e8bd8cc1d5,transport-automotive,business,"Southern Team Automall, a Roano
 funder-e9b25ee2be,retail-hospitality,business,beach clothing and souvenir store chain,two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/sunsations-inc-virginia-beach-va-23454
 funder-ec57b35375,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://ai.fmcsa.dot.gov/SMS/Carrier/578531/Overview.aspx
 funder-ec6cd9198d,health,business,PAC of Haleon,two raters agreeing,data/money/industry/described.csv,https://haleon.com/who-we-are
-funder-ee4c432560,energy-utilities,business,solar developer Pivot Energy,two raters agreeing,data/money/industry/described.csv,https://www.pivotenergy.net/about-us
+funder-ee4c432560,energy-utilities-environment,business,solar developer Pivot Energy,two raters agreeing,data/money/industry/described.csv,https://www.pivotenergy.net/about-us
 funder-eff84ee8f0,law-lobbying,business,Charlottesville law firm,two raters agreeing,data/money/industry/described.csv,https://www.martindale.com/organization/livingston-law-group-pllc-300024499/
 funder-f0ab6ed736,construction,business,"contractor and building supply business in Chester, Virginia",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/360208
 funder-f163a29432,technology-media,business,,two raters agreeing,data/money/industry/described.csv,https://store.cablesplususa.com/about-us/
 funder-f2376aa2e9,construction,business,"electrical contractor in Axton, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.bbb.org/us/va/axton/profile/electrical-contractors/washington-electric-service-0613-90038267
 funder-f2c5a6c764,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://www.carriersource.io/carriers/garten-trucking-ii-lc
-funder-f564e27b4a,energy-utilities,business,"Sterling Oil Co., fuel distributor",two raters agreeing,data/money/industry/described.csv,https://www.oilmonster.com/company/sterling-oil-co/67691
+funder-f564e27b4a,energy-utilities-environment,business,"Sterling Oil Co., fuel distributor",two raters agreeing,data/money/industry/described.csv,https://www.oilmonster.com/company/sterling-oil-co/67691
 funder-f89533ab2c,labour-unions,union,political fund of Roofers Local Union 30,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00125534/
 funder-f896dfc34d,finance-insurance,business,"PAC of The Doctors Company, a medical malpractice insurer",two raters agreeing,data/money/industry/described.csv,https://www.thedoctors.com/docpac
 funder-f8b3dfeacd,finance-insurance,business,,two raters agreeing,data/money/industry/described.csv,https://www.jtmorriss.com/obituaries/william-talley
@@ -1426,7 +1426,7 @@ funder-21660a6750,tobacco-cannabis,business,"Columbia Care, a cannabis company",
 funder-2e0747352c,business-professional,business,"hair salon and spa in McLean, Virginia",two raters agreeing,data/money/industry/described.csv,https://arlingtonmagazine.com/listing/dolce-vita-salon-spa
 funder-32b970fc21,agriculture-food,business,,two raters agreeing,data/money/industry/described.csv,https://augustafreepress.com/news/afton-farm-stand-opens-on-route-151-featuring-goods-from-seven-sources/
 funder-35c7ad144e,health,business,"optometry practice in Burke, Virginia",two raters agreeing,data/money/industry/described.csv,https://providers.sharecare.com/find-a-doctor/group-profile/va-virginia/burke/gene-sweetnam-od-pc-x5rfp4
-funder-41c9d3b032,energy-utilities,business,"family-owned fuel company in Gloucester, Virginia",two raters agreeing,data/money/industry/described.csv,https://lpgasmagazine.com/?p=64180
+funder-41c9d3b032,energy-utilities-environment,business,"family-owned fuel company in Gloucester, Virginia",two raters agreeing,data/money/industry/described.csv,https://lpgasmagazine.com/?p=64180
 funder-518259c96e,law-lobbying,business,law practice of a former member of the House of Delegates,two raters agreeing,data/money/industry/described.csv,https://www.chrispeace.com/meet-chris
 funder-66a9e7b47a,law-lobbying,business,"Cozen O'Connor, a law firm with a Richmond office",two raters agreeing,data/money/industry/described.csv,https://www.cozen.com/news-resources/news/2018/cozen-o-connor-s-state-ag-practice-opens-virginia-office-to-expand-state-government-and-legislative-services
 funder-6b9b75f5a5,health,association,PAC of a Virginia family physicians' association,two raters agreeing,data/money/industry/described.csv,https://vafp.org/membership-benefits/
@@ -1512,7 +1512,7 @@ funder-4232ecae65,health,association,PAC of the Virginia Association of Nurse An
 funder-43f439ca56,health,association,PAC of Virginia chiropractors; the Virginia Chiropractic Association is its largest donor,two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/committees/319379/chiropractic-pac-of-virginia/
 funder-4586de74b5,retail-hospitality,business,restaurant,two raters agreeing,data/money/industry/described.csv,https://connect.regencycenters.com/blog/learn-art-sushi-kumo-asian-bistro/
 funder-48c4a8ac1a,transport-automotive,business,"Transurban, toll-road operator (name misspelled in the report)",two raters agreeing,data/money/industry/described.csv,https://www.expresslanes.com/about
-funder-4a6a052aca,environment-energy-policy,cause group,electoral arm of Environment America,two raters agreeing,data/money/industry/described.csv,https://environmentamerica.org/feature/ame/environment-america-voter-action
+funder-4a6a052aca,energy-utilities-environment,cause group,electoral arm of Environment America,two raters agreeing,data/money/industry/described.csv,https://environmentamerica.org/feature/ame/environment-america-voter-action
 funder-4c8eb25675,retail-hospitality,business,U.S. division of the grocer Ahold Delhaize,two raters agreeing,data/money/industry/described.csv,https://aholddelhaizeusa.gcs-web.com/about-us
 funder-4d00650153,party-candidate,party or candidate group,Local committee of the Republican Party of Virginia,two raters agreeing,data/money/industry/described.csv,https://virginia.gop/event/emporia-greensville-gop-mass-meeting/emporia-2020-mass-meeting-call-1
 funder-4d035cba8d,construction,business,,two raters agreeing,data/money/industry/described.csv,https://governmentbidders.com/government-bidders/contractor-5778777-ENGINEERING-AND-TESTIN.htm
@@ -1528,7 +1528,7 @@ funder-524cb702b3,business-professional,business,interior design business,two ra
 funder-52f54bfb8a,health,business,,two raters agreeing,data/money/industry/described.csv,https://www.findseniormed.com/provider-group/9638275183/center-for-health-and-cancer-prevention-pc
 funder-547a0dd5a7,law-lobbying,business,"personal injury law firm in Richmond, Virginia",two raters agreeing,data/money/industry/described.csv,https://practicefinder.newpatientsinc.com/lawyer/blank-marcus-llc-richmond-va/
 funder-54dbee0b38,construction,business,engineering firm,two raters agreeing,data/money/industry/described.csv,https://www.monster.com/job-openings/licensed-professional-engineer-pe-mechanical-or-electrical-springfield-va--42ae94e1-a88d-4de9-8ea9-4a77003a56ed
-funder-54f85a697b,energy-utilities,business,distributed energy business,two raters agreeing,data/money/industry/described.csv,https://findenergy.com/solar/aes-distributed-energy/
+funder-54f85a697b,energy-utilities-environment,business,distributed energy business,two raters agreeing,data/money/industry/described.csv,https://findenergy.com/solar/aes-distributed-energy/
 funder-550bdc9b6b,transport-automotive,business,auto repair shop; which Virginia shop of this name is not settled,two raters agreeing,data/money/industry/described.csv,https://local.demandforce.com/b/Auto-Haus-Yorktown
 funder-57c2a8e856,real-estate,association,trade association of home builders in the Lynchburg area,two raters agreeing,data/money/industry/described.csv,https://business.lynchburgregion.org/list/member/home-building-association-of-central-virginia-972
 funder-58926b73d3,labour-unions,union,regional council of United Association plumbers and pipefitters locals,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/832785579
@@ -1557,7 +1557,7 @@ funder-780ab607b8,finance-insurance,business,"bank headquartered in McLean, Virg
 funder-78fbab0dd2,multi-issue,cause group,PAC of REPRO Rising Virginia (formerly NARAL Virginia),two raters agreeing,data/money/industry/described.csv,https://virginiamercury.com/2022/06/09/one-of-virginias-biggest-pro-choice-advocacy-groups-is-preparing-for-a-post-roe-future/
 funder-79730d01e8,defense-contracting,business,"federal IT contractor in Vienna, Virginia",two raters agreeing,data/money/industry/described.csv,https://govtribe.com/vendors/deosi-llc-5sn49
 funder-7a1dcd499a,multi-issue,cause group,Fredericksburg-area women's political committee,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/cb71f874-edc8-e411-9733-984be103f032
-funder-7a59a19abf,energy-utilities,business,"solar certificate broker, offshoot of Sun Tribe's solar business",two raters agreeing,data/money/industry/described.csv,https://recmint.com/article/sun-tribe-trading-rebranded-to-recmint
+funder-7a59a19abf,energy-utilities-environment,business,"solar certificate broker, offshoot of Sun Tribe's solar business",two raters agreeing,data/money/industry/described.csv,https://recmint.com/article/sun-tribe-trading-rebranded-to-recmint
 funder-7af4d3af2a,construction,business,road and bridge contractor in the Roanoke area,two raters agreeing,data/money/industry/described.csv,https://business.roanokechamber.org/list/member/lanford-brothers-company-inc-141
 funder-7b1e60d86e,transport-automotive,business,employee PAC of General Motors,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/414012
 funder-7d11056e17,labour-unions,association,Virginia federation of the National Active and Retired Federal Employees Association,two raters agreeing,data/money/industry/described.csv,https://seniornavigator.org/print/pdf/node/33600
@@ -1568,7 +1568,7 @@ funder-8ce55ba4db,law-lobbying,business,a law firm,two raters agreeing,data/mone
 funder-8d8ccce8c8,finance-insurance,business,,two raters agreeing,data/money/industry/described.csv,https://www.experience.com/reviews/carrie-18123563
 funder-8e377e8893,gambling,association,,two raters agreeing,data/money/industry/described.csv,https://thevcgc.org/
 funder-8e9ef18b4b,law-lobbying,business,"law firm in Leesburg, Virginia",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/332171?page=2
-funder-91c23cb07c,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://energy.virginia.gov/public/documents/newsroom/2024/Coal Mine Safety Awards Press Release.pdf
+funder-91c23cb07c,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://energy.virginia.gov/public/documents/newsroom/2024/Coal Mine Safety Awards Press Release.pdf
 funder-9294adca98,construction,business,,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/360307
 funder-92fc8ed48c,technology-media,business,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Comcast
 funder-941af3bdea,law-lobbying,business,"law firm Hunton Andrews Kurth, registered lobbyist for LKQ Corp.",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Hunton_Andrews_Kurth
@@ -1631,7 +1631,7 @@ funder-d3080b3881,construction,business,,two raters agreeing,data/money/industry
 funder-d426d7345f,real-estate,business,"Fredericksburg, Virginia real-estate firm",two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/jarrell-properties-inc-fredericksburg-va-22401
 funder-d520d6ff55,retail-hospitality,association,PAC of Virginia retailers,two raters agreeing,data/money/industry/described.csv,https://www.transparencyusa.org/va/committee/virginia-retailers-pac-pac-12-00409-pac
 funder-d688cc7180,construction,business,"environmental consulting and remediation firm in Chantilly, Virginia",two raters agreeing,data/money/industry/described.csv,https://clutch.co/profile/environmental-consultants-contractors
-funder-d6c271a0ff,energy-utilities,business,"Ultra Petroleum LLC, an energy company",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/431061
+funder-d6c271a0ff,energy-utilities-environment,business,"Ultra Petroleum LLC, an energy company",two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/431061
 funder-d834cd7274,business-professional,business,,two raters agreeing,data/money/industry/described.csv,https://www.dcjs.virginia.gov/node/1142
 funder-d8cffabdee,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://www.lawyers.com/alexandria/virginia/law-office-of-deborah-g-matthews-44657610-f/
 funder-da1cb65e53,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://lynchburgbusinessmag.com/petty-livingston-and-sova-legal-merge/
@@ -1639,7 +1639,7 @@ funder-daf0fae319,health,association,PAC of the Virginia Veterinary Medical Asso
 funder-db921ac378,retail-hospitality,business,employee PAC of Hilton Worldwide,two raters agreeing,data/money/industry/described.csv,https://www.fec.gov/data/committee/C00213074/
 funder-dbb22d130e,defense-contracting,business,,two raters agreeing,data/money/industry/described.csv,https://marketplace.aviationweek.com/company/aero-international-inc
 funder-dec1d6a873,construction,business,a well and pump contractor in Painter,two raters agreeing,data/money/industry/described.csv,https://thedriller.com/articles/90276-how-can-drilling-companies-keep-customers-happy
-funder-df1e8a12ad,environment-energy-policy,cause group,Virginia Chapter of the Sierra Club,two raters agreeing,data/money/industry/described.csv,https://www.sierraclub.org/virginia
+funder-df1e8a12ad,energy-utilities-environment,cause group,Virginia Chapter of the Sierra Club,two raters agreeing,data/money/industry/described.csv,https://www.sierraclub.org/virginia
 funder-df5b2882f9,labour-unions,union,local of the International Union of Operating Engineers,two raters agreeing,data/money/industry/described.csv,https://www.wikipedia.com/wiki/IUOE
 funder-e21b9acbac,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://www.realty.com/office/335929/re-max_at_work
 funder-e5b75aecae,health,business,,two raters agreeing,data/money/industry/described.csv,https://npifinder.com/1700809506/stephen-brian-alouf
@@ -1649,7 +1649,7 @@ funder-f1816cf4b7,health,association,PAC of the Virginia Hospital & Healthcare A
 funder-f31ca98ed6,party-candidate,party or candidate group,local Republican PAC based in Farmville,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/a2e452c9-8705-4c93-b03b-60499bf6ffbc
 funder-f3c4271c4d,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/donors/434295-om-shri-hari-inc-jg-food-mart/
 funder-f4bc7152b3,agriculture-food,business,,two raters agreeing,data/money/industry/described.csv,https://www.fieldandcattle.com/farms/diamond-s-farms
-funder-f63dcbee0e,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://www.oilmonster.com/company/heas-energy-services-llc/72087
+funder-f63dcbee0e,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://www.oilmonster.com/company/heas-energy-services-llc/72087
 funder-f7fc160eaf,finance-insurance,business,"Nationwide, insurance and financial services group",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Nationwide_Mutual_Insurance_Company
 funder-f909792368,technology-media,business,T-Mobile US,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/T-Mobile_US
 funder-f90e68ea79,labour-unions,union,A letter carriers' union; the record does not say which one or which branch,two raters agreeing,data/money/industry/described.csv,https://www.nalc.org/government-affairs/political-activity/states/virginia
@@ -1722,7 +1722,7 @@ funder-06ea7c69af,finance-insurance,business,"insurance agency in Lancaster, Vir
 funder-07496b1392,law-lobbying,business,law and lobbying practice,two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/lobbying/lobbyist/25523
 funder-0c4c207fbc,transport-automotive,business,car dealership,two raters agreeing,data/money/industry/described.csv,https://www.truecar.com/dealership/mcdonough-toyota-32272/profile
 funder-1393e03be4,business-professional,business,,two raters agreeing,data/money/industry/described.csv,https://homeyou.com/webbs-lawn-service-manassas-va
-funder-13d1651c74,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/davenport-energy-acquires-fuel-oil-companies/
+funder-13d1651c74,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://virginiabusiness.com/davenport-energy-acquires-fuel-oil-companies/
 funder-15c88cfae2,elections-representation,cause group,"OneVirginia2021, redistricting reform group",two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/OneVirginia2021
 funder-16094f54d2,law-lobbying,business,law firm in Richmond,two raters agreeing,data/money/industry/described.csv,https://www.martindale.com/organization/alex-taylor-law-plc-300019495/
 funder-162c4600b1,multi-issue,other,nonprofit cultural center in Virginia Beach,two raters agreeing,data/money/industry/described.csv,https://www.whro.org/arts-culture/2025-02-26/virginia-african-american-cultural-center-to-receive-1-million-from-state-for-construction
@@ -1734,16 +1734,16 @@ funder-221517e583,transport-automotive,association,PAC of the Virginia Trucking 
 funder-27b815719d,real-estate,business,real estate brokerage in the New Kent area of Virginia,two raters agreeing,data/money/industry/described.csv,https://www.homes.com/real-estate-agents/paul-robinson/nbrgnyn
 funder-29d10ecdf0,party-candidate,party or candidate group,local club of the National Federation of Republican Women,two raters agreeing,data/money/industry/described.csv,https://www.nfrw.org/directory
 funder-2a2acc3508,multi-issue,,"charity for military veterans in Altavista, Virginia",two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/842852661
-funder-2ab96d588d,energy-utilities,business,Gainesville fuel distributor,two raters agreeing,data/money/industry/described.csv,https://craft.co/fannon-petroleum-services
+funder-2ab96d588d,energy-utilities-environment,business,Gainesville fuel distributor,two raters agreeing,data/money/industry/described.csv,https://craft.co/fannon-petroleum-services
 funder-2fd291eb43,labour-unions,union,association of Virginia State Police employees,two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/lobbying/client/148775
 funder-30d0070cf6,law-lobbying,business,law firm Phelan Petty,two raters agreeing,data/money/industry/described.csv,https://www.martindale.com/organization/phelan-petty-injury-lawyers-1398218
 funder-3111cfbe58,health,business,"chiropractic practice in Fredericksburg, Virginia",two raters agreeing,data/money/industry/described.csv,https://doctor.webmd.com/practice/bowers-family-chiropractic-pc-75c8d3e6-335d-4a6f-a3eb-18f87b3a230e
-funder-353213d109,energy-utilities,business,"operator of a gas station in Alexandria, Virginia",two raters agreeing,data/money/industry/described.csv,https://alexandriava.gov/sites/default/files/2025-03/sup_2024-00083_signed_certificate.pdf
+funder-353213d109,energy-utilities-environment,business,"operator of a gas station in Alexandria, Virginia",two raters agreeing,data/money/industry/described.csv,https://alexandriava.gov/sites/default/files/2025-03/sup_2024-00083_signed_certificate.pdf
 funder-372bb3b9bf,retail-hospitality,business,a boat dealer in Stafford,two raters agreeing,data/money/industry/described.csv,https://slipstreamboating.com/boat-dealers/va/stafford/affordable-outdoors/
 funder-3ae1b20f32,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://www.vpap.org/committees/212113/donor/279922
 funder-3d66a310fd,multi-issue,cause group,PAC backing rural Democratic candidates,two raters agreeing,data/money/industry/described.csv,https://theruralroute.beehiiv.com/p/no-one-is-left-behind-unless-you-re-a-rural-democratic-candidate
 funder-3e6b46141a,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://kilmarnockinn.com
-funder-4231136241,environment-energy-policy,cause group,"NRDC Action Fund, 501(c)(4) affiliate of the Natural Resources Defense Council",two raters agreeing,data/money/industry/described.csv,https://nrdcactionfund.org/about
+funder-4231136241,energy-utilities-environment,cause group,"NRDC Action Fund, 501(c)(4) affiliate of the Natural Resources Defense Council",two raters agreeing,data/money/industry/described.csv,https://nrdcactionfund.org/about
 funder-439a1fa6d9,agriculture-food,business,"Belmont Peanuts, a family-run peanut company",two raters agreeing,data/money/industry/described.csv,https://www.governor.virginia.gov/newsroom/all-releases/2018/september/headline-831278-en.html
 funder-45a28f12f6,law-lobbying,business,law firm Reed Smith,two raters agreeing,data/money/industry/described.csv,https://www.reedsmith.com/about-us/
 funder-49a766fb6b,business-professional,other,,two raters agreeing,data/money/industry/described.csv,https://projects.propublica.org/nonprofits/organizations/320248301
@@ -1751,7 +1751,7 @@ funder-4a7f38bc19,real-estate,business,real estate brokerage,two raters agreeing
 funder-51a6cd2f7a,party-candidate,party or candidate group,local Republican women's club in Augusta County,two raters agreeing,data/money/industry/described.csv,https://vfrw.org/Club_Directory
 funder-5b5adfa125,business-professional,business,company of a political scientist and commentator,two raters agreeing,data/money/industry/described.csv,https://www.huckabee.tv/guests/d?page=4
 funder-5de8c7a2a1,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://lawyers.findlaw.com/virginia/courtland/1440275_1/
-funder-5feb1fa7dc,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://www.oilmonster.com/company/supreme-petroleum-inc/65452
+funder-5feb1fa7dc,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://www.oilmonster.com/company/supreme-petroleum-inc/65452
 funder-61e60c55b7,real-estate,business,,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/ScheduleA/454136?page=16
 funder-66bd8449ab,health,business,,two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/colonial-eye-care-plc-williamsburg-va-23185
 funder-6a5e1c1ac6,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://familydestinationsguide.com/market-hunters-virginia-bargain/
@@ -1770,10 +1770,10 @@ funder-83f3b19cf0,health,business,autism therapy telehealth company,two raters a
 funder-842d5b4e5d,law-lobbying,business,New Jersey arm of the lobbying firm Tonio Burgos & Associates,two raters agreeing,data/money/industry/described.csv,https://littlesis.org/org/19775-Tonio_Burgos_&_Associates
 funder-8470a015af,retail-hospitality,business,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Sheetz
 funder-86aa415a46,health,business,Virginia Beach home care franchise (Home Instead Senior Care),two raters agreeing,data/money/industry/described.csv,https://www.buzzfile.com/business/Home-Instead-Senior-Care-757-631-7744
-funder-8d070a5fce,energy-utilities,business,natural gas pipeline and storage subsidiary of Berkshire Hathaway Energy,two raters agreeing,data/money/industry/described.csv,https://www.brkenergy.com/our-businesses/bhe-gts
+funder-8d070a5fce,energy-utilities-environment,business,natural gas pipeline and storage subsidiary of Berkshire Hathaway Energy,two raters agreeing,data/money/industry/described.csv,https://www.brkenergy.com/our-businesses/bhe-gts
 funder-8d0ed93fc4,health,business,,two raters agreeing,data/money/industry/described.csv,https://doctor.webmd.com/practice/griffin-and-errera-orthodontics-f5a406f8-e631-4b02-ad05-f37d76889533
 funder-93ea3338df,party-candidate,,Pennington Gap PAC linked by its spending to the Democratic Party of Virginia Rural Caucus retreat,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/734efffc-e500-4196-80b1-c1748988f731
-funder-9b29f160a0,energy-utilities,business,"petroleum distributor in Milford, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.oilmonster.com/company/em-gray-son/66120
+funder-9b29f160a0,energy-utilities-environment,business,"petroleum distributor in Milford, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.oilmonster.com/company/em-gray-son/66120
 funder-9d54704b85,party-candidate,party or candidate group,Campaign committee of Delegate Bobby Orrock,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Report/Index/491166
 funder-a0a0103d2b,construction,business,,two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/j-severt-contracting-llc-church-road-va-23833
 funder-a0afd75671,transport-automotive,business,auto repair shop in Roanoke,two raters agreeing,data/money/industry/described.csv,https://reviews.birdeye.com/porters-automotive-inc-149670871520051?page=2
@@ -1789,13 +1789,13 @@ funder-aeb91ee8ab,real-estate,business,,two raters agreeing,data/money/industry/
 funder-b07e9576c8,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://carrieratlas.com/trucking-companies/va/virginia-bch/bridger-towing/
 funder-b0e1af8a4b,construction,business,"heating, cooling and plumbing contractor in Chesapeake",two raters agreeing,data/money/industry/described.csv,https://topworkplaces.com/company/comfort-systems-of-virgi
 funder-b104538d06,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://lantern.llc/b/fritzs-car-care-inc-richmond/book
-funder-b512cae021,energy-utilities,business,,two raters agreeing,data/money/industry/described.csv,https://craft.co/tiger-fuel-company
+funder-b512cae021,energy-utilities-environment,business,,two raters agreeing,data/money/industry/described.csv,https://craft.co/tiger-fuel-company
 funder-b5eb803d27,retail-hospitality,business,"rare book dealer in Chatham, Virginia",two raters agreeing,data/money/industry/described.csv,https://www.abebooks.com/Shadetree-Rare-Books-Chatham-VA-U.S.A/712789/sf
 funder-b713813e40,technology-media,business,,two raters agreeing,data/money/industry/described.csv,https://potomaclocal.com/2016/11/28/stafford-technologies-closes-offices-now-a-virtual-company
 funder-b88053980d,retail-hospitality,business,hotel developer and manager,two raters agreeing,data/money/industry/described.csv,https://builtin.com/company/sina-hospitality-sina18-llc
 funder-b9547e7ea8,retail-hospitality,business,Korean fried-chicken restaurant chain (franchise),two raters agreeing,data/money/industry/described.csv,https://www.arlnow.com/2023/05/02/new-korean-style-fried-chicken-restaurant-set-to-open-late-next-month-in-va-square/
-funder-ba92df0b95,energy-utilities,business,"fuel distributor in the Shenandoah Valley, part of Holtzman Corp.",two raters agreeing,data/money/industry/described.csv,https://holtzmancorp.com/our-story/
-funder-bc6359d6a1,energy-utilities,association,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Solar_Energy_Industries_Association
+funder-ba92df0b95,energy-utilities-environment,business,"fuel distributor in the Shenandoah Valley, part of Holtzman Corp.",two raters agreeing,data/money/industry/described.csv,https://holtzmancorp.com/our-story/
+funder-bc6359d6a1,energy-utilities-environment,association,,two raters agreeing,data/money/industry/described.csv,https://en.wikipedia.org/wiki/Solar_Energy_Industries_Association
 funder-bd5361537c,business-professional,association,association of Virginia's local treasurers,two raters agreeing,data/money/industry/described.csv,"https://causeiq.com/organizations/treasurers-association-of-virginia,541253079"
 funder-bfecd661ce,law-lobbying,business,Richmond personal-injury law firm,two raters agreeing,data/money/industry/described.csv,https://www.martindale.com/organization/phelan-petty-injury-lawyers-1398218
 funder-c0d14abc88,business-professional,business,driving school in Fluvanna County,two raters agreeing,data/money/industry/described.csv,https://theflucobeat.com/archive/2018/03/01/a-teen-drivers-guide-to-getting-licensed/
@@ -1812,14 +1812,14 @@ funder-e2c303d739,multi-issue,cause group,Virginia single-issue PAC on property 
 funder-e4d978bbfa,labour-unions,union,PAC of the Virginia State Police Association,two raters agreeing,data/money/industry/described.csv,https://cfreports.elections.virginia.gov/Committee/Index/ca4443cc-8482-e111-9bed-984be103f032
 funder-e634c32d03,transport-automotive,business,,two raters agreeing,data/money/industry/described.csv,https://www.kbb.com/dealers/williamsburg-va/100028916/shoreline-auto-center
 funder-e6d9979ae7,manufacturing,business,sheet metal manufacturer in Newport News,two raters agreeing,data/money/industry/described.csv,https://newportnewsva.com/innovativemachinegoundbreaking/
-funder-ed80667ed2,energy-utilities,business,Fredericksburg fuel distributor,two raters agreeing,data/money/industry/described.csv,https://www.lpgasmagazine.com/?p=76835
+funder-ed80667ed2,energy-utilities-environment,business,Fredericksburg fuel distributor,two raters agreeing,data/money/industry/described.csv,https://www.lpgasmagazine.com/?p=76835
 funder-f3ebd22628,party-candidate,party or candidate group,Democratic committee for Fairfax County's Mason District,two raters agreeing,data/money/industry/described.csv,https://masondems.org/about/
 funder-f447df1d3c,labour-unions,union,"SMART union (sheet metal, air, rail and transportation workers)",two raters agreeing,data/money/industry/described.csv,https://www.smart-union.org/a-new-name-for-utu-pac-but-the-same-support-for-labor-friendly-legislators
 funder-f48d88a6ab,health,business,,two raters agreeing,data/money/industry/described.csv,https://naicslist.com/company-profile/united-community-solutions-chesapeake-va-23320
 funder-f7146f3704,retail-hospitality,association,,two raters agreeing,data/money/industry/described.csv,https://vama.wildapricot.org
 funder-f96c6916e2,multi-issue,cause group,PAC of the Center for Freethought Equality,two raters agreeing,data/money/industry/described.csv,https://www.influencewatch.org/non-profit/center-for-freethought-equality/
 funder-fb3c8a7dfa,law-lobbying,business,,two raters agreeing,data/money/industry/described.csv,https://www.martindale.com/organization/slovensky-law-pllc-300005839/
-funder-fcf93c1255,environment-energy-policy,cause group,,two raters agreeing,data/money/industry/described.csv,https://www.nrdc.org/about
+funder-fcf93c1255,energy-utilities-environment,cause group,,two raters agreeing,data/money/industry/described.csv,https://www.nrdc.org/about
 funder-4c4b567fc3,real-estate,business,apartment building in downtown Richmond,two raters agreeing,data/money/industry/described.csv,https://www.apartments.com/miller-and-rhoads-residences-richmond-va/9qrg4l4/
 funder-d766192559,party-candidate,party or candidate group,"Zinc Collective, a Democratic-aligned political organization",two raters agreeing,data/money/industry/described.csv,https://www.influencewatch.org/organization/zinc-collective/
 funder-71e7d6aa64,party-candidate,party or candidate group,campaign committee of a Falls Church City School Board member,two raters agreeing,data/money/industry/described.csv,https://fccps.org/board
@@ -1913,7 +1913,7 @@ funder-e811601a0e,multi-issue,cause group,Advocacy group for better government r
 funder-17e7beaeff,multi-issue,cause group,Nonprofit advancing social and economic justice through ballot measures,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://thefairnessproject.org/who-we-are/
 funder-626f00265f,party-candidate,party or candidate group,Democratic-aligned PAC supporting Democratic candidates and caucuses,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.winvirginia.org/
 funder-49bfd2afde,health,association,Political action committee of the Psychiatric Society of Virginia,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://news.psva.org/?p=2899
-funder-8efd1ca1c3,energy-utilities,business,Electric generation and transmission cooperative in Glen Allen Virginia,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Old_Dominion_Electric_Cooperative
+funder-8efd1ca1c3,energy-utilities-environment,business,Electric generation and transmission cooperative in Glen Allen Virginia,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Old_Dominion_Electric_Cooperative
 funder-0a53627c42,real-estate,business,Mixed-use real estate development firm,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.thecedrusgroup.com/
 funder-9f5a1ea658,health,association,Association representing over 360 long-term care providers in Virginia,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.vhca.org/news/press-room/
 funder-06a3eddcd3,labour-unions,union,Union fund drawing on member dues collected through payroll deductions,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://redvirginianews.com/news/maryland-laborers-union-check-off-fund-donates-20000-to-virginia-pac
@@ -1923,10 +1923,10 @@ funder-e6c0c1a94a,public-safety-justice,cause group,Advocacy group; statement on
 funder-5651028c83,party-candidate,party or candidate group,Independent spending arm of the Democratic Legislative Campaign Committee,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.dlcc.org/news/press/dlcc-reaffirms-plan-win-statehouse-majorities-2017-annual-meeting/
 funder-845bd8c771,multi-issue,cause group,PAC electing progressive women to state government,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.fundher.org/
 funder-edeb6b97ba,transport-automotive,association,Trade association promoting the Port of Hampton Roads and its businesses,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://hamptonroadsalliance.com/news/investor-spotlight-hampton-roads-shipping-association/
-funder-af132f4efa,energy-utilities,business,Energy company whose operations are regulated across its service territory,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.dominionenergy.com/about/our-company/leadership-and-governance/political-contributions
+funder-af132f4efa,energy-utilities-environment,business,Energy company whose operations are regulated across its service territory,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.dominionenergy.com/about/our-company/leadership-and-governance/political-contributions
 funder-b925d397a2,real-estate,unclear,No opened page shows what this committee is,"Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://www.campaignmoney.com/political/527/jbg-smith-builds-virginia-political-action-committee.asp
 funder-fa64314706,gambling,business,Gambling and hospitality company operating casinos and hotels,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Boyd_Gaming
-funder-bd3d3e9bb2,environment-energy-policy,cause group,"Advocacy nonprofit on utility regulation and clean, affordable energy",two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.cleanvirginia.org/2025/11/13/news-appalachian-power-bills-have-surged-more-than-three-times-faster-than-inflation-a-new-report-finds-due-to-outdated-utility-rules-and-volatile-fossil-fuel-costs/
+funder-bd3d3e9bb2,energy-utilities-environment,cause group,"Advocacy nonprofit on utility regulation and clean, affordable energy",two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.cleanvirginia.org/2025/11/13/news-appalachian-power-bills-have-surged-more-than-three-times-faster-than-inflation-a-new-report-finds-due-to-outdated-utility-rules-and-volatile-fossil-fuel-costs/
 funder-34ad9f5f6b,finance-insurance,business,"Mutual life insurer; sells life, Medicare supplement, hospital and cancer insurance",two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://asurgo.com/insurance-reviews/guarantee-trust-life
 funder-24f728a73e,alcohol,association,Beer wholesalers' association; has members on the state beer distribution board,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.vdacs.virginia.gov/boards-virginia-beer-distribution.shtml
 funder-cd4ceb9bd1,agriculture-food,association,Trade association for the logging and forest products industry,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.valoggers.org/
@@ -1937,7 +1937,7 @@ funder-eb6863f506,real-estate,association,Political committee listed by the Virg
 funder-b50d80c623,multi-issue,cause group,Conservative umbrella of organizations and a super PAC electing like-minded candidates,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.restorationofamerica.com/about-us/
 funder-c7847d94a0,party-candidate,party or candidate group,"Issue advocacy arm of House Majority PAC, linked to House Democratic leadership",two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.influencewatch.org/non-profit/house-majority-forward/
 funder-756132b925,construction,association,"PAC for the development and construction industry, nonpartisan",two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://buildingaremarkablevirginiapac.org/
-funder-ec764b4403,energy-utilities,business,Onsite power provider using fuel cells for data center energy,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.bloomenergy.com/blog/how-to-power-the-ai-economy-with-fuel-cells-while-supporting-local-communities/
+funder-ec764b4403,energy-utilities-environment,business,Onsite power provider using fuel cells for data center energy,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.bloomenergy.com/blog/how-to-power-the-ai-economy-with-fuel-cells-while-supporting-local-communities/
 funder-5fd2c76f0f,retail-hospitality,business,Online platform for short-term lodging rentals,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://news.airbnb.com/supporting-virginias-new-tax-collection-and-remittance-law
 funder-8e637c45b3,multi-issue,cause group,Iowa-based 501(c)(4) advocating conservative and free-market ideas; supports conservative candidates,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://publicintegrity.org/politics/nonprofit-profile-american-future-fund/
 funder-815e52b812,real-estate,business,Real estate investment trust and developer; PAC named for JBG Smith,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.pcrehomes.com/blog/jbg-smith-tysons-dulles-plaza-apartments-proposal-2026/
@@ -1970,18 +1970,18 @@ funder-4490db96c4,gambling,business,Vendor and operator of skill-game machines i
 funder-f343516a8a,health,other,Nonprofit that provides reproductive and sexual healthcare and education,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Planned_Parenthood
 funder-c6abf6ed79,gambling,business,"Racing, online wagering and regional casino gaming company",two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.churchilldownsincorporated.com/resources/community-impact/churchill-downs-incorporated-supports-six-virginia-nonprofits-during-2026-virginia-derby/
 funder-bdb74d4bf9,party-candidate,party or candidate group,Official Democratic caucus of the Virginia House of Delegates,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://vahousedems.org/virginia-house-democratic-caucus-executive-director/
-funder-a824857241,environment-energy-policy,unclear,,"Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://giving.sierraclub.org/page/98423/donate/1?locale=en-US
+funder-a824857241,energy-utilities-environment,unclear,,"Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://giving.sierraclub.org/page/98423/donate/1?locale=en-US
 funder-70f4094cc6,technology-media,business,Cable television and telecommunications company,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Cox_Communications
 funder-d33737af84,multi-issue,cause group,"Policy on early learning, family economic security and voter education",two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://childrensequityfund.org/
 funder-93b641345d,multi-issue,cause group,Nonprofit that partners with leaders on social change and high-stakes issues,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.hopewellfund.org/
 funder-bab5e5f279,multi-issue,cause group,"Advocacy group on public welfare, drug policy, electoral reform and civic engagement",two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.influencewatch.org/non-profit/fund-for-policy-reform/
 funder-3f48919a98,party-candidate,party or candidate group,PAC started by a state senator to advocate for conservative issues,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://visionforvirginia.com/
-funder-2bec618d87,energy-utilities,business,Natural gas utility holding company,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Southern_Company_Gas
+funder-2bec618d87,energy-utilities-environment,business,Natural gas utility holding company,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Southern_Company_Gas
 funder-655d70efbd,multi-issue,cause group,Community of women investing in state and local candidates,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://www.greaterthanpac.org/
 funder-637043cda8,real-estate,business,Real estate investment trust owning office and residential properties,two raters agreeing,data/money/industry/face_2026-12-22/labels.csv,https://fundtelligence.no/en/issuers/jbg-smith-properties
 funder-28e24414dc,real-estate,,Developer and operator of mixed-use property in the Washington region,"Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://ir.comstock.com/news/news-details/2024/Comstock-Announces-Topping-Out-of-JW-Marriott-Hotel-and-Residences/default.aspx
 funder-7e1eed6d49,party-candidate,,Leadership and training political action committee for civic engagement,"Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://www.winsomepac.com/
-funder-ad6b4f42f2,environment-energy-policy,cause group,Advocacy group on climate environmental justice and democracy; works to win elections,"Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://www.lcv.org/
+funder-ad6b4f42f2,energy-utilities-environment,cause group,Advocacy group on climate environmental justice and democracy; works to win elections,"Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://www.lcv.org/
 funder-78027c548e,gambling,other,"Political action committee named for skill games, registered with Virginia","Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://cfreports.elections.virginia.gov/Report/ReportPDF/431363
 funder-1ce7c10ead,business-professional,business,"Diversified company focused on energy, hospitality and leisure","Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://cardinalnews.org/2025/08/07/coal-magnate-philanthropist-jim-mcglothlin-dies/
 funder-533d0b7442,party-candidate,,"Republican leadership PAC, formerly the Majority Leader PAC","Claude, asked by the user to decide",data/money/industry/face_2026-12-22/labels.csv,https://news.ballotpedia.org/2022/04/04/these-pacs-are-the-best-fundraisers-in-virginia/
@@ -2009,7 +2009,7 @@ funder-b93cfb8628,transport-automotive,business,"Ride-hailing company, also e-sc
 funder-0a809455f6,finance-insurance,business,Insurance company; state regulator report covers its auto lines,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://idoi.illinois.gov/content/dam/soi/en/web/insurance/companies/documents/country-mutual-insurance-company.pdf
 funder-17f51441df,finance-insurance,business,"Mutual insurance company offering auto, home and life insurance",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://en.m.wikipedia.org/wiki/Amica_Mutual_Insurance
 funder-ff52616fc4,multi-issue,cause group,Super PAC whose stated mission is electing Democratic state legislative majorities,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.idealist.org/en/nonprofit/9c1eaf982b11421c8f4dd2a7abd26b01-state-government-citizens-campaign-kings-county
-funder-d169999b65,environment-energy-policy,cause group,Super PAC that is the political arm of the Sierra Club environmentalist group,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.influencewatch.org/political-party/sierra-club-independent-action/
+funder-d169999b65,energy-utilities-environment,cause group,Super PAC that is the political arm of the Sierra Club environmentalist group,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.influencewatch.org/political-party/sierra-club-independent-action/
 funder-cb103b101b,finance-insurance,business,"Insurance company offering property, casualty and marine policies to businesses.",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.insuredbetter.com/insurance-articles/reviews/starstone-insurance-company-review/
 funder-9ced643278,finance-insurance,business,Insurance company offering auto and home coverage.,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.thetruthaboutinsurance.com/csaa-insurance-exchange-insurance-review/
 funder-25235428c3,law-lobbying,business,Virginia government relations and lobbying firm,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://sevenhillsstrategy.com/
@@ -2036,9 +2036,9 @@ funder-549f505053,finance-insurance,business,"Insurance company, subsidiary of W
 funder-443c1237da,party-candidate,party or candidate group,Campaign committee of Tammy Mulchi's Senate campaign,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://mulchi4senate.com/
 funder-f7d6b64237,multi-issue,cause group,Advocacy group on right-to-work laws,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.necrtw.org/about
 funder-4b8cc3e216,health,business,"Medical facility and services company in McLean, Virginia",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.govconinabox.com/explore/smb-federal-contractors/american-global-medical-services-llc-M5UYN3BYA4D8
-funder-391a48704b,environment-energy-policy,cause group,Public charity supporting local clean energy deployment,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://grantable.co/funders/local-jobs-and-economic-development-fund-inc-morg_14a3a458db714f2ea67f6dac47777913
+funder-391a48704b,energy-utilities-environment,cause group,Public charity supporting local clean energy deployment,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://grantable.co/funders/local-jobs-and-economic-development-fund-inc-morg_14a3a458db714f2ea67f6dac47777913
 funder-76491cf772,finance-insurance,business,Independent property and casualty insurance agency serving Virginia healthcare practices,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.msv.org/blog/news/medical-society-of-virginia-insurance-dentists-insurehaven/
-funder-761558c51c,energy-utilities,business,Member-owned non-profit electric cooperative serving rural central and southern Virginia,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.bluettipower.com/blogs/articles/southside-electric-cooperative-start-stop-service-billing-payment-options-power-outage-map-contact-us
+funder-761558c51c,energy-utilities-environment,business,Member-owned non-profit electric cooperative serving rural central and southern Virginia,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.bluettipower.com/blogs/articles/southside-electric-cooperative-start-stop-service-billing-payment-options-power-outage-map-contact-us
 funder-1816ce09e5,alcohol,business,Beverage distributor wholesaling beers and ciders in Virginia,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.cbinsights.com/company/virginia-eagle-distributing
 funder-17c6361c03,finance-insurance,business,"Reciprocal auto insurer licensed in Pennsylvania, operating since 1925",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Erie_Insurance_Group
 funder-3c6341516a,health,business,"Skilled nursing facility operator in Fork Union, Virginia",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://npiprofile.com/npi/1194441949
@@ -2046,7 +2046,7 @@ funder-6baf410ee9,finance-insurance,business,Property and casualty insurance com
 funder-b6f1c356b0,construction,business,"Construction firm delivering building, infrastructure and renovation projects",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://terraconstructs.com/
 funder-7acfb36385,law-lobbying,business,"Plaintiffs' law firm headquartered in Wilmington, Delaware",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Grant_%26_Eisenhofer
 funder-7ca2fe3b41,transport-automotive,business,"Automobile dealership group with locations in Maryland, Virginia and Texas",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://pohankaacademy.com/about-pohanka/
-funder-ce2e0fc290,energy-utilities,business,Vertically integrated natural gas producer,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.eqt.com/
+funder-ce2e0fc290,energy-utilities-environment,business,Vertically integrated natural gas producer,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.eqt.com/
 funder-17918f7ff2,multi-issue,cause group,"Recruits, trains and supports candidates for public office",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://pipeline.fund/
 funder-8eb9942d5f,health,business,Healthcare consulting for skilled nursing and assisted living facilities,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://hillvalleyhc.com/
 funder-fa2d8ba0bb,multi-issue,,Federal PAC supporting Democratic candidates and causes,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://legalclarity.org/democracy-defense-fund-funding-candidates-and-pac-structure/
@@ -2054,7 +2054,7 @@ funder-3bd735236f,construction,business,Disaster recovery and environmental serv
 funder-dff53d4a70,health,business,"Owner of nursing homes, per federal CMS records",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://starfile.org/nursing-homes/owner/mlmd-holdings-llc
 funder-11c2a678e5,labour-unions,union,Political action committee of the American Federation of Teachers union,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.aft.org/press-release/american-federation-teachers-committee-political-education-launches-six
 funder-c3d64a3548,finance-insurance,business,"Insurance company offering home, auto and business coverage",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.insuranceproviders.com/companies/aig-property-casualty-company-review/
-funder-7039fd51ec,energy-utilities,business,Natural gas utility serving Virginia communities,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.columbiagasva.com/our-company/about-us
+funder-7039fd51ec,energy-utilities-environment,business,Natural gas utility serving Virginia communities,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.columbiagasva.com/our-company/about-us
 funder-c3916b9947,multi-issue,cause group,Promotes right-to-work environment and individual choice in the workplace,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://givefreely.com/charity-directory/nonprofit/ein-462396019/
 funder-c3473dbef6,health,business,"Skilled nursing facility (nursing home) in Alexandria, Virginia",two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://npino.com/nursing-home/1346951761-alexandria-snf-operations-llc/
 funder-b5916f74c4,defense-contracting,business,Health IT company that manages Medicaid programs for government agencies,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.claimdepot.com/investigations/gainwell-technologies-data-breach-2026
@@ -2123,7 +2123,7 @@ funder-887225b27f,health,business,"Community hospital in Dulles, Virginia",two r
 funder-e735ae1ea6,real-estate,association,Trade association of land developers and home builders,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.hbar.org/services
 funder-48a2d57918,health,business,Health plan and insurance provider within Kaiser Permanente,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Kaiser_Permanente
 funder-faf444b1f5,construction,business,Specialty construction firm for walls and embankments,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.prweb.com/releases/terra_site_constructors_llc_celebrates_one_year_anniversary_expands_with_new_locations_in_mclean_and_front_royal_adds_10_full_time_employees/prweb12249707.htm
-funder-ca250b8933,energy-utilities,business,Recycler and seller of refinery and natural gas byproducts,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.forbes.com/companies/oxbow-carbon/
+funder-ca250b8933,energy-utilities-environment,business,Recycler and seller of refinery and natural gas byproducts,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.forbes.com/companies/oxbow-carbon/
 funder-d9b2863877,real-estate,business,Commercial real estate firm offering investment and debt and equity advice,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://chainbridgerealty.com/
 funder-6c6db577f5,gambling,business,Casino and resort company,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://en.wikipedia.org/wiki/Las_Vegas_Sands
 funder-7ddf961a60,business-professional,business,Privately-held holding company with diverse business interests,two raters agreeing,data/money/industry/unlabelled_2026-12-22/labels.csv,https://rooneyholdings.com/about/
@@ -2139,6 +2139,6 @@ funder-29625b21e6,finance-insurance,,"Registered investment adviser offering ass
 funder-67ca340165,construction,,Richmond contractors association for heavy construction companies and associate partners,the user,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.doli.virginia.gov/wp-content/uploads/2020/10/Richmond-Area-Municipal-Contractors-Association-Public-Comments-Permanent-Standard-9.25.2020.pdf
 funder-94e3a0aa20,manufacturing,association,Trade association for the factory-built housing industry in Virginia,the user,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.vammha.org/about
 funder-9de2b4f36d,finance-insurance,business,Family office managing the Trammell Crow family's capital and investments,the user,data/money/industry/unlabelled_2026-12-22/labels.csv,https://alchetron.com/Crow-Holdings
-funder-bb1ec3f712,energy-utilities,business,"Petroleum waste-water and used-oil treatment, fuel transport and storage",the user,data/money/industry/unlabelled_2026-12-22/labels.csv,https://cmindustriesgov.com/
-funder-074baa83bc,environment-energy-policy,,501(c)(4) advocacy arm of a clean-energy business guild,the user,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.andybabb.com/counterspark
+funder-bb1ec3f712,energy-utilities-environment,business,"Petroleum waste-water and used-oil treatment, fuel transport and storage",the user,data/money/industry/unlabelled_2026-12-22/labels.csv,https://cmindustriesgov.com/
+funder-074baa83bc,energy-utilities-environment,,501(c)(4) advocacy arm of a clean-energy business guild,the user,data/money/industry/unlabelled_2026-12-22/labels.csv,https://www.andybabb.com/counterspark
 funder-21bacb3052,transport-automotive,,"Used car dealership in Culpeper County, Virginia, offering vehicle sales and service",the user,data/money/industry/unlabelled_2026-12-22/labels.csv,https://battlefield-automotive.wheree.com/

@@ -232,7 +232,7 @@ def prep(run, stage, blocks):
     left = [eid for eid in blocks if eid not in outputs(folder)]
     size, first = s["batch"][stage], max([int(p.stem.split("_b")[1]) for p in work.glob("prompt_r1_b*.md")], default=0) + 1
     template = (W / s["method"] / f"{stage}_prompt.md").read_text(encoding="utf-8").split("\n---\n", 1)[1]
-    industries = "\n".join(f"- `{i['id']}`: {i['description']} Not: {i['not_included']}" for i in json.loads(REGISTRY.read_text())["industries"])
+    industries = "\n".join(f"- `{i['id']}`: {i['description']} Not: {i['not_included']}" for i in json.loads(REGISTRY.read_text())["industries"] if i["status"] != "merged")
     for n, at in enumerate(range(0, len(left), size), first):
         batch = left[at:at + size]
         text = template

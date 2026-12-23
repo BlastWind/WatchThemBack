@@ -525,3 +525,10 @@ Method and counts:
 
 274 businesses and organisations that gave $25,000 or more and had no industry: 150 labelled by two agreeing Haiku raters with a page, 7 splits ruled by the user, 1 still split, 112 unclear, 4 taken off by
 Claude on reading the page. "Unlabelled" fell from $38M to $27M. Method, commands and weak points: `data/money/industry/unlabelled_2026-12-22/method/README.md`.
+
+## One kind for energy, utilities and environment (2026-12-22)
+
+The user merged "Energy and utilities" and "Environment and energy policy" into **"Energy, utilities, environment"** (`energy-utilities-environment`).
+The old ids stay in `data/registry/industries.json` as `merged`, with a ruling each in the ledger. Raters' files and the user's earlier answers keep the old ids;
+`funder_industries.py` (`folded`) moves them when it writes `assignments.csv`. The kind holds both companies and the advocacy groups that take positions on
+them, so its split between parties describes neither alone: Dominion Energy is about 70% of its giving and Clean Virginia Fund about 15%.

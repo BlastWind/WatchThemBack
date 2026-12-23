@@ -2,9 +2,9 @@
 (data/ledger/rulings.csv; plan.md, "Reorganisation, 2026-12-19").
 
 One row is one ruling about two ids:
-  entity    funder, topic, person, committee
+  entity    funder, topic, person, committee, industry
   relation  same       a and b are one entity. Topics: a is folded into b (b is kept). Funders: undirected; the
-                       build keeps the id with the most dollars.
+                       build keeps the id with the most dollars. Industries: a is folded into b (data/registry/industries.json).
             different  a and b are two entities; no chain of "same" may join them.
             narrower   a is a narrower case of b (a's parent is b). Topics only.
             rename     b is a's new name or wording, same meaning. Not merged; recorded for the names table.
@@ -26,7 +26,7 @@ from collections import defaultdict
 from pathlib import Path
 
 COLS = ["n", "date", "entity", "relation", "id_a", "id_b", "detail", "decided_by", "basis", "source"]
-ENTITIES = {"funder", "topic", "person", "committee"}
+ENTITIES = {"funder", "topic", "person", "committee", "industry"}
 RELATIONS = {"same", "different", "narrower", "rename", "related"}
 MAX_DEPTH = 3  # topic tree: at most three levels (the user agreed, 2026-12-19)
 

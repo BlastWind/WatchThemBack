@@ -621,7 +621,7 @@ def build():
                         (fid, f"{JUR}-cf-{a['rep']['CommitteeCode']}", member, JUR, body, a["date"],
                          a["amount"], a["ReportId"], "" if f["small"] else a["raw"],
                          f"https://cfreports.elections.virginia.gov/Report/Index/{a['ReportId']}", "" if f["small"] else ids[a["key"]], pid))
-    reg = json.loads((W / "data/registry/industries.json").read_text())["industries"]
+    reg = [e for e in json.loads((W / "data/registry/industries.json").read_text())["industries"] if e["status"] != "merged"]
     con.executemany("INSERT INTO industry VALUES (?,?,?,?,?,?)", [(e["id"], e["name"], e["description"], e["not_included"], e["decided_by"], e["source"]) for e in reg])
     industry_name = {e["id"]: e["name"] for e in reg}
     with open(W / "data/money/industry/assignments.csv", newline="", encoding="utf-8") as f:

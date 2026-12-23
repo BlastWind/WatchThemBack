@@ -31,7 +31,7 @@ SPEC = {"kind": "funders", "out": str(D.relative_to(W)), "searches": f"{D.relati
         "lead_pages": 3, "pages_per_search": 2, "skip": ["lis.virginia.gov", "policypalvirginia.com", "fairfaxgop.org"]}
 QUEUE = W / ("data/decide/2026-12-22-unlabelled/queues/1-unlabelled.json" if SECOND else "data/decide/2026-12-22/queues/5-face-labels.json")
 LEAST_SHOWN = 25_000  # dollars given, ballot measures left out
-ISSUES = {"multi-issue", "environment-energy-policy", "guns", "elections-representation", "public-safety-justice", "party-candidate"}
+ISSUES = {"multi-issue", "environment-energy-policy", "energy-utilities-environment", "guns", "elections-representation", "public-safety-justice", "party-candidate"}
 PAYER = re.compile(r"\b(fund(ed|s)|paid for|bankroll\w*|financ(ed|ing) by|givers|donors are)\b", re.I)
 OPEN_PAYER = re.compile(r"\bemployee-funded\b", re.I)  # a company's own PAC, openly
 LEAST = 200_000  # dollars an unlabelled donor gave to committees other than candidates'; 82% of such dollars

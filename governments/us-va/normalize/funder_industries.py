@@ -26,6 +26,12 @@ def evidence(r):
     return None  # memory only: held
 
 
+def folded(tags, industries):
+    """Labels given under a kind the user has since merged, moved to the kind that took it in. The raters' files and the user's answers keep the old id."""
+    into = {i["id"]: i["merged_into"] for i in industries if i["status"] == "merged"}
+    return [t | {"industry": into.get(t["industry"], t["industry"])} for t in tags]
+
+
 def face_value(tags, rows, basis=""):
     """The tags with every group judged at face value replaced, or taken away where no label was settled."""
     judged = {r["funder_id"] for r in rows}
@@ -63,6 +69,7 @@ def main():
                 with open(D / run / "labels.csv", newline="", encoding="utf-8") as f:
                     tags = face_value(tags, list(csv.DictReader(f)), f"data/money/industry/{run}/labels.csv")
         out = list(tags.values())
+    out = folded(out, json.loads((W / "data/registry/industries.json").read_text())["industries"])
     with open(D / "assignments.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]), lineterminator="\n")
         w.writeheader(), w.writerows(out)
@@ -70,6 +77,7 @@ def main():
 
 
 assert evidence({"r1_source": "name", "r2_source": "knowledge"}) is None
+assert folded([{"industry": "a"}, {"industry": "c"}], [{"id": "a", "status": "merged", "merged_into": "b"}, {"id": "c", "status": "approved"}]) == [{"industry": "b"}, {"industry": "c"}]
 assert evidence({"r1_source": "name", "r2_source": "https://example.org/x"}) == "https://example.org/x"
 assert evidence({"r1_source": "name", "r2_source": "name"}) == "name"
 _row = {"funder_id": "a", "industry": "guns", "kind": "", "what": "", "source": "u", "status": "applied"}

@@ -11,22 +11,33 @@
    "source": "data/money/industry/propose/decide/answers.json"
   },
   {
+   "id": "energy-utilities-environment",
+   "name": "Energy, utilities, environment",
+   "description": "Electric, gas and water utilities and cooperatives, power generators of any fuel, pipelines, oil, gas and coal producers, fuel marketers, and their trade associations and employee PACs; and advocacy groups and PACs whose stated issue is the environment, climate, conservation or how energy and utilities are regulated.",
+   "not_included": "Makers of equipment (Manufacturing and industry); hunting and shooting groups (Guns).",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "the user, in chat, 2026-12-22"
+  },
+  {
    "id": "energy-utilities",
    "name": "Energy and utilities",
    "description": "Electric, gas and water utilities and cooperatives, power generators of any fuel, pipelines, oil, gas and coal producers, fuel marketers, and their trade associations and employee PACs.",
    "not_included": "Groups whose issue is energy or climate policy (Environment and energy policy); makers of equipment (Manufacturing and industry).",
-   "status": "approved",
+   "status": "merged",
    "decided_by": "the user",
-   "source": "data/money/industry/propose/decide/answers.json"
+   "source": "data/money/industry/propose/decide/answers.json",
+   "merged_into": "energy-utilities-environment"
   },
   {
    "id": "environment-energy-policy",
    "name": "Environment and energy policy",
    "description": "Advocacy groups and PACs whose stated issue is the environment, climate, conservation or how energy and utilities are regulated.",
    "not_included": "Energy companies and their trade associations (Energy and utilities); hunting and shooting groups (Guns).",
-   "status": "approved",
+   "status": "merged",
    "decided_by": "the user",
-   "source": "data/money/industry/propose/decide/answers.json"
+   "source": "data/money/industry/propose/decide/answers.json",
+   "merged_into": "energy-utilities-environment"
   },
   {
    "id": "gambling",
@@ -140,7 +151,7 @@
    "id": "manufacturing",
    "name": "Manufacturing and industry",
    "description": "Manufacturers, chemical and industrial companies, mining other than coal, and their associations.",
-   "not_included": "Defense contractors (Defense and government contracting); coal, oil and gas (Energy and utilities).",
+   "not_included": "Defense contractors (Defense and government contracting); coal, oil and gas (Energy, utilities, environment).",
    "status": "approved",
    "decided_by": "the user",
    "source": "data/money/industry/propose/decide/answers.json"
