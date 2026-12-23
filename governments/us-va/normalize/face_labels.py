@@ -187,7 +187,15 @@ def apply():
         if (c := mine.get(r["funder_id"])) and r["status"] != "applied":
             assert not quote_found(c["quote"], page_text(c["source"], index, W / SPEC["pages"])), f"quote not on the page: {c['name']}"
             r |= {"status": "applied"} | {k: c[k] for k in ("industry", "source", "quote", "decided_by")}
+    answers = QUEUE.parents[1] / "answers.json"
+    ruled = {k: v["value"] for k, v in json.loads(answers.read_text()).items() if v.get("value")} if SECOND and answers.exists() else {}
+    for r in rows:  # the user's answers come last
+        if v := ruled.get(f"face_{r['funder_id']}"):
+            r |= {"status": "unclear" if v == "unclear" else "applied", "industry": "" if v == "unclear" else v, "decided_by": "the user",
+                  "what": r["r2_what"] if r["r2_industry"] == v else r["what"]}
     write(D / "labels.csv", list(rows[0]), rows)
+    if ruled:  # answered: the questions stay as they were asked
+        return print(dict(Counter(r["status"] for r in rows)), "|", len(ruled), "ruled by the user")
     label = {i["id"]: i["name"] for i in json.loads(E.REGISTRY.read_text())["industries"]} | {"unclear": "Unclear"}
     asked = {i["id"] for i in json.loads((W / "data/decide/2026-12-22/queues/5-face-labels.json").read_text())["items"]} if SECOND else set()  # already on the first run's page
     choices = lambda r: [x for x in dict.fromkeys([r["r1_industry"], r["r2_industry"], r["earlier_label"]]) if x and x != "unclear"]

@@ -523,5 +523,5 @@ Method and counts:
 
 ## Labels for the larger unlabelled groups in New Money (2026-12-22)
 
-274 businesses and organisations that gave $25,000 or more and had no industry: 150 labelled by two agreeing Haiku raters with a page, 112 unclear, 8 split, 4 taken off by
+274 businesses and organisations that gave $25,000 or more and had no industry: 150 labelled by two agreeing Haiku raters with a page, 7 splits ruled by the user, 1 still split, 112 unclear, 4 taken off by
 Claude on reading the page. "Unlabelled" fell from $38M to $27M. Method, commands and weak points: `data/money/industry/unlabelled_2026-12-22/method/README.md`.

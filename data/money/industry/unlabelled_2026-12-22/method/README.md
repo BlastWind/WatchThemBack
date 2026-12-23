@@ -11,7 +11,7 @@ Names the filing form cut short or shortened are spelled out for the search only
 
 ## Result
 
-274 groups: 150 labelled, 112 both raters called unclear, 8 split, 4 taken off by Claude after reading the page
+274 groups: 150 labelled by the raters, 7 of the 8 splits by the user (2026-12-22), 112 both raters called unclear, 4 taken off by Claude after reading the page
 (`claude.csv`: the page was about another group of the same name, or did not show what the group is).
 The questions the first run had not already asked are in `data/decide/2026-12-22-unlabelled/`.
 
