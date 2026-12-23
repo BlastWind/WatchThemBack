@@ -46,7 +46,8 @@ export type Committees = Record<string, [name: string, body: Body, parent: strin
 export interface FunderPage { id: string; name: string; kind: string; industry: { id: string; name: string; behind: string; source: string } | null; about?: { text: string; source: string; decided_by: string } | null; status: string; spellings: string[]; gave_to: { member_id: string; politician_id?: string; name: string; total: number; gifts: number; first_date: string; last_date: string }[] }
 export type View = { title: string; body: Kid; wide?: boolean };
 /** One government the site has data for (static/governments.json). */
-export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; /** the months its money covers */ money: string; download: string }
+export interface Gov { id: string; name: string; level: string; parent: { id: string; name: string } | null; body: string; session: string; /** the months its money covers */ money: string; download: string;
+  /** ids of the pages the front page opens as examples */ examples?: Record<'bill' | 'topic' | 'politician' | 'funder', string> }
 
 /** A picture that does not come from the legislature's member list (v3-pictures.json): a politician's portrait or an organisation's own logo.
  *  `credit` and `licence` are blank for a logo. */

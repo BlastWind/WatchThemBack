@@ -25,7 +25,7 @@ export const isPage = (urlPath: string): boolean => /^(\/[^/.]+)+\/?$/.test(urlP
 function send(res: ServerResponse, status: number, body: Buffer | object, type = TYPES['.json']): void {
   const data = Buffer.isBuffer(body) ? body : Buffer.from(JSON.stringify(body));
   res.writeHead(status, {
-    'Content-Type': type, 'Content-Length': data.length, 'Content-Security-Policy': "default-src 'self'",
+    'Content-Type': type, 'Content-Length': data.length, 'Content-Security-Policy': "default-src 'self'; frame-src https://www.youtube-nocookie.com",
     'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'no-store',
   });
   res.end(data);
