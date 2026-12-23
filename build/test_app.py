@@ -347,7 +347,7 @@ assert _gov["money"] == f"{_month(_lo)} – {_month(_hi)}", _gov["money"]
 # The front page's examples are pages that exist, with votes, topics and news behind them.
 _x, _ex = lambda f: json.loads((server.OUT / f).read_text()), _gov["examples"]
 _gaps = re.findall(r"\{ record: '([^']+)'", (server.OUT.parents[2] / "src/v3home.ts").read_text(encoding="utf-8"))
-assert len(_gaps) == 4 and set(_gaps) <= {i for g in _x("v3-transparency.json")["gaps"] for i in g["items"]}, _gaps
+assert len(_gaps) == 3 and set(_gaps) <= {i for g in _x("v3-transparency.json")["gaps"] for i in g["items"]}, _gaps
 assert _ex["bill"] in {b[0] for b in _x("v3-bills.json")} and _ex["topic"] in {t["id"] for t in _x("topics.json")["topics"]}
 assert _x("v3/bill/" + _ex["bill"] + ".json")["rolls"] and _x("v3/bill/" + _ex["bill"] + ".json")["topics"]
 assert _x("v2/member/" + _ex["legislator"] + ".json")

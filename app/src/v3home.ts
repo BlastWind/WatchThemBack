@@ -131,7 +131,6 @@ const GAPS: { record: string; what: string; cause: Cause; where: string; ask: st
   { record: 'C4-senate', what: 'Who voted to advance or stop a bill in a Senate subcommittee', cause: 'Not found by us', where: 'Clerk of the Senate', ask: 'List these votes in the legislature\'s files, as the House does.' },
   { record: 'N3', what: 'Which bills a lobbyist was paid to work on', cause: 'Out of reach', where: 'Virginia Conflict of Interest and Ethics Advisory Council', ask: 'Offer the filings as one download, and add a bill number to the form.' },
   { record: 'M7', what: 'Whether two spellings of a name are one donor', cause: 'Incomplete', where: 'Department of Elections', ask: 'Give each donor one ID across all campaigns.' },
-  { record: 'B7', what: 'Which law a failed 2025 or 2026 bill would have changed', cause: 'Incomplete', where: 'Legislative Information System', ask: 'Bring back the file it published for earlier years.' },
 ];
 const gapTable = (): HTMLElement => h('table', { class: 'gaps' }, h('caption', { class: 'hide' }, 'Examples of what Virginia\'s record does not show'),
   h('thead', null, h('tr', null, ['What voters can\'t see', 'Why', 'Who can fix it', 'What to ask them for'].map(t => h('th', { scope: 'col' }, t)))),
@@ -152,9 +151,9 @@ function copyable(text: string, name: string): HTMLElement {
 // ---- what comes next: the first is done, the others are plans and are worded as plans ----
 const ROADMAP: [status: string, heading: string, ...text: string[]][] = [
   ['Done', 'The WatchThemBack™ Methodology', 'We have produced a repeatable methodology that takes an agent through one government to produce the WatchThemBack™ Report.'],
-  ['Next', 'Continuous Updates', 'Agents will run on a server, on a schedule, to pick up new votes, information and news.'],
-  ['After that', 'Open Commentary', 'Citizens will be able to comment on any subject.'],
-  ['Later', 'Chat Interface', 'WatchThemBack as an MCP.', 'You will be able to type a question into an AI chat here and get the votes, donations and records that answer it, laid out in the clearest form. A WatchThemBack MCP server will let AI assistants you already use, such as Claude, look things up in the same data.'],
+  ['Next', 'Chat Interface', 'WatchThemBack as an MCP.'],
+  ['After that', 'Continuous Updates', 'Agents will run on a server, on a schedule, to pick up new votes, information and news.'],
+  ['Later', 'Open Commentary', 'Citizens will be able to comment on any subject.'],
 ];
 
 const band = (id: string, heading: string, lede: Kid, ...kids: Kid[]): HTMLElement => h('section', { id, class: 'band ' + id }, h('header', null, h('h2', null, heading), lede ? h('p', null, lede) : null), kids);
@@ -182,18 +181,17 @@ export async function home(govs: Gov[]): Promise<View> {
         h('ul', { class: 'opens' }, govs.map(govRow))),
       map(states, govs)),
     demo?.examples ? h('section', { id: 'data', class: 'band data' }, h('div', { class: 'intro' },
-      h('header', null, h('h2', null, 'The WatchThemBack™ Report'), h('p', null, 'We identified four main subjects: politicians, donors, bills, and topics. The cross-product of these subjects produces the bulk of our analysis.')), video(VIDEOS.demo)),
+      h('header', null, h('h2', null, 'The WatchThemBack™ Report'), h('p', null, 'We identified four main subjects: politicians, donors, bills, and topics. The cross-product of these subjects produces the bulk of our analysis. We also scrape for news about politicians and donors.')), video(VIDEOS.demo)),
       matrix(demo, demo.examples)) : null,
     band('method', 'The WatchThemBack™ Methodology', null,
       h('ol', { class: 'steps' },
         step('Check what is public', 'We start with a transparency report. It looks at which records the WatchThemBack™ Report needs, whether the government publishes them, and how complete they are.'),
         step('Download the official record', 'Votes and bills come from the legislature. Gifts, spending and results come from the elections office. Each page names its source.'),
-        step('AI labels', 'It synthesizes topics. It proposes neutral questions with two named ends, such as raising or lowering the minimum wage. Then two AI raters, working apart, say which end each bill moves toward. They see the bill, never who voted for it.'),
-        step('AI digs for context', 'It searches filings, groups\' own websites and the news to say who a donor is. A label without a page to back it is not published.'),
-        step('People settle the rest', 'When two raters disagree, the question goes to a person or the label is marked as unsettled. Every ruling records who made it.'),
-        step('Share what is new', 'Every government uses the same lists of topics, industries and kinds of office. When one government brings something new, such as a topic we had not seen, we add it to the shared list so the next government can use it too.')),
-      h('div', { class: 'limits' }, h('p', null, h('b', null, 'What to keep in mind. '), 'Topic wording is a draft. Most AI labels were agreed by two raters and have not been checked by a person. Two raters agreeing does not make a label right.'),
-        h('p', null, h('b', null, 'A link is not a motive. '), 'Donors often give to people who already agree with them. The site shows what was given and how people voted, and never says one caused the other.'))),
+        step('AI digs for context', 'AI is asked to be an investigative journalist and search filings, donors\' websites and the news.'),
+        step('AI normalizes data', 'AI produces scripts to extract and normalize data. AI also performs general natural language tasks, like deciding which topic a bill falls under.'),
+        step('User settles the rest', 'When two AI raters disagree on a ruling, the question is passed to the user. Every ruling records who made it.'),
+        step('Share what is new', 'Every government shares the same lists of topics, industries and kinds of office. When one government brings something new, we add it to the shared repository.')),
+      h('div', { class: 'limits' }, h('p', null, h('b', null, 'A link is not a motive. '), 'Donors often give to people who already agree with them. The site shows what was given and how people voted, and never says one caused the other.'))),
     band('missing', 'A built-in transparency checker', null,
       h('dl', { class: 'causes' }, CAUSES.map(([name, text], i) => h('div', null, h('dt', { class: 'cause c' + i }, name), h('dd', null, text)))), gapTable(),
       h('p', { class: 'more' }, h('a', { class: 'enter', href: '/us-va/transparency' }, 'See Virginia\'s full transparency check'))),
