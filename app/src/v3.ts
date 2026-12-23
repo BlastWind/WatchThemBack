@@ -5,7 +5,7 @@ import { visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get,
   memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, tallyBar, bar, track, statePill, tone, label, billRow,
   countBreaks, tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
-import { govName, home, homeLinks } from './v3home.js';
+import { about, govName, home, homeLinks } from './v3home.js';
 import { money as moneyWeb, funderPage } from './v3money.js';
 import { ACTS, billsBy, type ActKind, type OfficeDTO } from './v3office.js';
 import { latest, missedWin, politiciansOf, standing, statewideNow, shareFrom, type Run, type SeatDTO, type Sources, type Standing } from './v3people.js';
@@ -494,7 +494,7 @@ function settingsMenu(): HTMLElement {
 document.addEventListener('click', e => { const m = document.getElementById('settings'); if (m && !m.contains(e.target as Node) && (e.target as Node).isConnected) m.removeAttribute('open'); });
 
 // ---- shell ----
-// Addresses: / is the front page, with the governments (v3home.ts); /<government>/<page>/<id>/<tab> is a page of one government. The host answers each with index.html.
+// Addresses: / is the front page, with the governments, and /about says who we are (v3home.ts); /<government>/<page>/<id>/<tab> is a page of one government. The host answers each with index.html.
 // Until 2026-12-23 they began with '#/'; those still work.
 const app = document.getElementById('app')!, nav = document.getElementById('nav')!, search = document.getElementById('search')!, where = document.getElementById('where')!;
 const HOME: Record<string, string> = { '': '', money: '', funder: '', bill: 'topics', member: 'politicians', politicians: 'politicians', politician: 'politicians', topic: 'topics', topics: 'topics' };
@@ -502,11 +502,12 @@ const HOME: Record<string, string> = { '': '', money: '', funder: '', bill: 'top
 const MOVED: Record<string, string> = { funders: '', paths: 'money', who: 'money', members: 'politicians', bills: 'topics' };
 let govs: Gov[] = [], turn = 0, last = '', drawn = ''; // drawn: the path of the page on screen
 const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, lede)) });
-/** The top bar: a government's views and search inside one, the page's own sections on the front page. */
+const menu = settingsMenu();
+/** The top bar: a government's views and search inside one, who we are and the code everywhere else. */
 function topBar(gov: Gov | undefined, name: string): void {
-  nav.hidden = search.hidden = !gov;
+  nav.hidden = search.hidden = menu.hidden = !gov;
   for (const a of nav.querySelectorAll<HTMLAnchorElement>('a')) { a.href = govHref(a.dataset.p); a.setAttribute('aria-current', String(a.dataset.p === (HOME[name] ?? 'none'))); }
-  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, govName(gov))] : name || location.pathname !== '/' ? [] : [homeLinks()]));
+  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, govName(gov))] : [homeLinks(location.pathname.split('/')[1])]));
 }
 /** Show another address in place of this one: the reader's Back button skips the old one. */
 const moveTo = (href: string): Promise<void> => { history.replaceState(null, '', href); return route(); };
@@ -519,6 +520,7 @@ async function route(): Promise<void> {
   let view: View, loaded = false;
   try {
     if (!g) view = await home(govs);
+    else if (g === 'about') view = about();
     else if (!gov) view = notFound(['No government with that id. ', link('/', 'See every government'), '.']);
     else {
       await load(gov.id);
@@ -553,7 +555,7 @@ document.addEventListener('click', e => { // the site's own links change the pag
   e.preventDefault();
   if (a.pathname !== location.pathname) visit(a.pathname);
 });
-fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; search.after(settingsMenu());
+fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; search.after(menu);
   addEventListener('popstate', () => { if (!location.hash || location.hash.startsWith('#/') || location.pathname !== drawn) void route(); }); // any other # is a place on this page, such as 'Skip to the page'
   void route(); },
   () => app.replaceChildren(h('header', { class: 'head' }, h('h1', null, 'The list of governments could not be loaded.'), h('p', { class: 'lede' }, 'Reload the page to try again.'))));
