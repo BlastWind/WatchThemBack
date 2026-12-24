@@ -207,7 +207,7 @@ export async function home(govs: Gov[]): Promise<View> {
   const states = await fetch('/us-states.json').then(r => r.json() as Promise<StateDTO[]>).catch((): StateDTO[] => []), demo = govs.find(g => g.examples); // without the map the list of governments still opens them
   return { title: 'Politicians, donors, bills, topics, elections and news in one place', wide: true, body: h('div', { class: 'home' },
     h('section', { class: 'band hero' },
-      h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, topics, and news, aggregated in one platform and cross-referenced to reveal insights.'),
+      h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, topics, and news, ', h('s', null, 'scattered across the web'), ' aggregated in one platform and cross-referenced to reveal insights.'),
         h('p', null, 'We provide a methodology to analyze any government at any level. Brought to you by ', h('a', { href: '/about' }, 'Andrew Chen'), ', a candidate for Virginia State Senate. WatchThemBack is completely open-source and free. May we all live under the Sun!'),
         h('ul', { class: 'opens' }, govs.map(govRow))),
       map(states, govs)),
