@@ -142,6 +142,8 @@ const ICONS: Record<string, string> = {
   down: 'M7.3 2h1.4v6.6l2.4-2.4 1 1L8 11.3 3.9 7.2l1-1 2.4 2.4V2ZM3 12.6h10V14H3v-1.4Z',
   info: 'M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2A5.1 5.1 0 0 0 8 2.9ZM7.3 7h1.4v4H7.3V7Zm0-2.3h1.4v1.4H7.3V4.7Z',
   sliders: 'M2 4h5v1.4H2V4Zm9 0h3v1.4h-3V4ZM8 2.7h2v4H8v-4ZM2 10.6h2V12H2v-1.4Zm6 0h6V12H8v-1.4ZM5 9.3h2v4H5v-4Z',
+  theme: 'M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Zm0 1.5v10A5 5 0 0 1 8 3Z',
+  chevron: 'm3.5 5.5 4.5 4.5 4.5-4.5 1 1L8 12 2.5 6.5l1-1Z',
   search: 'M7 2.5a4.5 4.5 0 0 1 3.6 7.2l3 3-1 1-3-3A4.5 4.5 0 1 1 7 2.5Zm0 1.4a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Z',
 };
 export const icon = (name: string): SVGElement => s('svg', { class: 'ic', viewBox: '0 0 16 16', 'aria-hidden': 'true' }, s('path', { d: ICONS[name], 'fill-rule': 'evenodd' }));
@@ -268,6 +270,12 @@ export function fold(items: HTMLElement[], first: number, noun: string): Kid {
 export function seg<T extends string>(name: string, options: [T, string][], current: T, pick: (v: T) => void): HTMLElement {
   return h('div', { class: 'seg', role: 'group', 'aria-label': name }, options.map(([v, text]) =>
     h('button', { type: 'button', 'aria-pressed': String(v === current), onclick: () => pick(v) }, text)));
+}
+/** A button that opens a small panel under it. Escape or a click anywhere else closes it (v3.ts). */
+export function drop(id: string, label: string, face: Kid, ...kids: Kid[]): HTMLElement {
+  const el: HTMLElement = h('details', { id, class: 'drop', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') { el.removeAttribute('open'); el.querySelector('summary')!.focus(); } } },
+    h('summary', { class: 'btn', title: label, 'aria-label': label }, face), h('div', { class: 'menu' }, kids));
+  return el;
 }
 export const box = (heading: Kid, ...kids: Kid[]): HTMLElement => h('section', { class: 'box' }, heading ? h('header', null, heading) : null, kids);
 const month = (date: string): string => new Date(date.slice(0, 7) + '-01T00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });

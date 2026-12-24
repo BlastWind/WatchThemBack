@@ -346,8 +346,10 @@ _gov = next(g for g in json.loads((app / "static/governments.json").read_text())
 assert _gov["money"] == f"{_month(_lo)} – {_month(_hi)}", _gov["money"]
 # The front page's examples are pages that exist, with votes, topics and news behind them.
 _x, _ex = lambda f: json.loads((server.OUT / f).read_text()), _gov["examples"]
-_gaps = re.findall(r"\{ record: '([^']+)'", (server.OUT.parents[2] / "src/v3home.ts").read_text(encoding="utf-8"))
-assert len(_gaps) == 3 and set(_gaps) <= {i for g in _x("v3-transparency.json")["gaps"] for i in g["items"]}, _gaps
+_checks = re.findall(r"\{ record: '([^']+)', .*? found: '([^']+)'", (server.OUT.parents[2] / "src/v3home.ts").read_text(encoding="utf-8"))
+_record = _x("v3-transparency.json")
+_missing, _held = {i for g in _record["gaps"] for i in g["items"]}, {i["id"] for g in _record["groups"] for i in g["items"] if i["status"] == "file"}
+assert len(_checks) == 4 and all(i in (_held - _missing if found == "Found" else _missing) for i, found in _checks), _checks
 assert _ex["bill"] in {b[0] for b in _x("v3-bills.json")} and _ex["topic"] in {t["id"] for t in _x("topics.json")["topics"]}
 assert _x("v3/bill/" + _ex["bill"] + ".json")["rolls"] and _x("v3/bill/" + _ex["bill"] + ".json")["topics"]
 assert _x("v2/member/" + _ex["legislator"] + ".json")

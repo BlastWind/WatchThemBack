@@ -1,6 +1,7 @@
 // The front page (/): what the site is, the map that opens a government, what is collected and how it links, how it is made,
 // what the record leaves out, and how to help. Its Virginia examples are named in static/governments.json.
 import { flat, h, out, s, type Gov, type Kid, type View } from './v3lib.js';
+import { meaning, picture, stage } from './v3art.js';
 
 const REPO = 'https://github.com/BlastWind/WatchThemBack';
 type YouTubeId = string;
@@ -13,11 +14,11 @@ const video = ({ id, name }: { id: YouTubeId; name: string }): HTMLElement => id
   ? h('iframe', { class: 'video', src: 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id), title: name, loading: 'lazy', allow: 'fullscreen; picture-in-picture', referrerpolicy: 'strict-origin-when-cross-origin' })
   : h('div', { class: 'video soon' }, s('svg', { viewBox: '0 0 60 60', 'aria-hidden': 'true' }, s('path', { d: 'M18 10 L50 30 L18 50 Z' })), h('b', null, name), h('span', null, 'Video coming soon'));
 
-// ---- the map: pick a state, or the federal government, to see which of its governments can be opened ----
+// ---- the map: click a state to see which of its governments can be opened ----
 interface StateDTO { id: Gov['id']; name: string; d: string }
 export const govName = (g: Gov): string => g.name + ' ' + g.level.charAt(0).toUpperCase() + g.level.slice(1);
-/** What the map is zoomed to: one state, the federal government ('us'), or nothing. */
-type Place = StateDTO | 'us' | null;
+/** What the map is zoomed to: one state, or nothing. */
+type Place = StateDTO | null;
 const SHEET = { w: 1100, h: 610 }, MAX_ZOOM = 9;
 function map(states: StateDTO[], govs: Gov[]): Kid {
   if (!states.length) return null;
@@ -25,8 +26,7 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
   const help = (): HTMLElement => h('a', { href: '#contribute' }, 'Help add it');
   const ready = (g: Gov, name: string): HTMLElement => h('li', null, h('span', null, h('b', null, name), h('small', null, g.body)), h('a', { class: 'enter', href: '/' + g.id, 'aria-label': 'Open ' + name }, 'Open'));
   const missing = (name: string): HTMLElement => h('li', { class: 'none' }, h('span', null, h('b', null, name), h('small', null, 'Not analyzed yet')), help());
-  const listOf = (place: StateDTO | 'us'): Kid => {
-    if (place === 'us') { const us = govs.find(g => g.id === 'us'); return us ? ready(us, 'Federal Government') : missing('Federal Government'); }
+  const listOf = (place: StateDTO): Kid => {
     const found = within(place.id), state = found.find(g => g.id === place.id), title = place.name + (place.id === 'us-dc' ? ' government' : ' state government');
     return [state ? ready(state, title) : missing(title), found.filter(g => g !== state).map(g => ready(g, g.name)), place.id === 'us-dc' ? null : missing(found.length > (state ? 1 : 0) ? 'Other counties, cities and towns' : 'Counties, cities and towns')];
   };
@@ -36,94 +36,113 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
   const draw = (x: StateDTO): SVGElement => {
     const loaded = within(x.id).length > 0, go = (): void => toggle(x);
     const keys = (e: KeyboardEvent): void => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } };
-    const path = s('path', { d: x.d }, s('title', null, x.name)) as SVGGraphicsElement; // only loaded states are stops for the Tab key: the list above the map reaches every one
+    const path = s('path', { d: x.d }, s('title', null, x.name)) as SVGGraphicsElement; // only loaded states are stops for the Tab key: the others have nothing to open
     shapes.set(x.id, path);
     return s('g', { class: loaded ? 'state loaded' : 'state', onclick: go, ...(loaded ? { role: 'button', tabindex: 0, 'aria-label': x.name, 'aria-pressed': 'false', onkeydown: keys } : {}) }, path);
   };
   const byLoaded = [...states].sort((a, b) => within(a.id).length - within(b.id).length); // loaded ones last, so their names are drawn on top
   const world = s('g', { class: 'world' }, byLoaded.map(draw));
-  const federal = h('button', { type: 'button', class: 'mbtn', onclick: () => toggle('us') }, 'Federal Government');
-  const pick = h('select', { id: 'state', class: 'mbtn', 'aria-label': 'Pick a state', onchange: () => zoom(states.find(x => x.id === pick.value) || null) }, h('option', { value: '' }, 'Pick a state'), states.map(x => h('option', { value: x.id }, x.name))) as HTMLSelectElement;
-  const root = h('div', { class: 'map', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') zoom(null); } }, h('div', { class: 'mbar' }, federal, h('span', null, 'or'), pick),
+  const root = h('div', { class: 'map', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') zoom(null); } },
     s('svg', { viewBox: `0 0 ${SHEET.w} ${SHEET.h}`, role: 'group', 'aria-label': 'Map of the United States', onclick: (e: Event) => { if (e.target === e.currentTarget) zoom(null); } }, world), panel);
-  function zoom(to: Place): void {
-    const state = to && to !== 'us' ? to : null, path = state && shapes.get(state.id)!;
-    root.dataset.view = state ? 'state' : to ? 'us' : 'all';
-    at = to; federal.setAttribute('aria-pressed', String(to === 'us')); pick.value = state?.id || '';
+  function zoom(state: Place): void {
+    const path = state && shapes.get(state.id)!;
+    root.dataset.view = state ? 'state' : 'all';
+    at = state;
     for (const [id, el] of shapes) { const g = el.parentElement!, on = id === state?.id; g.classList.toggle('on', on); if (g.hasAttribute('role')) g.setAttribute('aria-pressed', String(on)); }
     if (path) {
       const b = path.getBBox(), k = Math.min(0.88 * SHEET.w / b.width, 0.86 * SHEET.h / b.height, MAX_ZOOM);
       world.style.transform = `translate(${SHEET.w / 2 - k * (b.x + b.width / 2)}px, ${SHEET.h / 2 - k * (b.y + b.height / 2)}px) scale(${k})`;
     } else world.style.transform = '';
-    panel.replaceChildren(...flat(to ? [h('h2', null, state ? state.name : 'United States'), h('ul', null, listOf(to))] : h('p', null, 'Highlighted areas are jurisdictions we have analyzed. Click to open.')));
+    panel.replaceChildren(...flat(state ? [h('h2', null, state.name), h('ul', null, listOf(state))] : h('p', null, 'Highlighted areas are jurisdictions we have analyzed. Click to open.')));
   }
   zoom(null);
   return root;
 }
 const govRow = (g: Gov): HTMLElement => h('li', null, h('a', { class: 'go', href: '/' + g.id }, 'See ' + g.name + '\'s Report', s('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' }, s('path', { d: 'M4 12h15M13 5.5 19.5 12 13 18.5' }))));
 
-// ---- the matrix: the same four subjects down the side and across the top; each box and each subject opens a short explanation ----
+// ---- the matrix: the same four subjects down the side and across the top; each box and each subject explains itself beside the grid ----
 type Example = NonNullable<Gov['examples']>;
 /** What two subjects show together. `to`: the page of the example government that shows it. */
-interface Pair { text: string; more: string[]; to: (x: Example) => string }
-interface Subject { name: string; one: string; short: string; more: Kid[] }
+interface Pair { text: string; more: string; to: (x: Example) => string }
+/** `to`: where the open government lists them all. */
+interface Subject { name: string; one: string; text: string; to: string; show: () => Kid }
 const p = (text: string): HTMLElement => h('p', null, text);
+/** One bill at each end of the example topic, as the site files them. */
+const END = (end: string, bill: string, name: string, does: string): HTMLElement => h('div', null, h('b', null, end), h('a', { class: 'ebill', href: '/us-va/bill/' + bill }, h('small', null, name), does));
 const SUBJECTS: Subject[] = [
-  { name: 'Politicians', one: 'a politician', short: 'Anyone who holds elected office, or ran for one.', more: ['We include candidates who lost, because donors paid for their campaigns too. In Virginia that covers the governor, lieutenant governor, attorney general, state senators and delegates.'] },
-  { name: 'Donors', one: 'a donor', short: 'A person, company or group that gave money to a campaign.', more: ['Virginia sets no limit on how much a donor can give. Campaigns have to name anyone who gives more than $100, and those reports are where our numbers come from.', 'The same donor often appears under several spellings. We join them when the filings show they are one donor, and keep every spelling on record.'] },
-  { name: 'Bills', one: 'a bill', short: 'A proposed law.', more: ['A legislator files it, and committees can change it or stop it. If the House and Senate both pass it, it goes to the governor to sign, change or veto. What we have loaded: {session}.'] },
-  { name: 'Topics', one: 'a topic', short: 'A question that bills answer in one of two directions.', more: ['Hundreds of bills are hard to compare one by one. So we write a question they have in common, keep the wording neutral, and name the two directions a bill can push.', () => h('dl', { class: 'ends2' },
-    h('div', { class: 'q' }, h('dt', null, 'Topic'), h('dd', null, 'The state minimum wage and overtime pay')),
-    h('div', null, h('dt', null, 'One end'), h('dd', null, 'Raises the wage, or covers more workers')), h('div', null, h('dt', null, 'The other end'), h('dd', null, 'Lowers the wage, or exempts more workers'))),
-    'House Bill 1 raises the minimum wage to $15 an hour by 2028. A yes vote on it counts toward the first end, and a no vote toward the second. Add up votes like that across every bill on the topic and you can see where a legislator stands.', 'A topic is narrower than a subject like "labor" or "energy". Those are only headings we file topics under.'].map(x => typeof x === 'function' ? x() : x) },
+  { name: 'Politicians', one: 'a politician', text: 'Anyone who holds elected office, or ran for one.', to: 'politicians', show: () => meaning.politicians() },
+  { name: 'Donors', one: 'a donor', text: 'A person or organization (company, group) that gave money to anything political. We categorize orgs. Companies are tagged with their industry. Groups are tagged with their cause.', to: '', show: () => meaning.donors() },
+  { name: 'Bills', one: 'a bill', text: 'A proposed law, a resolution, a constitutional amendment, the budget, or a ballot measure (referendum).', to: 'topics', show: () => meaning.bills() }, // bills are listed by topic
+  { name: 'Topics', one: 'a topic', text: 'A topic is a category to file bills under. A topic usually comes with two ends.', to: 'topics', show: () => h('div', { class: 'twoends' }, h('p', null, 'Minimum wage and overtime pay'),
+    END('Raises the wage, or covers more workers', 'HB1', 'House Bill 1, 2026', 'Raises the minimum wage to $15 an hour by 2028'), END('Lowers the wage, or exempts more workers', '2023-HB1669', 'House Bill 1669, 2023', 'Sets a $9 minimum for workers under 18, below the $12 for others')) },
 ];
-const person = (tab = '') => (x: Example): string => 'politician/' + x.politician + tab, donor = (tab = '') => (x: Example): string => 'funder/' + x.funder + tab, bill = (tab = '') => (x: Example): string => 'bill/' + x.bill + tab;
-const onTopic = (x: Example): string => 'topic/' + x.topic;
-const STANDS: Pair = { text: 'How politicians stand on a topic', more: ['Legislators are lined up by how often their votes moved toward each end of a topic. Only final floor votes count.', 'It tells you how they voted. It can\'t tell you what they believe.'], to: onTopic };
-const FUNDED_VOTES: Pair = { text: 'How the politicians backed by a donor voted on a topic', more: ['We take the legislators a donor gave to and compare their votes with everyone else\'s.', 'A donor may simply give to people who already agree with them, so a match here doesn\'t show that money changed a vote.'], to: donor('/votes') };
+const person = (tab = '') => (x: Example): string => 'politician/' + x.politician + tab, legislator = (tab = '') => (x: Example): string => 'politician/' + x.legislator + tab;
+const donor = (tab = '') => (x: Example): string => 'funder/' + x.funder + tab, bill = (tab = '') => (x: Example): string => 'bill/' + x.bill + tab, onTopic = (part = '') => (x: Example): string => 'topic/' + x.topic + part;
+/** A row is one politician, donor, bill or topic; a column is all of them. So a box and its mirror ask different things, and open different pages. */
 const PAIRS: (Pair | null)[][] = [
-  [null, { text: 'Who backed the politician?', more: ['Every itemized donation in the state\'s files for {money}, added up by donor. You can see the biggest donors, how much came from people, businesses and PACs, and what the campaign spent it on.'], to: person('/money') },
-    { text: 'Every recorded vote of the politician', more: ['Their votes in subcommittee, committee and on the floor, counted for each day, with the ones they missed. You can also open every vote where they broke with their party.', 'Votes on procedure, and resolutions that honor someone, are left out. The state\'s files show no votes from Senate subcommittees, so those are missing.'], to: x => 'politician/' + x.legislator }, STANDS],
-  [{ text: 'Which politicians does the donor back?', more: ['Every politician, party and PAC this donor paid, starting with the largest amount.'], to: donor() },
-    { text: 'The donor to donor network', more: ['PACs raise money too. The money web shows who paid whom, so you can go one step back from a PAC to the people and companies behind it.', 'Money mixes inside a PAC, so we never claim that one donor\'s dollar reached a particular campaign.'], to: () => '' }, null, FUNDED_VOTES],
-  [{ text: 'How did the politicians vote on this bill?', more: ['Each recorded vote on the bill, in committee and on the floor, with legislators listed by name under yes and no.'], to: bill('/votes') }, null, null,
-    { text: 'What topic does the bill belong to?', more: ['Each bill is matched to a topic and marked with the end it moves toward, along with the reason.', 'Two AI raters decide separately. They read the bill\'s title and summary and never see who voted for it. When they disagree, a person decides.'], to: bill('/topics') }],
-  [STANDS, FUNDED_VOTES, { text: 'The bills filed under each topic', more: ['Every bill on the topic, which end it moves toward, and how the House and Senate voted. A legislator\'s position is worked out from this list.'], to: onTopic }, null],
+  [null, { text: 'Which donors backed a politician', more: '', to: person('/money') },
+    { text: 'How a politician voted on all bills', more: '', to: legislator() },
+    { text: 'How a politician stood on all topics', more: 'Which end of each topic their final floor votes moved toward.', to: legislator('#topics') }],
+  [{ text: 'Which politicians a donor backed', more: 'Every politician, party and PAC it paid, largest first.', to: donor() },
+    { text: 'The donor to donor network', more: 'Who paid whom. A company can fund a group with a pleasant-sounding name, and that group funds campaigns. You only see the company when you look more than one level back.', to: x => 'money/' + x.funder }, null,
+    { text: 'How the politicians a donor backed voted on overall topics', more: 'Especially when compared to members of their own party.', to: donor('/topics') }],
+  [{ text: 'How politicians voted on a bill', more: 'Every committee and floor vote on record, by name.', to: bill('/votes') }, null, null,
+    { text: 'Which topic(s) a bill belongs to', more: 'A bill can belong to several topics. Each is marked with the end the bill moves toward.', to: bill('/topics') }],
+  [{ text: 'How politicians stood on a topic', more: 'Everyone lined up by their final floor votes on one topic.', to: onTopic() },
+    // shortcut: no page compares every donor on one topic, so this opens one donor's topics; point it at the topic when that view exists
+    { text: 'How politicians comparatively voted on topics', more: '', to: donor('/topics') },
+    { text: 'Bills filed under a topic', more: 'A topic usually comes with two ends. We file bills accordingly and label their directions. Most bills are filed toward one end. For omnibuses, they might be "mixed".', to: onTopic('#bills') }, null],
 ];
 console.assert(PAIRS.length === SUBJECTS.length && PAIRS.every(row => row.length === SUBJECTS.length), 'a cell for every pair');
+/** The grid, and beside it the explanation of the box last pressed. The two headings that meet in that box light up. */
 function matrix(g: Gov, x: Example): Kid {
-  const body = h('div', null), box = h('dialog', { class: 'explain', 'aria-labelledby': 'explain-title', onclick: (e: Event) => { if (e.target === box) box.close(); } }, // a click on the dimmed page around it lands on the dialog itself
-    h('button', { type: 'button', class: 'x', 'aria-label': 'Close', onclick: () => box.close() }, '×'), body) as HTMLDialogElement;
-  const show = (kicker: string, heading: string, ...kids: Kid[]): void => { body.replaceChildren(...flat([h('p', { class: 'kick' }, kicker), h('h3', { id: 'explain-title' }, heading), kids])); box.showModal(); };
-  const paras = (xs: Kid[]): Kid => xs.map(t => typeof t === 'string' ? p(t.replace('{money}', g.money.replace(' – ', ' to ')).replace('{session}', g.session)) : t);
-  const subject = (i: number, scope: 'row' | 'col'): HTMLElement => { const it = SUBJECTS[i];
-    return h('th', { scope }, h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: () => show('What we mean by ' + it.one, it.name, p(it.short), paras(it.more)) }, it.name, h('i', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'tip', 'aria-hidden': 'true' }, it.short))); };
-  const both = (row: number, col: number): string => row === col ? SUBJECTS[row].name : SUBJECTS[row].name + ' and ' + SUBJECTS[col].name.toLowerCase(); // on a phone each box carries this, since the columns are gone
-  const cell = (c: Pair | null, row: number, col: number): HTMLElement => !c ? h('td', { class: 'na' }, 'N/A') : h('td', { class: col < row && PAIRS[col][row] === c ? 'twin' : '' }, h('button', { type: 'button', 'aria-haspopup': 'dialog', 'data-l': both(row, col),
-    onclick: () => show(both(row, col), c.text, paras(c.more),
-      h('a', { class: 'enter', href: '/' + g.id + '/' + c.to(x) }, 'Go to ' + g.name + '\'s')) }, c.text));
-  return [h('div', { class: 'scroll', tabindex: 0, role: 'region', 'aria-label': 'What each pair of subjects shows' }, h('table', { class: 'matrix' },
-    h('thead', null, h('tr', null, h('td', null), SUBJECTS.map((_, i) => subject(i, 'col')))), h('tbody', null, PAIRS.map((row, i) => h('tr', null, subject(i, 'row'), row.map((c, j) => cell(c, i, j))))))), box];
+  const pane = h('div', { class: 'reader', role: 'region', tabindex: 0, 'aria-live': 'polite', 'aria-label': 'What the chosen box shows' }), one = (i: number): string => { const w = SUBJECTS[i].one.replace(/^a /, ''); return w[0].toUpperCase() + w.slice(1); };
+  const show = (on: HTMLElement[], kicker: string, heading: string, ...kids: Kid[]): void => {
+    for (const b of table.querySelectorAll('button')) { const now = b === on[0]; b.setAttribute('aria-pressed', String(now)); b.classList.toggle('lit', on.includes(b)); }
+    pane.replaceChildren(...flat([kicker ? h('p', { class: 'kick' }, kicker) : null, h('h3', null, heading), kids])); pane.scrollTop = 0;
+  };
+  const see = (to: string): HTMLElement => h('a', { class: 'enter', href: '/' + g.id + (to && '/' + to) }, 'See ' + g.name + '\'s');
+  const subject = (i: number, name: string): HTMLElement => { const it = SUBJECTS[i], b: HTMLElement = h('button', { type: 'button', onclick: () => show([b], '', it.name, it.show(), p(it.text), see(it.to)) }, name, h('i', { 'aria-hidden': 'true' }, '?')); return b; };
+  const rows = SUBJECTS.map((_, i) => subject(i, one(i))), cols = SUBJECTS.map((it, i) => subject(i, it.name));
+  const cell = (c: Pair, row: number, col: number): HTMLElement => { const both = one(row) + ' × ' + SUBJECTS[col].name; // on a phone each box carries this, since the columns are gone
+    const b: HTMLElement = h('button', { type: 'button', 'data-l': both, onclick: () => show([b, rows[row], cols[col]], both, c.text, picture(row, col), c.more ? p(c.more) : null, see(c.to(x))) }, c.text); return b; };
+  const table = h('table', { class: 'matrix' }, h('thead', null, h('tr', null, h('td', null), cols.map(b => h('th', { scope: 'col' }, b)))),
+    h('tbody', null, PAIRS.map((row, i) => h('tr', null, h('th', { scope: 'row' }, rows[i]), row.map((c, j) => c ? h('td', null, cell(c, i, j)) : h('td', { class: 'na' }, 'N/A'))))));
+  table.querySelector<HTMLElement>('td button')!.click(); // it opens on the first box, so the pane is never empty
+  return h('div', { class: 'report' }, h('div', { class: 'scroll', tabindex: 0, role: 'region', 'aria-label': 'What each pair of subjects shows' }, table), pane);
 }
 
-// ---- what the record leaves out (FINDINGS.md). A gap is 'not found by us' until the office confirms it; never say a thing is not recorded without proof ----
-type Cause = 'Not found by us' | 'Out of reach' | 'Incomplete';
-const CAUSES: Record<Cause, string> = {
+// ---- examples from the transparency check: one record in hand, and three with something missing (FINDINGS.md). A gap is 'not found by us' until the office confirms it; never say a thing is not recorded without proof ----
+type Finding = 'Found' | 'Not found by us' | 'Out of reach' | 'Incomplete';
+const FINDINGS: Record<Finding, string> = {
+  'Found': 'It is published, in a form a program can read.',
   'Not found by us': 'We looked and couldn\'t find it. It may exist, and the office that keeps it can point us to it.',
   'Out of reach': 'The government has it, but keeps it where a program can\'t read it, so nobody can study all of it at once.',
   'Incomplete': 'Some of it is published, without the piece that would answer the question.',
 };
-/** `record`: its id on Virginia's Transparency tab; build/test_app.py checks it is there. */
-const GAPS: { record: string; what: string; cause: Cause; where: string; ask: string }[] = [
-  { record: 'C4-senate', what: 'Who voted to advance or stop a bill in a Senate subcommittee', cause: 'Not found by us', where: 'Clerk of the Senate', ask: 'List these votes in the legislature\'s files, as the House does.' },
-  { record: 'N3', what: 'Which bills a lobbyist was paid to work on', cause: 'Out of reach', where: 'Virginia Conflict of Interest and Ethics Advisory Council', ask: 'Offer the filings as one download, and add a bill number to the form.' },
-  { record: 'M7', what: 'Whether two spellings of a name are one donor', cause: 'Incomplete', where: 'Department of Elections', ask: 'Give each donor one ID across all campaigns.' },
+/** `record`: its id on Virginia's Transparency tab; build/test_app.py checks it is there, and in hand or missing as said here. */
+const CHECKS: { record: string; what: string; found: Finding; where: string; fix: string }[] = [
+  { record: 'C4-house', what: 'Who voted to advance or stop a bill in a House subcommittee', found: 'Found', where: 'Legislative Information System', fix: 'N/A' },
+  { record: 'C4-senate', what: 'Who voted to advance or stop a bill in a Senate subcommittee', found: 'Not found by us', where: 'Clerk of the Senate', fix: 'List these votes in the legislature\'s files, as the House does.' },
+  { record: 'N3', what: 'Which bills a lobbyist was paid to work on', found: 'Out of reach', where: 'Virginia Conflict of Interest and Ethics Advisory Council', fix: 'Offer the filings as one download, and add a bill number to the form.' },
+  { record: 'M7', what: 'Whether two spellings of a name are one donor', found: 'Incomplete', where: 'Department of Elections', fix: 'Give each donor one ID across all campaigns.' },
 ];
-/** Why a voter can't see it; pointing at it, or tabbing or tapping to it, shows what the word means. */
-const why = (c: Cause, i: number): HTMLElement => h('button', { type: 'button', class: 'cause c' + Object.keys(CAUSES).indexOf(c), 'aria-describedby': 'why-' + i }, c, h('i', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'tip', id: 'why-' + i, role: 'tooltip' }, CAUSES[c]));
-const gapTable = (): HTMLElement => h('table', { class: 'gaps' }, h('caption', { class: 'hide' }, 'Examples of what Virginia\'s record does not show'),
-  h('thead', null, h('tr', null, ['What voters can\'t see', 'Why', 'Who can fix it', 'What to ask them for'].map(t => h('th', { scope: 'col' }, t)))),
-  h('tbody', null, GAPS.map((g, i) => h('tr', null, h('th', { scope: 'row' }, g.what), h('td', { 'data-l': 'Why' }, why(g.cause, i)), h('td', { 'data-l': 'Who can fix it' }, g.where), h('td', { 'data-l': 'What to ask them for' }, g.ask)))));
+/** What we found; pointing at it, or tabbing or tapping to it, shows what the word means. */
+const finding = (f: Finding, i: number): HTMLElement => h('button', { type: 'button', class: 'cause c' + Object.keys(FINDINGS).indexOf(f), 'aria-describedby': 'why-' + i }, f, h('i', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'tip', id: 'why-' + i, role: 'tooltip' }, FINDINGS[f]));
+const COLUMNS = ['What we looked for', 'What we found', 'Who keeps it', 'What would fix it'];
+const checkTable = (): HTMLElement => h('table', { class: 'gaps' }, h('caption', { class: 'hide' }, 'Examples from Virginia\'s transparency check'),
+  h('thead', null, h('tr', null, COLUMNS.map(t => h('th', { scope: 'col' }, t)))),
+  h('tbody', null, CHECKS.map((c, i) => h('tr', null, h('th', { scope: 'row' }, c.what), [finding(c.found, i), c.where, c.fix].map((x, k) => h('td', { 'data-l': COLUMNS[k + 1] }, x))))));
+
+// ---- how it is made: each step has its drawing in v3art.ts ----
+const METHOD: [heading: string, text: string][] = [
+  ['Check what is public', 'We start with a transparency report. It looks at which records the WatchThemBack™ Report needs, whether the government publishes them, and how complete they are.'],
+  ['Download the official record', 'Votes and bills come from the legislature. Gifts, spending and results come from the elections office. Each page names its source.'],
+  ['AI digs for context', 'AI is asked to be an investigative journalist and search filings, donors\' websites and the news.'],
+  ['AI normalizes data', 'AI produces scripts to extract and normalize data. AI also performs general natural language tasks, like deciding which topic a bill falls under. These tasks take two AI raters.'],
+  ['User settles the rest', 'When two AI raters disagree on a ruling, the question is passed to the user. Every ruling records who made it.'],
+  ['Share what is new', 'Every government shares the same lists of topics, industries and kinds of office. When one government brings something new, we add it to the shared repository.'],
+];
 
 // ---- how to help ----
 const CLONE = 'git clone ' + REPO + '.git\ncd WatchThemBack\nclaude';
@@ -149,8 +168,9 @@ const band = (id: string, heading: string, lede: Kid, ...kids: Kid[]): HTMLEleme
 const step = (heading: string, ...text: Kid[]): HTMLElement => h('li', null, h('h3', null, heading), text.map(t => typeof t === 'string' ? h('p', null, t) : t));
 
 const GITHUB = 'M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z';
-/** The top bar outside a government. */
-export const homeLinks = (page: string): Kid => h('nav', { class: 'homenav', 'aria-label': 'Main' }, h('a', { href: '/about', 'aria-current': page === 'about' ? 'page' : null }, 'About us'),
+/** The top bar outside a government. Its orange button waits until the front page's big one is off screen. */
+export const homeLinks = (page: string, [g]: Gov[]): Kid => h('nav', { class: 'homenav' + (page ? '' : ' waits'), 'aria-label': 'Main' }, g ? h('a', { class: 'cta', href: '/' + g.id }, h('i', null, 'See '), g.name + '\'s Report') : null,
+  h('a', { href: '/about', 'aria-current': page === 'about' ? 'page' : null }, 'About us'),
   h('a', { class: 'star', href: REPO, rel: 'noopener', 'aria-label': 'Star on GitHub' }, s('svg', { class: 'ic', viewBox: '0 0 16 16', 'aria-hidden': 'true' }, s('path', { d: GITHUB })), h('span', null, 'Star', h('i', null, ' on GitHub'))));
 
 // ---- /about: the people behind the site ----
@@ -203,26 +223,25 @@ export const about = (): View => ({ title: 'About us', wide: true, body: h('div'
   h('h1', { tabindex: -1 }, 'About us'),
   PEOPLE.map(x => h('article', { class: 'person' }, portrait(x), h('div', null, h('h2', null, x.name), h('p', { class: 'role' }, x.role), x.text.map(t => h('p', null, t))))))) });
 
+/** The bar's own button shows only while these, the big ones, are off screen. */
+function waits(big: HTMLElement): HTMLElement {
+  new IntersectionObserver(([e]) => { if (big.isConnected) document.querySelector('.homenav')?.classList.toggle('waits', e.isIntersecting); }).observe(big);
+  return big;
+}
 export async function home(govs: Gov[]): Promise<View> {
   const states = await fetch('/us-states.json').then(r => r.json() as Promise<StateDTO[]>).catch((): StateDTO[] => []), demo = govs.find(g => g.examples); // without the map the list of governments still opens them
   return { title: 'Politicians, donors, bills, topics, elections and news in one place', wide: true, body: h('div', { class: 'home' },
     h('section', { class: 'band hero' },
       h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, topics, and news, ', h('s', null, 'scattered across the web'), ' aggregated in one platform and cross-referenced to reveal insights.'),
         h('p', null, 'We provide a methodology to analyze any government at any level. Brought to you by ', h('a', { href: '/about' }, 'Andrew Chen'), ', a candidate for Virginia State Senate. WatchThemBack is completely open-source and free. May we all live under the Sun!'),
-        h('ul', { class: 'opens' }, govs.map(govRow))),
+        waits(h('ul', { class: 'opens' }, govs.map(govRow)))),
       map(states, govs)),
     demo?.examples ? h('section', { id: 'data', class: 'band data' }, h('div', { class: 'intro' },
       h('header', null, h('h2', null, 'The WatchThemBack™ Report'), h('p', null, 'We identified four main subjects: politicians, donors, bills, and topics. The cross-product of these subjects produces the bulk of our analysis. We also scrape for news about politicians and donors. Together, we hope to make the activity of US politics blatantly clear. You should not need to be a journalist to understand insights from the available records.')), video(VIDEOS.demo)),
       matrix(demo, demo.examples)) : null,
     band('method', 'The WatchThemBack™ Methodology', null,
-      h('ol', { class: 'steps' },
-        step('Check what is public', 'We start with a transparency report. It looks at which records the WatchThemBack™ Report needs, whether the government publishes them, and how complete they are.'),
-        step('Download the official record', 'Votes and bills come from the legislature. Gifts, spending and results come from the elections office. Each page names its source.'),
-        step('AI digs for context', 'AI is asked to be an investigative journalist and search filings, donors\' websites and the news.'),
-        step('AI normalizes data', 'AI produces scripts to extract and normalize data. AI also performs general natural language tasks, like deciding which topic a bill falls under.'),
-        step('User settles the rest', 'When two AI raters disagree on a ruling, the question is passed to the user. Every ruling records who made it.'),
-        step('Share what is new', 'Every government shares the same lists of topics, industries and kinds of office. When one government brings something new, we add it to the shared repository.'))),
-    band('missing', 'A built-in transparency checker', null, gapTable(),
+      h('ol', { class: 'steps' }, METHOD.map(([heading, text], i) => h('li', null, stage(i), h('h3', null, heading), p(text))))),
+    band('missing', 'A built-in transparency checker', 'During the public record check, we answer 46 questions. These make up essentially a transparency report. We encourage citizens to surface these reports to their legislators and ask for missing data. Here are four example answers in Virginia\'s transparency report.', checkTable(),
       h('p', { class: 'more' }, h('a', { class: 'enter', href: '/us-va/transparency' }, 'See Virginia\'s full transparency check'))),
     band('contribute', 'Contributing', 'Help by pointing your AI to a new government. The methodology is fully detailed in our repository. The AI has full access to the WatchThemBack™ methodology.',
       h('div', { class: 'help' }, h('ol', { class: 'steps' },
