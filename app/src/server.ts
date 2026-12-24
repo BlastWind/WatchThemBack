@@ -8,7 +8,7 @@ import { extname, join, resolve, sep } from 'node:path';
 const STATIC = resolve(__dirname, '..', 'static');
 const TYPES: Record<string, string> = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2',
+  '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2',
   '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.webmanifest': 'application/manifest+json',
 };
 
@@ -23,7 +23,7 @@ export function staticFile(urlPath: string): string | null {
 /** A page's address, such as /us-va/politicians: answered with index.html, which draws it. The public host does the same (wrangler.jsonc). */
 export const isPage = (urlPath: string): boolean => /^(\/[^/.]+)+\/?$/.test(urlPath) && !urlPath.startsWith('/data/');
 
-function send(res: ServerResponse, status: number, body: Buffer | object, type = TYPES['.json']): void {
+export function send(res: ServerResponse, status: number, body: Buffer | object, type = TYPES['.json']): void {
   const data = Buffer.isBuffer(body) ? body : Buffer.from(JSON.stringify(body));
   res.writeHead(status, {
     'Content-Type': type, 'Content-Length': data.length, 'Content-Security-Policy': "default-src 'self'; frame-src https://www.youtube-nocookie.com",
@@ -32,7 +32,7 @@ function send(res: ServerResponse, status: number, body: Buffer | object, type =
   res.end(data);
 }
 
-async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
+export async function handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
   const path = (req.url ?? '').split('?')[0];
   if (req.method === 'GET') {
     const file = staticFile(isPage(path) ? '/' : path);

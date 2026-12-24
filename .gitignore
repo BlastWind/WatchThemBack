@@ -19,6 +19,10 @@ app/trackva.db
 app/static/data/
 app/static/app.js
 app/decide/decide_page.js
+app/decide/edit_page.js
+# Text retyped on the page in edit mode (npm run edit), waiting to be carried into the source
+app/edits.json
+app/edits.json.tmp
 app/dist/
 app/node_modules/
 # Whole-session topic run: files holding LIS summaries in bulk (scripts/build_axes_session.py regenerates them).
