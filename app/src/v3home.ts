@@ -161,8 +161,8 @@ const PEOPLE: Person[] = [
   { name: 'Andrew Chen', role: 'Founder', photo: { still: '/people/andrew-chen.webp', active: '/people/andrew-chen-binoculars.webp', alt: 'Andrew Chen, holding a pair of binoculars' }, text: [
     ['I am a computer scientist conducting research in cryptography, the design of programming languages, and the interpretability of AI systems. I am also a candidate for Virginia State Senate.'],
     ['A core theme of my campaign is to build infrastructure and build trust, and to accelerate both by writing the right kinds of software to centralize and streamline bureaucracies.'],
-    ['I realized that, despite ranking ', out(INDEX, '43rd in the Coalition for Integrity\'s 2022 State Campaign Finance Index'), ', Virginia does have most of the data needed for a detailed and incisive analysis of our legislators and donors. Upon that realization, WatchThemBack was born in just a week.'],
-    ['Every politician says they will build trust. It cannot be just an empty promise, so I am tackling it from the perspective of software and data aggregation.'],
+    ['I realized that, despite ranking ', out(INDEX, '43rd in the Coalition for Integrity\'s 2022 State Campaign Finance Index'), ', Virginia does have most of the data needed for a detailed and incisive analysis of our legislators and donors. Upon that realization, I built the WatchThemBack methodology and iterated on it with Virginia data in a week.'],
+    ['Every politician says they will build trust. It cannot be just an empty promise, so I am tackling it using my perspective of software and data aggregation.'],
     ['May we all be a little bit open. And may our politicians serve us.'],
   ] },
 ];
@@ -195,9 +195,7 @@ function portrait({ photo, name }: Person): HTMLElement {
 }
 export const about = (): View => ({ title: 'About us', wide: true, body: h('div', { class: 'home about' }, h('section', { class: 'band close' },
   h('h1', { tabindex: -1 }, 'About us'),
-  PEOPLE.map(x => h('article', { class: 'person' }, portrait(x), h('div', null, h('h2', null, x.name), h('p', { class: 'role' }, x.role), x.text.map(t => h('p', null, t))))),
-  h('div', { class: 'fair' }, h('p', null, 'The candidate and their opponents get the same pages, under the same rules, as everyone else here.'),
-    h('p', null, 'If something is wrong, ', out(REPO + '/issues', 'tell us on GitHub'), '. ', out(REPO, 'The code and rulings'), ' are public.')))) });
+  PEOPLE.map(x => h('article', { class: 'person' }, portrait(x), h('div', null, h('h2', null, x.name), h('p', { class: 'role' }, x.role), x.text.map(t => h('p', null, t))))))) });
 
 export async function home(govs: Gov[]): Promise<View> {
   const states = await fetch('/us-states.json').then(r => r.json() as Promise<StateDTO[]>).catch((): StateDTO[] => []), demo = govs.find(g => g.examples); // without the map the list of governments still opens them
