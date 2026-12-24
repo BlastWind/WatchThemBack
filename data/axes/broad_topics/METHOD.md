@@ -29,3 +29,5 @@ In chat: "I am going to say yes to all of your suggestions". Recorded in `data/d
 - **Routine.** 1,052 bills carry the label (`routine.csv`).
 - **Ballot questions.** Two of the five on no topic now have one (`../ballot_2`).
 - **On the site** (`final_placements.csv`): 2,891 bills. The file holds three more (HB682, HB1284 and HB1519 of 2026), which the user took off those same topics on 2026-12-19; that ruling stands. 796 bills are neither on a topic nor routine, 202 of them the bills not judged.
+
+**Later.** The 202 bills not judged here were judged on 2026-12-24: `../held_out/METHOD.md`.

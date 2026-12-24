@@ -1,0 +1,12 @@
+{
+ "name": "a third rater on the held-out bills two split on",
+ "prompt": "data/axes/held_out_third/method/rater_prompt.md",
+ "raters": 1,
+ "batches": 1,
+ "batch_size": 90,
+ "tools": "Read,Write",
+ "ext": "csv",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/held_out_third"
+}

@@ -11,6 +11,9 @@
   coverage     both rounds together: broad_topics/placements.csv and coverage.json
   accept       the drafts the user added get permanent ids in the registry; third-prep: a third rater on the split bills, two on
                the ballot questions left; settle: what goes on the site, broad_topics/final_placements.csv and routine.csv, ballot_2/ballot.csv
+  held-prep    the bills of the blocked batch (broad_placements/held_out.csv), for two raters -> data/axes/held_out/work/
+  held-third   a third rater on the bills those two split on -> data/axes/held_out_third/work/
+  held-settle  held_out/final_placements.csv, routine.csv, open.csv, handcheck.csv and summary.json, for the build to read
   place-prep-2, place-final-2  the same for the bills round one left open, with two fresh raters -> data/axes/broad_placements_2/
 Between them: python3 -I raters/run_claude.py data/axes/<amendments|new_topics>/spec.json 6 haiku
 
@@ -390,5 +393,106 @@ def settle():
     print("bills placed", len(placed), "routine", len(routine), "third rater", dict(tally), "ballot questions", len({r["question_id"] for r in ballot}), "of", len(a))
 
 
+H, H3 = W / "data/axes/held_out", W / "data/axes/held_out_third"
+LATER = {"Passed both chambers", "Passed house of origin", "Enacted"}  # the published page data keeps a bill's latest summary, the bulk file its first
+
+
+def published():
+    """{"2023-HB1416": page data} of the bills of 2022 and 2023, from the published page data (data.tar.gz of the release `data`, unpacked in app/static)."""
+    out = {}
+    for f in sorted((W / "app/static/data/us-va/pack/v3-bill").glob("*.json")):
+        out.update({k: v for k, v in json.loads(f.read_text(encoding="utf-8")).items() if k[:5] in ("2022-", "2023-")})
+    return out
+
+
+def held_prep():
+    """Title and first 300 characters of the summary, as the other bills had. Where the 2023 bulk files are missing, the site's own published text stands in; items.csv says which."""
+    texts, page = {}, None
+    for s in P.SESSIONS:
+        if (P.LIS / s / "Summaries.csv").exists():
+            first = {}
+            for r in read_csv(P.LIS / s / "Summaries.csv"):
+                first.setdefault(norm(r["SUM_BILNO"] or ""), clean(r["SUMMARY_TEXT"] or ""))
+            texts[s] = {n: (clean(r["Bill_description"]), first.get(n, "")) for r in read_csv(P.LIS / s / "Bills.csv") for n in [norm(r["Bill_id"])]}
+    seen = {}
+    for bill in [r["bill"] for r in read_csv(C / "held_out.csv")]:
+        s, n = bill.split("-")
+        if s in texts:
+            (title, x), source = texts[s][n], "LIS bulk file, as introduced"
+        else:
+            page = page or published()
+            r = page[f"{s[:4]}-{n}"]
+            title, x = clean(r["title"]), clean(r["summary"] or "")
+            source = "published page data, " + ("a later version: " + r["summary_kind"] if r["summary_kind"] in LATER else "as introduced")
+        k = seen.setdefault((title.lower(), x.lower()), {"title": title, "summary": x[:300], "bills": [], "source": source})
+        k["bills"].append(bill)
+    items = [dict(r, item=f"h{i:04d}") for i, r in enumerate(sorted(seen.values(), key=lambda r: r["title"].lower()), 1)]
+    assert sum(len(r["bills"]) for r in items) == len(read_csv(C / "held_out.csv"))
+    batches(H, items, 125, "the held-out bills on the topics")
+    (H / "work/key.json").write_text(json.dumps({r["item"]: {k: r[k] for k in ("bills", "title")} for r in items}))
+    P.write(H / "items.csv", ["item", "bills", "title", "source"], [dict(r, bills=" ".join(r["bills"])) for r in items])
+
+
+def live_topics():
+    return {t["id"]: t for t in json.loads((W / "data/registry/topics.json").read_text())["topics"] if t["status"] != "merged"}
+
+
+def held_third():
+    place_final(H)
+    live, items = live_topics(), []
+    text = {r["item"]: r for f in sorted((H / "work").glob("batch_*.jsonl")) for r in map(json.loads, open(f, encoding="utf-8"))}
+    for r in read_csv(H / "verdicts.csv"):
+        assert r["verdict"] != "not answered by both", r["item"]
+        if r["verdict"] in ("different topics", "same topic, other end"):
+            items.append(dict(text[r["item"]], choices=[f"{t} | {live[t]['question']} | A: {live[t]['end_a']} | B: {live[t]['end_b']}" for t in sorted({*r["rater_1"].split(), *r["rater_2"].split()})]))
+    batches(H3, items, 90, "a third rater on the held-out bills two split on")
+    for b in range(-(-len(items) // 90)):
+        (H3 / f"work/batch_{b + 1:03d}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in items[b * 90:(b + 1) * 90]))
+        (H3 / f"work/prompt_r2_b{b + 1:03d}.md").unlink()  # one rater here: the other two have spoken
+    (H3 / "spec.json").write_text(json.dumps(dict(json.loads((H3 / "spec.json").read_text()), raters=1), indent=1) + "\n")
+
+
+def held_settle():
+    live, state, rows, routine, left = live_topics(), read_csv(H / "verdicts.csv"), [], [], []
+    agreed, said = collections.defaultdict(list), collections.defaultdict(set)
+    for r in read_csv(H / "placements.csv"):
+        agreed[r["item"]].append(r)
+    for f in sorted(H.glob("rater_*/batch_*.csv")):
+        for r in read_csv(f):
+            said[r["item"]].add((r["topic_id"], r["end"]))
+    third = {r["item"]: r for f in sorted((H3 / "rater_1").glob("batch_*.csv")) for r in read_csv(f)}
+    tally = collections.Counter()
+    for v in state:
+        i, how = v["item"], v["verdict"]
+        got = [(r["topic_id"], r["end"], r["centrality"], r["reason"], "agreed by two raters, not checked by a person") for r in agreed[i]]
+        if how in ("different topics", "same topic, other end"):
+            r = third[i]  # every split bill must have been asked
+            if r["topic_id"] in live and (r["topic_id"], r["end"]) in said[i]:
+                got, how = [(r["topic_id"], r["end"], "main", r["reason"], "two of three raters agreed, not checked by a person")], "settled by a third rater"
+            else:
+                how += ", the third rater settled nothing"
+        tally[how.split(":")[0]] += int(v["count"])
+        for s, n in (b.split("-") for b in v["bills"].split()):
+            rows += [dict(session=s, bill_number=n, topic_id=t, end=e, centrality=c, reason=w, basis=b) for t, e, c, w, b in got]
+            if how.startswith("routine"):
+                routine.append(dict(session=s, bill_number=n, kind=how.removeprefix("routine: ") if ": " in how else "", basis="agreed by two raters, not checked by a person"))
+            elif not got:
+                left.append(dict(session=s, bill_number=n, title=v["title"], verdict=how, rater_1=v["rater_1"], rater_2=v["rater_2"], rater_3=third[i]["topic_id"] or "none" if i in third else ""))
+    ids = lambda xs: {(r["session"], r["bill_number"]) for r in xs}
+    parts = ids(rows), ids(routine), ids(left)
+    assert sum(map(len, parts)) == len(set.union(*parts)) == len(read_csv(C / "held_out.csv"))  # every bill is in exactly one file
+    order = lambda r: (r["session"], r["bill_number"], r.get("topic_id", ""))
+    P.write(H / "final_placements.csv", P.COLS, sorted(rows, key=order))
+    P.write(H / "routine.csv", ["session", "bill_number", "kind", "basis"], sorted(routine, key=order))
+    P.write(H / "open.csv", ["session", "bill_number", "title", "verdict", "rater_1", "rater_2", "rater_3"], sorted(left, key=order))
+    title = {b: v["title"] for v in state for b in v["bills"].split()}
+    P.write(H / "handcheck.csv", ["session", "bill_number", "title", "question", "end", "end_says", "reason", "basis", "your_judgment (right / wrong)"],
+            [dict(r, title=title[f"{r['session']}-{r['bill_number']}"], question=live[r["topic_id"]]["question"], end_says=live[r["topic_id"]].get(f"end_{r['end'].lower()}", "both"))
+             for r in random.Random(P.SEED).sample(sorted(rows, key=order), min(30, len(rows)))])
+    s = {"bills": sum(map(len, parts)), "on a topic": len(parts[0]), "routine": len(parts[1]), "open": len(parts[2]), "how": dict(tally.most_common())}
+    (H / "summary.json").write_text(json.dumps(s, indent=1) + "\n")
+    print(json.dumps(s, indent=1))
+
+
 if __name__ == "__main__":
-    {"place-prep": place_prep, "place-final": place_final, "place-prep-2": place_prep_2, "coverage": coverage, "accept": accept, "third-prep": third_prep, "settle": settle, "place-final-2": lambda: place_final(C2), "broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()
+    {"held-prep": held_prep, "held-third": held_third, "held-settle": held_settle, "place-prep": place_prep, "place-final": place_final, "place-prep-2": place_prep_2, "coverage": coverage, "accept": accept, "third-prep": third_prep, "settle": settle, "place-final-2": lambda: place_final(C2), "broad-prep": broad_prep, "broad-final": broad_final, "amend-prep": amend_prep, "amend-final": amend_final, "prep": prep, "final": final}[sys.argv[1]]()
