@@ -25,4 +25,6 @@ The bills `../broad_placements/held_out.csv` lists were left out on 2026-12-23, 
   - HB2131 of 2023 (`criminal-20`): a pilot program; the text the raters saw does not mention immunity.
   - HB2343 of 2023 (`courts-civil-23`): who owes a medical bill, on a topic about liability for harm.
 
-**Not on the site yet.** No build step reads this folder. To add it: `final_placements.csv` goes in `PLACEMENTS` in `governments/us-va/normalize/build_db.py`, and `routine.csv` is read beside `../broad_topics/routine.csv`. Then rebuild and test.
+**On the site since 2026-12-24.** `governments/us-va/normalize/build_db.py` reads `final_placements.csv` and `routine.csv`. Before that, a script checked that every bill is in exactly one file and that every topic is live, and an agent read all 99 placements beside the state's summaries. None was changed. The loose ones above stay as the raters gave them, except SB713 of 2026, which fits: the courthouse may stand outside the sheriff's own city or county.
+
+Six bills already had a ruling (`../decided/placements.csv`), which comes first in the build. It agrees with the raters on two (SB720, HB2389) and is on another topic for one (SB145, now on both). On HB2013 ("mixed", raters B) and on HB2434 with SB1510 (B, raters A) it was kept: the raters saw only the first 300 characters, and the rest of the summary decides these.

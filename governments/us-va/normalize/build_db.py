@@ -17,7 +17,7 @@ import ledger as LG  # noqa: E402  (every merge and topic-tree ruling: data/ledg
 AXES = W / "data/axes/session2026/final"  # the 2026 bill placements (assignments.csv), every subject
 SECOND = W / "data/axes/session2026/second_rater/verdicts.csv"  # optional: a second blind rater's verdict per placement
 RULINGS = W / "data/axes/session2026/second_rater/rulings.csv"  # the user's rulings where the two raters differed
-PLACEMENTS = [W / "data/axes/decided/placements.csv", W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv", W / "data/axes/broad_topics/final_placements.csv"]  # the first file that names a bill and topic wins, so a decision comes before what raters said; every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
+PLACEMENTS = [W / "data/axes/decided/placements.csv", W / "data/axes/all_sessions/placements.csv", W / "data/axes/amendments/placements.csv", W / "data/axes/broad_topics/final_placements.csv", W / "data/axes/held_out/final_placements.csv"]  # the first file that names a bill and topic wins, so a decision comes before what raters said; every other bill's topics (raters/place_bills.py), and the constitutional amendments' (raters/new_topics.py)
 DECIDED_OFF = W / "data/axes/decided/off.csv"  # bills a decision took off a topic
 SECOND_BASIS = {"agreed": "agreed by two raters, not checked by a person"}  # any other verdict: the raters differ
 
@@ -25,7 +25,7 @@ DIRECTIONS = W / "data/axes/directions/directions.json"  # cross-subject directi
 DIRECTION_TAGS = W / "data/axes/directions/two_raters/tags.csv"  # optional: (topic, direction) tags two raters agreed on
 WORDING_APPROVED = W / "data/axes/directions/wording_approved.csv"  # directions whose name and sides the user approved
 VOTE_TEST = W / "data/axes/directions/two_raters/vote_test.csv"  # optional: whether votes along each direction hang together
-ROUTINE = W / "data/axes/broad_topics/routine.csv"  # bills with no two ends, and what kind each is (raters/new_topics.py)
+ROUTINE = [W / "data/axes/broad_topics/routine.csv", W / "data/axes/held_out/routine.csv"]  # bills with no two ends, and what kind each is (raters/new_topics.py)
 REGISTRY = W / "data/registry/topics.json"  # every topic, every jurisdiction and session (raters/topic_registry.py)
 OFFICIAL = W / "data/samples/08_rosters/official_districts.csv"  # district and party from the chambers' own member lists
 MONEY_PARTY = W / "data/money/member_party.csv"  # optional: party and district found from more months of filings
@@ -536,7 +536,7 @@ def build():
         b = a["bill_number"]
         con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?,?)",
                     (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))
-    con.executemany("INSERT INTO bill_routine VALUES (?,?,?)", [(held_as(r), r["kind"], r["basis"]) for r in read_csv(ROUTINE)])
+    con.executemany("INSERT INTO bill_routine VALUES (?,?,?)", [(held_as(r), r["kind"], r["basis"]) for p in ROUTINE for r in read_csv(p)])
     both = con.execute("SELECT bill_id FROM bill_routine WHERE bill_id IN (SELECT bill_id FROM assignment)").fetchall()
     assert not both, f"on a topic and called routine: {both[:5]}"
 
