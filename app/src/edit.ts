@@ -39,7 +39,7 @@ if (require.main === module) {
     // Only this computer's own address: another site's page can neither pose as it nor send JSON here without being asked first.
     if (!['127.0.0.1:' + port, 'localhost:' + port].includes(req.headers.host ?? '')) return send(res, 403, { error: 'not here' });
     if (req.method === 'GET' && path === '/edit_page.js') return send(res, 200, await readFile(SCRIPT), 'text/javascript; charset=utf-8');
-    if (req.method === 'GET' && path === '/edits') return send(res, 200, { count: (await read()).length });
+    if (req.method === 'GET' && path === '/edits') { const edits = await read(); return send(res, 200, { count: edits.length, edits }); }
     if (req.method === 'GET' && (path === '/' || isPage(path))) {
       const page = (await readFile(staticFile('/')!, 'utf8')).replace('</body>', '<script type="module" src="/edit_page.js"></script>\n</body>');
       return send(res, 200, Buffer.from(page), 'text/html; charset=utf-8');

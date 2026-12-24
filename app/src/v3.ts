@@ -3,7 +3,7 @@
 // Wording stays neutral: what was voted, what was given, never why.
 import { routineCards, routineName, routineHref, ROUTINE_ID, visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get, entry, load, news, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, ROLE, kindsBar,
   memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, tallyBar, bar, track, statePill, tone, label, billRow,
-  countBreaks, tabs, filterBox, fold, seg, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
+  countBreaks, tabs, filterBox, fold, seg, drop, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   crumbsOf as crumbs, type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
 import { about, govName, home, homeLinks } from './v3home.js';
 import { money as moneyWeb, funderPage } from './v3money.js';
@@ -128,6 +128,8 @@ function oneYear(days: [string, number, number][]): Kid {
     h('dl', { class: 'tiles' }, tile(cast, 'votes cast'), tile(active, active === 1 ? 'day with a vote' : 'days with a vote'), tile(missed, 'votes missed')));
 }
 
+/** A box that an address can point at: /us-va/topic/<id>#bills. */
+const part = (id: string, ...kids: Parameters<typeof box>): HTMLElement => { const el = box(...kids); el.id = id; return el; };
 /** A member's page is under member/, anyone else's under politician/. */
 const pageOf = (id: string): string => db.member.has(id) ? govHref('member/' + encodeURIComponent(id)) : politicianHref(id);
 /** One person's page: the same for everyone who holds or ran for an office. What they did in office depends on the office: a legislator's
@@ -202,7 +204,7 @@ async function legislator(m: Member): Promise<{ facts: [string, string][]; seats
       box(h('b', null, 'Votes cast, day by day'), calendar(days), h('p', { class: 'sub' }, 'Recorded votes in subcommittee, committee and on the floor, on every bill and resolution of the ' + db.meta.session + '. Votes of procedure and resolutions that honour someone are left out.')),
       leanings.length ? box(h('b', null, 'Which way they lean'), h('p', { class: 'sub' }, 'Each line gathers votes from many topics that push the same way. The dot is ' + m.name.split(' ')[0] + '. The ticks are the median ',
         h('i', { class: 'key tick pD' }), 'Democrat and ', h('i', { class: 'key tick pR' }), 'Republican in the ' + m.body + '.'), h('ul', { class: 'leanings two' }, leanings)) : null,
-      topicRows.length ? box([h('b', null, 'Topics voted on ', h('span', { class: 'count' }, topicRows.length)), filterBox('Find a topic', () => topicRows)], h('ul', { class: 'list tight' }, fold(topicRows, 8, 'topics'))) : null,
+      topicRows.length ? part('topics', [h('b', null, 'Topics voted on ', h('span', { class: 'count' }, topicRows.length)), filterBox('Find a topic', () => topicRows)], h('ul', { class: 'list tight' }, fold(topicRows, 8, 'topics'))) : null,
       sourceVotes(), sourceTopics()];
   };
   const breaks = (): Kid => {
@@ -336,7 +338,7 @@ async function topic(id: string): Promise<View> {
       h('p', { class: 'labels' }, d.subjects.map(x => label(x.name, govHref('topics/' + x.id))), d.parent ? h('span', null, 'Part of ', link(topicHref(d.parent.id), d.parent.question)) : null)),
     h('div', { class: 'ends' }, h('div', { class: 'box' }, label('End A', undefined, 'eA'), h('p', null, cap(t.end_a))), h('div', { class: 'box' }, label('End B', undefined, 'eB'), h('p', null, cap(t.end_b)))),
     box([h('b', null, 'Where each member stands'), seg('Chamber', [['House', 'House'], ['Senate', 'Senate']], topicBody, v => { topicBody = v; route(); })], view),
-    box(h('b', null, put.length ? 'Ballot questions and bills ' : 'Bills ', h('span', { class: 'count' }, put.length + d.bills.length)), h('ul', { class: 'list' }, put.map(askedRow), fold(rows, 10, 'bills'))),
+    part('bills', h('b', null, put.length ? 'Ballot questions and bills ' : 'Bills ', h('span', { class: 'count' }, put.length + d.bills.length)), h('ul', { class: 'list' }, put.map(askedRow), fold(rows, 10, 'bills'))),
     d.children.length ? box(h('b', null, 'Narrower topics'), h('ul', { class: 'list tight' }, d.children.map(c => h('li', null, link(topicHref(c.id), c.question))))) : null,
     sourceVotes(), h('p', { class: 'source' }, 'The question, its two ends and which end each bill moves toward are drafts, agreed by two AI raters, or two of three, and not checked by a person. A and B are only labels.')] };
 }
@@ -482,19 +484,20 @@ function change(x: Partial<Settings>): void {
   if (x.cut) countBreaks();
   if (x.cut || x.close) route(); // the theme changes nothing that is drawn
 }
-/** The menu at the right end of the top bar. Every setting has its own Reset. */
+/** System, light or dark. `show` marks the one in force; `after` runs with it. */
+function themeChoice(after: () => void = () => {}): { el: HTMLElement; show: () => void } {
+  const options: [Settings['theme'], string][] = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']];
+  const show = (): void => { [...el.children].forEach((b, i) => b.setAttribute('aria-pressed', String(options[i][0] === prefs.now.theme))); after(); };
+  const el = seg('Theme', options, prefs.now.theme, v => { change({ theme: v }); show(); });
+  return { el, show };
+}
+/** The menu at the right end of a government's top bar. Every setting has its own Reset. */
 function settingsMenu(): HTMLElement {
   const reset = (name: string, onclick: () => void): HTMLButtonElement => h('button', { type: 'button', class: 'reset', 'aria-label': 'Reset ' + name.toLowerCase(), onclick }, 'Reset') as HTMLButtonElement;
   const row = (name: string, tip: HTMLElement | null, control: HTMLElement, back: HTMLElement): HTMLElement =>
     h('div', null, h('header', null, h('b', null, name), tip ? h('button', { type: 'button', class: 'info', 'aria-label': 'What this means', 'aria-describedby': tip.id }, icon('info')) : null, tip, back), control);
-  const theme = (): HTMLElement => {
-    const options: [Settings['theme'], string][] = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']];
-    const show = (): void => { [...el.children].forEach((b, i) => b.setAttribute('aria-pressed', String(options[i][0] === prefs.now.theme))); back.disabled = prefs.now.theme === DEFAULTS.theme; };
-    const set = (v: Settings['theme']): void => { change({ theme: v }); show(); };
-    const el = seg('Theme', options, prefs.now.theme, set), back = reset('Theme', () => set(DEFAULTS.theme));
-    show();
-    return row('Theme', null, el, back);
-  };
+  const theme = themeChoice(() => { back.disabled = prefs.now.theme === DEFAULTS.theme; }), back = reset('Theme', () => { change({ theme: DEFAULTS.theme }); theme.show(); });
+  theme.show();
   const percent = (key: keyof typeof RANGE, name: string, words: (v: number) => string): HTMLElement => {
     const [min, max] = RANGE[key], tip = h('span', { class: 'tip', role: 'tooltip', id: 'tip-' + key });
     const show = (): void => { input.value = String(prefs.now[key]); tip.textContent = words(prefs.now[key]); back.disabled = prefs.now[key] === DEFAULTS[key]; };
@@ -507,15 +510,14 @@ function settingsMenu(): HTMLElement {
     return row(name, tip, h('label', { class: 'percent' }, input, '%'), back);
   };
   const share = (v: number): string => v === 50 ? 'More than half' : v + '%';
-  const menu = h('details', { id: 'settings', onkeydown: (e: KeyboardEvent) => { if (e.key === 'Escape') { menu.removeAttribute('open'); menu.querySelector('summary')!.focus(); } } },
-    h('summary', { class: 'btn', title: 'Settings' }, icon('sliders'), h('span', null, 'Settings')),
-    h('div', { class: 'menu' }, theme(),
+  const menu = drop('settings', 'Settings', [icon('sliders'), h('span', null, 'Settings')], row('Theme', null, theme.el, back),
       percent('cut', 'Broke with party', v => share(v) + ' of the party must vote the other way for a politician\'s vote to be considered breaking with the party.'),
       percent('close', 'Split the chamber', v => 'The losing side must have at least ' + v + '% of the votes for a bill to be considered to have split the chamber.'),
-      h('small', null, 'Saved in this browser only.')));
+      h('small', null, 'Saved in this browser only.'));
+  menu.addEventListener('toggle', theme.show); // the front page's switch may have changed it
   return menu;
 }
-document.addEventListener('click', e => { const m = document.getElementById('settings'); if (m && !m.contains(e.target as Node) && (e.target as Node).isConnected) m.removeAttribute('open'); });
+document.addEventListener('click', e => { const t = e.target as Element; if (t.isConnected) for (const m of document.querySelectorAll('.drop[open]')) if (!m.contains(t)) m.removeAttribute('open'); });
 
 // ---- shell ----
 // Addresses: / is the front page, with the governments, and /about says who we are (v3home.ts); /<government>/<page>/<id>/<tab> is a page of one government. The host answers each with index.html.
@@ -527,11 +529,14 @@ const MOVED: Record<string, string> = { funders: '', paths: 'money', who: 'money
 let govs: Gov[] = [], turn = 0, last = '', drawn = ''; // drawn: the path of the page on screen
 const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, lede)) });
 const menu = settingsMenu();
-/** The top bar: a government's views and search inside one, who we are and the code everywhere else. */
+/** Which government is open, and the way to another. */
+const govMenu = (open: Gov): HTMLElement => drop('govs', govName(open) + '. Switch government', [open.name, icon('chevron')],
+  govs.map(g => h('a', { href: '/' + g.id, 'aria-current': g === open ? 'true' : null }, h('b', null, govName(g)), h('small', null, g.body))), h('a', { href: '/' }, 'All governments'));
+/** The top bar: a government's views and search inside one; the way into a report, who we are, the code and the theme everywhere else. */
 function topBar(gov: Gov | undefined, name: string): void {
   nav.hidden = search.hidden = menu.hidden = !gov;
   for (const a of nav.querySelectorAll<HTMLAnchorElement>('a')) { a.href = govHref(a.dataset.p); a.setAttribute('aria-current', String(a.dataset.p === (HOME[name] ?? 'none'))); }
-  where.replaceChildren(...flat(gov ? [h('span', { class: 'session' }, govName(gov))] : [homeLinks(location.pathname.split('/')[1])]));
+  where.replaceChildren(...flat(gov ? [govMenu(gov)] : [homeLinks(location.pathname.split('/')[1], govs), drop('theme', 'Theme', icon('theme'), themeChoice().el)]));
 }
 /** Show another address in place of this one: the reader's Back button skips the old one. */
 const moveTo = (href: string): Promise<void> => { history.replaceState(null, '', href); return route(); };
@@ -577,7 +582,7 @@ document.addEventListener('click', e => { // the site's own links change the pag
   const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="/"]');
   if (!a || a.target || a.origin !== location.origin || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.defaultPrevented) return;
   e.preventDefault();
-  if (a.pathname !== location.pathname) visit(a.pathname);
+  if (a.pathname !== location.pathname) visit(a.pathname + a.hash);
 });
 fetch('/governments.json').then(r => r.json()).then((d: { governments: Gov[] }) => { govs = d.governments; search.after(menu);
   addEventListener('popstate', () => { if (!location.hash || location.hash.startsWith('#/') || location.pathname !== drawn) void route(); }); // any other # is a place on this page, such as 'Skip to the page'
