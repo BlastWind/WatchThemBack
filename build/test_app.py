@@ -354,19 +354,21 @@ assert _ex["bill"] in {b[0] for b in _x("v3-bills.json")} and _ex["topic"] in {t
 assert _x("v3/bill/" + _ex["bill"] + ".json")["rolls"] and _x("v3/bill/" + _ex["bill"] + ".json")["topics"]
 assert _x("v2/member/" + _ex["legislator"] + ".json")
 assert _x("news.json").get(_ex["politician"]) and _x("evidence.json")["funders"].get(_ex["funder"]), "an example with no news or no research"
-_years = json.loads((server.OUT / "v3-flows.json").read_text())["years"]
+_years, _months = (json.loads((server.OUT / "v3-flows.json").read_text())[k] for k in ("years", "months"))
 assert _years == [str(y) for y in range(int(_lo[:4]), int(_hi[:4]) + 1)]
-for _y in _years:
-    _f = json.loads((server.OUT / f"v3-year-{_y}.json").read_text())
+assert _months[0] == _lo[:7] and _months[-1] == _hi[:7] and _months == [f"{y}-{m:02}" for y in _years for m in range(1, 13) if _lo[:7] <= f"{y}-{m:02}" <= _hi[:7]]
+for _y in [*_years, *_months]:
+    _f = json.loads((server.OUT / f"v3-{'year' if len(_y) == 4 else 'month'}-{_y}.json").read_text())
     _raised = dict(zip(_f["people"], _f["raised"]))
-    _due = one("SELECT SUM(amount) FROM contribution WHERE politician_id = 'va-member-S0019' AND substr(date, 1, 4) = '" + _y + "'") or 0
-    assert _due > 0 and abs(_raised.get("va-member-S0019", 0) - _due) < 1, (_y, _due)
+    _due = one("SELECT SUM(amount) FROM contribution WHERE politician_id = 'va-member-S0019' AND date LIKE '" + _y + "%'") or 0
+    assert (_due > 0 or len(_y) > 4) and abs(_raised.get("va-member-S0019", 0) - _due) < 1, (_y, _due)
     assert abs(sum(x for to in _f["to"].values() for _, x in to) + sum(x for _, to, _w in _f["small"].values() for _, x in to) - sum(_f["raised"])) < 5000, _y
 _q = json.loads((server.OUT / "v3-quarters.json").read_text())
 assert abs(sum(map(sum, _q["of"].values())) - one("SELECT SUM(amount) FROM contribution")) < 5000
 
 # One name for a politician on every page, and the top search reads this list: the statewide office holders are in it.
 _seats = json.loads((server.OUT / "v3-politicians.json").read_text())
+assert all(len({p[0] for p in e[2]}) == len(e[2]) for s in _seats for e in s[3]), "a candidate twice in one race"
 _named = {p[0]: p[1] for s in _seats for e in s[3] for p in e[2]}
 _wide = {p[0]: p[1] for p in json.loads((server.OUT / "v3-gifts.json").read_text())["statewide"]}
 assert not {(n, _named[i]) for i, n in _wide.items() if not i.startswith("va-member-") and _named[i] != n}

@@ -602,6 +602,13 @@
    "status": "in use, name not yet seen by the user",
    "decided_by": "a rater's wording",
    "source": "data/decide/2026-12-22-names/answers.json join_funder-cbe88db47c_va-cf-PP-12-00587"
+  },
+  {
+   "id": "fam-602475e081",
+   "name": "GOPAC groups",
+   "status": "in use, name not yet seen by the user",
+   "decided_by": "Claude's wording",
+   "source": "data/decide/2026-12-24/answers.json"
   }
  ]
 }

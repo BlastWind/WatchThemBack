@@ -541,3 +541,15 @@ The user merged "Energy and utilities" and "Environment and energy policy" into 
 The old ids stay in `data/registry/industries.json` as `merged`, with a ruling each in the ledger. Raters' files and the user's earlier answers keep the old ids;
 `funder_industries.py` (`folded`) moves them when it writes `assignments.csv`. The kind holds both companies and the advocacy groups that take positions on
 them, so its split between parties describes neither alone: Dominion Energy is about 70% of its giving and Clean Virginia Fund about 15%.
+
+## The state's own test filings, left out since 2026-12-24
+
+The bulk files hold tests of the filing system among the real reports. Three were for Governor or a House seat, so their "gifts" counted: $128.5 million, $76.6 million of it one line from "HisName Is MyNameToo" to "Mr Tester Mc Tester". `is_test()` in `money_load.py` leaves out every committee whose name has the state's own mark for a test (`XXXXX_..._XXXXX` or `XXX_..._XXX`), and six more by code, each read by hand: Campaign Finance Training Committee, Test For Schedule Generation- Hamburger Menu, TEST Commitee, John Jacobs Election Celebration-test, Test PAC - Ignore and TEST Vendor Filer for LER. A name that only contains "test" is never enough: Testerman for Sheriff is a real campaign.
+
+## Fifteen more abbreviation merges (2026-12-24)
+
+`possible_same_funder.csv` still listed 16 pairs whose names differ only by an abbreviation ("VA House Democratic Caucus", "VA Senate Democratic Caucus", "Virginia Health Care Assn. PAC") and that nobody had ruled on. The rule the user agreed to on 2026-12-22 merges such pairs, so 15 were merged in the ledger. "Common Good VA" and "Common Good Virginia" stay apart: they are two registered committees (PAC-14-00112 and PAC-19-00762). No pair paid one another in the payments the site shows. No person has checked these.
+
+## Four donor pairs settled (2026-12-24)
+
+The user asked Claude to decide the four questions in `data/decide/2026-12-24/`. Three are one group: RGA Right Direction PAC, the Virginia Senate Democratic Caucus and ATU COPE, each filed under two names from a shared address. GOPAC and GOPAC Election Fund stay two donors in one family, "GOPAC groups", because the Election Fund is a separate FEC committee. The reasons and pages are in the ledger.

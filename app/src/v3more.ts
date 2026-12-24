@@ -1,12 +1,12 @@
 // The views beside the main ones: a committee and who gave to its members, a ballot question and the money on each side, what a member
 // asked for in the budget, what a donor's politicians did topic by topic, and a statewide office's own acts. Data: build/views.py.
-import { bar, billHref, billRow, box, cap, crumbsOf, day, db, entry, face, flat, fold, funderHref, get, govHref, h, label, link, moneyDates, num, out, pct, plural, seg, sourceMoney, sourceTopics, sourceVotes, title, topicHref, track, usd, usdK, visit,
+import { bar, billHref, billRow, box, cap, crumbsOf, day, db, entry, face, facts, flat, fold, funderHref, get, govHref, h, label, link, moneyDates, num, out, pct, plural, seg, sourceMoney, sourceTopics, sourceVotes, title, topicHref, track, usd, usdK,
   type Body, type Committees, type Kid, type Member, type TopicCard, type View } from './v3lib.js';
 
 import { byTopic, givenTo, type Dollars, type FunderId, type MemberId, type TopicVotesDTO } from './v3sums.js';
 type CommitteeId = string;
 type Url = string;
-const head = (heading: string, lede: Kid, ...path: [string, string?][]): HTMLElement => h('header', { class: 'head' }, crumbsOf(...path), h('h1', { tabindex: -1 }, heading), lede ? h('p', { class: 'lede' }, lede) : null);
+const head = (heading: string, lede: Kid, ...path: [string, string?][]): HTMLElement => h('header', { class: 'head' }, path.length ? crumbsOf(...path) : null, h('h1', { tabindex: -1 }, heading), lede ? h('p', { class: 'lede' }, lede) : null);
 const share = (part: number, all: number): string => all ? pct(part / all) : '–';
 
 // ---- committees ----
@@ -15,8 +15,8 @@ interface GiftsDTO { members: MemberId[]; gifts: Record<FunderId, [number, Dolla
 export async function committeesView(): Promise<View> {
   const coms = await get<Committees>('v3-committees'), list = (body: Body): HTMLElement[] => Object.entries(coms).filter(([, c]) => c[1] === body && !c[2] && c[3].length).sort((a, b) => a[1][0].localeCompare(b[1][0]))
     .map(([id, c]) => h('li', null, h('span', { class: 'line' }, link(committeeHref(id), h('b', null, c[0])), h('span', { class: 'mono' }, plural(c[3].length, 'member')))));
-  return { title: 'Committees', body: [head('Committees', 'Most bills are decided in a committee before the whole chamber sees them. Open one to see who sits on it and who gave to them.', ['Politicians', govHref('politicians')], ['Committees']),
-    [...new Set(Object.values(coms).map(c => c[1]))].sort().map(body => box(h('b', null, body), h('ul', { class: 'list tight' }, list(body))))] };
+  return { title: 'Committees', body: [head('Committees', 'Most bills are decided in a committee before the whole chamber sees them. Open one to see who sits on it and who gave to them.'),
+    h('div', { class: 'two' }, [...new Set(Object.values(coms).map(c => c[1]))].sort().map(body => box(h('b', null, body), h('ul', { class: 'list tight' }, list(body)))))] };
 }
 /** The word in the address of the Topics page that puts committees in the place of topics. */
 export const BY_COMMITTEE = 'committees';
@@ -31,18 +31,18 @@ export async function committeeView(id: CommitteeId): Promise<View> {
   const [coms, g] = await Promise.all([get<Committees>('v3-committees'), get<GiftsDTO>('v3-gifts')]), c = coms[id];
   if (!c) throw new Error('no committee ' + id);
   const [name, body, parent, ids, before] = c, members = ids.map(i => db.member.get(i)).filter((m): m is Member => !!m).sort((a, b) => a.party.localeCompare(b.party) || a.name.localeCompare(b.name)), on = new Set(ids);
-  const more = new Map(g.more.map(d => [d[0], d])), known = new Map(db.site.funders.map(f => [f[0], f[1]])), nameOf = (i: FunderId): string => known.get(i) || more.get(i)?.[1] || i;
+  const more = new Map(g.more.map(d => [d[0], d])), known = new Map(db.funders.map(f => [f[0], f[1]])), nameOf = (i: FunderId): string => known.get(i) || more.get(i)?.[1] || i;
   const all = givenTo({ ...g.gifts, ...Object.fromEntries(g.more.map(d => [d[0], d[3]])) }, g.members, on), small = g.small.gifts.filter(([i]) => on.has(g.members[i])).reduce((a, [, x]) => a + x, 0), total = all.reduce((a, d) => a + d.total, small);
   const kinds = [...all.reduce((m, d) => m.set(g.industry[d.id] || '', (m.get(g.industry[d.id] || '') || 0) + d.total), new Map<string, Dollars>())].filter(([k]) => k).sort((a, b) => b[1] - a[1]).slice(0, 12);
-  const subs = Object.entries(coms).filter(([, x]) => x[2] === id && x[3].length), row = (what: Kid, x: Dollars, max: Dollars, note: string): HTMLElement => h('li', null, h('span', { class: 'line' }, what, h('span', { class: 'mono' }, usd(x))), bar(x, max), h('small', null, note));
+  const subs = Object.entries(coms).filter(([, x]) => x[2] === id && x[3].length), row = (what: Kid, x: Dollars, max: Dollars, note: Kid): HTMLElement => h('li', null, h('span', { class: 'line' }, what, h('span', { class: 'mono' }, usd(x))), bar(x, max), h('small', null, note));
   const earlier = db.meta.sessions.filter(([s]) => before[s]);
-  return { title: body + ' ' + name, body: [head(name, [body + (parent ? ' subcommittee of ' : ' committee'), parent ? link(committeeHref(parent), coms[parent][0]) : null, '. ', plural(members.length, 'member') + ' now.'], ['Politicians', govHref('politicians')], ['Committees', govHref('committees')], [name]),
+  return { title: body + ' ' + name, body: [head(name, [body + (parent ? ' subcommittee of ' : ' committee'), parent ? link(committeeHref(parent), coms[parent][0]) : null, '. ', plural(members.length, 'member') + ' now.'], ['Committees', govHref('committees')], [name]),
     box(h('b', null, 'Who sits on it now'), h('div', { class: 'faces' }, members.map(m => face(m))), h('p', { class: 'sub' }, ['D', 'R', 'I'].map(p => [p, members.filter(m => m.party === p).length] as const).filter(([, n]) => n).map(([p, n]) => plural(n, ({ D: 'Democrat', R: 'Republican', I: 'Independent' } as Record<string, string>)[p])).join(', ') + '. Which of them is the chair is not in the files we read.'),
       subs.length ? h('p', null, 'Subcommittees: ', subs.map(([i, x], n) => [n ? ', ' : '', link(committeeHref(i), x[0])])) : null,
       earlier.length ? h('details', null, h('summary', null, 'Who sat on it in earlier sessions'), h('ul', { class: 'plain' }, earlier.map(([s, when]) => h('li', null, h('b', null, when + ' '), before[s].map(i => db.member.get(i)).filter((m): m is Member => !!m).map((m, n) => [n ? ', ' : '', link(govHref('member/' + m.id), title(m))]))))) : null),
     parent ? null : (sent => sent.length ? box([h('b', null, 'Bills sent here first ', h('span', { class: 'count' }, num(sent.length))), link(govHref('topics/' + BY_COMMITTEE), 'All committees\' bills')], h('ul', { class: 'list' }, fold(sent.map(b => billRow(b)), 10, 'bills'))) : null)(db.bills.filter(b => b[11] === id)),
     box(h('b', null, 'Who gave to its members'), h('p', { class: 'sub' }, usd(total) + ' to the campaigns of the members who sit on it now, ' + moneyDates() + '. Much of it was given before they joined. A member on several committees is counted on each, so do not add committees together. A gift is not evidence of a favour.'),
-      h('ol', { class: 'list tight' }, fold(all.slice(0, 100).map(d => row(link(funderHref(d.id), nameOf(d.id)), d.total, all[0].total, 'to ' + d.to + ' of ' + members.length + ' members' + (g.industry[d.id] ? ' · ' + g.industries[g.industry[d.id]] : ''))), 15, 'donors')),
+      h('ol', { class: 'list tight' }, fold(all.slice(0, 100).map(d => row(link(funderHref(d.id), nameOf(d.id)), d.total, all[0].total, facts('to ' + d.to + ' of ' + members.length + ' members', g.industry[d.id] && g.industries[g.industry[d.id]]))), 15, 'donors')),
       all.length > 100 ? h('p', { class: 'sub' }, 'The 100 largest of ' + num(all.length) + ' named donors.') : null),
     kinds.length ? box(h('b', null, 'By industry'), h('p', { class: 'sub' }, 'Labelled donors only: ' + share(kinds.reduce((a, [, x]) => a + x, 0), total) + ' of the money.'), h('ol', { class: 'list tight' }, kinds.map(([k, x]) => row(g.industries[k], x, kinds[0][1], share(x, total) + ' of the money')))) : null,
     sourceMoney(), h('p', { class: 'source' }, 'Seats: the committee lists of the Legislative Information System.')] };
@@ -58,10 +58,10 @@ const SIDES: [Side, string][] = [['yes', 'For a yes vote'], ['no', 'For a no vot
 const raisedFor = (d: BallotDTO, q: QuestionDTO, side: Side): Dollars => q.committees.map(c => d.committees[c]).filter(c => c.side === side).reduce((a, c) => a + c.raised, 0);
 /** Yes against no as two bars. Neither side has a party's colour. */
 const versus = (rows: [string, number, string][]): HTMLElement => h('ul', { class: 'versus' }, rows.map(([what, x, text], i) => h('li', null, h('span', { class: 'line' }, h('b', null, what), h('span', { class: 'mono' }, text)), bar(x, Math.max(...rows.map(r => r[1])), i ? 'v1' : 'v0'))));
-const votesOf = (q: QuestionDTO): Kid => q.yes == null || q.no == null ? h('p', { class: 'sub' }, 'Votes not found by us.') : versus([['Yes', q.yes, num(q.yes) + ' · ' + pct(q.yes / (q.yes + q.no))], ['No', q.no, num(q.no) + ' · ' + pct(q.no / (q.yes + q.no))]]);
+const votesOf = (q: QuestionDTO): Kid => q.yes == null || q.no == null ? h('p', { class: 'sub' }, 'Votes not found by us.') : versus([['Yes', q.yes, num(q.yes) + ' (' + pct(q.yes / (q.yes + q.no)) + ')'], ['No', q.no, num(q.no) + ' (' + pct(q.no / (q.yes + q.no)) + ')']]);
 function ballotCommittee(c: BallotCommitteeDTO, here = ''): HTMLElement {
   const others = c.questions.filter(q => q !== here).length;
-  return h('li', null, h('span', { class: 'line' }, h('b', null, c.name), h('span', { class: 'mono' }, usd(c.raised))), c.local ? h('small', null, cap(c.local) + ' · ' + (c.side ? 'for a ' + c.side + ' vote' : 'side not settled') + ' · ' + (c.years[0] === c.years[1] ? c.years[0] : c.years.join(' to '))) : null,
+  return h('li', null, h('span', { class: 'line' }, h('b', null, c.name), h('span', { class: 'mono' }, usd(c.raised))), c.local ? h('small', null, facts(cap(c.local), c.side ? 'for a ' + c.side + ' vote' : 'side not settled', c.years[0] === c.years[1] ? c.years[0] : c.years.join(' to '))) : null,
     here && others ? h('p', { class: 'sub' }, 'Also worked on ' + plural(others, 'other question') + ' of the same ballot. Its money is not split between them.') : null,
     c.donors.length ? h('details', null, h('summary', null, plural(c.donors.length, 'named donor')), h('ol', { class: 'plain' }, fold(c.donors.map(([id, name, x]) => h('li', { class: 'line' }, link(funderHref(id), name), h('span', { class: 'mono' }, usd(x)))), 12, 'donors')), c.small ? h('p', { class: 'sub' }, 'And ' + usd(c.small) + ' in smaller gifts from people.') : null) : h('p', { class: 'sub' }, c.raised ? 'Only smaller gifts from people.' : 'No gift found in its filings.'),
     h('small', null, 'Its side: ', out(c.source, 'source'), c.quote ? ' “' + c.quote.slice(0, 220) + (c.quote.length > 220 ? '…' : '') + '”' : '', ' (' + c.basis + ')'));
@@ -73,12 +73,12 @@ export const asked = (): Promise<Map<string, Asked[]>> => get<BallotDTO>('v3-bal
 /** A ballot question in a topic's list of bills: it stands above them, because the voters decided it themselves. */
 export const askedRow = ({ q, end, reason }: Asked): HTMLElement => h('li', { class: 'asked' },
   h('p', null, label('Decided by voters', undefined, 'voters'), ' ', label(end === 'mixed' ? 'A and B' : 'Yes is toward ' + end, undefined, 'e' + end), ' ', link(ballotHref(q.id), h('b', null, q.title)), ' ', reason),
-  h('small', null, day(q.date, true) + ' · ' + cap(q.result) + (q.yes && q.no ? ', ' + pct(q.yes / (q.yes + q.no)) + ' yes' : '')));
+  h('small', null, facts(day(q.date, true), cap(q.result) + (q.yes && q.no ? ', ' + pct(q.yes / (q.yes + q.no)) + ' yes' : ''))));
 async function ballotList(d: BallotDTO): Promise<View> {
   const local = Object.values(d.committees).filter(c => c.local).sort((a, b) => b.raised - a.raised);
-  return { title: 'Ballot questions', body: [head('Ballot questions', plural(d.questions.length, 'question') + ' put to every voter in the state since ' + d.questions.at(-1)!.date.slice(0, 4) + ', with the result and the money on each side.', ['Topics', govHref('topics')], ['Ballot questions']),
+  return { title: 'Ballot questions', body: [head('Ballot questions', plural(d.questions.length, 'question') + ' put to every voter in the state since ' + d.questions.at(-1)!.date.slice(0, 4) + ', with the result and the money on each side.'),
     h('div', { class: 'box flush' }, h('ul', { class: 'list' }, d.questions.map(q => h('li', null, h('span', { class: 'line' }, link(ballotHref(q.id), h('b', null, q.title)), h('small', null, day(q.date, true))),
-      h('small', null, cap(q.result) + (/^Not in force/.test(q.note) ? ', but not in force' : '') + (q.yes && q.no ? ', ' + pct(q.yes / (q.yes + q.no)) + ' yes' : '') + ' · ' + (q.committees.length ? 'raised for yes ' + usdK(raisedFor(d, q, 'yes')) + ', for no ' + usdK(raisedFor(d, q, 'no')) : 'no committee found by us')))))),
+      h('small', null, cap(q.result) + (/^Not in force/.test(q.note) ? ', but not in force' : '') + (q.yes && q.no ? ', ' + pct(q.yes / (q.yes + q.no)) + ' yes' : '') + '. ' + (q.committees.length ? 'Raised for yes ' + usdK(raisedFor(d, q, 'yes')) + ', for no ' + usdK(raisedFor(d, q, 'no')) : 'no committee found by us')))))),
     box([h('b', null, 'Local questions ', h('span', { class: 'count' }, local.length))], h('p', { class: 'sub' }, 'Committees on questions put to one county, city or town. We hold their money, not the questions\' text or results.'), h('ul', { class: 'list' }, fold(local.map(c => ballotCommittee(c)), 10, 'committees'))), sourceBallot()] };
 }
 export async function ballotView(id: string): Promise<View> {
@@ -87,7 +87,7 @@ export async function ballotView(id: string): Promise<View> {
   const q = d.questions.find(x => x.id === id);
   if (!q) throw new Error('no question ' + id);
   const paid = q.committees.length > 0;
-  return { title: q.title, body: [head(q.title, [day(q.date, true) + '. ', h('b', null, cap(q.result)), '. ', q.note ? linked(q.note) : null], ['Topics', govHref('topics')], ['Ballot questions', ballotHref()], [q.title]),
+  return { title: q.title, body: [head(q.title, [day(q.date, true) + '. ', h('b', null, cap(q.result)), '. ', q.note ? linked(q.note) : null], ['Ballot questions', ballotHref()], [q.title]),
     q.topics.length ? h('p', { class: 'labels' }, 'Topic: ', q.topics.map(([t]) => db.topic.get(t)).filter(t => !!t).map(t => label(t!.question, topicHref(t!.id)))) : null,
     h('div', { class: 'two' }, box(h('b', null, 'The vote'), votesOf(q), q.result_source ? h('p', { class: 'source' }, out(q.result_source, 'Results')) : null),
       box(h('b', null, 'The money'), paid ? versus([['Raised for yes', raisedFor(d, q, 'yes'), usd(raisedFor(d, q, 'yes'))], ['Raised for no', raisedFor(d, q, 'no'), usd(raisedFor(d, q, 'no'))]]) : h('p', { class: 'sub' }, 'No committee on this question found by us.'))),
@@ -121,10 +121,10 @@ export function budgetTab(rows: RequestDTO[], m: Member): Kid {
   const years = [...new Set(rows.map(r => r[0]))], list = h('div', { class: 'box flush' });
   const show = (y: string): void => { const mine = rows.filter(r => r[0] === y);
     list.replaceChildren(...flat([h('header', null, seg('Year', years.map((x): [string, string] => [x, x]), y, show), h('small', null, plural(mine.length, 'request'))),
-      h('ul', { class: 'list' }, fold(mine.map(([, bill, item, , name, text, first, a, b, url]) => h('li', null, h('span', { class: 'line' }, h('b', null, name), h('span', { class: 'mono' }, a == null && b == null ? 'words only' : [a, b].map(x => x == null ? '–' : signed(x)).join(' + '))),
-        h('p', null, text), h('small', null, billNameOf(bill) + (item && item !== '0' ? ', item ' + item : '') + (a == null && b == null ? '' : b == null ? ' · fiscal year ' + first : ' · fiscal years ' + first + ' and ' + (Number(first) + 1)) + ' · ', out(url, 'the request')))), 20, 'requests'))])); };
+      h('ul', { class: 'list' }, fold(mine.map(([, bill, item, , name, text, first, a, b, url]) => h('li', null, h('span', { class: 'line' }, h('b', null, name), a == null && b == null ? h('small', null, 'Wording only, no amount') : h('span', { class: 'byyear' }, ([[first, a], [String(Number(first) + 1), b]] as [string, Dollars | null][]).filter(([, x]) => x != null).map(([y, x]) => h('span', null, h('small', null, 'Fiscal year ' + y), h('span', { class: 'mono' }, signed(x!)))))),
+        h('p', null, text), h('small', null, facts(billNameOf(bill) + (item && item !== '0' ? ', item ' + item : ''), out(url, 'See the request'))))), 20, 'requests'))])); };
   show(years[0]);
-  return [h('p', { class: 'sub' }, 'Changes to the state budget that ' + m.name + ' asked for as chief patron. Asking is not getting: the budget site does not link a request to what was approved, so we cannot say which ones were. A minus sign is a cut.'), list,
+  return [h('p', { class: 'sub' }, 'Changes to the state budget that ' + m.name + ' asked for. We cannot tell which ones were approved, because the budget site does not say. An amount with a minus sign is a cut.'), list,
     h('p', { class: 'source' }, 'From the member requests on the ', out(db.meta.names.budget.url, db.meta.names.budget.name), '. Requests made during floor debate, and those a member only joined, are not here.')];
 }
 const billNameOf = (b: string): string => b.replace(/^([A-Z]+)/, '$1 ');
@@ -150,6 +150,6 @@ export function officeTabs(x: OfficeActsDTO): Tab[] {
     ['orders', 'Orders', x.orders?.length || 0, () => list(x.orders!.map(([n, kind, date, name, url]) => h('li', null, h('span', { class: 'line' }, out(url, name), h('small', null, when(date))), h('small', null, cap(kind) + ' ' + n))), 'orders', 'Executive orders and directives. An order directs the state\'s agencies; it does not need a vote.')],
     ['clemency', 'Clemency', years.length, () => [h('p', { class: 'sub' }, 'How many people received each kind of clemency, from the yearly report to ' + db.meta.names.legislature + '. We do not list their names.'), years.map(y => box(h('b', null, y), h('ul', { class: 'plain' }, x.clemency!.filter(c => c[0] === y).map(([, kind, n, url]) => h('li', { class: 'line' }, out(url, cap(kind)), h('span', { class: 'mono' }, num(n)))))))]],
     ['opinions', 'Opinions', x.opinions?.length || 0, () => list(x.opinions!.map(([n, date, by, subject, url]) => h('li', null, h('span', { class: 'line' }, out(url, 'Opinion ' + n), h('small', null, when(date))), h('p', null, subject), by ? h('small', null, 'Asked by ' + by) : null)), 'opinions', 'Official opinions, which say what the office thinks the law means. The summary is the office\'s own.')],
-    ['cases', 'Cases', cases.length, () => list(cases.map(([name, docs]) => h('li', null, h('b', null, name), h('small', null, docs.map(([doc, url], i) => [i ? ' · ' : '', out(url, doc)])))), 'cases', 'Consumer protection cases on the office\'s own list. The list has no dates, so some were brought by earlier Attorneys General, and other cases are not on it.')]];
+    ['cases', 'Cases', cases.length, () => list(cases.map(([name, docs]) => h('li', null, h('b', null, name), h('small', null, docs.map(([doc, url], i) => [i ? ', ' : '', out(url, doc)])))), 'cases', 'Consumer protection cases on the office\'s own list. The list has no dates, so some were brought by earlier Attorneys General, and other cases are not on it.')]];
   return tabs.filter(t => t[2] > 0);
 }

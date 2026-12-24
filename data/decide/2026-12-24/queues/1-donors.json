@@ -1,0 +1,136 @@
+{
+ "order": 1,
+ "title": "One donor or two?",
+ "stack": false,
+ "about": "Four pairs of large donors with nearly the same name. The names differ by more than an abbreviation, so the rule of 22 December does not settle them. The state's committee list has no entry under any of these names except Virginia Senate Democratic Caucus, which is registered twice. Pairs left unanswered stay two separate donors.",
+ "items": [
+  {
+   "id": "pair_funder-4420212efe_funder-1044f641b9",
+   "lines": [
+    {
+     "k": "A",
+     "v": "RGA Right Direction PAC",
+     "num": "$20,200,000 in 15 gifts, 2021 to 2025, to 2 politicians, most to Glenn Allen Youngkin, Winsome Earle Sears"
+    },
+    {
+     "k": "B",
+     "v": "RGA Right Direction (Republican Governors Association)",
+     "num": "$5,250,000 in 4 gifts, 2017 to 2017, to 1 politicians, most to Edward W. Gillespie"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same group",
+     "sub": "one donor, one total"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "two donors, shown as one family"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "two donors, no link"
+    }
+   ]
+  },
+  {
+   "id": "pair_funder-a20525124a_funder-730fe19de7",
+   "lines": [
+    {
+     "k": "A",
+     "v": "Virginia Senate Democratic Caucus",
+     "num": "$11,957,078 in 128 gifts, 2013 to 2025, to 26 politicians, most to Russet Perry, Joel Griffin, John J. Bell, Clinton L. Jenkins"
+    },
+    {
+     "k": "B",
+     "v": "Virginia Democratic Senate Caucus",
+     "num": "$2,292,256 in 25 gifts, 2013 to 2023, to 3 politicians, most to T. Montgomery \"Monty\" Mason, Cheryl Baldwin Turpin, Jennifer T. Wexton"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same group",
+     "sub": "one donor, one total"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "two donors, shown as one family"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "two donors, no link"
+    }
+   ]
+  },
+  {
+   "id": "pair_funder-77ed517457_funder-a4e6614a23",
+   "lines": [
+    {
+     "k": "A",
+     "v": "GOPAC",
+     "num": "$723,848 in 50 gifts, 2012 to 2026, to 12 politicians, most to Bill DeSteph, Bryce E. Reeves, Tara A. Durant, David E. Yancey"
+    },
+    {
+     "k": "B",
+     "v": "GOPAC Election Fund",
+     "num": "$917,500 in 88 gifts, 2014 to 2025, to 43 politicians, most to Bryce E. Reeves, Siobhan S. Dunnavant, Timothy D Hugo, Kevin H Adams"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same group",
+     "sub": "one donor, one total"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "two donors, shown as one family"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "two donors, no link"
+    }
+   ]
+  },
+  {
+   "id": "pair_funder-5b2f4963b2_funder-391c00f875",
+   "lines": [
+    {
+     "k": "A",
+     "v": "ATU COPE Voluntary Account",
+     "num": "$141,600 in 43 gifts, 2019 to 2025, to 34 politicians, most to Elizabeth R. Guzman, Don Scott, Terence Richard McAuliffe, Joshua E. Thomas"
+    },
+    {
+     "k": "B",
+     "v": "ATU COPE Voluntary",
+     "num": "$113,500 in 5 gifts, 2019 to 2023, to 1 politicians, most to Jennifer D. Carroll Foy"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same group",
+     "sub": "one donor, one total"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "two donors, shown as one family"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "two donors, no link"
+    }
+   ]
+  }
+ ]
+}

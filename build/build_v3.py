@@ -155,7 +155,10 @@ def politicians():
             FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
             ORDER BY c.result = 'election not held yet', e.cycle DESC, c.result LIKE 'won%' DESC, c.votes IS NULL, c.votes DESC, p.name"""):
         seat = seats.setdefault(oid, [oname, body, district, {}])
-        seat[3].setdefault((cyc, kind), []).append([pid, name if mid else ballot.get(pid, name), party, mid, result, votes, src or "", raised.get(pid), split.get(pid)])
+        race = seat[3].setdefault((cyc, kind), [])
+        if any(p[0] == pid for p in race):  # two committees filed for one race: one candidate
+            continue
+        race.append([pid, name if mid else ballot.get(pid, name), party, mid, result, votes, src or "", raised.get(pid), split.get(pid)])
     rank = {'Governor': 0, 'Lieutenant Governor': 1, 'Attorney General': 2, 'Senator': 3, 'Delegate': 4}
     order = lambda s: (rank[s[0]], int(s[2] or 0))
     return [[s[0], s[1], s[2], [[c, k, ps] for (c, k), ps in s[3].items()]] for s in sorted(seats.values(), key=order)]
@@ -199,7 +202,9 @@ def statewide(raised):
             FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
             WHERE o.body = 'statewide' ORDER BY c.result = 'election not held yet', c.result = 'won' DESC, e.cycle DESC, c.votes IS NULL, o.name"""):
         p = out.setdefault(pid, [pid, ballot or name, party, raised.get(pid) or 0, [], acts.get(pid, {})])
-        p[4].append([office, cyc, result, votes, src or ''])
+        run = [office, cyc, result, votes, src or '']
+        if run not in p[4]:
+            p[4].append(run)
     return sorted((p for p in out.values() if p[3] > 0), key=lambda p: (p[4][0][2] != 'won', -p[3]))
 
 
@@ -300,6 +305,7 @@ def pictures():
     return found
 
 
+THUMB = 112  # pixels wide; `SMALL` in app/src/v3lib.ts
 PROCESSORS = {'PAC-12-00545'}  # ActBlue Virginia: it passes gifts on ($63.6M in, $63.5M out) and the campaigns report the original donor, so a gift to it is counted where it went
 NAMED_GROUP = 5001  # dollars in and out: a group outside v3-gifts.json is named only from here up, as in the network
 
@@ -314,7 +320,9 @@ def candidates(con, seated):
             ORDER BY NOT (c.result LIKE 'won%' OR c.result LIKE 'lost%'), e.cycle DESC, c.votes IS NULL, o.name"""):
         if not mid and pid not in seated and raised.get(pid, 0) > 0:
             p = out.setdefault(pid, [pid, name, party, raised[pid], [], {}, ''])
-            p[4].append([office + (', district ' + district if district else ''), cyc, result, votes, src or ''])
+            run = [office + (', district ' + district if district else ''), cyc, result, votes, src or '']
+            if run not in p[4]:
+                p[4].append(run)
             if cyc >= SINCE and result.startswith(('won', 'lost')) and p[6] in ('', 'Lost'):
                 p[6] = body if result.startswith('won') else 'Lost'
     return sorted((p for p in out.values() if p[6]), key=lambda p: -p[3])
@@ -331,10 +339,11 @@ def flows(web):
       small     {industry id: [donors, to members, to statewide, to ran, flow]}: those too small to be named, one total for each kind
       within    {industry id: dollars paid from one group of that kind to another}, which a kind's own totals leave out
       owner     {network node id: donor id} where the two differ; industry, industries: as in web, for the donors added here
-      years     [year, ...], each with a file of its own, v3-year-<year>.json: the same donors, with only what was given that year:
+      years, months  ['YYYY', ...] and ['YYYY-MM', ...], each with a file of its own, v3-year-<year>.json or v3-month-<month>.json: the same donors, with only what was
+                given then. The page adds up the few files that make the range a reader picked:
                 people [id], raised [dollars], to {donor id: [[index into people, dollars], ...]}, flow, small {industry id: [donors, to, flow]} and within
                 as above, edges [dollars for each edge of network/graph.json, in its order]
-    Returns that, and {year: its file}."""
+    Returns that, and {year or month: its file}."""
     con = sqlite3.connect(build_db.DB)
     con.row_factory = sqlite3.Row
     members, name = {m: i for i, m in enumerate(web['members'])}, namer(con)
@@ -418,12 +427,18 @@ def flows(web):
     assert abs(sum(f[0] for f in out.values()) + sum(w[0] for _, w in small.values()) - sum(got.values())) < 5000
     added = {d[0]: tag[d[0]] for d in donors if tag.get(d[0])}
 
-    # One year at a time: whoever is named above is named here, so a donor keeps its name and place whatever the year.
+    # One year or month at a time: whoever is named above is named here, so a donor keeps its name and place whatever the period.
     graph, at = load('graph.json'), {who: i for i, who in enumerate(faces.values())}
 
-    def one_year(y):
-        gave, flow, got, within = tally(con.execute('SELECT funder_id, politician_id, SUM(amount) FROM contribution WHERE substr(date, 1, 4) = ? GROUP BY 1, 2', (y,)),
-                                        con.execute('SELECT from_id, to_id, total FROM network_flow_year WHERE year = ?', (y,)))
+    gifts_in, paid_in = defaultdict(list), defaultdict(list)  # by month
+    for m, *row in con.execute('SELECT substr(date, 1, 7), funder_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2, 3'):
+        gifts_in[m].append(row)
+    for m, *row in con.execute('SELECT month, from_id, to_id, total FROM network_flow_month'):
+        paid_in[m].append(row)
+
+    def one_period(period):
+        gifts, payments = ([row for m, rows in of.items() if m.startswith(period) for row in rows] for of in (gifts_in, paid_in))
+        gave, flow, got, within = tally(gifts, payments)
         to = lambda t: sorted(([at[who], round(x)] for who, x in t.items() if round(x) > 0), key=lambda e: -e[1])
         rest, count = defaultdict(lambda: [defaultdict(float), [0.0] * 4]), defaultdict(int)
         for d in {*gave, *flow, *got} - {*out}:
@@ -432,28 +447,48 @@ def flows(web):
             for who, x in gave[d].items():
                 rest[k][0][who] += x
             rest[k][1] = [a + b for a, b in zip(rest[k][1], (*flow[d], got[d]))]
-        paid = {(a, b): x for a, b, x in con.execute('SELECT from_id, to_id, total FROM network_flow_year WHERE year = ?', (y,))}
-        sums = dict(con.execute('SELECT politician_id, SUM(amount) FROM contribution WHERE substr(date, 1, 4) = ? GROUP BY 1', (y,)))
+        paid, sums = defaultdict(float), defaultdict(float)
+        for a, b, x in payments:
+            paid[a, b] += x
+        for _, p, x in gifts:
+            sums[p] += x
         ids = [n['id'] for n in graph['nodes']]
         return {'people': list(faces), 'raised': [round(sums.get(p, 0)) for p in faces], 'to': {d: to(gave[d]) for d in out if d in gave and to(gave[d])},
                 'flow': {d: [*(round(x) for x in flow[d]), received(d, got)] for d in out if any(flow[d]) or got[d] or d in gave}, 'within': {k: round(x) for k, x in within.items()},
                 'small': {k: [count[k], to(t), [round(x) for x in w]] for k, (t, w) in rest.items()}, 'edges': [round(paid.get((ids[a], ids[b]), 0)) for a, b, *_ in graph['edges']]}
-    years = {y: one_year(y) for y, in con.execute('SELECT DISTINCT substr(date, 1, 4) FROM contribution ORDER BY 1').fetchall()}
-    # The years add up to the whole period, for each donor, politician and payment.
-    slack = len(years)  # dollars: each year's figure is rounded on its own
+    months = sorted(gifts_in)
+    assert {*paid_in} <= {*months}, {*paid_in} - {*months}
+    by_year, by_month = {y: one_period(y) for y in sorted({m[:4] for m in months})}, {m: one_period(m) for m in months}
+    # The years add up to the whole period, and so do the months, for each donor, politician and payment.
     whole = {d: (sum(gave[d].values()), *flow[d], got[d]) for d in out}
-    for d, all_ in whole.items():
-        of = [(sum(x for _, x in f['to'].get(d, [])), *f['flow'].get(d, [0, 0, 0, 0])[:3], max(0, f['flow'].get(d, [0, 0, 0, 0])[3] or 0)) for f in years.values()]
-        assert all(abs(sum(v[i] for v in of) - (all_[i] if i < 4 or received(d) not in (None, -1) else 0)) <= slack * (1 + len(gave[d])) for i in range(5)), (d, all_, of)
-    for i, p in enumerate(faces):
-        assert abs(sum(f['raised'][i] for f in years.values()) - sum(x for t in gave.values() for w, x in t.items() if w == faces[p])) <= slack, p
-    for i, e in enumerate(graph['edges']):
-        assert abs(sum(f['edges'][i] for f in years.values()) - e[2]) <= slack, e
-    for k, (t, w) in small.items():
-        assert abs(sum(sum(x for _, x in f['small'][k][1]) + sum(f['small'][k][2]) for f in years.values() if k in f['small']) - sum(t.values()) - sum(w)) <= slack * (1 + len(t)), k
-    return {'years': list(years), 'ran': ran, 'donors': donors, 'ran_to': ran_to, 'flow': out, 'within': {k: round(x) for k, x in within.items()}, 'owner': {i: d for i, d in owner.items() if i != d and d in out},
+    for parts in (by_year.values(), by_month.values()):
+        slack = len(parts)  # dollars: each period's figure is rounded on its own
+        for d, all_ in whole.items():
+            of = [(sum(x for _, x in f['to'].get(d, [])), *f['flow'].get(d, [0, 0, 0, 0])[:3], max(0, f['flow'].get(d, [0, 0, 0, 0])[3] or 0)) for f in parts]
+            assert all(abs(sum(v[i] for v in of) - (all_[i] if i < 4 or received(d) not in (None, -1) else 0)) <= slack * (1 + len(gave[d])) for i in range(5)), (d, all_, of)
+        for i, p in enumerate(faces):
+            assert abs(sum(f['raised'][i] for f in parts) - sum(x for t in gave.values() for w, x in t.items() if w == faces[p])) <= slack, p
+        for i, e in enumerate(graph['edges']):
+            assert abs(sum(f['edges'][i] for f in parts) - e[2]) <= slack, e
+        for k, (t, w) in small.items():
+            assert abs(sum(sum(x for _, x in f['small'][k][1]) + sum(f['small'][k][2]) for f in parts if k in f['small']) - sum(t.values()) - sum(w)) <= slack * (1 + len(t)), k
+    return {'years': list(by_year), 'months': months, 'ran': ran, 'donors': donors, 'ran_to': ran_to, 'flow': out, 'within': {k: round(x) for k, x in within.items()}, 'owner': {i: d for i, d in owner.items() if i != d and d in out},
             'small': {k: [count[k], side(t, 'm'), side(t, 's'), side(t, 'r'), [round(x) for x in w]] for k, (t, w) in small.items()},
-            'industry': added, 'industries': {i: industries[i] for i in {*added.values(), *(k for k in small if k in industries)}}}, years
+            'industry': added, 'industries': {i: industries[i] for i in {*added.values(), *(k for k in small if k in industries)}}}, {**by_year, **by_month}
+
+
+def thumbnails():
+    """A small copy of every portrait and logo, as wide as a face in a list needs on a sharp screen: <folder>/small/<file>.webp."""
+    from PIL import Image
+    for folder in ('photos', 'pictures'):
+        out = os.path.join(D, folder, 'small')
+        os.makedirs(out, exist_ok=True)
+        for name in os.listdir(os.path.join(D, folder)):
+            if name != 'small':
+                with Image.open(os.path.join(D, folder, name)) as im:
+                    im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB')
+                    im.thumbnail((THUMB, THUMB * 2))
+                    im.save(os.path.join(out, name + '.webp'), quality=80, method=6)
 
 
 def quarters():
@@ -480,11 +515,12 @@ if __name__ == '__main__':
     for k, b in bills.items():
         json.dump({f: v for f, v in b.items() if f != 'id'}, open(os.path.join(D, 'v3', 'bill', k + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
     web, coms, pols = gifts(), committees(), politicians()
-    more, years = flows(web)
+    more, periods = flows(web)
     pics = pictures()
+    thumbnails()
     assert all(c in coms for b in bills.values() for c in b['referred'])
     assert all(t > 0 for to in web['gifts'].values() for _, t in to[:1])
-    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-offices.json', offices()), ('v3-pictures.json', pics), ('v3-quarters.json', quarters()), *((f'v3-year-{y}.json', f) for y, f in years.items())):
+    for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-offices.json', offices()), ('v3-pictures.json', pics), ('v3-quarters.json', quarters()), ('v3-ran.json', {'statewide': web.get('statewide', []), 'ran': more['ran']}), *((f"v3-{'year' if len(p) == 4 else 'month'}-{p}.json", f) for p, f in periods.items())):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     con = sqlite3.connect(build_db.DB)

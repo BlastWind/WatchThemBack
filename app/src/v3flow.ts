@@ -15,9 +15,26 @@ export interface Nest { key: Key; amount: Dollars; inside?: Nest[] }
 const sum = (xs: Dollars[]): Dollars => xs.reduce((a, b) => a + b, 0);
 export const addUp = <K>(pairs: [K, Dollars][]): Map<K, Dollars> => pairs.reduce((m, [k, v]) => m.set(k, (m.get(k) || 0) + v), new Map<K, Dollars>());
 
-/** One row for each name: a politician may have several committees, and one donor may pay them all. */
-export const byName = <R extends { id: NodeId; total: Dollars; gifts: number }>(rows: R[]): R[] =>
-  [...rows.reduce((m, r) => { const had = m.get(r.id); return m.set(r.id, had ? { ...had, total: had.total + r.total, gifts: had.gifts + r.gifts } : r); }, new Map<NodeId, R>()).values()];
+/** v3-year-<year>.json and v3-month-<month>.json: what the same donors gave then. `edges`: dollars for each edge of the graph, in its order.
+ *  `flow`: to groups, to campaigns, to ballot measures, received. `small`'s count of donors is null in a sum: one donor may give in several months. */
+export type Paid = [groups: Dollars, campaigns: Dollars, ballot: Dollars, received: Dollars | null];
+export type Pairs = [number, Dollars][];
+export interface PeriodDTO { people: MemberId[]; raised: Dollars[]; to: Record<NodeId, Pairs>; flow: Record<NodeId, Paid>; small: Record<string, [donors: number | null, to: Pairs, flow: Paid]>; within: Record<string, Dollars>; edges: Dollars[] }
+export type Month = string; // '2024-03'
+/** The fewest files that make a range: a whole year where the range covers all we have of it, single months otherwise. */
+export function filesFor(months: Month[], from: Month, to: Month): string[] {
+  const inside = months.filter(m => m >= from && m <= to), whole = (y: string): boolean => months.filter(m => m.startsWith(y)).every(m => m >= from && m <= to);
+  return [...new Set(inside.map(m => whole(m.slice(0, 4)) ? 'v3-year-' + m.slice(0, 4) : 'v3-month-' + m))];
+}
+const addPaid = (a: Paid, b: Paid): Paid => [a[0] + b[0], a[1] + b[1], a[2] + b[2], a[3] == null || a[3] < 0 ? a[3] : a[3] + (b[3] || 0)]; // null and -1 say why there is no figure, the same in every period
+/** Several periods as one. */
+export function addPeriods(ps: PeriodDTO[]): PeriodDTO {
+  if (ps.length === 1) return ps[0];
+  const merge = <T>(of: (p: PeriodDTO) => Record<string, T>, add: (a: T, b: T) => T): Record<string, T> => { const m = new Map<string, T>(); for (const p of ps) for (const [k, v] of Object.entries(of(p))) m.set(k, m.has(k) ? add(m.get(k)!, v) : v); return Object.fromEntries(m); };
+  const pairs = (a: Pairs, b: Pairs): Pairs => [...addUp([...a, ...b])], along = (of: (p: PeriodDTO) => Dollars[]): Dollars[] => of(ps[0]).map((_, i) => sum(ps.map(p => of(p)[i])));
+  return { people: ps[0].people, raised: along(p => p.raised), edges: along(p => p.edges), to: merge(p => p.to, pairs), flow: merge(p => p.flow, addPaid), within: merge(p => p.within, (a, b) => a + b),
+    small: merge(p => p.small, (a, b): PeriodDTO['small'][string] => [null, pairs(a[1], b[1]), addPaid(a[2], b[2])]) };
+}
 
 const GAP = 4, RIM = 7, TITLE = 22, SHRINK = 0.6; // between bubbles; inside an opened bubble's edge; for its name at the top; how far opening some may shrink the rest
 /** Centres for circles that touch but never overlap, largest first, each as near the middle as it fits. `shape`: the space's proportions.

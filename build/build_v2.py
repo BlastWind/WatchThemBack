@@ -1,6 +1,6 @@
 """Page data for the site (static/index.html); first written for the people-first page, since replaced. Adds no new judgment: every figure is a count over
 what build/export_json.py, governments/us-va/normalize/build_money.py and build/build_lab.py already wrote.
-Writes, under static/data/us-va/: v2.json (members, funders, directions), v2-bills.json (search index of bills)
+Writes, under static/data/us-va/: v2.json (members, directions), v3-funders.json, v2-bills.json (search index of bills)
 and v2/member/<id>.json (where each member voted against most of their own party, and their topics).
 Run: python3 -I build/build_v2.py   (after build_lab.py's inputs exist)"""
 import glob, json, os, sqlite3, sys
@@ -81,7 +81,7 @@ if __name__ == '__main__':
     assert party_side([61, 0]) == 'Y' and party_side([4, 18]) == 'N' and party_side([3, 3]) is None
     site, bills = build()
     assert all(50 <= percent <= 100 and 0 <= broke <= of for m in site['members'] for percent, of, broke in m['unity'])
-    for name, data in (('v2.json', site), ('v2-bills.json', bills)):
+    for name, data in (('v2.json', {k: x for k, x in site.items() if k != 'funders'}), ('v3-funders.json', site['funders']), ('v2-bills.json', bills)):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
     ms = sorted(site['members'], key=lambda m: -sum(r[2] for r in m['unity']) / max(1, sum(r[1] for r in m['unity'])))

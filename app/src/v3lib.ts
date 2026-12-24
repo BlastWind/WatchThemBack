@@ -29,7 +29,7 @@ export interface Member { left?: boolean; id: string; body: Body; party: string;
   raised: number | null; kinds: [number, number, number] | null; top: [string, string, number][]; /** Final votes by how much of the party voted one way: that percent, votes compared, votes against it. */ unity: [percent: number, of: number, broke: number][];
   /** Those two at the cut-off now in force (countBreaks). */ compared: number; breaks: number }
 export type FunderRow = [id: string, name: string, kind: string, total: number, members: number, toD: number];
-export interface Site { directions: Dir[]; members: Member[]; funders: FunderRow[]; /** One person who held two ids: the old id, and the one their page is under now. */ joined: Record<string, string>; period: { from: string; to: string } }
+export interface Site { directions: Dir[]; members: Member[]; /** One person who held two ids: the old id, and the one their page is under now. */ joined: Record<string, string>; period: { from: string; to: string } }
 export interface TopicCard { id: string; question: string; end_a: string; end_b: string; subject_ids: string[]; parent_id: string | null; bills: Record<string, number>; contested: Record<string, number> }
 export interface Topics { subjects: { id: string; name: string }[]; topics: TopicCard[] }
 export interface Meta { session: string; retrieved: string; source_name: string; source_url: string; /** Latest first. */ sessions: [code: string, name: string][]; names: NamesDTO }
@@ -54,7 +54,7 @@ export interface Gov { id: string; name: string; level: string; parent: { id: st
 /** A picture that does not come from the legislature's member list (v3-pictures.json): a politician's portrait or an organisation's own logo.
  *  `credit` and `licence` are blank for a logo. */
 export type PictureDTO = [file: string, source: string, credit: string, licence: string, licenceUrl: string];
-export const db = { pictures: {} as Record<string, PictureDTO>, site: null as unknown as Site, topics: null as unknown as Topics, meta: null as unknown as Meta, bills: [] as BillRow[],
+export const db = { pictures: {} as Record<string, PictureDTO>, site: null as unknown as Site, topics: null as unknown as Topics, meta: null as unknown as Meta, bills: [] as BillRow[], funders: [] as FunderRow[],
   member: new Map<string, Member>(), topic: new Map<string, TopicCard>(), bill: new Map<string, BillRow>(), usable: [] as boolean[] };
 /** The government being looked at. Every data file, link and photo below is under its id, so one government's data
  *  is only downloaded when that government is opened. */
@@ -66,14 +66,14 @@ export function get<X>(path: string): Promise<X> {
   return cache.get(url) as Promise<X>;
 }
 /** One donor, bill, topic or person, out of the pack that holds it (build/pack.py). Fails when there is none with that id. */
-export async function entry<X>(folder: 'network/node' | 'network/pay' | 'funder' | 'v3/bill' | 'money' | 'topic' | 'v2/member' | 'v3/budget', id: string): Promise<X> {
+export async function entry<X>(folder: 'network/node' | 'network/pay' | 'funder' | 'v3/bill' | 'money' | 'topic' | 'v2/member' | 'v3/budget' | 'v3/final' | 'v3/said', id: string): Promise<X> {
   const packs = (await get<PackIndexDTO>('pack/index'))[folder], dir = 'pack/' + folder.replace('/', '-') + '/';
   if (packs?.own.includes(id)) return get<X>(dir + 'own/' + id);
   const all = packs ? await get<Record<string, X>>(dir + slot(id, packs.n)) : {};
   if (!Object.hasOwn(all, id)) throw new Error(folder + ' ' + id);
   return all[id];
 }
-const ENOUGH = 10; // a direction is shown only when the median member has this many counted votes on it
+export const ENOUGH = 10; // a direction is shown only when the median member has this many counted votes on it
 /** Set every member's votes compared and breaks to the cut-off the reader chose. */
 export function countBreaks(): void { for (const m of db.site?.members || []) [m.compared, m.breaks] = countAt(m.unity, prefs.now.cut); }
 let loading = { gov: '', done: Promise.resolve() };
@@ -81,16 +81,22 @@ let loading = { gov: '', done: Promise.resolve() };
 export function load(gov: string): Promise<void> {
   if (loading.gov === gov) return loading.done;
   here.gov = gov;
-  const done = Promise.all([get<Site>('v2'), get<Topics>('topics'), get<Meta>('meta'), get<BillRow[]>('v3-bills'), get<Record<string, PictureDTO>>('v3-pictures').catch(() => ({}))]).then(([site, topics, meta, bills, pictures]) => {
+  Object.assign(db, { topics: { topics: [], subjects: [] }, topic: new Map(), bills: [], bill: new Map(), funders: [] });
+  const done = Promise.all([get<Site>('v2'), get<Meta>('meta'), get<Record<string, PictureDTO>>('v3-pictures').catch(() => ({}))]).then(([site, meta, pictures]) => {
     if (here.gov !== gov) return; // another government was opened while this one loaded
-    Object.assign(db, { site, topics, meta, bills, pictures });
+    Object.assign(db, { site, meta, pictures });
     countBreaks();
-    db.member = new Map(site.members.map(m => [m.id, m])); db.topic = new Map(topics.topics.map(t => [t.id, t])); db.bill = new Map(bills.map(b => [b[0], b]));
+    db.member = new Map(site.members.map(m => [m.id, m]));
     db.usable = site.directions.map((_, d) => median(site.members.map(m => m.dirs[d][0] + m.dirs[d][1])) >= ENOUGH);
   });
   loading = { gov, done };
   return done;
 }
+
+/** The larger lists, each downloaded by the pages that need it (NEEDS in v3.ts) and by the search box. */
+export async function loadTopics(): Promise<void> { const gov = here.gov, topics = await get<Topics>('topics'); if (here.gov === gov) Object.assign(db, { topics, topic: new Map(topics.topics.map(t => [t.id, t])) }); }
+export async function loadFunders(): Promise<void> { const gov = here.gov, funders = await get<FunderRow[]>('v3-funders'); if (here.gov === gov) Object.assign(db, { funders }); }
+export async function loadBills(): Promise<void> { const gov = here.gov, [bills] = await Promise.all([get<BillRow[]>('v3-bills'), loadTopics()]); if (here.gov === gov) Object.assign(db, { bills, bill: new Map(bills.map(b => [b[0], b])) }); }
 
 // ---- words and numbers ----
 export const usd = (n: number): string => '$' + Math.round(n).toLocaleString('en-US');
@@ -143,6 +149,7 @@ const ICONS: Record<string, string> = {
   info: 'M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2A5.1 5.1 0 0 0 8 2.9ZM7.3 7h1.4v4H7.3V7Zm0-2.3h1.4v1.4H7.3V4.7Z',
   sliders: 'M2 4h5v1.4H2V4Zm9 0h3v1.4h-3V4ZM8 2.7h2v4H8v-4ZM2 10.6h2V12H2v-1.4Zm6 0h6V12H8v-1.4ZM5 9.3h2v4H5v-4Z',
   theme: 'M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Zm0 1.5v10A5 5 0 0 1 8 3Z',
+  next: 'm5.5 3.5 4.5 4.5-4.5 4.5 1 1L12 8 6.5 2.5l-1 1Z',
   chevron: 'm3.5 5.5 4.5 4.5 4.5-4.5 1 1L8 12 2.5 6.5l1-1Z',
   search: 'M7 2.5a4.5 4.5 0 0 1 3.6 7.2l3 3-1 1-3-3A4.5 4.5 0 1 1 7 2.5Zm0 1.4a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Z',
 };
@@ -151,29 +158,35 @@ export const icon = (name: string): SVGElement => s('svg', { class: 'ic', viewBo
 // ---- members ----
 export const title = (m: Member): string => (m.body === 'House' ? 'Del. ' : 'Sen. ') + m.name;
 export const initials = (name: string): string => name.replace(/"[^"]*"/g, '').split(/[\s-]+/).filter(w => /^[A-Z]/.test(w) && w.length > 2).map(w => w[0]).slice(0, 2).join('');
-const photo = (src: string): HTMLElement => h('img', { src: '/data/' + here.gov + '/' + src, alt: '', loading: 'lazy' });
+/** A portrait or logo: the small copy build_v3.py makes (thumbnails()), or the file as it came for the large one on a profile. */
+const photo = (folder: 'photos' | 'pictures', file: string, large = false): HTMLElement => h('img', { src: '/data/' + here.gov + '/' + folder + (large ? '/' + file : '/small/' + file + '.webp'), alt: '', loading: 'lazy', decoding: 'async' });
 /** What fills a politician's ring: their picture, or their initials when we hold none. */
-export const likeness = (p: { id: string; name: string; photo?: string | null }): HTMLElement =>
-  p.photo ? photo('photos/' + p.photo) : db.pictures[p.id] ? photo('pictures/' + db.pictures[p.id][0]) : h('span', { 'aria-hidden': 'true' }, initials(p.name));
+export const likeness = (p: { id: string; name: string; photo?: string | null }, large = false): HTMLElement =>
+  p.photo ? photo('photos', p.photo, large) : db.pictures[p.id] ? photo('pictures', db.pictures[p.id][0], large) : h('span', { 'aria-hidden': 'true' }, initials(p.name));
 /** Who took a politician's picture and under what licence, for the profile. Nothing for the legislature's own photos. */
 export function photoCredit(p: { id: string; photo?: string | null }): Kid {
   const x = p.photo ? undefined : db.pictures[p.id];
   return x ? h('small', { class: 'credit' }, 'Photo: ', out(x[1], x[2] || 'Wikimedia Commons'), x[3] ? [', ', safeUrl(x[4]) ? out(x[4], x[3]) : x[3]] : null) : null;
 }
 /** A member's face in a ring of their party's colour. The party letter is always in the text beside or under it. */
-export function face(m: Member, opts: { link?: boolean; note?: string } = {}): HTMLElement {
+export function face(m: Member, opts: { link?: boolean; note?: string; href?: string; large?: boolean } = {}): HTMLElement {
   const label = title(m) + ' (' + m.party + ')' + (opts.note ? ', ' + opts.note : '');
-  const inner = likeness(m);
+  const inner = likeness(m, opts.large);
   return opts.link === false ? h('span', { class: 'face p' + m.party, role: 'img', 'aria-label': label }, inner)
-    : h('a', { class: 'face p' + m.party, href: memberHref(m), title: label, 'aria-label': label }, inner);
+    : h('a', { class: 'face p' + m.party, href: opts.href || memberHref(m), title: label, 'aria-label': label }, inner);
 }
-export const partyChip = (m: Member): HTMLElement => h('span', { class: 'pchip p' + m.party, title: partyWord(m.party) }, m.party + ' · ' + (m.body === 'House' ? 'HD ' : 'SD ') + m.district);
+/** A small tag: the party's letter on its colour, then the seat in words. */
+export const partyChip = (m: Member): HTMLElement => h('span', { class: 'pchip seat p' + m.party, title: partyWord(m.party) + ', ' + m.body + ' district ' + m.district }, h('b', null, m.party), m.body + ' ' + m.district);
+/** Short facts in a row, set apart by space alone. */
+export const facts = (...kids: Kid[]): HTMLElement => h('span', { class: 'bits' }, kids.filter(k => k != null && k !== false && k !== '').map(k => h('span', null, k)));
+/** The name to call someone by: a nickname in quotes, else the first word that is not an initial. */
+export const firstName = (name: string): string => name.match(/"([^"]+)"/)?.[1] || name.split(' ').find(w => !w.endsWith('.')) || name;
 export const who = (m: Member): HTMLElement => h('a', { class: 'who', href: memberHref(m) }, face(m, { link: false }),
-  h('span', null, h('b', null, m.name), h('small', null, partyWord(m.party) + ' · ' + m.body + ' ' + m.district)));
+  h('span', null, h('b', null, m.name), h('small', null, partyWord(m.party) + ', ' + m.body + ' ' + m.district)));
 /** A funder's mark: its initials in a square, or its own logo when the caller gives the ids it may be filed under. Never a party colour. */
 export const mark = (name: string, ...ids: (string | null | undefined)[]): HTMLElement => {
   const logo = ids.map(i => i && db.pictures[i]).find(Boolean);
-  return h('span', { class: 'mark', 'aria-hidden': 'true' }, logo ? photo('pictures/' + logo[0]) : initials(name) || name.slice(0, 1).toUpperCase());
+  return h('span', { class: 'mark', 'aria-hidden': 'true' }, logo ? photo('pictures', logo[0]) : initials(name) || name.slice(0, 1).toUpperCase());
 };
 
 // ---- bars ----
@@ -186,8 +199,10 @@ export function tallyBar(t: { yeas: number; nays: number; by_party: Split }): HT
 }
 export const bar = (value: number, max: number, cls = ''): HTMLElement => h('span', { class: 'bar ' + cls }, h('i', { style: 'width:' + (100 * value / (max || 1)).toFixed(1) + '%' }));
 /** Money by kind of giver as one bar with its key underneath. */
+/** The three kinds of giver as one bar. */
+export const kindsStrip = (kinds: number[], total: number): HTMLElement => h('span', { class: 'kbar', role: 'img', 'aria-label': kinds.map((k, i) => pct(k / total) + ' from ' + KIND_WORDS[i]).join(', ') }, kinds.map((k, i) => h('i', { class: 'k' + i, style: 'flex:' + Math.max(k, total * 0.005) })));
 export function kindsBar(kinds: number[], total: number): Kid {
-  return [h('span', { class: 'kbar', role: 'img', 'aria-label': kinds.map((k, i) => pct(k / total) + ' from ' + KIND_WORDS[i]).join(', ') }, kinds.map((k, i) => h('i', { class: 'k' + i, style: 'flex:' + Math.max(k, total * 0.005) }))),
+  return [kindsStrip(kinds, total),
     h('ul', { class: 'klegend' }, kinds.map((k, i) => h('li', null, h('i', { class: 'key k' + i }), KIND_WORDS[i] + ' ', h('b', { class: 'mono' }, pct(k / total)))))];
 }
 export interface FundedPart { id: string; name: string; total: number }
@@ -214,10 +229,21 @@ export async function familyLine(id: string, counted: string[] = []): Promise<Ki
   return f && others.length ? h('p', { class: 'sub family' }, 'Part of: ', h('b', null, f.name), mixed.length ? '. Tied but separate groups: ' : '. Separate groups, each with its own money: ',
     others.map((m, i) => [i ? ', ' : '', m.page ? link(moneyHref(m.id), m.name) : m.name]), '.', mixed.length ? ' The totals on this page still count gifts filed under the name of ' + mixed.map(m => m.name).join(' and ') + '.' : null) : null;
 }
+/** What the marks on a member's tracks are. */
+export const leanKey = (m: Member): HTMLElement => h('p', { class: 'sub' }, 'The dot is ' + firstName(m.name) + '. The ticks are the median ', h('i', { class: 'key tick pD' }), 'Democrat and the median ', h('i', { class: 'key tick pR' }), 'Republican in the ' + m.body + '.');
 /** A direction as a track: side 2 on the left, side 1 on the right, with marks placed on it. */
 export function track(label: string, marks: [cls: string, at: number][], d: Dir): Kid {
   return [h('span', { class: 'track', role: 'img', 'aria-label': label }, marks.map(([cls, at]) => h('i', { class: cls, style: 'left:' + (100 * at).toFixed(1) + '%' }))),
     h('span', { class: 'poles' }, h('small', null, d.side_2), h('small', null, d.side_1))];
+}
+
+/** One chamber's members in ten columns, by how far each stands from the left pole (0) to the right one (1). */
+export function spectrum(placed: { m: Member; at: number; note: string; href?: string }[], poles: [left: string, middle: string, right: string], sub: string, none: string, cls = ''): Kid {
+  const bins: typeof placed[] = Array.from({ length: 10 }, () => []);
+  for (const o of placed) bins[Math.min(9, Math.floor(o.at * 10))].push(o);
+  return placed.length ? [h('div', { class: 'spectrum ' + cls, role: 'group', 'aria-label': 'Members from ' + poles[0] + ' on the left to ' + poles[2] + ' on the right' },
+      bins.map(bin => h('div', null, bin.sort((x, y) => x.m.party.localeCompare(y.m.party) || x.m.name.localeCompare(y.m.name)).map(o => face(o.m, { note: o.note, href: o.href }))))),
+    h('div', { class: 'poles wide' }, poles.map(p => h('small', null, p))), h('p', { class: 'sub' }, sub)] : h('p', { class: 'blank' }, none);
 }
 
 // ---- bills ----
@@ -233,15 +259,15 @@ export const routineName = (kind: string): string => 'Routine: ' + ROUTINE[kind]
 export const ROUTINE_ID = 'routine', routineHref = (): string => govHref('topics/' + ROUTINE_ID);
 /** Each kind as a card the Topics page can list bills under. */
 export const routineCards: TopicCard[] = Object.keys(ROUTINE).map(k => ({ id: ROUTINE_ID + '-' + k, question: routineName(k), end_a: '', end_b: '', subject_ids: [ROUTINE_ID], parent_id: null, bills: {}, contested: {} }));
-export function billRow(b: BillRow, tagged = true): HTMLElement {
+export function billRow(b: BillRow, tagged = true, lead: Kid = null): HTMLElement {
   const patron = b[4] ? db.member.get(b[4]) : null, topics = b[6].map(id => db.topic.get(id)).filter((t): t is TopicCard => !!t);
   return h('li', { class: 'brow', 'data-text': b[0] + ' ' + billName(b[0]) + ' ' + b[2] + ' ' + (b[5] || '') },
     h('span', { class: 'st ' + tone(b[3]), title: cap(b[3] || '') }, icon(tone(b[3]))),
     h('div', null,
       h('a', { class: 'btitle', href: billHref(b[0]) }, b[2]),
-      h('p', null, h('span', { class: 'mono' }, billName(b[0])), ' · ', cap(b[3] || 'no outcome found'), b[9] ? ' · introduced ' + day(b[9], true) : '',
-        patron ? [' by ', link(memberHref(patron), title(patron))] : b[5] ? ' by ' + b[5] : ''),
-      tagged && topics.length ? h('p', { class: 'labels' }, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : tagged && b[12] != null ? h('p', { class: 'labels' }, label(routineName(b[12]), routineHref())) : null),
+      h('p', null, facts(h('span', { class: 'mono' }, billName(b[0])), cap(b[3] || 'no outcome found'), [b[9] ? 'introduced ' + day(b[9], true) : '',
+        patron ? [b[9] ? ' by ' : 'by ', link(memberHref(patron), title(patron))] : b[5] ? ' by ' + b[5] : ''])),
+      tagged && topics.length ? h('p', { class: 'labels' }, lead, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : tagged && b[12] != null ? h('p', { class: 'labels' }, label(routineName(b[12]), routineHref())) : null),
     h('span', { class: 'bvotes mono' }, b[7] ? h('span', null, 'House ' + b[7][0] + '–' + b[7][1]) : null, b[8] ? h('span', null, 'Senate ' + b[8][0] + '–' + b[8][1]) : null));
 }
 
@@ -277,8 +303,9 @@ export function drop(id: string, label: string, face: Kid, ...kids: Kid[]): HTML
     h('summary', { class: 'btn', title: label, 'aria-label': label }, face), h('div', { class: 'menu' }, kids));
   return el;
 }
+export const pageHead = (heading: string, lede: Kid, ...path: [string, string?][]): HTMLElement => h('header', { class: 'head' }, path.length ? crumbsOf(...path) : null, h('h1', { tabindex: -1 }, heading), lede ? h('p', { class: 'lede' }, lede) : null);
 export const box = (heading: Kid, ...kids: Kid[]): HTMLElement => h('section', { class: 'box' }, heading ? h('header', null, heading) : null, kids);
-const month = (date: string): string => new Date(date.slice(0, 7) + '-01T00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+export const month = (date: string): string => new Date(date.slice(0, 7) + '-01T00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 /** 'Jan 2024 – Dec 2026': the months the money covers, said beside every total. */
 export const moneyDates = (): string => month(db.site.period.from) + ' – ' + month(db.site.period.to);
 /** The money is dated from later than the campaign that won someone their seat (missedWin). */
@@ -290,20 +317,10 @@ export const sourceMoney = (): HTMLElement => h('p', { class: 'source' }, 'Money
 export type NewsItem = [date: string, outlet: string, headline: string, url: string, about: string, quote: string, who: string, summary?: string];
 export interface Claim { text: string; url: string; outlet: string; date: string }
 export interface Evidence extends Partial<Record<'who' | 'stake' | 'did' | 'dispute' | 'own_case' | 'other_side', Claim[]>> { checked_by?: string; date?: string }
-interface EvidenceFile { funders?: Record<string, Evidence>; members?: Record<string, { date: string; outlet: string; headline: string; url: string; about: string; summary: string }[]> }
-/** Researched evidence (evidence.json), or null when none has been built. */
-export const evidence = (): Promise<EvidenceFile | null> => get<EvidenceFile>('evidence').catch(() => null);
-/** The news file, with the articles the evidence search found for members added, each address once, newest first. */
-export async function news(): Promise<Record<string, NewsItem[]>> {
-  const [file, found] = await Promise.all([get<Record<string, NewsItem[]>>('news').catch((): Record<string, NewsItem[]> => ({})), evidence()]);
-  const added = Object.entries(found?.members || {}).map(([id, items]): [string, NewsItem[]] => {
-    const all = [...(file[id] || []), ...items.map((x): NewsItem => [x.date, x.outlet, x.headline, x.url, x.about, '', '', x.summary || ''])];
-    return [id, [...new Map([...all].reverse().map(x => [x[3].replace(/\/$/, ''), x])).values()].sort((a, b) => b[0].localeCompare(a[0]))]; // reversed: the news file's own entry wins
-  });
-  return { ...file, ...Object.fromEntries(added) };
-}
+/** The news and the research about one politician or donor (build/views.py, said()). `known` is missing for someone not researched. */
+export const saidOf = (id: string): Promise<{ news: NewsItem[]; known?: Evidence }> => entry<{ news: NewsItem[]; known?: Evidence }>('v3/said', id).catch(() => ({ news: [] }));
 export const newsList = (items: NewsItem[], name: string): Kid => items.length ? [h('ul', { class: 'list' }, items.map(([date, outlet, headline, url, about, quote, , summary]) =>
-    h('li', null, h('span', { class: 'line' }, out(url, headline), h('small', null, outlet + ' · ' + date)), h('small', null, (about === 'subject' ? 'About ' + name + '. ' : 'Names ' + name + '. ') + (quote ? '“' + quote + '”' : ''), summary != null ? 'Wider search. ' + (summary && 'Our summary: ' + summary) : '')))),
+    h('li', null, h('span', { class: 'line' }, out(url, headline), h('small', null, facts(outlet, date))), h('small', null, (about === 'subject' ? 'About ' + name + '. ' : 'Names ' + name + '. ') + (quote ? '“' + quote + '”' : ''), summary != null ? 'Wider search. ' + (summary && 'Our summary: ' + summary) : '')))),
   items.some(x => x[7] != null) ? h('p', { class: 'source' }, 'Articles marked “Wider search” were found by a separate web search over more outlets. The note below is about the others.') : null, sourceNews()] : [h('p', { class: 'blank' }, 'No article found by us in the outlets we read.'), sourceNews()];
 export const sourceNews = (): HTMLElement => h('p', { class: 'source' }, 'News: articles since ' + db.meta.names.news.since + ' from ' + new Intl.ListFormat('en-GB').format(db.meta.names.news.outlets) + ' that name this person or group, found through each site\'s own search. Two AI raters agreed that each is about this one and not a namesake; nobody has checked them yet. Other outlets were not searched, so this is not all the coverage.');
 export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters, or two of three, and have not been checked by a person.');

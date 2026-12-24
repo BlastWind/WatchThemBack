@@ -1,0 +1,22 @@
+{
+ "pair_funder-4420212efe_funder-1044f641b9": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-24 (\"take your sugesttions for the 4 donor questions\"): both names give the same address in the filings; the Washington Times (2021-10-16) calls the PAC an arm of the Republican Governors Association: https://www.washingtontimes.com/news/2021/oct/16/mcauliffe-outraises-youngkin-in-virginia-governors/",
+  "at": "2026-12-24T16:30:00.000Z"
+ },
+ "pair_funder-a20525124a_funder-730fe19de7": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-24 (\"take your sugesttions for the 4 donor questions\"): the same words in another order, and the two names share two addresses in the filings",
+  "at": "2026-12-24T16:30:00.000Z"
+ },
+ "pair_funder-77ed517457_funder-a4e6614a23": {
+  "value": "related",
+  "note": "decided by Claude, asked by the user in chat 2026-12-24 (\"take your sugesttions for the 4 donor questions\"): the Election Fund is its own FEC committee (C00559740), affiliated with GOPAC, and gives in its own name: https://www.fec.gov/data/committee/C00559740/ and https://www.gopacelect.org/",
+  "at": "2026-12-24T16:30:00.000Z"
+ },
+ "pair_funder-5b2f4963b2_funder-391c00f875": {
+  "value": "same",
+  "note": "decided by Claude, asked by the user in chat 2026-12-24 (\"take your sugesttions for the 4 donor questions\"): one union fund: both names give the same address in the filings",
+  "at": "2026-12-24T16:30:00.000Z"
+ }
+}

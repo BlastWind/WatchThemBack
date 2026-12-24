@@ -13,7 +13,7 @@ import json, math, shutil, sys, tarfile
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / "app/static/data"
-FOLDERS = ("network/node", "network/pay", "funder", "v3/bill", "money", "topic", "v2/member", "v3/budget")
+FOLDERS = ("network/node", "network/pay", "funder", "v3/bill", "money", "topic", "v2/member", "v3/budget", "v3/final", "v3/said")
 SIZE = 120_000  # bytes in a pack, before compression: about 10 kB sent for one click
 
 

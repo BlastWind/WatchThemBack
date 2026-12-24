@@ -76,15 +76,22 @@ assert office_id("Senator", "State Senate - 33rd District") == ("us-va-office-se
 assert office_id("Governor", "") == ("us-va-office-governor", "") and cycle("1/2024") == ("2024-01", "special") and cycle("11/2025")[1] == "general"
 
 
-TITLE = re.compile(r"^(?:(?:mr|mrs|ms|miss|dr|hon|honorable|the|lt\.? gov(?:ernor)?|del(?:egate)?|sen(?:ator)?|rev)\.?\s+)+", re.I)
+TITLE = re.compile(r"^(?:(?:mr|mrs|ms|miss|dr|hon|honorable|the|attorney|col(?:onel)?|(?:lt\.? )?gov(?:ernor)?|del(?:egate)?|sen(?:ator)?|rev)\.?\s+)+", re.I)
 
 
 def shown(name):
-    """The name without the titles typed before it: 'Lt Gov Winsome Earle-Sears' -> 'Winsome Earle-Sears'."""
-    return TITLE.sub("", name).strip() or name
+    """The name without the titles typed before it: 'Lt Gov Winsome Earle-Sears' -> 'Winsome Earle-Sears'. Two slips of the state's files are
+    mended: a nickname whose quotes moved ('Thomas Tag" Greason"'), and a name typed all in one case."""
+    name = re.sub(r'^([^"]*?)(\S+)" ([^"]*)"$', r'\1"\2" \3', TITLE.sub("", name).strip() or name)
+    name = re.sub(r"(?<=[a-zA-Z]) \d+$", "", name)
+    if name in (name.upper(), name.lower()):
+        name = " ".join(w.upper() if re.fullmatch(r"(?i)[ivx]+|jd", w) else w.title() for w in name.split())
+    return name
 
 
 assert shown("Lt Gov Winsome Earle-Sears") == "Winsome Earle-Sears" and shown("Mr. Paul Richard Davis") == "Paul Richard Davis"
+assert shown('Thomas Tag" Greason"') == 'Thomas "Tag" Greason' and shown("COL. JAMES LEWIS LESLIE") == "James Lewis Leslie" and shown("robert houck III") == "robert houck III"
+assert shown("LEONARD MYERS II") == "Leonard Myers II" and shown('Richard C. "Rip" Sullivan, Jr.') == 'Richard C. "Rip" Sullivan, Jr.'
 assert shown("Mr Merle Travis Rutledge Jr") == "Merle Travis Rutledge Jr" and shown("Delia Smith") == "Delia Smith"
 
 
@@ -268,7 +275,7 @@ def build():
     reports = []
     for f in sorted(p / "Report.csv" for p in RAW.iterdir() if L.MONTHS.match(p.name)):
         for r in L.read_cols(f, COLS):
-            if r and r["CommitteeType"].strip().lower().startswith("candidate") and office(r["OfficeSought"]) in ("Senator", "Delegate", "not named", *STATEWIDE):
+            if r and not L.is_test(r) and r["CommitteeType"].strip().lower().startswith("candidate") and office(r["OfficeSought"]) in ("Senator", "Delegate", "not named", *STATEWIDE):
                 reports.append(r)
     latest = {}  # (committee, cycle) -> its latest report in that cycle: a committee that ran twice is two candidacies
     for r in L.latest(reports).values():

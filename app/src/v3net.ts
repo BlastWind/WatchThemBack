@@ -1,6 +1,6 @@
 // The money network as the pages use it: its names, one name's payments, and the box that finds a name.
 // Data: static/data/<government>/network/ (plan.md, "Money network and evidence search").
-import { h, get, usdK, cap, db, out, type FundedPart, type Kid } from './v3lib.js';
+import { h, get, usdK, cap, db, facts, out, type FundedPart, type Kid } from './v3lib.js';
 import { indexGraph, findNames, type Graph, type GraphNode, type Net, type NodeId, type Dollars } from './v3graph.js';
 
 export interface Row { id: NodeId; name: string; kind: string; ends: string; total: Dollars; gifts: number; first: string; last: string; report: string }
@@ -35,7 +35,7 @@ export function nameBox(id: string, text: string, net: Net, start: GraphNode | u
     close();
     if (!input.value.trim()) return;
     list.replaceChildren(...(hits.length ? hits.map((n, i) => h('li', { id: id + '-' + i, role: 'option', 'aria-selected': 'false', onmousedown: (e: Event) => { e.preventDefault(); take(n); } },
-      h('b', null, n.name), h('small', null, kindOf(n) + ' · ' + (n.ends ? '' : usdK(n.in) + ' in, ') + usdK(n.out) + ' out'))) : [h('li', { class: 'none', role: 'option', 'aria-disabled': 'true' }, 'No name in the network matches.')]));
+      h('b', null, n.name), h('small', null, facts(kindOf(n), (n.ends ? '' : usdK(n.in) + ' in, ') + usdK(n.out) + ' out')))) : [h('li', { class: 'none', role: 'option', 'aria-disabled': 'true' }, 'No name in the network matches.')]));
     list.hidden = false;
     input.setAttribute('aria-expanded', 'true');
   };

@@ -20,8 +20,8 @@ export function staticFile(urlPath: string): string | null {
   return file.startsWith(STATIC + sep) ? file : null;
 }
 
-/** A page's address, such as /us-va/politicians: answered with index.html, which draws it. The public host does the same (wrangler.jsonc). */
-export const isPage = (urlPath: string): boolean => /^(\/[^/.]+)+\/?$/.test(urlPath) && !urlPath.startsWith('/data/');
+/** A page's address, such as /us-va/politicians or /us-va/law/40.1-28.6: answered with index.html, which draws it. The public host does the same (wrangler.jsonc). */
+export const isPage = (urlPath: string): boolean => /^(\/([^/.]|\.\d)+)+\/?$/.test(urlPath) && !urlPath.startsWith('/data/');
 
 export function send(res: ServerResponse, status: number, body: Buffer | object, type = TYPES['.json']): void {
   const data = Buffer.isBuffer(body) ? body : Buffer.from(JSON.stringify(body));

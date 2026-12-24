@@ -532,7 +532,7 @@ def build():
             a = dict(a, end=r["end"], centrality=r["centrality"],
                      basis=f"two raters differed; ruled by the {r['decided_by']} ({r['date']})")
         kept.append(a)
-    for a in kept:
+    for a in {(a["bill_number"], a["topic_id"]): a for a in reversed(kept)}.values():  # a bill is on a topic once, though two runs placed it there; the first wins
         b = a["bill_number"]
         con.execute("INSERT INTO assignment VALUES (?,?,?,?,?,?,?,?)",
                     (b, a["topic_id"], JUR, BODY[b.split("-")[-1][0]], a["end"].strip(), a["reason"], a["basis"], a["centrality"]))

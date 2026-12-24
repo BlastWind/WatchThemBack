@@ -1,5 +1,7 @@
 // Checks for the server, without touching the network. Run: npm test
 import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { isPage, staticFile } from './server';
 import { billsBy } from './v3office';
 import { countAt, cutWords, DEFAULTS, reaches, readSettings } from './v3settings';
@@ -8,10 +10,15 @@ import { checkEdit, withEdit } from './edit';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
 import { latest, missedWin, partyOf, politiciansOf, standing, shareFrom, statewideNow, SeatDTO } from './v3people';
-import { byTopic, givenTo } from './v3sums';
-import { byName, fitCell, nest, pack } from './v3flow';
+import { byTopic, givenTo, votesToward } from './v3sums';
+import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3flow';
 
 (async () => {
+  // A direction: a no on a bill counts toward the side opposite the bill's; a bill on two topics counts once; a bill not voted on counts nowhere.
+  assert.deepEqual(votesToward([['t1', 1, ['HB1', 'HB2'], ['HB3']], ['t2', 2, ['HB1'], ['HB4']]], { Y: ['HB1', 'HB3'], N: ['HB2'] }),
+    { 1: [{ bill: 'HB1', yes: true, side: 1 }], 2: [{ bill: 'HB2', yes: false, side: 1 }, { bill: 'HB3', yes: true, side: 2 }] });
+  // index.html names every script of the page, so that they are fetched together.
+  assert.deepEqual([...readFileSync(join(__dirname, '../static/index.html'), 'utf8').matchAll(/modulepreload" href="\/(\w+)\.js/g)].map(m => m[1]).sort(), readdirSync(join(__dirname, '../src')).filter(f => /^v3\w*\.ts$/.test(f)).map(f => f.slice(0, -3)).sort());
   // Settings: what is stored is checked, field by field.
   for (const raw of [null, 'not json', 'null', '{"theme":"pink","cut":0.75,"close":"40"}', '{"cut":49,"close":51}', '{"cut":101,"close":0}']) assert.deepEqual(readSettings(raw), DEFAULTS);
   assert.deepEqual(readSettings('{"theme":"dark","cut":66}'), { theme: 'dark', cut: 66, close: 40 });
@@ -32,7 +39,11 @@ import { byName, fitCell, nest, pack } from './v3flow';
   assert.deepEqual([findNames(graph, 'E  name', 5).map(n => n.id), findNames(graph, ' ', 5), resolveNodes(net, 'm1').map(n => n.id), resolveNodes(net, '')], [['e', 'a', 'b', 'c', 'd'], [], ['e', 'd'], []]);
 
   // The money web: bubbles never overlap, an opened one holds its own, nothing leaves the space, area follows dollars; every face fits.
-  assert.deepEqual(byName([{ id: 'p', total: 5, gifts: 1 }, { id: 'q', total: 1, gifts: 1 }, { id: 'p', total: 2, gifts: 3 }]), [{ id: 'p', total: 7, gifts: 4 }, { id: 'q', total: 1, gifts: 1 }]); // one donor, two committees of one politician
+  // A range of months: whole years come as one file, the rest month by month, and their sums keep what null and -1 mean.
+  const ms = ['2024-11', '2024-12', '2025-01', '2025-02', '2025-03'];
+  assert.deepEqual([filesFor(ms, '2024-11', '2025-02'), filesFor(ms, '2024-12', '2024-12'), filesFor(ms, '2024-11', '2025-03')], [['v3-year-2024', 'v3-month-2025-01', 'v3-month-2025-02'], ['v3-month-2024-12'], ['v3-year-2024', 'v3-year-2025']]);
+  const p1: PeriodDTO = { people: ['a', 'b'], raised: [5, 0], to: { f: [[0, 5]] }, flow: { f: [1, 0, 0, null], g: [0, 0, 0, 4] }, small: { k: [2, [[0, 1]], [1, 0, 0, 0]] }, within: { k: 1 }, edges: [1, 0] }, p2: PeriodDTO = { people: ['a', 'b'], raised: [1, 2], to: { f: [[1, 2], [0, 1]] }, flow: { f: [2, 0, 3, null], g: [0, 0, 0, 5], h: [0, 0, 0, -1] }, small: { k: [2, [[0, 2]], [0, 0, 0, 0]] }, within: {}, edges: [1, 7] };
+  assert.deepEqual(addPeriods([p1, p2]), { people: ['a', 'b'], raised: [6, 2], to: { f: [[0, 6], [1, 2]] }, flow: { f: [3, 0, 3, null], g: [0, 0, 0, 9], h: [0, 0, 0, -1] }, small: { k: [null, [[0, 3]], [1, 0, 0, 0]] }, within: { k: 1 }, edges: [2, 7] });
   type Ring = { x: number; y: number; r: number };
   const clear = (cs: Ring[]) => cs.every((c, i) => cs.slice(i + 1).every(d => Math.hypot(c.x - d.x, c.y - d.y) >= c.r + d.r + 3.99));
   assert.ok(clear(pack([30, 5, 12, 12, 40, 8, 8, 21, 3], { w: 2, h: 1 }))); assert.deepEqual(pack([], { w: 1, h: 1 }), []);
@@ -84,7 +95,7 @@ import { byName, fitCell, nest, pack } from './v3flow';
   for (const p of ['/favicon.ico', '/favicon.svg', '/site.webmanifest', '/brand/logo-header-on-dark.svg']) assert.ok(staticFile(p), p);
   for (const p of ['/../package.json', '/data/../../package.json', '/.env', '/data/.x.json', '//etc/passwd', '/a%2e%2e/b.json', '/trackva.db', '', '/data/'])
     assert.equal(staticFile(p), null, p);
-  assert.ok(isPage('/us-va') && isPage('/us-va/member/va-member-S0102/money') && isPage('/us-va/politicians/'));
+  assert.ok(isPage('/us-va') && isPage('/us-va/member/va-member-S0102/money') && isPage('/us-va/politicians/') && isPage('/us-va/law/40.1-28.6'));
   for (const p of ['/', '/v3.js', '/data/us-va/none', '/.env', '//etc', '/us-va/../x']) assert.ok(!isPage(p), p);
 
   console.log('all server checks pass');

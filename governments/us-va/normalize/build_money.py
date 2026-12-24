@@ -141,7 +141,8 @@ def load_reports(folders):
                 bad += 1
                 continue
             r["folder"] = fo.name
-            reports.append(r)
+            if not L.is_test(r):
+                reports.append(r)
     return reports, bad
 
 

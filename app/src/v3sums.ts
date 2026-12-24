@@ -19,3 +19,19 @@ export function byTopic(votes: TopicVotesDTO, on: Set<MemberId>): Compared[] {
   const gap = (s: Compared): number => Math.abs(s.a / (s.a + s.b) - s.allA / (s.allA + s.allB));
   return [...sums.values()].filter(s => s.members >= 3 && s.a + s.b >= 10).sort((x, y) => gap(y) - gap(x));
 }
+
+// ---- directions ----
+export type BillKey = string;
+export type Side = 1 | 2;
+/** One topic a direction was put on: the side its end A stands on, and its bills toward each side. */
+export type Placed = [topic: string, endA: Side, one: BillKey[], two: BillKey[]];
+export type FinalVotesDTO = Record<'Y' | 'N', BillKey[]>;
+export const SIDES: Side[] = [1, 2];
+export const toward = (p: Placed, s: Side): BillKey[] => s === 1 ? p[2] : p[3];
+export const billsOn = (placed: Placed[], s: Side): Set<BillKey> => new Set(placed.flatMap(p => toward(p, s)));
+/** A member's final votes, by the side each one moved toward: a no counts for the other side from the bill's own. */
+export function votesToward(placed: Placed[], votes: FinalVotesDTO): Record<Side, { bill: BillKey; yes: boolean; side: Side }[]> {
+  const yes = new Set(votes.Y), no = new Set(votes.N), out_: ReturnType<typeof votesToward> = { 1: [], 2: [] };
+  for (const s of SIDES) for (const bill of billsOn(placed, s)) if (yes.has(bill) || no.has(bill)) out_[yes.has(bill) ? s : s === 1 ? 2 : 1].push({ bill, yes: yes.has(bill), side: s });
+  return out_;
+}

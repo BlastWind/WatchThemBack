@@ -20,7 +20,7 @@ cynthia cindy;daniel dan danny;david dave;deborah debbie deb;donald don;douglas 
 james jim jimmy;jeffrey jeff;jennifer jen jenny;john jack johnny;jonathan jon;joseph joe joey;joshua josh;katherine kate kathy katie;kathleen kathy kate;kenneth ken;kimberly kim;
 lawrence larry;leonard len;margaret maggie peggy;martin marty;matthew matt;melissa missy;michael mike;nathaniel nate;nicholas nick;pamela pam;patricia pat patty;patrick pat;
 peter pete;philip phillip phil;randolph randy;raymond ray;rebecca becky;richard rick dick;robert bob bobby rob;ronald ron;russell russ;samuel sam;sandra sandy;stephen steven steve;
-susan sue;theodore ted;thomas tom tommy;timothy tim;victoria vicky;vincent vince;walter walt;william bill billy will;zachary zach""".split(";")]
+susan sue;terence terrance terry;theodore ted;thomas tom tommy;timothy tim;victoria vicky;vincent vince;walter walt;william bill billy will;zachary zach""".split(";")]
 
 
 @dataclass

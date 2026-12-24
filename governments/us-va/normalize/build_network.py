@@ -35,14 +35,14 @@ CTYPE = {"candidate campaign committee": "candidate", "political action committe
 CONDUIT = re.compile(r"\b(actblue|winred|anedot)\b", re.I)  # platforms that forward gifts earmarked by the giver
 TEST_FILER = re.compile(r"^xxx|^test\b|\btest\b.*\bfiler\b", re.I)  # the Department\'s own test accounts are in the public files
 SCHEMA = """
-DROP TABLE IF EXISTS network_node; DROP TABLE IF EXISTS network_flow; DROP TABLE IF EXISTS network_flow_year;
+DROP TABLE IF EXISTS network_node; DROP TABLE IF EXISTS network_flow; DROP TABLE IF EXISTS network_flow_year; DROP TABLE IF EXISTS network_flow_month;
 -- network_node: every committee that filed (kind committee, code set) and every donor to one. id: 'va-cf-<code>' for a
 -- registered committee, else the funder id. funder_id: the funder this node is, or is part of, on the funder pages.
 CREATE TABLE network_node (id TEXT PRIMARY KEY, name TEXT, kind TEXT, ctype TEXT, code TEXT, funder_id TEXT,
                            politician_id TEXT, member_id TEXT, total_in REAL, total_out REAL, reported_out REAL);
 -- network_flow: one donor's itemised cash gifts (Schedule A) to one committee. report_ids: every report they are in.
 -- from_id 'funder-individuals-small': individuals whose gifts across the network are under $1,000, never named.
-CREATE TABLE network_flow_year (from_id TEXT, to_id TEXT, year TEXT, total REAL); -- the same gifts, by the year each was given
+CREATE TABLE network_flow_month (from_id TEXT, to_id TEXT, month TEXT, total REAL); -- the same gifts, by the month (YYYY-MM) each was given
 CREATE TABLE network_flow (from_id TEXT, to_id TEXT, total REAL, gifts INTEGER, first_date TEXT, last_date TEXT,
                            report_ids TEXT, basis TEXT, PRIMARY KEY (from_id, to_id));
 """
@@ -386,8 +386,8 @@ def write(con, nodes, flows, spell, reported, last_day, m):
          round(reported.get(i, 0), 2)) for i, n in nodes.items()])
     con.executemany("INSERT INTO network_flow VALUES (?,?,?,?,?,?,?,?)", [
         (f, t, *(x[k] for k in ("total", "gifts", "first", "last", "reports", "basis"))) for (f, t), x in flow.items()])
-    con.executemany("INSERT INTO network_flow_year VALUES (?,?,?,?)", [
-        (f, t, y, money([a for a in rows if a["date"][:4] == y])) for (f, t), rows in flows.items() for y in sorted({a["date"][:4] for a in rows})])
+    con.executemany("INSERT INTO network_flow_month VALUES (?,?,?,?)", [
+        (f, t, month, money([a for a in rows if a["date"][:7] == month])) for (f, t), rows in flows.items() for month in sorted({a["date"][:7] for a in rows})])
     con.commit()
 
     into, out_of = defaultdict(list), defaultdict(list)

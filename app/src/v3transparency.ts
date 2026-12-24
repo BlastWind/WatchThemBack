@@ -28,7 +28,7 @@ const words = (r: RecordDTO): string => WORDS[r.status] + (r.note ? ': ' + r.not
 const count = <X extends { status: string }>(xs: X[], status: X['status']): number => xs.filter(x => x.status === status).length;
 export const gapHref = (id: ItemId): string => govHref('transparency/' + encodeURIComponent(id));
 const placeOf = (id: ItemId): string => 'record-' + id;
-const sources = (r: RecordDTO): Kid => r.sources.map(([label, url], i) => [i ? ' · ' : '', out(url, label)]);
+const sources = (r: RecordDTO): Kid => r.sources.map(([label, url], i) => [i ? ', ' : '', out(url, label)]);
 const chip = (look: string, text: string): HTMLElement => h('span', { class: 'rtile chip ' + look }, text);
 const facts = (rows: [string, Kid][]): HTMLElement => h('dl', { class: 'rgap' }, rows.map(([k, v]) => h('div', null, h('dt', null, k), h('dd', null, v))));
 const gapFacts = (g: GapDTO): HTMLElement => facts([['You cannot find out', h('b', null, g.cannot)], ['Who holds it', g.holder], ['What would fix it', g.fix], ['Whose gap', WHOSE[g.whose]]]);

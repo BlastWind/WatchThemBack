@@ -19,6 +19,19 @@ SCHED_D_COLS = ("ReportId", "FirstName", "MiddleName", "LastOrCompanyName", "Suf
 MONTHS = re.compile(r"20(1[2-9]|2\d)_\d\d$")  # the monthly folders of the bulk files: they start in March 2012, and the older ones (1999 to 2011) hold no gifts to candidates
 
 
+# The state's own tests of its filing system, left among the real reports: 'XXXXX_SMOKETEST_XXXXX' reports $111.8M raised for Governor by a Mr Tester Mc Tester.
+TEST_NAME = re.compile(r"X{3,}_.*_X{3,}")
+TEST_CODES = {"CC-22-00751", "CC-24-00379", "CC-25-00914", "IC-12-00001", "PAC-16-00033", "PAC-23-00053"}  # tests under another kind of name, each read by hand (data/money/METHOD.md)
+
+
+def is_test(report):
+    return bool(TEST_NAME.fullmatch(report["CommitteeName"].strip())) or report["CommitteeCode"] in TEST_CODES
+
+
+assert is_test({"CommitteeName": "XXXXX_SMOKETEST_XXXXX", "CommitteeCode": ""}) and is_test({"CommitteeName": "TEST Commitee", "CommitteeCode": "CC-25-00914"})
+assert not is_test({"CommitteeName": "Testerman for Sheriff", "CommitteeCode": "CC-15-00496"})
+
+
 def read_cols(path, cols):
     """Yield one dict per row holding only `cols`. A row with the wrong number of fields (the source has a few
     with unescaped quotes) is yielded as None so the caller can count it."""
@@ -44,7 +57,7 @@ NICK = defaultdict(set)
 for group in NICKNAMES:
     for n in group:
         NICK[n] |= set(group)
-PARTY = {"Democratic": "D", "Republican": "R", "Independent": "I"}
+PARTY = {"Democratic": "D", "Republican": "R", "Independent": "I", "Liberarian": "Libertarian"}  # the last is the state's own misspelling
 
 
 def person_key(name):
