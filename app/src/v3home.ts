@@ -153,13 +153,51 @@ const GITHUB = 'M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55
 export const homeLinks = (page: string): Kid => h('nav', { class: 'homenav', 'aria-label': 'Main' }, h('a', { href: '/about', 'aria-current': page === 'about' ? 'page' : null }, 'About us'),
   h('a', { class: 'star', href: REPO, rel: 'noopener', 'aria-label': 'Star on GitHub' }, s('svg', { class: 'ic', viewBox: '0 0 16 16', 'aria-hidden': 'true' }, s('path', { d: GITHUB })), h('span', null, 'Star', h('i', null, ' on GitHub'))));
 
-/** /about: who is behind the site. */
+// ---- /about: the people behind the site ----
+/** `photo`: two cut-outs of one size in static/people; the second is shown while the picture is pointed at, tapped or scrolled past. */
+interface Person { name: string; role: string; photo: { still: string; active: string; alt: string }; text: Kid[][] }
+const INDEX = 'https://www.c4integrity.org/radio-iq-virginia-is-one-of-the-worst-offenders-when-it-comes-to-lax-campaign-finance-laws/';
+const PEOPLE: Person[] = [
+  { name: 'Andrew Chen', role: 'Founder', photo: { still: '/people/andrew-chen.webp', active: '/people/andrew-chen-binoculars.webp', alt: 'Andrew Chen, holding a pair of binoculars' }, text: [
+    ['I am a computer scientist conducting research in cryptography, the design of programming languages, and the interpretability of AI systems. I am also a candidate for Virginia State Senate.'],
+    ['A core theme of my campaign is to build infrastructure and build trust, and to accelerate both by writing the right kinds of software to centralize and streamline bureaucracies.'],
+    ['I realized that, despite ranking ', out(INDEX, '43rd in the Coalition for Integrity\'s 2022 State Campaign Finance Index'), ', Virginia does have most of the data needed for a detailed and incisive analysis of our legislators and donors. Upon that realization, WatchThemBack was born in just a week.'],
+    ['Every politician says they will build trust. It cannot be just an empty promise, so I am tackling it from the perspective of software and data aggregation.'],
+    ['May we all be a little bit open. And may our politicians serve us.'],
+  ] },
+];
+/** Paper pieces around a portrait: each drifts by itself (inner group) and is thrown outward when the picture changes (outer group). */
+const piece = (n: number, x: number, y: number, ...kids: Kid[]): SVGElement => s('g', { transform: `translate(${x} ${y})` }, s('g', { class: 'fly f' + n }, s('g', { class: 'drift' }, kids)));
+const tag = (word: string, cls: string): Kid => [s('rect', { class: cls, x: -42, y: -20, width: 84, height: 40, rx: 4 }), s('text', { class: cls + '-t', y: 8, 'text-anchor': 'middle' }, word)];
+function portrait({ photo, name }: Person): HTMLElement {
+  const back = s('svg', { viewBox: '0 0 560 470', 'aria-hidden': 'true' },
+    s('defs', null, s('pattern', { id: 'dots', width: 14, height: 14, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(30)' }, s('circle', { class: 'cream', cx: 7, cy: 7, r: 2.6 }))),
+    s('circle', { class: 'disc', cx: 272, cy: 240, r: 182 }), s('circle', { cx: 408, cy: 150, r: 92, fill: 'url(#dots)' }), s('circle', { class: 'ring', cx: 272, cy: 240, r: 212 }),
+    piece(1, 92, 92, s('path', { class: 'cream', d: 'M-34 -44h50l18 18v70h-68z' }), s('path', { class: 'line', d: 'M-20 -22h26M-20 -6h40M-20 10h40M-20 26h24' })), // a bill
+    piece(2, 474, 82, s('circle', { class: 'cream', r: 32 }), s('circle', { class: 'line', r: 25 }), s('text', { class: 'ink-t', y: 11, 'text-anchor': 'middle' }, '$')));
+  const front = s('svg', { viewBox: '0 0 560 470', 'aria-hidden': 'true' },
+    piece(3, 74, 236, tag('YEA', 'hot')), piece(4, 496, 226, tag('NAY', 'cream')),
+    piece(5, 488, 398, s('path', { class: 'cream', d: 'M-40 -36h80v72h-80z' }), s('path', { class: 'hot', d: 'M-28 8h12v18h-12z M12 -24h12v50h-12z' }), s('path', { class: 'dark', d: 'M-8 -8h12v34h-12z' })), // a chart
+    piece(6, 66, 396, s('circle', { class: 'hot', r: 9 }), s('circle', { class: 'cream', cx: 26, cy: -14, r: 9 }), s('circle', { class: 'cream', cx: -4, cy: -32, r: 9 })));
+  const el = h('button', { type: 'button', class: 'portrait', 'aria-label': photo.alt + '. Press to look through them', 'aria-pressed': 'false', onclick: () => set(el.getAttribute('aria-pressed') !== 'true'),
+    onpointerenter: (e: PointerEvent) => el.classList.toggle('over', e.pointerType === 'mouse'), onpointerleave: () => el.classList.remove('over') },
+    back, h('img', { class: 'still', src: photo.still, alt: '', width: 1112, height: 828 }), h('img', { class: 'active', src: photo.active, alt: '', width: 1112, height: 828 }), front);
+  const set = (up: boolean): void => el.setAttribute('aria-pressed', String(up));
+  // Without a pointer to hover with, scrolling past the picture does it: down raises the binoculars, back up lowers them.
+  let past = false;
+  const scrolled = (): void => {
+    if (!el.isConnected) return removeEventListener('scroll', scrolled);
+    const r = el.getBoundingClientRect(), middle = r.top + r.height / 2, now = middle < Math.min(middle + scrollY - 70, innerHeight * 0.45);
+    if (now !== past) set(past = now);
+  };
+  if (matchMedia('(hover: none)').matches) addEventListener('scroll', scrolled, { passive: true });
+  return h('figure', null, el, h('figcaption', { class: 'hide' }, name));
+}
 export const about = (): View => ({ title: 'About us', wide: true, body: h('div', { class: 'home about' }, h('section', { class: 'band close' },
   h('h1', { tabindex: -1 }, 'About us'),
-  h('p', null, h('b', null, 'WatchThemBack is brought to you by Andrew Chen, a candidate for Virginia State Senate, District 35.')),
-  h('p', null, 'It links politicians, donors, bills, topics, elections and news in one place, starting with Virginia.'),
-  h('p', null, 'The candidate and their opponents get the same pages, under the same rules, as everyone else here.'),
-  h('p', null, 'If something is wrong, ', out(REPO + '/issues', 'tell us on GitHub'), '. ', out(REPO, 'The code and rulings'), ' are public.'))) });
+  PEOPLE.map(x => h('article', { class: 'person' }, portrait(x), h('div', null, h('h2', null, x.name), h('p', { class: 'role' }, x.role), x.text.map(t => h('p', null, t))))),
+  h('div', { class: 'fair' }, h('p', null, 'The candidate and their opponents get the same pages, under the same rules, as everyone else here.'),
+    h('p', null, 'If something is wrong, ', out(REPO + '/issues', 'tell us on GitHub'), '. ', out(REPO, 'The code and rulings'), ' are public.')))) });
 
 export async function home(govs: Gov[]): Promise<View> {
   const states = await fetch('/us-states.json').then(r => r.json() as Promise<StateDTO[]>).catch((): StateDTO[] => []), demo = govs.find(g => g.examples); // without the map the list of governments still opens them
