@@ -158,7 +158,7 @@ export const homeLinks = (page: string): Kid => h('nav', { class: 'homenav', 'ar
 interface Person { name: string; role: string; photo: { still: string; active: string; alt: string }; text: Kid[][] }
 const INDEX = 'https://www.c4integrity.org/radio-iq-virginia-is-one-of-the-worst-offenders-when-it-comes-to-lax-campaign-finance-laws/';
 const PEOPLE: Person[] = [
-  { name: 'Andrew Chen', role: 'Founder', photo: { still: '/people/andrew-chen.webp', active: '/people/andrew-chen-binoculars.webp', alt: 'Andrew Chen, holding a pair of binoculars' }, text: [
+  { name: 'Andrew Chen', role: 'Creator', photo: { still: '/people/andrew-chen.webp', active: '/people/andrew-chen-binoculars.webp', alt: 'Andrew Chen, holding a pair of binoculars' }, text: [
     ['I am a computer scientist conducting research in cryptography, the design of programming languages, and the interpretability of AI systems. I am also a candidate for Virginia State Senate.'],
     ['A core theme of my campaign is to build infrastructure and build trust, and to accelerate both by writing the right kinds of software to centralize and streamline bureaucracies.'],
     ['I realized that, despite ranking ', out(INDEX, '43rd in the Coalition for Integrity\'s 2022 State Campaign Finance Index'), ', Virginia does have most of the data needed for a detailed and incisive analysis of our legislators and donors. Upon that realization, I built the WatchThemBack methodology and iterated on it with Virginia data in a week.'],
