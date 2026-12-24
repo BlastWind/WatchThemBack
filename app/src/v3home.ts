@@ -166,22 +166,28 @@ const PEOPLE: Person[] = [
     ['May we all be a little bit open. And may our politicians serve us.'],
   ] },
 ];
-/** Paper pieces around a portrait: each drifts by itself (inner group) and is thrown outward when the picture changes (outer group). */
-const piece = (n: number, x: number, y: number, ...kids: Kid[]): SVGElement => s('g', { transform: `translate(${x} ${y})` }, s('g', { class: 'fly f' + n }, s('g', { class: 'drift' }, kids)));
-const tag = (word: string, cls: string): Kid => [s('rect', { class: cls, x: -42, y: -20, width: 84, height: 40, rx: 4 }), s('text', { class: cls + '-t', y: 8, 'text-anchor': 'middle' }, word)];
+/** The chamber behind a portrait: 100 seats in five rows, as in the House of Delegates. Decoration, not a real vote:
+ *  each seat stays cream, turns orange when the picture changes, or is a dashed gap. `wait`: seconds, so the change spreads from the middle. */
+interface Seat { x: number; y: number; r: number; kind: 'cream' | 'turns' | 'gap'; wait: number }
+const ROWS = [14, 17, 20, 23, 26];
+const SEATS: Seat[] = ROWS.flatMap((n, row) => Array.from({ length: n }, (_, i): Seat => {
+  const deg = 188 - i * 196 / (n - 1), a = deg * Math.PI / 180, reach = 142 + row * 32;
+  const mix = (i * 37 + row * 53 + i * i * 11) % 100; // fixed, so the picture is the same on every visit
+  return { x: 270 + reach * Math.cos(a), y: 292 - reach * Math.sin(a), r: 7.2 + row * 1.25, kind: mix < 7 ? 'gap' : mix < 55 ? 'turns' : 'cream', wait: Math.abs(deg - 90) / 98 * 0.42 + row * 0.03 };
+}));
+const seat = ({ x, y, r, kind, wait }: Seat): SVGElement[] => {
+  const dot = (cls: string, radius: number): SVGElement => s('circle', { class: cls, cx: x.toFixed(1), cy: y.toFixed(1), r: radius.toFixed(1) });
+  if (kind === 'gap') return [dot('gap', r - 1.5)];
+  if (kind === 'cream') return [dot('cream', r)];
+  const vote = dot('vote', r + 0.6);
+  vote.style.transitionDelay = wait.toFixed(2) + 's'; // set from script: the page's policy blocks style attributes
+  return [dot('cream', r), vote];
+};
 function portrait({ photo, name }: Person): HTMLElement {
-  const back = s('svg', { viewBox: '0 0 560 470', 'aria-hidden': 'true' },
-    s('defs', null, s('pattern', { id: 'dots', width: 14, height: 14, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(30)' }, s('circle', { class: 'cream', cx: 7, cy: 7, r: 2.6 }))),
-    s('circle', { class: 'disc', cx: 272, cy: 240, r: 182 }), s('circle', { cx: 408, cy: 150, r: 92, fill: 'url(#dots)' }), s('circle', { class: 'ring', cx: 272, cy: 240, r: 212 }),
-    piece(1, 92, 92, s('path', { class: 'cream', d: 'M-34 -44h50l18 18v70h-68z' }), s('path', { class: 'line', d: 'M-20 -22h26M-20 -6h40M-20 10h40M-20 26h24' })), // a bill
-    piece(2, 474, 82, s('circle', { class: 'cream', r: 32 }), s('circle', { class: 'line', r: 25 }), s('text', { class: 'ink-t', y: 11, 'text-anchor': 'middle' }, '$')));
-  const front = s('svg', { viewBox: '0 0 560 470', 'aria-hidden': 'true' },
-    piece(3, 74, 236, tag('YEA', 'hot')), piece(4, 496, 226, tag('NAY', 'cream')),
-    piece(5, 488, 398, s('path', { class: 'cream', d: 'M-40 -36h80v72h-80z' }), s('path', { class: 'hot', d: 'M-28 8h12v18h-12z M12 -24h12v50h-12z' }), s('path', { class: 'dark', d: 'M-8 -8h12v34h-12z' })), // a chart
-    piece(6, 66, 396, s('circle', { class: 'hot', r: 9 }), s('circle', { class: 'cream', cx: 26, cy: -14, r: 9 }), s('circle', { class: 'cream', cx: -4, cy: -32, r: 9 })));
+  const chamber = s('svg', { viewBox: '0 0 560 470', 'aria-hidden': 'true' }, SEATS.flatMap(seat));
   const el = h('button', { type: 'button', class: 'portrait', 'aria-label': photo.alt + '. Press to look through them', 'aria-pressed': 'false', onclick: () => set(el.getAttribute('aria-pressed') !== 'true'),
     onpointerenter: (e: PointerEvent) => el.classList.toggle('over', e.pointerType === 'mouse'), onpointerleave: () => el.classList.remove('over') },
-    back, h('img', { class: 'still', src: photo.still, alt: '', width: 1112, height: 828 }), h('img', { class: 'active', src: photo.active, alt: '', width: 1112, height: 828 }), front);
+    chamber, h('img', { class: 'still', src: photo.still, alt: '', width: 1112, height: 828 }), h('img', { class: 'active', src: photo.active, alt: '', width: 1112, height: 828 }));
   const set = (up: boolean): void => el.setAttribute('aria-pressed', String(up));
   // Without a pointer to hover with, scrolling past the picture does it: down raises the binoculars, back up lowers them.
   let past = false;
