@@ -1,7 +1,8 @@
 // Edit mode in the browser (served by edit.ts only): retype text on the page, or change it in the inspector; both are saved.
 const BLOCK = 'h1, h2, h3, h4, p, li, dt, dd, th, td, button, a.go, a.enter, summary, label, figcaption, caption, small, option';
 const before = new WeakMap<Element, string>(); // a block's text before its first change
-const waiting = new Map<Element, number>();
+const waiting = new Map<Element, number>(), born = new WeakSet<Element>(); // born: paragraphs added while editing, which have no text before
+
 let on = false;
 
 const bar = document.createElement('div'), toggle = document.createElement('button'), note = document.createElement('span');
@@ -11,8 +12,11 @@ const say = (count: number): void => { note.textContent = count === 1 ? '1 chang
 
 const save = async (el: Element): Promise<void> => {
   waiting.delete(el);
-  const was = clean(before.get(el) ?? ''), now = clean(el.textContent ?? '');
+  const was = clean(before.get(el) ?? ''), text = el.isConnected || !born.has(el) ? clean(el.textContent ?? '') : '', now = text || !born.has(el) ? text : was; // a new paragraph left empty is no change
   if (!was) return;
+  await post(was, now);
+};
+const post = async (was: string, now: string): Promise<void> => {
   await fetch('/edits', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ page: location.pathname, was, now }) })
     .then(r => r.ok ? r.json() : Promise.reject()).then((r: { count: number }) => say(r.count)).catch(() => { note.textContent = 'NOT SAVED: is npm run edit still running?'; });
 };
@@ -29,6 +33,25 @@ new MutationObserver(all => all.forEach(m => {
   }
   soon(el);
 })).observe(document.body, { subtree: true, characterData: true, characterDataOldValue: true });
+
+/** Enter starts a paragraph and Backspace can remove one. While editing, both are saved: a new one under a note of what it follows, a removed one as no text. */
+new MutationObserver(all => {
+  if (!on) return;
+  const blocks = (pick: 'addedNodes' | 'removedNodes'): Element[] => [...new Set(all.flatMap(m => [...m[pick]]))].filter((n): n is Element => n instanceof Element && n.matches(BLOCK + ', div') && !bar.contains(n));
+  blocks('addedNodes').filter(el => el.isConnected).forEach(el => {
+    if (!before.has(el)) {
+      const last = el.previousElementSibling, text = last && clean(born.has(last) ? last.textContent ?? '' : before.get(last) ?? last.textContent ?? '');
+      born.add(el);
+      before.set(el, `[new paragraph ${Date.now().toString(36)}, after "${text ?? ''}"]`);
+    }
+    soon(el);
+  });
+  blocks('removedNodes').filter(el => !el.isConnected).forEach(el => {
+    const was = clean(before.get(el) ?? el.textContent ?? '');
+    clearTimeout(waiting.get(el)); waiting.delete(el);
+    if (was) void post(was, born.has(el) ? was : '');
+  });
+}).observe(document.body, { subtree: true, childList: true });
 
 const place = (): Element | null => blockOf(getSelection()?.anchorNode ?? null);
 document.addEventListener('beforeinput', () => { const el = on ? place() : null; if (el && !before.has(el)) before.set(el, el.textContent ?? ''); }, true);

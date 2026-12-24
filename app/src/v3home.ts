@@ -60,7 +60,7 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
   zoom(null);
   return root;
 }
-const govRow = (g: Gov): HTMLElement => h('li', null, h('a', { class: 'go', href: '/' + g.id }, 'Open ' + g.name, s('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' }, s('path', { d: 'M4 12h15M13 5.5 19.5 12 13 18.5' }))));
+const govRow = (g: Gov): HTMLElement => h('li', null, h('a', { class: 'go', href: '/' + g.id }, 'See ' + g.name + '\'s Report', s('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' }, s('path', { d: 'M4 12h15M13 5.5 19.5 12 13 18.5' }))));
 
 // ---- the matrix: the same four subjects down the side and across the top; each box and each subject opens a short explanation ----
 type Example = NonNullable<Gov['examples']>;
@@ -170,7 +170,7 @@ export async function home(govs: Gov[]): Promise<View> {
         h('ul', { class: 'opens' }, govs.map(govRow))),
       map(states, govs)),
     demo?.examples ? h('section', { id: 'data', class: 'band data' }, h('div', { class: 'intro' },
-      h('header', null, h('h2', null, 'The WatchThemBack™ Report'), h('p', null, 'We identified four main subjects: politicians, donors, bills, and topics. The cross-product of these subjects produces the bulk of our analysis. We also scrape for news about politicians and donors.')), video(VIDEOS.demo)),
+      h('header', null, h('h2', null, 'The WatchThemBack™ Report'), h('p', null, 'We identified four main subjects: politicians, donors, bills, and topics. The cross-product of these subjects produces the bulk of our analysis. We also scrape for news about politicians and donors. Together, we hope to make the activity of US politics blatantly clear. You should not need to be a journalist to understand insights from the available records.')), video(VIDEOS.demo)),
       matrix(demo, demo.examples)) : null,
     band('method', 'The WatchThemBack™ Methodology', null,
       h('ol', { class: 'steps' },
@@ -181,7 +181,7 @@ export async function home(govs: Gov[]): Promise<View> {
         step('User settles the rest', 'When two AI raters disagree on a ruling, the question is passed to the user. Every ruling records who made it.'),
         step('Share what is new', 'Every government shares the same lists of topics, industries and kinds of office. When one government brings something new, we add it to the shared repository.'))),
     band('missing', 'A built-in transparency checker', null, gapTable(),
-      h('p', { class: 'more' }, h('a', { class: 'enter', href: '/us-va/transparency' }, 'Go to Virginia\'s full transparency check'))),
+      h('p', { class: 'more' }, h('a', { class: 'enter', href: '/us-va/transparency' }, 'See Virginia\'s full transparency check'))),
     band('contribute', 'Contributing', 'Help by pointing your AI to a new government. The methodology is fully detailed in our repository. The AI has full access to the WatchThemBack™ methodology.',
       h('div', { class: 'help' }, h('ol', { class: 'steps' },
         step('Get the project', h('p', null, 'You need ', out('https://claude.com/claude-code', 'Claude Code'), ', ', out('https://antigravity.google/', 'Antigravity'), ' or your favorite AI agent, and a plan or API credit that pays for its tokens. The following downloads the repository and starts the agent inside it.'), copyable(CLONE, 'the commands'), h('p', null, 'If you don\'t use Claude Code, replace the last line with your agent\'s command.')),

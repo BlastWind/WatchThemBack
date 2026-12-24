@@ -473,7 +473,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 }
 @media (max-width: 700px) {
   .homenav a { display: flex; align-items: center; min-height: 44px; } .home .hero { padding-block: 28px 36px; } .hero > div:first-child > p { font-size: 17px; }
-  .home .go { min-height: 60px; } .opens li, .home .go { width: 100%; } .home .go { justify-content: center; }
+  .home .go { min-height: 60px; padding: 0 16px; font-size: 21px; } .opens li, .home .go { width: 100%; } .home .go { justify-content: center; }
   .mbar { flex-wrap: nowrap; } .mbtn { flex: 1 1 0; padding: 0 10px; text-align: center; white-space: nowrap; } button.mbtn { flex: none; } .mpanel > p { text-wrap: balance; }
   .home .method h3::before { width: 36px; height: 36px; font-size: 18px; } .method .steps li { padding-left: 52px; } .method .steps h3 { padding-top: 5px; } .method .steps li:not(:last-child)::before { top: 42px; left: 16px; } .method .steps li:not(:last-child)::after { left: 10px; }
   .gaps tbody th { padding-bottom: 8px; font-size: 17px; line-height: 1.35; } .gaps td { display: grid !important; grid-template-columns: 96px minmax(0, 1fr); align-items: baseline; gap: 12px; } .gaps td:nth-child(2) { white-space: normal; } .gaps .cause { justify-self: start; } .cause::after { content: ''; position: absolute; inset: -9px 0; } .cause .tip { width: min(250px, calc(100vw - 140px)); }
