@@ -80,7 +80,10 @@ import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3f
   const seats: SeatDTO[] = [['Governor', 'statewide', '', [['2025-11', 'general', [ran('g', 'won'), ran('x', 'lost')]], ['2021-11', 'general', [ran('old', 'won')]]]],
     ['Delegate', 'House', '1', [['2025-11', 'general', [ran('m', 'won', 'M1'), ran('out', 'lost')]], ['2023-11', 'general', [ran('out', 'won'), ran('m', 'lost', 'M1')]], ['2027-11', 'general', [ran('out', 'election not held yet'), ran('new', 'election not held yet')]]]]];
   const folk = new Map(politiciansOf(seats).map(p => [p.id, p])), stand = (id: string, holds = false) => standing(folk.get(id)!, holds);
-  assert.deepEqual([...folk.keys()], ['g', 'x', 'old', 'm', 'out', 'new']); assert.deepEqual([...statewideNow(seats)], [['g', 'Governor']]);
+  assert.deepEqual([...folk.keys()], ['g', 'x', 'old', 'm', 'out', 'new']); assert.deepEqual([...statewideNow(seats, ['House'])], [['g', 'Governor']]);
+  const board: SeatDTO = ['Board Member', 'School Board', 'At Large', [['2023-11', 'general', [ran('b1', 'won'), ran('b2', 'won'), ran('b0', 'lost')]], ['2019-11', 'general', [ran('b0', 'won')]]]];
+  assert.deepEqual([...statewideNow([board], ['House'])], [['b1', 'Board Member, At Large'], ['b2', 'Board Member, At Large']]); // several seats filled at once, in a body whose votes we do not have
+  assert.deepEqual([...statewideNow([['Judge', '', 'At Large', [['2022-11', 'general', [ran('gone', 'won')]]]]], ['House'])], []); // won, and does not sit there now
   assert.deepEqual([stand('g', true), stand('x'), stand('x', true), stand('old'), stand('m'), stand('out'), stand('new')], ['office', 'lost', 'office', 'other', 'other', 'lost', 'other']);
   assert.deepEqual(['D', 'Democratic', 'Republican', 'Independent', 'Green', ''].map(partyOf), ['D', 'D', 'R', 'I', 'Green', '']);
   const ran2 = (...cycles: [string, string][]) => ({ ...folk.get('g')!, runs: cycles.map(([cycle, result]) => ({ ...folk.get('g')!.runs[0], cycle, result })) });

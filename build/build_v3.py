@@ -118,6 +118,13 @@ def committees():
     return out
 
 
+def seated_together(con):
+    """{politician id: office} for whoever sits now in an office that several hold at once by elections of different years, such as a court's judges: the card says
+    "several", and the terms list only those who sit there. For such an office the latest election does not say who is in."""
+    several = {n for n, card in json.loads((G.HOME / 'offices.json').read_text(encoding='utf-8'))['offices'].items() if card.get('several')}
+    return {p: o for o, p in con.execute('SELECT office, politician_id FROM office_term') if o in several}, several
+
+
 def politicians():
     """[[office name, body, district, [[cycle, kind, [[politician id, name, party, member id, result, votes, source, raised,
     [from people, from businesses and groups, from political committees] or None]]]]]] for each seat that
@@ -131,11 +138,14 @@ def politicians():
         split[pid][('individual', 'business or organisation', 'political committee').index(kind)] += x
     assert all(abs(sum(split[p]) - x) < 1 for p, x in raised.items())
     split = {p: [round(x) for x in xs] for p, xs in split.items()}
-    seats, ballot = {}, {p[0]: p[1] for p in statewide(raised)}  # one name on every page: "Jay C. Jones", not the filing's "Jerrauld Charles Corey Jones"
+    (sits, several), seats = seated_together(con), {}
+    ballot = {p[0]: p[1] for p in statewide(raised)}  # one name on every page: "Jay C. Jones", not the filing's "Jerrauld Charles Corey Jones"
     for oid, oname, body, district, cyc, kind, pid, name, party, mid, result, votes, src in con.execute("""
             SELECT o.id, o.name, o.body, o.district, e.cycle, e.kind, p.id, p.name, c.party, p.member_id, c.result, c.votes, c.result_source
             FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
             ORDER BY c.result = 'election not held yet', e.cycle DESC, c.result LIKE 'won%' DESC, c.votes IS NULL, c.votes DESC, p.name"""):
+        if oname in several:  # a seat of their own for each who sits there, and a seat with no body for those who do not, or not yet
+            oid, body = (oid, pid), body if sits.get(pid) == oname else ''
         seat = seats.setdefault(oid, [oname, body, district, {}])
         race = seat[3].setdefault((cyc, kind), [])
         if any(p[0] == pid for p in race):  # two committees filed for one race: one candidate
@@ -156,7 +166,8 @@ def offices():
     tied = lambda body: [[n, iso(d), chair, y, x, url, line] for n, d, chair, line, y, x, url in con.execute(
         "SELECT b.key, r.date_raw, r.chair, r.line, r.yeas, r.nays, r.lis_url FROM roll_call r JOIN bill b ON b.id = r.bill_id WHERE r.body = ? AND r.stage IN ('floor', 'final passage') AND (r.yeas = r.nays OR r.chair != '')", (body,))]
     for name, since, pid in held:
-        card, until = cards[name], min((s for n, s, _ in held if n == name and s > since), default='')
+        card, until = cards.get(name) or cards[name.split(', ')[0]], min((s for n, s, _ in held if n == name and s > since), default='')
+        until = '' if card.get('several') else until
         entry = {'office': name, 'since': since, 'until': until, **{k: card[k] for k in ('does', 'source', 'source_name', 'untracked')}}
         holder = (pid,)
         if 'signs' in card['powers'] and tables.holds(con, 'governor_action') and (not until or until > loaded_from):  # an earlier governor's acts are not loaded: no count of none is shown
@@ -243,8 +254,8 @@ def gifts():
     for path in glob.glob(os.path.join(D, 'funder', '*.json')):
         f = json.load(open(path, encoding='utf-8'))
         filed[f['id']] = f['name']
-        to = sorted(([index[g['member_id']], round(g['total'])] for g in f['gave_to'] if g['member_id'] in index), key=lambda e: -e[1])
-        state = sorted(([place[g['politician_id']], round(g['total'])] for g in f['gave_to'] if g['politician_id'] in place and g['politician_id'] not in index), key=lambda e: -e[1])  # a member who also ran statewide is one person, counted as a member
+        to = sorted(([index[g['member_id']], round(g['total'])] for g in f['gave_to'] if g['member_id'] in index and round(g['total']) > 0), key=lambda e: -e[1])
+        state = sorted(([place[g['politician_id']], round(g['total'])] for g in f['gave_to'] if g['politician_id'] in place and g['politician_id'] not in index and round(g['total']) > 0), key=lambda e: -e[1])  # refunded in full, or more: nothing given, as in outside(). A member who also ran statewide is one person, counted as a member
         if to:
             out[f['id']] = to
         if state:
@@ -294,19 +305,23 @@ NAMED_GROUP = 5001  # dollars in and out: a group outside v3-gifts.json is named
 
 def candidates(con, seated):
     """[id, name, party, dollars raised, runs, {}, where] for everyone with money, neither a member nor `seated`, who lost a race held since
-    SINCE (where: 'Lost') or won one (its body); largest first. runs: as in statewide(), races already held first."""
+    SINCE (where: 'Lost') or won one (its body, or 'Left' for a seat outside the voting bodies that somebody else has won since); largest first.
+    runs: as in statewide(), races already held first."""
+    sits, _ = seated_together(con)
+    last = dict(con.execute("SELECT e.office_id, MAX(e.cycle) FROM election e JOIN candidacy c ON c.election_id = e.id WHERE c.result LIKE 'won%' GROUP BY 1"))
     raised, out = dict(con.execute('SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY 1')), {}
-    for pid, name, mid, party, office, body, district, cyc, result, votes, src in con.execute("""
-            SELECT p.id, p.name, p.member_id, c.party, o.name, o.body, o.district, e.cycle, c.result, c.votes, c.result_source
+    for pid, name, mid, party, office, body, district, cyc, result, votes, src, oid in con.execute("""
+            SELECT p.id, p.name, p.member_id, c.party, o.name, o.body, o.district, e.cycle, c.result, c.votes, c.result_source, o.id
             FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
             ORDER BY NOT (c.result LIKE 'won%' OR c.result LIKE 'lost%'), e.cycle DESC, c.votes IS NULL, o.name"""):
         if not mid and pid not in seated and raised.get(pid, 0) > 0:
             p = out.setdefault(pid, [pid, name, party, raised[pid], [], {}, ''])
-            run = [office + (', district ' + district if district else ''), cyc, result, votes, src or '']
+            run = [office + (', district ' if district[:1].isdigit() else ', ') * bool(district) + district, cyc, result, votes, src or '']
             if run not in p[4]:
                 p[4].append(run)
             if cyc >= SINCE and result.startswith(('won', 'lost')) and p[6] in ('', 'Lost'):
-                p[6] = body if result.startswith('won') else 'Lost'
+                left = body not in (*G.BODIES, 'statewide') and cyc < last[oid] and pid not in sits
+                p[6] = 'Lost' if result.startswith('lost') or left and p[6] else 'Left' if left else body
     return sorted((p for p in out.values() if p[6]), key=lambda p: -p[3])
 
 
@@ -445,7 +460,7 @@ def flows(web):
     for parts in (by_year.values(), by_month.values()):
         slack = len(parts)  # dollars: each period's figure is rounded on its own
         for d, all_ in whole.items():
-            of = [(sum(x for _, x in f['to'].get(d, [])), *f['flow'].get(d, [0, 0, 0, 0])[:3], max(0, f['flow'].get(d, [0, 0, 0, 0])[3] or 0)) for f in parts]
+            of = [(sum(x for _, x in f['to'].get(d, [])), *f['flow'].get(d, [0, 0, 0, 0])[:3], (lambda x: 0 if x in (None, -1) else x)(f['flow'].get(d, [0, 0, 0, 0])[3])) for f in parts]
             assert all(abs(sum(v[i] for v in of) - (all_[i] if i < 4 or received(d) not in (None, -1) else 0)) <= slack * (1 + len(gave[d])) for i in range(5)), (d, all_, of)
         for i, p in enumerate(faces):
             assert abs(sum(f['raised'][i] for f in parts) - sum(x for t in gave.values() for w, x in t.items() if w == faces[p])) <= slack, p

@@ -34,7 +34,7 @@ const INDUSTRY = 'industry-';
 const OTHER: Record<string, [IndustryId, string]> = { individual: ['people', 'People'], 'political committee': ['committees', 'Political committees'] };
 const NONE: [IndustryId, string] = ['none', 'Unlabelled'];
 const industryOf = (g: GiftsDTO, f: Donor): [IndustryId, string] => { const id = g.industry?.[f[0]]; return id && g.industries?.[id] ? [id, g.industries[id]] : OTHER[f[2]] || NONE; };
-const statewide = ([id, name, party, raised, runs, acts]: StatewideDTO, place: Place): Statewide => ({ id, name, party: /^[DR]$/.test(partyOf(party)) ? partyOf(party) : 'I', body: 'Statewide', place, raised, runs, acts });
+const statewide = ([id, name, party, raised, runs, acts]: StatewideDTO, place: Place): Statewide => ({ id, name, party: /^[DR]?$/.test(partyOf(party)) ? partyOf(party) : 'I', body: 'Statewide', place, raised, runs, acts });
 const statewideOf = (g: Pick<GiftsDTO, 'statewide'>): Statewide[] => (g.statewide || []).filter(([, , , , runs]) => runs.some(x => x[2].startsWith('won'))).map(p => statewide(p, 'Statewide'));
 /** Everyone with a face, once: a member who was elected statewide is shown by that office. */
 const everyone = (wide: Statewide[]): Person[] => [...wide, ...db.site.members.filter(m => !wide.some(p => p.id === m.id))];
@@ -223,7 +223,7 @@ const loadMotion = (): Promise<typeof MotionLib | null> => motion ??= new Promis
 });
 /** Blue the more went to Democrats, red the more went to Republicans, purple for an even split; grey when all of it went to people of neither party. */
 const tint = (toD: Dollars, toR: Dollars): string => { const t = toD + toR > 0 ? 2 * toD / (toD + toR) - 1 : null; return t == null ? 'var(--neither)' : `color-mix(in oklab, var(${t > 0 ? '--lean-D' : '--lean-R'}) ${(100 * Math.abs(t)).toFixed(0)}%, var(--even))`; };
-const surname = (p: Person): string => p.name.replace(/,.*$/, '').split(' ').at(-1)!;
+const surname = (p: Person): string => p.name.replace(/,.*$| (Jr\.?|Sr\.?|I{2,3}|IV)$/, '').split(' ').at(-1)!;
 
 /** Panel sizes the reader dragged, kept until the page is reloaded: the web's share of the width in %, the profile's width in px, a phone's profile height in % of the screen. */
 type Edge = 'web' | 'side' | 'sheet';
@@ -278,10 +278,10 @@ export async function money(arg: string): Promise<View> {
   const about = h('div', { class: 'nabout', hidden: true }), status = h('p', { class: 'hide', role: 'status' }), panel = h('aside', { class: 'panel', 'aria-label': 'Who is chosen', hidden: true });
   const cells = new Map(people.map(p => [p.id, h('button', { type: 'button', class: 'nface p' + p.party, 'data-key': faceKey(p.id), 'aria-pressed': 'false', onclick: () => choose(faceKey(p.id)) }, portrait(p), h('small', null, ''))]));
   const parties = [...new Set(people.map(p => p.party))].sort(), lost = people.filter(p => placeOf(p) === 'Lost'), left = people.filter(p => placeOf(p) === 'Left');
-  const groups = [...['Statewide', ...bodies().map(b => b.name)].flatMap(body => parties.map(party => ({ body: body as Place, party, people: people.filter(p => placeOf(p) === body && p.party === party) }))), { body: 'Left' as Place, party: '', people: left }, { body: 'Lost' as Place, party: '', people: lost }].filter(x => x.people.length)
+  const groups = [...[...new Set(['Statewide', ...bodies().map(b => b.name), ...people.map(placeOf).filter(inOffice)])].flatMap(body => parties.map(party => ({ body: body as Place, party, people: people.filter(p => placeOf(p) === body && p.party === party) }))), { body: 'Left' as Place, party: '', people: left }, { body: 'Lost' as Place, party: '', people: lost }].filter(x => x.people.length)
     .map(x => ({ ...x, grid: h('div', { class: 'ngrid' }) }));
   const allOf = h('button', { type: 'button', class: 'as-link', 'aria-expanded': 'false', onclick: () => showLost(!allLost) }, '');
-  const sections = groups.map(x => h('section', null, h('h2', null, x.body === 'Lost' ? ['Ran and lost ', h('span', null, 'since ' + db.meta.names.results_from + ' '), lost.length > FIRST_LOST ? allOf : null] : x.body === 'Left' ? ['Left ' + db.meta.names.legislature + ' ', h('span', null, 'since ' + db.meta.names.results_from)] : [(x.body === 'Statewide' ? db.meta.names.whole : x.body) + ' ', h('span', null, x.body === 'Statewide' ? '' : x.party && partyWord(x.party) + 's')]), x.grid));
+  const sections = groups.map(x => h('section', null, h('h2', null, x.body === 'Lost' ? ['Ran and lost ', h('span', null, 'since ' + db.meta.names.results_from + ' '), lost.length > FIRST_LOST ? allOf : null] : x.body === 'Left' ? ['Left ' + (left.some(isWide) ? 'office' : db.meta.names.legislature) + ' ', h('span', null, 'since ' + db.meta.names.results_from)] : [(x.body === 'Statewide' ? db.meta.names.whole : x.body) + ' ', h('span', null, x.body === 'Statewide' ? '' : x.party && partyWord(x.party) + 's')]), x.grid));
   const wall = h('div', { class: 'nwall' }, sections);
   /** A row of choices that shows which one is on. */
   const choice = <T extends string>(name: string, options: [T, string][], now: T, pick: (v: T) => void): { el: HTMLElement; set: (v: T) => void } => {

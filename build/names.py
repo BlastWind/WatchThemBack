@@ -89,7 +89,7 @@ def match_committees(members, reports, confirmed=None):
                 hits[mid][code] = rules[0]
     for code, mid in confirmed.items():
         if code in coms:
-            hits[mid][code] = "confirmed by the user"
+            hits[mid][code] = "confirmed by a ruling"
     # one person, two ids: the committee goes to the id of its own chamber
     owners = defaultdict(list)
     for mid, d in hits.items():

@@ -25,9 +25,9 @@ const decided = (r: Run): boolean => /^(won|lost)/.test(r.result);
 export const latest = (p: Politician): Run => { const held = p.runs.filter(decided); return [...(held.length ? held : p.runs)].sort((a, b) => b.cycle.localeCompare(a.cycle))[0]; };
 /** The election that won someone their latest seat, when it was held before the money data starts; null otherwise. */
 export const missedWin = (p: Politician, from: string): string | null => { const won = p.runs.filter(r => r.result.startsWith('won')).map(r => r.cycle).sort().at(-1); return won && won < from.slice(0, 7) ? won : null; };
-/** Who won each statewide office last: one everyone votes for, so not a council seat without a district. */
-export const statewideNow = (seats: SeatDTO[]): Map<PoliticianId, Office> => new Map(seats.filter(([, body]) => body === 'statewide').flatMap(([office, , , elections]) => {
-  const won = [...elections].sort((a, b) => b[0].localeCompare(a[0])).flatMap(e => e[2]).find(p => p[4].startsWith('won'));
-  return won ? [[won[0], office] as const] : [];
+/** Who won each office last that is not a seat in a voting body on this site: one everyone votes for, or a seat in a body whose votes we do not have, which can elect several at once. A seat with no body is of someone who does not sit there now (build_v3.py, politicians()). */
+export const statewideNow = (seats: SeatDTO[], voting: string[]): Map<PoliticianId, Office> => new Map(seats.filter(([, body]) => body && !voting.includes(body)).flatMap(([office, , district, elections]) => {
+  const won = [...elections].sort((a, b) => b[0].localeCompare(a[0])).map(e => e[2].filter(p => p[4].startsWith('won'))).find(ps => ps.length) || [];
+  return won.map(p => [p[0], office + (district && ', ' + district)] as const);
 }));
 export const standing = (p: Politician, holds: boolean): Standing => holds ? 'office' : latest(p).result.startsWith('lost') ? 'lost' : 'other';

@@ -19,3 +19,7 @@ Report, ScheduleA and ScheduleD for 2024_01 to 2026_12 were already in ../01_con
 | 2025_07_ScheduleG.csv | `478dc3ce5743279b86bbfad3b8b21851bba0a31ad6e866d4a8a97764b77dbfb8` |
 | 2025_07_ScheduleH.csv | `ad4b0d26063322465e1b51518aa172fc9ab85491cfdc047b2c5a10276df870db` |
 | 2026_01_ScheduleH.csv | `6c069ae3d7fbf2f7808317b144594989bf11a3c887536420b1118e25624ab21b` |
+
+## The loaded files
+
+Report, ScheduleA and ScheduleD of 2020_01 to 2023_12, and ScheduleG of 2020_01 to 2026_12, were fetched 2026-12-25 by `governments/us-va-fairfax-county/fetch/money.py` into `../01_contributions/raw/<YYYY_MM>/`, one file at a time, at one request a second or slower, client name "research-client". No slowdown, no refusal, no 404. Each request is in `data/money/us-va-fairfax-county/fetch_log.csv`, with its size. The 2024 to 2026 files were already there.

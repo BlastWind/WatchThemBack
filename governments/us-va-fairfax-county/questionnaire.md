@@ -8,16 +8,16 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 | --- | --- |
 | Name and Open Civic Data id | Fairfax County, `ocd-division/country:us/state:va/county:fairfax`. Not the City of Fairfax, `.../place:fairfax`. Our short form is the same for both (see `record.md`) |
 | Parent government | Virginia, `us-va` |
-| Voting bodies, and number of seats in each | [Board of Supervisors](https://www.fairfaxcounty.gov/boardofsupervisors/members-and-districts): 10, nine from districts and a chairman elected by the whole county. [School Board](https://www.fairfaxcounty.gov/elections/results): 12, nine from districts and three at large (November 2023 ballot) |
+| Voting bodies, and number of seats in each | [Board of Supervisors](https://www.fairfaxcounty.gov/boardofsupervisors/members-and-districts): 10, nine from districts and a chairman elected by the whole county. [School Board](https://www.fairfaxcounty.gov/elections/results): 12, nine from districts and three at large (November 2023 ballot). A separate body also elected by the county's voters: the [Northern Virginia Soil and Water Conservation District](https://www.fairfaxcounty.gov/soil-water-conservation/), five directors, [three of them elected](https://law.lis.virginia.gov/vacode/10.1-515/) (added by the user, 2026-12-25) |
 | Session or years covered | Board meetings and money of January 2020 to December 2026 (agreed by the user, 2026-12-25) |
 
 ## Step 1: What does this government have?
 
 | If this government has… | Yes or no, and which |
 | --- | --- |
-| More than one voting body | Yes: the Board, and the School Board if the user counts it as this government's |
+| More than one voting body | Yes: the Board and the School Board, and the soil and water directors, who are a separate body |
 | More than one kind of bill | Yes: ordinances, resolutions, zoning cases, plan amendments, budgets, contracts and other actions, all decided by motion |
-| Parties | Yes for supervisors, chairman and the three constitutional officers, though no party is printed on the ballot ([§ 24.2-613](https://law.lis.virginia.gov/vacode/24.2-613/)). School Board: none on the ballot either; we treat it as nonpartisan |
+| Parties | Yes for supervisors, chairman and the three constitutional officers, though no party is printed on the ballot ([§ 24.2-613](https://law.lis.virginia.gov/vacode/24.2-613/)). School Board and soil and water directors: none on the ballot either; we show none |
 | Committees | Yes: [15](https://www.fairfaxcounty.gov/boardofsupervisors/committees), 13 of them the whole Board |
 | An executive who signs or vetoes | No. The [chairman has one vote and no veto](https://www.fairfaxcounty.gov/boardofsupervisors/about-board-meetings); the county executive is [appointed](https://law.lis.virginia.gov/vacode/15.2-804/) |
 | Elected offices that do more than vote | Yes: Commonwealth's Attorney, Sheriff, Clerk of the Circuit Court. No elected treasurer or commissioner of the revenue: the director of finance has [both](https://law.lis.virginia.gov/vacode/15.2-829/) [duties](https://law.lis.virginia.gov/vacode/15.2-828/) |
@@ -49,6 +49,7 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 | P5 | Published | A photo page for each member is linked from the members page; not collected |
 | P6 | Partial | The state gives each committee a code, not each person |
 | P7 | Partial | Members' pages give the year they joined; the exact day is not given |
+| P8 | Settled | Who elects the soil and water directors: the district's [boundaries are those of the county](https://www.fairfaxcounty.gov/soil-water-conservation/about-soil-water-conservation-district), and the law gives [three elected directors](https://law.lis.virginia.gov/vacode/10.1-515/) to a district of one county. [Four years](https://law.lis.virginia.gov/vacode/10.1-530/), last elected November 2023. We did not open a City of Fairfax ballot |
 
 ### Bills and votes
 
@@ -63,6 +64,7 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 | B7 | Partial | The summary names the chapter and section of the County Code it amends. The Code itself refuses programs (403) |
 | B8 | Partial | A hearing's authorization and its decision are separate items in separate meetings; nothing links them |
 | B9 | Does not apply | No veto, no signature |
+| B10 | Partial | Soil and water directors' votes. [Minutes](https://www.fairfaxcounty.gov/soil-water-conservation/board-minutes) of November 2024 to November 2026 are listed. Four read (November 2024, June and December 2025, June 2026): motions "passed by voice vote", with the mover, the seconder and who was there, no count and no names. About 10 motions a meeting |
 
 ### Offices that do more than vote
 
@@ -88,7 +90,7 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 | --- | --- | --- |
 | Q1 | Published, needs scraping | [Bond questions](https://www.fairfaxcounty.gov/bond/), with explanations |
 | Q2 | Published, needs scraping | In the results PDFs (November 2026 opened: parks bonds, 335,560 yes and 143,096 no) |
-| Q3 | Not found by us | The state's filings have a type for referendum committees; we did not look for one on a county bond |
+| Q3 | Not found by us | The state's files of 2020 to 2026 have no referendum committee with a Fairfax bond question in its name |
 
 ### Money
 
@@ -143,13 +145,24 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 
 ## Step 4: What have we built?
 
-Nothing yet. No year of votes, money or elections is loaded.
+Stages 3 to 6, 2026-12-25. Bills are not on issues, donors have no industry, spending is not sorted, and there is no news or picture (stages 7 to 10).
+
+| Loaded | Years | Count | Checked against |
+| --- | --- | --- | --- |
+| Board meetings | 14 January 2020 to 8 December 2026 | 154 | The index and the 2026 schedule page. The 2020 and 2021 schedule pages are gone, so for those years the index is the only list |
+| Votes by name | the same | 3,224 votes, on 3,865 measures; 566 honors | The printed count of each vote. 13 of 4,220 disagree and are left out |
+| Elections | November 2019 to March 2026 | 24 seats, 112 people | The results PDFs, and the state's file for the three shared offices in 2023 |
+| Gifts | January 2020 to December 2026 | 16,832, $7,100,580, to 114 committees of 103 people | The total each report states: 1,191 reports, no difference |
+| Payments | the same | 15,702, $8,413,089 | The same 1,191 reports, no difference |
+
+Not loaded: School Board votes, soil and water directors' votes, committees, ballot questions, the text in the board packages, budget requests, the June 2019 primary.
 
 ## Conclusion: what is missing
 
 | Missing dataset | Status | Office that holds it | What a voter cannot find out | Views lost or cut down | The one change that would fix it |
 | --- | --- | --- | --- | --- | --- |
 | School Board votes (B1 to B6) | Recorded, not reachable | Fairfax County Public Schools, on BoardDocs | How any School Board member votes | Every vote view for 12 members | Let programs read BoardDocs, or publish the minutes as files |
+| Soil and water directors' votes (B10) | Partial | Northern Virginia Soil and Water Conservation District | How a director voted | Votes for 3 people | We load the minutes; a count or names for each vote |
 | What the Commonwealth's Attorney, Sheriff and Clerk did (R2, R3) | Not found by us | Each office | What these three did with their powers | In office | We look further; then a dated list from each office |
 | Committee votes (C3) | Partial | The Board's committees | Who backed what before it reached the Board | Committee vote | Minutes with votes by name for every committee |
 | Lobbying (N3) | Not found by us | None known | Who pressed the Board on a zoning case or ordinance | Who lobbied | A county register |
@@ -166,9 +179,9 @@ Nothing yet. No year of votes, money or elections is loaded.
 Votes and results are published only as PDFs (B1, B2, B4 to B6, P1, P2, Q1, Q2). We can read them, so no view is lost, but it takes one request for each meeting and each election.
 
 1. **What matters most:** how the School Board votes, on a budget of about $4 billion (the figure is from a search preview of the schools' handbook and has not been opened).
-2. **Whose gaps:** the School Board's votes, the County Code, the missing ids and the missing authorship are the government's. The three officers' work, lobbying, bond money and budget requests are ours until we look further.
+2. **Whose gaps:** the School Board's votes, the County Code, the missing ids and the missing authorship are the government's. The three officers' work, the soil and water directors' votes, lobbying, bond money and budget requests are ours until we look further.
 3. **Another body:** the state publishes all the campaign money. Nobody else was found that publishes School Board votes.
-4. **What more work could close:** the referendum committees, with files we would load anyway; the other committees' pages, about 640 links in the meetings archive.
+4. **What more work could close:** the other committees' pages, about 640 links in the meetings archive.
 
 ## Verdict
 

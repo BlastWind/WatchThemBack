@@ -21,3 +21,7 @@ Index: https://www.fairfaxcounty.gov/elections/results (1990 to November 2026). 
 | 2025_12.pdf | `b51ed9f3e27e8fcc3d55bca7c95d00446dffdd76cfd675629dcf3496346279f1` |
 | 2026_11.pdf | `10cffb1a32a7b8308ae1aaab382d82f786649073656226756f1bf9a836b4a6aa` |
 | results_index.html | `e82a34b8d4286174257153152b5892c6c250d0626e5ba2808d5e16b1129350db` |
+
+## The loaded elections
+
+`results.csv` lists the 30 PDFs of June 2019 to November 2026: date, title, address, SHA-256. Fetched 2026-12-25 by `governments/us-va-fairfax-county/fetch/elections.py`, client name "research-client", at one request a second. No slowdown, no refusal. Five hold a contest for an office covered here.

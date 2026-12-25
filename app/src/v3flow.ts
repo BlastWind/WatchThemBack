@@ -26,7 +26,7 @@ export function filesFor(months: Month[], from: Month, to: Month): string[] {
   const inside = months.filter(m => m >= from && m <= to), whole = (y: string): boolean => months.filter(m => m.startsWith(y)).every(m => m >= from && m <= to);
   return [...new Set(inside.map(m => whole(m.slice(0, 4)) ? 'v3-year-' + m.slice(0, 4) : 'v3-month-' + m))];
 }
-const addPaid = (a: Paid, b: Paid): Paid => [a[0] + b[0], a[1] + b[1], a[2] + b[2], a[3] == null || a[3] < 0 ? a[3] : a[3] + (b[3] || 0)]; // null and -1 say why there is no figure, the same in every period
+const addPaid = (a: Paid, b: Paid): Paid => [a[0] + b[0], a[1] + b[1], a[2] + b[2], a[3] == null || a[3] === -1 ? a[3] : a[3] + (b[3] || 0)]; // null and -1 say why there is no figure, the same in every period
 /** Several periods as one. A pair refunded in full, or more was returned than given in the range, is not drawn; `raised` holds the net either way. */
 export function addPeriods(ps: PeriodDTO[]): PeriodDTO {
   const merge = <T>(of: (p: PeriodDTO) => Record<string, T>, add: (a: T, b: T) => T): Record<string, T> => { const m = new Map<string, T>(); for (const p of ps) for (const [k, v] of Object.entries(of(p))) m.set(k, m.has(k) ? add(m.get(k)!, v) : v); return Object.fromEntries(m); };

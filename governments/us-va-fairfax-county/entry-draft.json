@@ -1,0 +1,20 @@
+{
+  "id": "us-va-fairfax-county",
+  "name": "Fairfax County",
+  "level": "county",
+  "parent": {
+    "id": "us-va",
+    "name": "Virginia"
+  },
+  "body": "Board of Supervisors",
+  "session": "2020 to 2026 meetings",
+  "money": "Jan 2020 – Dec 2026",
+  "download": "",
+  "examples": {
+    "bill": "",
+    "legislator": "va-fairfax-county-member-patrick-s-herrity",
+    "topic": "",
+    "politician": "va-fairfax-county-member-jeffrey-c-mckay",
+    "funder": ""
+  }
+}

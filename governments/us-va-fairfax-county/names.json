@@ -1,0 +1,17 @@
+{
+  "place": "Fairfax County",
+  "legislature": "the Board of Supervisors",
+  "bodies": [{ "name": "Board of Supervisors", "letter": "B", "member": "Supervisor", "short": "Supervisor" }],
+  "offices": ["Chairman", "Supervisor", "Commonwealth's Attorney", "Sheriff", "Clerk of the Circuit Court", "School Board Member", "Soil and Water Conservation Director"],
+  "whole": "Countywide",
+  "executive": "County Executive",
+  "to_voters": [],
+  "votes_note": "The minutes print a count and name who voted no, abstained or was away. Yes votes are our reading: everyone recorded as present who is not named as an exception. A vote whose printed count disagrees with that is left out.",
+  "bills_site": "the Clerk's Board summaries",
+  "law": "The Code of the County of Fairfax",
+  "elections_office": "the Fairfax County Office of Elections",
+  "results_from": "2019",
+  "money": { "name": "Virginia Department of Elections", "gifts": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "payments": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "report": "https://cfreports.elections.virginia.gov/Report/Index/" },
+  "budget": { "name": "Fairfax County Department of Management and Budget", "url": "https://www.fairfaxcounty.gov/budget/" },
+  "news": { "since": "2020", "outlets": [] }
+}

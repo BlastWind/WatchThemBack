@@ -1,6 +1,6 @@
 # Fairfax County, Virginia: what the record holds
 
-Checked 2026-12-25. Answers item by item: `questionnaire.md`. Samples: `data/samples/30_*` to `33_*`.
+Checked 2026-12-25. Answers item by item: `questionnaire.md`. Samples: `data/samples/30_*` to `34_*`.
 
 ## Which Fairfax
 
@@ -22,6 +22,8 @@ Shortened by our rule, both become `us-va-fairfax`. The same happens to Richmond
 | [State campaign finance files](https://apps.elections.virginia.gov/SBE_CSV/CF/) | Every filed report, gift and payment, 1999 on; this layout since March 2012 | robots.txt disallows all programs; the user allows an agency's public download files (plan.md). Addresses, phones and emails inside |
 | [Code of Virginia](https://law.lis.virginia.gov/vacode/) | Who is elected, and their powers | Allowed |
 
+| [Soil and water district](https://www.fairfaxcounty.gov/soil-water-conservation/) | Who the directors are, minutes since November 2024 | As the county's other pages |
+
 Refused, and final: [BoardDocs](https://go.boarddocs.com/vsba/fairfax/Board.nsf/vpublic?open), the School Board's record (403); [fcps.edu](https://www.fcps.edu/robots.txt), whose robots.txt names ClaudeBot, Claude-Web and anthropic-ai (its School Board page was read once before that was seen; nothing from it is kept); [Municode](https://library.municode.com/va/fairfax_county/codes/code_of_ordinances), the County Code (403); [CivicWeb](https://fairfaxcounty.civicweb.net/robots.txt), Board minutes 1924 to 1989 (disallows all).
 
 ## How a vote is written, and what can go wrong
@@ -39,7 +41,7 @@ Tested on ten meetings, 2000 to 2026: 366 votes, 215 of them unanimous. In the o
 - **Not measures:** proclamations, recognitions, closed session certificates, approving minutes. Proclamations by vote are honors.
 - **No number of its own:** most measures have only the item's number in that meeting. Zoning cases have case numbers (`RZ-2025-FR-00011`), several cases to one vote, and written with spaces or dashes in different years.
 - **Motions, not measures, are voted on.** A deferral, a substitute motion and the main motion are separate votes on one item.
-- **The index misses meetings.** It stops at 14 July 2026; the meeting pages have 15 September to 8 December. It also lists interjurisdictional committee meetings, which are not Board meetings.
+- **The index misses meetings.** It stops at 14 July 2026; the 2026 schedule page has seven more, 25 August to 8 December. It also lists interjurisdictional committee meetings, which are not Board meetings.
 - The PDFs change shape: fonts, spaced-out headings, file names. Text came out of all ten without OCR.
 
 ## Money
@@ -55,4 +57,16 @@ Tested on ten meetings, 2000 to 2026: 366 votes, 215 of them unanimous. In the o
 
 - Three offices are elected by the county and the City of Fairfax together. The county's PDF gives only the county's votes; the state's file gives both (Descano, November 2023: 229,735). Use the state's file for these three.
 - Primary winners are not marked in the county's PDFs.
+- **Soil and water directors** (the user, 2026-12-25). Three of five are elected, by the voters of a district whose boundaries are the county's; the state's Soil and Water Conservation Board appoints the other two, who are not on this site. The district says it is "not a part of Fairfax County Government"; their card says so. Their minutes end each motion "passed by voice vote", with no count, so the rule used for the Board cannot be checked on them.
 - The 2019 and 2003 PDFs are grids with candidates' names across the top, split over lines; they need their own reader.
+
+## How the votes were loaded
+
+`normalize/minutes.py` reads the summaries, `normalize/load_votes.py` makes the measures; counts in `data/votes/us-va-fairfax-county/measurements.json`, the votes left out in `dropped.csv`.
+
+- **Yes votes are derived.** Everyone recorded as present who is not named as an exception voted yes. 864 votes name every "AYE", so nothing is derived there. `names.json`, `votes_note`, says this under every vote.
+- **13 of 4,220 printed votes are dropped** because the count and the names disagree. At least four are the Clerk's slip: a former member's name, or a name spelled another way.
+- **What is a measure.** Each numbered item, and each administrative item. An item with no counted vote (2,765) is not loaded. 281 votes are on no measure: closed session, recess, order of the day, meetings of the Solid Waste Authority.
+- **An item put off and decided later is one measure** when a case number or the same heading ties the two (140). 42 were put off and not found again: their outcome is blank. The shared list of outcomes has no word for "deferred".
+- **Two kinds of outcome.** An ordinance or a rezoning "became law"; anything else is "agreed to".
+- **Who brought it** is filled only for Board Matters, which a member brings.

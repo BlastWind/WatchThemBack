@@ -1,0 +1,1069 @@
+{
+ "about": "Fairfax County's answers to the questionnaire (questionnaire.md), as loaded. build/transparency.py checks it. \"here\": [\"0\", \"0\"] means the record is online and we have loaded none of it, which the page shows as \"Not yet\".",
+ "name": "Fairfax County, Virginia",
+ "checked": "2026-12-25",
+ "verdict": "Votes and money, with gaps",
+ "summary": "The Board of Supervisors' votes and the campaign money can be read. The School Board's votes cannot.",
+ "groups": [
+  {
+   "name": "Politicians",
+   "items": [
+    {
+     "id": "P1",
+     "name": "Who holds office",
+     "status": "pages",
+     "answer": "Everyone elected since November 2019 to the Board of Supervisors, the School Board, the three offices shared with the City of Fairfax, and as soil and water directors. Read from the results; each winner is taken to hold the seat until the next election for it.",
+     "sources": [
+      [
+       "Members and districts",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/members-and-districts"
+      ],
+      [
+       "Election results",
+       "https://www.fairfaxcounty.gov/elections/results"
+      ]
+     ],
+     "pages": [
+      "politicians",
+      "money"
+     ],
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ]
+    },
+    {
+     "id": "P2",
+     "name": "Who ran, and results",
+     "status": "partial",
+     "answer": "Votes for every candidate in November 2019, June and November 2023, December 2025 and March 2026.",
+     "sources": [
+      [
+       "Election results",
+       "https://www.fairfaxcounty.gov/elections/results"
+      ],
+      [
+       "State results",
+       "https://enr.elections.virginia.gov/results/public/virginia"
+      ]
+     ],
+     "pages": [
+      "politicians",
+      "money"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2019",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ],
+     "note": "The June 2019 primary is not loaded. The county's November 2019 file has only the county's votes for the three offices it shares with the City of Fairfax, so no number of votes is shown for them that year.",
+     "short": [
+      {
+       "text": "the June 2019 primary",
+       "years": [
+        "2019",
+        "2019"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "P3",
+     "name": "Party",
+     "status": "file",
+     "answer": "As each candidate's own filing gives it. No party is printed on the ballot for these offices. It is left empty for the School Board and the soil and water directors.",
+     "sources": [
+      [
+       "Campaign finance files",
+       "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+      ]
+     ],
+     "pages": [
+      "politicians"
+     ],
+     "provided": [
+      [
+       "bulk",
+       [
+        "2012",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2012",
+      "2026"
+     ]
+    },
+    {
+     "id": "P7",
+     "name": "First day in office",
+     "status": "partial",
+     "answer": "A term starts on 1 January after the election. Members' pages give the year they joined.",
+     "sources": [
+      [
+       "Members and districts",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/members-and-districts"
+      ]
+     ],
+     "note": "The exact day is not given for someone who won a special election."
+    }
+   ]
+  },
+  {
+   "name": "Bills and votes",
+   "items": [
+    {
+     "id": "B1",
+     "name": "List of measures",
+     "status": "pages",
+     "answer": "{bills} numbered items the Board acted on, from the Clerk's summaries of 154 meetings. We loaded January 2020 to December 2026.",
+     "sources": [
+      [
+       "Board meeting summaries",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries"
+      ],
+      [
+       "2026 board meetings",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/2026-board-meetings"
+      ]
+     ],
+     "pages": [
+      "politicians",
+      "topics"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ]
+    },
+    {
+     "id": "B3",
+     "name": "Who brought a measure",
+     "status": "partial",
+     "answer": "Shown only for Board Matters, which a supervisor brings.",
+     "sources": [
+      [
+       "Board meeting summaries",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries"
+      ]
+     ],
+     "pages": [
+      "politicians"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ],
+     "note": "The summaries say who moved an item, not whether a supervisor, staff or an applicant started it.",
+     "short": "who started an item that staff or an applicant brought"
+    },
+    {
+     "id": "B5",
+     "name": "Votes by name",
+     "status": "pages",
+     "answer": "3,224 votes. The minutes print a count and name who voted no, abstained or was away; yes votes are our reading of who else was present. 13 votes whose printed count disagrees with the names are left out.",
+     "sources": [
+      [
+       "Board meeting summaries",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries"
+      ],
+      [
+       "2026 board meetings",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/2026-board-meetings"
+      ]
+     ],
+     "pages": [
+      "politicians",
+      "topics",
+      "money"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ]
+    },
+    {
+     "id": "B6",
+     "name": "Text of a measure",
+     "status": "partial",
+     "answer": "What the minutes say the motion did.",
+     "sources": [
+      [
+       "Board meeting summaries",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries"
+      ],
+      [
+       "2026 board meetings",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/2026-board-meetings"
+      ]
+     ],
+     "pages": [
+      "topics"
+     ],
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "note": "The board package has the full text of each item. We did not load it.",
+     "short": "the full text in the board package"
+    },
+    {
+     "id": "B8",
+     "name": "Steps of a measure",
+     "status": "partial",
+     "answer": "The meetings we could join by a case number or the same heading.",
+     "sources": [
+      [
+       "Board meeting summaries",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries"
+      ]
+     ],
+     "pages": [
+      "topics"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ],
+     "note": "No number follows an item from one meeting to the next. 42 items were put off and we did not find them again.",
+     "short": "42 items put off and not found again"
+    },
+    {
+     "id": "S1",
+     "name": "School Board votes",
+     "status": "unreachable",
+     "answer": "The School Board's record is on BoardDocs, which refused our program (403). We did not work around it.",
+     "sources": [
+      [
+       "BoardDocs",
+       "https://go.boarddocs.com/vsba/fairfax/Board.nsf/vpublic?open"
+      ]
+     ],
+     "pages": [
+      "politicians",
+      "topics"
+     ],
+     "access": [
+      "closed",
+      "BoardDocs refuses programs"
+     ]
+    },
+    {
+     "id": "W1",
+     "name": "Soil and water directors' votes",
+     "status": "partial",
+     "answer": "Minutes of November 2024 to November 2026 are online. In the four we read, motions \"passed by voice vote\", with who moved it and who was there, and no count.",
+     "sources": [
+      [
+       "District board minutes",
+       "https://www.fairfaxcounty.gov/soil-water-conservation/board-minutes"
+      ]
+     ],
+     "pages": [
+      "politicians"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2024",
+        "2026"
+       ]
+      ]
+     ],
+     "state": [
+      "2024",
+      "2026"
+     ],
+     "note": "None of these votes is loaded. The minutes read give no count to check a reading against.",
+     "short": "every vote",
+     "here": [
+      "0",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Committees and laws",
+   "items": [
+    {
+     "id": "C1",
+     "name": "Committees and members",
+     "status": "partial",
+     "answer": "Fifteen committees, thirteen of them the whole Board. Not loaded.",
+     "sources": [
+      [
+       "Board committees",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/committees"
+      ]
+     ],
+     "pages": [
+      "committees"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2026",
+        "2026"
+       ]
+      ]
+     ],
+     "state": [
+      "2026",
+      "2026"
+     ],
+     "note": "Only today's members are listed. We have not loaded them.",
+     "short": "every committee",
+     "here": [
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "C3",
+     "name": "Committee votes",
+     "status": "partial",
+     "answer": "A few minutes name who voted against. Not loaded.",
+     "sources": [
+      [
+       "Board committees",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/committees"
+      ]
+     ],
+     "pages": [
+      "committees"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2014",
+        "2026"
+       ]
+      ]
+     ],
+     "state": [
+      "2014",
+      "2026"
+     ],
+     "note": "Most committee summaries name no one. We have loaded none.",
+     "short": "every committee vote",
+     "here": [
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "B7",
+     "name": "The law a measure changes",
+     "status": "unreachable",
+     "answer": "The summaries name the section of the County Code. The Code is on Municode, which refused our program (403).",
+     "sources": [
+      [
+       "County Code",
+       "https://library.municode.com/va/fairfax_county/codes/code_of_ordinances"
+      ]
+     ],
+     "pages": [
+      "laws"
+     ],
+     "access": [
+      "closed",
+      "Municode refuses programs"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ballot questions",
+   "items": [
+    {
+     "id": "Q1",
+     "name": "Ballot questions and results",
+     "status": "partial",
+     "answer": "County bond questions, and their results in the election PDFs. Not loaded.",
+     "sources": [
+      [
+       "Bond questions",
+       "https://www.fairfaxcounty.gov/bond/"
+      ],
+      [
+       "Election results",
+       "https://www.fairfaxcounty.gov/elections/results"
+      ]
+     ],
+     "pages": [
+      "topics"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ],
+     "note": "We have not loaded them.",
+     "short": "every question",
+     "here": [
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "Q3",
+     "name": "Money on ballot questions",
+     "status": "not-found",
+     "answer": "No referendum committee in the state's files of 2020 to 2026 has a Fairfax bond question in its name.",
+     "sources": [
+      [
+       "Campaign finance files",
+       "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+      ]
+     ],
+     "pages": [
+      "money"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Money",
+   "items": [
+    {
+     "id": "M2",
+     "name": "Gifts to campaigns",
+     "status": "partial",
+     "answer": "16,832 itemised gifts, $7.1 million, to 114 committees of 103 candidates. In every one of 1,191 reports our sum equals the total the report states.",
+     "sources": [
+      [
+       "Campaign finance files",
+       "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+      ]
+     ],
+     "pages": [
+      "money",
+      "politicians"
+     ],
+     "provided": [
+      [
+       "bulk",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ],
+     "note": "Gifts too small to be itemised ($1.1 million), goods and services ($2.1 million) and loans ($0.5 million) are in the reports and not in our totals. Most gifts of July to December 2026 are not due until 15 January 2027. A committee for another office, such as Lieutenant Governor, is left out.",
+     "short": [
+      {
+       "text": "gifts too small to itemise, goods and services, and loans"
+      },
+      {
+       "text": "most gifts of July to December 2026, not due until 15 January 2027",
+       "years": [
+        "2026",
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M5",
+     "name": "Campaign spending",
+     "status": "file",
+     "answer": "15,702 payments, $8.4 million. In every one of 1,191 reports our sum equals the total the report states.",
+     "sources": [
+      [
+       "Campaign finance files",
+       "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+      ]
+     ],
+     "pages": [
+      "money",
+      "politicians"
+     ],
+     "provided": [
+      [
+       "bulk",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ]
+    },
+    {
+     "id": "M3",
+     "name": "Gifts to PACs and parties",
+     "status": "partial",
+     "answer": "The gifts of 176 committees that gave to one of ours or were paid by one.",
+     "sources": [
+      [
+       "Campaign finance files",
+       "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+      ]
+     ],
+     "pages": [
+      "money"
+     ],
+     "provided": [
+      [
+       "bulk",
+       [
+        "2000",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ],
+     "note": "A committee that dealt with none of these campaigns is not loaded.",
+     "short": "committees that dealt with none of these campaigns"
+    },
+    {
+     "id": "M7",
+     "name": "Shared IDs for people, donors, campaigns",
+     "status": "partial",
+     "answer": "Each committee has a code. Donors and people have none.",
+     "sources": [
+      [
+       "Campaign finance files",
+       "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+      ]
+     ],
+     "pages": [
+      "money"
+     ],
+     "provided": [
+      [
+       "bulk",
+       [
+        "2012",
+        "2026"
+       ]
+      ]
+     ],
+     "here": [
+      "2020",
+      "2026"
+     ],
+     "state": [
+      "2012",
+      "2026"
+     ],
+     "note": "We join donors by name and ZIP code, so one donor can still stand under two names.",
+     "short": "an ID for each donor and each person"
+    }
+   ]
+  },
+  {
+   "name": "Around the record",
+   "items": [
+    {
+     "id": "R2",
+     "name": "What the three shared officers did",
+     "status": "not-found",
+     "answer": "The Commonwealth's Attorney has a dashboard of case totals that we have not opened. We have not looked for a list for the Sheriff or the Clerk.",
+     "sources": [
+      [
+       "Commonwealth's Attorney",
+       "https://www.fairfaxcounty.gov/commonwealthattorney/"
+      ]
+     ],
+     "pages": [
+      "politicians"
+     ]
+    },
+    {
+     "id": "N1",
+     "name": "Local news",
+     "status": "partial",
+     "answer": "Two local outlets let us read them; three refuse AI agents. No news is loaded yet.",
+     "sources": [
+      [
+       "Annandale Today",
+       "https://annandaletoday.com/robots.txt"
+      ],
+      [
+       "FFXnow",
+       "https://www.ffxnow.com/robots.txt"
+      ]
+     ],
+     "pages": [
+      "politicians",
+      "money"
+     ],
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "note": "Most coverage is in outlets that refuse AI agents, and we have not loaded the rest.",
+     "short": "all news",
+     "here": [
+      "0",
+      "0"
+     ],
+     "unsearched": true
+    },
+    {
+     "id": "N3",
+     "name": "Lobbying filings",
+     "status": "not-found",
+     "answer": "One search found no register of lobbyists for the county.",
+     "sources": [
+      [
+       "Fairfax County",
+       "https://www.fairfaxcounty.gov/"
+      ]
+     ],
+     "pages": [
+      "money",
+      "topics"
+     ]
+    },
+    {
+     "id": "N4",
+     "name": "Budget requests by member",
+     "status": "partial",
+     "answer": "Found for one member only, and not loaded.",
+     "sources": [
+      [
+       "Springfield District",
+       "https://www.fairfaxcounty.gov/springfield/"
+      ]
+     ],
+     "pages": [
+      "politicians"
+     ],
+     "provided": [
+      [
+       "pages",
+       [
+        "2022",
+        "2022"
+       ]
+      ]
+     ],
+     "state": [
+      "2022",
+      "2022"
+     ],
+     "note": "No list for the whole Board was found.",
+     "short": "every request",
+     "here": [
+      "0",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Years and terms",
+   "items": [
+    {
+     "id": "Y1",
+     "name": "Years published",
+     "status": "pages",
+     "answer": "Meeting summaries and election results from 1990; campaign finance files from 1999.",
+     "sources": [
+      [
+       "Board meeting summaries",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries"
+      ],
+      [
+       "Election results",
+       "https://www.fairfaxcounty.gov/elections/results"
+      ],
+      [
+       "Campaign finance files",
+       "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+      ]
+     ]
+    },
+    {
+     "id": "Y6",
+     "name": "Years we loaded",
+     "status": "choice",
+     "answer": "Votes, results and money from January 2020 to December 2026 (chosen by the site's editor, 2026-12-25), and the November 2019 election that filled the seats. Money given before 2020 is not here, which leaves out most of what paid for the 2019 campaigns.",
+     "sources": [
+      [
+       "Board meeting summaries",
+       "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries"
+      ]
+     ]
+    },
+    {
+     "id": "N5",
+     "name": "Terms of use",
+     "status": "pages",
+     "answer": "The county claims copyright and states no rule on reuse. The state publishes its campaign finance files for download.",
+     "sources": [
+      [
+       "Fairfax County",
+       "https://www.fairfaxcounty.gov/"
+      ],
+      [
+       "Campaign finance files",
+       "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "title": "The School Board's votes refuse programs",
+   "items": [
+    "S1"
+   ],
+   "cannot": "How any School Board member votes.",
+   "holder": "Fairfax County Public Schools, on BoardDocs",
+   "whose": "government",
+   "fix": "Let programs read BoardDocs, or publish the minutes as files."
+  },
+  {
+   "title": "The County Code refuses programs",
+   "items": [
+    "B7"
+   ],
+   "cannot": "What the law says now.",
+   "holder": "Municode, for the county",
+   "whose": "government",
+   "fix": "Publish the Code as a file."
+  },
+  {
+   "title": "Nothing here on what three officers did",
+   "items": [
+    "R2"
+   ],
+   "cannot": "What the Commonwealth's Attorney, the Sheriff and the Clerk did with their powers.",
+   "holder": "Each office",
+   "whose": "ours",
+   "fix": "We look further; then a dated list from each office."
+  },
+  {
+   "title": "Lobbying was not found",
+   "items": [
+    "N3"
+   ],
+   "cannot": "Who pressed the Board on a zoning case or an ordinance.",
+   "holder": "None known",
+   "whose": "ours",
+   "fix": "We look further; a county register would settle it."
+  },
+  {
+   "title": "Soil and water directors' votes are not loaded",
+   "items": [
+    "W1"
+   ],
+   "cannot": "How a director voted.",
+   "holder": "Northern Virginia Soil and Water Conservation District",
+   "whose": "ours",
+   "fix": "We load the minutes; a count or names for each vote would let a reading be checked."
+  },
+  {
+   "title": "Who started a measure is not said",
+   "items": [
+    "B3"
+   ],
+   "cannot": "Whether a supervisor, staff or an applicant started it.",
+   "holder": "Clerk to the Board",
+   "whose": "government",
+   "fix": "Name the source on each item."
+  },
+  {
+   "title": "Nothing follows a measure between meetings",
+   "items": [
+    "B8"
+   ],
+   "cannot": "When it was first raised, and each delay.",
+   "holder": "Clerk to the Board",
+   "whose": "government",
+   "fix": "One number for a measure across meetings."
+  },
+  {
+   "title": "The full text is not loaded",
+   "items": [
+    "B6"
+   ],
+   "cannot": "Everything a measure says.",
+   "holder": "Clerk to the Board",
+   "whose": "ours",
+   "fix": "We load the board packages."
+  },
+  {
+   "title": "Committees are not loaded",
+   "items": [
+    "C1",
+    "C3"
+   ],
+   "cannot": "Who sits on a committee, who sat there before, and who backed what in it.",
+   "holder": "The Board's committees",
+   "whose": "ours",
+   "fix": "We load the list; dated lists and votes by name would complete it."
+  },
+  {
+   "title": "Ballot questions are not loaded",
+   "items": [
+    "Q1",
+    "Q3"
+   ],
+   "cannot": "What voters decided on county bonds, and who paid for either side.",
+   "holder": "Fairfax County Office of Elections; Virginia Department of Elections",
+   "whose": "ours",
+   "fix": "We load the questions and their results."
+  },
+  {
+   "title": "Part of the money is left out",
+   "items": [
+    "M2",
+    "M3"
+   ],
+   "cannot": "Small gifts, goods and services, loans, and committees that never dealt with these campaigns.",
+   "holder": "Virginia Department of Elections",
+   "whose": "ours",
+   "fix": "We load the other schedules."
+  },
+  {
+   "title": "No ID for a donor or a person",
+   "items": [
+    "M7"
+   ],
+   "cannot": "Whether two spellings are one donor.",
+   "holder": "Virginia Department of Elections",
+   "whose": "government",
+   "fix": "An ID in the filings."
+  },
+  {
+   "title": "One early primary is not loaded",
+   "items": [
+    "P2"
+   ],
+   "cannot": "Who lost in the June 2019 primary, and both places' votes in 2019 for the shared offices.",
+   "holder": "Fairfax County Office of Elections",
+   "whose": "ours",
+   "fix": "We load the June 2019 file."
+  },
+  {
+   "title": "The first day in office is not given",
+   "items": [
+    "P7"
+   ],
+   "cannot": "The exact day someone elected in a special election began.",
+   "holder": "Clerk to the Board",
+   "whose": "government",
+   "fix": "Give the date on the members page."
+  },
+  {
+   "title": "No news yet",
+   "items": [
+    "N1"
+   ],
+   "cannot": "What was reported about these politicians.",
+   "holder": "The outlets",
+   "whose": "outlets",
+   "fix": "Outlets' own choice; we add the two that let us read them."
+  },
+  {
+   "title": "Budget requests are not listed",
+   "items": [
+    "N4"
+   ],
+   "cannot": "What each member asked for in the budget.",
+   "holder": "Each supervisor",
+   "whose": "government",
+   "fix": "One list for the whole Board."
+  }
+ ],
+ "labels": [],
+ "views": [
+  {
+   "name": "Site",
+   "items": [
+    {
+     "id": "office",
+     "name": "Who is in office",
+     "status": "some",
+     "needs": [
+      "P1"
+     ],
+     "missing": "Exact first days."
+    },
+    {
+     "id": "votes",
+     "name": "Votes, day by day",
+     "status": "some",
+     "needs": [
+      "B5"
+     ],
+     "missing": "The Board only: no School Board or soil and water votes.",
+     "published": [
+      "2000",
+      "2026"
+     ],
+     "loaded": [
+      "2020",
+      "2026"
+     ]
+    },
+    {
+     "id": "money",
+     "name": "Money web",
+     "status": "some",
+     "needs": [
+      "M2",
+      "M5"
+     ],
+     "missing": "Donors' industries and what spending was for: not labelled yet."
+    },
+    {
+     "id": "issues",
+     "name": "Issues",
+     "status": "some",
+     "needs": [
+      "B1"
+     ],
+     "missing": "No measure is placed on an issue yet."
+    },
+    {
+     "id": "committees",
+     "name": "Committees",
+     "status": "not-built",
+     "needs": [
+      "C1"
+     ],
+     "missing": "The list is not loaded."
+    },
+    {
+     "id": "laws",
+     "name": "Laws",
+     "status": "blocked",
+     "needs": [
+      "B7"
+     ],
+     "missing": "The County Code."
+    },
+    {
+     "id": "ballot",
+     "name": "Ballot questions",
+     "status": "not-built",
+     "needs": [
+      "Q1"
+     ],
+     "missing": "The questions are not loaded."
+    }
+   ]
+  }
+ ]
+}

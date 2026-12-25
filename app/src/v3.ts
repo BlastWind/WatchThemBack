@@ -145,14 +145,14 @@ const part = (id: string, ...kids: Parameters<typeof box>): HTMLElement => { con
 async function profile(id: string, tab: string): Promise<View> {
   const seatsRun = await loadSeats(), run = politiciansOf(seatsRun).find(p => p.id === id || (!!p.member && p.member === id)), m = db.member.get(id) || (run && db.member.get(run.member));
   if (!m && !run) return notFound(['No politician with that id. ', link(govHref(), 'Find one in the money web'), '.']);
-  const key = m?.id || run!.id, office = run && statewideNow(seatsRun).get(run.id), votes = m ? await legislator(m) : null;
+  const key = m?.id || run!.id, office = run && statewideNow(seatsRun, bodies().map(b => b.name)).get(run.id), votes = m ? await legislator(m) : null;
   const [job, acts, funds, all, when] = await Promise.all([run ? get<Record<string, OfficeDTO>>('v3-offices').catch((): Record<string, OfficeDTO> => ({})).then((x): OfficeDTO | undefined => x[run.id]) : undefined, run ? actsOf(run.id) : {}, entry<Money>('money', key).catch(() => null), saidOf(key), get<QuartersDTO>('v3-quarters').catch(() => null)]);
   const name = m?.name || run!.name, party = m?.party || run?.party || '', raised = m && !office ? m.raised : funds?.total_raised ?? null, said = all.news, last = run && latest(run);
   const top = m?.top.length ? m.top : (funds?.top_funders || []).slice(0, 6).map((f): [string, string, number] => [f.id, f.name, f.total]);
   const fact = (what: string, value: Kid): HTMLElement => h('div', null, h('dt', null, what), h('dd', { class: 'mono' }, value));
   const col = h('aside', { class: 'pcol' }, m ? face(m, { link: false, large: true }) : h('span', { class: 'face' + ringOf(party), role: 'img', 'aria-label': name }, likeness({ id: key, name }, true)), photoCredit(m || { id: key }),
     h('h1', { tabindex: -1 }, name), h('p', { class: 'lede' }, office || (job?.until && !(m && !m.left) ? 'Former ' + job.office + ', ' + job.since.slice(0, 4) + ' to ' + job.until.slice(0, 4) : m ? (m.left ? 'Former ' + seatOf(m).replace(roleOf(m.body), r => r.toLowerCase()) : seatOf(m)) : upFirst(last!.result) + ': ' + seatName(last!) + ', ' + last!.cycle.slice(0, 4))),
-      office && m ? h('p', { class: 'sub' }, seatOf(m) + ' before that') : null, job && job.until && last && /^lost/.test(last.result) ? h('p', { class: 'sub' }, 'Lost: ' + seatName(last) + ', ' + last.cycle.slice(0, 4)) : null,
+      office && m?.left ? h('p', { class: 'sub' }, seatOf(m) + ' before that') : null, job && job.until && last && /^lost/.test(last.result) ? h('p', { class: 'sub' }, 'Lost: ' + seatName(last) + ', ' + last.cycle.slice(0, 4)) : null,
     h('p', null, h('span', { class: 'pchip' + ringOf(party) }, partyText(party))),
     h('dl', { class: 'facts' }, db.site.period ? fact('Raised, ' + moneyDates(), raised == null ? 'Not found' : usd(raised)) : null, votes?.facts.map(([what, value]) => fact(what, value)),
       job?.acts ? ACTS.map(([kind, what]) => fact('Bills: ' + what.toLowerCase(), num(billsBy(job.acts!, kind).length))) : null, job?.ties ? fact('Tied ' + job.presides + ' votes', num(job.ties.length)) : null), run && raised != null && (office || (m && !m.left)) ? missedNote(missedWin(run, db.site.period!.from)) : null,
@@ -266,11 +266,11 @@ function moneyView(f: Money): Kid {
 /** One card of the list. `m`: their record of votes, for whoever sat in this session. */
 interface Listed { id: string; pid: string; name: string; party: string; /** 'Statewide' for an office everyone votes for. */ seat: Body; line: string; raised: number | null; from: Sources | null; now: Standing; m?: Member }
 const loadSeats = (): Promise<SeatDTO[]> => get<SeatDTO[]>('v3-politicians').catch(() => []);
-const seatName = (r: { office: string; district: string }): string => r.office + (r.district ? ', district ' + r.district : '');
+const seatName = (r: { office: string; district: string }): string => r.office + (r.district ? (/^\d/.test(r.district) ? ', district ' : ', ') + r.district : '');
 const upFirst = (t: string): string => cap(t.replace(/ \(.*/, ''));
 /** Everyone, once: those who sat in the session by their seat, the rest by the election that says most about them. */
 function everyone(seats: SeatDTO[]): Listed[] {
-  const all = politiciansOf(seats), wide = statewideNow(seats), known = new Map(all.filter(p => p.member).map(p => [p.member, p]));
+  const all = politiciansOf(seats), wide = statewideNow(seats, bodies().map(b => b.name)), known = new Map(all.filter(p => p.member).map(p => [p.member, p]));
   const members = db.site.members.map((m): Listed => {
     const p = known.get(m.id), office = p && wide.get(p.id);
     return office ? { id: m.id, pid: p.id, name: m.name, party: m.party, seat: 'Statewide', line: office, raised: p.raised, from: p.from, now: 'office', m }

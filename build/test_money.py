@@ -96,7 +96,7 @@ assert match([row("Bill Doe", stated=False)])[0][0]["evidence"].endswith("office
 assert match([row("Bill Doe"), row("Bill Doe", party="Republican", code="CC-2")])[0] == []  # two parties
 assert match([row("Bill Doe"), row("Bill Doe", d="12", code="CC-2")])[0] == []  # two committees, no shared district
 assert len(match([row("Bill Doe"), row("Bill Doe", d="12")])[0]) == 1  # one committee, two district numbers: one filer
-assert L.match_committees([("H0001", "JJ Doe", "H")], [row("Jas Doe", body="")], {"CC-1": "H0001"})[0][0]["evidence"].startswith("confirmed by the user")
+assert L.match_committees([("H0001", "JJ Doe", "H")], [row("Jas Doe", body="")], {"CC-1": "H0001"})[0][0]["evidence"].startswith("confirmed by a ruling")
 both = L.match_committees([("H0001", "Ann Doe", "H"), ("S0001", "Ann Doe", "S")],
                           [row("Ann Doe"), row("Ann Doe", body="S", d="3", code="CC-2")])[0]
 assert {(x["mid"], x["committee_code"]) for x in both} == {("H0001", "CC-1"), ("S0001", "CC-2")}

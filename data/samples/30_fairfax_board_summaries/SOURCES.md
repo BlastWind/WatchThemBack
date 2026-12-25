@@ -32,3 +32,7 @@ Terms: the site's policy page (https://www.fairfaxcounty.gov/topics/copyright-pr
 | 2026_12-08_Final_Summary.pdf | `2763de9e4b3e460ec9e5fe882729dd87bd50569141c41c1cbba8b440ec8dda0d` |
 | robots.txt | `206e0ddaea169e130cfd56e61c619457c0791492ed1c97d2e264ad9641cd5486` |
 | summaries_index.html | `2f0f8044d8488777baabbdd4e5375c4f0a083521d2a72d4cfca2df12531d2dd8` |
+
+## The loaded meetings
+
+`meetings.csv` lists the 154 summaries of January 2020 to 8 December 2026: date, address, SHA-256. Fetched 2026-12-25 by `governments/us-va-fairfax-county/fetch/board.py`, client name "research-client", at one request a second (the script now allows five; robots.txt sets no delay). No slowdown, no refusal.
