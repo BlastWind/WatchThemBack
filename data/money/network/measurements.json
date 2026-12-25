@@ -115,6 +115,7 @@
  },
  "individuals_given_a_new_id": 0,
  "merges_from_ledger": 1615,
+ "months_loaded": 178,
  "names_flagged_individual_that_read_as_a_committee": {
   "dollars": 19119.62,
   "spellings": 21
@@ -167,7 +168,6 @@
  "schedule_g_check_reports_equal": 2398,
  "schedule_g_check_reports_same_line_count": 2337,
  "single_payments_listed": 1317670,
- "test_filer_reports_left_out": 0,
  "tied_by_exact_name": {
   "dollars": 444081226.95,
   "donor_names": 2983,

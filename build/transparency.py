@@ -5,6 +5,9 @@ import json, re, sqlite3, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / 'build')]
+import government as G  # noqa: E402
+
 HAVE = {'file', 'pages', 'choice'}
 STATUS = HAVE | {'partial', 'not-found', 'unreachable', 'not-recorded', 'not-kept'}
 MISSING = {'not-found', 'unreachable', 'not-recorded', 'not-kept'}
@@ -66,7 +69,7 @@ def count_years(d, gov, db):
     """Put the numbers for each year in place of every `count`, so they follow the data."""
     for p in parts(d):
         if name := p.pop('count', None):
-            rows = db.execute(BY_YEAR[name], (gov.removeprefix('us-'),)).fetchall()
+            rows = db.execute(BY_YEAR[name], (G.PREFIX,)).fetchall()
             p['by'] = {r[0]: round(r[1]) for r in rows}
             if name.startswith('unlabelled'):
                 p['of'] = {r[0]: round(r[2]) for r in rows}
@@ -84,7 +87,7 @@ def write(gov):
     d = json.loads(text)
     if bad := problems(d):
         sys.exit('transparency.json: ' + '; '.join(bad))
-    db = ROOT / 'app/trackva.db'
+    db = G.DB
     if any('count' in p for p in parts(d)):
         count_years(d, gov, sqlite3.connect(f'file:{db}?mode=ro', uri=True))
     to = ROOT / f'app/static/data/{gov}/v3-transparency.json'
@@ -112,4 +115,4 @@ for _v, _bad in ((_view('complete', published=['2023', '2026'], loaded=['2023', 
     assert len(problems(_of([_item('A', 'file')], views=[_v]))) == _bad, _v
 
 if __name__ == '__main__':
-    write(sys.argv[1])
+    write(G.ID)

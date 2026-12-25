@@ -1,8 +1,8 @@
-"""Which local ballot question each campaign group worked on: the groups of data/ballot/us-va/committees.csv against the questions of local.csv.
+"""Which local ballot question each campaign group worked on: the groups of data/ballot/<government>/committees.csv against the questions of local.csv.
 
-  prep    data/ballot/us-va/local_match/: every group that filed since our first local question, for two raters
+  prep    data/ballot/<government>/local_match/: every group that filed since our first local question, for two raters
   final   matches.csv (code, question_id, basis), open.csv, handcheck.csv, summary.json
-Between them: python3 -I raters/run_claude.py data/ballot/us-va/local_match/spec.json 2 haiku
+Between them: python3 -I raters/run_claude.py data/ballot/<government>/local_match/spec.json 2 haiku
 
 A match stands when both raters gave it. decided.csv (code, question_id, reason, basis), where there is one, replaces the raters' answer for a group."""
 import csv, json, sys
@@ -10,10 +10,11 @@ from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(W / "raters"))
+sys.path[:0] = [str(W / "raters"), str(W / "build")]
 import bill_tags as T  # noqa: E402
+import government as G  # noqa: E402
 
-B = W / "data/ballot/us-va"
+B = G.data("ballot")
 M = B / "local_match"
 PROMPT = """# Which ballot question did each campaign group work on?
 

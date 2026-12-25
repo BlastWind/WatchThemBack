@@ -58,7 +58,7 @@ def pair_queue(root):
     items.sort(key=lambda i: i.pop("_sort"))
     return {"order": 2, "title": "One funder or two?",
             "about": "Two raters, with web search, split on these, were both unsure, or agreed on a pair that turns on "
-                     "a rule you have not given. Dollars are what each gave to Virginia legislators, 2024 to 2026. "
+                     "a rule you have not given. Dollars are what each gave to legislators in the years loaded. "
                      "Unanswered pairs stay apart.", "items": items}
 
 
@@ -128,7 +128,7 @@ def rule_queue():
                      "under its PAC's name. The raters read 'nearly all' as 80% in one batch and 85% in the others.",
             "items": [{"id": "rule_pac_share",
                        "lines": [{"k": "Rule", "v": "Show the PAC's name when at least this share of the money came under PAC spellings."},
-                                 {"k": "Example", "v": "Virginia Trial Lawyers PAC is shown as Virginia Trial Lawyers Association unless the PAC's share reaches the line."}],
+                                 {"k": "Example", "v": "State Trial Lawyers PAC is shown as State Trial Lawyers Association unless the PAC's share reaches the line."}],
                        "options": [{"value": "80", "label": "80%"}, {"value": "85", "label": "85%"}, {"value": "90", "label": "90%"},
                                    {"value": "always organisation", "label": "Always the organisation"}]}]}
 

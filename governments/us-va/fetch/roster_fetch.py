@@ -7,7 +7,7 @@ Usage: python3 -I governments/us-va/fetch/roster_fetch.py fetch   download the t
 
 Why: LIS's Members.csv has no district, and campaign filings are a poor stand-in (a committee can keep its pre-2024
 district number, or leave the field blank). The official lists only hold members serving now, so a member who left
-during the session is not on them; build_db.py falls back to the filings for those, with a guard.
+during the session is not on them; load_votes.py falls back to the filings for those, with a guard.
 One request a second, redirects refused, generic client name. The pages are untrusted data: parsed, never run.
 """
 import csv, html, re, sys, time, urllib.request

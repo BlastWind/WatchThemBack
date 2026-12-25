@@ -4,7 +4,7 @@
               - every cross-subject pair from the overlap review that either rater of 2026-12-19 called overlap or
                 same and that was not merged (read through merges);
               - every pair of topics sharing a subject that share at least two bills placed as main.
-              Needs the app database (app/trackva.db) for subjects and bills.
+              Needs the app database (app/<government>.db) for subjects and bills.
   apply       after raters/raters.py final: add the agreed "narrower" rulings to the ledger, as long as the tree
               stays a tree (one parent, no loop, at most three levels). Agreed pairs that would break it, and
               agreed "same", go to the user in tree/for_the_user.csv.
@@ -15,7 +15,8 @@ import csv, sqlite3, sys
 from itertools import combinations
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path[:0] = [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parents[1] / 'build')]
+import government as G  # noqa: E402
 import ledger as LG  # noqa: E402
 
 REVIEW = "data/axes/session2026/review"
@@ -41,7 +42,7 @@ def candidates(root):
             a, b = sorted((to(x["topic_1"]), to(x["topic_2"])))
             if a != b:
                 why.setdefault((a, b), f"overlap review {p}")
-    con = sqlite3.connect(root / "app/trackva.db")
+    con = sqlite3.connect(G.DB)
     topics = {r[0]: r for r in con.execute("SELECT id, question, end_a, end_b FROM topic")}
     subs = {}
     for t, s in con.execute("SELECT topic_id, subject_id FROM topic_subject"):
@@ -74,7 +75,7 @@ def candidates(root):
 def apply(root):
     T = root / REVIEW / "tree"
     rows = LG.load(LG.path(root))
-    live = {r[0] for r in sqlite3.connect(root / "app/trackva.db").execute("SELECT id FROM topic")}
+    live = {r[0] for r in sqlite3.connect(G.DB).execute("SELECT id FROM topic")}
     add, hold = [], []
     for r in read(T / "agreed.csv"):
         a, b = r["pair"].split("|")

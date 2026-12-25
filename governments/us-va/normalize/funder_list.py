@@ -6,7 +6,7 @@ out: their kind is known and their industry is party-candidate. Leads, for a rat
   address of each record's own page;
 - va_committee and va_donors: when the funder files its own Virginia reports, its committee code and the five largest
   givers to it in those reports (name, employer or business, dollars). Public filings; no address is copied.
-Run with python3 -I after build_money.py (it reads app/trackva.db and the raw files, which are untrusted data).
+Run with python3 -I after build_money.py (it reads app/us-va.db and the raw files, which are untrusted data).
 """
 import csv, glob, sqlite3, sys
 from collections import Counter, defaultdict
@@ -54,7 +54,7 @@ def va_donors(names):
 
 
 def main():
-    con = sqlite3.connect(W / "app/trackva.db")
+    con = sqlite3.connect(W / "app/us-va.db")
     rows = con.execute("""SELECT f.id, f.kind, f.detail, SUM(c.amount), COUNT(*) FROM funder f JOIN contribution c ON c.funder_id = f.id
         WHERE f.kind = 'business or organisation' OR (f.kind = 'political committee' AND f.detail = 'PAC') GROUP BY f.id""").fetchall()
     name = dict(con.execute("SELECT id, name FROM names WHERE kind = 'funder' AND (valid_to IS NULL OR valid_to = '')"))

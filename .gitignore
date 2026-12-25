@@ -9,13 +9,13 @@ data/samples/**/raw/
 *.zip
 # Verbatim subset of an original LIS vote file.
 data/samples/03_committee_votes/2024_committee_and_subcommittee_roll_calls.csv
-# Member votes derived from original LIS vote files (governments/us-va/normalize/build_axes_energy.py regenerates them).
+# Member votes derived from original LIS vote files (scripts/build_axes_energy.py regenerates them).
 data/axes/**/20[0-9][0-9]_csv/
 # Working pieces from axis tests: batch copies of LIS summaries and made-up labels.
 data/axes/**/work/
-# Built by governments/us-va/normalize/build_db.py from the LIS bulk files.
-app/trackva.db
-# Built by governments/us-va/normalize/build_db.py (page data derived from the LIS files) and by npm (compiled TypeScript, packages).
+# Each government's database, built by build/build_all.py from its raw files.
+app/*.db
+# Built by build/build_all.py (page data) and by npm (compiled TypeScript, packages).
 app/static/data/
 app/static/app.js
 app/decide/decide_page.js
@@ -36,14 +36,21 @@ app/data.tar.gz
 app/snapshots/
 # individual donors' id register: names with ZIP codes (build_money.py assign_ids)
 data/money/private/
+data/money/us-*/private/
+# The questions build_network.py writes for the decision page: made again by every build.
+data/money/network/questions.json
+data/money/us-*/network/questions.json
 # Evidence runs (raters/pages.py, raters/evidence.py): saved page text is other people's writing; the evidence files repeat it. The index of pages is kept.
 data/evidence/*/pages/text/
 data/evidence/*/*/*/evidence/
 data/money/industry/*/rate/evidence/
+data/money/us-*/industry/*/rate/evidence/
 data/evidence/*/*/pages*/text/
-# Joining names (governments/us-va/normalize/join_names.py): the raters' inputs repeat passages of web pages; `items` and raters.py prep make them again.
+# Joining names (raters/join_names.py): the raters' inputs repeat passages of web pages; `items` and raters.py prep make them again.
 data/money/join_names/items.csv
 data/money/join_names/work/
+data/money/us-*/join_names/items.csv
+data/money/us-*/join_names/work/
 
 # Pictures found on the web (governments/us-va/fetch/pictures.py): they belong to others. The lists of what and from where are kept.
 data/pictures/*/files/
@@ -58,6 +65,7 @@ data/samples/15_budget_requests/raw/
 # Raw web search results from the donor label runs: snippets carry street addresses and phone numbers.
 data/money/industry/again_2026-12-24/searches.jsonl
 data/money/industry/ninety_2026-12-24/searches.jsonl
+data/money/us-*/**/searches.jsonl
 # Local tools and downloads
 /.claude/
 /Claude.dmg

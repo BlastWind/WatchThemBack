@@ -1,0 +1,232 @@
+"""What industry each donor openly belongs to, for any government (AGENTS.md, "Label a group by what it openly is"). The same loop each time:
+
+    python3 -I raters/industries.py <government> <step> <name of this run, such as first_2027-01-10>
+
+  registered  registered.csv: committees the register itself lists as a party's or a candidate's. By rule, no rater
+  items       items.csv: the MOST largest donors with no label (people left out), and work/queries.csv, one or two searches for each
+  urls        work/urls.csv: the pages to open. raters/pages.py, then this again, until it says "0 not tried" (four rounds at most)
+  evidence    rate/evidence/<donor>.txt from the pages opened, rate/input.csv, method/spec.json. Then raters.py prep, run_claude.py, raters.py final
+  final       labels.csv: applied only where both raters agree and a quote is word for word on a page we opened; the rest listed, and splits put on the decision page.
+              Read the applied ones: a page can be about another group of the same name. decided.csv (funder_id, industry or blank, source, quote or why, decided_by)
+              takes a label off or settles a split, and still needs a quote from a page we opened
+  publish     assignments.csv, what the build reads: every run's labels, a donor another government already labelled, the register, and last the business stated in
+              the filings (raters/declared_business.py)
+
+Between items and final:
+    HOUND="$(uv tool dir)/hound-mcp/bin/python"; RUN=<the run's folder>
+    "$HOUND" -I raters/search.py $RUN/work/queries.csv $RUN/searches.jsonl
+    "$HOUND" -I raters/pages.py $RUN/work/urls.csv <data/evidence/<government>/pages>
+    python3 -I raters/raters.py prep $RUN/method/spec.json . && python3 -I raters/run_claude.py $RUN/method/spec.json 6 haiku && python3 -I raters/raters.py final $RUN/method/spec.json .
+Run after build_money.py and build_network.py; after publish run them again. shortcut: Virginia's own assignments.csv is still made by
+governments/us-va/normalize/funder_industries.py, which also reads its older runs; move it here when those are judged again."""
+import json, re, sqlite3, sys
+from collections import Counter
+from pathlib import Path
+
+W = Path(__file__).resolve().parents[1]
+sys.dont_write_bytecode = True
+sys.path[:0] = [str(W / "raters"), str(W / "build")]
+import evidence as E  # noqa: E402
+import government as G  # noqa: E402
+from raters import read, write  # noqa: E402
+from verify import page_text, quote_found  # noqa: E402
+
+RUN = sys.argv[2] if len(sys.argv) > 2 else ""
+I, PAGES = G.data("money") / "industry", G.data("evidence") / "pages"
+D = I / RUN
+MOST, TWICE = 400, 200_000  # donors judged in a run; dollars above which a donor gets a second search
+SPEC = {"kind": "funders", "out": str(D.relative_to(W)), "searches": f"{D.relative_to(W)}/searches.jsonl", "pages": str(PAGES.relative_to(W)), "lead_pages": 3, "pages_per_search": 2, "skip": []}
+KINDS = ["business", "association", "union", "cause group", "party or candidate group", "government", "other", "unclear"]
+COLS = ["funder_id", "industry", "kind", "behind", "decided_by", "basis", "source"]
+WORDS = re.compile(r"\b(inc|llc|lp|corp|corporation|incorporated|pac|political action committee|the)\b\.?|[,.]", re.I)
+FIRM = re.compile(r"(\s+(co|company|companies|pllc|pc|ltd|pa|plc))+$", re.I)
+LONG = {"dist": "distributing", "assn": "association", "assoc": "association", "mgmt": "management", "dev": "development", "med": "medical", "ctr": "center", "natl": "national", "intl": "international", "svcs": "services"}
+
+
+def spelled(name):
+    """A name as a page would write it: no legal form, common abbreviations written out."""
+    plain = FIRM.sub("", " ".join(WORDS.sub(" ", name).split()))
+    return " ".join("District" if w.lower() == "dist" and "council" in plain.lower() else LONG[w.lower()].capitalize() if w.lower() in LONG else w for w in plain.split())
+
+
+assert spelled("Virginia Eagle Dist. Co.") == "Virginia Eagle Distributing" and spelled("Laborers Dist. Council Trust 2") == "Laborers District Council Trust 2"
+
+
+def givers(con):
+    """[(donor id, dollars to politicians, a name)] of every donor that is not a person, largest first."""
+    return con.execute("""SELECT g.funder_id, sum(g.amount), coalesce((SELECT name FROM network_node n WHERE n.funder_id = g.funder_id AND n.id = g.funder_id), (SELECT name FROM network_node n WHERE n.funder_id = g.funder_id), f.id)
+        FROM contribution g JOIN funder f ON f.id = g.funder_id WHERE f.kind <> 'individual' GROUP BY 1 ORDER BY 2 DESC, 1""").fetchall()
+
+
+def register(con):
+    """{donor id: (code, type)} of donors that are committees with a registration number, when every one of theirs is a party's, a candidate's or an inaugural's."""
+    held = {}
+    for f, code, t in con.execute("SELECT funder_id, code, ctype FROM network_node WHERE kind = 'committee' AND code <> '' AND funder_id <> '' ORDER BY code"):
+        held.setdefault(f, []).append((code, t))
+    return {f: rows[-1] for f, rows in held.items() if {t for _, t in rows} <= {"party", "candidate", "inaugural"}}
+
+
+def database():
+    return sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)
+
+
+def registered():
+    con = database()
+    reg = register(con)
+    rows = [{"funder_id": k, "name": n, "code": reg[k][0], "type": reg[k][1], "dollars": round(x)} for k, x, n in givers(con) if k in reg]
+    write(D / "registered.csv", ["funder_id", "name", "code", "type", "dollars"], rows)
+    print(len(rows), "labelled by the register,", sum(r["dollars"] for r in rows), "dollars")
+
+
+def items():
+    con = database()
+    has = {*published(), *register(con)}
+    tried = {r["funder_id"] for f in I.glob("*/labels.csv") if f.parent != D for r in read(f)}
+    rows, asked = [], []
+    for k, x, name in [g for g in givers(con) if g[0] not in has][:MOST]:
+        full = spelled(name)
+        terms = "|".join(dict.fromkeys(t for t in (" ".join(WORDS.sub(" ", name).split()), full) if t))
+        rows.append({"id": k, "name": name, "what": f"gave to campaigns in {G.NAMES['place']}", "terms": terms, "why": "tried before with no clear answer" if k in tried else "never judged"})
+        asked += [{"entity": k, "blank": "who", "query": q, "terms": terms} for q in (f"what is {full} {G.NAMES['place']} political donor", f"{full} about")[:2 if x >= TWICE else 1]]
+    write(D / "items.csv", ["id", "name", "what", "terms", "why"], rows)
+    write(D / "work/queries.csv", E.QUERY_COLS, asked)
+    (D / "leads.json").write_text(json.dumps({r["id"]: {"urls": []} for r in rows}, indent=1))
+    print(len(rows), "donors:", dict(Counter(r["why"] for r in rows)), "|", len(asked), "searches")
+
+
+def pages(run, k):
+    return E.picks_for(run, k, run.leads[k]["urls"])
+
+
+def urls():
+    run = E.Run(SPEC, None)
+    todo = [{"entity": k, "url": u} for k in run.items for u in pages(run, k) if u not in run.index]
+    write(D / "work/urls.csv", ["entity", "url"], todo)
+    print(len(todo), "not tried")
+
+
+def evidence():
+    run, rows = E.Run(SPEC, None), []
+    for k, i in run.items.items():
+        ok = [u for u in pages(run, k) if page_text(u, run.index, PAGES)]  # a page read on another machine is in the index without its text
+        mine = [u for u in ok if E.names_it({"title": page_text(u, run.index, PAGES), "snippet": "", "url": u}, "|".join(run.terms(k)))][:5]
+        seen = {r["url"]: r for x in run.by_entity[k] for r in x["results"] if r["url"] not in mine}
+        text = "\n".join([f"NAME IN THE FILINGS: {i['name']}", "", "### PAGES WE OPENED", *[E.show_page(run, u, run.terms(k), 5000) for u in mine], "",
+                          "### SEARCH PREVIEWS ONLY: leads, never a source", *[f"- {r['title']} | {r['url']} | {r['snippet'][:240]}" for r in list(seen.values())[:10]]])
+        p = D / f"rate/evidence/{k}.txt"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text + "\n", encoding="utf-8")
+        rows.append({"id": k, "name": i["name"], "evidence": str(p), "pages": len(mine)})
+    write(D / "rate/input.csv", ["id", "name", "evidence"], rows)
+    method = D / "method/rater_prompt.md"
+    if not method.exists():
+        method.parent.mkdir(parents=True, exist_ok=True)
+        method.write_text((W / "raters/prompts/industries.md").read_text().replace("{place}", G.NAMES["place"]))
+    of = lambda p: str(p.relative_to(W))
+    (D / "method/spec.json").write_text(json.dumps({"name": f"{G.ID}-{RUN}", "input": of(D / "rate/input.csv"), "id": "id", "show": ["name", "evidence"], "prompt": of(method), "raters": 2, "batches": max(1, -(-len(rows) // 8)),
+        "fields": {"industry": [*labels(), "unclear"], "kind": KINDS}, "agree_on": ["industry"], "free": ["what", "source", "quote"], "out": of(D / "rate"), "tools": "Read,Write"}, indent=1))
+    print(len(rows), "donors;", sum(not r["pages"] for r in rows), "with no page we could open. Next: raters.py on", of(D / "method/spec.json"))
+
+
+def labels():
+    """{id: name} of the shared list's industries in force."""
+    return {i["id"]: i["name"] for i in json.loads(E.REGISTRY.read_text())["industries"] if i["status"] != "merged"}
+
+
+def proof(r, index):
+    """(address, quote) of the first rater whose quote is in a page we opened, else None."""
+    for n in "12":
+        u, q = r[f"r{n}_source"].strip(), r[f"r{n}_quote"]
+        text = page_text(u, index, PAGES)
+        if text and not quote_found(q, text):
+            return u, q
+    return None
+
+
+def fate(r, found):
+    if r["r1_industry"] != r["r2_industry"]:
+        return "split"
+    return "unclear" if r["r1_industry"] == "unclear" else "applied" if found else "no page"
+
+
+assert fate({"r1_industry": "guns", "r2_industry": "guns"}, None) == "no page" and fate({"r1_industry": "guns", "r2_industry": "health"}, ("u", "q")) == "split"
+assert fate({"r1_industry": "unclear", "r2_industry": "unclear"}, None) == "unclear" and fate({"r1_industry": "guns", "r2_industry": "guns"}, ("u", "q")) == "applied"
+
+
+def ruled(rows, answers):
+    """The user's answers over the raters', "face_<donor>": an industry, or "unclear", which takes the label away."""
+    for r in rows:
+        if v := answers.get(f"face_{r['funder_id']}", {}).get("value"):
+            r |= {"status": "unclear" if v == "unclear" else "applied", "industry": "" if v == "unclear" else v, "decided_by": "the user"}
+    return rows
+
+
+assert ruled([{"funder_id": "a", "status": "split"}], {"face_a": {"value": "guns"}})[0] == {"funder_id": "a", "status": "applied", "industry": "guns", "decided_by": "the user"}
+
+
+def final():
+    index, asked = E.read_index(PAGES), {r["id"]: r for r in read(D / "items.csv")}
+    rows = []
+    for r in read(D / "rate/agreed.csv") + read(D / "rate/disagreements.csv"):
+        found = proof(r, index)
+        s = fate(r, found)
+        rows.append({"funder_id": r["id"], "name": asked[r["id"]]["name"], "status": s, "industry": r["r1_industry"] if s == "applied" else "", "kind": r["r1_kind"] if r["r1_kind"] == r["r2_kind"] else "",
+                     "what": r["r1_what"], "source": found[0] if found else "", "quote": found[1] if found else "", "r1_industry": r["r1_industry"], "r2_industry": r["r2_industry"], "r2_what": r["r2_what"],
+                     "your_judgment": "", "decided_by": "two raters agreeing" if s == "applied" else ""})
+    by_hand = {r["funder_id"]: r for r in (read(D / "decided.csv") if (D / "decided.csv").exists() else [])}
+    for r in rows:
+        if c := by_hand.get(r["funder_id"]):
+            assert not c["industry"] or not quote_found(c["quote"], page_text(c["source"], index, PAGES)), f"quote not on the page: {r['name']}"
+            r |= {"status": "applied" if c["industry"] else "taken off: " + c["quote"]} | {k: c[k] for k in ("industry", "source", "quote", "decided_by")}
+    answers = D / "decide/answers.json"
+    ruled(rows, json.loads(answers.read_text()) if answers.exists() else {})
+    write(D / "labels.csv", list(rows[0]), rows)
+    name = {**labels(), "unclear": "Unclear"}
+    ask = [r for r in rows if r["status"] == "split" or r["status"] == "no page"]
+    if not answers.exists():  # once answered, the questions stay as they were asked
+        q = D / "decide/queues/1-industries.json"
+        q.parent.mkdir(parents=True, exist_ok=True)
+        q.write_text(json.dumps({"order": 1, "title": "What some donors openly are", "stack": True, "about": "What each group openly is, not who funds it. Two raters split, or had no page to show. Unanswered ones show no industry.", "items": [
+            {"id": f"face_{r['funder_id']}", "lines": [{"k": "Group", "v": r["name"]}, {"k": "Rater 1", "v": name[r["r1_industry"]], "num": r["what"]}, {"k": "Rater 2", "v": name[r["r2_industry"]], "num": r["r2_what"]},
+                {"k": "Page", "v": r["quote"] or "no page that settles it"} | ({"url": r["source"]} if r["source"] else {})],
+             "options": [{"value": x, "label": name[x]} for x in dict.fromkeys([r["r1_industry"], r["r2_industry"], "unclear"])]} for r in ask]}, indent=1, ensure_ascii=False))
+    print(dict(Counter(r["status"] for r in rows)), "|", len(ask), "for the user, in", (D / "decide").relative_to(W))
+
+
+def published():
+    """{donor id: its row of assignments.csv}. The first that has a label gives it: this government's runs, newest first; another government's; the register; the filings."""
+    out = {}
+    for f in sorted(I.glob("*/labels.csv"), key=lambda f: f.parent.name[-10:], reverse=True):
+        for r in read(f):
+            if r["status"] == "applied":
+                out.setdefault(r["funder_id"], {**{c: r.get(c, "") for c in COLS}, "behind": r["what"], "basis": str(f.relative_to(W))})
+    for g in G.HELD:  # a donor's id is the same in every government, and so is what it openly is
+        f = G.data("money", g) / "industry/assignments.csv"
+        for r in read(f) if g != G.ID and f.exists() else []:
+            if not r["decided_by"].startswith("by rule"):
+                out.setdefault(r["funder_id"], r | {"basis": str(f.relative_to(W))})
+    for f in I.glob("*/registered.csv"):
+        for r in read(f):
+            what = {"party": "A party's committee", "inaugural": "An inaugural committee"}.get(r["type"], "A candidate's committee")
+            out.setdefault(r["funder_id"], dict(zip(COLS, (r["funder_id"], "party-candidate", "party or candidate group", f"{what}, registered as {r['code']}", "by rule: the register of committees", str(f.relative_to(W)), G.NAMES["money"]["gifts"]))))
+    return out
+
+
+def publish():
+    out = published()
+    left_open = {r["funder_id"] for f in I.glob("*/labels.csv") for r in read(f) if r["status"] == "unclear" and r["decided_by"] == "the user"}
+    for f in I.glob("*/declared.csv"):
+        for r in read(f):
+            if r["funder_id"] not in left_open:
+                out.setdefault(r["funder_id"], dict(zip(COLS, (r["funder_id"], r["industry"], "", "", "by rule: the business stated in the filings", str(f.relative_to(W)), G.NAMES["money"]["gifts"]))))
+    write(I / "assignments.csv", COLS, list(out.values()))
+    print(len(out), "labels:", dict(Counter(r["decided_by"] for r in out.values())))
+
+
+if __name__ == "__main__":
+    own = G.HOME / "normalize/funder_industries.py"
+    if sys.argv[1] == "publish" and own.exists():
+        raise SystemExit(f"this government's labels are published by {own.relative_to(W)}")
+    if sys.argv[1] != "publish" and not re.search(r"\d{4}-\d\d-\d\d$", RUN):
+        raise SystemExit("give the run a name that ends with its date, such as first_2027-01-10: the newest run's label is the one in force")
+    {"registered": registered, "items": items, "urls": urls, "evidence": evidence, "final": final, "publish": publish}[sys.argv[1]]()

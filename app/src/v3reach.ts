@@ -1,6 +1,6 @@
 // Two ways into the bills beside topics: the direction a bill moves in (more rules on businesses, more disclosure), and the section of the law it changed.
 // A direction is put on a topic, never on a single bill, so a bill always shows it under the topic it came through. Data: build/views.py.
-import { billName, billRow, box, cap, db, entry, ENOUGH, facts, filterBox, fold, get, govHref, h, icon, label, leanKey, link, median, memberHref, num, out, pageHead, pct, plural, seg, share, shares, sourceTopics, sourceVotes, spectrum, title, billHref, topicHref, track,
+import { bodyShown, bodySwitch, billName, billRow, box, cap, db, entry, ENOUGH, facts, filterBox, fold, get, govHref, h, icon, label, leanKey, link, median, memberHref, num, out, pageHead, pct, plural, seg, share, shares, sourceTopics, sourceVotes, spectrum, title, billHref, topicHref, track,
   type BillRow, type Body, type Dir, type Kid, type Member, type View } from './v3lib.js';
 import { billsOn, SIDES, toward, votesToward, type BillKey, type FinalVotesDTO, type Placed, type Side } from './v3sums.js';
 
@@ -25,10 +25,11 @@ export const topicTags = async (topic: string): Promise<Record<'A' | 'B', HTMLEl
 /** The directions a bill moves in, by way of its topics. */
 export const billTags = async (bill: BillKey): Promise<HTMLElement[]> => (await tagsBy(p => SIDES.find(s => toward(p, s).includes(bill)) ?? null)).map(tag);
 
-let chamber: Body = 'House';
-/** A box whose content is one chamber's, with the switch between the two. */
+let chamber: Body = '';
+/** A box whose content is one voting body's, with the switch between them. */
 function byChamber(heading: Kid, draw: (body: Body) => Kid): HTMLElement {
-  const el = h('div', { class: 'swap' }), show = (): void => el.replaceChildren(box([h('b', null, heading), seg('Chamber', [['House', 'House'], ['Senate', 'Senate']], chamber, v => { chamber = v; show(); })], draw(chamber)));
+  chamber = bodyShown(chamber);
+  const el = h('div', { class: 'swap' }), show = (): void => el.replaceChildren(box([h('b', null, heading), bodySwitch(chamber, v => { chamber = v; show(); })], draw(chamber)));
   show();
   return el;
 }

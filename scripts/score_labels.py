@@ -3,7 +3,7 @@
 Run: python3 -I scripts/score_labels.py PARTB_DIR HANDCHECK_OUT.csv LABELS.csv [LABELS2.csv ...]
 
 PARTB_DIR holds blind/<topic>_bills.csv, blind/<topic>_proposition.txt, keys/<topic>_key.csv and
-keys/<topic>_rows.csv (written by governments/us-va/normalize/build_partB.py). Each labels CSV has columns row_id, label
+keys/<topic>_rows.csv (written by scripts/build_partB.py). Each labels CSV has columns row_id, label
 (pro, anti or unrelated), reason; row ids are unique across topics, so the files may be given in any order.
 
 Prints per topic: agreement on non-excluded scorecard judgments (companion bills count once; a companion

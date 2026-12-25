@@ -3,7 +3,7 @@
 funder merges, shown names): they live in data/ledger/ and the registries, so a snapshot can be rebuilt under later
 rulings. No original source file is included, and no street address, ZIP, phone or email.
 
-  make    <government> <date>   app/trackva.db -> app/snapshots/<government>-<date>/ (tables as .csv.gz, manifest.json)
+  make    <government> <date>   app/<government>.db -> app/snapshots/<government>-<date>/ (tables as .csv.gz, manifest.json)
   publish <government> <date>   upload it as the GitHub release snapshot-<government>-<date> (never overwritten) and
                                 add it to catalog.json. Publishing is the user's step.
 
@@ -13,12 +13,19 @@ import csv, gzip, hashlib, io, json, re, sqlite3, subprocess, sys, tarfile
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
-DB = W / "app/trackva.db"
+sys.path.insert(0, str(W / "build"))
+import government as G  # noqa: E402
+
+DB = G.DB
 OUT = W / "app/snapshots"
 # Table -> the query that exports it. The record only: no table here is made from a ruling.
 TABLES = {
-    "member": "SELECT id, jurisdiction, body, lis_id, name_raw, party, district, party_source_raw, seat_source FROM member",
+    "member": "SELECT id, jurisdiction, body, source_id, name_raw, party, district, party_source_raw, seat_source FROM member",
+    "session": "SELECT * FROM session",
     "bill": "SELECT * FROM bill",
+    "bill_history": "SELECT * FROM bill_history",
+    "honor": "SELECT * FROM honor",
+    "office_term": "SELECT * FROM office_term",
     "outcome": "SELECT * FROM outcome",
     "roll_call": "SELECT * FROM roll_call",
     "vote": "SELECT * FROM member_vote",
@@ -45,17 +52,6 @@ TABLES = {
     "news_mention": "SELECT * FROM news_mention",
 }
 PRIVATE = re.compile(r"zip|address|phone|email|city|street", re.I)
-# Tables that may legitimately have 0 rows (2026 bills have no Code-section links published yet).
-ALLOW_EMPTY = {"bill_law"}
-RAW = {  # the raw files the database was built from, by checksum only (never published)
-    "us-va": ["data/samples/14_lis_sessions/*/*.csv", "data/samples/01_contributions/raw/20*_*/*.csv",
-              "data/samples/11_results/raw/*.json"],
-}
-TERMS = {"us-va": "Facts from Virginia's Legislative Information System (copies and a public database approved; the "
-                  "original files are not redistributed), the Department of Elections campaign finance files and official results (public). "
-                  "Matching and labels made by this project: CC BY 4.0. See governments/us-va/record.md."}
-
-
 def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -71,7 +67,7 @@ def make(gov, date):
         cols = [c[0] for c in cur.description]
         assert not [c for c in cols if PRIVATE.search(c)], (name, cols)
         rows = cur.fetchall()
-        assert rows or name in ALLOW_EMPTY, f"{name} is empty"
+        assert rows or name in G.CONFIG["may_be_empty"], f"{name} is empty"
         buf = io.StringIO()
         w = csv.writer(buf, lineterminator="\n")
         w.writerow(cols)
@@ -79,9 +75,9 @@ def make(gov, date):
         data = gzip.compress(buf.getvalue().encode("utf-8"), mtime=0)  # mtime 0: the same tables give the same bytes
         (folder / f"{name}.csv.gz").write_bytes(data)
         tables[name] = {"file": f"{name}.csv.gz", "rows": len(rows), "columns": cols, "sha256": sha256(data)}
-    raw = {str(p.relative_to(W)): sha256(p.read_bytes()) for pattern in RAW[gov] for p in sorted(W.glob(pattern))}
+    raw = {str(p.relative_to(W)): sha256(p.read_bytes()) for pattern in G.CONFIG["raw"] for p in sorted(W.glob(pattern))}
     commit = subprocess.run(["git", "rev-parse", "HEAD"], cwd=W, capture_output=True, text=True).stdout.strip()
-    manifest = {"government": gov, "date": date, "git_commit": commit, "terms": TERMS[gov],
+    manifest = {"government": gov, "date": date, "git_commit": commit, "terms": G.CONFIG["terms"],
                 "meta": dict(con.execute("SELECT key, value FROM meta")), "tables": tables,
                 "raw_files_sha256": raw, "left_out": "rulings: topics, bill placements, directions, funder merges, shown names (data/ledger/, data/registry/)"}
     (folder / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
@@ -107,4 +103,4 @@ def publish(gov, date):
 
 
 if __name__ == "__main__":
-    {"make": make, "publish": publish}[sys.argv[1]](*sys.argv[2:4])
+    {"make": make, "publish": publish}[sys.argv[1]](G.ID, sys.argv[2])

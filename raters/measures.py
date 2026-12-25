@@ -4,7 +4,7 @@
   third    third/: the ones on which both named an issue and did not agree, for a third rater
   final    placements.csv, routine.csv, subjects.csv, open.csv, handcheck.csv, summary.json
 Between them: python3 -I raters/run_claude.py data/axes/measures/<place|subjects|third>/spec.json 6 haiku
-With "local" after it, each does the same in data/axes/measures/local/ for the local ballot questions (data/ballot/us-va/local.csv).
+With "local" after it, each does the same in measures/local/ for the local ballot questions (data/ballot/<government>/local.csv).
 
 prep reads the orders' own words, which are not in the repository: python3 -I raters/measures.py prep <folder that holds data/samples/16_office_acts>"""
 import collections, csv, json, random, re, runpy, sys
@@ -12,32 +12,32 @@ from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
 sys.dont_write_bytecode = True
-sys.path[:0] = [str(W / "raters"), str(W / "governments/us-va/normalize")]
+sys.path[:0] = [str(W / "raters"), str(W / "build")]
 import bill_tags as T  # noqa: E402
-import new_topics as N  # noqa: E402
-import place_bills as P  # noqa: E402
+import file_bills as F  # noqa: E402
+import government as G  # noqa: E402
 
 LOCAL = "local" in sys.argv[2:]
-METHOD = W / "data/axes/measures"
+METHOD = G.data("axes") / "measures"
 M = METHOD / "local" if LOCAL else METHOD
-KINDS = {"emergency", "duties", "appointment", "honor", "study", "procedure", "budget", "charter", "one-person", "wording"}
+KINDS = F.KINDS - {"statement"}
 
 
 def order_id(r):
     """us-va-order-northam-eo-84-2022-01-10: a governor's numbers start again, and an amended order keeps its number, so the day is part of it."""
-    return f"us-va-order-{r['governor'].split()[-1].lower()}-{'eo' if r['kind'] == 'executive order' else 'ed'}-{r['number']}-{r['date']}"
+    return f"{G.ID}-order-{r['governor'].split()[-1].lower()}-{'eo' if r['kind'] == 'executive order' else 'ed'}-{r['number']}-{r['date']}"
 
 
 def items():
-    rows = T.read(W / "data/offices/us-va/acts/orders.csv")
+    rows = T.read(G.data("offices") / "acts/orders.csv")
     ids = [order_id(r) for r in rows]
     assert len(set(ids)) == len(ids), [i for i, n in collections.Counter(ids).items() if n > 1]
     return rows, ids
 
 
 def unplaced_questions():
-    on = {r["question_id"] for p in ("amendments", "ballot_2", "decided") for r in T.read(W / f"data/axes/{p}/ballot.csv")}
-    return [r for r in T.read(W / "data/ballot/us-va/questions.csv") if r["id"] not in on]
+    on = {r["question_id"] for r in G.read_all(G.rulings("ballot"))}
+    return [r for r in T.read(G.data("ballot") / "questions.csv") if r["id"] not in on]
 
 
 def opening(text):
@@ -49,7 +49,7 @@ def opening(text):
 
 def orders():
     home = Path(sys.argv[2]).resolve()
-    acts = runpy.run_path(str(home / "governments/us-va/normalize/office_acts.py"), run_name="acts")
+    acts = runpy.run_path(str(home / f"governments/{G.ID}/normalize/office_acts.py"), run_name="acts")
     kept = lambda u: re.sub(r"(web\.archive\.org/web/\d+)/", r"\1id_/", u)
     rows, ids = items()
     out = [{"item": i, "title": f"{r['kind'].capitalize()}: {r['title']}", "summary": opening(acts["pdf_text"](kept(r["url"])) or acts["pdf_text"](r["url"]))} for r, i in zip(rows, ids)]
@@ -59,7 +59,7 @@ def orders():
 
 
 def local():
-    return [{"item": r["id"], "title": f"Question put to the voters of {r['place']}: {r['title']}", "summary": r["question_text"][:900]} for r in T.read(W / "data/ballot/us-va/local.csv")]
+    return [{"item": r["id"], "title": f"Question put to the voters of {r['place']}: {r['title']}", "summary": r["question_text"][:900]} for r in T.read(G.data("ballot") / "local.csv")]
 
 
 def prep():
@@ -69,21 +69,20 @@ def prep():
             (M / run / "method").mkdir(parents=True, exist_ok=True)
             (M / run / "method/rater_prompt.md").write_text((METHOD / run / "method/rater_prompt.md").read_text())
     random.Random(T.SEED).shuffle(out)
-    N.batches(M / "place", out, 43, "executive orders and ballot questions on the issues")
+    T.batches(M / "place", out, 43, "executive orders and ballot questions on the issues", F.topic_files(M / "place/work"), prompt="place")
     subjects = M / "subjects/work/subjects.txt"
     subjects.parent.mkdir(parents=True, exist_ok=True)
     subjects.write_text("".join(f"{s['slug']} | {s['name']}\n" for s in T.registry()[0]))
-    T.batches(M / "subjects", out, 86, "subjects of executive orders and ballot questions", {"{subjects}": subjects})
+    T.batches(M / "subjects", out, 86, "subjects of executive orders and ballot questions", {"{subjects}": subjects}, prompt="subjects")
 
 
 def rated():
     """What each of the two raters said: ({item: {topic: (end, centrality, reason)}}, {item: the kind of routine}) for each."""
     live, said = {t["id"] for t in T.registry()[1]}, []
-    P.OUT = M / "place"
     for r in (1, 2):
         got, kind = {}, {}
         for b in range(1, json.loads((M / "place/spec.json").read_text())["batches"] + 1):
-            x, bad = P.check(r, f"{b:03d}", live)
+            x, bad = F.check(M / "place", r, f"{b:03d}", live)
             got.update(x)
             print(f"rater {r} batch {b}:", dict(bad))
             kind.update({a["item"]: a["reason"].strip().lower() for a in T.read(M / f"place/rater_{r}/batch_{b:03d}.csv") if not (a["topic_id"] or "").strip()})
@@ -98,9 +97,9 @@ def text():
 def third():
     (a, _), (b, _) = rated()
     live = {t["id"]: t for t in T.registry()[1]}
-    split = [i for i in sorted({*a} & {*b}) if a[i] and b[i] and not P.both(a[i], b[i])]
+    split = [i for i in sorted({*a} & {*b}) if a[i] and b[i] and not F.both(a[i], b[i])]
     items = [{**text()[i], "choices": [f"{t} | {live[t]['question']} | A: {live[t]['end_a']} | B: {live[t]['end_b']}" for t in sorted({*a[i], *b[i]})]} for i in split]
-    T.batches(M / "third", items, 60, "a third rater on the orders two split on", {}, (1,))
+    T.batches(M / "third", items, 60, "a third rater on the orders two split on", {}, (1,), prompt="third")
 
 
 def final():
@@ -109,7 +108,7 @@ def final():
     c = {r["item"]: r for f in sorted((M / "third/rater_1").glob("batch_*.csv")) for r in T.read(f)}
     for i in sorted(words):
         x, y = a.get(i), b.get(i)
-        got = {} if x is None or y is None else P.both(x, y)
+        got = {} if x is None or y is None else F.both(x, y)
         third = c.get(i)
         if not got and third and any(third["topic_id"] in s and s[third["topic_id"]][0] == third["end"] for s in (x, y)):
             got, basis = {third["topic_id"]: (third["end"], "main", third["reason"])}, T.THIRD

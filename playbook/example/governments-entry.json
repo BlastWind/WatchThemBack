@@ -1,0 +1,11 @@
+{
+  "id": "us-zz-exampleton",
+  "name": "Exampleton",
+  "level": "city",
+  "parent": { "id": "us", "name": "United States" },
+  "body": "City Council",
+  "session": "2025 and 2026 meetings",
+  "money": "Mar 2025 – May 2025",
+  "download": "https://example.org/data-us-zz-exampleton.tar.gz",
+  "examples": { "bill": "ORD3", "legislator": "zz-ex-member-1", "topic": "housing-01", "politician": "zz-ex-member-1", "funder": "" }
+}

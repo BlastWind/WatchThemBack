@@ -2,8 +2,8 @@
 // what it gave them and makes the bubbles it paid glow; pointing at a politician makes the bubbles that gave to them glow. A kind of donor opens into its donors.
 // A bubble is sized by its own payments, one step only: never by a donor's dollars traced through a committee. Where bubbles and faces go: v3flow.ts.
 import type * as MotionLib from 'motion';
-import { h, flat, fold, likeness, db, get, entry, saidOf, newsList, usd, usdK, pct, num, plural, cap, visit, moneyDates, share, shares, bar, face, mark, title, partyWord, fundedBy, familyLine, track, link, out, seg, tabs, funderHref,
-  ENOUGH, facts, firstName, median, partyChip, politicianHref, moneyHref, sourceVotes, safeUrl, day, month, icon, related, type Claim, type Dir, type Evidence, type FunderPage, type Kid, type Member, type NewsItem, type View } from './v3lib.js';
+import { bodies, h, flat, fold, likeness, db, get, entry, saidOf, newsList, usd, usdK, pct, num, plural, cap, visit, moneyDates, share, shares, bar, face, mark, title, partyWord, fundedBy, familyLine, track, link, out, seg, tabs, funderHref,
+  ENOUGH, facts, firstName, median, partyChip, politicianHref, moneyHref, sourceVotes, safeUrl, day, month, icon, related, type Body, type Claim, type Dir, type Evidence, type FunderPage, type Kid, type Member, type NewsItem, type View } from './v3lib.js';
 import { donorTopics } from './v3more.js';
 import { directionHref } from './v3reach.js';
 import { network, nameBox, kindOf, sourcePayments, type NodePage, type Row as PaidRow } from './v3net.js';
@@ -18,12 +18,13 @@ interface GiftsDTO { members: MemberId[]; gifts: Record<NodeId, [member: number,
 type Run = [office: string, cycle: string, result: string, votes: number | null, source: string];
 type StatewideDTO = [id: string, name: string, party: string, raised: Dollars, runs: Run[], acts: Record<string, number>];
 /** Where a face stands: with those who hold the office, with members who left, or with those who ran and lost, since our results begin. */
-type Place = 'Statewide' | 'House' | 'Senate' | 'Left' | 'Lost';
+type Place = Body; // or 'Statewide', 'Left', 'Lost'
 const inOffice = (p: Place): boolean => p !== 'Left' && p !== 'Lost';
 /** A politician known by their elections, not by votes here: elected statewide or someone who lost or was elected after this session. */
 interface Statewide { id: string; name: string; party: string; body: 'Statewide'; place: Place; raised: Dollars; runs: Run[]; acts: Record<string, number> }
 /** Whoever has a face on the wall. */
 type Person = Member | Statewide;
+const isWide = (p: Person): p is Statewide => 'runs' in p;
 type Donor = [id: NodeId, name: string, kind: string];
 /** What a click opens. */
 type Entity = { tag: 'member'; m: Member } | { tag: 'statewide'; p: Statewide } | { tag: 'name'; id: NodeId; name: string };
@@ -51,9 +52,9 @@ interface FlowsDTO { months?: Month[]; ran: [...StatewideDTO, Exclude<Place, 'St
 /** The committees whose gifts an older merge still counts under a funder's id (data/money/join_names/METHOD.md). */
 type Counted = Record<NodeId, { id: NodeId; name: string }[]>;
 // ---- names and faces ----
-const entityFor = (p: Person): Entity => p.body === 'Statewide' ? { tag: 'statewide', p } : { tag: 'member', m: p };
+const entityFor = (p: Person): Entity => isWide(p) ? { tag: 'statewide', p } : { tag: 'member', m: p };
 const idOf = (e: Entity): string => e.tag === 'member' ? e.m.id : e.tag === 'statewide' ? e.p.id : e.id;
-const portrait = (p: Person): HTMLElement => p.body === 'Statewide' && db.member.has(p.id) ? face(db.member.get(p.id)!, { link: false }) : p.body === 'Statewide' ? h('span', { class: 'face p' + p.party, role: 'img', 'aria-label': p.name }, likeness(p)) : face(p, { link: false });
+const portrait = (p: Person): HTMLElement => isWide(p) && db.member.has(p.id) ? face(db.member.get(p.id)!, { link: false }) : isWide(p) ? h('span', { class: 'face p' + p.party, role: 'img', 'aria-label': p.name }, likeness(p)) : face(p, { link: false });
 const pageOf = (id: NodeId): Promise<NodePage | null> => entry<NodePage>('network/node', id).catch(() => null);
 // ---- the profile beside the picture ----
 type Listed = { id: NodeId; name: string; total: Dollars; person?: Person; pay?: PaidRow; /** who paid whom, to open each single payment */ way?: [from: NodeId, to: NodeId] };
@@ -85,7 +86,7 @@ function list(heading: string, rows: Listed[], open: (e: Entity) => void): Kid {
   return [h('h3', null, heading), ol, left() ? more : null];
 }
 type PersonOf = (id: NodeId) => Person | undefined;
-const nameOf = (p: Person): string => p.body === 'Statewide' ? p.name : title(p);
+const nameOf = (p: Person): string => isWide(p) ? p.name : title(p);
 const SECTIONS: [keyof Omit<Evidence, 'checked_by' | 'date'>, string][] = [['who', 'Who is behind it'], ['stake', 'What it wants from the government'], ['did', 'What it did'],
   ['dispute', 'In dispute'], ['own_case', 'Its own case'], ['other_side', 'The other side']];
 const claim = (c: Claim): HTMLElement => h('li', null, c.text, h('small', null, facts(out(c.url, c.outlet || 'Source'), c.date)));
@@ -166,7 +167,7 @@ export async function funderPage(id: NodeId, tab: string): Promise<View> {
 }
 // ---- the page ----
 /** What a bubble paid and got. `politicians`: people with a face here. `groups`: PACs and parties. `campaigns`: other candidates and inaugurations.
- *  `received`: -1 when the group does not report to Virginia, null when the question does not apply. */
+ *  `received`: -1 when the group does not report here, null when the question does not apply. */
 interface Sums { politicians: Dollars; groups: Dollars; campaigns: Dollars; ballot: Dollars; received: Dollars | null }
 /** What a bubble's size means. Ballot measures never count (the user, 2026-12-22). */
 type Measure = 'all' | 'politicians' | 'groups' | 'received';
@@ -245,7 +246,7 @@ export async function money(arg: string): Promise<View> {
   let range: [from: Month, to: Month] | null = null, kinds = always, givers = ever, raised = new Map(people.map(p => [p.id, p.raised || 0])); // null is the whole period
   const inRange = (): string => !range ? '' : range[0] === range[1] ? ' in ' + month(range[0]) : ` from ${month(range[0])} to ${month(range[1])}`;
   const personOf: PersonOf = id => { const n = net.graph.nodes[net.byId.get(id) ?? -1]; return n && (person.get(n.politician_id) || db.member.get(n.member_id)); };
-  const placeOf = (p: Person): Place => p.body === 'Statewide' ? p.place : p.left ? 'Left' : p.body, still = matchMedia('(prefers-reduced-motion: reduce)');
+  const placeOf = (p: Person): Place => isWide(p) ? p.place : p.left ? 'Left' : p.body, still = matchMedia('(prefers-reduced-motion: reduce)');
   let order: Order = 'money', by: Measure = 'all', ranked = rankBy(kinds, by), lostToo = true, allLost = false, pin: Key = '', hover: Key = '', shownKinds = FIRST_KINDS, timer = 0, quiet = 0;
   const opened = new Map<IndustryId, number>(), called = new Set<NodeId>(); // how many donors each opened kind shows; donors asked for by name, shown beside those
 
@@ -276,10 +277,10 @@ export async function money(arg: string): Promise<View> {
   const about = h('div', { class: 'nabout', hidden: true }), status = h('p', { class: 'hide', role: 'status' }), panel = h('aside', { class: 'panel', 'aria-label': 'Who is chosen', hidden: true });
   const cells = new Map(people.map(p => [p.id, h('button', { type: 'button', class: 'nface p' + p.party, 'data-key': faceKey(p.id), 'aria-pressed': 'false', onclick: () => choose(faceKey(p.id)) }, portrait(p), h('small', null, ''))]));
   const parties = [...new Set(people.map(p => p.party))].sort(), lost = people.filter(p => placeOf(p) === 'Lost'), left = people.filter(p => placeOf(p) === 'Left');
-  const groups = [...(['Statewide', 'House', 'Senate'] as const).flatMap(body => parties.map(party => ({ body: body as Place, party, people: people.filter(p => placeOf(p) === body && p.party === party) }))), { body: 'Left' as Place, party: '', people: left }, { body: 'Lost' as Place, party: '', people: lost }].filter(x => x.people.length)
+  const groups = [...['Statewide', ...bodies().map(b => b.name)].flatMap(body => parties.map(party => ({ body: body as Place, party, people: people.filter(p => placeOf(p) === body && p.party === party) }))), { body: 'Left' as Place, party: '', people: left }, { body: 'Lost' as Place, party: '', people: lost }].filter(x => x.people.length)
     .map(x => ({ ...x, grid: h('div', { class: 'ngrid' }) }));
   const allOf = h('button', { type: 'button', class: 'as-link', 'aria-expanded': 'false', onclick: () => showLost(!allLost) }, '');
-  const sections = groups.map(x => h('section', null, h('h2', null, x.body === 'Lost' ? ['Ran and lost ', h('span', null, 'since ' + db.meta.names.results_from + ' '), lost.length > FIRST_LOST ? allOf : null] : x.body === 'Left' ? ['Left ' + db.meta.names.legislature + ' ', h('span', null, 'since ' + db.meta.names.results_from)] : [x.body + ' ', h('span', null, x.body === 'Statewide' ? '' : partyWord(x.party) + 's')]), x.grid));
+  const sections = groups.map(x => h('section', null, h('h2', null, x.body === 'Lost' ? ['Ran and lost ', h('span', null, 'since ' + db.meta.names.results_from + ' '), lost.length > FIRST_LOST ? allOf : null] : x.body === 'Left' ? ['Left ' + db.meta.names.legislature + ' ', h('span', null, 'since ' + db.meta.names.results_from)] : [(x.body === 'Statewide' ? db.meta.names.whole : x.body) + ' ', h('span', null, x.body === 'Statewide' ? '' : partyWord(x.party) + 's')]), x.grid));
   const wall = h('div', { class: 'nwall' }, sections);
   /** A row of choices that shows which one is on. */
   const choice = <T extends string>(name: string, options: [T, string][], now: T, pick: (v: T) => void): { el: HTMLElement; set: (v: T) => void } => {

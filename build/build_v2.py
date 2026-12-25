@@ -1,12 +1,13 @@
 """Page data for the site (static/index.html); first written for the people-first page, since replaced. Adds no new judgment: every figure is a count over
-what build/export_json.py, governments/us-va/normalize/build_money.py and build/build_lab.py already wrote.
-Writes, under static/data/us-va/: v2.json (members, directions), v3-funders.json, v2-bills.json (search index of bills)
+what build/export_json.py, build/build_money.py and build/build_lab.py already wrote.
+Writes, under static/data/<government>/: v2.json (members, directions), v3-funders.json, v2-bills.json (search index of bills)
 and v2/member/<id>.json (where each member voted against most of their own party, and their topics).
-Run: python3 -I build/build_v2.py   (after build_lab.py's inputs exist)"""
+Run: python3 -I build/build_v2.py [government]   (after build_lab.py's inputs exist)"""
 import glob, json, os, sqlite3, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I leaves the script's folder off the path
 import build_lab  # noqa: E402
+import government as G  # noqa: E402
 sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'raters'))
 import ledger  # noqa: E402
 
@@ -53,7 +54,7 @@ def build():
     out = os.path.join(D, 'v2', 'member')
     os.makedirs(out, exist_ok=True)
     # The chambers' own lists name who serves now; a member whose seat comes from anything else has left.
-    left = {i for i, in sqlite3.connect(os.path.join(D, '..', '..', '..', 'trackva.db')).execute("SELECT id FROM member WHERE seat_source NOT LIKE 'official%'")}
+    left = {i for i, in sqlite3.connect(G.DB).execute("SELECT id FROM member WHERE seat_source NOT LIKE 'official%'")}
     for m in lab['members']:
         if m['id'] in left:
             m['left'] = True

@@ -1,38 +1,32 @@
-"""Page data for the site (static/index.html). Adds no new judgment: it only reshapes the public record
-that governments/us-va/normalize/build_db.py already loaded (app/trackva.db) and the bill histories and summaries of every session (governments/us-va/normalize/lis.py).
-Writes, under static/data/us-va/:
+"""Page data for the site (static/index.html), for any government: python3 -I build/build_v3.py [government]
+Adds no new judgment and reads no raw file: it only reshapes the standard tables (build/tables.py) that the earlier steps filled.
+Writes, under static/data/<government>/:
   v3-bills.json         one row per bill: key, name, title, outcome, chief patron, topics, final tallies, first day, session, the committee it was first sent to, the kind of routine business it is or null, a letter for the end it moves toward on each topic (A, B, m for both), and its own subjects if it is on no topic
   v3/bill/<HB1>.json    one bill: summary, patrons, every history line, every roll call with each member's vote ('2025-HB1' for an earlier session's)
   v3-days.json          per member, per day: votes cast and votes missed (every stage)
-  v3-offices.json       what the holders of the statewide offices did in them (governments/us-va/offices.json, build_politicians.py)
-  v3-transparency.json  what the public record holds and lacks (governments/us-va/transparency.json, checked by build/transparency.py)
-  v3-politicians.json   every candidate for the five offices, by seat and election (build_politicians.py)
+  v3-offices.json       what the holders of the statewide offices did in them (the government's offices.json and terms.csv)
+  v3-transparency.json  what the public record holds and lacks (the government's transparency.json, checked by build/transparency.py)
+  v3-politicians.json   every candidate for the offices agreed, by seat and election
   v3-committees.json    every committee and subcommittee with its members ({id: [name, body, parent id, [member ids now], {earlier session: [member ids]}]})
-  v3-gifts.json         every donor-to-member total, for the money web (summed from static/data/us-va/funder/*.json)
+  v3-gifts.json         every donor-to-member total, for the money web (summed from funder/*.json)
   v3-flows.json         what the money web adds to it: people who ran and lost, and each donor's payments to groups, other campaigns and ballot measures
 Not here: bill text.
-Run: python3 -I build/build_v3.py   (after build_db.py; the site also reads what build_v2.py writes)"""
-import csv, glob, html, json, os, re, shutil, sqlite3, sys
+Runs last (build/build_all.py); the site also reads what build_v2.py writes."""
+import csv, glob, json, os, shutil, sqlite3, sys
 from collections import defaultdict
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'governments', 'us-va', 'normalize'))  # build_db, Virginia's: step 2 of plan.md's order of work ends this
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-import build_db  # noqa: E402
-import build_money  # noqa: E402
-import build_politicians  # noqa: E402
-import lis  # noqa: E402
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path[:0] = [HERE, os.path.join(os.path.dirname(HERE), 'raters')]  # -I leaves the script's folder off the path
+import government as G  # noqa: E402
+import names as N  # noqa: E402
 import pack  # noqa: E402
 from export_json import bill_sort  # noqa: E402
+from government import iso  # noqa: E402
+import tables  # noqa: E402
 import transparency  # noqa: E402
 import views  # noqa: E402
 
-D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'app', 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
-
-
-def iso(d):
-    """'2/18/2026' -> '2026-02-18'; blank or odd -> ''."""
-    y, m, day = build_db.mdy(d)
-    return '%04d-%02d-%02d' % (y, m, day) if y else ''
+D = str(G.PAGE)
 
 
 def roll_key(newest, session, ref):
@@ -40,47 +34,28 @@ def roll_key(newest, session, ref):
     return ref if session == newest else f'{session}-{ref}'
 
 
-def chamber_of(line):
-    """'H Read first time' -> ('H', 'Read first time'); a line of the governor's carries no letter before 2025."""
-    letter, _, text = line.partition(' ')
-    return (letter, text) if letter in ('H', 'S', 'G') else ('G' if 'Governor' in line else '', line)
-
-
-def tie_vote(line):
-    """How the chair broke a tie, when the line says: 'yes' for '(20-Y 20-N 0-A, Chair: Yea)', 'no' for ', Chair Votes No', else ''."""
-    m = re.search(r'Chair(?::| Votes) (Y|N)', line)
-    return {'Y': 'yes', 'N': 'no'}[m[1]] if m else ''
-
-
-def plain(markup):
-    """An LIS summary as plain text: tags dropped, entities decoded, runs of space collapsed."""
-    return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', markup)).split())
-
-
 def build():
-    con = sqlite3.connect(build_db.DB)
+    con = sqlite3.connect(G.DB)
     party = dict(con.execute('SELECT id, party FROM member'))
-    by_lis = defaultdict(lambda: None, con.execute('SELECT lis_id, id FROM member'))
-    by_lis.update({a.rsplit('-', 1)[1]: b for a, b in build_db.KEPT.items() if '-member-' in a})
-    bills = {k: {'id': i, 'number': lis.label(s, n), 'title': t, 'lis_url': u, 'session': s, 'patrons': []} for i, k, n, t, u, s in con.execute('SELECT id, key, number, title_raw, lis_url, session FROM bill')}
+    bills = {k: {'id': i, 'number': label, 'title': t, 'lis_url': u, 'session': s, 'patrons': []} for i, k, label, t, u, s in con.execute('SELECT id, key, label, title_raw, lis_url, session FROM bill')}
     by_id = {b['id']: k for k, b in bills.items()}
     for b in bills.values():
         b.update(topics=[], history=[], rolls={}, outcome=None, patron=None, introduced='', summary='', summary_kind='', referred=[], governor=[], laws=None, routine=None, subjects=[])
     for bid, cid in con.execute('SELECT bill_id, committee_id FROM bill_committee ORDER BY rowid'):  # in history order, each committee once
         if cid not in bills[by_id[bid]]['referred']:
             bills[by_id[bid]]['referred'].append(cid)
-    if con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'governor_action'").fetchone()[0]:  # build_politicians.py
+    if tables.holds(con, 'governor_action'):  # the government's election loader
         for bid, date, action, chapter, name in con.execute("""SELECT g.bill_id, g.date, g.action, g.chapter, p.name FROM governor_action g
                                                                JOIN politician p ON p.id = g.politician_id ORDER BY g.date, g.rowid"""):
             bills[by_id[bid]]['governor'].append([date, action, chapter, name])
-    if con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'bill_law'").fetchone()[0]:  # build_law.py; None = not looked for
+    if tables.holds(con, 'bill_law'):  # the law loader; None = not looked for
         for b in bills.values():
             b['laws'] = []
         for bid, sec, heading, url in con.execute('SELECT bl.bill_id, l.section, l.heading, l.url FROM bill_law bl JOIN law l ON l.id = bl.law_id ORDER BY l.section'):
             bills[by_id[bid]]['laws'].append([sec, heading, url])
     for bid, outcome, chamber, place, date, raw in con.execute('SELECT bill_id, outcome, chamber, place, date_raw, outcome_raw FROM outcome'):
-        bills[by_id[bid]]['outcome'] = {'outcome': outcome, 'chamber': build_db.BODY.get(chamber, ''), 'place': place, 'date': iso(date), 'line': raw}
-    for bid, topic, end, reason, basis, central in con.execute('SELECT bill_id, topic_id, end, reason, basis, centrality FROM assignment ORDER BY centrality'):  # main before secondary
+        bills[by_id[bid]]['outcome'] = {'outcome': outcome, 'chamber': G.LETTER.get(chamber, ''), 'place': place, 'date': iso(date), 'line': raw}
+    for bid, topic, end, reason, basis, central in con.execute('SELECT bill_id, topic_id, end, reason, basis, centrality FROM assignment ORDER BY centrality, topic_id'):  # main before secondary
         bills[by_id[bid]]['topics'].append({'id': topic, 'end': end, 'reason': reason, 'basis': basis, 'centrality': central})
     for bid, kind in con.execute('SELECT bill_id, kind FROM bill_routine'):
         bills[by_id[bid]]['routine'] = kind
@@ -89,12 +64,12 @@ def build():
 
     votes = defaultdict(lambda: {'Y': [], 'N': [], 'O': []})
     days = defaultdict(lambda: defaultdict(lambda: [0, 0]))
-    roll_day, record = {}, lis.bills()
+    roll_day, newest = {}, dict(con.execute('SELECT id, last_session FROM bill'))
     for rid, bid, body, stage, date, yeas, nays, url, committee, said_y, said_n in con.execute(
             'SELECT id, bill_id, body, stage, date_raw, yeas, nays, lis_url, committee, printed_yeas, printed_nays FROM roll_call'):
         roll_day[rid] = iso(date)
         _, session, _, ref = rid.split('-', 3)
-        bills[by_id[bid]]['rolls'][roll_key(record[bid]['file'], session, ref)] = {'rid': rid, 'body': body, 'stage': stage, 'date': iso(date), 'yeas': yeas, 'nays': nays, 'url': url, 'committee': committee or '', **({'printed': [said_y, said_n]} if said_y is not None and (said_y, said_n) != (yeas, nays) else {})}
+        bills[by_id[bid]]['rolls'][roll_key(newest[bid], session, ref)] = {'rid': rid, 'body': body, 'stage': stage, 'date': iso(date), 'yeas': yeas, 'nays': nays, 'url': url, 'committee': committee or '', **({'printed': [said_y, said_n]} if said_y is not None and (said_y, said_n) != (yeas, nays) else {})}
     for rid, member, vote in con.execute('SELECT roll_call_id, member_id, vote FROM member_vote'):
         votes[rid][vote if vote in 'YN' else 'O'].append(member)
         days[member][roll_day[rid]][0 if vote in ('Y', 'N', 'A') else 1] += 1  # X is "not voting"
@@ -104,17 +79,14 @@ def build():
             r['votes'] = {k: sorted(ids) for k, ids in v.items()}
             r['by_party'] = {p: [sum(party[m] == p for m in v['Y']), sum(party[m] == p for m in v['N'])] for p in sorted({party[m] for m in v['Y'] + v['N']})}
 
-    summaries = {(s, lis.number(row['SUM_BILNO'])): row for s in lis.SESSIONS for row in lis.rows(s, 'Summaries.csv')}  # later rows are later versions: the last one wins
-    for bid, r in record.items():
-        b, row = bills[by_id[bid]], r['row']
-        chief, name = lis.chief(r)
-        b['patron'] = {'id': by_lis.get(chief), 'name': name}
-        b['introduced'] = iso(row['Introduction_date'])
-        for date, line, ref, file in r['lines']:
-            k = roll_key(r['file'], file, ref)
-            b['history'].append([iso(date), *chamber_of(line), k if k in b['rolls'] else ''])
-        if said := summaries.get((r['file'], r['number'])):
-            b['summary'], b['summary_kind'] = plain(said['SUMMARY_TEXT']), said['SUMMARY_TYPE'].strip().capitalize()
+    for bid, chief, name, introduced, summary, kind in con.execute('SELECT id, chief_id, chief_name, introduced, summary, summary_kind FROM bill'):
+        bills[by_id[bid]].update(patron={'id': chief, 'name': name}, introduced=iso(introduced), summary=summary, summary_kind=kind)
+    for bid, date, letter, line, call in con.execute('SELECT bill_id, date_raw, letter, line, roll_call_id FROM bill_history ORDER BY rowid'):
+        b, k = bills[by_id[bid]], ''
+        if call:
+            _, session, _, ref = call.split('-', 3)
+            k = roll_key(newest[bid], session, ref)
+        b['history'].append([iso(date), letter, line, k if k in b['rolls'] else ''])
     for bid, member, role in con.execute("SELECT bill_id, member_id, role FROM bill_patron WHERE role != 'chief patron' ORDER BY rowid"):
         bills[by_id[bid]]['patrons'].append([member, role])
 
@@ -123,7 +95,7 @@ def build():
         return [[r['yeas'], r['nays']] for r in sorted(calls, key=lambda r: r['date'])[-1:]]
 
     index = [[k, b['number'], b['title'], b['outcome'] and b['outcome']['outcome'], b['patron'] and b['patron']['id'], b['patron'] and b['patron']['name'],
-              sorted({t['id'] for t in b['topics']}), (final(b, 'House') or [None])[0], (final(b, 'Senate') or [None])[0], b['introduced'], b['session'], (b['referred'] or [''])[0], b['routine'],
+              sorted({t['id'] for t in b['topics']}), *[(final(b, body) or [None])[0] for body in (*G.BODIES, None)[:2]], b['introduced'], b['session'], (b['referred'] or [''])[0], b['routine'],
               ''.join(end[0] for _, end in sorted({t['id']: t['end'] for t in b['topics']}.items())), b['subjects']]
              for k, b in sorted(bills.items(), key=lambda kb: bill_sort(kb[1]))]
     return bills, index, {m: sorted([d, c, x] for d, (c, x) in ds.items() if d) for m, ds in days.items()}
@@ -131,9 +103,9 @@ def build():
 
 def committees():
     """{committee id: [name, body, parent id or '', [members now], {earlier session: [members then]}]} for every committee and subcommittee."""
-    con = sqlite3.connect(build_db.DB)
+    con = sqlite3.connect(G.DB)
     out = {i: [n, b, p or '', [], {}] for i, n, b, p in con.execute('SELECT id, name, body, parent_id FROM committee ORDER BY id')}
-    now = max(s for s, in con.execute('SELECT session FROM committee_seat'))
+    now = con.execute('SELECT MAX(session) FROM committee_seat').fetchone()[0]
     for c, m, s in con.execute('SELECT committee_id, member_id, session FROM committee_seat ORDER BY session DESC, committee_id, member_id'):
         (out[c][3] if s == now else out[c][4].setdefault(s, [])).append(m)
     return out
@@ -142,9 +114,9 @@ def committees():
 def politicians():
     """[[office name, body, district, [[cycle, kind, [[politician id, name, party, member id, result, votes, source, raised,
     [from people, from businesses and groups, from political committees] or None]]]]]] for each seat that
-    had a candidate, statewide first, then Senate and House by district; [] before build_politicians.py has run."""
-    con = sqlite3.connect(build_db.DB)
-    if not con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'candidacy'").fetchone()[0]:
+    had a candidate, in the order names.json lists the offices, then by district; [] when no candidacy is loaded."""
+    con = sqlite3.connect(G.DB)
+    if not tables.holds(con, 'candidacy'):
         return []
     raised = dict(con.execute("SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY politician_id"))  # every committee of theirs, the whole period
     split = defaultdict(lambda: [0, 0, 0])
@@ -162,29 +134,30 @@ def politicians():
         if any(p[0] == pid for p in race):  # two committees filed for one race: one candidate
             continue
         race.append([pid, name if mid else ballot.get(pid, name), party, mid, result, votes, src or "", raised.get(pid), split.get(pid)])
-    rank = {'Governor': 0, 'Lieutenant Governor': 1, 'Attorney General': 2, 'Senator': 3, 'Delegate': 4}
-    order = lambda s: (rank[s[0]], int(s[2] or 0))
+    order = lambda s: (G.NAMES['offices'].index(s[0]), N.in_order(s[2]))
     return [[s[0], s[1], s[2], [[c, k, ps] for (c, k), ps in s[3].items()]] for s in sorted(seats.values(), key=order)]
 
 
 def offices():
-    """{politician id: the role card of the statewide office they hold or held (governments/us-va/offices.json), with what the bill histories show they did
+    """{politician id: the role card of the statewide office they hold or held (the government's offices.json), with what the bill histories show they did
     under it}: acts [[bill, date, action]] for an office that signs bills, ties [[bill, date, vote or '', yeas, nays, roll call, the line]] for one that breaks them;
     since and until: their first and last day (terms.csv), until '' for whoever holds it now."""
-    con, out = sqlite3.connect(build_db.DB), {}
-    cards = json.load(open(os.path.join(D, '..', '..', '..', '..', 'governments', 'us-va', 'offices.json'), encoding='utf-8'))['offices']
-    held = build_politicians.terms(con)
-    tied = [[n, iso(d), tie_vote(line), y, x, url, chamber_of(line)[1]] for n, d, line, y, x, url in con.execute(
-        "SELECT b.key, r.date_raw, r.history_raw, r.yeas, r.nays, r.lis_url FROM roll_call r JOIN bill b ON b.id = r.bill_id WHERE r.body = 'Senate' AND r.stage IN ('floor', 'final passage') AND (r.yeas = r.nays OR r.history_raw LIKE '%Chair: %')")]
+    con, out = sqlite3.connect(G.DB), {}
+    cards = json.loads((G.HOME / 'offices.json').read_text(encoding='utf-8'))['offices']
+    held = con.execute('SELECT office, since, politician_id FROM office_term ORDER BY since, rowid').fetchall()
+    loaded_from, = con.execute('SELECT MIN(starts) FROM session WHERE held').fetchone()
+    tied = lambda body: [[n, iso(d), chair, y, x, url, line] for n, d, chair, line, y, x, url in con.execute(
+        "SELECT b.key, r.date_raw, r.chair, r.line, r.yeas, r.nays, r.lis_url FROM roll_call r JOIN bill b ON b.id = r.bill_id WHERE r.body = ? AND r.stage IN ('floor', 'final passage') AND (r.yeas = r.nays OR r.chair != '')", (body,))]
     for name, since, pid in held:
         card, until = cards[name], min((s for n, s, _ in held if n == name and s > since), default='')
         entry = {'office': name, 'since': since, 'until': until, **{k: card[k] for k in ('does', 'source', 'source_name', 'untracked')}}
         holder = (pid,)
-        if 'signs' in card['powers'] and (not until or until > lis.START['20231']):  # an earlier governor's acts are not loaded: no count of none is shown
+        if 'signs' in card['powers'] and (not until or until > loaded_from):  # an earlier governor's acts are not loaded: no count of none is shown
             entry['acts'] = [list(r) for r in con.execute('SELECT b.key, g.date, g.action FROM governor_action g JOIN bill b ON b.id = g.bill_id WHERE g.politician_id = ? ORDER BY g.date, g.rowid', holder)]
             assert entry['acts']
         if 'ties' in card['powers']:
-            entry['ties'] = sorted((t for t in tied if since <= t[1] and (not until or t[1] < until)), key=lambda t: t[1])
+            entry['presides'] = card['presides']
+            entry['ties'] = sorted((t for t in tied(card['presides']) if since <= t[1] and (not until or t[1] < until)), key=lambda t: t[1])
         assert pid not in out, ('one person held two statewide offices: the page shows one', pid)
         out[pid] = entry
     return out
@@ -192,9 +165,9 @@ def offices():
 
 def statewide(raised):
     """[id, name, party, dollars raised, [[office, cycle, result, votes, source], ...] latest held first, {governor's act: bills}] for everyone who
-    raised money and ran for Governor, Lieutenant Governor or Attorney General; winners first. The name is the ballot's where there was one."""
-    con = sqlite3.connect(build_db.DB)
-    if not con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'candidacy'").fetchone()[0]:
+    raised money and ran for an office the whole place elects; winners first. The name is the ballot's where there was one."""
+    con = sqlite3.connect(G.DB)
+    if not tables.holds(con, 'candidacy'):
         return []
     acts, out = {}, {}
     for pid, act, n in con.execute('SELECT politician_id, action, COUNT(DISTINCT bill_id) FROM governor_action GROUP BY 1, 2'):
@@ -221,15 +194,15 @@ def namer(con):
         spelled[f][raw] = n
     for old, new in con.execute('SELECT from_id, into_id FROM funder_merge'):
         parts[new].append(old)
-    shown = {r['funder_id']: r['shown_name'] for r in csv.DictReader(open(build_money.OUT / 'shown_names.csv', encoding='utf-8', newline=''))}
-    return lambda f: build_money.shown_name(spelled[f], [f, *parts[f]], shown)
+    shown = {r['funder_id']: r['shown_name'] for r in G.read_held(G.data('money') / 'shown_names.csv')}
+    return lambda f: N.shown_name(spelled[f], [f, *parts[f]], shown)
 
 
 def outside(names, members, place):
     """Donors outside every politician's 25 largest, so that each is counted in its own kind. more: [[funder id, name, kind, [[index into members, dollars], ...],
     [[index into statewide, dollars], ...]], ...] for every group, and for people who gave NAMED_FROM or more; small: everyone else, added together.
     names: {funder id: the name its own file shows}, to check that the names here are chosen the same way."""
-    con = sqlite3.connect(build_db.DB)
+    con = sqlite3.connect(G.DB)
     kind, to, name = dict(con.execute('SELECT id, kind FROM funder')), defaultdict(lambda: defaultdict(float)), namer(con)
     for f, m, p, x in con.execute('SELECT funder_id, member_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2, 3'):
         who = ('m', members[m]) if m in members else ('s', place[p]) if p in place else None
@@ -241,11 +214,11 @@ def outside(names, members, place):
     for f, t in to.items():
         if f in names:
             continue
-        if kind[f] != 'individual' or (sum(t.values()) >= NAMED_FROM and f != build_money.SMALL):
+        if kind[f] != 'individual' or (sum(t.values()) >= NAMED_FROM and f != N.SMALL):
             if any(split(t)):
                 more.append([f, name(f), kind[f], *split(t)])
         else:
-            people += f != build_money.SMALL
+            people += f != N.SMALL
             for w, x in t.items():
                 small[w] += x
     return sorted(more), {'people': people, 'under': NAMED_FROM, 'gifts': split(small)[0], 'gave': split(small)[1]}
@@ -258,7 +231,7 @@ def gifts():
     more and small are the rest: outside()."""
     members = [m['id'] for m in json.load(open(os.path.join(D, 'members.json'), encoding='utf-8'))]
     index, out, names, kind, filed = {m: i for i, m in enumerate(members)}, {}, {}, {}, {}
-    raised = dict(sqlite3.connect(build_db.DB).execute('SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY politician_id'))
+    raised = dict(sqlite3.connect(G.DB).execute('SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY politician_id'))
     wide = statewide(raised)
     place, gave, extra = {p[0]: i for i, p in enumerate(wide)}, {}, []
     for path in glob.glob(os.path.join(D, 'funder', '*.json')):
@@ -277,7 +250,7 @@ def gifts():
             names[f['industry']['id']] = f['industry']['name']
     seated = {p[0]: place[p[0]] for p in wide if any(r[2] == 'won' for r in p[4])}  # the page shows no one who lost, so nor their donors
     more, small = outside(filed, index, seated)
-    label = {f: (i, n) for f, i, n in sqlite3.connect(build_db.DB).execute('SELECT funder_id, industry_id, name FROM funder_industry JOIN industry ON industry.id = industry_id')}
+    label = {f: (i, n) for f, i, n in sqlite3.connect(G.DB).execute('SELECT funder_id, industry_id, name FROM funder_industry JOIN industry ON industry.id = industry_id')}
     for f in more:
         if f[0] in label:
             kind[f[0]], names[label[f[0]][0]] = label[f[0]]
@@ -288,11 +261,11 @@ def gifts():
     return {'more': more, 'small': small, 'members': members, 'gifts': out, 'industries': names, 'industry': kind, 'statewide': wide, 'gave': gave, 'extra': sorted(extra)}
 
 
-SINCE, GROUPS = '2023', ('PAC', 'party', 'out-of-state PAC')  # the first cycle whose losers are shown; the committees that count as groups
+SINCE, GROUPS = G.NAMES['results_from'], ('PAC', 'party', 'out-of-state PAC')  # the first cycle whose losers are shown; the committees that count as groups
 def pictures():
     """{politician or funder id: [file, page it is from, credit, licence, licence address]}: portraits and logos beyond the
-    legislature's own photos (governments/us-va/fetch/pictures.py). The files are copied to static/data/us-va/pictures/."""
-    src, out = os.path.join(D, '..', '..', '..', '..', 'data', 'pictures', 'us-va'), os.path.join(D, 'pictures')
+    legislature's own photos. The files are copied to pictures/."""
+    src, out = str(G.data('pictures')), os.path.join(D, 'pictures')
     shutil.rmtree(out, ignore_errors=True)  # a picture taken off the list leaves the site
     os.makedirs(out)
     found = {}
@@ -304,18 +277,18 @@ def pictures():
             if r['status'] != 'ok' or r['your_judgment'].strip().lower() == 'wrong' or not os.path.exists(path):
                 continue
             shutil.copyfile(path, os.path.join(out, r['file']))
-            found[build_db.KEPT.get(r['id'], r['id'])] = [r['file'], r.get('source') or r['page'], r.get('credit', ''), r.get('licence', ''), r.get('licence_url', '')]
+            found[N.KEPT.get(r['id'], r['id'])] = [r['file'], r.get('source') or r['page'], r.get('credit', ''), r.get('licence', ''), r.get('licence_url', '')]
     return found
 
 
 THUMB = 112  # pixels wide; `SMALL` in app/src/v3lib.ts
-PROCESSORS = {'PAC-12-00545'}  # ActBlue Virginia: it passes gifts on ($63.6M in, $63.5M out) and the campaigns report the original donor, so a gift to it is counted where it went
+PROCESSORS = set(G.CONFIG.get('money_processors', {}))  # platforms that pass gifts on while the campaigns report the original donor: a gift to one is counted where it went
 NAMED_GROUP = 5001  # dollars in and out: a group outside v3-gifts.json is named only from here up, as in the network
 
 
 def candidates(con, seated):
     """[id, name, party, dollars raised, runs, {}, where] for everyone with money, neither a member nor `seated`, who lost a race held since
-    SINCE (where: 'Lost') or won one ('House' or 'Senate'); largest first. runs: as in statewide(), races already held first."""
+    SINCE (where: 'Lost') or won one (its body); largest first. runs: as in statewide(), races already held first."""
     raised, out = dict(con.execute('SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY 1')), {}
     for pid, name, mid, party, office, body, district, cyc, result, votes, src in con.execute("""
             SELECT p.id, p.name, p.member_id, c.party, o.name, o.body, o.district, e.cycle, c.result, c.votes, c.result_source
@@ -332,13 +305,13 @@ def candidates(con, seated):
 
 
 def flows(web):
-    """What the money web needs beyond v3-gifts.json (web), from every itemised payment to a Virginia committee (network_flow):
+    """What the money web needs beyond v3-gifts.json (web), from every itemised payment to a registered committee (network_flow):
       ran       candidates()
       donors    [[id, name, kind, to members, to statewide, to ran], ...] for each donor not named in web; the lists as in `more`
       ran_to    {donor id named in web: [[index into ran, dollars], ...]}
       flow      {donor id: [to groups, to other campaigns, to ballot measures, received]}. Its own payments only, one step. Not counted: payments
                 to a payment processor (PROCESSORS), to itself (a company and its PAC are one donor where their gifts are counted together) or to a member of its own family of groups.
-                received: -1 for a group that does not report to Virginia, null where it does not apply
+                received: -1 for a group that does not report here, null where it does not apply
       small     {industry id: [donors, to members, to statewide, to ran, flow]}: those too small to be named, one total for each kind
       within    {industry id: dollars paid from one group of that kind to another}, which a kind's own totals leave out
       owner     {network node id: donor id} where the two differ; industry, industries: as in web, for the donors added here
@@ -347,7 +320,7 @@ def flows(web):
                 people [id], raised [dollars], to {donor id: [[index into people, dollars], ...]}, flow, small {industry id: [donors, to, flow]} and within
                 as above, edges [dollars for each edge of network/graph.json, in its order]
     Returns that, and {year or month: its file}."""
-    con = sqlite3.connect(build_db.DB)
+    con = sqlite3.connect(G.DB)
     con.row_factory = sqlite3.Row
     members, name = {m: i for i, m in enumerate(web['members'])}, namer(con)
     won = {p[0]: i for i, p in enumerate(web['statewide']) if any(r[2] == 'won' for r in p[4])}
@@ -355,9 +328,9 @@ def flows(web):
     faces = {**{p[0]: ('r', i) for i, p in enumerate(ran)}, **{p: ('s', i) for p, i in won.items()}, **{m: ('m', i) for m, i in members.items()}}
     known = {f for f, to in web['gifts'].items() if to} | {f[0] for f in web['more']} | {f for f, to in web['gave'].items() if any(i in won.values() for i, _ in to)}
     filed = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(D, 'funder', '*.json'))}
-    load = lambda name: json.load(open(os.path.join(D, 'network', name), encoding='utf-8'))
-    parent = {c['id']: f for f, cs in load('funded_by.json').items() for c in cs}
-    family = load('families.json')['of']
+    load = lambda name, none: json.load(open(p, encoding='utf-8')) if os.path.exists(p := os.path.join(D, 'network', name)) else none  # no filings loaded: an empty web
+    parent = {c['id']: f for f, cs in load('funded_by.json', {}).items() for c in cs}
+    family = load('families.json', {'of': {}})['of']
     nodes = {n['id']: n for n in con.execute('SELECT * FROM network_node')}
     kinds = dict(con.execute('SELECT id, kind FROM funder'))
     label = dict(con.execute('SELECT funder_id, industry_id FROM funder_industry'))
@@ -382,7 +355,7 @@ def flows(web):
         gave, flow, got, within = defaultdict(lambda: defaultdict(float)), defaultdict(lambda: [0.0] * 3), defaultdict(float), defaultdict(float)
         for f, p, x in gifts:
             if p in faces:
-                gave[SMALL if f == build_money.SMALL else f][faces[p]] += x
+                gave[SMALL if f == N.SMALL else f][faces[p]] += x
         for from_id, to_id, x in payments:
             a, b = nodes.get(from_id), nodes[to_id]
             d, e = owner[a['id']] if a else SMALL, owner[b['id']]
@@ -431,7 +404,7 @@ def flows(web):
     added = {d[0]: tag[d[0]] for d in donors if tag.get(d[0])}
 
     # One year or month at a time: whoever is named above is named here, so a donor keeps its name and place whatever the period.
-    graph, at = load('graph.json'), {who: i for i, who in enumerate(faces.values())}
+    graph, at = load('graph.json', {'nodes': [], 'edges': []}), {who: i for i, who in enumerate(faces.values())}
 
     gifts_in, paid_in = defaultdict(list), defaultdict(list)  # by month
     for m, *row in con.execute('SELECT substr(date, 1, 7), funder_id, politician_id, SUM(amount) FROM contribution GROUP BY 1, 2, 3'):
@@ -444,7 +417,7 @@ def flows(web):
         gave, flow, got, within = tally(gifts, payments)
         to = lambda t: sorted(([at[who], round(x)] for who, x in t.items() if round(x) > 0), key=lambda e: -e[1])
         rest, count = defaultdict(lambda: [defaultdict(float), [0.0] * 4]), defaultdict(int)
-        for d in {*gave, *flow, *got} - {*out}:
+        for d in sorted({*gave, *flow, *got} - {*out}):  # in one order, so the same data always writes the same file
             k = 'people' if d == SMALL else bucket(d)
             count[k] += d != SMALL
             for who, x in gave[d].items():
@@ -459,8 +432,7 @@ def flows(web):
         return {'people': list(faces), 'raised': [round(sums.get(p, 0)) for p in faces], 'to': {d: to(gave[d]) for d in out if d in gave and to(gave[d])},
                 'flow': {d: [*(round(x) for x in flow[d]), received(d, got)] for d in out if any(flow[d]) or got[d] or d in gave}, 'within': {k: round(x) for k, x in within.items()},
                 'small': {k: [count[k], to(t), [round(x) for x in w]] for k, (t, w) in rest.items()}, 'edges': [round(paid.get((ids[a], ids[b]), 0)) for a, b, *_ in graph['edges']]}
-    months = sorted(gifts_in)
-    assert {*paid_in} <= {*months}, {*paid_in} - {*months}
+    months = sorted({*gifts_in, *paid_in})  # in a small place a month may hold gifts to groups and none to a candidate
     by_year, by_month = {y: one_period(y) for y in sorted({m[:4] for m in months})}, {m: one_period(m) for m in months}
     # The years add up to the whole period, and so do the months, for each donor, politician and payment.
     whole = {d: (sum(gave[d].values()), *flow[d], got[d]) for d in out}
@@ -496,8 +468,10 @@ def thumbnails():
 
 def quarters():
     """{first: 'YYYY-Q', of: {politician id: [dollars in each quarter from there on]}}: when each politician's money came in."""
-    con = sqlite3.connect(build_db.DB)
+    con = sqlite3.connect(G.DB)
     place = lambda d: int(d[:4]) * 4 + (int(d[5:7]) - 1) // 3
+    if not tables.holds(con, 'contribution'):
+        return {'first': '', 'of': {}}
     first, last = (place(d) for d in con.execute('SELECT MIN(date), MAX(date) FROM contribution').fetchone())
     of = defaultdict(lambda: [0.0] * (last - first + 1))
     for p, month, x in con.execute('SELECT politician_id, substr(date, 1, 7), SUM(amount) FROM contribution GROUP BY 1, 2'):
@@ -506,9 +480,6 @@ def quarters():
 
 
 if __name__ == '__main__':
-    assert iso('2/3/2026') == '2026-02-03' and iso('') == '' and chamber_of('Vetoed by Governor') == ('G', 'Vetoed by Governor') and chamber_of('H Read') == ('H', 'Read')
-    assert [tie_vote(x) for x in ('passed (20-Y 20-N 0-A, Chair: Yea)', 'Defeated (19-Y 19-N 1-A), Chair Votes No', 'Ruling of Chair Sustained (20-Y 20-N)')] == ['yes', 'no', '']
-    assert plain("<p class=sumtext><b>Minimum&nbsp;wage.</b>  Raises it.</p>") == 'Minimum wage. Raises it.'
     bills, index, days = build()
     for b in bills.values():
         for r in b['rolls'].values():  # the counted votes are the roll call's own totals
@@ -526,10 +497,10 @@ if __name__ == '__main__':
     for name, data in (('v3-bills.json', index), ('v3-days.json', days), ('v3-gifts.json', web), ('v3-flows.json', more), ('v3-committees.json', coms), ('v3-politicians.json', pols), ('v3-offices.json', offices()), ('v3-pictures.json', pics), ('v3-quarters.json', quarters()), ('v3-ran.json', {'statewide': web.get('statewide', []), 'ran': more['ran']}), *((f"v3-{'year' if len(p) == 4 else 'month'}-{p}.json", f) for p, f in periods.items())):
         json.dump(data, open(os.path.join(D, name), 'w', encoding='utf-8'), separators=(',', ':'))
         print(name, os.path.getsize(os.path.join(D, name)), 'bytes')
-    con = sqlite3.connect(build_db.DB)
-    views.build(con, build_db.KEPT, build_politicians.terms(con, named=True))
-    transparency.write('us-va')
-    pack.pack('us-va')
+    con = sqlite3.connect(G.DB)
+    views.build(con, N.KEPT, con.execute('SELECT office, since, politician_id, name FROM office_term ORDER BY since, rowid').fetchall())
+    transparency.write(G.ID)
+    pack.pack(G.ID)
     print(len(bills), 'bills;', sum(1 for b in bills.values() if b['patron'] and b['patron']['id']), 'with a chief patron matched;',
           sum(1 for b in bills.values() if b['summary']), 'with a summary;', sum(len(b['rolls']) for b in bills.values()), 'roll calls;',
           len(web['gifts']), 'donors,', sum(len(to) for to in web['gifts'].values()), 'donor-member pairs')

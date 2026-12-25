@@ -5,7 +5,7 @@ type IsoDate = string;
 export type Act = [bill: BillNumber, date: IsoDate, action: string];
 export type Tie = [bill: BillNumber, date: IsoDate, vote: 'yes' | 'no' | '', yeas: number, nays: number, url: string, line: string];
 /** build/build_v3.py, offices(): one for each person who holds or held such an office. `until`: '' for whoever holds it now. `acts` and `ties` are there only when the office has that power. */
-export interface OfficeDTO { office: string; since: IsoDate; until: IsoDate | ''; does: string; source: string; source_name: string; untracked: string; acts?: Act[]; ties?: Tie[] }
+export interface OfficeDTO { office: string; since: IsoDate; until: IsoDate | ''; does: string; source: string; source_name: string; untracked: string; acts?: Act[]; ties?: Tie[]; /** The body whose ties it breaks. */ presides?: string }
 
 export type ActKind = 'vetoed' | 'changes' | 'approved';
 export const ACTS: [ActKind, string][] = [['vetoed', 'Vetoed'], ['changes', 'Asked for changes'], ['approved', 'Approved']];

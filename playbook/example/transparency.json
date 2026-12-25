@@ -1,0 +1,14 @@
+{
+  "about": "Exampleton's answers to the questionnaire (playbook/QUESTIONNAIRE.md). build/transparency.py checks it.",
+  "name": "Exampleton",
+  "checked": "2026-12-25",
+  "verdict": "Votes and money, no committees",
+  "summary": "Exampleton publishes council votes and campaign gifts as files. It has no committees.",
+  "groups": [{ "name": "Bills, votes and money", "items": [
+    { "id": "B5", "name": "Floor votes by name", "status": "file", "answer": "Every vote since 2025.", "pages": ["politicians"], "here": ["2025", "2026"], "state": ["2025", "2026"], "sources": [["Agendas", "https://example.org/agendas"]] },
+    { "id": "M5", "name": "Campaign spending", "status": "not-found", "answer": "Not found by us.", "sources": [["Filings", "https://example.org/filings"]] }
+  ] }],
+  "gaps": [{ "title": "What campaigns spent is not public", "items": ["M5"], "cannot": "What each campaign paid for, and whom.", "holder": "City Clerk", "whose": "government", "fix": "Publish the payments beside the gifts." }],
+  "labels": [],
+  "views": []
+}

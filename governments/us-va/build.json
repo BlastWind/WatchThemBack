@@ -1,0 +1,107 @@
+{
+  "about": "What the shared build has to be told about Virginia (build/government.py). Paths are from the repository's root; first in a list is first in force.",
+  "prefix": "va",
+  "skip_pages": [
+    "elections.virginia.gov"
+  ],
+  "place_words": {
+    "va": "virginia"
+  },
+  "folders": {
+    "name_questions": "data/decide/2026-12-22-names",
+    "earlier_name_answers": "data/decide/2026-12-22",
+    "axes": "data/axes",
+    "money": "data/money",
+    "photos": "data/samples/08_rosters/raw/photos"
+  },
+  "money_processors": {
+    "PAC-12-00545": "ActBlue Virginia: it passes gifts on ($63.6M in, $63.5M out) and the campaigns report the original donor, so a gift to it is counted where it went"
+  },
+  "portraits": {
+  "Governor": "https://www.governor.virginia.gov/",
+  "Attorney General": "https://www.oag.state.va.us/",
+  "Lieutenant Governor": "https://www.ltgov.virginia.gov/"
+},
+ "offices_in_words": {
+  "Governor": "governor of virginia|virginia (gubernatorial|governor)",
+  "Attorney General": "attorney general of virginia|virginia attorney general",
+  "Lieutenant Governor": "lieutenant governor of virginia|virginia lieutenant governor",
+  "Delegate": "virginia house of delegates",
+  "Senator": "senate of virginia|virginia senate|virginia state senate"
+},
+ "pictures_taken_off": {
+  "funder-6049247961": "Stop Project 2025: the picture reads only 'Project 2025'",
+  "funder-443c1237da": "Mulchi 4 Senate: from a candidate's campaign site, which the user left out"
+},
+ "news_sites": { "Cardinal News": "cardinalnews.org", "VPM": "www.vpm.org", "WRIC": "www.wric.com", "Virginia Business": "virginiabusiness.com" },
+ "loan_repayments": ["p01793", "p02324", "p03475", "p10760"],
+ "session_when_none": "20261",
+  "rulings": {
+    "first_placements": [
+      "data/axes/session2026/final/assignments.csv"
+    ],
+    "second_rater": [
+      "data/axes/session2026/second_rater/verdicts.csv"
+    ],
+    "ruled": [
+      "data/axes/session2026/second_rater/rulings.csv"
+    ],
+    "placements": [
+      "data/axes/decided/placements.csv",
+      "data/axes/cut_2024/placements.csv",
+      "data/axes/all_sessions/placements.csv",
+      "data/axes/amendments/placements.csv",
+      "data/axes/broad_topics/final_placements.csv",
+      "data/axes/held_out/final_placements.csv",
+      "data/axes/unplaced/placements.csv"
+    ],
+    "off": [
+      "data/axes/decided/off.csv",
+      "data/axes/cut_2024/off.csv"
+    ],
+    "routine": [
+      "data/axes/broad_topics/routine.csv",
+      "data/axes/held_out/routine.csv",
+      "data/axes/unplaced/routine.csv"
+    ],
+    "not_routine": [
+      "data/axes/cut_2024/not_routine.csv"
+    ],
+    "bill_subjects": [
+      "data/axes/bill_subjects/subjects.csv"
+    ],
+    "direction_tags": [
+      "data/axes/directions/two_raters/tags.csv",
+      "data/axes/directions/broad_topics/tags.csv",
+      "data/axes/measures/axis_tags.csv",
+      "data/axes/unplaced/axis_tags.csv"
+    ],
+    "vote_test": [
+      "data/axes/directions/two_raters/vote_test.csv"
+    ],
+    "ballot": [
+      "data/axes/amendments/ballot.csv",
+      "data/axes/ballot_2/ballot.csv",
+      "data/axes/decided/ballot.csv"
+    ],
+    "measures": [
+      "data/axes/measures",
+      "data/axes/measures/local"
+    ],
+    "measures_decided": [
+      "data/axes/measures/decided.csv"
+    ],
+    "news_answers": [
+      "data/decide/2026-12-21/answers.json"
+    ]
+  },
+  "raw": [
+    "data/samples/14_lis_sessions/*/*.csv",
+    "data/samples/01_contributions/raw/20*_*/*.csv",
+    "data/samples/11_results/raw/*.json"
+  ],
+  "terms": "Facts from Virginia's Legislative Information System (copies and a public database approved; the original files are not redistributed), the Department of Elections campaign finance files and official results (public). Matching and labels made by this project: CC BY 4.0. See governments/us-va/record.md.",
+  "may_be_empty": [
+    "bill_law"
+  ]
+}

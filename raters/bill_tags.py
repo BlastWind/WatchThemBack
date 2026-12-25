@@ -2,18 +2,22 @@
 
 A tag stands when both raters gave it. Bills whose two raters share no subject go to a third, whose answer stands where it repeats one of theirs.
 
-  subjects-prep     data/axes/bill_subjects/: every bill on no topic, one item per distinct text
+  subjects-prep     bill_subjects/ in the government's axes folder: every bill on no topic, one item per distinct text
   subjects-third    the split bills, for a third rater -> rater_3/
   subjects-final    subjects.csv (bill, subject, basis), open.csv, handcheck.csv, summary.json
-  directions-prep   data/axes/directions/broad_topics/: every live topic no rater has tagged
+  directions-prep   data/axes/directions/<name of this run>/: every live topic no rater has tagged. The issues are shared, so a tag made for one government serves all
   directions-final  tags.csv, not_agreed.csv, handcheck.csv, summary.json
+Usage: python3 -I raters/bill_tags.py <government> <step> [name of this run, for directions]
 Between them: python3 -I raters/run_claude.py <folder>/spec.json 6 haiku"""
 import collections, csv, json, random, sys
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
-S, D = W / "data/axes/bill_subjects", W / "data/axes/directions/broad_topics"
-PAGES, SEED = W / "app/static/data/us-va", 20261224
+sys.path[:0] = [str(W / "build")]
+import government as G  # noqa: E402
+
+S, D = G.data("axes") / "bill_subjects", W / "data/axes/directions" / (sys.argv[2] if len(sys.argv) > 2 else "broad_topics")
+PAGES, SEED = G.PAGE, 20261224
 BY_RULE = {"charter": "local-land-use", "budget": "state-government"}  # one kind, one subject: no rater needed
 AGREED, THIRD, RULE = "agreed by two raters, not checked by a person", "two of three raters agreed, not checked by a person", "by rule: every {} bill"
 
@@ -24,6 +28,7 @@ def read(p):
 
 
 def write(p, cols, rows):
+    Path(p).parent.mkdir(parents=True, exist_ok=True)
     with open(p, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n", extrasaction="ignore")
         w.writeheader()
@@ -35,8 +40,11 @@ def registry():
     return r["subjects"], [t for t in r["topics"] if t["status"] != "merged"]
 
 
-def batches(out, items, size, name, fill, raters=(1, 2)):
-    """Prompts for run_claude.py, in the form it reads."""
+def batches(out, items, size, name, fill, raters=(1, 2), prompt=""):
+    """Prompts for run_claude.py, in the form it reads. prompt: one of raters/prompts/, copied into the run the first time so it stays with the results."""
+    if prompt and not (out / "method/rater_prompt.md").exists():
+        (out / "method").mkdir(parents=True, exist_ok=True)
+        (out / "method/rater_prompt.md").write_text((W / f"raters/prompts/{prompt}.md").read_text())
     (out / "work").mkdir(parents=True, exist_ok=True)
     text, n = (out / "method/rater_prompt.md").read_text().split("\n---\n", 1)[1], -(-len(items) // size)
     for b in range(n):
@@ -47,7 +55,7 @@ def batches(out, items, size, name, fill, raters=(1, 2)):
             for k, v in {**fill, "{batch_file}": path, "{out_file}": out / f"rater_{r}/batch_{b + 1:03d}.csv"}.items():
                 t = t.replace(k, str(v))
             (out / f"work/prompt_r{r}_b{b + 1:03d}.md").write_text(t)
-    (out / "spec.json").write_text(json.dumps({"name": name, "prompt": str((out / "method/rater_prompt.md").relative_to(W)), "raters": 2, "batch_size": size, "tools": "Read,Write",
+    (out / "spec.json").write_text(json.dumps({"name": name, "prompt": str((out / "method/rater_prompt.md").relative_to(W)), "raters": 2, "batches": n, "batch_size": size, "tools": "Read,Write",
                                                "model": "haiku", "seed": SEED, "out": str(out.relative_to(W))}, indent=1) + "\n")
     print(len(items), "items,", n, "batches, raters", raters)
 
@@ -107,7 +115,7 @@ def subjects_prep():
     items = [{"item": f"s{i:04d}", "title": t, "summary": x, "bills": " ".join(seen[t, x])} for i, (t, x) in enumerate(sorted(seen), 1)]
     write(S / "items.csv", ["item", "bills", "title"], items)
     write(S / "by_rule.csv", ["bill", "subject_id", "basis"], rules)
-    batches(S, [{k: r[k] for k in ("item", "title", "summary")} for r in items], 110, "subjects of the bills on no topic", subject_fill())
+    batches(S, [{k: r[k] for k in ("item", "title", "summary")} for r in items], 110, "subjects of the bills on no topic", subject_fill(), prompt="subjects")
     print(sum(len(v) for v in seen.values()), "bills to judge,", len(rules), "by rule")
 
 
@@ -123,7 +131,7 @@ def first_two(a, b, i):
 def subjects_third():
     a, b, _ = rated()
     text = {r["item"]: r for f in (S / "work").glob("batch_???.jsonl") for r in map(json.loads, open(f, encoding="utf-8"))}
-    batches(S, [text[i] for i in sorted(text) if first_two(a, b, i) is None], 110, "subjects of the bills on no topic", subject_fill(), (3,))
+    batches(S, [text[i] for i in sorted(text) if first_two(a, b, i) is None], 110, "subjects of the bills on no topic", subject_fill(), (3,), prompt="subjects")
 
 
 def subjects_final():
@@ -142,17 +150,16 @@ def subjects_final():
     write(S / "subjects.csv", ["bill", "subject_id", "basis", "reason"], sorted(out, key=lambda r: (r["bill"], r["subject_id"])))
     write(S / "open.csv", ["item", "bills", "title", "rater_1", "rater_2", "rater_3"], left)
     judged = [r for r in out if "title" in r]
-    write(S / "handcheck.csv", ["bill", "title", "subject_id", "basis", "reason", "your_judgment (right / wrong)"], random.Random(SEED).sample(judged, 40))
+    write(S / "handcheck.csv", ["bill", "title", "subject_id", "basis", "reason", "your_judgment (right / wrong)"], random.Random(SEED).sample(judged, min(40, len(judged))))
     s = {"bills": sum(tally.values()), "by_rule": len(read(S / "by_rule.csv")), "bills_with": dict(sorted(tally.items())), "by_subject": dict(collections.Counter(r["subject_id"] for r in out).most_common())}
     (S / "summary.json").write_text(json.dumps(s, indent=1) + "\n")
     print(json.dumps(s, indent=1))
 
 
 def directions_prep():
-    old = W / "data/axes/directions/two_raters"
-    seen = {r["topic_id"] for f in old.glob("rater_*/*.csv") for r in read(f)}
+    seen = {r["topic_id"] for f in D.parent.glob("*/rater_*/*.csv") for r in read(f)}
     topics = sorted((t for t in registry()[1] if t["id"] not in seen), key=lambda t: random.Random(t["id"]).random())
-    batches(D, [{"topic_id": t["id"], **{k: t[k] for k in ("question", "end_a", "end_b")}} for t in topics], 42, "directions of the topics added on 2026-12-23", {"{directions}": W / "data/axes/directions/directions.json"})
+    batches(D, [{"topic_id": t["id"], **{k: t[k] for k in ("question", "end_a", "end_b")}} for t in topics], 42, "directions of the topics no rater had tagged", {"{directions}": W / "data/axes/directions/directions.json"}, prompt="directions")
 
 
 def directions_final():
