@@ -1,0 +1,9 @@
+report,committee_code,committee,type,candidate,party,office,district,submitted,first,last,donor,person,date,amount
+101,C-1,Friends of Avery Stone,candidate,Avery Stone,D,Council Member,1,2025-07-15,2025-01-01,2025-06-30,Maple Builders LLC,no,2025-03-01,2500
+101,C-1,Friends of Avery Stone,candidate,Avery Stone,D,Council Member,1,2025-07-15,2025-01-01,2025-06-30,Jordan Fields,yes,2025-03-02,400
+101,C-1,Friends of Avery Stone,candidate,Avery Stone,D,Council Member,1,2025-07-15,2025-01-01,2025-06-30,Better Exampleton PAC,no,2025-04-09,1200
+102,C-2,Casey Lane for Council,candidate,Casey Lane,R,Council Member,3,2025-07-15,2025-01-01,2025-06-30,Maple Builders LLC,no,2025-05-01,1500
+103,C-3,Reed for Mayor,candidate,Dana Reed,I,Mayor,,2025-07-15,2025-01-01,2025-06-30,Harbor Bank,no,2025-05-20,3000
+104,C-4,Quinn for Mayor,candidate,Robin Quinn,D,Mayor,,2025-07-15,2025-01-01,2025-06-30,Maple Builders LLC,no,2025-05-21,900
+105,P-1,Better Exampleton PAC,PAC,,,,,2025-07-15,2025-01-01,2025-06-30,Harbor Bank,no,2025-02-01,5000
+104,C-4,Quinn for Mayor,candidate,Robin Quinn,D,Mayor,,2025-07-15,2025-01-01,2025-06-30,Maple Builders LLC,no,2025-06-02,-300

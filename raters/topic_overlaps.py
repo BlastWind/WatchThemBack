@@ -15,7 +15,7 @@ from collections import defaultdict
 from pathlib import Path
 
 STOP = set("a an the of to for on in and or by how what which whether may must be is are from with its their at as "
-           "who when much state virginia law rules rule".split())
+           "who when much state law rules rule".split())
 
 
 def words(q):

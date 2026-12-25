@@ -55,7 +55,7 @@ def slugs(s):
 
 def prep(root):
     s, out = paths(root)
-    con = sqlite3.connect(root / "app/trackva.db")
+    con = sqlite3.connect(root / "app/us-va.db")
     tagged = {}
     for t, sub in con.execute("SELECT topic_id, subject_id FROM topic_subject"):
         tagged.setdefault(sub, []).append(t)
@@ -100,7 +100,7 @@ def compare(r1, r2, parent):
 
 def final(root):
     s, out = paths(root)
-    con = sqlite3.connect(root / "app/trackva.db")
+    con = sqlite3.connect(root / "app/us-va.db")
     number = {r["row_id"]: r["bill_number"] for r in read(s / "blind/bills.csv")}
     copies = {}
     for r in read(s / "keys/duplicates.csv"):
@@ -132,8 +132,8 @@ def final(root):
                 reasons2[k] = r["reason"]
     # Rater 1 as it rated, carried through the merges: the database holds the user's rulings and is not used here.
     sys.path.insert(0, str(root / "app"))
-    import build_db  # noqa: E402
-    src = build_db.placements_after_merges()
+    import build_issues  # noqa: E402
+    src = build_issues.placements_after_merges()
     in_scope = {number[i] for i in number} | {c for cs in copies.values() for c in cs}  # the bills rater 2 was shown
     one = {(a["bill_number"], a["topic_id"]): (a["end"], a["centrality"]) for a in src
            if a["basis"].startswith("one rater") and a["bill_number"] in in_scope}

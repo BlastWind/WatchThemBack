@@ -9,7 +9,7 @@ Writes, under data/evidence/us-va/:
   members/items.csv, members/leads.json, members/dossiers/<id>.txt, members/queries.csv
 Bills are matched by number in the notes, and only when a word of the 2026 bill's title is near the number: the same
 number is another bill in another year.
-Reads app/trackva.db, the raw bulk files (through build_money's loaders) and data/money/industry/deep_top10/.
+Reads app/us-va.db, the raw bulk files (through build_money's loaders) and data/money/industry/deep_top10/.
 """
 import csv, json, re, sqlite3, sys
 from collections import Counter, defaultdict
@@ -17,13 +17,16 @@ from datetime import date
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(W / "governments/us-va/normalize"))
-import build_money as M
-import money_load as L
+sys.path[:0] = [str(W / "build"), str(W / "raters"), str(W / "governments/us-va/normalize")]
+import build_money as B
+import government as G
+import load_money as M
+import names as L
 
 OUT = W / "data/evidence/us-va"
 DEEP = W / "data/money/industry/deep_top10"
 BILL = re.compile(r"\b([HS])\.?B\.?\s?(\d{1,4})\b")
+TYPE = {short: filed.title().replace(" Of ", " of ") for filed, short in M.COMMITTEE_TYPE.items()}  # as the filings write it: the raters read these lines
 NEAR_DAYS, NEAR_FLOOR, TOP = 120, 5000, 20
 LAW = ("Va. Code 24.2-954 restricts fundraising by members and statewide officials while the General Assembly is in regular "
        "session, so gifts to them tend to fall before or after it. | https://law.lis.virginia.gov/vacode/24.2-954/")
@@ -114,17 +117,15 @@ VOTE = {"Y": "yes", "N": "no", "X": "'not voting'", "A": "'abstain'"}
 def all_gifts(spellings):
     """Schedule A lines of organisations with one of these normalised names, in every committee's filings.
     spellings: {normalised name: funder id}. Returns {funder id: [(committee, type, date, amount, report id)]}."""
-    folders = sorted(p for p in M.RAW.iterdir() if M.MONTHS.match(p.name) and (p / "Report.csv").exists() and (p / "ScheduleA.csv").exists())
-    kept = {r["ReportId"]: r for r in L.latest(M.load_reports(folders)[0]).values()}
-    out = defaultdict(list)
-    counts = Counter()
-    lines = [a for a in M.load_contributions(folders, kept, counts) if a["IsIndividual"] != "True"]
+    out, counts = defaultdict(list), Counter()
+    kept = {r["ReportId"]: r for r in L.latest(M.reports(counts)).values()}
+    lines = [a for a in M.gifts(kept, counts) if not a["IsIndividual"]]
     for a in lines:
         a["key"] = L.funder_key(a, a["rep"]["CommitteeCode"])
-    for a in M.drop_large_report_repeats(lines, counts):  # a gift told of at once and again in the regular report counts once
+    for a in B.drop_large_report_repeats(lines, counts):  # a gift told of at once and again in the regular report counts once
         fid = spellings.get(a["key"][1])
         if fid and a["date"] >= M.RECENT:
-            out[fid].append((a["rep"]["CommitteeName"].strip(), a["rep"]["CommitteeType"], a["date"], a["amount"], a["ReportId"]))
+            out[fid].append((a["rep"]["CommitteeName"].strip(), TYPE.get(a["rep"]["CommitteeType"], ""), a["date"], a["amount"], a["ReportId"]))
     return out
 
 
@@ -270,7 +271,7 @@ def recheck(con):
 
 
 if __name__ == "__main__":
-    con = sqlite3.connect(f"file:{M.DB}?mode=ro", uri=True)
+    con = sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)
     if sys.argv[1:] == ["recheck"]:
         sys.exit(recheck(con))
     funders(con)

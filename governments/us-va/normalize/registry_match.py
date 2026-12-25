@@ -58,7 +58,7 @@ def irs(want):
 
 def donor_states(ids):
     """The states each funder gave as its own address in the Virginia filings (state code only; nothing else is kept)."""
-    con = sqlite3.connect(W / "app/trackva.db")
+    con = sqlite3.connect(W / "app/us-va.db")
     want = defaultdict(set)
     for fid, rep, raw in con.execute(f"SELECT funder_id, report_id, raw_donor_name FROM contribution WHERE funder_id IN ({','.join('?' * len(ids))})", list(ids)):
         want[(rep, raw.strip().lower())].add(fid)

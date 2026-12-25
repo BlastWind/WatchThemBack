@@ -71,7 +71,7 @@ assert spelled("Virginia Eagle Dist. Co.") == "Virginia Eagle Distributing" and 
 def unlabelled():
     load = lambda f: json.loads((W / "app/static/data/us-va" / f).read_text())
     g, w = load("v3-gifts.json"), load("v3-flows.json")
-    con = sqlite3.connect(f"file:{W}/app/trackva.db?mode=ro", uri=True)
+    con = sqlite3.connect(f"file:{W}/app/us-va.db?mode=ro", uri=True)
     kind, names = dict(con.execute("SELECT id, kind FROM funder")), dict(con.execute("SELECT id, name FROM network_node"))
     listed, labelled = {d[0]: d for d in [*w["donors"], *g["more"]]}, {**g["industry"], **w["industry"]}
     tried = {r["funder_id"] for f in ("described.csv", "face_2026-12-22/labels.csv") for r in read(W / "data/money/industry" / f)}
@@ -108,7 +108,7 @@ def register(con):
 
 
 def registered():
-    con = sqlite3.connect(f"file:{W}/app/trackva.db?mode=ro", uri=True)
+    con = sqlite3.connect(f"file:{W}/app/us-va.db?mode=ro", uri=True)
     has, reg = {r["funder_id"] for r in read(W / "data/money/industry/assignments.csv") if not r["decided_by"].startswith("by rule")}, register(con)
     rows = [{"funder_id": k, "name": n, "code": reg[k][0], "type": reg[k][1], "dollars": round(x)} for k, x, n in given(con) if k in reg and k not in has]
     write(D / "registered.csv", ["funder_id", "name", "code", "type", "dollars"], rows)
@@ -116,7 +116,7 @@ def registered():
 
 
 def ninety():
-    con = sqlite3.connect(f"file:{W}/app/trackva.db?mode=ro", uri=True)
+    con = sqlite3.connect(f"file:{W}/app/us-va.db?mode=ro", uri=True)
     has = {r["funder_id"] for f in ("assignments.csv", "ninety_2026-12-24/registered.csv") for r in read(W / "data/money/industry" / f)}
     tried = {r["funder_id"] for f in ("described.csv", "face_2026-12-22/labels.csv", "unlabelled_2026-12-22/labels.csv") for r in read(W / "data/money/industry" / f)}
     rows, asked = [], []
@@ -155,7 +155,7 @@ def items():
         return ninety()
     if SECOND:
         return unlabelled()
-    con = sqlite3.connect(f"file:{W}/app/trackva.db?mode=ro", uri=True)
+    con = sqlite3.connect(f"file:{W}/app/us-va.db?mode=ro", uri=True)
     names = {r["funder_id"]: r["name"] for r in read(W / "data/money/industry/funders.csv")}
     names |= {i: n for i, n in con.execute("SELECT id, name FROM network_node WHERE id LIKE 'funder-%'")}
     tags = {r["funder_id"]: r for r in read(W / "data/money/industry/assignments.csv")}

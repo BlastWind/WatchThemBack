@@ -1,7 +1,8 @@
-"""Page data for the views beside the main ones. No new judgment: it reshapes what other steps already settled. Writes, under static/data/us-va/:
-  v3-ballot.json          every statewide ballot question with the money for and against it, and the local questions' committees (data/ballot/us-va)
-  v3/budget/<member>.json the budget changes a member asked for (data/budget/us-va/requests.csv)
-  v3-acts.json            what a Governor or an Attorney General did in office beside acting on bills (data/offices/us-va/acts)
+"""Page data for the views beside the main ones, for any government. No new judgment: it reshapes what other steps already settled. A view whose files a
+government does not have is written empty, and the page leaves it out. Writes, under static/data/<government>/:
+  v3-ballot.json          every statewide ballot question with the money for and against it, and the local questions' committees (data/ballot/<government>)
+  v3/budget/<member>.json the budget changes a member asked for (data/budget/<government>/requests.csv)
+  v3-acts.json            what a Governor or an Attorney General did in office beside acting on bills (data/offices/<government>/acts, by the kinds its offices.json lists)
   v3-directions.json      which topics each direction was put on, and the bills that reach it through them
   v3/final/<member>.json  how a member voted on the bills that reach a direction, on final passage
   v3/said/<id>.json       the news and the research about one politician or donor
@@ -14,18 +15,22 @@ from collections import defaultdict
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(W / 'governments/us-va/normalize'))
-import build_db  # noqa: E402
-import lis  # noqa: E402
+sys.path.insert(0, str(W / 'build'))
+import government as G  # noqa: E402
+import tables  # noqa: E402
+from government import iso  # noqa: E402
 
-D = W / 'app/static/data/us-va'  # shortcut: Virginia is the only government built, as in build_v3.py
+D = G.PAGE
+BALLOT, ACTS = G.data('ballot'), G.data('offices') / 'acts'
 NAMED = 1000  # dollars to one committee: a person below it is not named, as in the network
 OPEN = re.compile(r'for the user|neither rater')  # a side that is not settled is not shown as one
 
 
 def read(path):
-    with open(W / path, encoding='utf-8', newline='') as f:
-        return list(csv.DictReader(f))
+    if not path.exists():
+        print('not held, so its view stays empty:', path.relative_to(W))
+        return []
+    return G.read_csv(path)
 
 
 def write(name, data):
@@ -47,22 +52,22 @@ def ballot(con):
             people[to] += x
         else:
             donors[to].append([giver, name, round(x)])
-    ruled = {r['code']: {'side': r['value'].replace('unsettled', 'not found'), 'basis': r['decided_by'] if r['value'] != 'unsettled' else 'neither rater found it; ' + r['decided_by'], **dict([r['corrects'].split('=', 1)] if r['corrects'] else [])} for r in read('data/ballot/us-va/decided.csv')}
+    ruled = {r['code']: {'side': r['value'].replace('unsettled', 'not found'), 'basis': r['decided_by'] if r['value'] != 'unsettled' else 'neither rater found it; ' + r['decided_by'], **dict([r['corrects'].split('=', 1)] if r['corrects'] else [])} for r in read(BALLOT / 'decided.csv')}
     committees = {r['code']: {'name': r['name'], 'questions': [q for q in r['question_id'].split(';') if q], 'local': r['local_question'], 'side': '' if OPEN.search(r['basis']) else r['side'].replace('not found', ''),
                               'basis': r['basis'], 'source': r['source_url'], 'quote': r['quote'], 'raised': round(total[r['code']]), 'donors': donors[r['code']], 'small': round(people[r['code']]),
-                              'years': [r['first_month'][:4], r['last_month'][:4]]} for r in ({**r, **ruled.get(r['code'], {})} for r in read('data/ballot/us-va/committees.csv'))}
+                              'years': [r['first_month'][:4], r['last_month'][:4]]} for r in ({**r, **ruled.get(r['code'], {})} for r in read(BALLOT / 'committees.csv'))}
     topics, known = defaultdict(list), {r[0] for r in con.execute('SELECT id FROM topic')}
-    for r in read('data/axes/amendments/ballot.csv') + read('data/axes/ballot_2/ballot.csv') + read('data/axes/decided/ballot.csv'):  # what each question is about (raters/new_topics.py)
+    for r in G.read_all(G.rulings('ballot')):  # what each question is about (raters/measures.py)
         assert r['topic_id'] in known, r
         topics[r['question_id']].append([r['topic_id'], r['end'], r['centrality'], r['reason']])
     questions = [{**{k: q.get(k) or '' for k in keep}, 'topics': topics[q['id']], 'yes': int(q['yes_votes'] or 0) or None, 'no': int(q['no_votes'] or 0) or None,
-                  'committees': sorted((c for c, x in committees.items() if q['id'] in x['questions']), key=lambda c: -committees[c]['raised'])} for q in read('data/ballot/us-va/questions.csv')]
+                  'committees': sorted((c for c, x in committees.items() if q['id'] in x['questions']), key=lambda c: -committees[c]['raised'])} for q in read(BALLOT / 'questions.csv')]
     assert all(q in {x['id'] for x in questions} for c in committees.values() for q in c['questions'])
-    for r in read('data/ballot/us-va/local_match/matches.csv'):  # raters/local_groups.py
+    for r in read(BALLOT / 'local_match/matches.csv'):  # raters/local_groups.py
         committees[r['code']]['questions'].append(r['question_id'])
     local = [{**dict.fromkeys(keep, ''), 'id': q['id'], 'date': q['date'], 'title': q['title'], 'place': q['place'], 'question_text': q['question_text'], 'result': q['result'], 'result_source': q['url'], 'topics': [],
               'yes': int(q['yes_votes'] or 0) or None, 'no': int(q['no_votes'] or 0) or None, 'committees': sorted((c for c, x in committees.items() if q['id'] in x['questions']), key=lambda c: -committees[c]['raised'])}
-             for q in read('data/ballot/us-va/local.csv')]
+             for q in read(BALLOT / 'local.csv')]
     assert {q for c in committees.values() if c['local'] for q in c['questions']} <= {q['id'] for q in local}
     assert not set(donors) - set(committees), ('a referendum committee without a row in committees.csv', set(donors) - set(committees))
     return {'questions': sorted(questions, key=lambda q: (q['date'], -int(q['id'].rsplit('-', 1)[1])), reverse=True), 'local': [q for q in local if q['committees']], 'committees': committees}
@@ -76,28 +81,33 @@ def budget(kept):
     """{member id: [[session, bill, item, number, title, explanation, first fiscal year, dollars, dollars the year after, address], ...]}, latest first.
     Dollars are None where the request changes words only."""
     out = defaultdict(list)
-    for r in read('data/budget/us-va/requests.csv'):
+    for r in read(G.data('budget') / 'requests.csv'):
         if r['member_id']:
-            i = f"va-member-{r['member_id']}"
+            i = f"{G.PREFIX}-member-{r['member_id']}"
             out[kept.get(i, i)].append([r['session'], r['budget_bill'], r['item'], r['request_number'], r['title'], r['explanation'], r['year_1'], money(r['dollars_year_1']), money(r['dollars_year_2']), r['url']])
     return {i: sorted(rows, key=lambda r: r[0], reverse=True) for i, rows in out.items()}
 
 
+ACT = {  # the kinds of act a role card may list ("acts" in offices.json), each from <kind>.csv, whose column named for the office says who did it
+    'orders': lambda r: [r['number'], r['kind'], r['date'], r['title'], r['url']],
+    'clemency': lambda r: [r['year'], r['kind'], int(r['count']), r['url']],
+    'opinions': lambda r: [r['number'], r['date'], r['asked_by'], r['subject'], r['url']],
+    'cases': lambda r: [r['case'], r['document'], r['url']]}  # a list with no dates cannot be split by holder: it goes to whoever holds the office now
+DAY = {'orders': 2, 'opinions': 1}  # where the date is, for those shown newest first
+
+
 def acts(held):
-    """{politician id: {orders, clemency, opinions, cases}}: each list only for the holder of the office in whose name it was done. held: build_politicians.terms()."""
-    names, out = {}, defaultdict(dict)
-    for office, since, pid, name in held:
-        names[office, name] = pid
-    now = {office: pid for office, _, pid, _ in held}  # oldest first, so the last one holds it now
-    base = 'data/offices/us-va/acts/'
-    put = lambda kind, office, column, rows, shape: [out[names[office, r[column]]].setdefault(kind, []).append(shape(r)) for r in rows if (office, r[column]) in names]
-    put('orders', 'Governor', 'governor', read(base + 'orders.csv'), lambda r: [r['number'], r['kind'], r['date'], r['title'], r['url']])
-    put('clemency', 'Governor', 'governor', read(base + 'clemency.csv'), lambda r: [r['year'], r['kind'], int(r['count']), r['url']])
-    put('opinions', 'Attorney General', 'attorney_general', read(base + 'opinions.csv'), lambda r: [r['number'], r['date'], r['asked_by'], r['subject'], r['url']])
-    out[now['Attorney General']]['cases'] = [[r['case'], r['document'], r['url']] for r in read(base + 'cases.csv')]  # the office's list has no dates, so it cannot be split by holder
+    """{politician id: {kind of act: [...]}}: each list only for the holder of the office in whose name it was done. held: [(office, since, politician id, name)], oldest first."""
+    named, now, out = {(o, name): pid for o, _, pid, name in held}, {o: pid for o, _, pid, _ in held}, defaultdict(dict)
+    for office, card in json.loads((G.HOME / 'offices.json').read_text(encoding='utf-8'))['offices'].items():
+        by = office.lower().replace(' ', '_')
+        for kind in card.get('acts', []):
+            for r in read(ACTS / f'{kind}.csv'):
+                if pid := now.get(office) if kind == 'cases' else named.get((office, r[by])):
+                    out[pid].setdefault(kind, []).append(ACT[kind](r))
     for x in out.values():
-        for kind in ('orders', 'opinions'):
-            x.get(kind, []).sort(key=lambda r: r[2 if kind == 'orders' else 1], reverse=True)
+        for kind, at in DAY.items():
+            x.get(kind, []).sort(key=lambda r: r[at], reverse=True)
     return out
 
 
@@ -150,7 +160,7 @@ def final_votes(con, placed):
 
 def laws(con):
     """{total: sections in the law, titles: [[number, name], ...], sections: [[section, heading, index of its title, chapter, address, [bill, ...]], ...]}: only the sections a bill we list changed."""
-    if not con.execute("SELECT COUNT(*) FROM sqlite_master WHERE name = 'bill_law'").fetchone()[0]:
+    if not tables.holds(con, 'bill_law'):
         return None
     small = lambda s: re.sub(r'\b(And|Of|The|To|In|For|Or)\b', lambda m: m[0].lower(), s.title()) if s.isupper() else s  # a few names are printed in capitals
     order = lambda s: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', s)]
@@ -173,39 +183,19 @@ def reach(con):
     return {'v3-directions.json': write('v3-directions.json', placed), **({'v3-laws.json': write('v3-laws.json', law)} if law else {}), 'members with final votes': len(votes)}
 
 
-def honors():
-    """[(id, session, number, title, row, history lines)] of the resolutions that only honour someone. lis.bills() leaves them out: their votes and patrons count toward
-    nothing. A number carried over to a later file with the same title is one resolution; the House used some numbers twice in one term, for two."""
-    out, home = [], {}
-    for s in lis.FILES:
-        lines = None
-        for r in lis.rows(s, 'Bills.csv'):
-            n, title = lis.number(r['Bill_id']), ' '.join(r['Bill_description'].split())
-            if n[:2] in ('HB', 'SB') or not lis.CEREMONY.match(title):
-                continue
-            lines = lines if lines is not None else lis._lines(s)
-            term = (lis.SAME_TERM.get(s, s), n, title)
-            if term in home:
-                out[home[term]] = (*out[home[term]][:4], r, lines.get(n, []))
-            else:
-                home[term] = len(out)
-                out.append((f'honor-{s}-{n}', s, n, title, r, lines.get(n, [])))
-    return out
-
-
 def measures(con, questions, local, committees):
     """What the Issues page lists beside bills and resolutions: {rows, axes}. rows have the shape of v3-bills.json's, then the kind (honor, ballot, order), the address
     (without http: a page of ours) a note and, for a question with campaign groups, the money raised for yes and for no; the session of a question or an order is its year. axes: {direction id: [[topic, side of end A, toward side 1, toward side 2]]},
     as in v3-directions.json, for these alone. No member voted on them, so nothing here reaches where a member stands."""
-    base, topics, routine, subjects = 'data/axes/measures/', defaultdict(list), {}, defaultdict(list)
-    for run in ('', 'local/'):  # raters/measures.py
-        for r in read(base + run + 'placements.csv'):
+    topics, routine, subjects = defaultdict(list), {}, defaultdict(list)
+    for run in G.rulings('measures'):  # raters/measures.py
+        for r in read(run / 'placements.csv'):
             topics[r['id']].append([r['topic_id'], r['end'], r['centrality']])
-        routine.update({r['id']: r['kind'] for r in read(base + run + 'routine.csv')})
-        for r in read(base + run + 'subjects.csv'):
+        routine.update({r['id']: r['kind'] for r in read(run / 'routine.csv')})
+        for r in read(run / 'subjects.csv'):
             subjects[r['id']].append(r['subject_id'])
     decided = defaultdict(list)
-    for r in read(base + 'decided.csv'):  # a decision replaces whatever the raters said of that measure
+    for r in G.read_all(G.rulings('measures_decided')):  # a decision replaces whatever the raters said of that measure
         decided[r['id']].append(r)
     for i, rs in decided.items():
         topics[i], kind = [[r['topic_id'], r['end'], 'main'] for r in rs if r['topic_id']], rs[0]['routine']
@@ -227,23 +217,24 @@ def measures(con, questions, local, committees):
     raised = lambda q: [sum(committees[c]['raised'] for c in q['committees'] if committees[c]['side'] == side) for side in ('yes', 'no')]
     share = lambda y, n: f'{100 * y / (y + n):.0f}% yes' if y and n else ''
     rows = []
-    for i, s, n, title, r, lines in honors():
-        outcome = build_db.resolution_outcome([(d, x) for d, x, *_ in lines])[0]
-        rows.append(row(i, lis.label(s, n), title, outcome, lis.chief({'row': r, 'file': s, 'number': n})[1], day_of(r['Introduction_date']), s, 'honor', lis.bill_url(s, n), what='honor'))
+    for i, s, label, title, introduced, outcome, chief, url in con.execute('SELECT * FROM honor ORDER BY rowid'):
+        rows.append(row(i, label, title, outcome, chief, iso(introduced), s, 'honor', url, what='honor'))
         rows[-1][14] = ['honors']
     for q in questions:
         struck = q['note'].startswith('Not in force')
         rows.append(row(q['id'], 'Ballot question', q['title'], q['result'] + ' by voters' + (', then struck down in court' if struck else ''), '', q['date'], q['date'][:4], 'ballot', 'ballot/' + q['id'], share(q['yes'], q['no'])))
         rows[-1].append(raised(q) if q['committees'] else None)
     paid = {q['id']: q for q in local}
-    for r in read('data/ballot/us-va/local.csv'):
+    for r in read(BALLOT / 'local.csv'):
         y, n = int(r['yes_votes'] or 0), int(r['no_votes'] or 0)
         rows.append(row(r['id'], 'Ballot question, ' + r['place'], r['title'] + ': ' + r['question_text'], r['result'] and r['result'] + ' by voters', '', r['date'], r['date'][:4], 'ballot', 'ballot/' + r['id'] if r['id'] in paid else r['url'], share(y, n)))
         if r['id'] in paid:
             rows[-1].append(raised(paid[r['id']]))
-    for r in read('data/offices/us-va/acts/orders.csv'):
-        i = f"us-va-order-{r['governor'].split()[-1].lower()}-{'eo' if r['kind'] == 'executive order' else 'ed'}-{r['number']}-{r['date']}"  # raters/measures.py, order_id
-        rows.append(row(i, f"{r['kind'].capitalize()} {r['number']}", r['title'], 'signed', 'Governor ' + r['governor'], r['date'], r['date'][:4], 'order', r['url']))
+    for office, card in json.loads((G.HOME / 'offices.json').read_text(encoding='utf-8'))['offices'].items():
+        for r in read(ACTS / 'orders.csv') if 'orders' in card.get('acts', []) else ():
+            who = r[office.lower().replace(' ', '_')]
+            i = f"{G.ID}-order-{who.split()[-1].lower()}-{'eo' if r['kind'] == 'executive order' else 'ed'}-{r['number']}-{r['date']}"  # raters/measures.py, order_id
+            rows.append(row(i, f"{r['kind'].capitalize()} {r['number']}", r['title'], 'signed', f'{office} {who}', r['date'], r['date'][:4], 'order', r['url']))
     ids = {r[0] for r in rows}
     assert len(ids) == len(rows) and not {*topics, *routine, *subjects} - ids, sorted({*topics, *routine, *subjects} - ids)[:5]
 
@@ -258,11 +249,6 @@ def measures(con, questions, local, committees):
         if len(sides[i, d]) == 1:  # as for a bill: one its issues put on both sides is on neither
             axes.setdefault(d, {}).setdefault(t, [t, a, [], []])[1 + side].append(i)
     return {'rows': rows, 'axes': {d: list(ts.values()) for d, ts in axes.items()}}
-
-
-def day_of(d):
-    y, m, day = build_db.mdy(d)
-    return f'{y:04d}-{m:02d}-{day:02d}' if y else ''
 
 
 def build(con, kept, held):

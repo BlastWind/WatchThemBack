@@ -1,4 +1,4 @@
-"""Put the checked evidence on the site: python3 -I build/build_evidence.py [government, default us-va].
+"""Put the checked evidence on the site: python3 -I build/build_evidence.py [government].
 
 Reads data/evidence/<government>/{funders,members}/published.json (raters/verify.py writes them: only claims whose quote
 code found in a page we opened and the checker accepted) -> app/static/data/<government>/evidence.json.
@@ -7,7 +7,8 @@ import csv, json, sys
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
-sys.path.append(str(W / "raters"))
+sys.path[:0] = [str(W / "build"), str(W / "raters")]
+import government as G  # noqa: E402
 import ledger as LG  # noqa: E402
 
 
@@ -46,9 +47,10 @@ def add(d, rows, texts):
 
 
 def main():
-    gov = sys.argv[1] if len(sys.argv) > 1 else "us-va"
-    read = lambda kind: json.loads((W / "data/evidence" / gov / kind / "published.json").read_text(encoding="utf-8"))
-    E, funders = W / "data/evidence" / gov, read("funders")
+    gov = G.ID
+    E = G.data("evidence")
+    read = lambda kind: json.loads((E / kind / "published.json").read_text(encoding="utf-8")) if (E / kind / "published.json").exists() else {}
+    funders = read("funders")
     rows = lambda p: list(csv.DictReader(p.open(encoding="utf-8", newline=""))) if p.exists() else []
     old = {(r["id"], r["text"]) for r in rows(E / "funders/out_of_date.csv")}  # totals the filings no longer show (evidence_inputs.py recheck)
     d = page({k: {b: [c for c in v if (k, c["text"]) not in old] if isinstance(v, list) else v for b, v in f.items()} for k, f in funders.items()}, read("members"))

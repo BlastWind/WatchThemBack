@@ -1,0 +1,11 @@
+{
+  "about": "What the shared build has to be told about Exampleton (build/government.py). Paths are from the repository's root; first in a list is first in force.",
+  "prefix": "zz-ex",
+  "place_words": { "ex": "exampleton" },
+  "network_floors": [1000, 500],
+  "session_when_none": "2026",
+  "rulings": {
+    "placements": ["governments/us-zz-exampleton/source/placements.csv"],
+    "routine": ["governments/us-zz-exampleton/source/routine.csv"]
+  }
+}

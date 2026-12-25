@@ -1,23 +1,26 @@
-"""Summarise the page data (members with photos, money and direction counts; the largest funders): static/data/us-va/lab.json.
+"""Summarise the page data (members with photos, money and direction counts; the largest funders): static/data/<government>/lab.json.
 The design lab page that first used it is gone; build/build_v2.py builds on this summary for the site.
-Reads only what build/export_json.py and governments/us-va/normalize/build_money.py already wrote; adds no new judgment.
+Reads only what build/export_json.py and build/build_money.py already wrote; adds no new judgment.
 Run: python3 -I build/build_lab.py"""
-import glob, json, os, shutil
+import glob, json, os, shutil, sys
 
-D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'app', 'static', 'data', 'us-va')  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I leaves the script's folder off the path
+import government as G  # noqa: E402
+
+D = str(G.PAGE)
 load = lambda *p: json.load(open(os.path.join(D, *p), encoding='utf-8'))
-PHOTOS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'samples', '08_rosters', 'raw', 'photos')  # governments/us-va/fetch/roster_fetch.py photos
+PHOTOS = str(G.data('photos'))  # <the source's id of the member>.<ext>
 TOP_FUNDERS = 120  # ponytail: the web shows the largest givers only; raise or page it if the lab becomes the product
 
 def copy_photos():
-    """Copy each downloaded official photo to static/data/us-va/photos/<member id>.<ext>; returns {member id: file name}."""
+    """Copy each downloaded official photo to static/data/<government>/photos/<member id>.<ext>; returns {member id: file name}."""
     out = os.path.join(D, 'photos')
     os.makedirs(out, exist_ok=True)
     names = {}
     for path in glob.glob(os.path.join(PHOTOS, '*.*')):
         lis_id, ext = os.path.basename(path).rsplit('.', 1)
-        names['va-member-' + lis_id] = 'va-member-' + lis_id + '.' + ext
-        shutil.copyfile(path, os.path.join(out, names['va-member-' + lis_id]))
+        names[G.PREFIX + '-member-' + lis_id] = G.PREFIX + '-member-' + lis_id + '.' + ext
+        shutil.copyfile(path, os.path.join(out, names[G.PREFIX + '-member-' + lis_id]))
     return names
 
 
@@ -43,7 +46,7 @@ def build():
         to = sorted(([index[g['member_id']], round(g['total'])] for g in f['gave_to'] if g['member_id'] in index), key=lambda e: -e[1])
         funders.append({'id': f['id'], 'name': f['name'], 'kind': f['kind'], 'total': sum(t for _, t in to), 'to': to})
     funders.sort(key=lambda f: -f['total'])
-    period = next(load('money', m['id'] + '.json')['period'] for m in members if m['raised'] is not None)
+    period = next((load('money', m['id'] + '.json')['period'] for m in members if m['raised'] is not None), None)
     return {'directions': directions, 'members': members, 'funders': funders[:TOP_FUNDERS], 'funders_total': len(funders), 'period': period}
 
 if __name__ == '__main__':

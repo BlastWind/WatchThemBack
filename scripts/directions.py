@@ -2,7 +2,7 @@
 
   prep   write the rater's input: work/batch_NN.json, each a slice of the topic list (question, ends, scope only)
   final  check the raters' outputs, write tags.csv and handcheck_60.csv
-  test   score each direction against the votes (needs the app database, app/trackva.db), write vote_test.csv
+  test   score each direction against the votes (needs the app database, app/us-va.db), write vote_test.csv
 
 Usage: python3 -I scripts/directions.py <step> <repo root>
 """
@@ -145,7 +145,7 @@ def cross_subject(scores, party, direction, body, members=None):
 
 def test(root, out):
     import sqlite3
-    db = sqlite3.connect(f"file:{root / 'app/trackva.db'}?mode=ro", uri=True)
+    db = sqlite3.connect(f"file:{root / 'app/us-va.db'}?mode=ro", uri=True)
     tags = read_csv(out / "tags.csv")
     side_of = {(r["topic_id"], r["direction_id"]): r["end_a_side"] for r in tags}
     subject_of = dict(db.execute("SELECT id, subject_id FROM topic"))

@@ -1,11 +1,60 @@
 {
   "place": "Virginia",
   "legislature": "the General Assembly",
+  "bodies": [
+    {
+      "name": "House",
+      "letter": "H",
+      "member": "Delegate",
+      "short": "Del."
+    },
+    {
+      "name": "Senate",
+      "letter": "S",
+      "member": "Senator",
+      "short": "Sen."
+    }
+  ],
+  "offices": [
+    "Governor",
+    "Lieutenant Governor",
+    "Attorney General",
+    "Senator",
+    "Delegate"
+  ],
+  "whole": "Statewide",
+  "executive": "Governor",
+  "to_voters": [
+    "HJ",
+    "SJ"
+  ],
+  "unseen": {
+    "letter": "S",
+    "line": "^Assigned\\b.*\\bsub:",
+    "gap": "C4-senate",
+    "text": "No subcommittee vote found by us. Why?"
+  },
   "bills_site": "LIS",
   "law": "the Code of Virginia",
   "elections_office": "the Department of Elections",
   "results_from": "2023",
-  "money": { "name": "Virginia Department of Elections", "gifts": "https://www.elections.virginia.gov/candidatepac-info/reporting/", "payments": "https://cfreports.elections.virginia.gov/", "report": "https://cfreports.elections.virginia.gov/Report/Index/" },
-  "budget": { "name": "State Budget site", "url": "https://budget.lis.virginia.gov/" },
-  "news": { "since": "2024", "outlets": ["Cardinal News", "VPM", "WRIC", "Virginia Business"] }
+  "money": {
+    "name": "Virginia Department of Elections",
+    "gifts": "https://www.elections.virginia.gov/candidatepac-info/reporting/",
+    "payments": "https://cfreports.elections.virginia.gov/",
+    "report": "https://cfreports.elections.virginia.gov/Report/Index/"
+  },
+  "budget": {
+    "name": "State Budget site",
+    "url": "https://budget.lis.virginia.gov/"
+  },
+  "news": {
+    "since": "2024",
+    "outlets": [
+      "Cardinal News",
+      "VPM",
+      "WRIC",
+      "Virginia Business"
+    ]
+  }
 }

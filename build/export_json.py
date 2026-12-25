@@ -1,18 +1,15 @@
-"""Write the JSON files the page reads, from app/trackva.db into app/static/data/us-va/ (one folder per government).
+"""Write the JSON files the page reads, from the government's database into app/static/data/<government>/.
 
-Run by governments/us-va/normalize/build_db.py. The TypeScript server only serves these files; which end a vote moved toward is
+Run by build/build_issues.py. The TypeScript server only serves these files; which end a vote moved toward is
 decided here, as part of the data build.
 """
 import json, re, shutil, sqlite3, sys
 from pathlib import Path
 
-sys.path.append(str(Path(__file__).resolve().parents[1] / "governments/us-va/normalize"))
-import lis  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import government as G  # noqa: E402
 
-APP = Path(__file__).resolve().parent.parent / "app"
-DB = APP / "trackva.db"
-OUT = APP / "static" / "data" / "us-va"  # shortcut: Virginia is the only government built; the reorg's shared build takes the id as an argument.
-BODIES = ("House", "Senate")
+DB, OUT, BODIES = G.DB, G.PAGE, G.BODIES
 SAFE_ID = re.compile(r"[A-Za-z0-9-]+")  # ids become file names
 
 
@@ -78,11 +75,12 @@ def by_number(n):
 
 def bill_sort(b):
     """'HB 19' before 'HB 20', and the latest regular session (its bills carry no year) before 'HB 19 (2025)', that before 2024's."""
-    prefix, digits, *year = b["number"].split(" ")
-    return -int(year[0].strip("()")) if year else -9999, prefix, int(digits)
+    number, _, year = b["number"].partition(" (")
+    return -int(year[:4]) if year else -9999, re.match(r"\D*", number)[0].strip(), [int(d) for d in re.findall(r"\d+", number)]
 
 
 assert sorted(["HB 2 (2024)", "SB 1", "HB 20", "HB 9 (2025)", "HB 3"], key=lambda n: bill_sort({"number": n})) == ["HB 3", "HB 20", "SB 1", "HB 9 (2025)", "HB 2 (2024)"]
+assert sorted(["Ord. 2026-14", "Ord. 2026-9", "ORD3"], key=by_number) == ["ORD3", "Ord. 2026-9", "Ord. 2026-14"]
 
 
 SPLITS = {}  # roll call id -> {party letter: [yeas, nays]}; filled by load_splits
@@ -158,10 +156,9 @@ def api_directions(con, q):
 
 def api_meta(con, q):
     out = dict(con.execute("SELECT key, value FROM meta").fetchall())
-    held = {r[0] for r in con.execute("SELECT DISTINCT session FROM bill")}
-    out["sessions"] = [[s, n] for s, n in [*reversed(lis.SESSIONS.items()), (lis.FILED_BEFORE, "Carried over from 2022")] if s in held]
+    out["sessions"] = [list(r) for r in con.execute("SELECT id, name FROM session WHERE id IN (SELECT session FROM bill) ORDER BY starts DESC")]
     out["basis"] = [r[0] for r in con.execute("SELECT DISTINCT basis FROM assignment ORDER BY basis")]
-    out["names"] = json.loads((Path(__file__).resolve().parents[1] / "governments/us-va/names.json").read_text(encoding="utf-8"))  # what the shared views call things here
+    out["names"] = G.NAMES  # what the shared views call things here
     return out
 
 

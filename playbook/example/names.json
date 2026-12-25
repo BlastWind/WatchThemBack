@@ -1,0 +1,16 @@
+{
+  "place": "Exampleton",
+  "legislature": "the City Council",
+  "bodies": [{ "name": "City Council", "letter": "C", "member": "Council Member", "short": "Council Member" }],
+  "offices": ["Mayor", "Council Member"],
+  "whole": "Citywide",
+  "executive": "Mayor",
+  "to_voters": [],
+  "bills_site": "the council's agenda site",
+  "law": "the City Code",
+  "elections_office": "the City Clerk",
+  "results_from": "2025",
+  "money": { "name": "City Clerk", "gifts": "https://example.org/filings", "payments": "https://example.org/filings", "report": "https://example.org/filings/" },
+  "budget": { "name": "Budget Office", "url": "https://example.org/budget" },
+  "news": { "since": "2025", "outlets": [] }
+}

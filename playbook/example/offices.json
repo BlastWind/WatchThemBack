@@ -1,0 +1,6 @@
+{
+  "about": "Role cards for the offices that do more than vote. powers names the shared panels in app/src/v3office.ts.",
+  "offices": {
+    "Mayor": { "powers": ["ties"], "presides": "City Council", "does": "The Mayor presides over the council and votes only when it is evenly split.", "source": "https://example.org/charter", "source_name": "City Charter, section 4", "untracked": "" }
+  }
+}

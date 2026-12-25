@@ -8,7 +8,7 @@ This is a set-valued judgment (a topic may get several tags), which raters.py's 
 run keeps its parts: method kept with the results, blind raters, agreements applied, the rest listed, a sample.
 
 Usage: python3 -I scripts/directions_v2.py prep|final|test|check <repo root>
-test (needs app/trackva.db) repeats the first run's vote test (scripts/directions.py) on these tags, with each topic
+test (needs app/us-va.db) repeats the first run's vote test (scripts/directions.py) on these tags, with each topic
 counted under the subject it was drafted under (its first subject), and writes vote_test.csv with one plain sentence
 per direction that the site shows.
 """
@@ -134,7 +134,7 @@ def test(root):
     sys.path.insert(0, str(root / "scripts"))
     from directions import side_scores, cross_subject, median
     out = out_dir(root)
-    db = sqlite3.connect(f"file:{root / 'app/trackva.db'}?mode=ro", uri=True)
+    db = sqlite3.connect(f"file:{root / 'app/us-va.db'}?mode=ro", uri=True)
     side_of = {(r["topic_id"], r["direction_id"]): r["end_a_side"] for r in read(out / "tags.csv")}
     subject_of = {t["id"]: t["subjects"][0] for t in json.load(open(root / "data/registry/topics.json"))["topics"]}
     party = dict(db.execute("SELECT id, party FROM member"))

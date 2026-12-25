@@ -15,14 +15,14 @@ Governor, Lieutenant Governor, Attorney General, Senator (40 districts), Delegat
 |---|---|---|---|
 | Bills, history, votes, members, committees, seats, patrons | LIS bulk files of every session from 2023 on (data/samples/14_lis_sessions/SOURCES.md) | `fetch/lis_fetch.py`, `fetch/roster_fetch.py` | Copies and a public database approved; redistributing the original files is not (kept out of git) |
 | District, party, photo of members serving now | https://house.vga.virginia.gov/members, the Senate's member list | `fetch/roster_fetch.py` | public pages |
-| Pictures of other politicians; logos of organisations | the statewide offices' own pages, Wikipedia and Wikimedia Commons (free licences only), organisations' own home pages | `fetch/pictures.py` | public pages; `data/pictures/us-va/METHOD.md` |
+| Pictures of other politicians; logos of organisations | the statewide offices' own pages, Wikipedia and Wikimedia Commons (free licences only), organisations' own home pages | `raters/pictures.py` | public pages; `data/pictures/us-va/METHOD.md` |
 | Contributions (Schedule A), payments (Schedule D), reports | Department of Elections bulk folder, https://apps.elections.virginia.gov/SBE_CSV/CF/ | `fetch/money_fetch.py` (the host's robots.txt disallows every agent; allowed as files the Department publishes for download, AGENTS.md, 2026-12-20) | public; files hold street addresses, phones and emails, which are never read into the tables |
 | Election results: every candidate, votes, winner (2023 onward) | Department of Elections results site, https://enr.elections.virginia.gov/results/public/virginia | `fetch/results_fetch.py` | public; no robots.txt (see data/samples/11_results/SOURCES.md) |
 | The law naming the elected offices | https://law.lis.virginia.gov (approved 2026-12-20) | not fetched yet | public |
 | Member budget requests, 2012 onward | https://budget.lis.virginia.gov | `fetch/budget_fetch.py` | public pages; data/samples/15_budget_requests/SOURCES.md |
 | Executive orders, clemency reports, Attorney General opinions and consumer cases | the offices' own sites and archived copies | `fetch/acts_fetch.py` | public pages; data/samples/16_office_acts/SOURCES.md |
 | Statewide ballot questions, and the side each referendum committee is on | Department of Elections, committee registrations, news | by two raters (data/ballot/us-va/METHOD.md) | public pages |
-| News | the eight sites approved 2026-12-20 (plan.md) and any public site since | not fetched yet | Virginia Mercury and VPM bar AI crawlers by name in robots.txt, which the user ruled a refusal (2026-12-20): not fetched |
+| News | the outlets named in `build.json`, `news_sites` | `raters/news_fetch.py` | Virginia Mercury and VPM bar AI crawlers by name in robots.txt, which the user ruled a refusal (2026-12-20): not fetched |
 
 Each sample's own `SOURCES.md` under `data/samples/` gives the exact files and retrieval dates.
 
@@ -42,5 +42,9 @@ Each sample's own `SOURCES.md` under `data/samples/` gives the exact files and r
 
 ## Stages
 
-`fetch/` downloads raw files into `data/samples/` (not in git). `normalize/` builds the database from them
-(`build_db.py`, then `build_money.py`); splitting it at the standard tables is step 2 of the order of work.
+`fetch/` downloads raw files into `data/samples/` (not in git). `normalize/load_votes.py`, `load_money.py`, `load_elections.py` and `load_law.py` read them
+into the standard tables; `build/build_all.py us-va` runs them and everything after. `build.json` says where Virginia's older folders are, which rulings
+are in force, and what only Virginia needs. `normalize/budget_requests.py` and `office_acts.py` turn the budget site's pages and the offices' own lists into
+`data/budget/us-va/` and `data/offices/us-va/acts/`, when those are fetched again. The labelling inputs (`funder_list.py`, `registry_match.py`, `face_labels.py`,
+`funder_industries.py`, `evidence_inputs.py`) belong to Virginia's dated runs; a new government uses `raters/industries.py`.
+`test_us_va.py` checks what is true of Virginia only.

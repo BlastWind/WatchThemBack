@@ -10,5 +10,7 @@ Acts chapter: the Code online had not yet been updated with the 2026 session's l
 Also checked that day: https://lis.blob.core.windows.net/lisfiles/20261/SECTION.CSV and other spellings, 404 (LIS's
 2026 bill-to-section file); the legacy full-text page for a 2026 chapter said the database was unavailable.
 
-Fed: governments/us-va/normalize/build_law.py (tables law, law_change, bill_law). Only section numbers and headings
+Fetched by governments/us-va/fetch/law_fetch.py (written 2026-12-24; before that by hand).
+
+Fed: governments/us-va/normalize/load_law.py (tables law, law_change, bill_law). Only section numbers and headings
 are kept, never the text of the Code.

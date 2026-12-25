@@ -1,6 +1,6 @@
 // Two ways into the bills beside topics: the direction a bill moves in (more rules on businesses, more disclosure), and the section of the law it changed.
 // A direction is put on a topic, never on a single bill, so a bill always shows it under the topic it came through. Data: build/views.py.
-import { billName, billRow, box, cap, db, entry, ENOUGH, facts, filterBox, fold, get, govHref, h, icon, label, leanKey, link, median, memberHref, num, out, pageHead, pct, plural, seg, share, shares, sourceTopics, sourceVotes, spectrum, title, billHref, topicHref, track,
+import { bodyShown, bodySwitch, billName, billRow, box, cap, db, entry, ENOUGH, facts, filterBox, fold, get, govHref, h, icon, label, leanKey, tickKey, partyTicks, ticksSaid, link, memberHref, num, out, pageHead, pct, plural, seg, share, shares, sourceTopics, sourceVotes, spectrum, title, billHref, topicHref, track,
   type BillRow, type Body, type Dir, type Kid, type Member, type View } from './v3lib.js';
 import { billsOn, SIDES, toward, votesToward, type BillKey, type FinalVotesDTO, type Placed, type Side } from './v3sums.js';
 
@@ -25,25 +25,24 @@ export const topicTags = async (topic: string): Promise<Record<'A' | 'B', HTMLEl
 /** The directions a bill moves in, by way of its topics. */
 export const billTags = async (bill: BillKey): Promise<HTMLElement[]> => (await tagsBy(p => SIDES.find(s => toward(p, s).includes(bill)) ?? null)).map(tag);
 
-let chamber: Body = 'House';
-/** A box whose content is one chamber's, with the switch between the two. */
+let chamber: Body = '';
+/** A box whose content is one voting body's, with the switch between them. */
 function byChamber(heading: Kid, draw: (body: Body) => Kid): HTMLElement {
-  const el = h('div', { class: 'swap' }), show = (): void => el.replaceChildren(box([h('b', null, heading), seg('Chamber', [['House', 'House'], ['Senate', 'Senate']], chamber, v => { chamber = v; show(); })], draw(chamber)));
+  chamber = bodyShown(chamber);
+  const el = h('div', { class: 'swap' }), show = (): void => el.replaceChildren(box([h('b', null, heading), bodySwitch(chamber, v => { chamber = v; show(); })], draw(chamber)));
   show();
   return el;
 }
-const middle = (i: number, body: Body, party: string): number => median(shares(i, m => m.body === body && m.party === party));
 
 /** Every axis as a track, with the median of each party on it. */
 export function axesOverview(all: DirectionsDTO): HTMLElement {
   const rows = db.site.directions.map((d, i) => ({ d, i, topics: (all[d.id] || []).length, bills: SIDES.reduce((a, s) => a + billsOn(all[d.id] || [], s).size, 0) })).sort((a, b) => b.bills - a.bills);
   const row = (body: Body) => ({ d, i, topics, bills }: typeof rows[number]): HTMLElement => {
-    const [D, R] = ['D', 'R'].map(p => middle(i, body, p));
     return h('li', null, h('span', { class: 'line' }, link(directionHref(d), h('b', null, d.name)), h('small', null, facts(plural(topics, 'issue'), plural(bills, 'bill')))),
-      db.usable[i] ? track('Median Democrat ' + pct(D) + ' toward ' + d.side_1 + ', median Republican ' + pct(R), [['tick pD', D], ['tick pR', R]], d)
+      db.usable[i] ? track('Share toward ' + d.side_1 + '. ' + ticksSaid(i, body), partyTicks(i, body), d)
         : [h('span', { class: 'track' }), h('span', { class: 'poles' }, h('small', null, d.side_2), h('small', null, d.side_1)), h('small', null, bills ? 'Too few votes to place the parties.' : 'No bill is on this axis yet.')]);
   };
-  return byChamber('Where the parties stand', body => [h('p', { class: 'sub' }, 'The ticks are the median ', h('i', { class: 'key tick pD' }), 'Democrat and the median ', h('i', { class: 'key tick pR' }), 'Republican in the ' + body + '.'), h('ul', { class: 'leanings two' }, rows.map(row(body)))]);
+  return byChamber('Where the parties stand', body => [h('p', { class: 'sub' }, tickKey(body)), h('ul', { class: 'leanings two' }, rows.map(row(body)))]);
 }
 
 export async function directionView(id: string, member: string): Promise<View> {
@@ -85,7 +84,7 @@ async function memberOn(d: Dir, i: number, placed: Placed[], m: Member): Promise
   };
   const v = share(m, i), most: Side = cast[2].length > cast[1].length ? 2 : 1, all = cast[1].length + cast[2].length;
   show(most);
-  const marks = ['D', 'R'].map((p): [string, number] => ['tick p' + p, middle(i, m.body, p)]);
+  const marks = partyTicks(i, m.body);
   return { title: m.name + ', ' + d.name.toLowerCase(), body: [
     pageHead(d.name, all ? ['How ', link(memberHref(m), title(m)), ' voted. A no on a bill counts toward the opposite side.'] : [link(memberHref(m), title(m)), ' has no final vote here.'], ...AXES, [d.name, directionHref(d)], [m.name]),
     v == null ? null : box(null, leanKey(m), h('div', { class: 'leanings' }, track(pct(v) + ' toward ' + d.side_1, [...(db.usable[i] ? marks : []), ['at', v]], d))),

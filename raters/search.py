@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pages import alone  # noqa: E402
 
 W = Path(__file__).resolve().parents[1]
+PLACES = sorted({json.loads(p.read_text(encoding="utf-8"))["place"] for p in (W / "governments").glob("*/names.json")})  # a place's own name says nothing about a result
 PACE, JITTER, DRY, TIMEOUT = 3.0, 3.0, 4, 60
 # Measured 2026-12-21 over 35 searches: Brave's addresses are its own redirects (useless here), and DuckDuckGo, Qwant and
 # Mojeek refused every time. Asking only these four leaves the places in the list to addresses we can open.
@@ -28,7 +29,7 @@ OPTIONS = {"max_results": 10, "engines": ["startpage", "yandex", "yahoo", "googl
 
 
 CONTACT = re.compile(r"[\w.+-]+@[\w-]+(\.[a-z]{2,})+|(?<![\d/=_-])(\+?1[-. ])?(\(\d{3}\) ?|\d{3}[-. ])\d{3}[-. ]\d{4}(?![\d-])"
-                     r"|\b\d{2,5} (?!Virginia |Supreme |General |House |Senate )([A-Z][a-z]+ ){1,3}(Street|Road|Avenue|Drive|Lane|Court|Boulevard|Suite|St\.|Rd\.?|Ave\.?|Dr\.|Ln\.?|Blvd\.?)(?!\w)")
+                     r"|\b\d{2,5} (?!Supreme |General |House |Senate " + "".join(f"|{re.escape(p)} " for p in PLACES) + r")([A-Z][a-z]+ ){1,3}(Street|Road|Avenue|Drive|Lane|Court|Boulevard|Suite|St\.|Rd\.?|Ave\.?|Dr\.|Ln\.?|Blvd\.?)(?!\w)")
 
 
 def no_contacts(text):
@@ -63,7 +64,7 @@ def names_it(result, terms):
 
 def keep(result, q):
     u = urlsplit(result["url"])
-    stems = lambda text: {w[:5] for w in plain(text).split() if len(w) > 3 and w != "virginia"}  # donation, donations
+    stems = lambda text: {w[:5] for w in plain(text).split() if len(w) > 3 and w not in {x for p in PLACES for x in plain(p).split()}}  # donation, donations
     return u.scheme in ("http", "https") and "." in u.netloc and \
         (names_it(result, q.get("terms", "")) or len(stems(q["query"]) & stems(shown(result))) >= 2)
 

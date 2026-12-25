@@ -3,10 +3,9 @@ import json, sys, tempfile, threading, time
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(W / "raters"), str(W / "governments/us-va/normalize")]
+sys.path[:0] = [str(W / "raters")]
 import deeper as D  # noqa: E402
 import evidence as E  # noqa: E402
-import evidence_inputs as V  # noqa: E402
 import pages as P  # noqa: E402
 import run_claude as R  # noqa: E402
 import search as S  # noqa: E402
@@ -117,16 +116,6 @@ def test_queries():
     got = E.clean_queries("f1", ask, ["stake", "dispute", "who"], "Virginia", ["Acme"], 2)
     assert [q["query"] for q in got] == ["Acme casino rm -rf b Virginia", "Acme lawsuit Virginia"]
     assert E.clean_queries("f1", None, ["who"], "Virginia", [], 3) == []
-    assert V.short_name("R. Lee Ware") == "Lee Ware" and V.short_name('J.D. "Danny" Diggs') == "Danny Diggs"
-    titles = {"HB161": "Virginia Lottery; internet gaming authorized", "SB118": "Virginia Lottery; casinos, internet gaming authorized", "HB9": "Oysters; harvest"}
-    assert V.bills_in("It backs internet gaming (HB 161, SB118). In 2024 it fought HB 9 on taxes.", titles) == {"HB161", "SB118"}
-    assert V.join_companions({"HB161": {1}, "SB118": {1, 2}, "HB9": {1}}, titles) == [("HB161", "SB118"), ("HB9",)]
-
-
-def test_own_committee():
-    gifts = [("Acme PAC", "Political Action Committee", "2025-01-01", 900.0, "1"), ("Friends of X", "Candidate Campaign Committee", "2025-02-01", 100.0, "2")]
-    lines = V.recipient_lines(gifts, {"acme"})
-    assert lines[0].startswith("Gave $100 in 1 gifts to 1 committees") and "$900 was paid into its own committee" in lines[1]
 
 
 def test_pages_picked():

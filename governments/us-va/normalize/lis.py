@@ -169,6 +169,26 @@ def bills():
     return out
 
 
+def honors():
+    """[(id, session, number, title, row, history lines)] of the resolutions that only honour someone. bills() leaves them out: their votes and patrons count toward
+    nothing. A number carried over to a later file with the same title is one resolution; the House used some numbers twice in one term, for two."""
+    out, home = [], {}
+    for s in FILES:
+        lines = None
+        for r in rows(s, "Bills.csv"):
+            n, title = number(r["Bill_id"]), " ".join(r["Bill_description"].split())
+            if n[:2] in ("HB", "SB") or not CEREMONY.match(title):
+                continue
+            lines = lines if lines is not None else _lines(s)
+            term = (SAME_TERM.get(s, s), n, title)
+            if term in home:
+                out[home[term]] = (*out[home[term]][:4], r, lines.get(n, []))
+            else:
+                home[term] = len(out)
+                out.append((f"honor-{s}-{n}", s, n, title, r, lines.get(n, [])))
+    return out
+
+
 def bill_id(session, n):
     """The id of a bill as one session's file names it: 'va-20241-HB17' for the HB17 that 2025's file carried over; '' when it is not held."""
     return next((i for i in (f"va-{s}-{n}" for s in (session, SAME_TERM.get(session, ""), FILED_BEFORE if session == "20231" else "")) if i in bills()), "")
