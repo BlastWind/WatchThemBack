@@ -336,7 +336,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 }
 
 /* ---- The money web: bubbles of donors, every politician beside them ---- */
-.money { --even: light-dark(#c9aef0, #67509a); --lean-D: light-dark(#8fb4f5, #3a6bab); --lean-R: light-dark(#f29c98, #a34a4f); --out: light-dark(#e39a00, #ffc53d); --in: light-dark(#0b9a8d, #2dd4bf); }
+.money { --neither: light-dark(#c5cbd4, #57606e); --even: light-dark(#c9aef0, #67509a); --lean-D: light-dark(#8fb4f5, #3a6bab); --lean-R: light-dark(#f29c98, #a34a4f); --out: light-dark(#e39a00, #ffc53d); --in: light-dark(#0b9a8d, #2dd4bf); }
 .nsize { flex: 0 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); white-space: nowrap; } .nbubble.plain { background: var(--panel) !important; outline: 2px solid var(--even); outline-offset: -2px; } .nbubble.plain.adds { outline: 1.5px dashed var(--ink-2); outline-offset: -3px; }
 .nsize .seg { flex-wrap: wrap; }
 .nsize > span:first-child { min-width: 42px; } .nwhen .btn { height: 30px; } .nwhen .btn[hidden], .nwhen .sub:empty { display: none; }
@@ -375,7 +375,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
 .nface { display: grid; justify-items: center; align-content: start; width: 100%; height: calc(var(--cell, 46px) + 28px); padding: 2px 0 0; border: 0; background: none; color: var(--ink-2); } .nface .face { width: calc(var(--cell, 46px) - 8px); height: auto; aspect-ratio: 1; font-size: calc(var(--cell, 46px) / 4.4); box-shadow: 0 0 0 2px var(--ring); transition: opacity 0.2s, filter 0.2s; } .nface small { max-width: 100%; margin-top: 3px; overflow: hidden; font-size: 10px; line-height: 12px; text-overflow: ellipsis; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .nface small span { display: block; overflow: hidden; text-overflow: ellipsis; }
 .nwall.aimed .nface:not(.lit) .face { opacity: 0.2; } .nwall.aimed .nface:not(.lit) small { opacity: 0.45; } .nface:hover, .nface:focus-visible { z-index: 2; } .nface:is([aria-pressed=true], .me) .face { box-shadow: 0 0 0 2px var(--ring), 0 0 0 5px var(--in); }
-.wkey .nplain { flex: none; width: 16px; height: 16px; border: 2px solid var(--even); border-radius: 50%; background: var(--panel); }
+.wkey .nplain { flex: none; width: 16px; height: 16px; border: 2px solid var(--even); border-radius: 50%; background: var(--panel); } .wkey .nplain.grey { background: var(--neither); border-color: var(--neither); }
 @media (max-width: 1240px) { .money:has(> .panel:not([hidden])) { grid-template-columns: minmax(0, var(--web)) minmax(0, var(--wall)); } .nedge.side { position: fixed; inset: var(--top) calc(var(--side) - 5px) 0 auto; z-index: 26; } .money > .panel { position: fixed; inset: var(--top) 0 0 auto; z-index: 25; width: var(--side); box-sizing: border-box; box-shadow: var(--shadow); } }
 @media (max-width: 900px) {
   /* The faces stay on screen while the donors scroll beneath them, so a tap on a donor shows its effect. */
