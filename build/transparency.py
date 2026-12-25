@@ -13,6 +13,7 @@ STATUS = HAVE | {'partial', 'not-found', 'unreachable', 'not-recorded', 'not-kep
 MISSING = {'not-found', 'unreachable', 'not-recorded', 'not-kept'}
 VIEW = {'complete', 'some', 'not-built', 'blocked'}
 PAGES = {'money', 'politicians', 'topics', 'committees', 'laws'}
+HOW = {'bulk', 'pages'}  # a file for all of it, or web pages and PDFs that need scraping
 WHOSE = {'government', 'ours', 'outlets'}
 
 
@@ -36,7 +37,8 @@ def problems(d):
         *(f"{i['id']}: {k} must be two years in order" for i in shown for k in ('here', 'state') if k in i and not (len(i[k]) == 2 and i[k][0] <= i[k][1])),
         *(f"{p['text']}: a # needs numbers by year, years two in order, a count we know" for p in parts(d) if ('#' in p['text']) != ('by' in p or 'count' in p) or p.get('count', 'unplaced') not in BY_YEAR or ('years' in p and not p['years'][0] <= p['years'][1])),
         *(f"{i['id']}: {u} starts a download, link to the page that offers it" for i in items for _, u in i.get('sources', []) if re.search(r'\.(csv|zip|xlsx?)$', u, re.I)),
-        *(f"{i['id']}: access is closed, and says why, or slow" for i in items if 'access' in i and not (i['access'][0] == 'slow' or i['access'][0] == 'closed' and i['access'][1])),
+        *(f"{i['id']}: access is closed, and says why" for i in items if 'access' in i and not (i['access'][0] == 'closed' and i['access'][1])),
+        *(f"{i['id']}: provided says how it is published, bulk or pages, with years in order if any" for i in items if (i.get('pages') and i['status'] not in MISSING and not i.get('provided')) or any(p[0] not in HOW or len(p) > 1 and not p[1][0] <= p[1][1] for p in i.get('provided', []))),
         *(f"{i['id']}: on a page and partial, but nothing says what is missing" for i in items if i.get('pages') and i['status'] == 'partial' and not i.get('short')),
         *(f"{g['title']}: whose gap?" for g in d['gaps'] if g['whose'] not in WHOSE),
         *(f"{v['id']}: unknown status {v['status']}" for v in views if v['status'] not in VIEW),
@@ -105,10 +107,11 @@ assert problems(_of([_item('A', 'file'), _item('B', 'not-found')], _gap('B'))) =
 assert problems(_of([_item('B', 'not-found')])) == ['B: needs exactly one gap, has 0']
 assert problems(_of([_item('A', 'file')], _gap('A'))) == ['A: a gap names it, but it is not missing']
 assert len(problems(_of([_item('A', 'lost'), _item('B', 'partial')], _gap('A', 'B')))) == 2
-assert problems(_of([_item('A', 'file', pages=['money'], here=['2023', '2026'])])) == []
-assert problems(_of([_item('A', 'file', pages=['money'], here=['2023', '2026']), _item('B', 'file', **{'in': 'A'})])) == [] and len(problems(_of([_item('B', 'file', **{'in': 'A'})]))) == 1
-assert len(problems(_of([_item('A', 'file', pages=['x'], here=['2026', '2023'])]))) == 2
-assert len(problems(_of([_item('A', 'file', access=['paywall', 'x'])]))) == 1 and problems(_of([_item('A', 'file', access=['slow', 'x'])])) == []
+assert problems(_of([_item('A', 'file', pages=['money'], here=['2023', '2026'], provided=[['bulk']])])) == []
+assert problems(_of([_item('A', 'file', pages=['money'], here=['2023', '2026'], provided=[['bulk']]), _item('B', 'file', **{'in': 'A'})])) == [] and len(problems(_of([_item('B', 'file', **{'in': 'A'})]))) == 1
+assert len(problems(_of([_item('A', 'file', pages=['x'], here=['2026', '2023'], provided=[['bulk']])]))) == 2
+assert len(problems(_of([_item('A', 'file', access=['paywall', 'x'])]))) == 1 and problems(_of([_item('A', 'file', access=['closed', 'x'])])) == []
+assert [len(problems(_of([_item('A', 'file', pages=['money'], **x)]))) for x in ({}, {'provided': [['bulk', ['2023', '2026']], ['pages']]}, {'provided': [['slow']]}, {'provided': [['bulk', ['2026', '2023']]]})] == [1, 0, 1, 1]
 assert len(problems(_of([_item('A', 'file', short=[{'text': '# votes'}, {'text': 'x', 'years': ['2026', '2023']}, {'text': '# y', 'count': 'unplaced'}])]))) == 2
 assert len(problems(_of([_item('A', 'file', sources=[['x', 'https://a.gov/B.CSV'], ['y', 'https://a.gov/files']])]))) == 1
 for _v, _bad in ((_view('complete', published=['2023', '2026'], loaded=['2023', '2026']), 0), (_view('some', missing='m'), 0), (_view('some'), 1), (_view('blocked', missing='m'), 1),

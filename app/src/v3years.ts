@@ -7,8 +7,12 @@ export type Standing = 'missing' | 'waiting' | 'partial' | 'held';
 export const ABSENT: Partial<Record<Status, string>> = { 'not-recorded': 'Not recorded', 'not-kept': 'Not kept', unreachable: 'Behind a CAPTCHA', 'not-found': 'Not found by us' };
 /** One thing missing from a record. `years`: the years it is missing for; without them, all. `by`: how many are missing, by year, put where the text says #; with `of`, the share they are of that total. */
 export interface Short { text: string; years?: Years; by?: Record<Year, number>; of?: Record<Year, number> }
+/** How a record is published: 'bulk', a file for all of it, or 'pages', web pages or PDFs to be scraped; without years, for all of them. */
+export type Published = [mode: 'bulk' | 'pages', years?: Years];
 /** How many of the years shown a record covers. */
 export const covered = (x: Years | undefined, [from, to]: Years): number => x ? Math.max(0, Math.min(Number(x[1]), Number(to)) - Math.max(Number(x[0]), Number(from)) + 1) : 0;
+/** The ways a record is published that cover some of the years shown. */
+export const publishedIn = (ways: Published[] | undefined, shown: Years): Published[] => (ways || []).filter(([, years]) => !years || covered(years, shown));
 /** What is missing from a record in the years shown, in words; '' when nothing is. */
 export const shortIn = (short: string | Short[] | undefined, shown: Years): string => typeof short === 'string' ? short : (short || []).flatMap(p => {
   if (p.years && !covered(p.years, shown)) return [];

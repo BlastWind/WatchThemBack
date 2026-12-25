@@ -10,7 +10,7 @@ import { checkEdit, withEdit } from './edit';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
 import { latest, missedWin, partyOf, politiciansOf, standing, yearsPicked, statewideNow, SeatDTO } from './v3people';
-import { covered, lacking, shortIn, yearsBy, standing as standingIn } from './v3years';
+import { covered, lacking, publishedIn, shortIn, yearsBy, standing as standingIn } from './v3years';
 import { adopted, stopped, byTopic, givenTo, kindOf, votesToward } from './v3sums';
 import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3flow';
 
@@ -24,6 +24,8 @@ import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3f
   assert.deepEqual([['2023', '2023'], ['2024', '2024'], ['2024', '2025'], ['2025', '2026']].map(([a, b]) => shortIn(lacks, [a, b])), ['', 'names, in 1 vote; 5% of dollars', 'names, in 9 votes; 1% of dollars', 'names, in 8 votes; late 2026']);
   assert.deepEqual([['2000', '2026'], ['2012', '2025'], ['2025', '2026'], ['2011', '2026']].map(([a, b]) => lacking({ here: ['2012', '2025'], short: 'x' }, [a, b])), ['2000 → 2011, 2026; x', 'x', '2026; x', '2011, 2026; x']);
   assert.equal(standingIn({ status: 'file', here: ['2012', '2026'] }, ['2012', '2026']), 'held');
+  const ways: Parameters<typeof publishedIn>[0] = [['bulk', ['2023', '2026']], ['pages', ['1994', '2022']]], modes = (a: string, b: string) => publishedIn(ways, [a, b]).map(([m]) => m).join();
+  assert.deepEqual([modes('2000', '2026'), modes('2024', '2026'), modes('2000', '2010'), publishedIn([['pages']], ['2000', '2001']).length, publishedIn(undefined, ['2000', '2001']).length], ['bulk,pages', 'bulk', 'pages', 1, 0]);
   assert.deepEqual(yearsBy({ here: ['2012', '2025'], state: ['2005', '2025'] }, ['2000', '2026']), { ours: '2012 → 2025', theirs: '2005 → 2011', none: '2000 → 2004, 2026' });
   const gifts = { status: 'file', here: ['2012', '2026'], state: ['1999', '2026'] } as const, inYears = (x: object, a: string, b: string) => standingIn(x, [a, b]);
   assert.deepEqual([inYears(gifts, '2000', '2026'), inYears(gifts, '2000', '2005'), inYears({ ...gifts, state: undefined }, '2000', '2005'), inYears({ ...gifts, short: 'x' }, '2012', '2026'), inYears({ status: 'not-found' }, '2023', '2026'), inYears({ status: 'pages' }, '2000', '2001')], ['partial', 'waiting', 'missing', 'partial', 'missing', 'held']);
