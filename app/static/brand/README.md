@@ -14,7 +14,7 @@ Put the files in the top folder at the root of the site, and keep `brand/` next 
 <meta property="og:description" content="How legislators voted and who funded them">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://watchthemback.org/">
-<meta property="og:image" content="https://watchthemback.org/og-image.png">
+<meta property="og:image" content="https://watchthemback.org/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="WatchThemBack logo: an eye lighting up seats in a chamber">
