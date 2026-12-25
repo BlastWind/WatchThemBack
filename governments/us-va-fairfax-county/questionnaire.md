@@ -145,12 +145,13 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 
 ## Step 4: What have we built?
 
-Stages 3 to 6, 2026-12-25. Bills are not on issues, donors have no industry, spending is not sorted, and there is no news or picture (stages 7 to 10).
+Stages 3 to 6 and 8, 2026-12-25. Donors have no industry, spending is not sorted, donors' names have not been checked for doubles, and there is no news or picture (stages 7, 9 and 10).
 
 | Loaded | Years | Count | Checked against |
 | --- | --- | --- | --- |
 | Board meetings | 14 January 2020 to 8 December 2026 | 154 | The index and the 2026 schedule page. The 2020 and 2021 schedule pages are gone, so for those years the index is the only list |
-| Votes by name | the same | 3,224 votes, on 3,865 measures; 566 honors | The printed count of each vote. 13 of 4,220 disagree and are left out |
+| Votes by name | the same | 3,224 votes, on 3,844 measures; 566 honors | The printed count of each vote. 13 of 4,220 disagree and are left out |
+| Issues, our own work | the same | 1,825 measures on an issue, 1,759 routine, 260 on neither | Two raters, or two of three; the agent decided 107 by rule or from the text. Nobody has checked them: `data/axes/us-va-fairfax-county/METHOD.md` |
 | Elections | November 2019 to March 2026 | 24 seats, 112 people | The results PDFs, and the state's file for the three shared offices in 2023 |
 | Gifts | January 2020 to December 2026 | 16,832, $7,100,580, to 114 committees of 103 people | The total each report states: 1,191 reports, no difference |
 | Payments | the same | 15,702, $8,413,089 | The same 1,191 reports, no difference |

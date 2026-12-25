@@ -13992,6 +13992,375 @@
    ],
    "source": "data/axes/unplaced/decided.csv",
    "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-29",
+   "question": "Whether more homes may be built on a site",
+   "end_a": "Allows more homes or denser housing, by a rezoning, a plan change or an approval",
+   "end_b": "Holds the site to fewer homes, or refuses or delays the change",
+   "subjects": [
+    "local-land-use",
+    "housing"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-30",
+   "question": "Whether a site may be used for more, or for something other than homes",
+   "end_a": "Allows a new use, more floor area, more height or longer hours, by a rezoning, a plan change or a special approval",
+   "end_b": "Holds the site to its present uses and limits, or refuses or delays the change",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-31",
+   "question": "Whether a site may depart from a zoning standard",
+   "end_a": "Waives or loosens a standard for the site, such as fence height, screening or street length",
+   "end_b": "Holds the site to the standard, or adds a condition",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-32",
+   "question": "Whether a site may have fewer parking spaces than the rules require",
+   "end_a": "Allows fewer spaces, or lowers the number required",
+   "end_b": "Holds the site to the number required, or raises it",
+   "subjects": [
+    "local-land-use",
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-33",
+   "question": "How long an approved project has to start building or open",
+   "end_a": "Gives more time",
+   "end_b": "Refuses or shortens the time",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-34",
+   "question": "How much land is in protected farm and forest districts",
+   "end_a": "Creates, renews or enlarges a district",
+   "end_b": "Removes land, or declines to add or renew it",
+   "subjects": [
+    "local-land-use",
+    "agriculture-animals"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-35",
+   "question": "What a locality charges for its permits, inspections and services",
+   "end_a": "Adds or raises a fee",
+   "end_b": "Lowers, waives or removes a fee",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-36",
+   "question": "Whether a public street or right-of-way is closed or given up",
+   "end_a": "Closes, vacates or abandons it, or part of it",
+   "end_b": "Keeps it in public use",
+   "subjects": [
+    "transportation",
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-37",
+   "question": "Who may park on a public street, and when",
+   "end_a": "Adds or widens a limit, such as permit-only parking or a ban on some vehicles",
+   "end_b": "Removes or narrows a limit",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-38",
+   "question": "How traffic is slowed or kept out of residential streets",
+   "end_a": "Adds speed humps, signs, extra fines or limits on through traffic",
+   "end_b": "Removes or refuses them",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-39",
+   "question": "Whether trucks passing through may use a road",
+   "end_a": "Bars or limits through trucks",
+   "end_b": "Keeps the road open to them",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-40",
+   "question": "Which streets are kept up at public expense",
+   "end_a": "Takes a street into the public road system",
+   "end_b": "Leaves its upkeep to its owners, or takes it out of the system",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-41",
+   "question": "What riders pay for public transit",
+   "end_a": "Raises a fare, or ends a free or reduced one",
+   "end_b": "Lowers a fare, or adds a free or reduced one",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "taxes-38",
+   "question": "How high the local real estate tax rate is",
+   "end_a": "Raises the rate, or allows a higher one",
+   "end_b": "Lowers the rate",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "environment-30",
+   "question": "What people pay for public water, sewer and stormwater service",
+   "end_a": "Adds or raises a charge",
+   "end_b": "Lowers or waives a charge",
+   "subjects": [
+    "environment",
+    "energy-utilities"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "state-government-36",
+   "question": "Whether a public authority may borrow for a private organization's project",
+   "end_a": "Allows or approves the borrowing, such as tax-exempt bonds",
+   "end_b": "Limits or refuses it",
+   "subjects": [
+    "state-government",
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "veterans-emergency-19",
+   "question": "Whether private ambulance services may operate in a locality",
+   "end_a": "Allows it, or removes a condition",
+   "end_b": "Refuses it, or adds a condition",
+   "subjects": [
+    "veterans-emergency",
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "behavioral-social-27",
+   "question": "How much public money goes to health care and social services",
+   "end_a": "Adds or widens money",
+   "end_b": "Reduces or narrows money",
+   "subjects": [
+    "behavioral-social",
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from two raters' proposals: what a county board decides; the user welcomes new ones as needed"
+  },
+  {
+   "id": "police-prisons-27",
+   "question": "How far local police work with other agencies",
+   "end_a": "Adds, renews or widens an agreement to work together",
+   "end_b": "Ends, limits or refuses one",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from the measures the first pass left open; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-42",
+   "question": "Which roads, paths and crossings are built or widened",
+   "end_a": "Moves a project forward",
+   "end_b": "Drops, delays or narrows a project",
+   "subjects": [
+    "transportation",
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "us-va-fairfax-county",
+     "session": "2020"
+    }
+   ],
+   "source": "data/axes/us-va-fairfax-county/new_topics/proposed.json",
+   "added": "2026-12-25, by Claude, from the measures the first pass left open; the user welcomes new ones as needed"
   }
  ]
 }

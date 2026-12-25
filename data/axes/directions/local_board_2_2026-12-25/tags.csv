@@ -1,0 +1,2 @@
+topic_id,direction_id,end_a_side,basis,direction,end_a_is,question,end_a,end_b,r1_reason,r2_reason
+transportation-42,D15,1,"agreed by two raters, not checked by a person",Growth or preservation,growth,"Which roads, paths and crossings are built or widened",Moves a project forward,"Drops, delays or narrows a project","End A moves a road or path project forward, which is building and growth rather than preservation.","End A moves a road or crossing project forward, which is building and expansion, the growth side."

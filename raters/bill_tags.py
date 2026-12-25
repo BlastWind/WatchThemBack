@@ -9,7 +9,7 @@ A tag stands when both raters gave it. Bills whose two raters share no subject g
   directions-final  tags.csv, not_agreed.csv, handcheck.csv, summary.json
 Usage: python3 -I raters/bill_tags.py <government> <step> [name of this run, for directions]
 Between them: python3 -I raters/run_claude.py <folder>/spec.json 6 haiku"""
-import collections, csv, json, random, sys
+import collections, csv, json, random, re, sqlite3, sys
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
@@ -33,6 +33,31 @@ def write(p, cols, rows):
         w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n", extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
+
+
+def blinder(titles, surnames):
+    """A function that takes out of a summary who moved it and how the vote went, which minutes print and a rater must not see."""
+    last = r"(?:" + "|".join(map(re.escape, sorted(surnames, key=len, reverse=True))) + r")\b"
+    who = r"(?:(?:Acting[- ])?(?:Vice[- ])?(?:" + "|".join(map(re.escape, sorted(titles, key=len, reverse=True))) + r") (?:[A-Z][\w.'’]*[ -])*?" + last + ")"
+    steps = [(who, "a member"), (r"(?<=seconded by )" + last + "|" + last + r"(?= moved\b)", "a member"), (r"a member a member", "a member"), (r"^.{0,60}?a member,? (?:relinquished the Chair to a member,? and )?(?:further |also |then |jointly )?moved,?(?: for)?(?: that)?:? ", "Moved: "),
+             (r"\b[Oo]n (?:a )?motion (?:of|by) a member,? ?", ""), (r"(?:and )?(?:jointly )?seconded by a member(?: and a member)?,? ?", ""),
+             (r",? ?(?:and )?(?:it )?(?:was )?(?:carried|passed|failed) by (?:an? )?(?:unanimous|recorded|roll call|vote)\b[^,.;•]*(?:,?[”\"]? ?(?:and )?a member[^,.;•]*)*,?[”\"]?,? ?", " "),
+             (r"(?:with )?a member (?:being|abstaining|voting|recusing)\b[^,.;•]*[,.]?[”\"]?,? ?", "")]
+    def blind(text):
+        for a, b in steps:
+            text = re.sub(a, b, text or "", flags=re.I if "carried" in a else 0)
+        return " ".join(text.split()).lstrip(" ,")
+    return blind
+
+
+assert blinder({"Councilor", "Chairman"}, {"Lee", "Ruiz"})("On motion of Councilor Ann Lee, seconded by Chairman Ruiz, and carried by a vote of six, Councilor Lee being absent, the Council approved the lease.") == "the Council approved the lease."
+assert blinder({"Chairman", "Councilor"}, {"Lee", "Ruiz"})("Chairman Ruiz relinquished the Chair to Vice-Chairman Lee and moved that the Council ban Lee Street parking.") == "Moved: the Council ban Lee Street parking."
+
+
+def blind():
+    """The blinder for this government: the words for its members, and their names."""
+    names = [n for n, in sqlite3.connect(G.DB).execute("SELECT name_raw FROM member")]
+    return blinder({*(b["member"] for b in G.NAMES["bodies"]), "Chairman", "Chairwoman", "Chair", "President", "Speaker"}, {re.sub(r",.*$| (?:Jr\.?|Sr\.?|I{2,3}|IV)$", "", n).split()[-1] for n in names})
 
 
 def registry():
@@ -103,14 +128,14 @@ def subjects_prep():
     text = {}
     for f in (PAGES / "pack/v3-bill").glob("*.json"):
         text.update(json.loads(f.read_text(encoding="utf-8")))
-    seen, rules = {}, []
+    seen, rules, clean = {}, [], blind()
     index = json.loads((PAGES / "v3-bills.json").read_text())  # [key, .., [topics] at 6, .., the kind of routine bill at 12]; the pack leaves the largest bills out
     for key, kind in sorted((b[0], b[12] or "") for b in index if not b[6]):
         if kind in BY_RULE:
             rules.append({"bill": key, "subject_id": BY_RULE[kind], "basis": RULE.format(kind)})
             continue
         b = text[key]
-        t = (b["title"], (b["summary"] or "")[:300])
+        t = (b["title"], clean(b["summary"])[:300])
         seen.setdefault(t, []).append(key)
     items = [{"item": f"s{i:04d}", "title": t, "summary": x, "bills": " ".join(seen[t, x])} for i, (t, x) in enumerate(sorted(seen), 1)]
     write(S / "items.csv", ["item", "bills", "title"], items)

@@ -35,10 +35,10 @@ def member_record(page):
             if b.get('vote') not in ('Y', 'N') or not tally or (b['number'], tally['body']) in seen or party not in tally['by_party']:
                 continue
             seen.add((b['number'], tally['body']))
-            side = party_side(tally['by_party'][party])
-            if not side:
-                continue
             split = tally['by_party'][party]
+            side = party_side(split)
+            if not side or sum(split) < 2:  # nobody else of the party voted: a member cannot break with themselves
+                continue
             percent = 100 * max(split) // sum(split)
             count = counts.setdefault(percent, [0, 0])
             count[0] += 1
@@ -80,6 +80,8 @@ def build():
 
 
 if __name__ == '__main__':
+    lone = {'member': {'party': 'R'}, 'topics': [{'id': 't', 'bills': [{'number': 'X1', 'vote': 'Y', 'reason': '', 'lis_url': '', 'tally': {'body': 'B', 'date': '', 'lis_url': '', 'yeas': 9, 'nays': 1, 'by_party': {'R': [1, 0], 'D': [8, 1]}}}]}]}
+    assert member_record(lone)[0] == [] and member_record({**lone, 'member': {'party': 'D'}})[0] == [[88, 1, 0]]
     assert party_side([61, 0]) == 'Y' and party_side([4, 18]) == 'N' and party_side([3, 3]) is None
     site, bills = build()
     assert all(50 <= percent <= 100 and 0 <= broke <= of for m in site['members'] for percent, of, broke in m['unity'])

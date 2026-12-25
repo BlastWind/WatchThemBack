@@ -1,0 +1,3 @@
+topic_id,direction_id,end_a_side,reason
+transportation-42,D15,1,"End A moves a road or crossing project forward, which is building and expansion, the growth side."
+police-prisons-27,none,,"End A adds or renews an agreement between agencies, which is not a rule on businesses, individuals, government or a cost, so no direction fits cleanly."

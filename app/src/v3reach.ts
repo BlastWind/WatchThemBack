@@ -2,6 +2,7 @@
 // A direction is put on a topic, never on a single bill, so a bill always shows it under the topic it came through. Data: build/views.py.
 import { bodyShown, bodySwitch, billName, billRow, box, cap, db, entry, ENOUGH, facts, filterBox, fold, get, govHref, h, icon, label, leanKey, tickKey, partyTicks, ticksSaid, link, memberHref, num, out, pageHead, pct, plural, seg, share, shares, sourceTopics, sourceVotes, spectrum, title, billHref, topicHref, track,
   type BillRow, type Body, type Dir, type Kid, type Member, type View } from './v3lib.js';
+import { notLoaded } from './v3transparency.js';
 import { billsOn, SIDES, toward, votesToward, type BillKey, type FinalVotesDTO, type Placed, type Side } from './v3sums.js';
 
 export type DirectionsDTO = Record<string, Placed[]>;
@@ -94,7 +95,9 @@ async function memberOn(d: Dir, i: number, placed: Placed[], m: Member): Promise
 export const lawHref = (section: string): string => govHref('law/' + encodeURIComponent(section));
 const lawRow = ([section, heading, , , , bills]: SectionDTO): HTMLElement => h('li', null, h('span', { class: 'line' }, h('span', null, link(lawHref(section), h('b', null, '§ ' + section), ' ' + heading)), h('small', null, plural(bills.length, 'bill'))));
 export async function lawsView(open: string): Promise<View> {
-  const d = await get<LawsDTO>('v3-laws'), sessions = new Set(d.sections.flatMap(s => s[5]).map(k => db.bill.get(k)?.[10])), late = db.meta.sessions.slice(0, db.meta.sessions.findIndex(([s]) => sessions.has(s))); // sessions newer than any the law cites
+  const d = await get<LawsDTO>('v3-laws').catch(() => null);
+  if (!d) return { title: 'Laws', body: pageHead('Laws', [await notLoaded('laws') ? 'Which laws each measure changed is published, and is not on this site yet. ' : 'We have no list of the laws each measure changed. ', link(govHref('transparency'), 'See what the public record holds'), '.']) };
+  const sessions = new Set(d.sections.flatMap(s => s[5]).map(k => db.bill.get(k)?.[10])), late = db.meta.sessions.slice(0, db.meta.sessions.findIndex(([s]) => sessions.has(s))); // sessions newer than any the law cites
   const titles = d.titles.map(([n, name], i) => { const sections = d.sections.filter(s => s[2] === i); return { n, name, sections, bills: new Set(sections.flatMap(s => s[5])).size }; }).sort((a, b) => b.bills - a.bills);
   const list = h('div', { class: 'box flush' }), row = ({ n, name, sections, bills }: typeof titles[number]): HTMLElement => {
     const inside = h('div', { class: 'tbills' }), fill = (): void => { if (!inside.childNodes.length) inside.append(h('ul', { class: 'list tight' }, fold([...sections].sort((a, b) => b[5].length - a[5].length).map(lawRow), 15, 'sections'))); };

@@ -305,9 +305,10 @@ NAMED_GROUP = 5001  # dollars in and out: a group outside v3-gifts.json is named
 
 def candidates(con, seated):
     """[id, name, party, dollars raised, runs, {}, where] for everyone with money, neither a member nor `seated`, who lost a race held since
-    SINCE (where: 'Lost') or won one (its body, or 'Left' for a seat outside the voting bodies that somebody else has won since); largest first.
+    SINCE (where: 'Lost') or won one: its body; 'Left' for a seat outside the voting bodies that somebody else has won since, or one they won and then left; 'Elected' for the
+    latest winner of an office whose official list of holders ("several") does not name them yet; largest first. The page moves whoever's term is still ahead (names.json, terms_start).
     runs: as in statewide(), races already held first."""
-    sits, _ = seated_together(con)
+    sits, several = seated_together(con)
     last = dict(con.execute("SELECT e.office_id, MAX(e.cycle) FROM election e JOIN candidacy c ON c.election_id = e.id WHERE c.result LIKE 'won%' GROUP BY 1"))
     raised, out = dict(con.execute('SELECT politician_id, ROUND(SUM(amount)) FROM contribution GROUP BY 1')), {}
     for pid, name, mid, party, office, body, district, cyc, result, votes, src, oid in con.execute("""
@@ -320,8 +321,8 @@ def candidates(con, seated):
             if run not in p[4]:
                 p[4].append(run)
             if cyc >= SINCE and result.startswith(('won', 'lost')) and p[6] in ('', 'Lost'):
-                left = body not in (*G.BODIES, 'statewide') and cyc < last[oid] and pid not in sits
-                p[6] = 'Lost' if result.startswith('lost') or left and p[6] else 'Left' if left else body
+                left = body not in (*G.BODIES, 'statewide') and cyc < (max(last.values()) if office in several else last[oid]) and pid not in sits or 'then left' in result
+                p[6] = 'Lost' if result.startswith('lost') or left and p[6] else 'Left' if left else 'Elected' if office in several and pid not in sits else body
     return sorted((p for p in out.values() if p[6]), key=lambda p: -p[3])
 
 

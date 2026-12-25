@@ -1,0 +1,40 @@
+{
+ "bills": 1928,
+ "by_rule": 91,
+ "bills_with": {
+  "0 subjects": 205,
+  "1 subjects": 1660,
+  "2 subjects": 53,
+  "no agreement": 10
+ },
+ "by_subject": {
+  "local-land-use": 629,
+  "transportation": 322,
+  "state-government": 217,
+  "environment": 126,
+  "courts-civil": 80,
+  "housing": 70,
+  "energy-utilities": 58,
+  "taxes": 48,
+  "elections": 39,
+  "behavioral-social": 35,
+  "civil-rights": 26,
+  "business-consumer": 26,
+  "technology-privacy": 25,
+  "veterans-emergency": 22,
+  "agriculture-animals": 16,
+  "police-prisons": 16,
+  "professions": 16,
+  "labor": 15,
+  "honors": 13,
+  "criminal": 13,
+  "health-care": 13,
+  "k12": 12,
+  "ethics-transparency": 8,
+  "alcohol-cannabis-gaming": 5,
+  "firearms": 3,
+  "higher-ed": 2,
+  "artificial-intelligence": 1,
+  "reproductive": 1
+ }
+}

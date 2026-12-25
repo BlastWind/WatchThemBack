@@ -9,9 +9,9 @@ import { checkAnswer, Item } from './decide';
 import { checkEdit, withEdit } from './edit';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
-import { latest, missedWin, partyOf, politiciansOf, standing, yearsPicked, statewideNow, SeatDTO } from './v3people';
+import { latest, missedWin, partyOf, politiciansOf, standing, startsLater, yearsPicked, statewideNow, SeatDTO } from './v3people';
 import { covered, lacking, publishedIn, shortIn, yearsBy, standing as standingIn } from './v3years';
-import { adopted, stopped, byTopic, givenTo, kindOf, votesToward } from './v3sums';
+import { adopted, standOf, stopped, byTopic, givenTo, kindOf, votesToward } from './v3sums';
 import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3flow';
 
 (async () => {
@@ -83,6 +83,9 @@ import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3f
   assert.deepEqual([...folk.keys()], ['g', 'x', 'old', 'm', 'out', 'new']); assert.deepEqual([...statewideNow(seats, ['House'])], [['g', 'Governor']]);
   const board: SeatDTO = ['Board Member', 'School Board', 'At Large', [['2023-11', 'general', [ran('b1', 'won'), ran('b2', 'won'), ran('b0', 'lost')]], ['2019-11', 'general', [ran('b0', 'won')]]]];
   assert.deepEqual([...statewideNow([board], ['House'])], [['b1', 'Board Member, At Large'], ['b2', 'Board Member, At Large']]); // several seats filled at once, in a body whose votes we do not have
+  const later = { '2026-11': { Governor: '2027-01-20', Judge: '' } }, race: SeatDTO = ['Governor', 'statewide', '', [['2026-11', 'general', [ran('next', 'won')]], ['2022-11', 'general', [ran('now', 'won')]]]]; // elected, not yet seated
+  assert.deepEqual([startsLater(later, { office: 'Governor', cycle: '2026-11', result: 'won' }, '2027-01-19'), startsLater(later, { office: 'Governor', cycle: '2026-11', result: 'won' }, '2027-01-20'), startsLater(later, { office: 'Governor', cycle: '2026-11', result: 'lost' }, '2026-12-25'), startsLater(undefined, { office: 'Governor', cycle: '2026-11', result: 'won' }, '2026-12-25')], ['2027-01-20', '', '', '']);
+  assert.deepEqual([...statewideNow([race], ['House'], { '2026-11': { Governor: '9999-01-01' } }).keys()], ['now']); assert.deepEqual([...statewideNow([race], ['House']).keys()], ['next']);
   assert.deepEqual([...statewideNow([['Judge', '', 'At Large', [['2022-11', 'general', [ran('gone', 'won')]]]]], ['House'])], []); // won, and does not sit there now
   assert.deepEqual([stand('g', true), stand('x'), stand('x', true), stand('old'), stand('m'), stand('out'), stand('new')], ['office', 'lost', 'office', 'other', 'other', 'lost', 'other']);
   assert.deepEqual(['D', 'Democratic', 'Republican', 'Independent', 'Green', ''].map(partyOf), ['D', 'D', 'R', 'I', 'Green', '']);
@@ -94,6 +97,7 @@ import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3f
   const m = (number: string, outcome: string, kind?: 'ballot' | 'order') => ({ 1: number, 3: outcome, 15: kind });
   assert.deepEqual([m('HB 1', 'became law'), m('HJ 1', 'agreed to'), m('Ballot question', 'approved by voters', 'ballot'), m('Executive order 1', 'signed', 'order'), m('SB 1', 'vetoed'), m('Ballot question', 'approved by voters, then struck down in court', 'ballot')].map(b => adopted(b) ? 'passed' : stopped(b) ? 'stopped' : 'not'), ['passed', 'passed', 'passed', 'passed', 'stopped', 'stopped']);
   assert.ok(!adopted(m('HB 2', 'died in committee')) && !stopped(m('HB 2', 'died in committee')));
+  assert.deepEqual(['put off, not found again', 'still pending', 'defeated on the floor', '', 'vetoed', 'agreed to'].map(o => standOf(m('HB 3', o))), ['open', 'open', 'not', 'not', 'stopped', 'law']); // undecided is never "not passed"
   assert.deepEqual([m('HB 1', ''), m('SR 2', ''), m('Ballot question', '', 'ballot')].map(kindOf), ['bill', 'resolution', 'ballot']);
 
   // Packs: the page and build/pack.py agree on where an id is (FNV-1a's published value for "a").

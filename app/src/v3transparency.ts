@@ -34,6 +34,8 @@ const blocked = (r: Partial<RecordDTO>, shown: Years): boolean => !r.access![2] 
 const whyNot = ([, text, part]: ['closed', string, string?]): string => { const why = [text, WHY].filter(Boolean).join('. '); return part ? part + ': ' + (text ? why : why.replace(/^./, c => c.toLowerCase())) : why; };
 /** What to show on the next drawing: a page's data, a record, 'all', or '' for the page as it opens. Read once, so a later visit starts afresh. */
 let next: PageId | ItemId = '';
+/** Whether a page is empty because of us: records it needs are published, and none is on this site yet. */
+export const notLoaded = async (page: PageId): Promise<boolean> => { const d = await get<TransparencyDTO>('v3-transparency').catch(() => null); return !!d && d.groups.some(g => g.items.some(r => r.pages?.includes(page) && standing(r, [START, d.checked.slice(0, 4)]) === 'waiting')); };
 /** A link from another page to one record here. */
 export const gapLink = (id: ItemId, text: string): HTMLElement => h('a', { href: govHref('transparency'), onclick: (e: MouseEvent) => { if (!e.button && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) next = id; } }, text);
 const placeOf = (id: ItemId): string => 'record-' + id;

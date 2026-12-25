@@ -7,7 +7,7 @@ import { bodies, h, flat, fold, likeness, db, get, entry, saidOf, newsList, usd,
 import { donorTopics } from './v3more.js';
 import { directionHref } from './v3reach.js';
 import { network, nameBox, kindOf, sourcePayments, type NodePage, type Row as PaidRow } from './v3net.js';
-import { partyOf } from './v3people.js';
+import { partyOf, startsLater } from './v3people.js';
 import { resolveNodes, siblings, type Dollars, type GraphEdge, type GraphNode, type Net, type NodeId } from './v3graph.js';
 import { addPeriods, addUp, filesFor, fitCell, nest, type Circle, type Key, type MemberId, type Month, type Paid, type Pairs, type PeriodDTO } from './v3flow.js';
 
@@ -18,8 +18,10 @@ interface GiftsDTO { members: MemberId[]; gifts: Record<NodeId, [member: number,
 type Run = [office: string, cycle: string, result: string, votes: number | null, source: string];
 type StatewideDTO = [id: string, name: string, party: string, raised: Dollars, runs: Run[], acts: Record<string, number>];
 /** Where a face stands: with those who hold the office, with members who left, or with those who ran and lost, since our results begin. */
-type Place = Body; // or 'Statewide', 'Left', 'Lost'
-const inOffice = (p: Place): boolean => p !== 'Left' && p !== 'Lost';
+type Place = Body; // or 'Statewide', 'Elected', 'Left', 'Lost'
+const inOffice = (p: Place): boolean => p !== 'Left' && p !== 'Lost' && p !== 'Elected';
+/** Elected to a term that has not begun: the day it does, or '' where only the official list can tell. null for everyone else. */
+const waits = (p: Statewide): string | null => { const won = p.runs.filter(([, , result]) => result.startsWith('won')).map(([office, cycle, result]) => startsLater(db.meta.names.terms_start, { office, cycle, result })); return !inOffice(p.place) && p.place !== 'Elected' ? null : won.length && won.every(Boolean) ? won.sort()[0] : p.place === 'Elected' ? '' : null; };
 /** A politician known by their elections, not by votes here: elected statewide or someone who lost or was elected after this session. */
 interface Statewide { id: string; name: string; party: string; body: 'Statewide'; place: Place; raised: Dollars; runs: Run[]; acts: Record<string, number> }
 /** Whoever has a face on the wall. */
@@ -247,7 +249,7 @@ export async function money(arg: string): Promise<View> {
   let range: [from: Month, to: Month] | null = null, kinds = always, givers = ever, raised = new Map(people.map(p => [p.id, p.raised || 0])); // null is the whole period
   const inRange = (): string => !range ? '' : range[0] === range[1] ? ' in ' + month(range[0]) : ` from ${month(range[0])} to ${month(range[1])}`;
   const personOf: PersonOf = id => { const n = net.graph.nodes[net.byId.get(id) ?? -1]; return n && (person.get(n.politician_id) || db.member.get(n.member_id)); };
-  const placeOf = (p: Person): Place => isWide(p) ? p.place : p.left ? 'Left' : p.body, still = matchMedia('(prefers-reduced-motion: reduce)');
+  const placeOf = (p: Person): Place => isWide(p) ? waits(p) != null ? 'Elected' : p.place : p.left ? 'Left' : p.body, still = matchMedia('(prefers-reduced-motion: reduce)');
   let order: Order = 'money', by: Measure = 'all', ranked = rankBy(kinds, by), lostToo = true, allLost = false, pin: Key = '', hover: Key = '', shownKinds = FIRST_KINDS, timer = 0, quiet = 0;
   const opened = new Map<IndustryId, number>(), called = new Set<NodeId>(); // how many donors each opened kind shows; donors asked for by name, shown beside those
 
@@ -277,11 +279,11 @@ export async function money(arg: string): Promise<View> {
      field = h('div', { class: 'nfield' }), donors = h('section', { class: 'ndonors', 'aria-label': 'Donors' }, field);
   const about = h('div', { class: 'nabout', hidden: true }), status = h('p', { class: 'hide', role: 'status' }), panel = h('aside', { class: 'panel', 'aria-label': 'Who is chosen', hidden: true });
   const cells = new Map(people.map(p => [p.id, h('button', { type: 'button', class: 'nface p' + p.party, 'data-key': faceKey(p.id), 'aria-pressed': 'false', onclick: () => choose(faceKey(p.id)) }, portrait(p), h('small', null, ''))]));
-  const parties = [...new Set(people.map(p => p.party))].sort(), lost = people.filter(p => placeOf(p) === 'Lost'), left = people.filter(p => placeOf(p) === 'Left');
-  const groups = [...[...new Set(['Statewide', ...bodies().map(b => b.name), ...people.map(placeOf).filter(inOffice)])].flatMap(body => parties.map(party => ({ body: body as Place, party, people: people.filter(p => placeOf(p) === body && p.party === party) }))), { body: 'Left' as Place, party: '', people: left }, { body: 'Lost' as Place, party: '', people: lost }].filter(x => x.people.length)
+  const parties = [...new Set(people.map(p => p.party))].sort(), lost = people.filter(p => placeOf(p) === 'Lost'), left = people.filter(p => placeOf(p) === 'Left'), elected = people.filter(isWide).filter(p => placeOf(p) === 'Elected');
+  const groups = [...[...new Set(['Statewide', ...bodies().map(b => b.name), ...people.map(placeOf).filter(inOffice)])].flatMap(body => parties.map(party => ({ body: body as Place, party, people: people.filter(p => placeOf(p) === body && p.party === party) }))), ...[...new Set(elected.map(p => waits(p)!))].sort().reverse().map(from => ({ body: 'Elected' as Place, party: from, people: elected.filter(p => waits(p) === from) as Person[] })), { body: 'Left' as Place, party: '', people: left }, { body: 'Lost' as Place, party: '', people: lost }].filter(x => x.people.length)
     .map(x => ({ ...x, grid: h('div', { class: 'ngrid' }) }));
   const allOf = h('button', { type: 'button', class: 'as-link', 'aria-expanded': 'false', onclick: () => showLost(!allLost) }, '');
-  const sections = groups.map(x => h('section', null, h('h2', null, x.body === 'Lost' ? ['Ran and lost ', h('span', null, 'since ' + db.meta.names.results_from + ' '), lost.length > FIRST_LOST ? allOf : null] : x.body === 'Left' ? ['Left ' + (left.some(isWide) ? 'office' : db.meta.names.legislature) + ' ', h('span', null, 'since ' + db.meta.names.results_from)] : [(x.body === 'Statewide' ? db.meta.names.whole : x.body) + ' ', h('span', null, x.body === 'Statewide' ? '' : x.party && partyWord(x.party) + 's')]), x.grid));
+  const sections = groups.map(x => h('section', null, h('h2', null, x.body === 'Lost' ? ['Ran and lost ', h('span', null, 'since ' + db.meta.names.results_from + ' '), lost.length > FIRST_LOST ? allOf : null] : x.body === 'Elected' ? ['Elected, not yet in office ', h('span', null, x.party ? 'terms start ' + day(x.party, true) : 'not on the official list yet')] : x.body === 'Left' ? ['Left ' + (left.some(isWide) ? 'office' : db.meta.names.legislature) + ' ', h('span', null, 'since ' + db.meta.names.results_from)] : [(x.body === 'Statewide' ? db.meta.names.whole : x.body) + ' ', h('span', null, x.body === 'Statewide' ? '' : x.party && partyWord(x.party) + 's')]), x.grid));
   const wall = h('div', { class: 'nwall' }, sections);
   /** A row of choices that shows which one is on. */
   const choice = <T extends string>(name: string, options: [T, string][], now: T, pick: (v: T) => void): { el: HTMLElement; set: (v: T) => void } => {
@@ -291,11 +293,11 @@ export async function money(arg: string): Promise<View> {
   const sorter = choice<Order>('Sort politicians by', [['money', 'Money'], ['name', 'Name']], order, v => { order = v; paint(); });
   const filter = choice<'all' | 'won'>('Politicians shown', [['all', 'Everyone'], ['won', 'In office']], 'all', v => showWinners(v === 'won'));
   const sizer = choice<Measure>('Size donors by', [['all', 'All giving'], ['politicians', 'Money to politicians'], ['groups', 'Money to groups'], ['received', 'Money received']], by, v => sizeBy(v));
-  const onWall = (x: { body: Place; people: Person[] }): number => inOffice(x.body) ? x.people.length : !lostToo ? 0 : x.body === 'Left' || allLost ? x.people.length : Math.min(FIRST_LOST, x.people.length);
+  const onWall = (x: { body: Place; people: Person[] }): number => inOffice(x.body) ? x.people.length : !lostToo ? 0 : x.body !== 'Lost' || allLost ? x.people.length : Math.min(FIRST_LOST, x.people.length);
   function showLost(all: boolean): void { allLost = all; allOf.textContent = all ? 'Show fewer' : 'Show all ' + num(lost.length); allOf.setAttribute('aria-expanded', String(all)); paint(); }
   function showWinners(only: boolean): void {
     lostToo = !only; filter.set(only ? 'won' : 'all'); groups.forEach((x, i) => { sections[i].hidden = only && !inOffice(x.body); });
-    if (only && [...left, ...lost].some(p => pin === faceKey(p.id))) choose('');
+    if (only && people.some(p => !inOffice(placeOf(p)) && pin === faceKey(p.id))) choose('');
     size(); paint();
   }
   // -- the dates: a first and a last month --

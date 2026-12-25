@@ -196,7 +196,8 @@ print(f"pictures: {sum(not i.startswith('funder-') for i in _pics)} portraits, {
 _w = json.loads((server.OUT / "v3-flows.json").read_text())
 _new = {d[0]: d for d in _w["donors"]}
 assert len(_new) == len(_w["donors"]) and not set(_new) & (set(_g["gifts"]) | set(_more)) and set(_new) <= set(_w["flow"]), "a donor counted twice"
-assert all(x >= -1 for f in _w["flow"].values() for x in f if x is not None)
+_back = one("SELECT TOTAL(total) FROM network_flow WHERE total < 0")  # refunded more than the filings we hold say was given: below zero, and never drawn (v3money.ts)
+assert all(x >= _back - 1 for f in _w["flow"].values() for x in f if x is not None)
 _lost = [p for p in _w["ran"] if p[6] == "Lost"]
 assert not {p[0] for p in _w["ran"]} & set(_g["members"]) and all(any(r[1] >= G.NAMES["results_from"] and r[2].startswith("lost") for r in p[4]) for p in _lost)
 print(f"money web: {len(_w['flow'])} donors ({len(_new)} who gave nothing to anyone in office or were too small there), {len(_lost)} people who lost")

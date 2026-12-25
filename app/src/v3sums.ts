@@ -43,4 +43,8 @@ export const MEASURES: [MeasureKind, string][] = [['bill', 'Bills'], ['resolutio
 export const kindOf = (b: { 1: string; 15?: MeasureKind }): MeasureKind => b[15] || (b[1][1] === 'B' ? 'bill' : 'resolution');
 /** Passed and in effect: became law, agreed to, approved by voters or signed. One that passed and was then vetoed or struck down is `stopped`, never "not passed". */
 export const adopted = (b: { 3: string | null }): boolean => ['became law', 'agreed to', 'approved by voters', 'signed'].includes(b[3] || '');
+/** Neither passed nor not passed: nothing has decided it, or the body put it off and we found no later decision. */
+export const undecided = (b: { 3: string | null }): boolean => /^(still pending|put off)/.test(b[3] || '');
+/** Which of the Issues page's outcomes a measure counts under. */
+export const standOf = (b: { 3: string | null }): 'law' | 'stopped' | 'open' | 'not' => adopted(b) ? 'law' : stopped(b) ? 'stopped' : undecided(b) ? 'open' : 'not';
 export const stopped = (b: { 3: string | null }): boolean => /^vetoed|struck down/.test(b[3] || '');

@@ -38,10 +38,11 @@ def unfiled():
     """Every bill the site shows on no issue and not routine: [{title, summary, bills}], one per distinct title and summary."""
     left = {r[0]: r for r in json.loads((PAGES / "v3-bills.json").read_text()) if not r[6] and r[12] is None}
     page = {k: v for f in (PAGES / "pack/v3-bill").glob("*.json") for k, v in json.loads(f.read_text()).items() if k in left}
-    same = collections.defaultdict(list)
+    same, clean = collections.defaultdict(list), T.blind()
     for k, r in left.items():
-        words = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page.get(k, {}).get("summary") or "")).strip()[:600]
-        same[r[2], words].append(f"{r[10]}-{k.split('-', 1)[-1]}")
+        words = clean(re.sub(r"<[^>]+>", " ", page.get(k, {}).get("summary") or ""))[:600]
+        same[r[2], words].append(f"{r[10]}-{k.removeprefix(r[10] + '-')}")  # the newest session's keys have no session in them
+    assert len({b for x in same.values() for b in x}) == len(left), "two bills share a session and a number"
     return [{"title": t, "summary": s, "bills": " ".join(b)} for (t, s), b in sorted(same.items())]
 
 

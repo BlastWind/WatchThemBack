@@ -6,14 +6,16 @@
  "honors": 566,
  "admin items": 1071,
  "items voted on that are no measure (closed session, recess, order of the day, another body's meeting)": 281,
- "items joined to one put off earlier": 140,
+ "items joined to one put off earlier": 161,
+ "measures decided by a vote under another item": 26,
  "admin items taken out of the common vote, with no vote of their own under it": 43,
  "votes dropped: the printed count and the names disagree": 13,
  "votes loaded": 3224,
- "measures": 3865,
- "outcome: put off, and not found again by us": 42,
- "outcome: agreed to": 3325,
- "outcome: became law": 485,
+ "measures": 3844,
+ "outcome: agreed to": 3334,
+ "outcome: became law": 496,
  "outcome: defeated on the floor": 4,
- "outcome: still pending": 9
+ "outcome: put off, not found again": 7,
+ "outcome: still pending": 2,
+ "outcome: stricken from the docket": 1
 }

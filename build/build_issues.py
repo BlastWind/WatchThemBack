@@ -109,7 +109,7 @@ def load_bill_subjects(con):
     """Subjects of the bills on no topic. One placed on a topic since then takes its topic's subjects, and its row here is not used."""
     ids = dict(con.execute("SELECT key, id FROM bill WHERE id NOT IN (SELECT bill_id FROM assignment)"))
     con.executemany("INSERT INTO bill_subject VALUES (?,?,?)", [(ids[r["bill"]], r["subject_id"], r["basis"]) for r in G.read_all(G.rulings("bill_subjects")) if r["bill"] in ids])
-    con.execute("""INSERT INTO bill_subject SELECT bill_id, 'honors', 'by rule: every one that names, honors or marks a day' FROM bill_routine
+    con.execute("""INSERT OR IGNORE INTO bill_subject SELECT bill_id, 'honors', 'by rule: every one that names, honors or marks a day' FROM bill_routine
         WHERE kind = 'honor' AND bill_id NOT IN (SELECT bill_id FROM assignment)""")
 
 

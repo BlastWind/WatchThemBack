@@ -1,0 +1,3 @@
+"subject","question","end_a","end_b","items","toward_a","toward_b"
+"local-land-use","Whether a site may depart from a zoning ordinance standard, such as fence height or parking, by county approval","Allows a site to depart from a zoning ordinance standard by approval, such as a taller fence or fewer parking spaces","Holds a site to the zoning ordinance standard or refuses such a departure","n00547 n00548 n00618 n00619 n00620 n00621","4","0"
+"transportation","What fare a rider pays on county-run bus service","Raises fares or removes free or discounted rides on county-run bus service","Lowers fares or adds free or discounted rides on county-run bus service","n00600 n00611 n00627 n00673","0","2"

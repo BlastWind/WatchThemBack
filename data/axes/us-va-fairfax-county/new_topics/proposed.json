@@ -1,0 +1,239 @@
+{
+ "topics": [
+  {
+   "id": "local-land-use-A1",
+   "subjects": [
+    "local-land-use",
+    "housing"
+   ],
+   "question": "Whether more homes may be built on a site",
+   "end_a": "Allows more homes or denser housing, by a rezoning, a plan change or an approval",
+   "end_b": "Holds the site to fewer homes, or refuses or delays the change",
+   "from": "p0029 p0011 p0038 p0055 p0063 p0065 p0070 p0080",
+   "registry_id": "local-land-use-29"
+  },
+  {
+   "id": "local-land-use-A2",
+   "subjects": [
+    "local-land-use"
+   ],
+   "question": "Whether a site may be used for more, or for something other than homes",
+   "end_a": "Allows a new use, more floor area, more height or longer hours, by a rezoning, a plan change or a special approval",
+   "end_b": "Holds the site to its present uses and limits, or refuses or delays the change",
+   "from": "p0030 p0056 p0064 p0067 p0068 p0071 p0027 p0032",
+   "registry_id": "local-land-use-30"
+  },
+  {
+   "id": "local-land-use-A3",
+   "subjects": [
+    "local-land-use"
+   ],
+   "question": "Whether a site may depart from a zoning standard",
+   "end_a": "Waives or loosens a standard for the site, such as fence height, screening or street length",
+   "end_b": "Holds the site to the standard, or adds a condition",
+   "from": "p0002 p0008 p0040 p0046 p0066 p0069 p0072",
+   "registry_id": "local-land-use-31"
+  },
+  {
+   "id": "local-land-use-A4",
+   "subjects": [
+    "local-land-use",
+    "transportation"
+   ],
+   "question": "Whether a site may have fewer parking spaces than the rules require",
+   "end_a": "Allows fewer spaces, or lowers the number required",
+   "end_b": "Holds the site to the number required, or raises it",
+   "from": "p0005",
+   "registry_id": "local-land-use-32"
+  },
+  {
+   "id": "local-land-use-A5",
+   "subjects": [
+    "local-land-use"
+   ],
+   "question": "How long an approved project has to start building or open",
+   "end_a": "Gives more time",
+   "end_b": "Refuses or shortens the time",
+   "from": "p0001 p0039",
+   "registry_id": "local-land-use-33"
+  },
+  {
+   "id": "local-land-use-A6",
+   "subjects": [
+    "local-land-use",
+    "agriculture-animals"
+   ],
+   "question": "How much land is in protected farm and forest districts",
+   "end_a": "Creates, renews or enlarges a district",
+   "end_b": "Removes land, or declines to add or renew it",
+   "from": "p0026 p0028 p0062",
+   "registry_id": "local-land-use-34"
+  },
+  {
+   "id": "local-land-use-A7",
+   "subjects": [
+    "local-land-use"
+   ],
+   "question": "What a locality charges for its permits, inspections and services",
+   "end_a": "Adds or raises a fee",
+   "end_b": "Lowers, waives or removes a fee",
+   "from": "p0014 p0053 p0058",
+   "registry_id": "local-land-use-35"
+  },
+  {
+   "id": "transportation-A1",
+   "subjects": [
+    "transportation",
+    "local-land-use"
+   ],
+   "question": "Whether a public street or right-of-way is closed or given up",
+   "end_a": "Closes, vacates or abandons it, or part of it",
+   "end_b": "Keeps it in public use",
+   "from": "p0004 p0012 p0024 p0041 p0043 p0045 p0060",
+   "registry_id": "transportation-36"
+  },
+  {
+   "id": "transportation-A2",
+   "subjects": [
+    "transportation"
+   ],
+   "question": "Who may park on a public street, and when",
+   "end_a": "Adds or widens a limit, such as permit-only parking or a ban on some vehicles",
+   "end_b": "Removes or narrows a limit",
+   "from": "p0015 p0016 p0033 p0036 p0051 p0052 p0073 p0075",
+   "registry_id": "transportation-37"
+  },
+  {
+   "id": "transportation-A3",
+   "subjects": [
+    "transportation"
+   ],
+   "question": "How traffic is slowed or kept out of residential streets",
+   "end_a": "Adds speed humps, signs, extra fines or limits on through traffic",
+   "end_b": "Removes or refuses them",
+   "from": "p0009 p0010 p0048 p0049",
+   "registry_id": "transportation-38"
+  },
+  {
+   "id": "transportation-A4",
+   "subjects": [
+    "transportation"
+   ],
+   "question": "Whether trucks passing through may use a road",
+   "end_a": "Bars or limits through trucks",
+   "end_b": "Keeps the road open to them",
+   "from": "p0013 p0025 p0061",
+   "registry_id": "transportation-39"
+  },
+  {
+   "id": "transportation-A5",
+   "subjects": [
+    "transportation"
+   ],
+   "question": "Which streets are kept up at public expense",
+   "end_a": "Takes a street into the public road system",
+   "end_b": "Leaves its upkeep to its owners, or takes it out of the system",
+   "from": "p0037 p0079",
+   "registry_id": "transportation-40"
+  },
+  {
+   "id": "transportation-A6",
+   "subjects": [
+    "transportation"
+   ],
+   "question": "What riders pay for public transit",
+   "end_a": "Raises a fare, or ends a free or reduced one",
+   "end_b": "Lowers a fare, or adds a free or reduced one",
+   "from": "p0007 p0017 p0047",
+   "registry_id": "transportation-41"
+  },
+  {
+   "id": "taxes-A1",
+   "subjects": [
+    "taxes"
+   ],
+   "question": "How high the local real estate tax rate is",
+   "end_a": "Raises the rate, or allows a higher one",
+   "end_b": "Lowers the rate",
+   "from": "p0035",
+   "registry_id": "taxes-38"
+  },
+  {
+   "id": "environment-A1",
+   "subjects": [
+    "environment",
+    "energy-utilities"
+   ],
+   "question": "What people pay for public water, sewer and stormwater service",
+   "end_a": "Adds or raises a charge",
+   "end_b": "Lowers or waives a charge",
+   "from": "the agent: yearly sewer charges, which no rater named",
+   "registry_id": "environment-30"
+  },
+  {
+   "id": "state-government-A1",
+   "subjects": [
+    "state-government",
+    "local-land-use"
+   ],
+   "question": "Whether a public authority may borrow for a private organization's project",
+   "end_a": "Allows or approves the borrowing, such as tax-exempt bonds",
+   "end_b": "Limits or refuses it",
+   "from": "p0003 p0042",
+   "registry_id": "state-government-36"
+  },
+  {
+   "id": "veterans-emergency-A1",
+   "subjects": [
+    "veterans-emergency",
+    "health-care"
+   ],
+   "question": "Whether private ambulance services may operate in a locality",
+   "end_a": "Allows it, or removes a condition",
+   "end_b": "Refuses it, or adds a condition",
+   "from": "p0006 p0044",
+   "registry_id": "veterans-emergency-19"
+  },
+  {
+   "id": "behavioral-social-A1",
+   "subjects": [
+    "behavioral-social",
+    "health-care"
+   ],
+   "question": "How much public money goes to health care and social services",
+   "end_a": "Adds or widens money",
+   "end_b": "Reduces or narrows money",
+   "from": "the agent: grants to health and family departments, which no rater named",
+   "registry_id": "behavioral-social-27"
+  },
+  {
+   "id": "police-prisons-27",
+   "registry_id": "police-prisons-27",
+   "subjects": [
+    "police-prisons"
+   ],
+   "question": "How far local police work with other agencies",
+   "end_a": "Adds, renews or widens an agreement to work together",
+   "end_b": "Ends, limits or refuses one",
+   "from": "the agent, from the measures the first pass left open"
+  },
+  {
+   "id": "transportation-42",
+   "registry_id": "transportation-42",
+   "subjects": [
+    "transportation",
+    "local-land-use"
+   ],
+   "question": "Which roads, paths and crossings are built or widened",
+   "end_a": "Moves a project forward",
+   "end_b": "Drops, delays or narrows a project",
+   "from": "the agent, from the measures the first pass left open"
+  }
+ ],
+ "dropped": [
+  {
+   "id": "local-land-use-A8",
+   "why": "local-land-use-16 already asks it"
+  }
+ ]
+}

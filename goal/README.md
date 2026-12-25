@@ -55,12 +55,12 @@ an error. Never fill `division` (the shared build does). Use these words, which 
 | `roll_call.stage` | `final passage`, `floor`, `committee`, `subcommittee` |
 | `roll_call.motion` | `report`, `kill`, `other`, for the last two stages only |
 | `member_vote.vote` | `Y`, `N`, `A` (abstained), `X` (did not vote) |
-| `outcome.outcome` | `became law`, `agreed to`, `vetoed`, `defeated on the floor`, `died in committee`, `died in conference`, `died without a final vote`, `continued, then left in committee`, `incorporated into another bill`, `stricken from the calendar`, `stricken from the docket`, `withdrawn by its patron`, `still pending` (its session is open and nothing has decided it), or empty: not found by us |
+| `outcome.outcome` | `became law`, `agreed to`, `vetoed`, `defeated on the floor`, `died in committee`, `died in conference`, `died without a final vote`, `continued, then left in committee`, `incorporated into another bill`, `stricken from the calendar`, `stricken from the docket`, `withdrawn by its patron`, `still pending` (its session is open and nothing has decided it), `put off, not found again` (the body voted to defer it, and we found no later decision in the meetings loaded; look for it by title and case number first, as a later heading often says it in other words), or empty: not found by us |
 | `bill_history.letter` | a body's `letter` in `names.json`, `G` for the executive, or empty |
 | `session.id` | starts with its year, so the newest sorts last |
 | `meta` | `session` (what the loaded sessions are called together), `retrieved`, `source_name`, `source_url` |
 
-A new outcome (a rezoning "deferred") is added to the shared list, with its colour in `TONE` (`app/src/v3lib.ts`), never kept in the loader alone.
+A new outcome is added to the shared list, with its colour in `TONE` (`app/src/v3lib.ts`), never kept in the loader alone.
 
 **Which stage.** `final passage` is every vote on whether the whole measure passes: the last reading, agreeing to the other body's changes, a conference report, an override. A vote on an amendment, or to delay or
 send back, is `floor`, whatever heading the sheet gives it. Stage by what was voted on, never by the result: a bill defeated on its last reading has a final passage vote.
@@ -77,7 +77,8 @@ A vote sheet that prints a title for a name ("Speaker", "Mr. President") means t
 
 Fills the `OFFICES` tables, after `build_money.py`, which has said whose committee each one is (`committee_politician`). `candidacy.result` is
 `election not held yet`, `result not found by us`, `not on a ballot found by us`, `took office` (without an election), or begins with `won` or `lost` (`won the
-special election`, `lost the Democratic primary`).
+special election`, `lost the Democratic primary`, `won, then left office` for a winner who gave the seat up before the votes loaded begin, with the page that says so).
+Where winners are not in office yet, say in `names.json` when their terms begin: `"terms_start": {"2026-11": {"Governor": "2027-01-20"}}`. Until that day they are shown as elected, apart from those in office.
 When the results site cannot be read, `won` needs an official page that says they were elected to the seat they hold; if it says they were appointed, `took office`. Never infer `lost`. Someone with money but no known
 result keeps their own page and is not on the Money web.
 `election.cycle` is `YYYY-MM`. Copy `terms.csv` into `office_term`.

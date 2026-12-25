@@ -255,7 +255,6 @@ Each names what to do when a second government needs it. Move it, do not copy it
 - `raters/funder_second_pass.py` drops Virginia's own words from names; `raters/measures.py` finds where an order's text begins by Virginia's formula, and needs the government's `normalize/office_acts.py` to read it.
 - `raters/file_bills.py` cannot read an ordinance's full text: it judges by title and summary.
 - `build/build_v3.py`, `offices()`, shows one office for each person, so someone who held two that the whole place elects stops the build.
-- The Issues page counts a measure that is `still pending` under "Not passed".
 - Someone appointed to an office the whole place elects (`took office`) is not on the Money web.
 - An executive's veto of part of a bill (a budget line) has no word or count of its own.
 - 17 issues in the registry still name Virginia in their question or ends. Raters of other governments see them; rewording a published issue is the user's to decide.
