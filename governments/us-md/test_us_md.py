@@ -1,0 +1,40 @@
+"""Facts true only of Maryland, checked on the built database. Run by build/build_all.py, or: python3 -I governments/us-md/test_us_md.py us-md"""
+import csv, json, sqlite3, sys
+from pathlib import Path
+
+W = Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(W / "build"), str(W / "raters")]
+sys.argv[1:] = ["us-md"]
+import government as G  # noqa: E402
+
+con = sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)
+one = lambda q, *a: con.execute(q, a).fetchone()[0]
+RAW = W / "data/samples/24_md_votes/raw"
+
+# votes: every bill of the open data is here, and every sheet read adds up to the count it prints
+for year in (2023, 2024, 2025, 2026):
+    if (RAW / str(year) / "complete.json").exists():
+        listed = json.loads((W / f"data/samples/20_md_mga/raw/legislation_{year}.json").read_text(encoding="utf-8-sig"))
+        have = {n for n, in con.execute("SELECT DISTINCT number FROM bill WHERE session = ?", (str(year),))}
+        assert len(have) == len(listed), (year, len(have), len(listed))
+off = one("SELECT COUNT(*) FROM roll_call WHERE yeas <> printed_yeas OR nays <> printed_nays")
+assert off <= one("SELECT COUNT(*) FROM roll_call") * 0.001, f"{off} roll calls differ from their printed count"
+assert one("SELECT COUNT(*) FROM outcome WHERE outcome = 'became law' AND outcome_raw LIKE '%subject to constitutional referendum%'") == 0
+
+# offices: what the constitution says there are
+won = lambda office, cycle: one("SELECT COUNT(*) FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id WHERE o.name = ? AND e.cycle = ? AND e.kind = 'general' AND c.result LIKE 'won%'", office, cycle)
+for cycle in ("2022-11", "2026-11"):
+    assert (won("Senator", cycle), won("Delegate", cycle), won("Governor", cycle), won("Comptroller", cycle)) == (47, 141, 1, 1), cycle
+
+# judges: no party, no votes, no two pages for one seat holder
+assert one("SELECT COUNT(*) FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id WHERE o.body = 'Courts' AND c.party <> ''") == 0
+sits = dict(con.execute("SELECT office, COUNT(DISTINCT politician_id) FROM office_term GROUP BY 1"))
+assert (sits["Supreme Court Justice"], sits["Appellate Court Judge"]) == (7, 15) and sits["Circuit Court Judge"] > 150, sits
+
+# the Governor of the years loaded
+assert one("SELECT COUNT(DISTINCT politician_id) FROM governor_action") == 1 and one("SELECT COUNT(*) FROM governor_action WHERE politician_id = ''") == 0
+
+# money: one report whose stated total we read by eye, 19 October to 10 November 2026: $41,610.00
+total = one("SELECT ROUND(SUM(amount), 2) FROM contribution WHERE committee_id = 'md-cf-1005740' AND date BETWEEN '2026-10-19' AND '2026-11-10'")
+assert total == 41610.0, total
+print("Maryland: all checks passed;", off, "roll calls differ from their printed count")

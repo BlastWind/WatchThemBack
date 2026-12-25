@@ -1,6 +1,6 @@
 # Maryland General Assembly: bills, votes, members, committees
 
-Retrieved 2026-12-25 as `research-client`, one request a second. mgaleg.maryland.gov has no robots.txt (404); the privacy notice sets no limit on reuse that we found. No separate terms of use were found. Samples only: this is not the load.
+Retrieved 2026-12-25 as `research-client`, one request a second (the full load is in `24_md_votes`). mgaleg.maryland.gov has no robots.txt (404); the privacy notice sets no limit on reuse that we found. No separate terms of use were found. Samples only: this is not the load.
 
 | File in raw/ | Address | What | sha256 (first 16) |
 | --- | --- | --- | --- |

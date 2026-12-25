@@ -1,0 +1,54 @@
+{
+  "place": "Maryland",
+  "legislature": "the General Assembly",
+  "bodies": [
+    {
+      "name": "House of Delegates",
+      "letter": "H",
+      "member": "Delegate",
+      "short": "Del.",
+      "seats": 3
+    },
+    {
+      "name": "Senate",
+      "letter": "S",
+      "member": "Senator",
+      "short": "Sen."
+    }
+  ],
+  "offices": [
+    "Governor",
+    "Lieutenant Governor",
+    "Attorney General",
+    "Comptroller",
+    "Senator",
+    "Delegate",
+    "Circuit Court Judge",
+    "Appellate Court Judge",
+    "Supreme Court Justice"
+  ],
+  "whole": "Statewide",
+  "executive": "Governor",
+  "to_voters": [
+    "HB",
+    "SB"
+  ],
+  "bills_site": "the General Assembly's site",
+  "law": "the Maryland Code",
+  "elections_office": "the State Board of Elections",
+  "results_from": "2022",
+  "money": {
+    "name": "State Board of Elections",
+    "gifts": "https://campaignfinance.maryland.gov/",
+    "payments": "https://campaignfinance.maryland.gov/",
+    "report": "https://campaignfinance.maryland.gov/?report="
+  },
+  "budget": {
+    "name": "Department of Budget and Management",
+    "url": "https://dbm.maryland.gov/budget/"
+  },
+  "news": {
+    "since": "2023",
+    "outlets": []
+  }
+}

@@ -10,7 +10,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | Name and Open Civic Data id | Maryland, `ocd-division/country:us/state:md` |
 | Parent government | United States |
 | Voting bodies, and number of seats in each | Senate, 47; House of Delegates, 141 ([Article III, section 2](https://msa.maryland.gov/msa/mdmanual/43const/html/03art3.html)) |
-| Session or years covered | Proposed: votes 2023 to 2026, money from 14 November 2018 (Y6). Money agreed by the user, 2026-12-25; votes left unanswered, so the stated default |
+| Session or years covered | Proposed: votes 2023 to 2026, money from 14 November 2018 (Y6). Money agreed by the user, 2026-12-25; votes left unanswered, so the stated default. Judges' elections from 2012, so that everyone who sits has the vote that put them there |
 
 ## Step 1: What does this government have?
 
@@ -21,7 +21,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | Parties | Yes | P3 |
 | Committees | Yes: standing committees in each house with subcommittees, joint and special committees; county delegations are listed beside them | C1 to C4 |
 | An executive who signs or vetoes | Yes: the Governor, with a veto of single items in spending bills | B9 |
-| Elected offices that do more than vote | Yes: Governor, Lieutenant Governor, Attorney General, Comptroller | R1 to R4 |
+| Elected offices that do more than vote | Yes: Governor, Lieutenant Governor, Attorney General, Comptroller; and judges, of the Circuit Courts, the Appellate Court and the Supreme Court | R1 to R4 |
 | Ballot questions that voters decide directly | Yes: constitutional amendments and referendums; three in 2026 | Q1 to Q3 |
 | Campaign filings held by another government | No: the State holds its own, and those of counties | M items |
 | Registered lobbyists | Yes | N3 |
@@ -34,7 +34,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | ID | Data we want | Status | Source, years |
 | --- | --- | --- | --- |
 | Y1 | First and last year published | Published as data | Bills: open data 2013 to 2027 (listed from 2017), pages from 1996. Floor votes 1996 to 2026. Committee votes 2010 to 2026; not found for the years tried from 2000 to 2009. Results: archive listed 1986 to 2026. Money: 14 November 2018 to today |
-| Y2 | Length of terms, and when today's holders were elected | Published, needs scraping | Four years for all six offices ([Articles II, III, V, VI](https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html)). Today's holders: November 2022, or appointed since. **All were elected again on 3 November 2026**; new members' terms begin 13 January 2027, the Governor's 20 January |
+| Y2 | Length of terms, and when today's holders were elected | Published, needs scraping | Four years for all six offices ([Articles II, III, V, VI](https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html)). Today's holders: November 2022, or appointed since. **All were elected again on 3 November 2026**; new members' terms begin 13 January 2027, the Governor's 20 January. Judges: 15 years for a Circuit Court, 10 for the two higher courts, to the age of 70; a vacancy is filled by appointment until the first general election a year or more later ([Article IV](https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html), sections 3, 5, 5A, 14) |
 | Y3 | Whether each gift has its own date | Published as data | Yes, each contribution has its date (CRIS) |
 | Y4 | When reports are due | Published, needs scraping | [Schedule](https://elections.maryland.gov/campaign_finance/reporting_schedule.html). The last report due covered 19 October to 10 November 2026. Money after 10 November is not due until 27 January 2027 |
 | Y5 | What changed between those years | Published as data | New legislative districts from the 2022 election. New campaign finance system since December 2025. Vote sheets turned from HTML to PDF between 2017 and 2019. The House's committees were renamed since 2023 (Health; Government, Labor, and Elections) |
@@ -52,7 +52,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | ID | Data we want | Status | Source, years |
 | --- | --- | --- | --- |
 | P1 | Every elected office, its area, who holds it now | Published, needs scraping | [House](https://mgaleg.maryland.gov/mgawebsite/Members/Index/house), [Senate](https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate): name, district, counties, party. Statewide offices: Articles II, V, VI, and [the 2026 result](https://elections.maryland.gov/elections/2026/general_results/index.html) |
-| P2 | Everyone who ran, their votes, who won | Published as data | [2026](https://elections.maryland.gov/elections/2026/election_data/index.html): sample file has office, district, candidate, party, winner, write-in, votes by district; its winners are 47 senators and 141 delegates, the right numbers. [2022](https://elections.maryland.gov/elections/archive/2022/election_data/index.html), [2018](https://elections.maryland.gov/elections/archive/2018/election_data/index.html) and older years back to [2000](https://elections.maryland.gov/elections/archive/2000/index.html) are listed; their files were not opened |
+| P2 | Everyone who ran, their votes, who won | Published as data | [2026](https://elections.maryland.gov/elections/2026/election_data/index.html): sample file has office, district, candidate, party, winner, write-in, votes by district; its winners are 47 senators and 141 delegates, the right numbers. [2022](https://elections.maryland.gov/elections/archive/2022/election_data/index.html), [2018](https://elections.maryland.gov/elections/archive/2018/election_data/index.html) and older years back to [2000](https://elections.maryland.gov/elections/archive/2000/index.html) are listed. Opened and loaded: 2026, 2024 and 2022, and the statewide files of 2012 to 2020 for judges. Not opened: 2000 to 2010, and legislative results before 2022 |
 | P3 | Party | Published as data | Member pages and result files |
 | P5 | Official photo | Published, needs scraping | On each member's page, kept by session |
 | P6 | One id for a person across offices | Partial: published, needs scraping | MGA gives each member a short name that stays across sessions. No id ties it to the elections or money files |
@@ -80,6 +80,8 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | R1 | Lieutenant Governor | Published, needs scraping | Article II, 1A: "only the duties delegated to him by the Governor". Does not preside over the Senate |
 | R1 | Attorney General | Published, needs scraping | [Article V, 3](https://msa.maryland.gov/msa/mdmanual/43const/html/05art5.html): cases, written opinions |
 | R1 | Comptroller | Published, needs scraping | [Article VI, 2](https://msa.maryland.gov/msa/mdmanual/43const/html/06art6.html): taxes, accounts, revenue |
+| R1 | Judges of the Circuit Courts, the Appellate Court and the Supreme Court | Published, needs scraping | [Article IV](https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html); who sits: the Maryland Manual's [lists](https://msa.maryland.gov/msa/mdmanual/31cc/html/ccname.html), one page a judge |
+| R2 | What judges decided | Not found by us | The [Judiciary's site](https://www.mdcourts.gov/) answers our program with a CAPTCHA. That is a refusal, so nothing was read there |
 | R2 | Bills signed and vetoed | Published, needs scraping | Bill pages, as B9 |
 | R2 | Executive orders | Published, needs scraping | [121 orders](https://governor.maryland.gov/official-actions/executive-orders), this Governor only |
 | R2 | Pardons | Not found by us | One search, and the Governor's list of official actions, which has none |
@@ -116,7 +118,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | M4 | Registered PACs and parties | Published as data | 445 PACs, 67 super PACs, 94 from out of state, 62 party committees, 204 slates, 4 caucuses |
 | M5 | Each payment | Published as data | CRIS: payee, amount, date, category and purpose from a list, description. 395,277 |
 | M6 | Which report replaces which | Published as data | Report list: `Original` or `Amended`, with every version. In our sample the contributions are already the latest state |
-| M7 | Who the donor is | Partial: published as data | Type of contributor, name and address. No employer or occupation in any file we opened, and no id that survives a change of spelling is promised |
+| M7 | Who the donor is | Partial: published as data | Type of contributor, name and address. About 4,100 gifts to candidates, nearly all of 2018 to 2020, have no name at all. No employer or occupation in any file we opened, and no id that survives a change of spelling is promised |
 | M8 | Smallest gift reported | Not found by us | Gifts of $10 are itemised, and some rows are lump sums with a number of givers. The rule was not looked up |
 | M9 | Goods, services, loans | Published as data | In-kind contributions, loans and unpaid bills are marked |
 | - | Money before 14 November 2018 | Not found by us | The new system has almost none (4 contributions in the years tried up to 2015, 1,661 in 2016 and 2017). An archive of the old one was searched for once |
@@ -146,7 +148,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | Bills they introduced | Full |
 | Money raised, and largest donors | Full from November 2018 |
 | How the campaign spent its money | Full from November 2018 |
-| What they did in office | Partly: the Governor's bills and orders. Not pardons, nor the Attorney General, Comptroller or Lieutenant Governor |
+| What they did in office | Partly: the Governor's bills and orders. Not pardons, nor the Attorney General, Comptroller, Lieutenant Governor or judges |
 | News about them | Partly: most large outlets refuse AI readers |
 | Money raised in each quarter | Full from November 2018 |
 
@@ -190,7 +192,30 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 
 ## Step 4: What have we built?
 
-Nothing yet. No view is built and no data is loaded; every view above is "not built". To be filled in after the load.
+Loaded on 2026-12-25 (`governments/us-md/normalize/`); checked by `test_us_md.py`.
+
+| Data | What is loaded | Against the source |
+| --- | --- | --- |
+| Bills and resolutions | 10,306 (2,284 in 2023, 2,728 in 2024, 2,617 in 2025, 2,671 in 2026, 6 in 2026S1) | Every number in the open data |
+| Votes | 20,033 roll calls, 10,031 of them in committee; 1,159,188 votes by name | 6 differ from the count the sheet prints |
+| Members | 216 who sat since 2023 | 47 senators and 141 delegates won in 2022 and in 2026 |
+| Gifts to candidates | 558,430, $166,337,143 | Every row the State's search counts is held; 880 of 939 committees match the stated total of 2023 to 2026 to the dollar |
+| Payments by candidates | 160,248, $158,034,207 | Every row the search counts is held; no total to compare with |
+| Elections | 2022 and 2026, primaries and generals; judges since 2012 | Winners as above |
+| Judges who sit | 161 Circuit, 15 Appellate, 7 Supreme | The Maryland Manual's lists |
+
+| View | Built? |
+| --- | --- |
+| Politicians: who is in office, who ran, votes, money by quarter, donors | Built |
+| Bills: list, timeline, every vote by name | Built |
+| Committees | Built |
+| Money web, donor pages, who funds a group | Built; no donor has an industry yet, no payment a category |
+| In office: the Governor's signatures and vetoes | Built. Orders, and the other offices' work: not built |
+| Issues, topic pages, axes | Not built: no bill has been placed yet |
+| Laws, ballot questions, news, photos | Not built |
+| Transparency | Built |
+
+A bill that became law without the Governor's signature, and a bill the Governor let pass under Article II, section 17(c), is counted as law and as no act of the Governor's.
 
 ## Conclusion: what is missing
 
@@ -200,9 +225,11 @@ Worst for a voter first.
 | --- | --- | --- | --- | --- | --- |
 | Subcommittee votes (C4) | Not found by us | General Assembly | Who voted on a bill in the small group that hears it first | Committee votes | Publish a sheet for each, as for committees |
 | Employer or occupation of donors (M7) | Partial | State Board of Elections | Which companies' people fund a politician | Industries, donor pages | Add the field to the export |
+| Names of some donors of 2018 to 2020 (M7) | Partial | State Board of Elections | Who gave $2.1 million to candidates, mostly other committees | Donor pages | Put the names back in the new system |
 | Money before November 2018 (M2) | Not found by us | State Board of Elections | Who paid for earlier campaigns | Money web before 2018 | Carry the old filings into the new system |
 | The Attorney General's cases and opinions (R2) | Not found by us | Attorney General | What the State's lawyer did | In office | A list by date |
 | The Comptroller's work (R2) | Not found by us | Comptroller; Board of Public Works | How the Comptroller used the office | In office | Agree a panel; publish the Board's votes as a list |
+| What judges decided (R2) | Not found by us: the site refuses programs | Maryland Judiciary | How an elected judge used the office | In office | Let programs read the public pages |
 | Pardons (R2) | Not found by us | Governor | Who was pardoned, and why | In office | A public list |
 | Bills named in lobbying reports (N3) | Partial | State Ethics Commission | Who lobbied on a bill | Bill and donor pages | Ask for the bill number |
 | Floor and committee votes as a file (B5, C3) | Published, needs scraping | General Assembly | Nothing, but every vote is a separate PDF | None | Add votes to the open data |
@@ -243,8 +270,9 @@ Taken from the constitution and the 2026 result file.
 | Attorney General | 1 | State | Yes |
 | Comptroller | 1 | State | Yes |
 | Treasurer | 1 | Both houses, by joint ballot (Article VI, 1) | No: not elected by voters |
-| Supreme Court and Appellate Court judges | - | Voters keep or remove an appointed judge (Article IV) | No, by the stated default (the user, 2026-12-25, asked what Virginia did: its legislature chooses its judges, so none is there) |
-| Circuit Court judges | 32 won in 2026 | County or circuit | No, by the stated default (the user, 2026-12-25, asked what Virginia did: its legislature chooses its judges, so none is there) |
+| Supreme Court judge | 7 | Appointed; then the voters of the State or a circuit keep or remove, every 10 years (Article IV, 5A) | Yes (the user, 2026-12-25) |
+| Appellate Court judge | 15 | The same | Yes (the user, 2026-12-25) |
+| Circuit Court judge | 161 found sitting | County or Baltimore City, contested, every 15 years (Article IV, 3 and 5) | Yes (the user, 2026-12-25) |
 | State's Attorney, Sheriff, Clerk of the Circuit Court, Register of Wills, Orphans' Court judge | One or three a county | County (Articles IV, V) | No: local, for each county's own report |
 | County and school board offices, party central committees | - | County | No |
 | U.S. Senator, Representative | - | State or district | No: federal |
@@ -252,7 +280,7 @@ Taken from the constitution and the 2026 result file.
 ## Checks before it counts as done
 
 - [x] Every status has a link that was opened, and a date (2026-12-25), or says what was not opened.
-- [ ] Every "published as data" has a sample, with its columns listed. Open for: question files (Q2), and results before 2026 (P2).
+- [ ] Every "published as data" has a sample, with its columns listed. Open for: question files (Q2), and results from 2000 to 2010 (P2).
 - [x] A second agent, not shown these answers, answered P1, B5, C3, M1 and M2 on 2026-12-25. B5 agrees. Differences, settled by the source:
   - P1: the same offices; it noticed that Senate District 17 is vacant today (46 senators sit).
   - C3: it found sheets from 2010, not 2013, and that the older ones are scans. Opened again: it is right.

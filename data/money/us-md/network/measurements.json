@@ -1,0 +1,193 @@
+{
+ "TCON_lines_of_a_loaded_committee_with_no_report": 135,
+ "TEXP_lines_of_a_loaded_committee_with_no_report": 80,
+ "committees": 1707,
+ "committees_by_type": {
+  "PAC": 371,
+  "candidate": 1263,
+  "inaugural": 2,
+  "out-of-state PAC": 12,
+  "party": 53,
+  "referendum": 6
+ },
+ "committees_compared": 1310,
+ "committees_of_candidates_and_judges_slates": 1452,
+ "committees_within_1_percent": 1234,
+ "committees_within_a_dollar_of_the_stated_total": 1219,
+ "crosscheck": {
+  "by_reason": {
+   "agree": {
+    "gap": -0.19,
+    "pairs": 4046
+   },
+   "not explained: the payer lists more": {
+    "gap": -750612.23,
+    "pairs": 350
+   },
+   "not explained: the receiver lists more": {
+    "gap": 3657912.4,
+    "pairs": 955
+   },
+   "the payer does not call it a contribution (a fee, a ticket, a refund, a service)": {
+    "gap": -400362.45,
+    "pairs": 124
+   },
+   "the payer has no payment lines in these files": {
+    "gap": 102467.16,
+    "pairs": 70
+   },
+   "the payer lists payments of the same amount and time to another payee name": {
+    "gap": 2530522.05,
+    "pairs": 1381
+   },
+   "the payer's latest report ends before the last gift": {
+    "gap": 604185.63,
+    "pairs": 187
+   },
+   "the receiver has no gift lines in these files": {
+    "gap": -53583.68,
+    "pairs": 28
+   },
+   "the receiver lists gifts of the same amount and time under another donor name": {
+    "gap": -6832914.11,
+    "pairs": 4780
+   },
+   "the receiver's latest report ends before the last payment": {
+    "gap": -122468.58,
+    "pairs": 58
+   }
+  },
+  "dollars_found_gift_by_gift_on_both_sides": 40842659.03,
+  "pairs": 11979,
+  "pairs_both_sides_report": 6323,
+  "payer_reports": 50074025.22,
+  "receiver_reports": 48809171.22
+ },
+ "dollars_from_a_donor_named_like_the_committee_kept_apart": 83907.97,
+ "dollars_ours_that_cycle": 200302819,
+ "dollars_stated_that_cycle": 200762542,
+ "families": 1,
+ "family_members": 2,
+ "flow_dollars": 368544160.74,
+ "flows": 138399,
+ "funded_by_dollars": {
+  "Individuals": 59031052,
+  "Not labelled yet": 103614502,
+  "Other registered committees": 1254684,
+  "Party and candidate groups": 36600704
+ },
+ "funder_merges_that_differ_from_build_money": 0,
+ "gifts_returned": 2901,
+ "gifts_with_no_donor_name": 7811,
+ "gifts_with_no_donor_name, dollars": 3630456.02,
+ "graph": {
+  "all_node_files_bytes": 31565741,
+  "bytes": 142881,
+  "dollars": 146646212.77,
+  "edges": 578,
+  "floor": 25001,
+  "largest_node_file_bytes": 1933379,
+  "nodes": 621,
+  "nodes_by_kind": {
+   "committee": 252,
+   "organisation": 277,
+   "person": 92
+  },
+  "pages": 7242
+ },
+ "individuals_given_a_new_id": 0,
+ "largest_differences": {
+  "Addison, Jackie Citizens to Elect": 37162,
+  "Baltimore County Firefighters PAC": 221762,
+  "Baltimore County Leadership Slate": -53000,
+  "Cox, Dan for Governor": -25406,
+  "Dixon, (Spencer) for MD": -57365,
+  "E. Atlantic Reg. Council of Carpenters MD PAC": -38401,
+  "Henson (Johnson), Shaneka Friends of": -94476,
+  "Kent County Republican Central Committee": 28982,
+  "Republican State Central Committee Of Maryland": -113563,
+  "Roberts, Denise Friends of": 77077,
+  "Rogers, Mike Campaign Committee": -44509,
+  "Rosenberg, Sandy Citizens For": -17747,
+  "Senate Republican Caucus Committee, Maryland": -176003,
+  "Western Maryland Democratic PAC": -28311,
+  "Wood, Adam for Maryland": -29133
+ },
+ "left out, dollars: Bank Interest": 193045.46,
+ "left out, dollars: In-Kind": 10541092.02,
+ "left out, dollars: In-Kind (Return)": 12895.69,
+ "left out, dollars: Other Income": 1717245.19,
+ "left out, dollars: Other Income - Cash": 13993.88,
+ "left out, dollars: Other Income - Check": 91674.59,
+ "left out, dollars: Other Income - Credit Card": 103.55,
+ "left out, dollars: Other Income - Electronic Fund Transfer (EFT)": 453382.14,
+ "left out, dollars: Rebate/Refund": 57263.32,
+ "left out, dollars: Rebate/Refund - Cash": 520.0,
+ "left out, dollars: Rebate/Refund - Check": 71826.68,
+ "left out, dollars: Rebate/Refund - Credit Card": 2109.39,
+ "left out, dollars: Rebate/Refund - Electronic Fund Transfer (EFT)": 145221.51,
+ "left out, dollars: no kind given": 494812.17,
+ "left out: Bank Interest": 1975,
+ "left out: In-Kind": 6697,
+ "left out: In-Kind (Return)": 9,
+ "left out: Other Income": 7651,
+ "left out: Other Income - Cash": 745,
+ "left out: Other Income - Check": 1030,
+ "left out: Other Income - Credit Card": 2,
+ "left out: Other Income - Electronic Fund Transfer (EFT)": 120,
+ "left out: Rebate/Refund": 90,
+ "left out: Rebate/Refund - Cash": 1,
+ "left out: Rebate/Refund - Check": 37,
+ "left out: Rebate/Refund - Credit Card": 9,
+ "left out: Rebate/Refund - Electronic Fund Transfer (EFT)": 100,
+ "left out: no kind given": 8990,
+ "merges_from_ledger": 120,
+ "names_flagged_individual_that_read_as_a_committee": {
+  "dollars": 3125.0,
+  "spellings": 3
+ },
+ "new_ids_saved_in_register": true,
+ "nodes": 55995,
+ "other_committees_loaded": 510,
+ "paid": {
+  "dollars_in_kept_reports": 256951798.5,
+  "dollars_loaded": 256843272.52,
+  "large_report_lines": 980,
+  "large_report_lines_kept_not_yet_covered": 980,
+  "lines_in_kept_reports": 236619,
+  "lines_loaded": 236321
+ },
+ "people_giving": 334307,
+ "people_named": 27459,
+ "possible_donor_dollars": 5822167.94,
+ "possible_donors": 845,
+ "possible_pairs": 867,
+ "possible_pairs_by_reason": {
+  "one name has one word more than the other": 348,
+  "same name apart from the word PAC": 64,
+  "same name once abbreviations are spelled out": 23,
+  "same words apart from Maryland, PAC, committee and the like": 426,
+  "two committees hold this name": 6
+ },
+ "received": {
+  "dollars_in_kept_reports": 368917336.49,
+  "dollars_loaded": 368544160.74,
+  "large_report_lines": 9421,
+  "large_report_lines_kept_not_yet_covered": 9421,
+  "lines_in_kept_reports": 3787260,
+  "lines_loaded": 3783453
+ },
+ "report_versions": 18836,
+ "reports_kept_latest_version": 18836,
+ "single_payments_listed": 441244,
+ "tied_by_exact_name": {
+  "dollars": 48767921.22,
+  "donor_names": 787,
+  "gifts": 17191
+ },
+ "tied_by_ruling_in_the_ledger": {
+  "dollars": 41250.0,
+  "donor_names": 9,
+  "gifts": 68
+ }
+}

@@ -16,4 +16,6 @@ Retrieved 2026-12-25 as `research-client`, one request a second. robots.txt: gov
 | `lob_reg.html` | https://lobby-ethics.maryland.gov/public_access | Lobbying registrations | `695e1b9d2581ff2c` |
 | `lob_export.csv` | https://lobby-ethics.maryland.gov/public_access?export=true | Lobbying activity reports as CSV | `3c57dc0da93423ec` |
 
+Files named `mm_*.html` are pages of the [Maryland Manual](https://msa.maryland.gov/msa/mdmanual/) on the statewide officers: their first days in office (`terms.csv` gives each address).
+
 Other files in raw/ are pages opened to look for a link, or answers of 404.

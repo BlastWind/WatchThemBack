@@ -1,0 +1,1147 @@
+{
+ "about": "Maryland's answers to the questionnaire (questionnaire.md beside this file). build/transparency.py checks it.",
+ "name": "Maryland",
+ "checked": "2026-12-25",
+ "verdict": "Votes and money, with gaps",
+ "summary": "Maryland publishes how every member voted, on the floor and in committee, and every campaign gift since November 2018. Votes come as one PDF each. No bill is on an issue yet, and no donor has an industry yet: that is our work, still to do.",
+ "groups": [
+  {
+   "name": "People and elections",
+   "items": [
+    {
+     "id": "P1",
+     "name": "Who holds office",
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "status": "pages",
+     "answer": "The members' lists, and the Maryland Manual for the statewide offices and judges.",
+     "pages": [
+      "politicians",
+      "money"
+     ],
+     "sources": [
+      [
+       "House of Delegates",
+       "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house"
+      ],
+      [
+       "Senate",
+       "https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate"
+      ],
+      [
+       "Circuit Court judges",
+       "https://msa.maryland.gov/msa/mdmanual/31cc/html/ccname.html"
+      ]
+     ]
+    },
+    {
+     "id": "P2",
+     "name": "Who ran, and the results",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2012",
+        "2026"
+       ]
+      ],
+      [
+       "pages",
+       [
+        "2000",
+        "2010"
+       ]
+      ]
+     ],
+     "status": "file",
+     "answer": "Every candidate for our offices in 2022 and 2026, primaries and generals, and every judge on a general ballot since 2012.",
+     "pages": [
+      "politicians",
+      "money"
+     ],
+     "here": [
+      "2012",
+      "2026"
+     ],
+     "state": [
+      "2000",
+      "2026"
+     ],
+     "sources": [
+      [
+       "Election data, 2026",
+       "https://elections.maryland.gov/elections/2026/election_data/index.html"
+      ],
+      [
+       "Election archive",
+       "https://elections.maryland.gov/elections/archive/index.html"
+      ]
+     ]
+    },
+    {
+     "id": "P3",
+     "name": "Party",
+     "provided": [
+      [
+       "bulk"
+      ]
+     ],
+     "status": "file",
+     "answer": "On members' pages and in the result files. Judges stand without a party, so none is shown.",
+     "pages": [
+      "politicians",
+      "topics"
+     ],
+     "sources": [
+      [
+       "Election data, 2026",
+       "https://elections.maryland.gov/elections/2026/election_data/index.html"
+      ]
+     ]
+    },
+    {
+     "id": "P5",
+     "name": "Official photos",
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "status": "choice",
+     "answer": "On each member's page. We have not loaded them yet.",
+     "sources": [
+      [
+       "House of Delegates",
+       "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house"
+      ]
+     ]
+    },
+    {
+     "id": "P7",
+     "name": "When each person took and left office",
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "status": "partial",
+     "answer": "A member's page gives their tenure. We found no list of who left.",
+     "note": "No list of departures found.",
+     "short": "when members left",
+     "sources": [
+      [
+       "A member's page",
+       "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ferguson"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bills and votes",
+   "items": [
+    {
+     "id": "B1",
+     "name": "List of bills",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2013",
+        "2026"
+       ]
+      ],
+      [
+       "pages",
+       [
+        "1996",
+        "2012"
+       ]
+      ]
+     ],
+     "status": "file",
+     "answer": "Every bill and resolution, with title, summary, sponsors and subjects.",
+     "pages": [
+      "topics"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "1996",
+      "2026"
+     ],
+     "sources": [
+      [
+       "General Assembly open data",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/OpenData"
+      ]
+     ]
+    },
+    {
+     "id": "B2",
+     "name": "How each bill ended",
+     "provided": [
+      [
+       "pages",
+       [
+        "1996",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "pages",
+     "answer": "From the full history on each bill's page: the open file keeps only the last line.",
+     "pages": [
+      "topics"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "1996",
+      "2026"
+     ],
+     "sources": [
+      [
+       "A bill's page",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0003?ys=2026RS"
+      ]
+     ]
+    },
+    {
+     "id": "B3",
+     "name": "Who introduced each bill",
+     "provided": [
+      [
+       "bulk"
+      ]
+     ],
+     "status": "file",
+     "answer": "Every sponsor, by the member's own page. Many bills come from a committee's chair at a department's request, or from a county's delegation: they are shown by that name.",
+     "pages": [
+      "topics",
+      "politicians"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "1996",
+      "2026"
+     ],
+     "sources": [
+      [
+       "General Assembly open data",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/OpenData"
+      ]
+     ]
+    },
+    {
+     "id": "B5",
+     "name": "How each member voted",
+     "provided": [
+      [
+       "pages",
+       [
+        "1996",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "pages",
+     "answer": "One PDF for each floor vote, read by us and checked against the count it prints.",
+     "pages": [
+      "politicians",
+      "topics"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "1996",
+      "2026"
+     ],
+     "sources": [
+      [
+       "A vote sheet",
+       "https://mgaleg.maryland.gov/2026RS/votes/house/0076.pdf"
+      ]
+     ]
+    },
+    {
+     "id": "B6",
+     "name": "What each bill says",
+     "provided": [
+      [
+       "bulk"
+      ]
+     ],
+     "status": "file",
+     "answer": "The General Assembly's own synopsis; the full text is linked from the bill's page.",
+     "pages": [
+      "topics"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "1996",
+      "2026"
+     ],
+     "sources": [
+      [
+       "General Assembly open data",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/OpenData"
+      ]
+     ]
+    },
+    {
+     "id": "B7",
+     "name": "Which law each bill changes",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2013",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "choice",
+     "answer": "The open data names the article and section. We have not loaded it yet.",
+     "state": [
+      "2013",
+      "2026"
+     ],
+     "sources": [
+      [
+       "General Assembly open data",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/OpenData"
+      ]
+     ]
+    },
+    {
+     "id": "B8",
+     "name": "Every step of a bill, with dates",
+     "provided": [
+      [
+       "pages",
+       [
+        "1996",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "pages",
+     "answer": "The history on each bill's page.",
+     "pages": [
+      "topics"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "1996",
+      "2026"
+     ],
+     "sources": [
+      [
+       "A bill's page",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0003?ys=2026RS"
+      ]
+     ]
+    },
+    {
+     "id": "B9",
+     "name": "What the Governor did with each bill",
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "status": "pages",
+     "answer": "Signed or vetoed, from the bill's history. A bill that became law without a signature is not counted as either.",
+     "pages": [
+      "politicians"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "1996",
+      "2026"
+     ],
+     "sources": [
+      [
+       "A bill's page",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0003?ys=2026RS"
+      ],
+      [
+       "Veto letters",
+       "https://governor.maryland.gov/official-actions/vetoes-and-ews-letters"
+      ]
+     ]
+    },
+    {
+     "id": "Y-votes",
+     "name": "Votes of 2019 to 2022",
+     "provided": [
+      [
+       "pages",
+       [
+        "1996",
+        "2022"
+       ]
+      ]
+     ],
+     "status": "choice",
+     "answer": "Published to the same standard. We load the term of 2023 to 2026 first; these can follow.",
+     "sources": [
+      [
+       "General Assembly open data",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/OpenData"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Committees",
+   "items": [
+    {
+     "id": "C1",
+     "name": "Who sits on each committee",
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "status": "partial",
+     "answer": "From the names on each committee's vote sheets, by session.",
+     "note": "The State gives no dates for a seat, and we found no list of past subcommittee members.",
+     "short": "dates of seats, past subcommittees",
+     "pages": [
+      "committees"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "2010",
+      "2026"
+     ],
+     "sources": [
+      [
+       "A committee's page",
+       "https://mgaleg.maryland.gov/mgawebsite/Committees/Details?cmte=app&ys=2026RS"
+      ]
+     ]
+    },
+    {
+     "id": "C2",
+     "name": "Which bills went to each committee",
+     "provided": [
+      [
+       "bulk"
+      ]
+     ],
+     "status": "file",
+     "answer": "In the open data and each bill's history.",
+     "pages": [
+      "committees"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "2013",
+      "2026"
+     ],
+     "sources": [
+      [
+       "General Assembly open data",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/OpenData"
+      ]
+     ]
+    },
+    {
+     "id": "C3",
+     "name": "How each member voted in committee",
+     "provided": [
+      [
+       "pages",
+       [
+        "2010",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "pages",
+     "answer": "One PDF for each bill and committee. Sheets of 2010 to 2020 are mostly scans.",
+     "pages": [
+      "committees",
+      "politicians"
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "2010",
+      "2026"
+     ],
+     "sources": [
+      [
+       "A committee vote",
+       "https://mgaleg.maryland.gov/2026RS/votes_comm/hb0003_app.pdf"
+      ]
+     ]
+    },
+    {
+     "id": "C4",
+     "name": "How each member voted in subcommittee",
+     "status": "not-found",
+     "answer": "We found no sheet for any subcommittee, and no page that says whether they are kept.",
+     "sources": [
+      [
+       "A bill's page",
+       "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0003?ys=2026RS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Offices that do more than vote",
+   "items": [
+    {
+     "id": "R-orders",
+     "name": "Executive orders",
+     "provided": [
+      [
+       "pages",
+       [
+        "2023",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "choice",
+     "answer": "121 orders of this Governor are online. We have not loaded them yet.",
+     "sources": [
+      [
+       "Executive orders",
+       "https://governor.maryland.gov/official-actions/executive-orders"
+      ]
+     ]
+    },
+    {
+     "id": "R-pardons",
+     "name": "Pardons",
+     "status": "not-found",
+     "answer": "The Governor's list of official actions has none.",
+     "sources": [
+      [
+       "Official actions",
+       "https://governor.maryland.gov/official-actions"
+      ]
+     ]
+    },
+    {
+     "id": "R-ag",
+     "name": "The Attorney General's opinions and cases",
+     "status": "not-found",
+     "answer": "The opinions page holds no list a program can read. We found no list of cases.",
+     "sources": [
+      [
+       "Attorney General",
+       "https://oag.maryland.gov/"
+      ]
+     ]
+    },
+    {
+     "id": "R-comptroller",
+     "name": "The Comptroller's work",
+     "status": "not-found",
+     "answer": "The Board of Public Works, where the Comptroller sits, posts agendas. We did not find its votes.",
+     "sources": [
+      [
+       "Board of Public Works",
+       "https://bpw.maryland.gov/Pages/default.aspx"
+      ]
+     ]
+    },
+    {
+     "id": "R-judges",
+     "name": "What judges decided",
+     "status": "unreachable",
+     "answer": "The Judiciary's site answers our program with a CAPTCHA, so we read nothing there.",
+     "access": [
+      "closed",
+      "The site puts a CAPTCHA before programs."
+     ],
+     "sources": [
+      [
+       "Maryland Judiciary",
+       "https://www.mdcourts.gov/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ballot questions",
+   "items": [
+    {
+     "id": "Q1",
+     "name": "Questions put to voters",
+     "provided": [
+      [
+       "pages",
+       [
+        "2012",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "choice",
+     "answer": "The text and result of each question are online. We have not made pages for them yet.",
+     "sources": [
+      [
+       "Questions of 2026",
+       "https://elections.maryland.gov/elections/2026/ballot_questions.html"
+      ]
+     ]
+    },
+    {
+     "id": "Q3",
+     "name": "Money for and against a question",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2018",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "choice",
+     "answer": "89 ballot issue committees are in the same system as campaigns. They are not matched to questions yet.",
+     "sources": [
+      [
+       "MD CRIS",
+       "https://campaignfinance.maryland.gov/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Money",
+   "items": [
+    {
+     "id": "M1",
+     "name": "Campaign committees, and whose each is",
+     "provided": [
+      [
+       "bulk"
+      ]
+     ],
+     "status": "file",
+     "answer": "Every registered committee, with its candidate and the office sought.",
+     "pages": [
+      "money",
+      "politicians"
+     ],
+     "here": [
+      "2018",
+      "2026"
+     ],
+     "state": [
+      "2018",
+      "2026"
+     ],
+     "sources": [
+      [
+       "MD CRIS",
+       "https://campaignfinance.maryland.gov/"
+      ]
+     ]
+    },
+    {
+     "id": "M2",
+     "name": "Gifts to candidates",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2018",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "partial",
+     "answer": "Every itemised gift to a candidate for our offices, judges and their joint slates included, since 14 November 2018.",
+     "note": "The State's system starts on 14 November 2018. We found no public copy of the older filings.",
+     "short": "before Nov 2018",
+     "pages": [
+      "money",
+      "politicians"
+     ],
+     "here": [
+      "2018",
+      "2026"
+     ],
+     "state": [
+      "2018",
+      "2026"
+     ],
+     "sources": [
+      [
+       "MD CRIS",
+       "https://campaignfinance.maryland.gov/"
+      ]
+     ]
+    },
+    {
+     "id": "M3",
+     "name": "Gifts to PACs, parties and slates",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2018",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "file",
+     "answer": "Every gift to a group that gave to one of those candidates or was paid by one.",
+     "pages": [
+      "money"
+     ],
+     "here": [
+      "2018",
+      "2026"
+     ],
+     "state": [
+      "2018",
+      "2026"
+     ],
+     "sources": [
+      [
+       "MD CRIS",
+       "https://campaignfinance.maryland.gov/"
+      ]
+     ]
+    },
+    {
+     "id": "M5",
+     "name": "What campaigns spent",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2018",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "file",
+     "answer": "Every payment, with a category and purpose.",
+     "pages": [
+      "politicians",
+      "money"
+     ],
+     "here": [
+      "2018",
+      "2026"
+     ],
+     "state": [
+      "2018",
+      "2026"
+     ],
+     "sources": [
+      [
+       "MD CRIS",
+       "https://campaignfinance.maryland.gov/"
+      ]
+     ]
+    },
+    {
+     "id": "M6",
+     "name": "Corrected reports",
+     "status": "file",
+     "answer": "The system keeps each report at its latest version.",
+     "in": "M2",
+     "sources": [
+      [
+       "MD CRIS",
+       "https://campaignfinance.maryland.gov/"
+      ]
+     ]
+    },
+    {
+     "id": "M7",
+     "name": "Who a donor is",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2018",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "partial",
+     "answer": "The kind of donor, a name and an address.",
+     "note": "No employer or occupation is published, and about 4,100 gifts of 2018 to 2020 have no donor name.",
+     "short": "employers, some names",
+     "pages": [
+      "money"
+     ],
+     "here": [
+      "2018",
+      "2026"
+     ],
+     "state": [
+      "2018",
+      "2026"
+     ],
+     "sources": [
+      [
+       "MD CRIS",
+       "https://campaignfinance.maryland.gov/"
+      ]
+     ]
+    },
+    {
+     "id": "M8",
+     "name": "The smallest gift that must be reported",
+     "status": "not-found",
+     "answer": "Gifts of $10 are listed one by one, and some rows are lump sums. We did not look up the rule.",
+     "sources": [
+      [
+       "MD CRIS",
+       "https://campaignfinance.maryland.gov/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "News, lobbying, budget",
+   "items": [
+    {
+     "id": "N1",
+     "name": "News programs can read",
+     "status": "partial",
+     "answer": "The Baltimore Banner, Maryland Reporter and WMAR allow it.",
+     "note": "Eight large outlets refuse AI readers by name, and one refused our program.",
+     "sources": [
+      [
+       "Maryland Reporter",
+       "https://marylandreporter.com/"
+      ]
+     ]
+    },
+    {
+     "id": "N3",
+     "name": "Lobbying",
+     "provided": [
+      [
+       "bulk",
+       [
+        "2022",
+        "2026"
+       ]
+      ]
+     ],
+     "status": "partial",
+     "answer": "Who lobbied, for which client, on what subject, and what was spent.",
+     "note": "The files we opened name no bill, and offer 2022 on.",
+     "short": "which bill",
+     "sources": [
+      [
+       "State Ethics Commission",
+       "https://lobby-ethics.maryland.gov/public_access"
+      ]
+     ]
+    },
+    {
+     "id": "N4",
+     "name": "Budget requests by each member",
+     "status": "not-found",
+     "answer": "Members' pages list bond initiatives. We have not opened the lists.",
+     "sources": [
+      [
+       "A member's page",
+       "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ferguson"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "title": "Campaign money before November 2018 is not online",
+   "items": [
+    "M2"
+   ],
+   "cannot": "Who paid for any campaign before then.",
+   "holder": "State Board of Elections",
+   "whose": "government",
+   "fix": "Carry the old filings into the new system."
+  },
+  {
+   "title": "Donors' employers, and some donors' names, are not published",
+   "items": [
+    "M7"
+   ],
+   "cannot": "Which companies' people fund a politician, and who gave $2.1 million of 2018 to 2020.",
+   "holder": "State Board of Elections",
+   "whose": "government",
+   "fix": "Add employer and occupation to the export, and put the missing names back."
+  },
+  {
+   "title": "No subcommittee votes",
+   "items": [
+    "C4"
+   ],
+   "cannot": "Who voted on a bill in the small group that hears it first.",
+   "holder": "General Assembly",
+   "whose": "government",
+   "fix": "Publish a sheet for each, as for committees."
+  },
+  {
+   "title": "Lobbying reports name no bill",
+   "items": [
+    "N3"
+   ],
+   "cannot": "Who lobbied on a bill.",
+   "holder": "State Ethics Commission",
+   "whose": "government",
+   "fix": "Ask for the bill number."
+  },
+  {
+   "title": "The Judiciary's site refuses programs",
+   "items": [
+    "R-judges"
+   ],
+   "cannot": "What an elected judge decided.",
+   "holder": "Maryland Judiciary",
+   "whose": "government",
+   "fix": "Let programs read the public pages."
+  },
+  {
+   "title": "What the Attorney General and Comptroller did",
+   "items": [
+    "R-ag",
+    "R-comptroller"
+   ],
+   "cannot": "How they used the office.",
+   "holder": "Attorney General; Board of Public Works",
+   "whose": "government",
+   "fix": "Publish opinions, cases and the Board's votes as dated lists."
+  },
+  {
+   "title": "No public list of pardons",
+   "items": [
+    "R-pardons"
+   ],
+   "cannot": "Who was pardoned, and why.",
+   "holder": "Governor",
+   "whose": "government",
+   "fix": "A public list."
+  },
+  {
+   "title": "Dates of seats and departures",
+   "items": [
+    "P7",
+    "C1"
+   ],
+   "cannot": "When a member joined a committee, or left.",
+   "holder": "General Assembly",
+   "whose": "government",
+   "fix": "Keep dated lists."
+  },
+  {
+   "title": "Large news outlets refuse AI readers",
+   "items": [
+    "N1"
+   ],
+   "cannot": "What much of the press reported.",
+   "holder": "The outlets",
+   "whose": "outlets",
+   "fix": "Allow programs that link back."
+  },
+  {
+   "title": "Two things we have not looked up",
+   "items": [
+    "M8",
+    "N4"
+   ],
+   "cannot": "How much is never itemised; what each member asked for in the budget.",
+   "holder": "Us",
+   "whose": "ours",
+   "fix": "Read the reporting rule; open the bond lists."
+  }
+ ],
+ "labels": [],
+ "views": [
+  {
+   "name": "Politicians",
+   "items": [
+    {
+     "id": "in-office",
+     "name": "Who is in office",
+     "status": "complete",
+     "needs": [
+      "P1"
+     ]
+    },
+    {
+     "id": "ran",
+     "name": "Who ran and lost",
+     "status": "some",
+     "needs": [
+      "P2"
+     ],
+     "missing": "losers before 2022"
+    },
+    {
+     "id": "votes",
+     "name": "Votes, day by day",
+     "status": "some",
+     "needs": [
+      "B5"
+     ],
+     "missing": "1996 to 2022"
+    },
+    {
+     "id": "money",
+     "name": "Money raised, largest donors, spending",
+     "status": "some",
+     "needs": [
+      "M2",
+      "M5"
+     ],
+     "missing": "before November 2018; spending is not sorted by kind yet"
+    },
+    {
+     "id": "office",
+     "name": "What they did in office",
+     "status": "some",
+     "needs": [
+      "B9"
+     ],
+     "missing": "orders, opinions, cases and the judges' work"
+    },
+    {
+     "id": "news",
+     "name": "News",
+     "status": "not-built",
+     "needs": [
+      "N1"
+     ],
+     "missing": "not gathered yet"
+    }
+   ]
+  },
+  {
+   "name": "Bills and issues",
+   "items": [
+    {
+     "id": "bills",
+     "name": "List of bills, timeline, votes by name",
+     "status": "some",
+     "needs": [
+      "B1",
+      "B2",
+      "B5",
+      "B8"
+     ],
+     "missing": "1996 to 2022"
+    },
+    {
+     "id": "issues",
+     "name": "Issues and where members stand",
+     "status": "not-built",
+     "needs": [
+      "B6"
+     ],
+     "missing": "no bill has been placed on an issue yet"
+    },
+    {
+     "id": "laws",
+     "name": "Laws",
+     "status": "not-built",
+     "needs": [
+      "B7"
+     ],
+     "missing": "not loaded yet"
+    },
+    {
+     "id": "committees",
+     "name": "Committees",
+     "status": "some",
+     "needs": [
+      "C1",
+      "C2",
+      "C3"
+     ],
+     "missing": "dates of seats"
+    },
+    {
+     "id": "sub",
+     "name": "Subcommittee votes",
+     "status": "blocked",
+     "needs": [
+      "C4"
+     ],
+     "missing": "not published, as far as we found"
+    }
+   ]
+  },
+  {
+   "name": "Money web",
+   "items": [
+    {
+     "id": "web",
+     "name": "Donors and politicians",
+     "status": "some",
+     "needs": [
+      "M1",
+      "M2",
+      "M3"
+     ],
+     "missing": "before November 2018; no donor has an industry yet"
+    },
+    {
+     "id": "ballot",
+     "name": "Ballot questions and their money",
+     "status": "not-built",
+     "needs": [
+      "Q1",
+      "Q3"
+     ],
+     "missing": "not matched yet"
+    }
+   ]
+  }
+ ]
+}

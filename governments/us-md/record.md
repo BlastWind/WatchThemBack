@@ -13,12 +13,13 @@ Checked 2026-12-25. The answers, item by item, are in `questionnaire.md`; sample
 | [State Board of Elections](https://elections.maryland.gov/elections/archive/index.html) | Results, candidates, ballot questions | CSV with a winner mark (2026 checked); pages for older years, listed from 1986 | robots.txt closes `/elections/results_data/` only for our purposes |
 | [Governor's official actions](https://governor.maryland.gov/official-actions) | 121 executive orders, 26 veto and signature letters | Pages linking PDFs; this Governor only | Allowed |
 | [State Ethics Commission](https://lobby-ethics.maryland.gov/public_access) | Lobbyists, employers, spending, subject matters | CSV export; reports are kept four years | No limits stated |
-| [Maryland Manual, constitution](https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html) | The law behind each office (articles II to VI opened) | Pages | none found |
+| [Maryland Manual](https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html) | The law behind each office (articles II to VI opened); every judge who sits, with a page each; first days of the statewide officers | Pages | none found |
 
 ## Refused, or could not be read
 
 - campaignfinancemd.us, the finance site before December 2025, answers 403.
 - legiscan.com answers a program with a Cloudflare challenge: not used, and not needed.
+- www.mdcourts.gov, the Judiciary's site, answers a program with a CAPTCHA: nothing on what judges decided, and no list of judges from there.
 - News sites whose robots.txt names Claude or Anthropic crawlers: Maryland Matters, Baltimore Sun, Capital Gazette, WYPR, WBAL-TV, Fox Baltimore, The Daily Record, Washington Post. cnsmaryland.org answers 403. These are gaps.
 - Readable by their robots.txt: The Baltimore Banner (its paywall was not tested), Maryland Reporter, WMAR.
 
@@ -28,6 +29,8 @@ People and terms
 - **A new legislature is about to sit.** All seats and statewide offices were elected on 3 November 2026. Members' terms begin on the second Wednesday of January (13 January 2027), the Governor's on the third (20 January). Until then the site's member list is the old one.
 - The member list ignores `?ys=`: it always shows today's members. A member's page and a committee's page do follow the session.
 - Vote sheets print last names only, with an initial for namesakes ("Jones, A.", "Washington, M."), and "Speaker" or "Mr. President" for whoever presides. The Speaker changed in December 2025. The member's own page has a slug (`jones`, `barnes`, `moon01`), which is the source's id; sponsors link to it.
+- **Whoever moved from the House to the Senate has two short names** (`love01`, `love02`), so two member records until the ledger joins them: eight people since 2023.
+- Nine members left in January 2023, before or just after the session began. Their pages for it state no district and no party; both come from the 2022 result.
 - District numbers and shapes changed for the 2022 election. A House district is whole (3 seats) or split into A, B, C (1 or 2 seats): `seats` is 3.
 
 Bills and votes
@@ -44,6 +47,17 @@ Bills and votes
 - A third-reading sheet marked `(Amend)`, or a second vote on the same bill, can be concurrence in the other house's changes. Quorum calls are numbered as votes too.
 - A constitutional amendment is not finished when the Governor's chapter is given: voters decide.
 
+- A sheet marked `- COPY -` or `Indicates Vote Change` is laid out a line lower than the others.
+- Someone who left during a session has a page for it with no district and no party. A last name alone on a later sheet is then the other person of that name (Lewis, 2026).
+- When another member presides, the sheet prints "Speaker" and the Speaker's own name beside it. The one not named is the one who presided (House votes 1483 and 1484 of 2026).
+
+Judges
+- Circuit judges run against each other in a county. Judges of the two higher courts have no opponent: voters say yes or no. We write "won the retention vote" with both counts.
+- Nobody publishes who sits as a file. The Maryland Manual has a list for each court; six people still on the Circuit Court lists had moved, by their own pages, and are left out.
+- A judge may stand in both parties' primaries. The files print the primary, not the judge's party: no party is kept.
+- Names differ between the ballot and the Manual (a judge who married, a nickname). A judge is matched to an election only within one court and county, and after they took the seat.
+- An appointed judge who has not faced voters yet has `took office`.
+
 Money
 - **A returned contribution is a positive amount** with `isReturn` true (API), `Return State` Yes and `Monetary (Return)` (CSV export). Turn it negative.
 - Regular money received = `Monetary` + `Transfer` - returns. In-kind and loans are apart. `Transfer` is money from another committee and is a gift.
@@ -51,6 +65,11 @@ Money
 - The yearly bulk file has no transaction id and no version. The CSV export of a search has the id. Use the export.
 - A filing year is not a calendar year: the 2026 file holds gifts of 2022. Some dates are plainly wrong (a payment dated 1900).
 - `committeeType` filters the API; `committeeTypeCode` is ignored without an error. A page of more than 100 rows is refused.
+- **The committee list's total covers one cycle, 2023 to 2026, with in-kind, interest, rebates and other income in it.** Compare with that, not with gifts alone.
+- **The export and the search have no donor name on about 5,300 lines to candidates**, nearly all of 2018 to 2020, mostly transfers between committees and goods in kind. The payer's own report often has the payment.
+- A search that ends on a day leaves out rows of that day that carry a time of day (44 of 844,175).
+- An export holds NUL bytes now and then: take them out before reading it as CSV.
+- A slate has no type of its own in our tables: it is loaded as a PAC.
 - 3.18 million of 4.21 million contributions are to PACs, mostly small payroll gifts. Do not load them all by name.
 - 7,412 committees include county and city offices; keep the four state offices and those that gave to or were paid by them. A slate gathers several candidates' money, and moves it between them.
 - The committee file holds candidates' birth dates, home addresses and emails.
@@ -59,4 +78,6 @@ Money
 Elections
 - The result files carry two names for the Governor's ticket: "Wes Moore and Aruna Miller" is two people.
 - Older district columns (31A, 33) appear in the 2026 file with zero votes.
-- Files of 2018 and earlier are named differently from those of 2022 and 2026; their columns were not compared.
+- Files of 2018 and earlier are named differently from those of 2022 and 2026. Only their judges are loaded.
+- Eight people won a primary in 2022 or 2026 and are not among November's candidates: shown as `not on a ballot found by us`, since "won the primary" reads as a seat won.
+- A ballot name can change between primary and general ("Joseline Pena-Melnyk", "Joseline A. Peña-Melnyk"): joined only within one office and district.

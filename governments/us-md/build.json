@@ -1,0 +1,9 @@
+{
+  "about": "What the shared build has to be told about Maryland (build/government.py). No rulings yet: the raters have not run.",
+  "prefix": "md",
+  "place_words": {
+    "md": "maryland"
+  },
+  "session_when_none": "2026",
+  "rulings": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "us-md",
+  "name": "Maryland",
+  "level": "state",
+  "parent": {
+    "id": "us",
+    "name": "United States"
+  },
+  "body": "General Assembly",
+  "session": "2023 to 2026 sessions",
+  "money": "Nov 2018 – Nov 2026",
+  "download": "https://github.com/BlastWind/WatchThemBack/releases/download/data/data-us-md.tar.gz",
+  "examples": {
+    "bill": "HB862",
+    "legislator": "md-member-ferguson",
+    "topic": "",
+    "politician": "md-politician-2f40d21ea8",
+    "funder": "funder-c84efb293a"
+  }
+}

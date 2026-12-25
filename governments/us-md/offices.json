@@ -1,9 +1,13 @@
 {
-  "about": "Role cards for Maryland's elected offices that do more than vote, or that hold no vote. powers names the shared panels in app/src/v3office.ts; acts lists the kinds of act whose records were found. Agreed list and gaps: questionnaire.md, R1 to R4.",
+  "about": "Role cards for Maryland's elected offices that do more than vote, or that hold no vote. powers names the shared panels in app/src/v3office.ts; acts lists the kinds of act whose records were found. Agreed list and gaps: questionnaire.md, R1 to R4. several: many sit at once, elected in different years; terms list who sits now.",
   "offices": {
     "Governor": {
-      "powers": ["signs"],
-      "acts": ["orders"],
+      "powers": [
+        "signs"
+      ],
+      "acts": [
+        "orders"
+      ],
       "does": "The Governor signs or vetoes bills, may strike single items from spending bills other than the Budget Bill, issues executive orders, grants pardons and appoints officials. The General Assembly can override a veto with three-fifths of each house.",
       "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html",
       "source_name": "Constitution of Maryland, Article II, sections 1, 17, 20 and 24",
@@ -28,6 +32,30 @@
       "does": "The Comptroller oversees the State's finances: collects taxes, keeps the public accounts and estimates revenue.",
       "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/06art6.html",
       "source_name": "Constitution of Maryland, Article VI, sections 1 and 2",
+      "untracked": "We do not track this office's work yet."
+    },
+    "Circuit Court Judge": {
+      "powers": [],
+      "several": true,
+      "does": "There is a Circuit Court for each county and for Baltimore City. Its judges are elected by the voters of that county or city, for 15 years. The Governor fills a vacancy until the first general election a year or more later. Judges must retire at 70.",
+      "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html",
+      "source_name": "Constitution of Maryland, Article IV, sections 3, 5 and 20",
+      "untracked": "We do not track this office's work yet."
+    },
+    "Appellate Court Judge": {
+      "powers": [],
+      "several": true,
+      "does": "The Appellate Court of Maryland, called the Court of Special Appeals until December 2022, is the State's intermediate court of appeal. The Governor appoints its judges with the Senate's consent. At the first general election a year or more later, and every ten years after, voters say yes or no to keeping them. Nobody runs against them. Judges must retire at 70.",
+      "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html",
+      "source_name": "Constitution of Maryland, Article IV, sections 3, 5A and 14",
+      "untracked": "We do not track this office's work yet."
+    },
+    "Supreme Court Justice": {
+      "powers": [],
+      "several": true,
+      "does": "The Supreme Court of Maryland, called the Court of Appeals until December 2022, has seven justices, one from each appellate circuit. The Governor appoints them with the Senate's consent. At the first general election a year or more later, and every ten years after, voters say yes or no to keeping them. Nobody runs against them. Justices must retire at 70.",
+      "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/04art4.html",
+      "source_name": "Constitution of Maryland, Article IV, sections 3, 5A and 14",
       "untracked": "We do not track this office's work yet."
     }
   }
