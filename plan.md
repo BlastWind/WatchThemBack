@@ -44,7 +44,7 @@ Rows 1 to 5 carry the most risk. Rows 1 and 2 decide the whole money side. Row 3
 ## Rules while you work
 
 - Ask the user before creating any account, registering for an API key, or emailing anyone. The LIS API needs a registered key, so the user must do that step.
-- Use official bulk downloads and APIs first. Rate-limit any scraping and do not scrape vpap.org; if VPAP data is needed, tell the user so they can ask VPAP.
+- Use official bulk downloads and APIs first. Rate-limit any scraping and do not scrape vpap.org; if VPAP data is needed, tell the user so they can ask VPAP. (The vpap.org rule was lifted by the user, 2026-12-25: see the end.)
 - Record the source URL and retrieval date for every sample.
 - Stay neutral. Topics, example bills and scorecards must be drawn from across the spectrum, and nothing you write should characterize a legislator or funder beyond what the record shows.
 
@@ -287,7 +287,7 @@ For the user, at any time:
 Decided by the user after Phase 0:
 - **LIS: use the bulk data files, not the API.** The files are approved for a public database and need no key. The API's terms say "only personal use is authorized"; ask LIS only if something is needed that the files lack.
 - **A production news pipeline is acceptable.** Keep to short quotes, attribute every claim to its outlet and link the article.
-- **Do not go through VPAP.** Donor de-duplication and industry tagging are ours to build, and lobbying data comes from the Ethics Council or not at all. The rule against scraping vpap.org stands.
+- **Do not go through VPAP.** Donor de-duplication and industry tagging are ours to build, and lobbying data comes from the Ethics Council or not at all. The rule against scraping vpap.org stands. (Lifted by the user, 2026-12-25: see the end.)
 
 ## Reference
 
@@ -795,3 +795,8 @@ report of a different government. Done the same day. AGENTS.md is the procedure 
 
 Checked: every published file of Virginia is the same as before but for the order inside lists that have none, two added fields, and one dollar of rounding. A made-up city builds from nothing with votes and
 money, with either alone, and with neither (`build/test_new_government.py`).
+
+## The vpap.org rule is lifted (the user, 2026-12-25)
+
+The user: 'remove the "vpap.org" restriction'. It is now a site like any other, under the general fetching rules in AGENTS.md. The same day its robots.txt
+answered our program with a 403, which those rules treat as final, so nothing from it is loaded.

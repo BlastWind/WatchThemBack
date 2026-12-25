@@ -23,7 +23,7 @@ UA = "research-client"
 COLS = ["url", "final_url", "date", "status", "file", "title", "outlet", "published", "chars"]
 MAX_BYTES, MIN_CHARS, MAX_DELAY, MAX_SECONDS = 8_000_000, 400, 30, 90
 WORKERS = 8  # sites open at a time (the user, 2026-12-22)
-NEVER = {"vpap.org": "not loaded in bulk (AGENTS.md)", "vertexaisearch.cloud.google.com": "a search redirect, not a page"}
+NEVER = {"vertexaisearch.cloud.google.com": "a search redirect, not a page"}
 # A site that refuses AI agents by name refuses us (the user, 2026-12-20, plan.md). The question "keep using VPM, WRIC
 # and Virginia Business, which name only training crawlers?" is on the decision page; until it says keep, they count too.
 AI_NAMES = ("claude-user", "claudebot", "claude-web", "claude-searchbot", "anthropic-ai")

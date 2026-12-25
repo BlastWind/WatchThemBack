@@ -72,7 +72,7 @@ def test_robots():
 def test_never_opened():
     P.request = lambda url: (_ for _ in ()).throw(AssertionError("a request was sent"))
     P.socket.getaddrinfo = lambda host, port: [(0, 0, 0, "", ("127.0.0.1" if host == "inside.example" else "93.184.216.34", 0))]
-    assert P.fetch("https://www.vpap.org/donors/1", {}, ())[0]["status"].startswith("not opened: vpap.org")
+    assert P.fetch("https://vertexaisearch.cloud.google.com/x", {}, ())[0]["status"].startswith("not opened: vertexaisearch")
     assert P.fetch("http://inside.example/", {}, ())[0]["status"] == "not opened: not a public web address"
     refusing = {"x.org": P.parse_robots("User-agent: *\nDisallow: /")}
     assert P.fetch("https://x.org/a", refusing, ())[0]["status"].startswith("refused: robots.txt")
