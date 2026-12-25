@@ -10,7 +10,7 @@
               Read the applied ones: a page can be about another group of the same name. decided.csv (funder_id, industry or blank, source, quote or why, decided_by)
               takes a label off or settles a split, and still needs a quote from a page we opened
   publish     assignments.csv, what the build reads: every run's labels, a donor another government already labelled, the register, and last the business stated in
-              the filings (raters/declared_business.py)
+              the filings (raters/declared_business.py). It says what share of the dollars has an industry: below 90%, go round again under a new run name
 
 Between items and final:
     HOUND="$(uv tool dir)/hound-mcp/bin/python"; RUN=<the run's folder>
@@ -56,6 +56,19 @@ def givers(con):
     """[(donor id, dollars to politicians, a name)] of every donor that is not a person, largest first."""
     return con.execute("""SELECT g.funder_id, sum(g.amount), coalesce((SELECT name FROM network_node n WHERE n.funder_id = g.funder_id AND n.id = g.funder_id), (SELECT name FROM network_node n WHERE n.funder_id = g.funder_id), f.id)
         FROM contribution g JOIN funder f ON f.id = g.funder_id WHERE f.kind <> 'individual' GROUP BY 1 ORDER BY 2 DESC, 1""").fetchall()
+
+
+GOAL = 0.9  # of the dollars politicians got from donors that are not people (the user, 2026-12-24)
+
+
+def covered(gave, labelled):
+    """What share of the dollars has an industry, and whether another run is due. gave: givers()."""
+    total, have = sum(x for _, x, _ in gave), sum(x for k, x, _ in gave if k in labelled)
+    share = have / total if total else 1
+    return f"{100 * share:.1f}% of the dollars from organisations and committees has an industry" + ("" if share >= GOAL else f": below {GOAL:.0%}, so run the loop again under a new name")
+
+
+assert covered([("a", 90, ""), ("b", 10, "")], {"a"}).endswith("industry") and "again" in covered([("a", 89, ""), ("b", 11, "")], {"a"})
 
 
 def register(con):
@@ -221,6 +234,7 @@ def publish():
                 out.setdefault(r["funder_id"], dict(zip(COLS, (r["funder_id"], r["industry"], "", "", "by rule: the business stated in the filings", str(f.relative_to(W)), G.NAMES["money"]["gifts"]))))
     write(I / "assignments.csv", COLS, list(out.values()))
     print(len(out), "labels:", dict(Counter(r["decided_by"] for r in out.values())))
+    print(covered(givers(database()), {k for k, r in out.items() if r["industry"]}))
 
 
 if __name__ == "__main__":

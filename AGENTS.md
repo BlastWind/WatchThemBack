@@ -100,7 +100,7 @@ Every shared command takes the government's id, written `<id>` below. Run Python
 | 6 | **Money** | `normalize/load_money.py` hands over rows; the shared build does the rest | Our sums match the totals the reports state, latest version of each only; repeats are counted and explained in `data/money/<id>/METHOD.md` |
 | 7 | **Names** | `raters/join_people.py`, `raters/join_names.py` | No large donor is left under two names without a ruling |
 | 8 | **Issues** | `raters/bill_tags.py`, `raters/file_bills.py`, `raters/measures.py` | Two raters agree, or two of three, or the bill is listed as not placed yet |
-| 9 | **Industries, research, spending** | `raters/industries.py`, `raters/evidence.py`, `raters/spending_categories.py` | Every label and claim has an opened page behind it |
+| 9 | **Industries, research, spending** | `raters/industries.py`, `raters/evidence.py`, `raters/spending_categories.py` | Every label and claim has an opened page behind it, and donors' industries cover 90% of the dollars ("What a group openly is") |
 | 10 | **News, pictures** | `raters/news_fetch.py`, `raters/pictures.py` | Each is checked against namesakes |
 | 11 | **Build and look** | `python3 -I build/build_all.py <id>`, then open every page, on desktop and phone, and ask of each colour, heading and number whether it is true here: the tests do not see a page that says something false | All tests pass on a complete build, and no page is broken |
 | 12 | **Report** | What is missing, weak or unchecked, worst first; update `transparency.json` and `record.md` | The user decides whether to publish |
@@ -167,6 +167,8 @@ The names must fit **and** something else must tie the records: one campaign pai
 - **Political axis**: a line with two ends that cuts across subjects, such as adding or removing rules on businesses. Tagged on issues when they are added, never on a single bill, so one tag serves every government. A bill takes those of every issue it is on. An axis says what bills do, never what a politician believes.
 
 ## What a group openly is (the user, 2026-12-22)
+
+**Label until 90% of the dollars have an industry** (the user, 2026-12-24): of what politicians got from organisations and committees, people left out. Largest donors first, 400 to a run; `industries.py publish` says the share reached, and below 90% the loop goes round again. Never guess to get there: if the rest have no page that settles them, stop, leave them unlabelled and report the share.
 
 Label a group by its own site, its registration or plain press description. A company's, union's or association's own PAC keeps its parent's industry, because that link is open. Who funds a front or issue group never decides its label; it is shown separately, computed from the filings ("Funded by"). A label resting on memory, with no page, is not published. No private person ever gets a label or a picture.
 
