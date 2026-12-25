@@ -161,7 +161,7 @@ def test_runner():
     assert not {"WebSearch", "WebFetch", "Bash"} & set(",".join(R.flags("Read,Write", Path("/x/rater_1/b.json"))).split(","))
 
 
-def test_one_request_a_second_per_site():
+def test_five_requests_a_second_per_site():
     begun, was = [], P.OPENER
 
     class Fake:
@@ -176,7 +176,7 @@ def test_one_request_a_second_per_site():
     finally:
         P.OPENER = was
     first, second = sorted(t for s, t in begun if s == "a.test")
-    assert second - first >= 1, "two requests to one site within a second"
+    assert second - first >= P.PAUSE == 0.2, "more than five requests a second to one site"
     assert max(t for s, t in begun if s != "a.test") - min(t for _, t in begun) < 0.9, "different sites must not wait for each other"
 
 

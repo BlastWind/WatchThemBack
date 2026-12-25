@@ -3,7 +3,7 @@
 
 <hound python> is "$(uv tool dir)/hound-mcp/bin/python": its trafilatura and pypdfium2 read the text out of a page or a PDF.
 None of Hound's own fetching is used. Rules (AGENTS.md): we say we are "research-client", read robots.txt first, send
-one request a second to any one site (or what its Crawl-delay asks) with up to 8 sites open at a time, and take a refusal, a 403 or a block page as final.
+five requests a second at most to any one site (or what its Crawl-delay asks) with up to 8 sites open at a time, and take a refusal, a 403 or a block page as final.
 
 urls.csv needs a `url` column. <folder>/index.csv (committed) gets one row per address: url, final_url, date, status,
 file, title, outlet, published, chars. <folder>/text/ (git-ignored) holds the text. An address already in the index is
@@ -22,6 +22,7 @@ W = Path(__file__).resolve().parents[1]
 UA = "research-client"
 COLS = ["url", "final_url", "date", "status", "file", "title", "outlet", "published", "chars"]
 MAX_BYTES, MIN_CHARS, MAX_DELAY, MAX_SECONDS = 8_000_000, 400, 30, 90
+PAUSE = 0.2  # seconds after each request to a site: at most five a second
 WORKERS = 8  # sites open at a time (the user, 2026-12-22)
 NEVER = {"vertexaisearch.cloud.google.com": "a search redirect, not a page"}
 # A site that refuses AI agents by name refuses us (the user, 2026-12-20, plan.md). The question "keep using VPM, WRIC
@@ -120,7 +121,7 @@ def alone(name):
 
 
 def get(url, wait=0):
-    """(status, headers, body). The site is ours alone for the wait, the one request and a second's pause."""
+    """(status, headers, body). The site is ours alone for the wait, the one request and the pause."""
     with alone(site(url)):
         time.sleep(wait)
         return request(url)
@@ -134,7 +135,7 @@ def request(url):
     except urllib.error.HTTPError as e:
         return e.code, e.headers, b""
     finally:
-        time.sleep(1)
+        time.sleep(PAUSE)
 
 
 def robots_for(host, scheme, cache):
@@ -184,7 +185,7 @@ def fetch(url, cache, exempt, links=False):
             if no:
                 return row | {"status": f"refused: {no}"}, ""
             delay = min(group_for(groups, UA)["delay"], MAX_DELAY)
-            status, head, body = get(here, max(0, delay - 1))
+            status, head, body = get(here, max(0, delay - PAUSE))
             if status in (301, 302, 303, 307, 308) and head.get("Location"):
                 row["final_url"] = urljoin(here, head["Location"])
                 continue

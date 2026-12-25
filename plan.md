@@ -812,3 +812,4 @@ Asked on the decision page, `data/decide/2026-12-25-md-and-fairfax/`. Ten of 13 
   By default: no soil and water directors. Their district is a separate body: its own voters-and-state-appointed board governs it (Code of Virginia, § 10.1-529).
 - **Later the same day the user replaced two of those defaults:** "I want maryland judges, soil and water directors". Maryland's report holds its Circuit Court judges and the Supreme and Appellate Court judges voters keep or remove; Fairfax
   County's holds the three elected soil and water directors, said to be a separate body.
+- **Request rate (the user, 2026-12-25):** five requests a second to any one site is the default from now on, in place of one. A slower rate asked for in robots.txt still wins, and a refusal is still final.

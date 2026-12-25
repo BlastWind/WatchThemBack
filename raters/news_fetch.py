@@ -2,7 +2,7 @@
 
 Writes candidates.csv in its news folder; build/build_news.py items turns that into the raters' input. Rows already there stay, so an article judged once
 keeps its judgment. Searches the WordPress search API of the outlets in its build.json ("news_sites") from the year names.json gives on. Before an outlet
-goes on that list, read its robots.txt and say in SOURCES.md what it allows: a site that refuses AI agents by name refuses us. One request a second per site; sites run side by side. An article is kept as a candidate
+goes on that list, read its robots.txt and say in SOURCES.md what it allows: a site that refuses AI agents by name refuses us. Five requests a second at most per site; sites run side by side. An article is kept as a candidate
 when the entity's name appears in its text; whether it is about this entity (and not a namesake) is for two raters.
 What is kept: outlet, date, address, headline, how often the name appears and one short quoted sentence. The article
 text itself is read and dropped.
@@ -70,11 +70,13 @@ def run_outlet(outlet, host, ents, rows, lock, log):
         for page in range(1, PAGES + 1):
             q = urllib.parse.urlencode({"search": words, "after": AFTER, "per_page": 100, "page": page,
                                         "_fields": "date,link,title,content"})
-            time.sleep(1)
+            time.sleep(0.2)
             try:
                 posts, pages = get(f"https://{host}/wp-json/wp/v2/posts?{q}")
             except Exception as e:  # a refusal or error is the site's answer for this query: record and go on
                 log.append(f"{outlet}\t{eid}\t{page}\t{e}")
+                if getattr(e, "code", 0) in (401, 403, 429, 503):
+                    return  # refused or overloaded: leave this site alone
                 break
             for p in posts:
                 t = text_of(p["content"]["rendered"])

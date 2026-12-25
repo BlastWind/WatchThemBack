@@ -9,7 +9,7 @@
   (raters/raters.py prep and final, raters/run_claude.py, on method/spec.json: one rater, the user's choice)
   apply    -> logos.csv, the pictures published
 
-Every request goes through raters/pages.py: our own client name, robots.txt first, one request a second to a site, a refusal
+Every request goes through raters/pages.py: our own client name, robots.txt first, at most five requests a second to a site, a refusal
 is final. The pictures belong to others and stay out of git (files/). Campaign photos are left out (the user, 2026-12-22).
 """
 import collections, datetime, hashlib, html, io, json, re, sqlite3, subprocess, sys, threading, warnings
