@@ -246,7 +246,7 @@ Use the highest level whose needs are met. This is the short summary; step 3 dec
 | --- | --- | --- |
 | Full | Every core item that applies | Every view that applies |
 | Votes and money, with gaps | P1, B1, B5, M1, M2 and M6 | Both sides; each missing view says why |
-| Votes only | P1, B1 and B5 | Politicians, bills and topics; money pages show the gap |
+| Votes only | P1 and B5, and B1 at least for the measures voted on | Politicians, bills and topics; money pages show the gap |
 | Money only | P1, M1, M2 and M6 | Politicians and money web; bill pages show the gap |
 | Record page only | Less than either | Who holds office, plus this conclusion as the page |
 

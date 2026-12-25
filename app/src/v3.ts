@@ -358,7 +358,7 @@ async function topics(arg: string): Promise<View> {
 
   const hits = (): TopicHit[] => {
     const words = st.q.toLowerCase().split(/\s+/).filter(Boolean), compact = st.q.toUpperCase().replace(/\s+/g, ''), has = (text: string): boolean => words.every(w => text.toLowerCase().includes(w));
-    const named = (b: BillRow): boolean => b[15] ? b[1].replace(/ \(\d+\)$/, '').replace(/ /g, '') === compact : b[0].endsWith(compact) && /^(\d{4}-)?$/.test(b[0].slice(0, b[0].length - compact.length)), exact = /^[A-Z]+\d+$/.test(compact) && every.some(named), passes = (b: BillRow): boolean => (st.state === 'all' || st.state === (adopted(b) ? 'law' : stopped(b) ? 'stopped' : 'not')) && ofKind(b);
+    const named = (b: BillRow): boolean => b[15] ? b[1].replace(/ \(\d+\)$/, '').replace(/ /g, '') === compact : b[0].endsWith(compact) && /^(\d{4}-)?$/.test(b[0].slice(0, b[0].length - compact.length)), exact = /^[A-Z]+\d+(-\d+)?$/.test(compact) && every.some(named), passes = (b: BillRow): boolean => (st.state === 'all' || st.state === (adopted(b) ? 'law' : stopped(b) ? 'stopped' : 'not')) && ofKind(b);
     return all.map((t): TopicHit => {
       const bills = (on.get(t.id) || []).filter(passes), byTopic = !exact && has(t.question);
       return { t, byBill: !byTopic, bills: byTopic ? bills : bills.filter(b => exact ? named(b) : has(b[2] + ' ' + (b[5] || '') + ' ' + b[0] + ' ' + b[1] + ' ' + billName(b[0]))) };

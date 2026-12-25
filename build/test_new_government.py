@@ -33,6 +33,7 @@ def build(to, case, has):
     shutil.copytree(W / "playbook/example", home, ignore=skip)
     if "money" not in has:
         (home / "normalize/load_money.py").unlink()
+    if not has:
         (home / "normalize/load_elections.py").unlink()
     if "votes" not in has:  # its loader still runs, for the members
         for f in ("votes", "placements", "routine"):

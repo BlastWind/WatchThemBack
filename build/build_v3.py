@@ -159,9 +159,8 @@ def offices():
         card, until = cards[name], min((s for n, s, _ in held if n == name and s > since), default='')
         entry = {'office': name, 'since': since, 'until': until, **{k: card[k] for k in ('does', 'source', 'source_name', 'untracked')}}
         holder = (pid,)
-        if 'signs' in card['powers'] and (not until or until > loaded_from):  # an earlier governor's acts are not loaded: no count of none is shown
+        if 'signs' in card['powers'] and tables.holds(con, 'governor_action') and (not until or until > loaded_from):  # an earlier governor's acts are not loaded: no count of none is shown
             entry['acts'] = [list(r) for r in con.execute('SELECT b.key, g.date, g.action FROM governor_action g JOIN bill b ON b.id = g.bill_id WHERE g.politician_id = ? ORDER BY g.date, g.rowid', holder)]
-            assert entry['acts']
         if 'ties' in card['powers']:
             entry['presides'] = card['presides']
             entry['ties'] = sorted((t for t in tied(card['presides']) if since <= t[1] and (not until or t[1] < until)), key=lambda t: t[1])

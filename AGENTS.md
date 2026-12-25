@@ -10,7 +10,7 @@ the site. It names the file to open when you need more detail.
 | Know what a loader must hand over | `goal/README.md`, and the comments in `build/tables.py` |
 | Change a page, run the site, deploy | "The views" here, then `app/README.md` |
 | Know why a rule exists | `plan.md` (the user's decisions, dated), `data/*/METHOD.md` (measurements and weak points) |
-| See a finished government | `governments/us-va/`: `record.md`, `transparency.json`, `FINDINGS.md`. **Not while adding a government**: work from this file, then compare |
+| See a finished government | `governments/us-va/record.md` and `transparency.json`; `FINDINGS.md`, what its public data can and cannot support. **Not while adding a government**: work from this file, then compare |
 
 Do not extend the product beyond what the user has asked for.
 
@@ -105,7 +105,7 @@ Every shared command takes the government's id, written `<id>` below. Run Python
 | 11 | **Build and look** | `python3 -I build/build_all.py <id>`, then open every page, on desktop and phone | All tests pass on a complete build, and no page is broken |
 | 12 | **Report** | What is missing, weak or unchecked, worst first; update `transparency.json` and `record.md` | The user decides whether to publish |
 
-A government with little still gets a report. By what stage 1 found: votes and money → everything; votes only → leave `load_money.py` out; money only → `load_votes.py` still fills `session`, `member` and `meta`; neither → who holds office and the Transparency page. The build makes empty what has no source, and the pages say so.
+A government with little still gets a report. By what stage 1 found: votes and money → everything; votes only (named votes on even some measures) → leave `load_money.py` out, `load_elections.py` works without it; money only → `load_votes.py` still fills `session`, `member` and `meta`; neither → who holds office and the Transparency page. The build makes empty what has no source, and the pages say so.
 
 ## Which years
 
@@ -122,6 +122,8 @@ Propose them from answers Y1 to Y6, get them agreed, then fetch.
 - Blank means not found by us. Never fill it with a guess, and never write "not recorded" without a source that proves it.
 - Session numbers start again: carry the session in every bill's and vote's id. A bill carried over to a later session is one bill with two names (`bill_alias`).
 - A bill that was amended still has one record; its outcome is the last line that decided it. A veto that was overridden became law.
+- A roll call comes from the official record: a journal, minutes, a vote sheet, the body's own data service. News reports and a printed count never fill in who voted how; if the official record refuses us, the votes are a gap, and the news is a lead to say what was decided.
+- Before loading a data service, check that its newest record is recent and its titles and names are real: some hold test records.
 - Check a sample of roll calls against the printed count, and money against the totals the reports state.
 - Someone who changed seats or chambers keeps each vote in the chamber where it was cast.
 - Everyone who held a seat in the years loaded is a member, not only those there now.
@@ -145,7 +147,7 @@ Propose them from answers Y1 to Y6, get them agreed, then fetch.
 
 ## One politician, several records (the user, 2026-12-22)
 
-The names must fit **and** something else must tie the records: one campaign paid the other, the same seat, the same committee, or leaving one chamber and joining the other in one session. Otherwise a page must say so. Overlapping votes in two bodies mean two people; if middle names or Jr/Sr disagree, a page must settle it. The ledger joins them, and an old id always leads to the person. See `data/people/METHOD.md`.
+The names must fit **and** something else must tie the records: one campaign paid the other, the same seat, the same committee, or leaving one chamber and joining the other in one session. Otherwise a page must say so. Overlapping votes in two bodies mean two people; if middle names or Jr/Sr disagree, a page must settle it. The ledger joins them, and an old id always leads to the person. One ledger serves every government, so a person or donor found in two of them can be one record, under the same evidence rules. See `data/people/METHOD.md`.
 
 ## How a bill is filed (the user, 2026-12-23 and 12-24)
 
@@ -206,7 +208,7 @@ python3 -I raters/run_claude.py <spec.json> 6 haiku        the raters, each batc
 | News | `news_fetch.py <id>`, `../build/build_news.py <id> items`, raters, then the build | read from the news folder |
 | Portraits, logos (after industries are published) | `pictures.py <id> people`, `logos`, `sheets`, one rater, `apply` | read from the pictures folder |
 
-**"Then"** names the list in `build.json`, under `rulings`, where the new file must be added before the build uses it. First in the list is first in force. Rebuild after each loop.
+**"Then"** names the list in `build.json`, under `rulings`, where the new file must be added before the build uses it. Put a new government's under `data/axes/<id>/`, where the scripts write them. First in the list is first in force. Rebuild after each loop.
 
 The third rater is `<...>/third/spec.json`, run the same way. A step with nothing to do says so.
 
@@ -238,7 +240,7 @@ Written once, for every government. A view shows when its data is there; its nam
 
 Building one: one question it answers; a file any government can fill, written by a step in `build/`; names from `names.json`; no judgment made in the page. It must work for one council with no parties, committees or money, and say why a blank is blank. Add an assert or a test, a row here, and its row in the questionnaire. See it on the example city as well as on Virginia.
 
-**Transparency** is built from `transparency.json`, one shared design for all (the user, 2026-12-23 and 12-24): the site's pages on top, under them the data they are built from, each kind once with a mark for every page that uses it, the years on the site and the years the government has online; the missing things impossible to overlook. A gap says whose it is, the government's or ours. Lobbying is data missing from Money web and Issues, not a page. What we add ourselves (a bill's issue, a donor's industry, what spending was for) is listed apart as our own work, never as a checklist question. **Whenever a view is built or data is loaded, update that file and the government's questionnaire together.** Its fields: `playbook/example/transparency.json`; its rules: `playbook/PLAYBOOK.md`, "The Transparency page".
+**Transparency** is built from `transparency.json`, one shared design for all (the user, 2026-12-23 and 12-24): the site's pages on top, under them the data they are built from, each kind once with a mark for every page that uses it, the years on the site and the years the government has online; the missing things impossible to overlook. A gap says whose it is, the government's or ours. Lobbying is data missing from Money web and Issues, not a page. What we add ourselves (a bill's issue, a donor's industry, what spending was for) is listed apart as our own work, never as a checklist question. **Whenever a view is built or data is loaded, update that file and the government's questionnaire together.** Its fields: `playbook/example/transparency.json`; its rules: `playbook/PLAYBOOK.md`, "The Transparency page" (exported from the maintainer's doc, https://claude.ai/artifact/Bxhi32Ph9a9e4xR7QydTza, which only the maintainer can open; export it again when the doc changes).
 
 ## Not shared yet
 
@@ -247,6 +249,7 @@ Each names what to do when a second government needs it. Move it, do not copy it
 - `governments/us-va/normalize/evidence_inputs.py` (what the research raters start from: the record of a donor or member) and `funder_list.py`, `registry_match.py` (federal registries as leads for labels). General in idea, still written around Virginia's files.
 - `raters/funder_second_pass.py` drops Virginia's own words from names; `raters/measures.py` finds where an order's text begins by Virginia's formula, and needs the government's `normalize/office_acts.py` to read it.
 - `raters/file_bills.py` cannot read an ordinance's full text: it judges by title and summary.
+- `build/build_v3.py`, `offices()`, shows one office for each person, so someone who held two that the whole place elects stops the build.
 - An executive's veto of part of a bill (a budget line) has no word or count of its own.
 - 17 issues in the registry still name Virginia in their question or ends. Raters of other governments see them; rewording a published issue is the user's to decide.
 - The site's pages for a body's members say "patron" and "chief patron" for who introduced a measure.

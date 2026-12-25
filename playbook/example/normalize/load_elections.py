@@ -1,5 +1,5 @@
 """Exampleton's offices, elections and candidates, read into the standard tables (build/tables.py, OFFICES). Run after build_money.py, which
-gives each candidate's committee the politician it belongs to."""
+gives each candidate's committee the politician it belongs to; it works without any money too."""
 import sqlite3, sys
 from pathlib import Path
 

@@ -130,10 +130,10 @@ export const KIND_WORDS = ['people', 'businesses and groups', 'political committ
 /** '2026-02-03' as 'Feb 3' (or 'Feb 3, 2026' with the year). Blank stays blank. */
 export const day = (iso: string, year = false): string => iso ? new Date(iso + 'T12:00:00').toLocaleDateString('en-US', year ? { month: 'short', day: 'numeric', year: 'numeric' } : { month: 'short', day: 'numeric' }) : '';
 /** 'HB19' as 'HB 19', and '2025-HB19', a bill of an earlier session, as 'HB 19 (2025)'. */
-export const billName = (key: string): string => key.replace(/^(?:(\d{4})-)?([A-Z]+)(\d+)$/, (_, year, letters, n) => letters + ' ' + n + (year ? ' (' + year + ')' : ''));
+export const billName = (key: string): string => key.replace(/^(?:(\d{4})-)?([A-Z]+)(\d+(?:-\d+)?)$/, (_, year, letters, n) => letters + ' ' + n + (year ? ' (' + year + ')' : ''));
 /** The way back: a bill's name, or its key, as its key. */
-export const billKey = (name: string): string => name.replace(/^([A-Z]+) ?(\d+)(?: ?\((\d{4})\))?$/, (_, letters, n, year) => (year ? year + '-' : '') + letters + n);
-console.assert(billName('HB19') === 'HB 19' && billName('2025-HB19') === 'HB 19 (2025)' && ['HB19', '2025-HB19'].every(k => billKey(billName(k)) === k && billKey(k) === k) && day('2026-02-03') === 'Feb 3' && usdK(275000) === '$275k', 'formats');
+export const billKey = (name: string): string => name.replace(/^([A-Z]+) ?(\d+(?:-\d+)?)(?: ?\((\d{4})\))?$/, (_, letters, n, year) => (year ? year + '-' : '') + letters + n);
+console.assert(billName('HB19') === 'HB 19' && billName('2025-HB19') === 'HB 19 (2025)' && ['HB19', '2025-HB19', 'BILL41-26', '2025-ZTA25-02'].every(k => billKey(billName(k)) === k && billKey(k) === k) && day('2026-02-03') === 'Feb 3' && usdK(275000) === '$275k', 'formats');
 export const share = (m: Member, d: number): number | null => { const [a, b] = m.dirs[d]; return a + b ? a / (a + b) : null; };
 export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.site.members.filter(keep).map(m => share(m, d)).filter((v): v is number => v != null);
 

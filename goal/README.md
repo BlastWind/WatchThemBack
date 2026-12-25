@@ -49,7 +49,7 @@ an error. Never fill `division` (the shared build does). Use these words, which 
 | Column | Allowed |
 | --- | --- |
 | `bill.kind` | `bill`, `resolution`. A resolution that only honours someone goes in `honor`, not here |
-| `bill.key` | the number alone for the newest session (`HB19`), `<year>-HB19` for an earlier one. Letters then digits |
+| `bill.key` | the number alone for the newest session (`HB19`), `<year>-HB19` for an earlier one. Letters then digits, or digits with one dash (`ZTA25-02`). A number with no letters gets a short word for its kind (`BILL15-23`) |
 | `bill.label` | how the page writes that key: `HB 19`, `HB 19 (2025)` |
 | `bill_patron.role` | `chief patron`, `chief co-patron`, `co-patron` |
 | `roll_call.stage` | `final passage`, `floor`, `committee`, `subcommittee` |
@@ -77,8 +77,10 @@ special election`, `lost the Democratic primary`).
 `election.cycle` is `YYYY-MM`. Copy `terms.csv` into `office_term`.
 
 `governor_action` is filled here too, for an executive who signs or vetoes: one row for each thing done to a bill, with the day, `action` and whoever held the office that day (from `terms.csv`). `action` is `approved` or
-`vetoed`; any other words ("recommended amendments") are shown under "Asked for changes". A veto of part of a bill has no word of its own yet: ask the user before loading one. An office with the power `signs`
-needs at least one row, or take the power out until there is one.
+`vetoed`; any other words ("recommended amendments") are shown under "Asked for changes". A veto of part of a bill has no word of its own yet: ask the user before loading one. With no row at all, the page says
+nothing of what the office signed.
+
+Someone who sat in a voting body and then took an office the whole place elects is one person: use their member id in `politician`, `candidacy` and `office_term`. This loader works without any money loaded.
 
 ## Money: `normalize/load_money.py`
 
