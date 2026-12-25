@@ -1,0 +1,11 @@
+{
+ "name": "a third rater on the bills two did not agree on",
+ "prompt": "data/axes/us-md/unplaced_2/third/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 3,
+ "batch_size": 60,
+ "tools": "Read,Write",
+ "model": "haiku",
+ "seed": 20261224,
+ "out": "data/axes/us-md/unplaced_2/third"
+}

@@ -1,0 +1,11 @@
+{
+ "name": "the bills on no issue",
+ "prompt": "data/axes/us-md/unplaced_2/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 8,
+ "batch_size": 60,
+ "tools": "Read,Write",
+ "model": "haiku",
+ "seed": 20261224,
+ "out": "data/axes/us-md/unplaced_2"
+}

@@ -1,0 +1,11 @@
+{
+ "name": "issues missing from the registry",
+ "prompt": "data/axes/us-md/unplaced_2/issues/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 4,
+ "batch_size": 135,
+ "tools": "Read,Write",
+ "model": "haiku",
+ "seed": 20261224,
+ "out": "data/axes/us-md/unplaced_2/issues"
+}
