@@ -65,8 +65,12 @@ A new outcome (a rezoning "deferred") is added to the shared list, with its colo
 **Which stage.** `final passage` is every vote on whether the whole measure passes: the last reading, agreeing to the other body's changes, a conference report, an override. A vote on an amendment, or to delay or
 send back, is `floor`, whatever heading the sheet gives it. Stage by what was voted on, never by the result: a bill defeated on its last reading has a final passage vote.
 
+**Who introduced it.** `chief_id` is a member's id; for a mayor or anyone else who is not a member leave it empty and give the name in `chief_name`, which the page shows.
+
+**No parties.** For a nonpartisan office leave `party` empty for its members and candidates, even if a filing names one (keep that in the filing's own `Party`). The pages then show no party split and no party score.
+
 **Members.** Everyone who cast a vote is one, today's members or not. `seat_source` begins with `official` only for those on today's official list, which is how the pages know who sits there now; for the others, say where the
-seat was found. Give them the source's own id, or `gone-<last name>-<district>` if it has none, and find their party and district before loading: one voter of no known party leaves a vote's party split blank.
+seat was found. Give them the source's own id (one person may have two there, such as a second one while presiding: use one), or `gone-<last name>-<district>` if it has none, and find their party and district before loading: one voter of no known party leaves a vote's party split blank.
 A vote sheet that prints a title for a name ("Speaker", "Mr. President") means the person who held it that day. A district that elects several members: `seats` on the body in `names.json`. No districts: leave it empty.
 
 ## Offices and elections: `normalize/load_elections.py`

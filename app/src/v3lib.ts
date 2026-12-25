@@ -204,13 +204,13 @@ export function face(m: Member, opts: { link?: boolean; note?: string; href?: st
     : h('a', { class: 'face p' + m.party, href: opts.href || memberHref(m), title: label, 'aria-label': label }, inner);
 }
 /** A small tag: the party's letter on its colour, then the seat in words. */
-export const partyChip = (m: Member): HTMLElement => h('span', { class: 'pchip seat p' + m.party, title: partyWord(m.party) + ', ' + m.body + (m.district && ' district ' + m.district) }, h('b', null, m.party), m.body + ' ' + m.district);
+export const partyChip = (m: Member): HTMLElement => h('span', { class: 'pchip seat p' + m.party, title: (m.party && partyWord(m.party) + ', ') + m.body + (m.district && ' district ' + m.district) }, h('b', null, m.party), m.body + ' ' + m.district);
 /** Short facts in a row, set apart by space alone. */
 export const facts = (...kids: Kid[]): HTMLElement => h('span', { class: 'bits' }, kids.filter(k => k != null && k !== false && k !== '').map(k => h('span', null, k)));
 /** The name to call someone by: a nickname in quotes, else the first word that is not an initial. */
 export const firstName = (name: string): string => name.match(/"([^"]+)"/)?.[1] || name.split(' ').find(w => !w.endsWith('.')) || name;
 export const who = (m: Member): HTMLElement => h('a', { class: 'who', href: memberHref(m) }, face(m, { link: false }),
-  h('span', null, h('b', null, m.name), h('small', null, partyWord(m.party) + ', ' + m.body + ' ' + m.district)));
+  h('span', null, h('b', null, m.name), h('small', null, (m.party && partyWord(m.party) + ', ') + m.body + ' ' + m.district)));
 /** A funder's mark: its initials in a square, or its own logo when the caller gives the ids it may be filed under. Never a party colour. */
 export const mark = (name: string, ...ids: (string | null | undefined)[]): HTMLElement => {
   const logo = ids.map(i => i && db.pictures[i]).find(Boolean);
@@ -218,10 +218,12 @@ export const mark = (name: string, ...ids: (string | null | undefined)[]): HTMLE
 };
 
 // ---- bars ----
+/** 'Democrats 5 yes, 1 no; Republicans 0 yes, 4 no'. '' when nobody who voted is listed under a party. */
+export const splitText = (split: Split): string => Object.entries(split).sort().some(([p]) => p) ? Object.entries(split).sort().map(([p, [y, n]]) => (p ? partyWord(p) + 's ' : 'No party given: ') + y + ' yes, ' + n + ' no').join('; ') : '';
 /** A roll call as one bar: yes votes solid from the left, no votes striped on the right, each coloured by party. */
 export function tallyBar(t: { yeas: number; nays: number; by_party: Split }): HTMLElement {
   const parts = Object.entries(t.by_party).sort();
-  return h('span', { class: 'tbar', role: 'img', 'aria-label': parts.map(([p, [y, n]]) => partyWord(p) + 's ' + y + ' yes, ' + n + ' no').join('; ') || t.yeas + ' yes, ' + t.nays + ' no' },
+  return h('span', { class: 'tbar', role: 'img', 'aria-label': splitText(t.by_party) || t.yeas + ' yes, ' + t.nays + ' no' },
     parts.map(([p, [y]]) => y ? h('i', { class: 'yes p' + p, style: 'flex:' + y }) : null), h('i', { class: 'gap' }),
     parts.map(([p, [, n]]) => n ? h('i', { class: 'no p' + p, style: 'flex:' + n }) : null));
 }
@@ -258,7 +260,13 @@ export async function familyLine(id: string, counted: string[] = []): Promise<Ki
     others.map((m, i) => [i ? ', ' : '', m.page ? link(moneyHref(m.id), m.name) : m.name]), '.', mixed.length ? ' The totals on this page still count gifts filed under the name of ' + mixed.map(m => m.name).join(' and ') + '.' : null) : null;
 }
 /** What the marks on a member's tracks are. */
-export const leanKey = (m: Member): HTMLElement => h('p', { class: 'sub' }, 'The dot is ' + firstName(m.name) + '. The ticks are the median ', h('i', { class: 'key tick pD' }), 'Democrat and the median ', h('i', { class: 'key tick pR' }), 'Republican in the ' + m.body + '.');
+/** The two parties' medians on an axis in one body; none for a party nobody there is listed under, as on a nonpartisan council. */
+const medians = (i: number, body: Body): [party: string, at: number][] => ['D', 'R'].map((p): [string, number[]] => [p, shares(i, m => m.body === body && m.party === p)]).filter(([, v]) => v.length).map(([p, v]) => [p, median(v)]);
+export const partyTicks = (i: number, body: Body): [cls: string, at: number][] => medians(i, body).map(([p, at]) => ['tick p' + p, at]);
+/** 'Median Democrat 60%, median Republican 20%', for the track's label. */
+export const ticksSaid = (i: number, body: Body): string => cap(medians(i, body).map(([p, at]) => 'median ' + partyWord(p) + ' ' + pct(at)).join(', '));
+export const tickKey = (body: Body): Kid => db.site.members.some(m => m.body === body && /^[DR]$/.test(m.party)) ? ['The ticks are the median ', h('i', { class: 'key tick pD' }), 'Democrat and the median ', h('i', { class: 'key tick pR' }), 'Republican in the ' + body + '.'] : 'Members of the ' + body + ' are not listed by party.';
+export const leanKey = (m: Member): HTMLElement => h('p', { class: 'sub' }, 'The dot is ' + firstName(m.name) + '. ', tickKey(m.body));
 /** A direction as a track: side 2 on the left, side 1 on the right, with marks placed on it. */
 export function track(label: string, marks: [cls: string, at: number][], d: Dir): Kid {
   return [h('span', { class: 'track', role: 'img', 'aria-label': label }, marks.map(([cls, at]) => h('i', { class: cls, style: 'left:' + (100 * at).toFixed(1) + '%' }))),

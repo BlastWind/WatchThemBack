@@ -94,7 +94,7 @@ Every shared command takes the government's id, written `<id>` below. Run Python
 | --- | --- | --- | --- |
 | 1 | **Questionnaire** | Copy `playbook/QUESTIONNAIRE.md` to `governments/<id>/questionnaire.md` and fill it in: open each source, test a small sample, give a link and a date for every status. Write `record.md`: the sources, terms and traps you found | Its own checks pass; the conclusion lists every gap, worst for a voter first; the user agrees the years ("Which years") |
 | 2 | **Offices** | List the elected offices from the law. For each that does more than vote, a role card in `offices.json`: its powers, what each leaves on the record, whether that list is complete, and what a page says when there is none | The user agrees the list |
-| 3 | **Set up** | Copy `playbook/example/` to `governments/<id>/`; replace `build.json`, `names.json`, `terms.csv`, `transparency.json` with this government's; delete `source/`, `README.md`, and any loader you have no source for. Move the line in `governments-entry.json` into `app/static/governments.json` | `python3 -I build/transparency.py <id>` writes the page |
+| 3 | **Set up** | Copy `playbook/example/` to `governments/<id>/`; replace `build.json`, `names.json`, `terms.csv`, `transparency.json` with this government's; leave out `source/`, `README.md`, and any loader you have no source for. Move the line in `governments-entry.json` into `app/static/governments.json` (its `money` is the months of the first and last gift loaded, empty without money) | `python3 -I build/transparency.py <id>` writes the page |
 | 4 | **Fetch** | One script per source in `fetch/`: bulk files first, one request a second, a client name that says nothing about the user, into `data/samples/<nn>_<name>/raw/`, with `SOURCES.md` (address, date, terms, checksum) | Running it again adds nothing |
 | 5 | **Votes, people** | `normalize/load_votes.py` fills the VOTES tables; `load_elections.py` the OFFICES tables; `load_law.py`, if there is a code of law online, the LAW tables | Totals match the source's own; differences are listed; nobody appears twice; every winner has a seat |
 | 6 | **Money** | `normalize/load_money.py` hands over rows; the shared build does the rest | Our sums match the totals the reports state, latest version of each only; repeats are counted and explained in `data/money/<id>/METHOD.md` |
@@ -118,6 +118,7 @@ Propose them from answers Y1 to Y6, get them agreed, then fetch.
 
 ## Reading the sources
 
+- `prefix` in `build.json` is the start of every id and never changes: the government's own id without `us-` (`md`, `va-richmond`).
 - Keep the source's own words beside each value (`*_raw` columns), and a link to the page or file a row came from.
 - Blank means not found by us. Never fill it with a guess, and never write "not recorded" without a source that proves it.
 - Session numbers start again: carry the session in every bill's and vote's id. A bill carried over to a later session is one bill with two names (`bill_alias`).
@@ -130,6 +131,7 @@ Propose them from answers Y1 to Y6, get them agreed, then fetch.
 
 ## Counting money
 
+- When a parent holds the filings (a city's are often at its state), load the committees of candidates for this government's offices, and other groups only where they gave to or were paid by one of those. Leave out other places' ballot-question committees. If the filings do not name the place of the office, match candidates by the ballot, never by a committee's address.
 - Count only the latest version of each report. Drop a large-gift notice when a regular report repeats it.
 - Money between one person's own campaigns is not a gift.
 - Show each payment as one step. Never say one donor's dollars reached a later recipient, and never add money up across steps.
@@ -196,7 +198,7 @@ python3 -I raters/run_claude.py <spec.json> 6 haiku        the raters, each batc
 | Judgment | Script and steps | Then |
 | --- | --- | --- |
 | Subjects of bills on no issue | `bill_tags.py <id> subjects-prep`, `subjects-third`, `subjects-final` | `bill_subjects` |
-| New issues the bills need | `file_bills.py <id> propose`, `proposed`; merge and reword the proposals; `topic_registry.py nearest`, then add them to the registry and tell the user | - |
+| New issues the bills need | `file_bills.py <id> propose`, `proposed`; merge and reword the proposals; `topic_registry.py nearest . <proposals.csv> <out.csv>`, then add them to the registry and tell the user | - |
 | Each bill's issue and end, or its kind of routine | `file_bills.py <id> place`, `third`, `final` | `placements`, `routine` |
 | Political axes of new issues | `bill_tags.py <id> directions-prep <run>`, `directions-final <run>` | `direction_tags` |
 | Orders and ballot questions | `measures.py <id> prep` (reads the orders with the government's `normalize/office_acts.py`), `third`, `final`, and again with `local` | `measures` |

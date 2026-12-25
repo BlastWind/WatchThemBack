@@ -18,7 +18,7 @@ subjects of topics folded into it (from the ledger).
 
 Usage: python3 -I raters/topic_registry.py build <repo root>
        python3 -I raters/topic_registry.py tag <repo root> <slug> <name> <agreed.csv> <field> <value> <basis>
-       python3 -I raters/topic_registry.py nearest <repo root> <proposals.json> <out.csv> [k]
+       python3 -I raters/topic_registry.py nearest <repo root> <proposals.csv or .json> <out.csv> [k]
 """
 import csv, json, sys
 from pathlib import Path
@@ -54,6 +54,14 @@ def build(root):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps({"subjects": final["subjects"], "topics": topics}, indent=1))
     print(f"registry: {len(topics)} topics ({sum(t['status'] == 'merged' for t in topics)} merged) -> {REGISTRY}")
+
+
+def proposals(path):
+    """[{id, question, end_a, end_b}] from {"topics": [...]} or from the proposals.csv raters/file_bills.py writes."""
+    if path.suffix == ".json":
+        return json.loads(path.read_text())["topics"]
+    with open(path, encoding="utf-8", newline="") as f:
+        return [{**r, "id": r["proposal"]} for r in csv.DictReader(f)]
 
 
 def nearest(registry, proposals, k=5):
@@ -113,7 +121,7 @@ if __name__ == "__main__":
         path(root).write_text(json.dumps(reg, indent=1))
         print(f"tag {slug}: {n} topics newly tagged ({len(ids)} listed)")
     else:
-        reg, props = load(root), json.loads(Path(sys.argv[3]).read_text())["topics"]
+        reg, props = load(root), proposals(Path(sys.argv[3]))
         rows = nearest(reg, props, int(sys.argv[5]) if len(sys.argv) > 5 else 5)
         by = {t["id"]: t for t in reg["topics"]}
         pr = {t["id"]: t for t in props}

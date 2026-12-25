@@ -15,7 +15,7 @@ interface GiftsDTO { members: MemberId[]; gifts: Record<FunderId, [number, Dolla
 export async function committeesView(): Promise<View> {
   const coms = await get<Committees>('v3-committees'), list = (body: Body): HTMLElement[] => Object.entries(coms).filter(([, c]) => c[1] === body && !c[2] && c[3].length).sort((a, b) => a[1][0].localeCompare(b[1][0]))
     .map(([id, c]) => h('li', null, h('span', { class: 'line' }, link(committeeHref(id), h('b', null, c[0])), h('span', { class: 'mono' }, plural(c[3].length, 'member')))));
-  return { title: 'Committees', body: [head('Committees', null),
+  return { title: 'Committees', body: [head('Committees', Object.keys(coms).length ? null : ['No committee found by us. ', link(govHref('transparency'), 'See what the public record holds'), '.']),
     h('div', { class: 'two' }, [...new Set(Object.values(coms).map(c => c[1]))].sort().map(body => box(h('b', null, body), h('ul', { class: 'list tight' }, list(body)))))] };
 }
 /** The word in the address of the Topics page that puts committees in the place of topics. */

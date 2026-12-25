@@ -459,7 +459,7 @@ def build(register=False):
     for x, f in kin.items():
         in_kin[f].append(x)
     held |= {(d, c): "related" for xs in in_kin.values() for d in xs for c in xs if d.startswith("funder-") and c.startswith(CF)}
-    tie_all(gifts, names, {d: c.removeprefix(CF) for (d, c), rel in held.items() if rel == "same"}, m)
+    tie_all(gifts, names, {d: c.removeprefix(CF) for (d, c), rel in held.items() if rel == "same" and c.startswith(CF)}, m)
     also = defaultdict(set)  # a payee is tied as a donor is: by exact name, or a spelling the rulings tie
     for a in gifts:
         if a["basis"] == BY_RULING:

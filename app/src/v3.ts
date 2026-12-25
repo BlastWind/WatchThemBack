@@ -1,7 +1,7 @@
 // The site (static/index.html): a money web, politicians like profiles, topics that open to their bills, bills laid out like pull requests.
 // Data: what build/build_v2.py and build/build_v3.py write, plus the topic, money and funder files of the first site.
 // Wording stays neutral: what was voted, what was given, never why.
-import { bodies, bodyShown, bodySwitch, roleOf, seatOf, subjectLabel, routineCards, routineName, routineHref, ROUTINE_ID, visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get, entry, load, loadBills, loadFunders, loadTopics, saidOf, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, share, shares, kindsBar, 
+import { bodies, bodyShown, bodySwitch, roleOf, seatOf, subjectLabel, routineCards, routineName, routineHref, ROUTINE_ID, visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get, entry, load, loadBills, loadFunders, loadTopics, saidOf, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, splitText, partyTicks, ticksSaid, share, shares, kindsBar, 
   memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, facts, leanKey, tallyBar, bar, track, statePill, tone, label, billRow,
   countBreaks, tabs, filterBox, fold, seg, drop, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   crumbsOf as crumbs, measures, parts, pageHead, spectrum, type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
@@ -68,7 +68,7 @@ async function bill(key: string, tab: string): Promise<View> {
     const what = b.history.find(x => x[3] === ref)?.[2];
     return box([h('span', null, h('b', null, r.body + ': ' + stageName(r)), h('small', null, day(r.date, true) + (what ? ': ' + what : ''))), out(r.url, 'Roll call on ' + db.meta.names.bills_site, icon('ext'))],
       h('p', { class: 'tally wide' }, h('span', { class: 'mono big' }, r.yeas + '–' + r.nays), tallyBar(r)),
-      h('p', { class: 'sub' }, Object.entries(r.by_party).sort().map(([p, [y, n]]) => partyWord(p) + 's ' + y + ' yes, ' + n + ' no').join('; ')),
+      h('p', { class: 'sub' }, splitText(r.by_party)),
       r.printed ? h('p', { class: 'sub' }, 'The record prints ' + r.printed.join('–') + ', but its list of names is one short. We count the names.') : null,
       group('Yes', r.votes.Y), group('No', r.votes.N), group('Not voting or abstaining', r.votes.O));
   }) : h('p', { class: 'blank' }, 'No recorded vote on this bill.');
@@ -78,7 +78,7 @@ async function bill(key: string, tab: string): Promise<View> {
     h('p', null, t.reason), h('p', { class: 'sub' }, cap(t.basis) + '.' + (t.centrality === 'secondary' ? ' A side provision of this bill: votes on it do not count toward where a member stands on this issue.' : '')))), sourceTopics()] : h('p', { class: 'blank' }, b.routine == null ? 'This bill is not placed on any issue.' : [label(routineName(b.routine), routineHref()), ' It has no two ends to take, so it is on no issue. Two AI raters agreed on this; no person has checked it.']);
 
   const side = h('aside', { class: 'side' },
-    h('section', null, h('h2', null, 'Chief patron'), patron ? who(patron) : h('p', null, b.patron?.name || 'Not found by us'), b.patrons.length ? [h('h2', null, 'Co-patrons ', h('span', { class: 'count' }, b.patrons.length)), h('ul', { class: 'plain' }, fold(b.patrons.map(([id, role]) => { const p = db.member.get(id); return h('li', null, p ? link(memberHref(p), title(p) + ' (' + p.party + ')') : id, role === 'chief co-patron' ? h('small', null, 'chief co-patron') : null); }), 6, 'co-patrons'))] : h('p', { class: 'sub' }, 'No co-patron listed.')),
+    h('section', null, h('h2', null, 'Chief patron'), patron ? who(patron) : h('p', null, b.patron?.name || 'Not found by us'), b.patrons.length ? [h('h2', null, 'Co-patrons ', h('span', { class: 'count' }, b.patrons.length)), h('ul', { class: 'plain' }, fold(b.patrons.map(([id, role]) => { const p = db.member.get(id); return h('li', null, p ? link(memberHref(p), title(p) + (p.party && ' (' + p.party + ')')) : id, role === 'chief co-patron' ? h('small', null, 'chief co-patron') : null); }), 6, 'co-patrons'))] : h('p', { class: 'sub' }, 'No co-patron listed.')),
     h('section', null, h('h2', null, 'Outcome'), statePill(o?.outcome || null), o ? h('p', { class: 'sub' }, o.line + (o.date ? ', ' + day(o.date, true) : '')) : null),
     question ? h('section', null, h('h2', null, 'Put to the voters'), h('p', null, link(govHref('ballot/' + question.id), question.title)), h('p', { class: 'sub' }, cap(question.result) + ' ' + day(question.date, true))) : null,
     finals.length ? h('section', null, h('h2', null, 'Final votes'), finals.map(r => h('a', { class: 'tally', href: base + '/votes' }, h('span', { class: 'mono' }, r.body + ' ' + r.yeas + '–' + r.nays), tallyBar(r)))) : null,
@@ -147,7 +147,7 @@ async function profile(id: string, tab: string): Promise<View> {
   if (!m && !run) return notFound(['No politician with that id. ', link(govHref(), 'Find one in the money web'), '.']);
   const key = m?.id || run!.id, office = run && statewideNow(seatsRun).get(run.id), votes = m ? await legislator(m) : null;
   const [job, acts, funds, all, when] = await Promise.all([run ? get<Record<string, OfficeDTO>>('v3-offices').catch((): Record<string, OfficeDTO> => ({})).then((x): OfficeDTO | undefined => x[run.id]) : undefined, run ? actsOf(run.id) : {}, entry<Money>('money', key).catch(() => null), saidOf(key), get<QuartersDTO>('v3-quarters').catch(() => null)]);
-  const name = m?.name || run!.name, party = m?.party || run!.party, raised = m && !office ? m.raised : funds?.total_raised ?? null, said = all.news, last = run && latest(run);
+  const name = m?.name || run!.name, party = m?.party || run?.party || '', raised = m && !office ? m.raised : funds?.total_raised ?? null, said = all.news, last = run && latest(run);
   const top = m?.top.length ? m.top : (funds?.top_funders || []).slice(0, 6).map((f): [string, string, number] => [f.id, f.name, f.total]);
   const fact = (what: string, value: Kid): HTMLElement => h('div', null, h('dt', null, what), h('dd', { class: 'mono' }, value));
   const col = h('aside', { class: 'pcol' }, m ? face(m, { link: false, large: true }) : h('span', { class: 'face' + ringOf(party), role: 'img', 'aria-label': name }, likeness({ id: key, name }, true)), photoCredit(m || { id: key }),
@@ -200,9 +200,9 @@ async function legislator(m: Member): Promise<{ facts: [string, string][]; seats
   const overview = async (): Promise<Kid> => {
     const days = (await get<Days>('v3-days'))[m.id] || [];
     const leanings = db.site.directions.map((x, i) => ({ x, i, v: share(m, i), n: m.dirs[i][0] + m.dirs[i][1] })).filter(o => db.usable[o.i] && o.v != null).map(o => {
-      const v = o.v!, meds = ['D', 'R'].map(p => median(shares(o.i, k => k.body === m.body && k.party === p)));
+      const v = o.v!;
       return h('li', null, h('span', { class: 'line' }, link(directionHref(o.x, m), h('b', null, cap(v >= 0.5 ? o.x.side_1 : o.x.side_2))), h('span', { class: 'mono' }, pct(Math.max(v, 1 - v)) + ' of ' + o.n + ' votes')),
-        track(pct(v) + ' toward ' + o.x.side_1 + '. Median Democrat ' + pct(meds[0]) + ', median Republican ' + pct(meds[1]), [['tick pD', meds[0]], ['tick pR', meds[1]], ['at', v]], o.x));
+        track(pct(v) + ' toward ' + o.x.side_1 + '. ' + ticksSaid(o.i, m.body), [...partyTicks(o.i, m.body), ['at', v]], o.x));
     });
     const topicRows = d.topics.map(([tid, a, b]) => ({ t: db.topic.get(tid), a, b })).filter((o): o is { t: TopicCard; a: number; b: number } => !!o.t).sort((x, y) => y.a + y.b - x.a - x.b).map(({ t, a, b }) =>
       h('li', null, h('span', { class: 'line' }, link(topicHref(t.id), t.question), h('span', { class: 'mono' }, a + b)),
@@ -228,8 +228,8 @@ async function legislator(m: Member): Promise<{ facts: [string, string][]; seats
   };
   const patroned = (): Kid => introduced.length ? [h('p', { class: 'sub' }, plural(introduced.length, 'bill or resolution', 'bills and resolutions') + ' introduced as chief patron, ' + db.meta.session + '; ' + introduced.filter(b => b[3] === 'became law').length + ' became law.'),
     h('div', { class: 'box flush' }, h('ul', { class: 'list' }, fold(introduced.map(b => billRow(b)), 30, 'bills'))), sourceVotes()] : h('p', { class: 'blank' }, 'No bill names this member as chief patron.');
-  return { facts: [[session + ': voted with ' + own + ' when ' + agreed + ' agreed', m.compared ? withParty(m) : 'No votes'], [session + ': bills introduced', num(introduced.length)]], seats: seatList,
-    tabs: [['', 'Overview', undefined, overview], ['breaks', 'Broke with party', m.breaks, breaks], ['bills', 'Bills', introduced.length, patroned], ['budget', 'Budget requests', asked.length, () => budgetTab(asked, m)]] };
+  return { facts: [...(m.party ? [[session + ': voted with ' + own + ' when ' + agreed + ' agreed', m.compared ? withParty(m) : 'No votes'] as [string, string]] : []), [session + ': bills introduced', num(introduced.length)]], seats: seatList,
+    tabs: [['', 'Overview', undefined, overview], ...(m.party ? [['breaks', 'Broke with party', m.breaks, breaks] as [string, string, number, () => Kid]] : []), ['bills', 'Bills', introduced.length, patroned], ['budget', 'Budget requests', asked.length, () => budgetTab(asked, m)]] };
 }
 
 /** build/build_v3.py, quarters(): each politician's money by the quarter it was given, the first being `first` ('2024-1'). */

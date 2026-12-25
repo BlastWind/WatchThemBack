@@ -38,6 +38,13 @@ def build(to, case, has):
     if "votes" not in has:  # its loader still runs, for the members
         for f in ("votes", "placements", "routine"):
             (home / f"source/{f}.csv").write_text((home / f"source/{f}.csv").read_text(encoding="utf-8").splitlines()[0] + "\n", encoding="utf-8")
+    if case == "votes":  # a nonpartisan council, beside a government whose rulings are in the shared ledger
+        f = home / "normalize/load_votes.py"
+        f.write_text(f.read_text(encoding="utf-8").replace("who, party, str(i), ", 'who, "", str(i), '), encoding="utf-8")
+        assert 'who, "", ' in f.read_text(encoding="utf-8")
+        f = home / "normalize/load_elections.py"
+        f.write_text(f.read_text(encoding="utf-8").replace("in RAN:\n", "in RAN:\n        party = ''\n"), encoding="utf-8")
+        assert "party = ''" in f.read_text(encoding="utf-8")
     if case == "people":  # a council elected by the whole city
         f = home / "normalize/load_votes.py"
         text = f.read_text(encoding="utf-8")

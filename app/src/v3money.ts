@@ -541,7 +541,7 @@ export async function money(arg: string): Promise<View> {
   const inTheNews = (said: NewsItem[], name: string, href: string): Kid => [h('h3', null, 'In the news'), newsList(said.slice(0, 5), name), said.length > 5 ? h('p', null, link(href + '/news', 'All ' + said.length + ' articles')) : null];
   async function politicianPanel(p: Person): Promise<Kid> {
     const m = db.member.get(p.id), said = (await saidOf(p.id)).news;
-    return [h('header', { class: 'phead' }, portrait(p), h('div', null, h('h2', null, nameOf(p)), h('p', null, m ? partyChip(m) : h('span', { class: 'pchip p' + p.party }, partyWord(p.party))))), fullRecord(entityFor(p)),
+    return [h('header', { class: 'phead' }, portrait(p), h('div', null, h('h2', null, nameOf(p)), h('p', null, m ? partyChip(m) : h('span', { class: 'pchip p' + p.party }, partyWord(p.party) || 'No party given')))), fullRecord(entityFor(p)),
       ranking('Largest donors', givenBy(p.id).map(d => listed(d, d.to.get(p.id)!))) || [h('h3', null, 'Largest donors'), h('p', { class: 'sub' }, 'None found by us' + inRange() + '.')], m ? apartFromParty(m) : null, inTheNews(said, p.name, politicianHref(p.id))];
   }
   async function donorPanel(d: Giver): Promise<Kid> {

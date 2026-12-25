@@ -131,6 +131,7 @@ for p in money:
         assert (B.PAGE / "funder" / f"{f['id']}.json").exists(), f["id"]
     grand += d["total_raised"]
 db_total, = con.execute("SELECT SUM(amount) FROM contribution").fetchone()
+assert db_total is not None, "no gift was loaded: check the dates and committee codes load_money.py hands over"
 assert abs(grand - db_total) < 1, (grand, db_total)
 for p in (B.PAGE / "funder").glob("*.json"):
     d = json.loads(p.read_text())
