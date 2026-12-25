@@ -1,0 +1,62 @@
+# Maryland: what the public record holds
+
+Checked 2026-12-25. The answers, item by item, are in `questionnaire.md`; samples and addresses in `data/samples/20_md_mga/` to `23_md_offices/`.
+
+## Sources
+
+| Source | What it gives | How | Terms |
+| --- | --- | --- | --- |
+| [General Assembly open data](https://mgaleg.maryland.gov/mgawebsite/Legislation/OpenData) | Every bill of a session: number, title, sponsors, synopsis, committees, dates, status, statutes changed. JSON and CSV | One file a session, listed from 2017, present from 2013 | No robots.txt; no terms found |
+| General Assembly bill pages | Full history, and links to each floor and committee vote sheet | One page a bill, 2013 on; older pages in another layout, from 1996 | same |
+| General Assembly vote sheets | Names behind each floor vote (from 1996) and committee vote (from 2010) | PDF from 2018 or 2019, HTML before for the floor; PDF for committees | same |
+| [MD CRIS](https://campaignfinance.maryland.gov/) | Contributions, payments, committees, reports, from 14 November 2018 | Yearly bulk CSV for filing years 2021 to 2026; CSV export up to 50,000 rows a search; API of 100 rows a page | No robots.txt; no terms found. Rows hold home addresses: private |
+| [State Board of Elections](https://elections.maryland.gov/elections/archive/index.html) | Results, candidates, ballot questions | CSV with a winner mark (2026 checked); pages for older years, listed from 1986 | robots.txt closes `/elections/results_data/` only for our purposes |
+| [Governor's official actions](https://governor.maryland.gov/official-actions) | 121 executive orders, 26 veto and signature letters | Pages linking PDFs; this Governor only | Allowed |
+| [State Ethics Commission](https://lobby-ethics.maryland.gov/public_access) | Lobbyists, employers, spending, subject matters | CSV export; reports are kept four years | No limits stated |
+| [Maryland Manual, constitution](https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html) | The law behind each office (articles II to VI opened) | Pages | none found |
+
+## Refused, or could not be read
+
+- campaignfinancemd.us, the finance site before December 2025, answers 403.
+- legiscan.com answers a program with a Cloudflare challenge: not used, and not needed.
+- News sites whose robots.txt names Claude or Anthropic crawlers: Maryland Matters, Baltimore Sun, Capital Gazette, WYPR, WBAL-TV, Fox Baltimore, The Daily Record, Washington Post. cnsmaryland.org answers 403. These are gaps.
+- Readable by their robots.txt: The Baltimore Banner (its paywall was not tested), Maryland Reporter, WMAR.
+
+## Traps for the loaders
+
+People and terms
+- **A new legislature is about to sit.** All seats and statewide offices were elected on 3 November 2026. Members' terms begin on the second Wednesday of January (13 January 2027), the Governor's on the third (20 January). Until then the site's member list is the old one.
+- The member list ignores `?ys=`: it always shows today's members. A member's page and a committee's page do follow the session.
+- Vote sheets print last names only, with an initial for namesakes ("Jones, A.", "Washington, M."), and "Speaker" or "Mr. President" for whoever presides. The Speaker changed in December 2025. The member's own page has a slug (`jones`, `barnes`, `moon01`), which is the source's id; sponsors link to it.
+- District numbers and shapes changed for the 2022 election. A House district is whole (3 seats) or split into A, B, C (1 or 2 seats): `seats` is 3.
+
+Bills and votes
+- Bill addresses need four digits (`hb0003`): `hb3` or `hb1` gives a page that says the bill does not exist, with status 200.
+- About 62% of bills are cross-filed: the same bill in both houses. Each has its own votes, so both stay; raters should not judge the pair twice.
+- **The open data's status is only the last line.** A veto that was overridden no longer says who vetoed or when, and a vetoed bill whose veto was postponed says neither. Vetoes must come from the history on the bill page.
+- Special session of December 2025: its open data file is empty, but its override votes exist, linked from the 2025 bills (`/2025S1/votes/House/0030.pdf`). The August 2026 session's floor votes are numbered on from the regular session, under `/2026RS/votes/`, while its committee votes are under `/2026S1/`.
+- Committee vote sheets of 2010 to 2020, and some of 2022, are scans with no text (sampled). All 12 sampled of 2023 to 2026 have text.
+- Senate District 17 is vacant (25 December 2026).
+- Senate vote numbers have gaps (1,377 is missing, 1,412 is there). Take addresses from bill pages; never count upward until a 404.
+- The Senate's legislative date can be weeks behind the calendar date (10 April 2026 is legislative day 24 March). Use the calendar date.
+- `Not Voting`, `Excused from Voting` and `Excused (Absent)` are three lists; all are `X` in our tables.
+- The committee chair "generally does not vote". A blank for the chair is not an absence.
+- A third-reading sheet marked `(Amend)`, or a second vote on the same bill, can be concurrence in the other house's changes. Quorum calls are numbered as votes too.
+- A constitutional amendment is not finished when the Governor's chapter is given: voters decide.
+
+Money
+- **A returned contribution is a positive amount** with `isReturn` true (API), `Return State` Yes and `Monetary (Return)` (CSV export). Turn it negative.
+- Regular money received = `Monetary` + `Transfer` - returns. In-kind and loans are apart. `Transfer` is money from another committee and is a gift.
+- An amended report is one report with several versions. Contributions carry the version that added or changed them, so one report's rows span versions 1 and 2; keeping only the highest version would lose most of them. In the sample the API returned each row once.
+- The yearly bulk file has no transaction id and no version. The CSV export of a search has the id. Use the export.
+- A filing year is not a calendar year: the 2026 file holds gifts of 2022. Some dates are plainly wrong (a payment dated 1900).
+- `committeeType` filters the API; `committeeTypeCode` is ignored without an error. A page of more than 100 rows is refused.
+- 3.18 million of 4.21 million contributions are to PACs, mostly small payroll gifts. Do not load them all by name.
+- 7,412 committees include county and city offices; keep the four state offices and those that gave to or were paid by them. A slate gathers several candidates' money, and moves it between them.
+- The committee file holds candidates' birth dates, home addresses and emails.
+- The API records a contributor's type (person, business, PAC, federal committee, labor union, candidate committee), but no employer or occupation.
+
+Elections
+- The result files carry two names for the Governor's ticket: "Wes Moore and Aruna Miller" is two people.
+- Older district columns (31A, 33) appear in the 2026 file with zero votes.
+- Files of 2018 and earlier are named differently from those of 2022 and 2026; their columns were not compared.

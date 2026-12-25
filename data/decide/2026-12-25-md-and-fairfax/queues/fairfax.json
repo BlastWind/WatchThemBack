@@ -1,0 +1,59 @@
+{ "order": 2,
+  "title": "Fairfax County: id, years, offices, and what is missing",
+  "about": "These settle what is loaded for Fairfax County. The option marked (recommended) is what I use for any question left unanswered, except the id: an id never changes, so I wait for that one.",
+  "stack": true,
+  "items": [
+    { "id": "fairfax_id",
+      "lines": [
+        {"k": "Question", "v": "Which permanent id should Fairfax County have?"},
+        {"k": "Why", "v": "Fairfax County and the separate City of Fairfax both shorten to us-va-fairfax. Richmond County and the City of Richmond clash the same way.", "num": "AGENTS.md uses us-va-fairfax as its example, so this changes that example"} ],
+      "options": [
+        {"value": "county", "label": "us-va-fairfax-county (recommended)", "sub": "The city could later be us-va-fairfax-city; neither can be mistaken for the other"},
+        {"value": "short", "label": "us-va-fairfax", "sub": "The county takes the short id; the city would need a different one"} ] },
+    { "id": "fairfax_years",
+      "lines": [
+        {"k": "Question", "v": "Which years of votes and money?"},
+        {"k": "Why", "v": "Every supervisor was elected in November 2023, except Braddock's, elected in December 2025. Starting in January 2020 covers the whole campaign that elected each of them.", "num": "Estimated: about 150 meetings, 4,000 to 5,000 measures, 50,000 named votes, 15,000 to 25,000 gifts"},
+        {"k": "Source", "v": "Board meeting summaries, 1990 to July 2026", "url": "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries"} ],
+      "options": [
+        {"value": "2020", "label": "January 2020 to now (recommended)", "sub": "No winning campaign of a current supervisor is missing"},
+        {"value": "2012", "label": "March 2012 to now", "sub": "Two more terms; roughly double the work. March 2012 is when today's file layout begins"} ] },
+    { "id": "fairfax_shared_officers",
+      "lines": [
+        {"k": "Question", "v": "Include the Commonwealth's Attorney, the Sheriff and the Clerk of the Circuit Court?"},
+        {"k": "Why", "v": "Voters of the county and of the City of Fairfax elect them together. Their elections and money would show; their pages would say \"We do not track this office's work yet.\""},
+        {"k": "Law", "v": "Code of Virginia, § 15.2-1609 (Sheriff)", "url": "https://law.lis.virginia.gov/vacode/15.2-1609/"} ],
+      "options": [
+        {"value": "include", "label": "Include them (recommended)", "sub": "County voters elect them, and their money is published"},
+        {"value": "leave_out", "label": "Leave them out", "sub": "Only the Board of Supervisors"} ] },
+    { "id": "fairfax_school_board",
+      "lines": [
+        {"k": "Question", "v": "Include the School Board's 12 members?"},
+        {"k": "Why", "v": "Their elections and money are published, but we cannot read their votes: the School Board's record site answered 403, and the schools' own site refuses Claude by name. Pages would show the vote gap."} ],
+      "options": [
+        {"value": "include", "label": "Include members, elections and money, with the vote gap shown (recommended)", "sub": "A voter sees who funds them, and that how they vote is out of our reach"},
+        {"value": "leave_out", "label": "Leave the School Board out", "sub": "It would be named on the Transparency page only"} ] },
+    { "id": "fairfax_soil_water",
+      "lines": [
+        {"k": "Question", "v": "Include the three elected soil and water district directors?"},
+        {"k": "Why", "v": "County voters elect them, but the district's own site says it is \"not a part of Fairfax County Government\"."} ],
+      "options": [
+        {"value": "leave_out", "label": "Leave them out (recommended)", "sub": "They belong to a separate government"},
+        {"value": "include", "label": "Include them", "sub": ""} ] },
+    { "id": "fairfax_named_votes",
+      "lines": [
+        {"k": "Question", "v": "May we work out who voted yes from the minutes?"},
+        {"k": "Why", "v": "Many votes read \"carried by a vote of nine, Supervisor Herrity voting 'NAY'\", and unanimous ones name nobody. The yes votes then come from the list of who was present, minus everyone named as an exception."},
+        {"k": "Test", "v": "In 150 of the 151 non-unanimous votes sampled, this equals the printed count.", "num": "Ten meetings, 2000 to 2026. Your rule says a printed count never fills in who voted how; here the count is only the check"} ],
+      "options": [
+        {"value": "yes", "label": "Yes, and drop any vote where the count disagrees (recommended)", "sub": "The pages say how the yes votes were found"},
+        {"value": "no", "label": "No, only names printed beside a vote", "sub": "Most yes votes, and all unanimous ones, would show no names"} ] },
+    { "id": "fairfax_conclusion",
+      "lines": [
+        {"k": "Question", "v": "Do you agree with the conclusion: votes and money, with gaps?"},
+        {"k": "Worst gaps", "v": "1. How School Board members vote. 2. What the three officers did in office. 3. Most committee votes: a few are recorded by name, most are not. 4. Lobbying. 5. Who brought each measure: only who moved it is named. 6. The text of the County Code."},
+        {"k": "In full", "v": "governments/us-va-fairfax/questionnaire.md"} ],
+      "options": [
+        {"value": "agree", "label": "Agree (recommended)", "sub": ""},
+        {"value": "change", "label": "Change something", "sub": "Say what in the note"} ] }
+  ] }

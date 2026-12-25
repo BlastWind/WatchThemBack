@@ -1,0 +1,34 @@
+{
+  "about": "Role cards for Maryland's elected offices that do more than vote, or that hold no vote. powers names the shared panels in app/src/v3office.ts; acts lists the kinds of act whose records were found. Agreed list and gaps: questionnaire.md, R1 to R4.",
+  "offices": {
+    "Governor": {
+      "powers": ["signs"],
+      "acts": ["orders"],
+      "does": "The Governor signs or vetoes bills, may strike single items from spending bills other than the Budget Bill, issues executive orders, grants pardons and appoints officials. The General Assembly can override a veto with three-fifths of each house.",
+      "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html",
+      "source_name": "Constitution of Maryland, Article II, sections 1, 17, 20 and 24",
+      "untracked": "We have not found a public list of the Governor's pardons."
+    },
+    "Lieutenant Governor": {
+      "powers": [],
+      "does": "The Lieutenant Governor is elected on one ticket with the Governor and has only the duties the Governor delegates. The office does not preside over the Senate and casts no votes there.",
+      "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html",
+      "source_name": "Constitution of Maryland, Article II, sections 1A and 1B",
+      "untracked": "We do not track this office's work yet."
+    },
+    "Attorney General": {
+      "powers": [],
+      "does": "The Attorney General represents the State in court and gives written legal opinions when the General Assembly, the Governor, the Comptroller, the Treasurer or a State's Attorney asks.",
+      "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/05art5.html",
+      "source_name": "Constitution of Maryland, Article V, section 3",
+      "untracked": "We do not track this office's cases and opinions yet."
+    },
+    "Comptroller": {
+      "powers": [],
+      "does": "The Comptroller oversees the State's finances: collects taxes, keeps the public accounts and estimates revenue.",
+      "source": "https://msa.maryland.gov/msa/mdmanual/43const/html/06art6.html",
+      "source_name": "Constitution of Maryland, Article VI, sections 1 and 2",
+      "untracked": "We do not track this office's work yet."
+    }
+  }
+}

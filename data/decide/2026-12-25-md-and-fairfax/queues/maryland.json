@@ -1,0 +1,196 @@
+{
+ "order": 1,
+ "title": "Maryland: years, money source, offices, and what is missing",
+ "about": "These settle what is loaded for Maryland. The option marked (recommended) is what I use for any question left unanswered, except the money source: nothing is downloaded from it in bulk until you answer.",
+ "stack": true,
+ "items": [
+  {
+   "id": "md_money_source",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "May we load campaign money from the state's public search service?"
+    },
+    {
+     "k": "Why",
+     "v": "It answers every plain page request with an error (401), but answers the request its own public search page sends. We used no login or key, and said we were research-client. The state's manual says anyone may search and download."
+    },
+    {
+     "k": "Risk",
+     "v": "The service is undocumented and could change. No robots.txt and no terms of use were found."
+    },
+    {
+     "k": "Source",
+     "v": "Maryland campaign finance search",
+     "url": "https://campaignfinance.maryland.gov/"
+    }
+   ],
+   "options": [
+    {
+     "value": "yes",
+     "label": "Yes, one request a second (recommended)",
+     "sub": "About 100 exports and 480 pages of reports"
+    },
+    {
+     "value": "no",
+     "label": "No, treat the 401 as a refusal",
+     "sub": "Maryland becomes a votes-only report, with money shown as a gap"
+    }
+   ]
+  },
+  {
+   "id": "md_votes_years",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Which years of votes?"
+    },
+    {
+     "k": "Why",
+     "v": "2023 to 2026 is the whole term of today's legislature: 10,306 bills and resolutions, and an estimated 12,000 floor and 9,700 committee votes.",
+     "num": "About 32,000 page requests, 9 hours at one a second"
+    },
+    {
+     "k": "Trade-off",
+     "v": "Money would start in November 2018, four years before the votes. All committee sheets sampled from 2019 and 2020, and one of three from 2022, are scans that need text recognition, which can misread a vote."
+    }
+   ],
+   "options": [
+    {
+     "value": "2023",
+     "label": "2023 to 2026 (recommended)",
+     "sub": "2019 to 2022 can be added later"
+    },
+    {
+     "value": "2019",
+     "label": "2019 to 2026",
+     "sub": "Votes and money cover the same years; about twice the work"
+    },
+    {
+     "value": "2019_floor",
+     "label": "2019 to 2026, but committee votes from 2023 only",
+     "sub": "Avoids the scans"
+    }
+   ]
+  },
+  {
+   "id": "md_money_years",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Which years of money?"
+    },
+    {
+     "k": "Why",
+     "v": "14 November 2018 is the first day found. From there it covers the whole campaigns that elected today's office holders in 2022, and the winners of November 2026.",
+     "num": "4.21 million contributions, 844,000 of them to candidates; 395,000 payments"
+    }
+   ],
+   "options": [
+    {
+     "value": "2018",
+     "label": "November 2018 to now (recommended)",
+     "sub": "Everything found"
+    },
+    {
+     "value": "2022",
+     "label": "November 2022 to now",
+     "sub": "Smaller, but leaves out the campaigns that won in 2022"
+    }
+   ]
+  },
+  {
+   "id": "md_offices",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Agree this list: Senator, Delegate, Governor, Lieutenant Governor, Attorney General, Comptroller?"
+    },
+    {
+     "k": "Left out",
+     "v": "The Treasurer, whom the legislature chooses. Sheriffs, State's Attorneys, court clerks, registers of wills and Orphans' Court judges, who are elected by county."
+    },
+    {
+     "k": "Law",
+     "v": "Constitution of Maryland, Article VI (Comptroller and Treasurer)",
+     "url": "https://msa.maryland.gov/msa/mdmanual/43const/html/06art6.html"
+    }
+   ],
+   "options": [
+    {
+     "value": "agree",
+     "label": "Agree (recommended)",
+     "sub": "The Attorney General's, Comptroller's and Lieutenant Governor's pages say their work is not tracked yet"
+    },
+    {
+     "value": "change",
+     "label": "Change the list",
+     "sub": "Say what in the note"
+    }
+   ]
+  },
+  {
+   "id": "md_judges",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Include judges?"
+    },
+    {
+     "k": "Why",
+     "v": "Circuit Court judges run in county or circuit elections. Appellate judges face a vote to keep or remove them. Neither votes on bills, and we have no panel for their work."
+    }
+   ],
+   "options": [
+    {
+     "value": "no",
+     "label": "Leave them out (recommended)",
+     "sub": ""
+    },
+    {
+     "value": "circuit",
+     "label": "Include Circuit Court judges",
+     "sub": ""
+    },
+    {
+     "value": "all",
+     "label": "Include all judges on the ballot",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "id": "md_conclusion",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Do you agree with the conclusion: votes and money, with gaps?"
+    },
+    {
+     "k": "Worst gaps",
+     "v": "1. Subcommittee votes. 2. Donors' employer or occupation. 3. Money before November 2018. 4. The Attorney General's opinions and cases, pardons, and the Comptroller's work. 5. Lobbying reports name no bill. 6. Eight news outlets refuse AI crawlers by name."
+    },
+    {
+     "k": "Timing",
+     "v": "Every office was elected again on 3 November 2026. New legislators start on 13 January 2027 and the Governor's term on 20 January, so pages show today's holders until then and must be updated after."
+    },
+    {
+     "k": "In full",
+     "v": "governments/us-md/questionnaire.md"
+    }
+   ],
+   "options": [
+    {
+     "value": "agree",
+     "label": "Agree (recommended)",
+     "sub": ""
+    },
+    {
+     "value": "change",
+     "label": "Change something",
+     "sub": "Say what in the note"
+    }
+   ]
+  }
+ ]
+}
