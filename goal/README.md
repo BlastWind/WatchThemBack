@@ -27,7 +27,7 @@ What follows is what that code must hand over. `playbook/example/` does all of i
 
 ## Ids
 
-`<prefix>` is `prefix` in the government's `build.json`; `<id>` is the government's own (`us-va`, `us-va-fairfax`). An id never changes and is
+`<prefix>` is `prefix` in the government's `build.json`; `<id>` is the government's own (`us-va`, `us-va-fairfax-county`). An id never changes and is
 never reused: names are labels on it.
 
 | Of | Shape |

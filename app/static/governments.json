@@ -1,5 +1,5 @@
 {
-  "about": "Every government the site has data for. The page downloads only static/data/<id>/ for the one being opened. Ids follow Open Civic Data (us, us-va, us-va-fairfax); parent records where a government sits.",
+  "about": "Every government the site has data for. The page downloads only static/data/<id>/ for the one being opened. Ids follow Open Civic Data (us, us-va, us-va-fairfax-county); parent records where a government sits.",
   "governments": [
     {
       "id": "us-va",

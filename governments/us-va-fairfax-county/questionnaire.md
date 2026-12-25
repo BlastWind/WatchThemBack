@@ -9,7 +9,7 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 | Name and Open Civic Data id | Fairfax County, `ocd-division/country:us/state:va/county:fairfax`. Not the City of Fairfax, `.../place:fairfax`. Our short form is the same for both (see `record.md`) |
 | Parent government | Virginia, `us-va` |
 | Voting bodies, and number of seats in each | [Board of Supervisors](https://www.fairfaxcounty.gov/boardofsupervisors/members-and-districts): 10, nine from districts and a chairman elected by the whole county. [School Board](https://www.fairfaxcounty.gov/elections/results): 12, nine from districts and three at large (November 2023 ballot) |
-| Session or years covered | Proposed: Board meetings of January 2020 to December 2026 |
+| Session or years covered | Board meetings and money of January 2020 to December 2026 (agreed by the user, 2026-12-25) |
 
 ## Step 1: What does this government have?
 

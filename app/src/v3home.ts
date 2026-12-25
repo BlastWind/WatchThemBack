@@ -22,7 +22,7 @@ type Place = StateDTO | null;
 const SHEET = { w: 1100, h: 610 }, MAX_ZOOM = 9;
 function map(states: StateDTO[], govs: Gov[]): Kid {
   if (!states.length) return null;
-  const within = (id: string): Gov[] => govs.filter(g => g.id === id || g.id.startsWith(id + '-')); // 'us-va' and, one day, 'us-va-fairfax'
+  const within = (id: string): Gov[] => govs.filter(g => g.id === id || g.id.startsWith(id + '-')); // 'us-va' and, one day, 'us-va-fairfax-county'
   const help = (): HTMLElement => h('a', { href: '#contribute' }, 'Help add it');
   const ready = (g: Gov, name: string): HTMLElement => h('li', null, h('span', null, h('b', null, name), h('small', null, g.body)), h('a', { class: 'enter', href: '/' + g.id, 'aria-label': 'Open ' + name }, 'Open'));
   const missing = (name: string): HTMLElement => h('li', { class: 'none' }, h('span', null, h('b', null, name), h('small', null, 'Not analyzed yet')), help());

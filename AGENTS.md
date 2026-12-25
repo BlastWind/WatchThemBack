@@ -86,7 +86,7 @@ If a new kind of thing turns up, first fit it to a shared one. If it does not fi
 
 # Adding a government
 
-`<id>` is the Open Civic Data path in short: `us-md`, `us-va-fairfax`. Work the stages in order; 7 to 10 can run side by side. Do not start one before the check of the one before passes. **Do not open another government's folder to see how it was done**; the shared code, lists and `playbook/example/` are yours to use. You may reuse raw files a parent already downloaded, but only after your own questionnaire found that source without help, and you still test a sample and record address, date and terms.
+`<id>` is the Open Civic Data path in short: `us-md`, `us-va-fairfax-county`. A county and a city that share a name each end in their kind (`-county`, `-city`; the user, 2026-12-25), so neither is mistaken for the other. Work the stages in order; 7 to 10 can run side by side. Do not start one before the check of the one before passes. **Do not open another government's folder to see how it was done**; the shared code, lists and `playbook/example/` are yours to use. You may reuse raw files a parent already downloaded, but only after your own questionnaire found that source without help, and you still test a sample and record address, date and terms.
 
 Every shared command takes the government's id, written `<id>` below. Run Python as `python3 -I`, from the repository's root.
 

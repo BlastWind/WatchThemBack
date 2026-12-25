@@ -10,7 +10,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | Name and Open Civic Data id | Maryland, `ocd-division/country:us/state:md` |
 | Parent government | United States |
 | Voting bodies, and number of seats in each | Senate, 47; House of Delegates, 141 ([Article III, section 2](https://msa.maryland.gov/msa/mdmanual/43const/html/03art3.html)) |
-| Session or years covered | Proposed: votes 2023 to 2026, money from 14 November 2018 (Y6). Not agreed yet |
+| Session or years covered | Proposed: votes 2023 to 2026, money from 14 November 2018 (Y6). Money agreed by the user, 2026-12-25; votes left unanswered, so the stated default |
 
 ## Step 1: What does this government have?
 
@@ -243,8 +243,8 @@ Taken from the constitution and the 2026 result file.
 | Attorney General | 1 | State | Yes |
 | Comptroller | 1 | State | Yes |
 | Treasurer | 1 | Both houses, by joint ballot (Article VI, 1) | No: not elected by voters |
-| Supreme Court and Appellate Court judges | - | Voters keep or remove an appointed judge (Article IV) | **For the user.** Proposed: no |
-| Circuit Court judges | 32 won in 2026 | County or circuit | **For the user.** Proposed: no |
+| Supreme Court and Appellate Court judges | - | Voters keep or remove an appointed judge (Article IV) | No, by the stated default (the user, 2026-12-25, asked what Virginia did: its legislature chooses its judges, so none is there) |
+| Circuit Court judges | 32 won in 2026 | County or circuit | No, by the stated default (the user, 2026-12-25, asked what Virginia did: its legislature chooses its judges, so none is there) |
 | State's Attorney, Sheriff, Clerk of the Circuit Court, Register of Wills, Orphans' Court judge | One or three a county | County (Articles IV, V) | No: local, for each county's own report |
 | County and school board offices, party central committees | - | County | No |
 | U.S. Senator, Representative | - | State or district | No: federal |
@@ -259,4 +259,4 @@ Taken from the constitution and the 2026 result file.
   - M1, M2: it got a 401 from the finance service and stopped. The service answers any GET that way, even for robots.txt, and answers the POST its own public search page sends, with no login or key. The older site, campaignfinancemd.us, answers 403: refused.
 - [x] No "not recorded" is claimed, so none needs proof.
 - [x] The conclusion lists every gap from the tables.
-- [ ] The user agrees the years and the offices.
+- [x] The user agreed the offices, the money's years and this conclusion on 2026-12-25; the years of votes were left to the stated default.

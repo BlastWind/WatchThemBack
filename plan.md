@@ -800,3 +800,13 @@ money, with either alone, and with neither (`build/test_new_government.py`).
 
 The user: 'remove the "vpap.org" restriction'. It is now a site like any other, under the general fetching rules in AGENTS.md. The same day its robots.txt
 answered our program with a 403, which those rules treat as final, so nothing from it is loaded.
+
+## Maryland and Fairfax County: what the user decided (2026-12-25)
+
+Asked on the decision page, `data/decide/2026-12-25-md-and-fairfax/`. Ten of 13 answered; the three left open take the default the page stated.
+
+- **Maryland.** Money from the state's public search service: yes, one request a second, from November 2018. Offices: Senator, Delegate, Governor, Lieutenant Governor, Attorney General, Comptroller. The conclusion is agreed.
+  By default: votes of 2023 to 2026; no judges.
+- **Fairfax County.** Its id is `us-va-fairfax-county`. Votes and money from January 2020. The Commonwealth's Attorney, Sheriff and Clerk are in; so is the School Board, with its vote gap shown. Yes votes may be worked out from
+  the minutes (who was present, less everyone named as an exception), and a vote whose printed count disagrees is dropped. The conclusion is agreed.
+  By default: no soil and water directors. Their district is a separate body: its own voters-and-state-appointed board governs it (Code of Virginia, § 10.1-529).

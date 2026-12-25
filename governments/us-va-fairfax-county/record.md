@@ -9,7 +9,7 @@ Checked 2026-12-25. Answers item by item: `questionnaire.md`. Samples: `data/sam
 | Fairfax County (this one) | `ocd-division/country:us/state:va/county:fairfax` |
 | City of Fairfax, a separate government | `ocd-division/country:us/state:va/place:fairfax` (alias `county:fairfax_city`) |
 
-Shortened by our rule, both become `us-va-fairfax`. The same happens to Richmond County and the City of Richmond. Ids never change, so this is decided before `build.json` exists.
+Shortened by our rule, both become `us-va-fairfax`. The same happens to Richmond County and the City of Richmond. The user chose `us-va-fairfax-county` (2026-12-25).
 
 ## Sources
 

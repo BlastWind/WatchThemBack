@@ -1,0 +1,62 @@
+{
+ "md_money_source": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-25T17:25:33.523Z"
+ },
+ "md_money_years": {
+  "value": "2018",
+  "note": "",
+  "at": "2026-12-25T17:26:56.744Z"
+ },
+ "md_offices": {
+  "value": "agree",
+  "note": "",
+  "at": "2026-12-25T17:26:59.446Z"
+ },
+ "md_judges": {
+  "value": "",
+  "note": "What did we do for Virginia?",
+  "at": "2026-12-25T17:27:54.003Z"
+ },
+ "md_conclusion": {
+  "value": "agree",
+  "note": "",
+  "at": "2026-12-25T17:28:07.076Z"
+ },
+ "fairfax_id": {
+  "value": "county",
+  "note": "",
+  "at": "2026-12-25T17:28:20.918Z"
+ },
+ "fairfax_years": {
+  "value": "2020",
+  "note": "",
+  "at": "2026-12-25T17:28:29.228Z"
+ },
+ "fairfax_shared_officers": {
+  "value": "include",
+  "note": "",
+  "at": "2026-12-25T17:28:37.964Z"
+ },
+ "fairfax_school_board": {
+  "value": "include",
+  "note": "",
+  "at": "2026-12-25T17:28:48.091Z"
+ },
+ "fairfax_soil_water": {
+  "value": "",
+  "note": "why are they \"not a part of fairfax county gov?\" who do they respond to, then?",
+  "at": "2026-12-25T17:29:23.742Z"
+ },
+ "fairfax_named_votes": {
+  "value": "yes",
+  "note": "",
+  "at": "2026-12-25T17:29:47.340Z"
+ },
+ "fairfax_conclusion": {
+  "value": "agree",
+  "note": "",
+  "at": "2026-12-25T17:29:54.380Z"
+ }
+}
