@@ -142,7 +142,7 @@ def faces():
     load_ = lambda f: json.loads((DATA / f).read_text())
     g, w, v = load_("v3-gifts.json"), load_("v3-flows.json"), load_("v2.json")
     office = lambda t: max((o for o in OFFICE if t.startswith(o)), key=len, default=None) or sys.exit(f"build.json, offices_in_words: say how Wikipedia writes the office of {t}")
-    wide = {p[0]: (p[1], {office(r[0]) for r in p[4]}, next((r[0] for r in p[4] if r[2] == "won"), "")) for p in g["statewide"] if any(r[2] == "won" for r in p[4])}
+    wide = {p[0]: (p[1], {office(r[0]) for r in p[4]}, next((r[0] for r in p[4] if r[2].startswith("won")), "")) for p in g["statewide"] if any(r[2].startswith("won") for r in p[4])}
     seated = {m["id"]: (m["name"], {MEMBER[m["body"]]}, "") for m in v["members"] if not m["photo"]}
     ran = {p[0]: (p[1], {office(r[0]) for r in p[4]}, "") for p in w["ran"]}
     return [(k, *x) for k, x in (ran | seated | wide).items()]
@@ -150,7 +150,8 @@ def faces():
 
 def portrait(office, name):
     """The state's own portrait of who holds a statewide office: the picture on the office's page described by their last name."""
-    home = OFFICIAL[office]
+    if not (home := OFFICIAL.get(office)):  # build.json, portraits: optional
+        return None
     status, at, _, body = load(home)
     last = SUFFIX.sub(" ", name).split()[-1]
     for tag in re.findall(r"<img[^>]+>", body.decode("utf-8", "replace")):
@@ -348,4 +349,4 @@ def check():
 
 
 if __name__ == "__main__":
-    {"people": people, "logos": logos, "sheets": sheets, "apply": apply, "check": check}[sys.argv[1]]()
+    G.run_step({"people": people, "logos": logos, "sheets": sheets, "apply": apply, "check": check})

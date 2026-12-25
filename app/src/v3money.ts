@@ -35,7 +35,7 @@ const OTHER: Record<string, [IndustryId, string]> = { individual: ['people', 'Pe
 const NONE: [IndustryId, string] = ['none', 'Unlabelled'];
 const industryOf = (g: GiftsDTO, f: Donor): [IndustryId, string] => { const id = g.industry?.[f[0]]; return id && g.industries?.[id] ? [id, g.industries[id]] : OTHER[f[2]] || NONE; };
 const statewide = ([id, name, party, raised, runs, acts]: StatewideDTO, place: Place): Statewide => ({ id, name, party: /^[DR]$/.test(partyOf(party)) ? partyOf(party) : 'I', body: 'Statewide', place, raised, runs, acts });
-const statewideOf = (g: Pick<GiftsDTO, 'statewide'>): Statewide[] => (g.statewide || []).filter(([, , , , runs]) => runs.some(x => x[2] === 'won')).map(p => statewide(p, 'Statewide'));
+const statewideOf = (g: Pick<GiftsDTO, 'statewide'>): Statewide[] => (g.statewide || []).filter(([, , , , runs]) => runs.some(x => x[2].startsWith('won'))).map(p => statewide(p, 'Statewide'));
 /** Everyone with a face, once: a member who was elected statewide is shown by that office. */
 const everyone = (wide: Statewide[]): Person[] => [...wide, ...db.site.members.filter(m => !wide.some(p => p.id === m.id))];
 const giftsOf = (g: GiftsDTO, wide: Statewide[], f: Donor): [Person, Dollars][] => [

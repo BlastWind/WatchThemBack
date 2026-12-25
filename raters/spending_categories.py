@@ -32,6 +32,7 @@ def read(p):
 
 
 def write(p, cols, rows):
+    p.parent.mkdir(parents=True, exist_ok=True)
     with open(p, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n", extrasaction="ignore")
         w.writeheader(), w.writerows(rows)
@@ -91,10 +92,13 @@ def apply():
         if pid in LOANS:
             cat, who, basis = "loans", "the user", "new category Loan repayments (decision page, 2026-12-21); the four purposes picked by Claude"
         elif pid in agreed:
-            cat, who, basis = agreed[pid], "two raters agreeing", "data/money/spending/sort/agreed.csv"
+            cat, who, basis = agreed[pid], "two raters agreeing", str((D / "sort/agreed.csv").relative_to(W))
         elif pid in answers:
             assert pid in asked and answers[pid]["value"] in cats, pid
             cat, who, basis = answers[pid]["value"], "the user", "the raters split; decision page, 2026-12-21"
+        elif not asked:
+            assert pid in split, pid
+            cat, who, basis = "unclear", "nobody yet: the raters split", str((D / "sort/disagreements.csv").relative_to(W))
         else:
             assert pid in split and rest in (None, "unclear"), pid
             cat, who, basis = "unclear", "the user" if rest else "Claude, the default stated on the decision page (the user left that question unanswered)", "raters disagreed"
@@ -105,11 +109,11 @@ def apply():
         for r in read(D / f"more/{name}.csv") if (D / f"more/{name}.csv").exists() else []:
             same = name == "agreed"
             out.append({"key": key(text[r["purpose_id"]]), "purpose_id": r["purpose_id"], "purpose": text[r["purpose_id"]], "category": r["category"] if same else ruled.get(r["purpose_id"], {"value": "unclear"})["value"],
-                        "decided_by": "two raters agreeing" if same else ruled[r["purpose_id"]]["decided_by"] if r["purpose_id"] in ruled else "the user took the agent's suggestion to keep the small splits unclear", "basis": f"data/money/spending/more/{name}.csv"})
+                        "decided_by": "two raters agreeing" if same else ruled[r["purpose_id"]]["decided_by"] if r["purpose_id"] in ruled else "the user took the agent's suggestion to keep the small splits unclear" if asked else "nobody yet: the raters split", "basis": str((D / f"more/{name}.csv").relative_to(W))})
     assert len({r["key"] for r in out}) == len(out) and {r["category"] for r in out} <= cats
     write(D / "assignments.csv", list(out[0]), out)
     print(collections.Counter(r["decided_by"] for r in out))
 
 
 if __name__ == "__main__":
-    {"purposes": purposes, "more": more, "apply": apply}[sys.argv[1]]()
+    G.run_step({"purposes": purposes, "more": more, "apply": apply})

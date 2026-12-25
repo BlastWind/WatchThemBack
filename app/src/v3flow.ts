@@ -27,13 +27,13 @@ export function filesFor(months: Month[], from: Month, to: Month): string[] {
   return [...new Set(inside.map(m => whole(m.slice(0, 4)) ? 'v3-year-' + m.slice(0, 4) : 'v3-month-' + m))];
 }
 const addPaid = (a: Paid, b: Paid): Paid => [a[0] + b[0], a[1] + b[1], a[2] + b[2], a[3] == null || a[3] < 0 ? a[3] : a[3] + (b[3] || 0)]; // null and -1 say why there is no figure, the same in every period
-/** Several periods as one. */
+/** Several periods as one. A pair refunded in full, or more was returned than given in the range, is not drawn; `raised` holds the net either way. */
 export function addPeriods(ps: PeriodDTO[]): PeriodDTO {
-  if (ps.length === 1) return ps[0];
   const merge = <T>(of: (p: PeriodDTO) => Record<string, T>, add: (a: T, b: T) => T): Record<string, T> => { const m = new Map<string, T>(); for (const p of ps) for (const [k, v] of Object.entries(of(p))) m.set(k, m.has(k) ? add(m.get(k)!, v) : v); return Object.fromEntries(m); };
-  const pairs = (a: Pairs, b: Pairs): Pairs => [...addUp([...a, ...b])], along = (of: (p: PeriodDTO) => Dollars[]): Dollars[] => of(ps[0]).map((_, i) => sum(ps.map(p => of(p)[i])));
-  return { people: ps[0].people, raised: along(p => p.raised), edges: along(p => p.edges), to: merge(p => p.to, pairs), flow: merge(p => p.flow, addPaid), within: merge(p => p.within, (a, b) => a + b),
-    small: merge(p => p.small, (a, b): PeriodDTO['small'][string] => [null, pairs(a[1], b[1]), addPaid(a[2], b[2])]) };
+  const pairs = (a: Pairs, b: Pairs): Pairs => [...addUp([...a, ...b])], given = (a: Pairs): Pairs => a.filter(([, x]) => x > 0), along = (of: (p: PeriodDTO) => Dollars[]): Dollars[] => of(ps[0]).map((_, i) => sum(ps.map(p => of(p)[i])));
+  const to = merge(p => p.to, pairs), small = merge(p => p.small, (a, b): PeriodDTO['small'][string] => [null, pairs(a[1], b[1]), addPaid(a[2], b[2])]);
+  return { people: ps[0].people, raised: along(p => p.raised), edges: along(p => p.edges), to: Object.fromEntries(Object.entries(to).map(([k, v]) => [k, given(v)] as const).filter(([, v]) => v.length)), flow: merge(p => p.flow, addPaid), within: merge(p => p.within, (a, b) => a + b),
+    small: Object.fromEntries(Object.entries(small).map(([k, [n, v, paid]]) => [k, [n, given(v), paid]])) };
 }
 
 const GAP = 4, RIM = 7, TITLE = 22, SHRINK = 0.6; // between bubbles; inside an opened bubble's edge; for its name at the top; how far opening some may shrink the rest

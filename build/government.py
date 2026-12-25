@@ -76,6 +76,16 @@ def read_all(paths):
     return [r for p in paths for r in read_csv(p)]
 
 
+def run_step(steps):
+    """Run the step named on the command line; a file an earlier step makes is asked for in words."""
+    if len(sys.argv) < 2 or sys.argv[1] not in steps:
+        sys.exit("name a step: " + ", ".join(steps))
+    try:
+        steps[sys.argv[1]]()
+    except FileNotFoundError as e:
+        sys.exit(f"nothing to do yet: {e.filename} is not there. An earlier step, or the raters, make it (the script's first lines).")
+
+
 def clean(text):
     """Markup as plain text: tags dropped, entities decoded, runs of space collapsed."""
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", text)).split())

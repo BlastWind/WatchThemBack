@@ -175,7 +175,7 @@ _g = json.loads((server.OUT / "v3-gifts.json").read_text())
 _more = {d[0]: d for d in _g["more"]}
 assert len(_more) == len(_g["more"]) and not set(_more) & (set(_g["gifts"]) | set(_g["gave"])), "a donor counted twice"
 assert all(sum(x for es in d[3:] for _, x in es) >= _g["small"]["under"] - 5 for d in _more.values() if d[2] == "individual")
-_won = [i for i, p in enumerate(_g["statewide"]) if any(r[2] == "won" for r in p[4])]
+_won = [i for i, p in enumerate(_g["statewide"]) if any(r[2].startswith("won") for r in p[4])]
 _marks, _ids = lambda xs: ",".join("?" * len(xs)), [_g["statewide"][i][0] for i in _won]
 _people = con.execute(f"SELECT COUNT(DISTINCT x.funder_id) FROM contribution x JOIN funder f ON f.id = x.funder_id WHERE f.kind = 'individual' AND x.funder_id != 'funder-individuals-under-100' "
               f"AND (x.member_id IN ({_marks(_g['members'])}) OR x.politician_id IN ({_marks(_ids)}))", (*_g["members"], *_ids)).fetchone()[0]

@@ -182,12 +182,12 @@ def statewide(raised):
             SELECT p.id, p.name, c.party, o.name, e.cycle, c.result, c.votes, c.result_source,
                    (SELECT r.candidate FROM result r WHERE r.office_id = o.id AND r.source = c.result_source AND r.votes = c.votes)
             FROM candidacy c JOIN election e ON e.id = c.election_id JOIN office o ON o.id = e.office_id JOIN politician p ON p.id = c.politician_id
-            WHERE o.body = 'statewide' ORDER BY c.result = 'election not held yet', c.result = 'won' DESC, e.cycle DESC, c.votes IS NULL, o.name"""):
+            WHERE o.body = 'statewide' ORDER BY c.result = 'election not held yet', c.result LIKE 'won%' DESC, e.cycle DESC, c.votes IS NULL, o.name"""):
         p = out.setdefault(pid, [pid, ballot or name, party, raised.get(pid) or 0, [], acts.get(pid, {})])
         run = [office, cyc, result, votes, src or '']
         if run not in p[4]:
             p[4].append(run)
-    return sorted((p for p in out.values() if p[3] > 0), key=lambda p: (p[4][0][2] != 'won', -p[3]))
+    return sorted((p for p in out.values() if p[3] > 0), key=lambda p: (not p[4][0][2].startswith('won'), -p[3]))
 
 
 NAMED_FROM = 25000  # dollars: a person outside every top 25 is named only from here up; the rest are one unnamed total
@@ -254,7 +254,7 @@ def gifts():
         if (to or state) and f['industry']:
             kind[f['id']] = f['industry']['id']
             names[f['industry']['id']] = f['industry']['name']
-    seated = {p[0]: place[p[0]] for p in wide if any(r[2] == 'won' for r in p[4])}  # the page shows no one who lost, so nor their donors
+    seated = {p[0]: place[p[0]] for p in wide if any(r[2].startswith('won') for r in p[4])}  # the page shows no one who lost, so nor their donors
     more, small = outside(filed, index, seated)
     label = {f: (i, n) for f, i, n in sqlite3.connect(G.DB).execute('SELECT funder_id, industry_id, name FROM funder_industry JOIN industry ON industry.id = industry_id')}
     for f in more:
@@ -329,7 +329,7 @@ def flows(web):
     con = sqlite3.connect(G.DB)
     con.row_factory = sqlite3.Row
     members, name = {m: i for i, m in enumerate(web['members'])}, namer(con)
-    won = {p[0]: i for i, p in enumerate(web['statewide']) if any(r[2] == 'won' for r in p[4])}
+    won = {p[0]: i for i, p in enumerate(web['statewide']) if any(r[2].startswith('won') for r in p[4])}
     ran = candidates(con, won)
     faces = {**{p[0]: ('r', i) for i, p in enumerate(ran)}, **{p: ('s', i) for p, i in won.items()}, **{m: ('m', i) for m, i in members.items()}}
     known = {f for f, to in web['gifts'].items() if to} | {f[0] for f in web['more']} | {f for f, to in web['gave'].items() if any(i in won.values() for i, _ in to)}
@@ -421,7 +421,7 @@ def flows(web):
     def one_period(period):
         gifts, payments = ([row for m, rows in of.items() if m.startswith(period) for row in rows] for of in (gifts_in, paid_in))
         gave, flow, got, within = tally(gifts, payments)
-        to = lambda t: sorted(([at[who], round(x)] for who, x in t.items() if round(x) > 0), key=lambda e: -e[1])
+        to = lambda t: sorted(([at[who], round(x)] for who, x in t.items() if round(x)), key=lambda e: -e[1])  # below zero: refunded more than given then; addPeriods (v3flow.ts) needs it and never draws it
         rest, count = defaultdict(lambda: [defaultdict(float), [0.0] * 4]), defaultdict(int)
         for d in sorted({*gave, *flow, *got} - {*out}):  # in one order, so the same data always writes the same file
             k = 'people' if d == SMALL else bucket(d)

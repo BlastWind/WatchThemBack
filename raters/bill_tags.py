@@ -187,4 +187,4 @@ def directions_final():
 
 
 if __name__ == "__main__":
-    {"subjects-prep": subjects_prep, "subjects-third": subjects_third, "subjects-final": subjects_final, "directions-prep": directions_prep, "directions-final": directions_final}[sys.argv[1]]()
+    G.run_step({"subjects-prep": subjects_prep, "subjects-third": subjects_third, "subjects-final": subjects_final, "directions-prep": directions_prep, "directions-final": directions_final})

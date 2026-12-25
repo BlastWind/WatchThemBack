@@ -55,6 +55,8 @@ import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3f
   assert.deepEqual([filesFor(ms, '2024-11', '2025-02'), filesFor(ms, '2024-12', '2024-12'), filesFor(ms, '2024-11', '2025-03')], [['v3-year-2024', 'v3-month-2025-01', 'v3-month-2025-02'], ['v3-month-2024-12'], ['v3-year-2024', 'v3-year-2025']]);
   const p1: PeriodDTO = { people: ['a', 'b'], raised: [5, 0], to: { f: [[0, 5]] }, flow: { f: [1, 0, 0, null], g: [0, 0, 0, 4] }, small: { k: [2, [[0, 1]], [1, 0, 0, 0]] }, within: { k: 1 }, edges: [1, 0] }, p2: PeriodDTO = { people: ['a', 'b'], raised: [1, 2], to: { f: [[1, 2], [0, 1]] }, flow: { f: [2, 0, 3, null], g: [0, 0, 0, 5], h: [0, 0, 0, -1] }, small: { k: [2, [[0, 2]], [0, 0, 0, 0]] }, within: {}, edges: [1, 7] };
   assert.deepEqual(addPeriods([p1, p2]), { people: ['a', 'b'], raised: [6, 2], to: { f: [[0, 6], [1, 2]] }, flow: { f: [3, 0, 3, null], g: [0, 0, 0, 9], h: [0, 0, 0, -1] }, small: { k: [null, [[0, 3]], [1, 0, 0, 0]] }, within: { k: 1 }, edges: [2, 7] });
+  const back: PeriodDTO = { ...p2, raised: [-5, 0], to: { f: [[0, -5]] }, small: {} }; // a gift refunded in a later month
+  assert.deepEqual([addPeriods([p1, back]).to, addPeriods([back]).to, addPeriods([p1, back]).raised], [{}, {}, [0, 0]]);
   type Ring = { x: number; y: number; r: number };
   const clear = (cs: Ring[]) => cs.every((c, i) => cs.slice(i + 1).every(d => Math.hypot(c.x - d.x, c.y - d.y) >= c.r + d.r + 3.99));
   assert.ok(clear(pack([30, 5, 12, 12, 40, 8, 8, 21, 3], { w: 2, h: 1 }))); assert.deepEqual(pack([], { w: 1, h: 1 }), []);

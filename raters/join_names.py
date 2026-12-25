@@ -239,6 +239,8 @@ assert not shut("2024-06-13", "2024-07-01", _q + [("2024-06-01", "2024-09-30", F
 def closed():
     """Every pair the check rules out as "same" -> closed.csv; settle never merges them, and the questions not yet answered show why."""
     pairs = read(OUT / "pairs.csv")
+    if not hasattr(B.S, "filed_for"):
+        return print("load_money.py has no filed_for: no pair is ruled out by a closed committee")
     reports = B.S.filed_for({r["committee_code"] for r in pairs})
     con, rows = sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True), []
     for r in pairs:
@@ -342,7 +344,7 @@ def rater_rows():
 def settle():
     pairs, said = {r["pair"]: r for r in read(OUT / "pairs.csv")}, rater_rows()
     answers = {k: v.get("value") for k, v in (json.loads(FIRST.read_text()) if FIRST.exists() else {}).items()}
-    rows, src = [], "data/money/join_names/"
+    rows, src = [], f"{OUT.relative_to(W)}/"
     for r in read(OUT / "rule_merges.csv"):
         if not r["stopped_by"]:
             rows.append({"entity": r["kind"], "relation": "same", "id_a": r["id_a"], "id_b": r["id_b"], "decided_by": "follows from the user's rule",
@@ -351,8 +353,8 @@ def settle():
     was = set(con.execute("SELECT DISTINCT c.funder_id, c.raw_donor_name FROM contribution c JOIN funder f ON f.id = c.funder_id WHERE f.kind = 'individual' AND c.raw_donor_name != ''"))
     for i, n in sorted(was):
         if L.reads_as_committee(n):
-            rows.append({"entity": "funder", "relation": "same", "id_a": i, "id_b": "funder-" + L.name_hash("o", L.norm_org(n)), "decided_by": "user",
-                         "basis": f"same (user, decision page, {TODAY}: a name flagged as an individual that reads as a committee is a committee): {n}",
+            rows.append({"entity": "funder", "relation": "same", "id_a": i, "id_b": "funder-" + L.name_hash("o", L.norm_org(n)), "decided_by": "follows from the user's rule",
+                         "basis": f"same (the user's rule of 2026-12-22, decision page: a name flagged as an individual that reads as a committee is a committee): {n}",
                          "source": "data/decide/2026-12-22/answers.json rule_committee_flagged_individual"})
     ask, kin, same_as = [], [], Counter()
     for p in pairs:  # one the abbreviation rule gave up after the raters had run
@@ -439,7 +441,7 @@ assert place([("a", "c", "new")], [("a", "a2")], {"a2": "old"}) == {"a": "old", 
 def apply():
     answers = json.loads((DECIDE / "answers.json").read_text())
     q = {i["id"]: i for i in json.loads((DECIDE / "queues/1-names.json").read_text())["items"]}
-    held, src = LG.load(LG.path(W)), "data/decide/2026-12-22-names/answers.json "
+    held, src = LG.load(LG.path(W)), f"{(DECIDE / 'answers.json').relative_to(W)} "
     rows, ties, about, names = [], [], {}, {}
     for k, v in answers.items():
         if not k.startswith("join_") or not v.get("value"):
@@ -514,4 +516,4 @@ def questions(ask, answers):
 
 
 if __name__ == "__main__" and len(sys.argv) > 1:  # with no command, only the checks above run
-    {f.__name__: f for f in (evidence, queries, urls, items, closed, settle, apply)}[sys.argv[1]]()
+    G.run_step({f.__name__: f for f in (evidence, queries, urls, items, closed, settle, apply)})

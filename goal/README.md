@@ -55,7 +55,7 @@ an error. Never fill `division` (the shared build does). Use these words, which 
 | `roll_call.stage` | `final passage`, `floor`, `committee`, `subcommittee` |
 | `roll_call.motion` | `report`, `kill`, `other`, for the last two stages only |
 | `member_vote.vote` | `Y`, `N`, `A` (abstained), `X` (did not vote) |
-| `outcome.outcome` | `became law`, `agreed to`, `vetoed`, `defeated on the floor`, `died in committee`, `died in conference`, `died without a final vote`, `continued, then left in committee`, `incorporated into another bill`, `stricken from the calendar`, `stricken from the docket`, `withdrawn by its patron`, or empty: not found by us |
+| `outcome.outcome` | `became law`, `agreed to`, `vetoed`, `defeated on the floor`, `died in committee`, `died in conference`, `died without a final vote`, `continued, then left in committee`, `incorporated into another bill`, `stricken from the calendar`, `stricken from the docket`, `withdrawn by its patron`, `still pending` (its session is open and nothing has decided it), or empty: not found by us |
 | `bill_history.letter` | a body's `letter` in `names.json`, `G` for the executive, or empty |
 | `session.id` | starts with its year, so the newest sorts last |
 | `meta` | `session` (what the loaded sessions are called together), `retrieved`, `source_name`, `source_url` |
@@ -78,6 +78,8 @@ A vote sheet that prints a title for a name ("Speaker", "Mr. President") means t
 Fills the `OFFICES` tables, after `build_money.py`, which has said whose committee each one is (`committee_politician`). `candidacy.result` is
 `election not held yet`, `result not found by us`, `not on a ballot found by us`, `took office` (without an election), or begins with `won` or `lost` (`won the
 special election`, `lost the Democratic primary`).
+When the results site cannot be read, `won` needs an official page that says they were elected to the seat they hold; if it says they were appointed, `took office`. Never infer `lost`. Someone with money but no known
+result keeps their own page and is not on the Money web.
 `election.cycle` is `YYYY-MM`. Copy `terms.csv` into `office_term`.
 
 `governor_action` is filled here too, for an executive who signs or vetoes: one row for each thing done to a bill, with the day, `action` and whoever held the office that day (from `terms.csv`). `action` is `approved` or
@@ -109,8 +111,11 @@ empty), `office_stated` (whether the filing named an office at all).
 
 `CommitteeType` is one of `candidate`, `PAC`, `party`, `out-of-state PAC`, `referendum`, `inaugural`: the shared list until a government needs another.
 
+`FilingType` is exactly `Report` for a regular report, or `Large Contribution Report` for a notice of a large gift between reports; a gift under any other word is dropped.
+
 A **gift** row: `ReportId`, `rep` (its report row), `FirstName`, `MiddleName`, `LastOrCompanyName`, `Suffix`, `ZipCode`, `IsIndividual` (True or
-False), `date` (YYYY-MM-DD), `amount`. A **payment** row is the same with `purpose`, the committee's own words. ZIP codes only tell two people of
+False), `date` (YYYY-MM-DD), `amount`. A refund is a gift row with a negative amount, on the day it was returned. Leave out goods and services given (in-kind) and loans,
+and say so in `BASIS`. A **payment** row is the same with `purpose`, the committee's own words. ZIP codes only tell two people of
 one name apart: they stay in the git-ignored register and reach no page.
 
 ## Law: `normalize/load_law.py`

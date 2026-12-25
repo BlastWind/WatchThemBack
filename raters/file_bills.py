@@ -164,4 +164,4 @@ def final():
 
 
 if __name__ == "__main__":
-    {"propose": propose, "proposed": proposed, "place": place, "third": third, "final": final}[sys.argv[1]]()
+    G.run_step({"propose": propose, "proposed": proposed, "place": place, "third": third, "final": final})

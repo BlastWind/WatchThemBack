@@ -126,6 +126,7 @@ Propose them from answers Y1 to Y6, get them agreed, then fetch.
 - A roll call comes from the official record: a journal, minutes, a vote sheet, the body's own data service. News reports and a printed count never fill in who voted how; if the official record refuses us, the votes are a gap, and the news is a lead to say what was decided.
 - Before loading a data service, check that its newest record is recent and its titles and names are real: some hold test records.
 - Check a sample of roll calls against the printed count, and money against the totals the reports state.
+- A measure not decided yet is `still pending`, not "not found": votes are often published weeks later, so write in `transparency.json` the last meeting that is loaded.
 - Someone who changed seats or chambers keeps each vote in the chamber where it was cast.
 - Everyone who held a seat in the years loaded is a member, not only those there now.
 
@@ -242,7 +243,7 @@ Written once, for every government. A view shows when its data is there; its nam
 
 Building one: one question it answers; a file any government can fill, written by a step in `build/`; names from `names.json`; no judgment made in the page. It must work for one council with no parties, committees or money, and say why a blank is blank. Add an assert or a test, a row here, and its row in the questionnaire. See it on the example city as well as on Virginia.
 
-**Transparency** is built from `transparency.json`, one shared design for all (the user, 2026-12-23 and 12-24): the site's pages on top, under them the data they are built from, each kind once with a mark for every page that uses it, the years on the site and the years the government has online; the missing things impossible to overlook. A gap says whose it is, the government's or ours. Lobbying is data missing from Money web and Issues, not a page. What we add ourselves (a bill's issue, a donor's industry, what spending was for) is listed apart as our own work, never as a checklist question. **Whenever a view is built or data is loaded, update that file and the government's questionnaire together.** Its fields: `playbook/example/transparency.json`; its rules: `playbook/PLAYBOOK.md`, "The Transparency page" (exported from the maintainer's doc, https://claude.ai/artifact/Bxhi32Ph9a9e4xR7QydTza, which only the maintainer can open; export it again when the doc changes).
+**Transparency** is built from `transparency.json`, one shared design for all (the user, 2026-12-23 and 12-24): the site's pages on top, under them the data they are built from, each kind once with a mark for every page that uses it, the years on the site and the years the government has online; the missing things impossible to overlook. A gap says whose it is, the government's or ours. Lobbying is data missing from Money web and Issues, not a page. What we add ourselves (a bill's issue, a donor's industry, what spending was for) is listed apart as our own work, never as a checklist question. **Whenever a view is built or data is loaded, update that file and the government's questionnaire together.** Its fields: `playbook/example/transparency.json`; a record's `status` is `file`, `pages`, `choice` (there, not loaded by our choice), `partial`, `not-found`, `unreachable`, `not-recorded` or `not-kept`, a page's `complete`, `some`, `not-built` or `blocked` (`build/transparency.py`); its rules: `playbook/PLAYBOOK.md`, "The Transparency page" (exported from the maintainer's doc, https://claude.ai/artifact/Bxhi32Ph9a9e4xR7QydTza, which only the maintainer can open; export it again when the doc changes).
 
 ## Not shared yet
 
@@ -252,6 +253,8 @@ Each names what to do when a second government needs it. Move it, do not copy it
 - `raters/funder_second_pass.py` drops Virginia's own words from names; `raters/measures.py` finds where an order's text begins by Virginia's formula, and needs the government's `normalize/office_acts.py` to read it.
 - `raters/file_bills.py` cannot read an ordinance's full text: it judges by title and summary.
 - `build/build_v3.py`, `offices()`, shows one office for each person, so someone who held two that the whole place elects stops the build.
+- The Issues page counts a measure that is `still pending` under "Not passed".
+- Someone appointed to an office the whole place elects (`took office`) is not on the Money web.
 - An executive's veto of part of a bill (a budget line) has no word or count of its own.
 - 17 issues in the registry still name Virginia in their question or ends. Raters of other governments see them; rewording a published issue is the user's to decide.
 - The site's pages for a body's members say "patron" and "chief patron" for who introduced a measure.

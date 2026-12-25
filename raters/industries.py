@@ -229,4 +229,4 @@ if __name__ == "__main__":
         raise SystemExit(f"this government's labels are published by {own.relative_to(W)}")
     if sys.argv[1] != "publish" and not re.search(r"\d{4}-\d\d-\d\d$", RUN):
         raise SystemExit("give the run a name that ends with its date, such as first_2027-01-10: the newest run's label is the one in force")
-    {"registered": registered, "items": items, "urls": urls, "evidence": evidence, "final": final, "publish": publish}[sys.argv[1]]()
+    G.run_step({"registered": registered, "items": items, "urls": urls, "evidence": evidence, "final": final, "publish": publish})
