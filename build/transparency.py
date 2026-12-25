@@ -91,6 +91,7 @@ def write(gov):
     if any('count' in p for p in parts(d)):
         count_years(d, gov, sqlite3.connect(f'file:{db}?mode=ro', uri=True))
     to = ROOT / f'app/static/data/{gov}/v3-transparency.json'
+    to.parent.mkdir(parents=True, exist_ok=True)
     to.write_text(json.dumps({k: v for k, v in d.items() if k not in ('about', 'views')}, separators=(',', ':')), encoding='utf-8')
     print(to.name, to.stat().st_size, 'bytes')
 

@@ -66,8 +66,21 @@ What differs between governments and how shared code learns it:
 | --- | --- |
 | Voting bodies, the words for members, offices, the executive, the law, the sources | `names.json` (shape: `NamesDTO` in `app/src/v3lib.ts`) |
 | The prefix of ids, words for the place, rulings files in force, folders, sites to search, the smallest amounts a page is made for | `build.json` (read by `build/government.py`) |
-| What an office can do besides vote | `offices.json`: powers, never titles |
+| What an office can do besides vote | `offices.json`: powers, never titles. `powers`: `signs`, `ties` (with `presides`, the body). `acts`: `orders`, `clemency`, `opinions`, `cases`, each a file in `data/offices/<id>/acts/` |
 | What is recorded, missing, and for which years | `transparency.json` |
+
+`names.json`: each body's `member` must be spelled as in `offices`; `seats` is the most members one district elects (1 if left out; Maryland's House has 3). `build.json`, beyond the example's keys, all optional:
+
+| Key | When |
+| --- | --- |
+| `folders` | a kind of data is not in `data/<kind>/<id>/` |
+| `rulings` | the files in force, by kind: `placements`, `off`, `routine`, `not_routine`, `bill_subjects`, `direction_tags`, `measures`, `ballot` (see "The rater loops") |
+| `money_processors` | a payment service files as a committee: {its code: why its gifts are counted where they went} |
+| `loan_repayments` | purposes (ids in `purposes.csv`) that are a committee paying back its own loan |
+| `skip_pages`, `news_sites` | sites a search should not open again; {news outlet: host} whose robots.txt lets us read it |
+| `portraits`, `offices_in_words` | for pictures: {office: its own page}; {office: how Wikipedia writes it, a pattern}, needed for every office |
+| `pictures_taken_off` | {donor: why} |
+| `terms`, `raw`, `may_be_empty` | for a published snapshot (`build/snapshot.py`): the terms of use, the raw files it rests on, tables that are rightly empty |
 
 If a new kind of thing turns up, first fit it to a shared one. If it does not fit, add it to the shared list with a plain definition and check whether the governments already loaded have it too. Do not add a type before a real government needs it. This covers views, topics, offices' powers, kinds of decision, vote stages and outcomes, industries, spending categories, families, abbreviations, links between nouns, checklist questions, and reading methods such as a reader for agenda software many places use. A new noun, link, checklist question, or a change to a published topic's name or ends still needs the user first.
 
@@ -184,16 +197,18 @@ python3 -I raters/run_claude.py <spec.json> 6 haiku        the raters, each batc
 | New issues the bills need | `file_bills.py <id> propose`, `proposed`; merge and reword the proposals; `topic_registry.py nearest`, then add them to the registry and tell the user | - |
 | Each bill's issue and end, or its kind of routine | `file_bills.py <id> place`, `third`, `final` | `placements`, `routine` |
 | Political axes of new issues | `bill_tags.py <id> directions-prep <run>`, `directions-final <run>` | `direction_tags` |
-| Orders and ballot questions | `measures.py <id> prep`, `third`, `final`, and again with `local` | `measures` |
+| Orders and ballot questions | `measures.py <id> prep` (reads the orders with the government's `normalize/office_acts.py`), `third`, `final`, and again with `local` | `measures` |
 | One person with several records | `join_people.py <id>`, then rulings with `ledger.py` | the ledger |
 | Names of organisations | `join_names.py <id> evidence`, `queries`, `urls`, `items`, `settle`, `closed`, `apply` | the ledger |
-| Industries of donors | `industries.py <id> registered`, `items`, `urls`, `evidence`, `final`, `publish`; `declared_business.py <id>` where filings state a business | read from the money folder |
+| Industries of donors | `industries.py <id> registered <run>`, then `items`, `urls`, `evidence`, `final` with the same run name, which ends with its date (`first_2027-01-10`); `publish`; `declared_business.py <id>` where filings state a business | read from the money folder |
 | What payments were for | `spending_categories.py <id> purposes`, `apply` | read from the money folder |
 | Who is behind a donor and what it wants | `run_evidence.sh <spec>`, then `verify.py <spec>` (`data/evidence/METHOD.md`) | read from the evidence folder |
 | News | `news_fetch.py <id>`, `../build/build_news.py <id> items`, raters, then the build | read from the news folder |
-| Portraits, logos | `pictures.py <id> people`, `logos`, `sheets`, one rater, `apply` | read from the pictures folder |
+| Portraits, logos (after industries are published) | `pictures.py <id> people`, `logos`, `sheets`, one rater, `apply` | read from the pictures folder |
 
 **"Then"** names the list in `build.json`, under `rulings`, where the new file must be added before the build uses it. First in the list is first in force. Rebuild after each loop.
+
+The third rater is `<...>/third/spec.json`, run the same way. A step with nothing to do says so.
 
 Searches: `"$(uv tool dir)/hound-mcp/bin/python" -I raters/search.py <queries.csv> <searches.jsonl>`; pages: the same with `raters/pages.py <urls.csv> <folder>`.
 
@@ -232,7 +247,9 @@ Each names what to do when a second government needs it. Move it, do not copy it
 - `governments/us-va/normalize/evidence_inputs.py` (what the research raters start from: the record of a donor or member) and `funder_list.py`, `registry_match.py` (federal registries as leads for labels). General in idea, still written around Virginia's files.
 - `raters/funder_second_pass.py` drops Virginia's own words from names; `raters/measures.py` finds where an order's text begins by Virginia's formula, and needs the government's `normalize/office_acts.py` to read it.
 - `raters/file_bills.py` cannot read an ordinance's full text: it judges by title and summary.
-- The site's addresses for a body's members say "patron" and "chief patron" for who introduced a measure.
+- An executive's veto of part of a bill (a budget line) has no word or count of its own.
+- 17 issues in the registry still name Virginia in their question or ends. Raters of other governments see them; rewording a published issue is the user's to decide.
+- The site's pages for a body's members say "patron" and "chief patron" for who introduced a measure.
 
 # How AI-made data must be produced
 

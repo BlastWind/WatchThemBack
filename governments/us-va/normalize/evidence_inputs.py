@@ -26,6 +26,7 @@ import names as L
 OUT = W / "data/evidence/us-va"
 DEEP = W / "data/money/industry/deep_top10"
 BILL = re.compile(r"\b([HS])\.?B\.?\s?(\d{1,4})\b")
+TYPE = {short: filed.title().replace(" Of ", " of ") for filed, short in M.COMMITTEE_TYPE.items()}  # as the filings write it: the raters read these lines
 NEAR_DAYS, NEAR_FLOOR, TOP = 120, 5000, 20
 LAW = ("Va. Code 24.2-954 restricts fundraising by members and statewide officials while the General Assembly is in regular "
        "session, so gifts to them tend to fall before or after it. | https://law.lis.virginia.gov/vacode/24.2-954/")
@@ -124,7 +125,7 @@ def all_gifts(spellings):
     for a in B.drop_large_report_repeats(lines, counts):  # a gift told of at once and again in the regular report counts once
         fid = spellings.get(a["key"][1])
         if fid and a["date"] >= M.RECENT:
-            out[fid].append((a["rep"]["CommitteeName"].strip(), a["rep"]["CommitteeType"], a["date"], a["amount"], a["ReportId"]))
+            out[fid].append((a["rep"]["CommitteeName"].strip(), TYPE.get(a["rep"]["CommitteeType"], ""), a["date"], a["amount"], a["ReportId"]))
     return out
 
 

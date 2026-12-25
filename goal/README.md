@@ -34,7 +34,8 @@ never reused: names are labels on it.
 | --- | --- |
 | Member of a voting body | `<prefix>-member-<the source's own id for them>` |
 | Politician who sits in none | `names.politician_id(name)`: made from the name, so the same name gives the same id |
-| Bill, vote | anything unique that starts with `<prefix>-`; carry the session, because numbers start again |
+| Bill | `<prefix>-<session>-<number>`: carry the session, because numbers start again |
+| Roll call | `<prefix>-<session>-vote-<ref>`, the ref unique in that session. If two bodies number their votes alike, put the body's letter in the ref (`H279`) |
 | Office, election | `<id>-office-<slug>`, `<id>-election-<slug>-<YYYY-MM>` |
 | Registered committee | `<prefix>-cf-<its code>`, made by the shared build |
 | Donor | made by the shared build from the name, the same in every government |
@@ -61,12 +62,23 @@ an error. Never fill `division` (the shared build does). Use these words, which 
 
 A new outcome (a rezoning "deferred") is added to the shared list, with its colour in `TONE` (`app/src/v3lib.ts`), never kept in the loader alone.
 
+**Which stage.** `final passage` is every vote on whether the whole measure passes: the last reading, agreeing to the other body's changes, a conference report, an override. A vote on an amendment, or to delay or
+send back, is `floor`, whatever heading the sheet gives it. Stage by what was voted on, never by the result: a bill defeated on its last reading has a final passage vote.
+
+**Members.** Everyone who cast a vote is one, today's members or not. `seat_source` begins with `official` only for those on today's official list, which is how the pages know who sits there now; for the others, say where the
+seat was found. Give them the source's own id, or `gone-<last name>-<district>` if it has none, and find their party and district before loading: one voter of no known party leaves a vote's party split blank.
+A vote sheet that prints a title for a name ("Speaker", "Mr. President") means the person who held it that day. A district that elects several members: `seats` on the body in `names.json`. No districts: leave it empty.
+
 ## Offices and elections: `normalize/load_elections.py`
 
 Fills the `OFFICES` tables, after `build_money.py`, which has said whose committee each one is (`committee_politician`). `candidacy.result` is
 `election not held yet`, `result not found by us`, `not on a ballot found by us`, `took office` (without an election), or begins with `won` or `lost` (`won the
 special election`, `lost the Democratic primary`).
 `election.cycle` is `YYYY-MM`. Copy `terms.csv` into `office_term`.
+
+`governor_action` is filled here too, for an executive who signs or vetoes: one row for each thing done to a bill, with the day, `action` and whoever held the office that day (from `terms.csv`). `action` is `approved` or
+`vetoed`; any other words ("recommended amendments") are shown under "Asked for changes". A veto of part of a bill has no word of its own yet: ask the user before loading one. An office with the power `signs`
+needs at least one row, or take the power out until there is one.
 
 ## Money: `normalize/load_money.py`
 

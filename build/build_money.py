@@ -27,6 +27,7 @@ FLOOR = 100.0
 WORTH_ASKING = 25000.0  # a donor of earlier years only is looked at for possible duplicates from here up
 SAFE_ID = re.compile(r"[A-Za-z0-9-]+")
 def write_csv(path, cols, rows):
+    path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(cols)

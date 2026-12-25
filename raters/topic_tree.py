@@ -11,7 +11,7 @@
 
 Usage: python3 -I raters/topic_tree.py candidates|apply <repo root>
 """
-import csv, sqlite3, sys
+import csv, datetime, sqlite3, sys
 from itertools import combinations
 from pathlib import Path
 
@@ -86,7 +86,7 @@ def apply(root):
             hold.append(dict(r, why="both raters now call them the same question; the overlap review did not agree"))
             continue
         child, parent = (a, b) if rel == "1 inside 2" else (b, a)
-        ruling = {"date": "2026-12-19", "entity": "topic", "relation": "narrower", "id_a": child, "id_b": parent,
+        ruling = {"date": datetime.date.today().isoformat(), "entity": "topic", "relation": "narrower", "id_a": child, "id_b": parent,
                   "detail": r["ends"], "decided_by": "two raters agreed",
                   "basis": f"both raters: {child} is a narrower case of {parent}, ends {r['ends']}; the user ruled that agreements apply (2026-12-19)",
                   "source": f"{REVIEW}/tree/agreed.csv"}

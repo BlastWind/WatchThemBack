@@ -12,7 +12,7 @@ Writes, under static/data/<government>/:
   v3-flows.json         what the money web adds to it: people who ran and lost, and each donor's payments to groups, other campaigns and ballot measures
 Not here: bill text.
 Runs last (build/build_all.py); the site also reads what build_v2.py writes."""
-import csv, glob, json, os, shutil, sqlite3, sys
+import csv, glob, json, os, re, shutil, sqlite3, sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -27,6 +27,13 @@ import transparency  # noqa: E402
 import views  # noqa: E402
 
 D = str(G.PAGE)
+
+
+def roll_ref(rid):
+    """(session, what the source calls it) of a roll call's id, <prefix>-<session>-<a word>-<ref>. Any other shape could give two votes one name, and lose one."""
+    m = re.fullmatch(re.escape(G.PREFIX) + r'-([^-]+)-[a-z]+-(.+)', rid)
+    assert m, f"roll call id {rid!r}: write it {G.PREFIX}-<session>-vote-<ref>, the ref unique in that session (goal/README.md)"
+    return m.groups()
 
 
 def roll_key(newest, session, ref):
@@ -68,8 +75,9 @@ def build():
     for rid, bid, body, stage, date, yeas, nays, url, committee, said_y, said_n in con.execute(
             'SELECT id, bill_id, body, stage, date_raw, yeas, nays, lis_url, committee, printed_yeas, printed_nays FROM roll_call'):
         roll_day[rid] = iso(date)
-        _, session, _, ref = rid.split('-', 3)
-        bills[by_id[bid]]['rolls'][roll_key(newest[bid], session, ref)] = {'rid': rid, 'body': body, 'stage': stage, 'date': iso(date), 'yeas': yeas, 'nays': nays, 'url': url, 'committee': committee or '', **({'printed': [said_y, said_n]} if said_y is not None and (said_y, said_n) != (yeas, nays) else {})}
+        k = roll_key(newest[bid], *roll_ref(rid))
+        assert k not in bills[by_id[bid]]['rolls'], f'two roll calls of {bid} would both be called {k}'
+        bills[by_id[bid]]['rolls'][k] = {'rid': rid, 'body': body, 'stage': stage, 'date': iso(date), 'yeas': yeas, 'nays': nays, 'url': url, 'committee': committee or '', **({'printed': [said_y, said_n]} if said_y is not None and (said_y, said_n) != (yeas, nays) else {})}
     for rid, member, vote in con.execute('SELECT roll_call_id, member_id, vote FROM member_vote'):
         votes[rid][vote if vote in 'YN' else 'O'].append(member)
         days[member][roll_day[rid]][0 if vote in ('Y', 'N', 'A') else 1] += 1  # X is "not voting"
@@ -84,8 +92,7 @@ def build():
     for bid, date, letter, line, call in con.execute('SELECT bill_id, date_raw, letter, line, roll_call_id FROM bill_history ORDER BY rowid'):
         b, k = bills[by_id[bid]], ''
         if call:
-            _, session, _, ref = call.split('-', 3)
-            k = roll_key(newest[bid], session, ref)
+            k = roll_key(newest[bid], *roll_ref(call))
         b['history'].append([iso(date), letter, line, k if k in b['rolls'] else ''])
     for bid, member, role in con.execute("SELECT bill_id, member_id, role FROM bill_patron WHERE role != 'chief patron' ORDER BY rowid"):
         bills[by_id[bid]]['patrons'].append([member, role])

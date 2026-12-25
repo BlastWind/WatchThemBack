@@ -48,6 +48,8 @@ def purposes():
         cum += s
         out.append({"purpose_id": f"p{i:05d}", "purpose": spell[k].most_common(1)[0][0] if k else "(no purpose given)",
                     "dollars": s, "payments": n, "top95": int(cum - s < 0.95 * total)})
+    if not out:
+        return print("no payments loaded: nothing to sort")
     write(D / "purposes.csv", list(out[0]), out)
     print(len(out), "purposes")
 

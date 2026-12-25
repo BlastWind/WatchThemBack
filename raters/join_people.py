@@ -60,6 +60,7 @@ def main():
             r[6], r[8] = "same", "follows from the other pairs"
     past = list(csv.reader(open(D / "pairs.csv", encoding="utf-8")))[1:] if (D / "pairs.csv").exists() else []
     now = {frozenset((r[0], r[2])) for r in rows}
+    D.mkdir(parents=True, exist_ok=True)
     with open(D / "pairs.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         rows = [r for r in past if frozenset((r[0], r[2])) not in now] + rows  # pairs already settled stay on file

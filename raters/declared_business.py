@@ -67,6 +67,8 @@ def tidy(s):
 
 
 def main():
+    if not hasattr(load_money, "stated_business"):
+        return print("the filings here state no type of business (load_money.py has no stated_business): nothing to do")
     con = sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)
     people = {i for i, in con.execute("SELECT id FROM funder WHERE kind = 'individual'")}
     gift, dollars = {}, collections.Counter()

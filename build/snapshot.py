@@ -67,7 +67,7 @@ def make(gov, date):
         cols = [c[0] for c in cur.description]
         assert not [c for c in cols if PRIVATE.search(c)], (name, cols)
         rows = cur.fetchall()
-        assert rows or name in G.CONFIG["may_be_empty"], f"{name} is empty"
+        assert rows or name in G.CONFIG.get("may_be_empty", []), f"{name} is empty"
         buf = io.StringIO()
         w = csv.writer(buf, lineterminator="\n")
         w.writerow(cols)

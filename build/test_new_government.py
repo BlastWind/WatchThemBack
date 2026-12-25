@@ -8,6 +8,20 @@ W, ID = Path(__file__).resolve().parents[1], "us-zz-exampleton"
 CASES = {"all": ("votes", "money"), "votes": ("votes",), "money": ("money",), "people": ()}  # people: it publishes who holds office and no more
 
 
+# What makes the raters' input, on a government that has nothing judged yet. No rater runs here.
+PREPARE = ["file_bills propose", "file_bills place", "bill_tags subjects-prep", "bill_tags directions-prep trial", "measures prep", "measures prep local", "join_people", "join_names evidence", "join_names queries",
+           "join_names urls", "join_names items", "industries registered trial_2026-01-01", "industries items trial_2026-01-01", "industries urls trial_2026-01-01", "industries evidence trial_2026-01-01",
+           "industries publish", "spending_categories purposes", "declared_business", "build_news items"]
+
+
+def prepare(to, has):
+    for step in PREPARE:
+        name, *args = step.split()
+        if "money" in has or name in ("file_bills", "bill_tags", "measures", "join_people"):
+            got = subprocess.run([sys.executable, "-I", str(to / ("build" if name.startswith("build") else "raters") / f"{name}.py"), ID, *args], capture_output=True, text=True)
+            assert not got.returncode, f"{step}:\n" + got.stderr[-1500:]
+
+
 def build(to, case, has):
     skip = shutil.ignore_patterns("__pycache__")
     for d in ("build", "raters", "data/registry", "data/ledger", "app/src"):
@@ -42,7 +56,8 @@ def main(to, case):
     assert {b[0]: b[6] for b in read("v3-bills.json")} == ({"2025-ORD1": ["housing-01"], "ORD2": [], "ORD3": []} if "votes" in has else {})
     assert {m["body"] for m in read("v2.json")["members"]} == {"City Council"} and "Virginia" not in (to / "app/static/data" / ID / "v2.json").read_text()
     assert bool(read("v3-gifts.json")["gifts"]) == ("money" in has)
-    return f"built from nothing, every shared check passed: {case}"
+    prepare(to, has)
+    return f"built from nothing, every shared check passed, every rater's input made: {case}"
 
 
 if __name__ == "__main__":

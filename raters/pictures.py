@@ -141,7 +141,7 @@ def faces():
     """[(id, name, the offices they ran for, the statewide office they hold now)] for everyone with a face and no photo from the legislature."""
     load_ = lambda f: json.loads((DATA / f).read_text())
     g, w, v = load_("v3-gifts.json"), load_("v3-flows.json"), load_("v2.json")
-    office = lambda t: next(o for o in OFFICE if t.startswith(o))
+    office = lambda t: max((o for o in OFFICE if t.startswith(o)), key=len, default=None) or sys.exit(f"build.json, offices_in_words: say how Wikipedia writes the office of {t}")
     wide = {p[0]: (p[1], {office(r[0]) for r in p[4]}, next((r[0] for r in p[4] if r[2] == "won"), "")) for p in g["statewide"] if any(r[2] == "won" for r in p[4])}
     seated = {m["id"]: (m["name"], {MEMBER[m["body"]]}, "") for m in v["members"] if not m["photo"]}
     ran = {p[0]: (p[1], {office(r[0]) for r in p[4]}, "") for p in w["ran"]}

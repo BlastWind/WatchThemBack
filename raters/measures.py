@@ -29,7 +29,7 @@ def order_id(r):
 
 
 def items():
-    rows = T.read(G.data("offices") / "acts/orders.csv")
+    rows = G.read_held(G.data("offices") / "acts/orders.csv")
     ids = [order_id(r) for r in rows]
     assert len(set(ids)) == len(ids), [i for i, n in collections.Counter(ids).items() if n > 1]
     return rows, ids
@@ -37,7 +37,7 @@ def items():
 
 def unplaced_questions():
     on = {r["question_id"] for r in G.read_all(G.rulings("ballot"))}
-    return [r for r in T.read(G.data("ballot") / "questions.csv") if r["id"] not in on]
+    return [r for r in G.read_held(G.data("ballot") / "questions.csv") if r["id"] not in on]
 
 
 def opening(text):
@@ -48,24 +48,28 @@ def opening(text):
 
 
 def orders():
-    home = Path(sys.argv[2]).resolve()
+    asked = [{"item": r["id"], "title": "Question put to the voters: " + r["title"], "summary": f"{r['question_text']} {r['explanation']}"[:900]} for r in unplaced_questions()]
+    rows, ids = items()
+    if not rows:
+        return asked
+    home = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else W
     acts = runpy.run_path(str(home / f"governments/{G.ID}/normalize/office_acts.py"), run_name="acts")
     kept = lambda u: re.sub(r"(web\.archive\.org/web/\d+)/", r"\1id_/", u)
-    rows, ids = items()
     out = [{"item": i, "title": f"{r['kind'].capitalize()}: {r['title']}", "summary": opening(acts["pdf_text"](kept(r["url"])) or acts["pdf_text"](r["url"]))} for r, i in zip(rows, ids)]
     print("orders whose words were not read:", sum(not r["summary"] for r in out))
-    out += [{"item": r["id"], "title": "Question put to the voters: " + r["title"], "summary": f"{r['question_text']} {r['explanation']}"[:900]} for r in unplaced_questions()]
-    return out
+    return out + asked
 
 
 def local():
-    return [{"item": r["id"], "title": f"Question put to the voters of {r['place']}: {r['title']}", "summary": r["question_text"][:900]} for r in T.read(G.data("ballot") / "local.csv")]
+    return [{"item": r["id"], "title": f"Question put to the voters of {r['place']}: {r['title']}", "summary": r["question_text"][:900]} for r in G.read_held(G.data("ballot") / "local.csv")]
 
 
 def prep():
     out = local() if LOCAL else orders()
     if LOCAL:
         for run in ("place", "subjects", "third"):  # the same words to the raters
+            if not (METHOD / run / "method/rater_prompt.md").exists():
+                continue  # the shared prompt serves
             (M / run / "method").mkdir(parents=True, exist_ok=True)
             (M / run / "method/rater_prompt.md").write_text((METHOD / run / "method/rater_prompt.md").read_text())
     random.Random(T.SEED).shuffle(out)

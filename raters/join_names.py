@@ -102,7 +102,7 @@ def evidence():
     ruled = {frozenset(p) for p, r in LG.current(LG.load(LG.path(W)), "funder").items() if r["relation"] == "different"}
     same_form = defaultdict(set)
     for d, e in ent.items():
-        for f in e["forms"]:
+        for f in sorted(e["forms"]):
             same_form[f].add(d)
     seen = set()
     for ids in same_form.values():
@@ -138,14 +138,14 @@ def evidence():
                 f"This donor name gave the committee itself {usd(N.money(to_it))} in {len(to_it)} gifts." if to_it else "This donor name gave nothing to the committee itself.",
                 f"The committee reports paying this name {usd(N.money(back))}." if back else "",
                 "The donor name is itself that of another registered committee: " + "; ".join(other) + "." if other else "",
-                f"The committee is a {N.CTYPE[rep['CommitteeType'].lower()]} committee" + (f" of the candidate {' '.join(rep['CandidateName'].split())}" if rep["CandidateName"].strip() else "") + ".",
-                "Its largest givers: " + "; ".join(f"{n} {usd(x)}" for n, x in given.most_common(4)) + "." if given else "It lists no givers in 2012 to 2026.",
+                f"The committee is a {rep['CommitteeType']} committee" + (f" of the candidate {' '.join(rep['CandidateName'].split())}" if rep["CandidateName"].strip() else "") + ".",
+                "Its largest givers: " + "; ".join(f"{n} {usd(x)}" for n, x in given.most_common(4)) + "." if given else "It lists no givers in the years loaded.",
                 "The donor name's other spellings: " + "; ".join(n for n, _ in L.by_count(Counter(a["raw"] for a in mine))[1:5]) + "." if len({a["raw"] for a in mine}) > 1 else "",
                 f"The donor name's gifts run {min(a['date'] for a in mine)} to {max(a['date'] for a in mine)}."]
         rows.append({"pair": f"{d}_{c}", **{k: r[k] for k in ("donor_id", "donor_name", "committee_code", "committee_name", "gifts", "dollars", "why_listed")},
                      "confirmed": r["gifts_the_committee_also_reports_paying"], "gave_to_it": N.money(to_it), "paid_back": N.money(back), "group_gave": round(group_gave[(group.get(d), c)], 2), "filings": " ".join(x for x in said if x),
-                     "filing_url": N.REPORT + (max(to_it, key=lambda a: a["amount"]) if to_it else first)["ReportId"], "committee_url": N.REPORT + rep["ReportId"]})
-    B.write_csv(OUT / "pairs.csv", list(rows[0]), rows)
+                     "filing_url": B.S.REPORT + (max(to_it, key=lambda a: a["amount"]) if to_it else first)["ReportId"], "committee_url": B.S.REPORT + rep["ReportId"]})
+    B.write_csv(OUT / "pairs.csv", list(rows[0]) if rows else ["pair", "donor_id", "donor_name", "committee_code", "committee_name", "gifts", "why_listed", "confirmed", "filings"], rows)
     print(f"rule: {len(merges)} merges, {len(stopped)} stopped; {len(rows)} other pairs")
 
 
@@ -190,7 +190,7 @@ def urls():
 def items():
     """What a rater sees of a pair: the two names, what the filings say, and passages from pages, each with its address."""
     index, logs = read_index(PAGES), {x["entity"]: x for x in read_log(LOG)}
-    pages, known = picked(index), json.loads((G.data("evidence") / "funders/published.json").read_text())
+    pages, known = picked(index), json.loads(checked.read_text()) if (checked := G.data("evidence") / "funders/published.json").exists() else {}
     rows = []
     for r in read(OUT / "pairs.csv"):
         web = []
@@ -202,6 +202,8 @@ def items():
         web += [f"[search preview only: {x['url']}] {x['title']}. {x['snippet']}"[:400] for x in logs.get(r["pair"], {}).get("results", []) if x["named"]][:4]
         rows.append({**{k: r[k] for k in ("pair", "donor_name", "committee_name", "why_listed", "filings", "filing_url", "committee_url")},
                      "pages": no_contacts("\n".join(web)) or "(none)"})
+    if not rows:
+        return print("no pair to judge")
     B.write_csv(OUT / "items.csv", list(rows[0]), rows)
     print(len(rows), "items;", sum(r["pages"] != "(none)" for r in rows), "with a page or a preview")
 
