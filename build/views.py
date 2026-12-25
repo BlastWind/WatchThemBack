@@ -57,7 +57,7 @@ def ballot(con):
                               'basis': r['basis'], 'source': r['source_url'], 'quote': r['quote'], 'raised': round(total[r['code']]), 'donors': donors[r['code']], 'small': round(people[r['code']]),
                               'years': [r['first_month'][:4], r['last_month'][:4]]} for r in ({**r, **ruled.get(r['code'], {})} for r in read(BALLOT / 'committees.csv'))}
     topics, known = defaultdict(list), {r[0] for r in con.execute('SELECT id FROM topic')}
-    for r in G.read_all(G.rulings('ballot')):  # what each question is about (raters/new_topics.py)
+    for r in G.read_all(G.rulings('ballot')):  # what each question is about (raters/measures.py)
         assert r['topic_id'] in known, r
         topics[r['question_id']].append([r['topic_id'], r['end'], r['centrality'], r['reason']])
     questions = [{**{k: q.get(k) or '' for k in keep}, 'topics': topics[q['id']], 'yes': int(q['yes_votes'] or 0) or None, 'no': int(q['no_votes'] or 0) or None,

@@ -774,3 +774,24 @@ Stop on a blank with one original record or two independent sources, or after tw
 - Say "stake", never "motive". Criminal or misconduct allegations about a named person or group are held for the user.
 - Forum posts are leads, or are labelled as a forum discussion; they are never "what people think".
 - News is the evidence that fills the blanks, for funders; sitting members get their own news searches.
+
+## Reorganisation, 2026-12-25: shared by default
+
+The user, 2026-12-25: views and logic are written once, at the shared level; only domain-specific reading and very specific views go in a government's folder; and AGENTS.md alone must be enough to build the
+report of a different government. Done the same day. AGENTS.md is the procedure now; this section says what moved, because the method files under `data/` keep the names scripts had when they ran.
+
+| Was | Is |
+| --- | --- |
+| `governments/us-va/normalize/build_db.py` | `normalize/load_votes.py` (the reading) and `build/build_issues.py` (rulings onto the bills) |
+| `.../build_money.py`, `money_load.py` | `build/build_money.py`, `build/names.py` (name rules), `normalize/load_money.py` (the reading) |
+| `.../build_politicians.py`, `build_law.py` | `normalize/load_elections.py`, `load_law.py` |
+| `.../build_network.py`, `build_news.py`, `test_money.py`, `test_network.py` | the same names in `build/` |
+| `.../join_people.py`, `join_names.py`, `spending_categories.py`, `declared_business.py` | the same names in `raters/` |
+| `governments/us-va/fetch/pictures.py`, `news_fetch.py` | the same names in `raters/` |
+| `raters/unplaced.py` | `raters/file_bills.py`, for any government and any run |
+| `.../face_labels.py` (Virginia's dated runs, still there) | `raters/industries.py` for every new run |
+| `raters/place_bills.py`, `new_topics.py`, `cut_2024.py`; `.../apply_decided.py`, `ask_open.py`, `build_partB.py`, `build_axes_energy.py`, `funder_descriptions.py` | `scripts/`: dated runs |
+| `app/trackva.db` | `app/<government>.db` |
+
+Checked: every published file of Virginia is the same as before but for the order inside lists that have none, two added fields, and one dollar of rounding. A made-up city builds from nothing with votes and
+money, with either alone, and with neither (`build/test_new_government.py`).

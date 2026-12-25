@@ -123,7 +123,7 @@ assert _dom > 30e6 > _by("funder-af132f4efa")[0], "a company paying its own PAC 
 _act = [i for i, in con.execute("SELECT id FROM network_node WHERE code = 'PAC-12-00545'")]
 assert not any(i in _w["flow"] for i in _act) or all(_w["flow"][i][3] == 0 for i in _act if i in _w["flow"]), "gifts through the payment processor counted twice"
 
-# Politicians (governments/us-va/normalize/build_politicians.py): the five agreed offices are 143 seats; members are
+# Politicians (normalize/load_elections.py): the five agreed offices are 143 seats; members are
 # linked through their own committees; every candidacy names an election of a known office.
 if one("SELECT COUNT(*) FROM sqlite_master WHERE name = 'politician'"):
     assert one("SELECT COUNT(*) FROM office") == 143, one("SELECT COUNT(*) FROM office")

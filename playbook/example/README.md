@@ -17,4 +17,4 @@ builds it from nothing in a copy of the repository and runs every shared check o
 | `normalize/load_elections.py` | its offices, elections and candidates, into the OFFICES tables. Leave it out if it has none yet |
 | `source/` | what stands in for the raw files here. Yours go in `data/samples/<nn>_<name>/raw/`, which git ignores, with a `SOURCES.md` beside it |
 
-Not in it: `normalize/load_law.py` (the LAW tables), `fetch/` (the downloads) and `record.md` (what was found out). See `governments/us-va/`.
+Not in it: `normalize/load_law.py` (the LAW tables), `fetch/` (the downloads) and `record.md` (what was found out). `raters/` and `build/` do the rest (AGENTS.md).
