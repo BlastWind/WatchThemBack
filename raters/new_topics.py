@@ -25,6 +25,7 @@ W = Path(__file__).resolve().parents[1]
 sys.dont_write_bytecode = True
 sys.path[:0] = [str(W / "raters"), str(W / "governments/us-va/normalize")]
 import place_bills as P  # noqa: E402
+import lis  # noqa: E402
 from build_partB import clean, norm, read_csv  # noqa: E402
 
 A, N, B = W / "data/axes/amendments", W / "data/axes/new_topics", W / "data/axes/broad_topics"
@@ -36,7 +37,7 @@ KNOWN, SIZE, TEXT = 25, 135, 360
 def resolutions(session):
     """{number: (title, summary as introduced)} of the joint resolutions that would amend the constitution."""
     first = {}
-    for r in read_csv(P.LIS / session / "Summaries.csv"):
+    for r in lis.rows(session, "Summaries.csv"):
         first.setdefault(norm(r["SUM_BILNO"] or ""), clean(r["SUMMARY_TEXT"] or ""))
     return {n: (t, first.get(n, "")) for r in read_csv(P.LIS / session / "Bills.csv") for n, t in [(norm(r["Bill_id"]), clean(r["Bill_description"]))]
             if re.fullmatch(r"[HS]J\d+", n) and re.match("constitutional amendment", t, re.I)}
@@ -163,7 +164,7 @@ def drafts():
     return [r for f in (N / "drafts.csv", B / "drafts.csv") for r in csv.DictReader(open(f, encoding="utf-8"))]
 
 
-ROUTINE = ("appointment", "honor", "study", "procedure", "budget", "charter", "one-person", "wording", "statement")
+ROUTINE = ("appointment", "honor", "study", "procedure", "budget", "charter", "one-person", "wording", "statement", "emergency", "duties")
 
 
 def unplaced(drafted_too=False):
@@ -171,7 +172,7 @@ def unplaced(drafted_too=False):
     con = sqlite3.connect(f"file:{W / 'app/trackva.db'}?mode=ro", uri=True)
     texts = {}
     for s in P.SESSIONS:
-        for r in read_csv(P.LIS / s / "Summaries.csv"):
+        for r in lis.rows(s, "Summaries.csv"):
             texts.setdefault((s, norm(r["SUM_BILNO"] or "")), clean(r["SUMMARY_TEXT"] or ""))
     sent, drafted = {}, {b for f in DRAFTS for r in csv.DictReader(open(f, encoding="utf-8")) for b in r["bill_ids"].split()}
     for b, name in con.execute("SELECT b.bill_id, c.name FROM bill_committee b JOIN committee c ON c.id = b.committee_id ORDER BY b.rowid"):
@@ -411,7 +412,7 @@ def held_prep():
     for s in P.SESSIONS:
         if (P.LIS / s / "Summaries.csv").exists():
             first = {}
-            for r in read_csv(P.LIS / s / "Summaries.csv"):
+            for r in lis.rows(s, "Summaries.csv"):
                 first.setdefault(norm(r["SUM_BILNO"] or ""), clean(r["SUMMARY_TEXT"] or ""))
             texts[s] = {n: (clean(r["Bill_description"]), first.get(n, "")) for r in read_csv(P.LIS / s / "Bills.csv") for n in [norm(r["Bill_id"])]}
     seen = {}

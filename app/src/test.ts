@@ -9,14 +9,25 @@ import { checkAnswer, Item } from './decide';
 import { checkEdit, withEdit } from './edit';
 import { indexGraph, findNames, resolveNodes, Graph, GraphNode } from './v3graph';
 import { slot } from './v3pack';
-import { latest, missedWin, partyOf, politiciansOf, standing, shareFrom, statewideNow, SeatDTO } from './v3people';
-import { byTopic, givenTo, votesToward } from './v3sums';
+import { latest, missedWin, partyOf, politiciansOf, standing, yearsPicked, statewideNow, SeatDTO } from './v3people';
+import { covered, lacking, shortIn, yearsBy, standing as standingIn } from './v3years';
+import { adopted, stopped, byTopic, givenTo, kindOf, votesToward } from './v3sums';
 import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3flow';
 
 (async () => {
   // A direction: a no on a bill counts toward the side opposite the bill's; a bill on two topics counts once; a bill not voted on counts nowhere.
   assert.deepEqual(votesToward([['t1', 1, ['HB1', 'HB2'], ['HB3']], ['t2', 2, ['HB1'], ['HB4']]], { Y: ['HB1', 'HB3'], N: ['HB2'] }),
     { 1: [{ bill: 'HB1', yes: true, side: 1 }], 2: [{ bill: 'HB2', yes: false, side: 1 }, { bill: 'HB3', yes: true, side: 2 }] });
+  // The money of a range of years: what is dated in it, both ends included, and null, not nothing, when no gift is.
+  assert.deepEqual([covered(['1994', '2026'], ['2000', '2026']), covered(['2012', '2026'], ['2000', '2010']), covered(undefined, ['2000', '2026'])], [27, 0, 0]);
+  const lacks = [{ text: 'names, in # votes', by: { 2024: 1, 2025: 8 } }, { text: '# of dollars', by: { 2024: 1, 2025: 0 }, of: { 2024: 20, 2025: 80 } }, { text: 'late 2026', years: ['2026', '2026'] as [string, string] }];
+  assert.deepEqual([['2023', '2023'], ['2024', '2024'], ['2024', '2025'], ['2025', '2026']].map(([a, b]) => shortIn(lacks, [a, b])), ['', 'names, in 1 vote; 5% of dollars', 'names, in 9 votes; 1% of dollars', 'names, in 8 votes; late 2026']);
+  assert.deepEqual([['2000', '2026'], ['2012', '2025'], ['2025', '2026'], ['2011', '2026']].map(([a, b]) => lacking({ here: ['2012', '2025'], short: 'x' }, [a, b])), ['2000 → 2011, 2026; x', 'x', '2026; x', '2011, 2026; x']);
+  assert.equal(standingIn({ status: 'file', here: ['2012', '2026'] }, ['2012', '2026']), 'held');
+  assert.deepEqual(yearsBy({ here: ['2012', '2025'], state: ['2005', '2025'] }, ['2000', '2026']), { ours: '2012 → 2025', theirs: '2005 → 2011', none: '2000 → 2004, 2026' });
+  const gifts = { status: 'file', here: ['2012', '2026'], state: ['1999', '2026'] } as const, inYears = (x: object, a: string, b: string) => standingIn(x, [a, b]);
+  assert.deepEqual([inYears(gifts, '2000', '2026'), inYears(gifts, '2000', '2005'), inYears({ ...gifts, state: undefined }, '2000', '2005'), inYears({ ...gifts, short: 'x' }, '2012', '2026'), inYears({ status: 'not-found' }, '2023', '2026'), inYears({ status: 'pages' }, '2000', '2001')], ['partial', 'waiting', 'missing', 'partial', 'missing', 'held']);
+  assert.deepEqual([yearsPicked('2020', '2018', false, ['2012', '2026']), yearsPicked('2020', '2018', true, ['2012', '2026']), yearsPicked('2012', '2026', true, ['2012', '2026'])], [['2020', '2020'], ['2018', '2018'], null]);
   // index.html names every script of the page, so that they are fetched together.
   assert.deepEqual([...readFileSync(join(__dirname, '../static/index.html'), 'utf8').matchAll(/modulepreload" href="\/(\w+)\.js/g)].map(m => m[1]).sort(), readdirSync(join(__dirname, '../src')).filter(f => /^v3\w*\.ts$/.test(f)).map(f => f.slice(0, -3)).sort());
   // Settings: what is stored is checked, field by field.
@@ -64,7 +75,6 @@ import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3f
   const ran = (id: string, result: string, member = ''): SeatDTO[3][0][2][0] => [id, id, 'D', member, result, null, '', null, null];
   const seats: SeatDTO[] = [['Governor', 'statewide', '', [['2025-11', 'general', [ran('g', 'won'), ran('x', 'lost')]], ['2021-11', 'general', [ran('old', 'won')]]]],
     ['Delegate', 'House', '1', [['2025-11', 'general', [ran('m', 'won', 'M1'), ran('out', 'lost')]], ['2023-11', 'general', [ran('out', 'won'), ran('m', 'lost', 'M1')]], ['2027-11', 'general', [ran('out', 'election not held yet'), ran('new', 'election not held yet')]]]]];
-  assert.deepEqual([shareFrom([60, 30, 10], 0), shareFrom([60, 30, 10], 2), shareFrom([0, 0, 0], 1), shareFrom(null, 1)], [0.6, 0.1, -1, -1]);
   const folk = new Map(politiciansOf(seats).map(p => [p.id, p])), stand = (id: string, holds = false) => standing(folk.get(id)!, holds);
   assert.deepEqual([...folk.keys()], ['g', 'x', 'old', 'm', 'out', 'new']); assert.deepEqual([...statewideNow(seats)], [['g', 'Governor']]);
   assert.deepEqual([stand('g', true), stand('x'), stand('x', true), stand('old'), stand('m'), stand('out'), stand('new')], ['office', 'lost', 'office', 'other', 'other', 'lost', 'other']);
@@ -72,6 +82,12 @@ import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3f
   const ran2 = (...cycles: [string, string][]) => ({ ...folk.get('g')!, runs: cycles.map(([cycle, result]) => ({ ...folk.get('g')!.runs[0], cycle, result })) });
   assert.equal(missedWin(ran2(['2023-11', 'won'], ['2027-11', 'election not held yet']), '2024-01-01'), '2023-11'); assert.equal(missedWin(ran2(['2023-11', 'won'], ['2025-01', 'won']), '2024-01-01'), null); assert.equal(missedWin(ran2(['2023-11', 'lost']), '2024-01-01'), null);
   assert.deepEqual([latest(folk.get('out')!).cycle, latest(folk.get('new')!).cycle], ['2025-11', '2027-11']);
+
+  // Measures: what counts as adopted, for every kind; a question struck down by a court did not take effect.
+  const m = (number: string, outcome: string, kind?: 'ballot' | 'order') => ({ 1: number, 3: outcome, 15: kind });
+  assert.deepEqual([m('HB 1', 'became law'), m('HJ 1', 'agreed to'), m('Ballot question', 'approved by voters', 'ballot'), m('Executive order 1', 'signed', 'order'), m('SB 1', 'vetoed'), m('Ballot question', 'approved by voters, then struck down in court', 'ballot')].map(b => adopted(b) ? 'passed' : stopped(b) ? 'stopped' : 'not'), ['passed', 'passed', 'passed', 'passed', 'stopped', 'stopped']);
+  assert.ok(!adopted(m('HB 2', 'died in committee')) && !stopped(m('HB 2', 'died in committee')));
+  assert.deepEqual([m('HB 1', ''), m('SR 2', ''), m('Ballot question', '', 'ballot')].map(kindOf), ['bill', 'resolution', 'ballot']);
 
   // Packs: the page and build/pack.py agree on where an id is (FNV-1a's published value for "a").
   assert.deepEqual([slot('a', 2 ** 32), slot('a', 256), slot('é', 1)], [0xe40c292c, 0x2c, 0]);
@@ -95,7 +111,7 @@ import { addPeriods, filesFor, fitCell, nest, pack, type PeriodDTO } from './v3f
   for (const p of ['/favicon.ico', '/favicon.svg', '/site.webmanifest', '/brand/logo-header-on-dark.svg']) assert.ok(staticFile(p), p);
   for (const p of ['/../package.json', '/data/../../package.json', '/.env', '/data/.x.json', '//etc/passwd', '/a%2e%2e/b.json', '/trackva.db', '', '/data/'])
     assert.equal(staticFile(p), null, p);
-  assert.ok(isPage('/us-va') && isPage('/us-va/member/va-member-S0102/money') && isPage('/us-va/politicians/') && isPage('/us-va/law/40.1-28.6'));
+  assert.ok(isPage('/us-va') && isPage('/us-va/politician/va-member-S0102/money') && isPage('/us-va/issues/') && isPage('/disclaimer') && isPage('/us-va/law/40.1-28.6'));
   for (const p of ['/', '/v3.js', '/data/us-va/none', '/.env', '//etc', '/us-va/../x']) assert.ok(!isPage(p), p);
 
   console.log('all server checks pass');

@@ -1,0 +1,10 @@
+{
+ "name": "subjects of the bills on no topic",
+ "prompt": "data/axes/bill_subjects/method/rater_prompt.md",
+ "raters": 2,
+ "batch_size": 110,
+ "tools": "Read,Write",
+ "model": "haiku",
+ "seed": 20261224,
+ "out": "data/axes/bill_subjects"
+}

@@ -1,0 +1,12 @@
+{
+ "name": "the bills on no issue, judged again",
+ "prompt": "data/axes/unplaced/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 11,
+ "batch_size": 60,
+ "tools": "Read,Write",
+ "ext": "csv",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/unplaced"
+}

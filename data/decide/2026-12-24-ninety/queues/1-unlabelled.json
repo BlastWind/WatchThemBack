@@ -1,0 +1,1165 @@
+{
+ "order": 5,
+ "title": "Face-value labels still open",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, could not tell, or had no page to show. These replace the section “Industries the two raters split on”. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-4c508be701",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Patria Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is."
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-357cc05f3e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Community-Owned Power PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this PAC is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Energy and utilities",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-36ae7ee86f",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Strong Start PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page we opened says what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Multi-issue and other causes",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-5c3b579038",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Service Distributing Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Alcohol and beverages",
+     "num": "Beer, wine and liquor business in Lorton, Virginia, per a business listing"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Alcohol and beverages",
+     "num": "Beer, wine and liquor business listed in Virginia with delivery service"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "alcohol",
+     "label": "Alcohol and beverages"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-3464fc1b42",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Crow Family Branch Partnership"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-26f923911e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Haulover Creek Developments Co., LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page opened shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7d8feef476",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Operators for Skill"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Gambling and gaming",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "gambling",
+     "label": "Gambling and gaming"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-b95603d9d3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Community Loans of America, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Finance and insurance",
+     "num": "Consumer lending company, per its website"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Finance and insurance",
+     "num": "Lender; its own website says it provides lending to customers"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-f2af197d48",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Truckers Political Action Committee of Virginia"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page opened shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Transportation and automotive",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6926e147f0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Future PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-15f34383d7",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Vision Management Services"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page here shows what this filer is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name only; the opened page is a Swiss firm of the same name"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Tobacco and cannabis",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "tobacco-cannabis",
+     "label": "Tobacco and cannabis"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-5056ae115a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "NOVA Build PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page here shows what this filer is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name only; opened pages are about unrelated businesses with the same name"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a3e9d8a527",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "First Principles Action"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Nashville, Tennessee nonprofit organization"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Nashville nonprofit giving to candidates; no stated issue shown"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Multi-issue and other causes",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "First Principles Action, a Nashville, Tenn.-based nonprofit, gave Katherine Robertson a $1 million donation last week",
+     "url": "https://1819news.com/news/item/first-principles-action-gives-katherine-robertson-1-million-in-ag-race-restrained-in-her-approach-to-liability-issues"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a038f646a2",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Nancy Pelosi for Congress"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Federal committee named Nancy Pelosi for Congress"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Party and candidate groups",
+     "num": "Federal campaign committee of candidate Nancy Pelosi"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1e8256db0c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "VADPAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Pages do not show what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Health care",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-69c6683ae3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Digital Infrastructure PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Pages do not show what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Technology, telecom and media",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a7946ef6be",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "2023 PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Opened pages do not show what this PAC is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-526bf1d908",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia State UAW Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political action committee of a labour union, by its state filing name."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found that says what it is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-3f939bf7de",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "MicroStrategy"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Finance and insurance",
+     "num": "Bitcoin treasury company that also provides business software."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Technology, telecom and media",
+     "num": "Business intelligence and mobile software company; also a bitcoin treasury company"
+    },
+    {
+     "k": "Page",
+     "v": "is an American Bitcoin treasury company that also provides business intelligence (BI) and mobile software.",
+     "url": "https://en.wikipedia.org/wiki/MicroStrategy"
+    }
+   ],
+   "options": [
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1a69d95178",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Emerson Collective"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Multi-issue and other causes",
+     "num": "Company that invests in entrepreneurs; works on education, immigration and environment"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Finance and insurance",
+     "num": "Company that invests in entrepreneurs; works on education, immigration, environment"
+    },
+    {
+     "k": "Page",
+     "v": "Emerson Collective is a company that invests in entrepreneurs and innovators driven by purpose and possibility",
+     "url": "https://www.emersoncollective.com/"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-63a19aa682",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Main Street Advocacy Fund"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Lobbying and spending group associated with a Republican lawmakers' committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Multi-issue and other causes",
+     "num": "Lobbying and spending group tied to centrist Republican lawmakers"
+    },
+    {
+     "k": "Page",
+     "v": "a lobbying and independent expenditure group associated with the Republican Main Street Partnership, a committee of centrist Republican lawmakers and candidates",
+     "url": "https://www.influencewatch.org/non-profit/main-street-advocacy-fund/"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-fe39827676",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Majority Makers PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Republican-branded group announcing its slate of delegate candidates"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Promotes a slate of candidates in numbered districts; party not stated"
+    },
+    {
+     "k": "Page",
+     "v": "PROUDLY ANNOUNCES OUR 2021 VIRGINIA MAJORITY MAKERS",
+     "url": "https://cdn.nwe.io/files/x/a1/aa/69ab1230a56273eeb5498c38d65a.pdf"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-bbf746f590",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "MEDNAX Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Health care",
+     "num": "Company named MEDNAX Medical Group in a House report"
+    },
+    {
+     "k": "Page",
+     "v": "Medicine, MEDNAX Medical Group, Medical Director, NICU, Women",
+     "url": "https://www.govinfo.gov/content/pkg/CRPT-114hrpt906/html/CRPT-114hrpt906.htm"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-ccb914cc4f",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Delos Living, LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Company providing indoor health and wellness solutions and building intelligence."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Technology, telecom and media",
+     "num": "Provider of indoor health and building wellness solutions and sensors"
+    },
+    {
+     "k": "Page",
+     "v": "Delos Living LLC is a global leader in indoor health and wellness solutions.",
+     "url": "https://signalnewsroanoke.com/press-releases/23445/rochefort-provides-senior-secured-financing-to-delos-living-to-expand-commercial-building-intelligence-and-military-housing-wellness-solutions/"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1833d7c1b3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Northern Virginia Technology Council TechPAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page was opened, so no source shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Technology, telecom and media",
+     "num": "PAC of the Northern Virginia Technology Council, by its name"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-d9d13e8318",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Dominion Virginia Power"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page was opened, so no source shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Energy, utilities, environment",
+     "num": "Electric power company, by its name"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-e52fd8b617",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "NARAL Pro-Choice America PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Multi-issue and other causes",
+     "num": "Reproductive-rights advocacy group's political action committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Page",
+     "v": "Issues: Woman's issues, Reproductive rights",
+     "url": "https://virginiagrassroots.org/org-profile.php?id=381"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9409517b1b",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Taxicab Association PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Transportation and automotive",
+     "num": "Political action committee of the Virginia Taxicab Association"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Opened page shows only the entity name, with no stated activity"
+    },
+    {
+     "k": "Page",
+     "v": "Virginia Taxicab Association Inc",
+     "url": "https://projects.propublica.org/nonprofits/organizations/541039304"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6c6d9d6a44",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Friends of Dr. Todd Pillion"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Fundraising page for a committee named for Dr. Todd Pillion."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Party and candidate groups",
+     "num": "Donation page of the Friends of Dr. Todd Pillion committee"
+    },
+    {
+     "k": "Page",
+     "v": "Contribute to Friends of Dr. Todd Pillion",
+     "url": "https://secure.anedot.com/friends-of-dr-todd-pillion/toddpillion?amount=50"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-edae3b4bd1",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Greenpeace"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Energy, utilities, environment",
+     "num": "Global campaigning network on environmental issues such as climate change"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Multi-issue and other causes",
+     "num": "Global campaigning network on several worldwide issues, such as climate and deforestation"
+    },
+    {
+     "k": "Page",
+     "v": "Greenpeace is a global campaigning network, founded in Canada in 1971 by a group of environmental activists.",
+     "url": "https://en.wikipedia.org/wiki/Greenpeace"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    },
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-b67df8dc16",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Robert Hurt for Congress, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Campaign committee named for Robert Hurt for Congress"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page opened; name alone does not show what it is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-94c31ca289",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "United Food & Commercial Workers Union Local 400 ABC PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political action committee of a labour union local"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name says union local PAC; no opened page confirms it"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
+}

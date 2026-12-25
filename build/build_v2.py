@@ -38,7 +38,8 @@ def member_record(page):
             if not side:
                 continue
             split = tally['by_party'][party]
-            count = counts.setdefault(100 * max(split) // sum(split), [0, 0])
+            percent = 100 * max(split) // sum(split)
+            count = counts.setdefault(percent, [0, 0])
             count[0] += 1
             count[1] += side != b['vote']
             if side != b['vote']:

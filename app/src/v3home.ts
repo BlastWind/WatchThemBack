@@ -1,6 +1,6 @@
 // The front page (/): what the site is, the map that opens a government, what is collected and how it links, how it is made,
 // what the record leaves out, and how to help. Its Virginia examples are named in static/governments.json.
-import { flat, h, out, s, type Gov, type Kid, type View } from './v3lib.js';
+import { icon, flat, h, out, s, type Gov, type Kid, type View } from './v3lib.js';
 import { meaning, picture, stage } from './v3art.js';
 
 const REPO = 'https://github.com/BlastWind/WatchThemBack';
@@ -70,28 +70,28 @@ const p = (text: string): HTMLElement => h('p', null, text);
 /** One bill at each end of the example topic, as the site files them. */
 const END = (end: string, bill: string, name: string, does: string): HTMLElement => h('div', null, h('b', null, end), h('a', { class: 'ebill', href: '/us-va/bill/' + bill }, h('small', null, name), does));
 const SUBJECTS: Subject[] = [
-  { name: 'Politicians', one: 'a politician', text: 'Anyone who holds elected office, or ran for one.', to: 'politicians', show: () => meaning.politicians() },
+  { name: 'Politicians', one: 'a politician', text: 'Anyone who holds elected office, or ran for one.', to: '', show: () => meaning.politicians() },
   { name: 'Donors', one: 'a donor', text: 'A person or organization (company, group) that gave money to anything political. We categorize orgs. Companies are tagged with their industry. Groups are tagged with their cause.', to: '', show: () => meaning.donors() },
-  { name: 'Bills', one: 'a bill', text: 'A proposed law, a resolution, a constitutional amendment, the budget, or a ballot measure (referendum).', to: 'topics', show: () => meaning.bills() }, // bills are listed by topic
-  { name: 'Topics', one: 'a topic', text: 'A topic is a category to file bills under. A topic usually comes with two ends.', to: 'topics', show: () => h('div', { class: 'twoends' }, h('p', null, 'Minimum wage and overtime pay'),
+  { name: 'Bills', one: 'a bill', text: 'A proposed law, a resolution, a constitutional amendment, or the budget. Ballot questions and executive orders are filed beside them.', to: 'issues', show: () => meaning.bills() }, // bills are listed by topic
+  { name: 'Issues', one: 'an issue', text: 'An issue is a question to file bills under. An issue usually comes with two ends.', to: 'issues', show: () => h('div', { class: 'twoends' }, h('p', null, 'Minimum wage and overtime pay'),
     END('Raises the wage, or covers more workers', 'HB1', 'House Bill 1, 2026', 'Raises the minimum wage to $15 an hour by 2028'), END('Lowers the wage, or exempts more workers', '2023-HB1669', 'House Bill 1669, 2023', 'Sets a $9 minimum for workers under 18, below the $12 for others')) },
 ];
 const person = (tab = '') => (x: Example): string => 'politician/' + x.politician + tab, legislator = (tab = '') => (x: Example): string => 'politician/' + x.legislator + tab;
-const donor = (tab = '') => (x: Example): string => 'funder/' + x.funder + tab, bill = (tab = '') => (x: Example): string => 'bill/' + x.bill + tab, onTopic = (part = '') => (x: Example): string => 'topic/' + x.topic + part;
+const donor = (tab = '') => (x: Example): string => 'donor/' + x.funder + tab, bill = (tab = '') => (x: Example): string => 'bill/' + x.bill + tab, onTopic = (part = '') => (x: Example): string => 'issue/' + x.topic + part;
 /** A row is one politician, donor, bill or topic; a column is all of them. So a box and its mirror ask different things, and open different pages. */
 const PAIRS: (Pair | null)[][] = [
   [null, { text: 'Which donors backed a politician', more: '', to: person('/money') },
     { text: 'How a politician voted on all bills', more: '', to: legislator() },
-    { text: 'How a politician stood on all topics', more: 'Which end of each topic their final floor votes moved toward.', to: legislator('#topics') }],
+    { text: 'How a politician stood on all issues', more: 'Which end of each issue their final floor votes moved toward.', to: legislator('#issues') }],
   [{ text: 'Which politicians a donor backed', more: 'Every politician, party and PAC it paid, largest first.', to: donor() },
     { text: 'The donor to donor network', more: 'Who paid whom. A company can fund a group with a pleasant-sounding name, and that group funds campaigns. You only see the company when you look more than one level back.', to: x => 'money/' + x.funder }, null,
-    { text: 'How the politicians a donor backed voted on overall topics', more: 'Especially when compared to members of their own party.', to: donor('/topics') }],
+    { text: 'How the politicians a donor backed voted on overall issues', more: 'Especially when compared to members of their own party.', to: donor('/issues') }],
   [{ text: 'How politicians voted on a bill', more: 'Every committee and floor vote on record, by name.', to: bill('/votes') }, null, null,
-    { text: 'Which topic(s) a bill belongs to', more: 'A bill can belong to several topics. Each is marked with the end the bill moves toward.', to: bill('/topics') }],
-  [{ text: 'How politicians stood on a topic', more: 'Everyone lined up by their final floor votes on one topic.', to: onTopic() },
+    { text: 'Which issue(s) a bill belongs to', more: 'A bill can belong to several issues. Each is marked with the end the bill moves toward.', to: bill('/issues') }],
+  [{ text: 'How politicians stood on an issue', more: 'Everyone lined up by their final floor votes on one issue.', to: onTopic() },
     // shortcut: no page compares every donor on one topic, so this opens one donor's topics; point it at the topic when that view exists
-    { text: 'How politicians comparatively voted on topics', more: '', to: donor('/topics') },
-    { text: 'Bills filed under a topic', more: 'A topic usually comes with two ends. We file bills accordingly and label their directions. Most bills are filed toward one end. For omnibuses, they might be "mixed".', to: onTopic('#bills') }, null],
+    { text: 'How politicians comparatively voted on issues', more: '', to: donor('/issues') },
+    { text: 'Bills filed under an issue', more: 'An issue usually comes with two ends. We file bills accordingly and label their political axes. Most bills are filed toward one end. For omnibuses, they might be "mixed".', to: onTopic('#bills') }, null],
 ];
 console.assert(PAIRS.length === SUBJECTS.length && PAIRS.every(row => row.length === SUBJECTS.length), 'a cell for every pair');
 /** The grid, and beside it the explanation of the box last pressed. The two headings that meet in that box light up. */
@@ -139,9 +139,9 @@ const METHOD: [heading: string, text: string][] = [
   ['Check what is public', 'We start with a transparency report. It looks at which records the WatchThemBack™ Report needs, whether the government publishes them, and how complete they are.'],
   ['Download the official record', 'Votes and bills come from the legislature. Gifts, spending and results come from the elections office. Each page names its source.'],
   ['AI digs for context', 'AI is asked to be an investigative journalist and search filings, donors\' websites and the news.'],
-  ['AI normalizes data', 'AI produces scripts to extract and normalize data. AI also performs general natural language tasks, like deciding which topic a bill falls under. These tasks take two AI raters.'],
+  ['AI normalizes data', 'AI produces scripts to extract and normalize data. AI also performs general natural language tasks, like deciding which issue a bill falls under. These tasks take two AI raters.'],
   ['User settles the rest', 'When two AI raters disagree on a ruling, the question is passed to the user. Every ruling records who made it.'],
-  ['Share what is new', 'Every government shares the same lists of topics, industries and kinds of office. When one government brings something new, we add it to the shared repository.'],
+  ['Share what is new', 'Every government shares the same lists of issues, industries and kinds of office. When one government brings something new, we add it to the shared repository.'],
 ];
 
 // ---- how to help ----
@@ -175,16 +175,14 @@ export const homeLinks = (page: string, [g]: Gov[]): Kid => h('nav', { class: 'h
 
 // ---- /about: the people behind the site ----
 /** `photo`: two cut-outs of one size in static/people; the second is shown while the picture is pointed at, tapped or scrolled past. */
-interface Person { name: string; role: string; photo: { still: string; active: string; alt: string }; text: Kid[][] }
+interface Person { name: string; role: string; photo: { still: string; active: string; alt: string }; text: Kid[][]; links: [icon: string, label: string, url: string, on?: string][] }
 const INDEX = 'https://www.c4integrity.org/radio-iq-virginia-is-one-of-the-worst-offenders-when-it-comes-to-lax-campaign-finance-laws/';
 const PEOPLE: Person[] = [
   { name: 'Andrew Chen', role: 'Creator', photo: { still: '/people/andrew-chen.webp', active: '/people/andrew-chen-binoculars.webp', alt: 'Andrew Chen, holding a pair of binoculars' }, text: [
-    ['I am a computer scientist conducting research in cryptography, the design of programming languages, and the interpretability of AI systems. I am also a candidate for Virginia State Senate.'],
-    ['A core theme of my campaign is to build infrastructure and build trust, and to accelerate both by writing the right kinds of software to centralize and streamline bureaucracies.'],
-    ['I realized that, despite ranking ', out(INDEX, '43rd in the Coalition for Integrity\'s 2022 State Campaign Finance Index'), ', Virginia does have most of the data needed for a detailed and incisive analysis of our legislators and donors. Upon that realization, I built the WatchThemBack methodology and iterated on it with Virginia data in a week.'],
-    ['Every politician says they will build trust. It cannot be just an empty promise, so I am tackling it using my perspective of software and data aggregation.'],
+    ['I am a computer scientist conducting research in cryptography, the design of programming languages, and the interpretability of AI systems. I am also a candidate for Virginia State Senate, District 35.'],
+    ['WatchThemBack is my step towards building trust through good software. I realized that, despite ranking ', out(INDEX, '43rd in the Coalition for Integrity\'s 2022 State Campaign Finance Index'), ', Virginia does have most of the data needed for an incisive analysis of our legislators and donors.'],
     ['May we all be a little bit open. And may our politicians serve us.'],
-  ] },
+  ], links: [['website', 'chenforva.com', 'https://chenforva.com'], ['x', 'chenforva', 'https://x.com/chenforva', 'X'], ['instagram', 'chenforva', 'https://www.instagram.com/chenforva', 'Instagram'], ['facebook', 'chenforva', 'https://www.facebook.com/chenforva', 'Facebook']] },
 ];
 /** The chamber behind a portrait: 100 seats in five rows, as in the House of Delegates. Decoration, not a real vote:
  *  each seat stays cream, turns orange when the picture changes, or is a dashed gap. `wait`: seconds, so the change spreads from the middle. */
@@ -221,7 +219,17 @@ function portrait({ photo, name }: Person): HTMLElement {
 }
 export const about = (): View => ({ title: 'About us', wide: true, body: h('div', { class: 'home about' }, h('section', { class: 'band close' },
   h('h1', { tabindex: -1 }, 'About us'),
-  PEOPLE.map(x => h('article', { class: 'person' }, portrait(x), h('div', null, h('h2', null, x.name), h('p', { class: 'role' }, x.role), x.text.map(t => h('p', null, t))))))) });
+  PEOPLE.map(x => h('article', { class: 'person' }, portrait(x), h('div', null, h('h2', null, x.name), h('p', { class: 'role' }, x.role), x.text.map(t => h('p', null, t)), h('p', { class: 'follow' }, x.links.map(([name, label, url, on]) => out(url, icon(name), h('span', null, label, on ? h('span', { class: 'hide' }, ' on ' + on) : null))))))))) });
+
+// ---- /disclaimer: what the site cannot tell a reader ----
+// The 747 example is Rob Sand's, who prosecuted the cases; not linked on the page (the user, 2026-12-24): https://podscripts.co/podcasts/the-ezra-klein-show/the-winning-democrat-who-wants-to-break-up-political-parties
+const LIMITS: [heading: string, ...text: Kid[][]][] = [
+  ['We are trusting institutions', ['We rely on politicians\' own financial reports, on auditors, and on the news media.']],
+  ['Corruption is sophisticated', ['Corruption in the United States can be extremely sophisticated. Laws might “secretly” combine to enable corruption and loopholes. An example we think about is Iowa giving filmmakers tax credits worth up to half of what they spent, and the ability to sell those credits. Buy a 747, use it in the background of a single shot, sell it for 95 cents on the dollar, and still collect a credit for half of what you paid.'],
+    ['We think AI agents scrutinizing our laws will be how we find loopholes. ', out('https://github.com/lexifina', 'Some startups have started looking into this'), '.']],
+];
+export const limits = (): View => ({ title: 'Disclaimer', wide: true, body: h('div', { class: 'home about' }, h('section', { class: 'band close' },
+  h('h1', { tabindex: -1 }, 'Disclaimer'), LIMITS.map(([heading, ...text]) => h('section', { class: 'limit' }, h('h2', null, heading), text.map(t => h('p', null, t)))))) });
 
 /** The bar's own button shows only while these, the big ones, are off screen. */
 function waits(big: HTMLElement): HTMLElement {
@@ -230,14 +238,14 @@ function waits(big: HTMLElement): HTMLElement {
 }
 export async function home(govs: Gov[]): Promise<View> {
   const states = await fetch('/us-states.json').then(r => r.json() as Promise<StateDTO[]>).catch((): StateDTO[] => []), demo = govs.find(g => g.examples); // without the map the list of governments still opens them
-  return { title: 'Politicians, donors, bills, topics, elections and news in one place', wide: true, body: h('div', { class: 'home' },
+  return { title: 'Politicians, donors, bills, issues, elections and news in one place', wide: true, body: h('div', { class: 'home' },
     h('section', { class: 'band hero' },
-      h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, topics, and news, ', h('s', null, 'scattered across the web'), ' aggregated in one platform and cross-referenced to reveal insights.'),
+      h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, issues, and news, ', h('s', null, 'scattered across the web'), ' aggregated in one platform and cross-referenced to reveal insights.'),
         h('p', null, 'We provide a methodology to analyze any government at any level. Brought to you by ', h('a', { href: '/about' }, 'Andrew Chen'), ', a candidate for Virginia State Senate. WatchThemBack is completely open-source and free. May we all live under the Sun!'),
         waits(h('ul', { class: 'opens' }, govs.map(govRow)))),
       map(states, govs)),
     demo?.examples ? h('section', { id: 'data', class: 'band data' }, h('div', { class: 'intro' },
-      h('header', null, h('h2', null, 'The WatchThemBack™ Report'), h('p', null, 'We identified four main subjects: politicians, donors, bills, and topics. The cross-product of these subjects produces the bulk of our analysis. We also scrape for news about politicians and donors. Together, we hope to make the activity of US politics blatantly clear. You should not need to be a journalist to understand insights from the available records.')), video(VIDEOS.demo)),
+      h('header', null, h('h2', null, 'The WatchThemBack™ Report'), h('p', null, 'We identified four main subjects: politicians, donors, bills, and issues. The cross-product of these subjects produces the bulk of our analysis. We also scrape for news about politicians and donors. Together, we hope to make the activity of US politics blatantly clear. You should not need to be a journalist to understand insights from the available records.')), video(VIDEOS.demo)),
       matrix(demo, demo.examples)) : null,
     band('method', 'The WatchThemBack™ Methodology', null,
       h('ol', { class: 'steps' }, METHOD.map(([heading, text], i) => h('li', null, stage(i), h('h3', null, heading), p(text))))),

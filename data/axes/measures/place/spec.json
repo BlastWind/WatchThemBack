@@ -1,0 +1,12 @@
+{
+ "name": "executive orders and ballot questions on the issues",
+ "prompt": "data/axes/measures/place/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 6,
+ "batch_size": 43,
+ "tools": "Read,Write",
+ "ext": "csv",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/measures/place"
+}

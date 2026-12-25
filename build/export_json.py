@@ -209,7 +209,7 @@ def api_topics(con, q):
         for b in topic_bills(con, t["id"]):
             t["bills"][b["end"]] += 1
             t["contested"][b["end"]] += b["id"] in hot
-    return {"subjects": [dict(s) for s in con.execute("SELECT id, name FROM subject WHERE id IN (SELECT subject_id FROM topic_subject) ORDER BY name")],
+    return {"subjects": [dict(s) for s in con.execute("SELECT id, name FROM subject ORDER BY name")],
             "topics": list(topics.values())}
 
 

@@ -1,0 +1,60 @@
+{
+ "name": "again-2026-12-24",
+ "date": "2026-12-24",
+ "input": "data/money/industry/again_2026-12-24/rate/input.csv",
+ "id": "id",
+ "show": [
+  "name",
+  "evidence"
+ ],
+ "prompt": "data/money/industry/again_2026-12-24/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 17,
+ "fields": {
+  "industry": [
+   "party-candidate",
+   "energy-utilities-environment",
+   "gambling",
+   "labour-unions",
+   "health",
+   "finance-insurance",
+   "real-estate",
+   "construction",
+   "law-lobbying",
+   "alcohol",
+   "tobacco-cannabis",
+   "technology-media",
+   "transport-automotive",
+   "defense-contracting",
+   "manufacturing",
+   "agriculture-food",
+   "retail-hospitality",
+   "business-professional",
+   "elections-representation",
+   "multi-issue",
+   "guns",
+   "public-safety-justice",
+   "unclear"
+  ],
+  "kind": [
+   "business",
+   "association",
+   "union",
+   "cause group",
+   "party or candidate group",
+   "government",
+   "other",
+   "unclear"
+  ]
+ },
+ "agree_on": [
+  "industry"
+ ],
+ "free": [
+  "what",
+  "source",
+  "quote"
+ ],
+ "out": "data/money/industry/again_2026-12-24/rate",
+ "tools": "Read,Write"
+}

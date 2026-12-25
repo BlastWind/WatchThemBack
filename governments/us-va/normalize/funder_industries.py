@@ -9,6 +9,8 @@ Then, in order of precedence (later wins):
   3. the user's rulings on the decision page of 2026-12-21 (ids ind_<funder_id>);
   4. the face-value labels (the user, 2026-12-22: what a group openly is, not who funds it; face_labels.py). A group judged
      again and not agreed on, or without a page that shows it, loses the label it had.
+  5. donors still without a label that the state's own register lists as a party's or a candidate's committee
+     (ninety_2026-12-24/registered.csv, face_labels.py registered): by rule, no rater.
 """
 import csv, json
 from pathlib import Path
@@ -64,10 +66,19 @@ def main():
                              "decided_by": "the user", "basis": "data/decide/2026-12-21/answers.json", "source": desc.get(fid, {}).get("r1_source", "")}
             elif k.startswith("ind_") and v.get("value") == "unclear":
                 tags.pop(k[4:], None)
-        for run in ("face_2026-12-22", "unlabelled_2026-12-22"):  # the second judges only what the first left without a label
+        for run in ("face_2026-12-22", "unlabelled_2026-12-22", "ninety_2026-12-24", "again_2026-12-24"):  # each later one judges only what those before left without a label
             if (D / run / "labels.csv").exists():
                 with open(D / run / "labels.csv", newline="", encoding="utf-8") as f:
                     tags = face_value(tags, list(csv.DictReader(f)), f"data/money/industry/{run}/labels.csv")
+        for r in csv.DictReader(open(D / "ninety_2026-12-24/registered.csv", newline="", encoding="utf-8")):
+            what = "A party's committee" if r["type"] == "party" else "An inaugural committee" if r["type"] == "inaugural" else "A candidate's committee"
+            tags.setdefault(r["funder_id"], {"funder_id": r["funder_id"], "industry": "party-candidate", "kind": "party or candidate group", "behind": f"{what}, registered with the state as {r['code']}",
+                                             "decided_by": "by rule: the state's register of committees", "basis": "data/money/industry/ninety_2026-12-24/registered.csv", "source": "https://cfreports.elections.virginia.gov/"})
+        left_open = {k[k.index("_") + 1:] for a in (W / "data/decide").glob("*/answers.json") for k, v in json.loads(a.read_text()).items() if k.startswith(("ind_", "face_")) and isinstance(v, dict) and v.get("value") == "unclear"}
+        for r in csv.DictReader(open(D / "declared_2026-12-24/declared.csv", newline="", encoding="utf-8")):  # last: only donors nothing above labelled, and never one the user left unclear
+            if r["funder_id"] not in left_open:
+                tags.setdefault(r["funder_id"], {"funder_id": r["funder_id"], "industry": r["industry"], "kind": "", "behind": "", "decided_by": "by rule: the business stated in the state's filings",
+                                                 "basis": "data/money/industry/declared_2026-12-24/declared.csv", "source": "https://cfreports.elections.virginia.gov/"})
         out = list(tags.values())
     out = folded(out, json.loads((W / "data/registry/industries.json").read_text())["industries"])
     with open(D / "assignments.csv", "w", newline="", encoding="utf-8") as f:

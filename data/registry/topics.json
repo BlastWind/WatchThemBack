@@ -111,6 +111,10 @@
   {
    "slug": "artificial-intelligence",
    "name": "Artificial intelligence"
+  },
+  {
+   "slug": "honors",
+   "name": "Honors and recognitions"
   }
  ],
  "topics": [
@@ -12740,6 +12744,1254 @@
    ],
    "source": "data/axes/broad_topics/drafts.csv",
    "added": "2026-12-23, the user took the agent's suggestion to add them all"
+  },
+  {
+   "id": "veterans-emergency-17",
+   "question": "What limits the state puts on businesses, gatherings and movement in an emergency",
+   "end_a": "Adds, extends or tightens a limit",
+   "end_b": "Eases or ends a limit, or undoes its penalties",
+   "subjects": [
+    "veterans-emergency",
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "elections-35",
+   "question": "Whether an election may be moved or postponed",
+   "end_a": "Moves an election, or lets one be moved",
+   "end_b": "Keeps the date fixed, or limits who may move it",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "environment-26",
+   "question": "What the state must plan or do about flooding, sea level rise and climate change",
+   "end_a": "Adds a plan, duty or commitment",
+   "end_b": "Removes a plan, duty or commitment",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "environment-27",
+   "question": "What the state must do to restore the Chesapeake Bay",
+   "end_a": "Adds or carries out a duty, plan or review",
+   "end_b": "Removes a duty or plan, or gives more time",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "environment-28",
+   "question": "How trash and recycling are collected and paid for",
+   "end_a": "Adds a service, a fee or money",
+   "end_b": "Ends or cuts a service, a fee or money",
+   "subjects": [
+    "environment",
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "behavioral-social-26",
+   "question": "How quickly and accurately the state handles claims for benefits",
+   "end_a": "Adds staff, a deadline, a target or a check",
+   "end_b": "Removes staff, a deadline, a target or a check",
+   "subjects": [
+    "behavioral-social",
+    "labor"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "state-government-32",
+   "question": "How quickly and openly the state handles permits and licenses",
+   "end_a": "Adds a deadline, tracking or a public report",
+   "end_b": "Removes a deadline, tracking or a public report",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "police-prisons-25",
+   "question": "What programs the state runs to prevent and solve violent and drug crime",
+   "end_a": "Starts, funds or widens one",
+   "end_b": "Ends, cuts or narrows one",
+   "subjects": [
+    "police-prisons",
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "k12-40",
+   "question": "Whether school boards are elected or appointed",
+   "end_a": "Elected by voters",
+   "end_b": "Appointed",
+   "subjects": [
+    "k12",
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "local-land-use-24",
+   "question": "How much public money goes to parks, public buildings and neighborhood projects",
+   "end_a": "Adds or widens money",
+   "end_b": "Reduces or narrows money",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/measures/decided.csv",
+   "added": "2026-12-24, by Claude: the user asked it to decide where the unplaced measures go and to make up issues as needed"
+  },
+  {
+   "id": "courts-civil-29",
+   "question": "How many steps a court must take before it decides a civil case",
+   "end_a": "Adds a notice, hearing, filing or finding",
+   "end_b": "Removes a notice, hearing, filing or finding",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "courts-civil-30",
+   "question": "How judges, clerks and magistrates are chosen, paid and assigned",
+   "end_a": "Adds positions, pay or requirements",
+   "end_b": "Reduces positions, pay or requirements",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "courts-civil-31",
+   "question": "What jurors are paid",
+   "end_a": "Raises pay",
+   "end_b": "Lowers pay",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "courts-civil-32",
+   "question": "How debts, liens and property claims are recorded and enforced",
+   "end_a": "Makes them easier to enforce",
+   "end_b": "Makes them harder to enforce, or protects more property",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "courts-civil-33",
+   "question": "Whether phones and other devices may be brought into a courthouse",
+   "end_a": "Allows them",
+   "end_b": "Limits or bans them",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "criminal-34",
+   "question": "Whether an offender may be given treatment or supervision in place of prison",
+   "end_a": "Allows it for more people",
+   "end_b": "Allows it for fewer people",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "criminal-35",
+   "question": "How young people are treated in the justice system",
+   "end_a": "Adds services, rights or limits on confinement",
+   "end_b": "Allows more confinement, or treats more as adults",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "criminal-36",
+   "question": "Where a criminal case may be tried",
+   "end_a": "Allows a trial in more places",
+   "end_b": "Allows a trial in fewer places",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "criminal-37",
+   "question": "What businesses and public places must do to raise awareness of human trafficking",
+   "end_a": "Adds training, a sign or a screening",
+   "end_b": "Removes training, a sign or a screening, or delays it",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "criminal-38",
+   "question": "What counts as obscene, and who may be given it",
+   "end_a": "Widens what is banned",
+   "end_b": "Narrows what is banned",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "criminal-39",
+   "question": "How local prosecutors and public defenders are staffed and paid",
+   "end_a": "Adds positions, pay or duties the state pays for",
+   "end_b": "Reduces positions, pay or duties the state pays for",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "family-09",
+   "question": "How much support a parent or former spouse must pay",
+   "end_a": "Requires more, or from more people",
+   "end_b": "Requires less, or from fewer people",
+   "subjects": [
+    "family"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "family-10",
+   "question": "How a parent's legal rights begin, pass to others or end",
+   "end_a": "Makes a change of parental rights easier",
+   "end_b": "Makes a change of parental rights harder",
+   "subjects": [
+    "family"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "family-11",
+   "question": "Who may marry, and who may perform a marriage",
+   "end_a": "Allows more people",
+   "end_b": "Allows fewer people",
+   "subjects": [
+    "family"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "family-12",
+   "question": "Who can get a protective order, and what it does",
+   "end_a": "Widens who qualifies, or what it covers",
+   "end_b": "Narrows who qualifies, or what it covers",
+   "subjects": [
+    "family"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "firearms-12",
+   "question": "Which weapons other than firearms a person may own or carry",
+   "end_a": "Allows more",
+   "end_b": "Limits more",
+   "subjects": [
+    "firearms"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "labor-20",
+   "question": "How a workers' compensation claim is made and disputed",
+   "end_a": "Adds a notice, step or right for the worker",
+   "end_b": "Removes a notice, step or right for the worker",
+   "subjects": [
+    "labor"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "labor-21",
+   "question": "What pay, pension and benefits public employees get",
+   "end_a": "Adds or widens them",
+   "end_b": "Reduces or narrows them",
+   "subjects": [
+    "labor"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "labor-22",
+   "question": "Whether employers must check that workers may legally work in the country",
+   "end_a": "Requires it, or of more employers",
+   "end_b": "Does not require it, or of fewer employers",
+   "subjects": [
+    "labor"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "labor-23",
+   "question": "What programs the state runs to help workers save for retirement and benefits",
+   "end_a": "Adds or widens a program",
+   "end_b": "Ends or narrows a program",
+   "subjects": [
+    "labor"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "state-government-33",
+   "question": "What powers a governor or an agency has to act alone",
+   "end_a": "Widens the power",
+   "end_b": "Limits the power, or adds a check",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "k12-41",
+   "question": "What student athletes may do, earn and be asked for",
+   "end_a": "Allows athletes more",
+   "end_b": "Limits athletes more",
+   "subjects": [
+    "k12",
+    "higher-ed"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "business-consumer-27",
+   "question": "How groups that ask the public for donations are regulated",
+   "end_a": "Adds a registration, fee, report or limit",
+   "end_b": "Removes a registration, fee, report or limit",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "civil-rights-19",
+   "question": "How the law defines sex and gender, and what follows from it",
+   "end_a": "Defines them by sex at birth, or limits care or access by it",
+   "end_b": "Recognizes gender identity, or widens care or access by it",
+   "subjects": [
+    "civil-rights"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "civil-rights-20",
+   "question": "Which tribes the state recognizes",
+   "end_a": "Recognizes a tribe, or keeps the work of recognition going",
+   "end_b": "Declines or ends recognition",
+   "subjects": [
+    "civil-rights"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "elections-36",
+   "question": "How candidates are nominated, listed and seated",
+   "end_a": "Adds a requirement or an earlier deadline",
+   "end_b": "Removes a requirement or allows more time",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "elections-37",
+   "question": "Whether presidential electors must vote for the candidate who won the state",
+   "end_a": "Requires it, or replaces an elector who does not",
+   "end_b": "Leaves electors free to choose",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "elections-38",
+   "question": "Whether the state constitution says that only citizens may vote",
+   "end_a": "Adds it",
+   "end_b": "Leaves it out or removes it",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-25",
+   "question": "When a person may enter, cross or change an easement over another's land",
+   "end_a": "Widens what they may do",
+   "end_b": "Limits what they may do",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-26",
+   "question": "When the state steps into a locality's finances",
+   "end_a": "Gives the state more power to step in",
+   "end_b": "Limits when the state may step in",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-27",
+   "question": "Whether a city may annex land from a county",
+   "end_a": "Allows it",
+   "end_b": "Bars or delays it",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-33",
+   "question": "What signs and advertising are allowed along highways",
+   "end_a": "Allows more, or lowers the fee",
+   "end_b": "Limits more, or raises the fee",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-34",
+   "question": "Who may use carpool lanes",
+   "end_a": "Allows more drivers",
+   "end_b": "Allows fewer drivers",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "health-care-31",
+   "question": "Who makes medical decisions for a person who cannot, and how wishes are recorded",
+   "end_a": "Lets more people decide, or makes wishes easier to record",
+   "end_b": "Limits who may decide, or adds a step",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "health-care-32",
+   "question": "Whether a health worker or facility may refuse care on grounds of conscience",
+   "end_a": "Protects refusing",
+   "end_b": "Limits refusing",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "health-care-33",
+   "question": "Which vaccines children must have",
+   "end_a": "Adds a vaccine",
+   "end_b": "Removes a vaccine",
+   "subjects": [
+    "health-care"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "agriculture-animals-22",
+   "question": "Whether the state constitution protects a right to farm or to choose one's food",
+   "end_a": "Adds the right",
+   "end_b": "Leaves it out or removes it",
+   "subjects": [
+    "agriculture-animals"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "higher-ed-16",
+   "question": "How public colleges may invest and spend their endowments",
+   "end_a": "Adds a limit or a duty",
+   "end_b": "Removes a limit or a duty",
+   "subjects": [
+    "higher-ed"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "higher-ed-17",
+   "question": "What a public college must do about support for groups named as terrorist",
+   "end_a": "Adds a duty or a penalty",
+   "end_b": "Removes a duty or a penalty",
+   "subjects": [
+    "higher-ed"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "taxes-36",
+   "question": "Whether the state taxes estates when a person dies",
+   "end_a": "Taxes them",
+   "end_b": "Does not tax them",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "energy-utilities-03",
+   "question": "What must be done before digging near buried utility lines",
+   "end_a": "Adds a duty or a penalty",
+   "end_b": "Removes a duty or a penalty",
+   "subjects": [
+    "energy-utilities"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "energy-utilities-04",
+   "question": "How much the state supports nuclear power",
+   "end_a": "Adds support, or eases approval",
+   "end_b": "Reduces support, or adds a limit",
+   "subjects": [
+    "energy-utilities"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "energy-utilities-05",
+   "question": "What the state's energy policy puts first",
+   "end_a": "Low cost and reliable supply",
+   "end_b": "Cutting emissions",
+   "subjects": [
+    "energy-utilities"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "environment-29",
+   "question": "How strictly dams are regulated",
+   "end_a": "Adds a duty, an inspection or a penalty",
+   "end_b": "Removes a duty, an inspection or a penalty",
+   "subjects": [
+    "environment"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "state-government-34",
+   "question": "How the state would take part in a convention to amend the U.S. Constitution",
+   "end_a": "Sets rules and limits for its delegates",
+   "end_b": "Leaves delegates free, or declines to take part",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "criminal-40",
+   "question": "Where property and money taken in a criminal case go",
+   "end_a": "More to police or prosecutors",
+   "end_b": "More back to owners, or to schools",
+   "subjects": [
+    "criminal"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "local-land-use-28",
+   "question": "Who may own or lease land near a military base",
+   "end_a": "Adds a limit",
+   "end_b": "Removes a limit",
+   "subjects": [
+    "local-land-use"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "transportation-35",
+   "question": "What aircraft owners pay to register",
+   "end_a": "Raises the fee, or covers more aircraft",
+   "end_b": "Lowers the fee, or exempts more aircraft",
+   "subjects": [
+    "transportation"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "veterans-emergency-18",
+   "question": "How the National Guard and state militia are run and disciplined",
+   "end_a": "Widens a commander's power, or who is covered",
+   "end_b": "Narrows a commander's power, or who is covered",
+   "subjects": [
+    "veterans-emergency"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "family-13",
+   "question": "When a premarital agreement is binding",
+   "end_a": "Makes it easier to enforce",
+   "end_b": "Adds a reason not to enforce it",
+   "subjects": [
+    "family"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "housing-24",
+   "question": "How a manufactured home becomes part of the land it stands on",
+   "end_a": "Makes it easier",
+   "end_b": "Makes it harder",
+   "subjects": [
+    "housing"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "taxes-37",
+   "question": "Which causes a taxpayer may give a tax refund to",
+   "end_a": "Adds a cause",
+   "end_b": "Removes a cause",
+   "subjects": [
+    "taxes"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "business-consumer-28",
+   "question": "How cash payments are handled now that pennies are no longer made",
+   "end_a": "Allows or sets rounding",
+   "end_b": "Requires the exact amount",
+   "subjects": [
+    "business-consumer"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "courts-civil-34",
+   "question": "How long a trust may last",
+   "end_a": "Allows longer",
+   "end_b": "Sets a shorter limit",
+   "subjects": [
+    "courts-civil"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "state-government-35",
+   "question": "How many members a public board needs in order to act",
+   "end_a": "Lowers the number",
+   "end_b": "Raises the number",
+   "subjects": [
+    "state-government"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "professions-15",
+   "question": "Which board oversees a licensed profession",
+   "end_a": "Moves it to another board",
+   "end_b": "Keeps it where it is",
+   "subjects": [
+    "professions"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "reproductive-09",
+   "question": "Whether fertility treatment is protected by law",
+   "end_a": "Protects it",
+   "end_b": "Limits it",
+   "subjects": [
+    "reproductive"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "elections-39",
+   "question": "How a campaign must keep its money",
+   "end_a": "Adds a rule",
+   "end_b": "Removes or eases a rule",
+   "subjects": [
+    "elections"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
+  },
+  {
+   "id": "police-prisons-26",
+   "question": "How killings by police are investigated",
+   "end_a": "Adds an investigation or review",
+   "end_b": "Limits an investigation or review",
+   "subjects": [
+    "police-prisons"
+   ],
+   "status": "draft",
+   "seen_in": [
+    {
+     "jurisdiction": "va",
+     "session": "2026"
+    }
+   ],
+   "source": "data/axes/unplaced/decided.csv",
+   "added": "2026-12-24, by Claude: issues for bills left unplaced; the user welcomes new ones as needed"
   }
  ]
 }

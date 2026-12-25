@@ -8,9 +8,9 @@ Given a government’s name, an agent follows these stages and ends with the sam
 
 How does each politician vote, who pays for their campaigns, and how do the two line up?
 
-- **Four things you can open:** Politician, Funder, Topic. A politician is anyone who holds or runs for an elected office, including people who lost. A bill is any measure that is voted on, including an ordinance.
+- **Four things you can open:** Politician, Funder, Issue. A politician is anyone who holds or runs for an elected office, including people who lost. A measure is anything decided by a vote or an order: a bill, a resolution, an ordinance, a ballot question or an executive order. All are filed the same way.
 - **Six things behind them:** Committee, Industry, Office, Election, Law, News.
-- **Shared by every government:** the topic list, the industry list, and the ids of people and funders. Someone seen in two governments is one entity.
+- **Shared by every government:** the issue list, the industry list, and the ids of people and funders. Someone seen in two governments is one entity.
 
 ## Stages
 
@@ -25,7 +25,7 @@ Each stage ends with a check. If the check fails, fix it before moving on.
 | 5 | People | Tie votes, elections and committees to one person | Nobody appears twice; every winner has a seat |
 | 6 | Money | Load gifts and payments, latest report version only | Report totals match; repeats are counted and explained |
 | 7 | Organisation names | Merge, relate or separate names of groups | No large donor is left under two names without a ruling |
-| 8 | Topics | Place each bill on a neutral question and one of its two ends | Two raters agree, or the split is settled |
+| 8 | Issues | Give each bill its subjects, and place it on a neutral question and one of its two ends | Two raters agree, or the split is settled |
 | 9 | Industry and research | Label groups, then fill in who they are and what they want | Every label and claim has an opened page behind it |
 | 10 | News and pictures | Tie articles, portraits and logos to the right entity | Each is checked against namesakes |
 | 11 | Build and test | Build pages, the Transparency page included, and run every test on a complete build | All tests pass; pages checked on desktop and phone |
@@ -145,14 +145,17 @@ Never merge on spelling alone if both are registered separately or one paid the 
 - Show ballot measure money on its own line.
 - Label a group by what it openly is. Show who funds it separately.
 
-## Topics
+## Issues
 
-1. Group the bills into subjects.
+1. Give every bill its subjects: what it is about, one or more. A bill on an issue takes the issue’s subjects; raters tag the others.
 2. Ask which questions the bills pull in opposite directions on. Write each as a neutral question with two named ends.
-3. Use an existing topic before proposing a new one. A local question can sit under a broader one, at most three levels deep.
+3. Use an existing issue before proposing a new one. A local question can sit under a broader one, at most three levels deep.
 4. Name each end by what changes in law, such as “requires” or “limits”. Never write “pro” or “anti”.
-5. Raters see only the topic list and the bill: no votes, sponsors or party.
-6. Keep one-sided topics. Mark side provisions, and never count them in a politician’s record.
+5. Raters see only the issue list and the bill: no votes, sponsors or party.
+6. Keep one-sided issues. Mark side provisions, and never count them in a politician’s record.
+7. Call a bill with no two ends routine, and say what kind. It has a subject but no issue, and counts in nobody’s record.
+8. Tag each new issue with its political axes when it is added, such as adding or removing rules on businesses. A bill takes the axes of every issue it is on, so it can have several or none.
+9. Show every bill of a subject: first by issue and end, then routine, then not placed yet.
 
 ## Judgments made by AI
 
@@ -172,38 +175,47 @@ A blank always says why: not recorded, not reachable, or not found by us.
 
 ## The Transparency page
 
-Every government gets a public Transparency page made from its questionnaire. It has two parts: the public record, and what we have built. A government that records almost nothing still gets one: who holds office, plus the list of what is missing.
+Every government gets a public Transparency page made from its questionnaire. It is one page: the site’s pages on top, and under them the data they are built from. A government that records almost nothing still gets one: who holds office, plus the list of what is missing.
 
 All governments share one design, built once in the shared code. It reads the answers and has no government’s name in it. A reader should see what is missing before reading a sentence.
 
-The first part, the public record:
+From top to bottom:
 
-1. **The verdict:** one sentence, with the number of records a voter needs and the number missing.
-2. **The map:** one tile for every item in step 2, in the questionnaire’s order. A gap is the loudest thing on the page: a filled tile with its name and status in words. A record we have is a quiet outline. Pointing at a tile shows its details beside the map; choosing it keeps them open.
-3. **The details of a gap, beside the map:** what you cannot find out, who holds the record, the one change that would fix it, and the evidence.
-4. **Whose gap it is:** the details say whether it is the government’s or ours. There is no second list of gaps below the map.
-5. **What we can show:** who holds office, then links to every view that works.
+1. **The pages:** a card for each page, drawn as a small browser window, with no heading or description, only how many items it requires, how many are missing and how many are partial. Choosing a card shows only its data.
+2. **Data required:** a row for every item in step 2, written once: whether we have it, a bar of the years, the source, and the pages that use it. Every row is one line and looks the same: the bar shows the years on the site and, dashed, the years the government has online, with one count beside it. The exact years, and what a partial record lacks, show on pointing and in the opened row: “We have”, “Requires scraping”, “Bots not allowed”, “Not added yet”, “We can’t find”, or “We have not looked”. Never write “We can’t find” for years nobody looked for. Questions that come down to one missing thing share one row: P6, M1 and M7 are “Shared IDs for people, donors, campaigns”. Under the source, the row says what stands in a program’s way: “Bots not allowed” when a site refuses AI readers or programs, “Requires scraping” when the record is public but only on many web pages or PDFs, with no bulk file. The label is red when that stops us from having any of the record in the years shown, and yellow when we have part of it. Pointing at the label says which part, and why. A record we did collect page by page has no label. What is missing comes first in its group. A row opens to what we found and what would fix it.
+3. **Labels we added:** a bill’s issue, a donor’s industry and what spending was for. These are our own work, not public record, so they are listed apart, are never counted with the data and are never a checklist question.
+4. **What belongs to no page:** the years published, the years we chose to load, and the terms of use.
 
-The second part, what we have built, comes from step 4 of the questionnaire. It lists every view by section: politicians, bills and topics, money web, and those not built yet. Each row says whether the view is built, which years are loaded beside which are published, and what is missing. Having the data is never shown as having the view.
+A page we cannot build is not shown as a page. What it lacks is a missing row, marked for the pages it would have fed: lobbying filings are missing from Money web and Issues. Never call something missing before anyone has looked for it. Step 4 of the questionnaire keeps the detail of every view.
+
+**The years are the same for every government.** The page measures every record from 2000 to now, and a reader can pick other years. Never start the scale at the first year a government happens to have: one with only 2026 online would look complete. Two questions are answered apart:
+
+- **Do we have this kind of record?** In the years shown: “Yes” only when every year is covered and nothing is lacking, “Partial” when some of it is, “Missing” when there is nothing we can read, or “Not yet” when the government has it online and we have not loaded it. “Not yet” is our gap, never the government’s.
+- **For how many of those years?** A count beside the bar, such as “15 of 27”, for this site. What the government has online shows as the dashed part of the bar. A short count never turns a record into “Missing”: only having none of the years does.
+
+What a “Partial” record lacks follows the years shown too. Write the years with it, and let the build count what can be counted, year by year. Reports that are not due yet are written this way: “most gifts of July to December 2026, which are not due until 15 January 2027”.
+
+Before writing the years a government has online, look for its older years too. A town or office that began after 2000 will need its own first year; add that when the first one comes.
 
 The page and the government’s questionnaire tab change together. Whoever builds a view or loads data updates both.
 
 Rules for the page:
 
-- Every tile says its status in words. Colour alone never carries it.
-- “Not recorded”, “not reachable” and “not found by us” each look different.
-- A record that is published but incomplete is marked as partial, never as complete.
-- A gap’s tile is never folded away, greyed out or moved to a footnote.
+- Every row says its status in words. Colour alone never carries it.
+- “Not recorded”, “behind a CAPTCHA” and “not found by us” are each said in words.
+- A record that is published but incomplete is marked “Partial”, never “Yes”.
+- A gap is never greyed out or moved to a footnote. On a phone the groups start folded, and each says how many of its rows are missing.
 - Wherever another page has a blank, the blank links to its gap here.
 - Every government uses the same order and the same words, so two pages can be compared.
-- Show the date each item was checked.
+- A source links to the official page that offers a file, never to the file itself, so a click never starts a download. The file’s own address goes in `SOURCES.md`.
+- Show the date the record was checked.
 
 ## When to stop and ask
 
 Ask once, in a batch, on the local decision page. State the default for anything left unanswered.
 
 - **After stage 2:** the office list and the questionnaire’s conclusion.
-- **After stage 8:** new topic names and the wording of their ends.
+- **After stage 8:** new issue names and the wording of their ends.
 - **Before stage 12 ends:** merges the rules cannot settle, held claims, and permission to publish.
 - **At any time:** creating an account, asking for an API key, contacting anyone, or changing the shared structure.
 

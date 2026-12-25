@@ -1,0 +1,30 @@
+{
+ "name": "ninety-2026-12-24",
+ "items": 400,
+ "agreed": 385,
+ "disagreed": 15,
+ "agreed_by_value": {
+  "unclear": 250,
+  "gambling": 5,
+  "multi-issue": 20,
+  "law-lobbying": 9,
+  "business-professional": 3,
+  "finance-insurance": 11,
+  "transport-automotive": 7,
+  "defense-contracting": 4,
+  "real-estate": 4,
+  "party-candidate": 20,
+  "labour-unions": 9,
+  "alcohol": 2,
+  "manufacturing": 5,
+  "energy-utilities-environment": 7,
+  "health": 8,
+  "construction": 3,
+  "agriculture-food": 3,
+  "technology-media": 10,
+  "retail-hospitality": 3,
+  "guns": 1,
+  "elections-representation": 1
+ },
+ "blind_test": {}
+}

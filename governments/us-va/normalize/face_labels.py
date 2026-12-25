@@ -10,6 +10,12 @@
 With `unlabelled` after the command, the same for a second run (data/money/industry/unlabelled_2026-12-22): every business or
 organisation in New Money with no label that gave LEAST_SHOWN or more (build/build_v3.py first; the user, 2026-12-22: "yup, label them").
 
+With `ninety`, a third run (data/money/industry/ninety_2026-12-24), so that labels cover 90% of the dollars organisations and committees gave to politicians
+(the user, 2026-12-24). `registered` first: registered.csv, the donors the state's own register lists as a party's or a candidate's committee, labelled by
+rule. `items ninety` then takes the largest NINETY donors still without a label. A name alone ("Friends of ...") is never enough for the rule.
+
+With `again`, the largest donors `ninety` left without a label (data/money/industry/again_2026-12-24), with searches Claude wrote for each (method/queries.txt).
+
 Judged again: labels that may have come from the payer (the rule until 2026-12-22), and the unlabelled organisations that
 give the most to committees other than candidates'. A label is applied when two raters who did not see each other or
 the old label agree, and one of them quotes a page we opened. Otherwise the group has no label.
@@ -25,11 +31,12 @@ import evidence as E  # noqa: E402
 from raters import read, write  # noqa: E402
 from verify import page_text, quote_found  # noqa: E402
 
-SECOND = "unlabelled" in sys.argv[2:]
-D = W / "data/money/industry" / ("unlabelled_2026-12-22" if SECOND else "face_2026-12-22")
+SECOND, THIRD, AGAIN = ("unlabelled" in sys.argv[2:], "ninety" in sys.argv[2:], "again" in sys.argv[2:])
+NINETY, TWICE = 400, 200_000  # donors judged; dollars above which a donor gets a second search
+D = W / "data/money/industry" / ("again_2026-12-24" if AGAIN else "ninety_2026-12-24" if THIRD else "unlabelled_2026-12-22" if SECOND else "face_2026-12-22")
 SPEC = {"kind": "funders", "out": str(D.relative_to(W)), "searches": f"{D.relative_to(W)}/searches.jsonl", "pages": "data/evidence/us-va/pages",
         "lead_pages": 3, "pages_per_search": 2, "skip": ["lis.virginia.gov", "policypalvirginia.com", "fairfaxgop.org"]}
-QUEUE = W / ("data/decide/2026-12-22-unlabelled/queues/1-unlabelled.json" if SECOND else "data/decide/2026-12-22/queues/5-face-labels.json")
+QUEUE = W / ("data/decide/2026-12-24-again/queues/1-unlabelled.json" if AGAIN else "data/decide/2026-12-24-ninety/queues/1-unlabelled.json" if THIRD else "data/decide/2026-12-22-unlabelled/queues/1-unlabelled.json" if SECOND else "data/decide/2026-12-22/queues/5-face-labels.json")
 LEAST_SHOWN = 25_000  # dollars given, ballot measures left out
 ISSUES = {"multi-issue", "environment-energy-policy", "energy-utilities-environment", "guns", "elections-representation", "public-safety-justice", "party-candidate"}
 PAYER = re.compile(r"\b(fund(ed|s)|paid for|bankroll\w*|financ(ed|ing) by|givers|donors are)\b", re.I)
@@ -86,7 +93,66 @@ def unlabelled():
     print(len(rows), "groups:", dict(Counter(r["why"] for r in rows)), "|", len(asked), "searches")
 
 
+def given(con):
+    """[(donor id, dollars to politicians, a name)] of every donor that is not a person, largest first."""
+    return con.execute("""SELECT g.funder_id, sum(g.amount), coalesce((SELECT name FROM network_node n WHERE n.funder_id = g.funder_id AND n.id = g.funder_id), (SELECT name FROM network_node n WHERE n.funder_id = g.funder_id), f.id)
+        FROM contribution g JOIN funder f ON f.id = g.funder_id WHERE f.kind <> 'individual' GROUP BY 1 ORDER BY 2 DESC""").fetchall()
+
+
+def register(con):
+    """{donor id: (code, type)} of donors that are committees with a registration number, when every one of theirs is a party's, a candidate's or an inaugural's."""
+    held = {}
+    for f, code, t in con.execute("SELECT funder_id, code, ctype FROM network_node WHERE kind = 'committee' AND code <> '' AND funder_id <> '' ORDER BY code"):
+        held.setdefault(f, []).append((code, t))
+    return {f: rows[-1] for f, rows in held.items() if {t for _, t in rows} <= {"party", "candidate", "inaugural"}}
+
+
+def registered():
+    con = sqlite3.connect(f"file:{W}/app/trackva.db?mode=ro", uri=True)
+    has, reg = {r["funder_id"] for r in read(W / "data/money/industry/assignments.csv") if not r["decided_by"].startswith("by rule")}, register(con)
+    rows = [{"funder_id": k, "name": n, "code": reg[k][0], "type": reg[k][1], "dollars": round(x)} for k, x, n in given(con) if k in reg and k not in has]
+    write(D / "registered.csv", ["funder_id", "name", "code", "type", "dollars"], rows)
+    print(len(rows), "labelled by the register,", sum(r["dollars"] for r in rows), "dollars")
+
+
+def ninety():
+    con = sqlite3.connect(f"file:{W}/app/trackva.db?mode=ro", uri=True)
+    has = {r["funder_id"] for f in ("assignments.csv", "ninety_2026-12-24/registered.csv") for r in read(W / "data/money/industry" / f)}
+    tried = {r["funder_id"] for f in ("described.csv", "face_2026-12-22/labels.csv", "unlabelled_2026-12-22/labels.csv") for r in read(W / "data/money/industry" / f)}
+    rows, asked = [], []
+    for k, x, n in [g for g in given(con) if g[0] not in has and g[0] not in NOT_A_GROUP][:NINETY]:
+        name = CUT.get(k) or n
+        full = spelled(name)
+        terms = "|".join(dict.fromkeys(t for t in (" ".join(WORDS.sub(" ", name).split()), full) if t))
+        rows.append({"id": k, "name": name, "what": "gave to campaigns in Virginia, 2012 to 2026", "terms": terms, "why": "tried before with no clear answer" if k in tried else "never judged"})
+        asked += [{"entity": k, "blank": "who", "query": q, "terms": terms} for q in (f"what is {full} Virginia political donor", f"{full} about")[:2 if x >= TWICE else 1]]
+    write(D / "items.csv", ["id", "name", "what", "terms", "why"], rows)
+    write(D / "work/queries.csv", E.QUERY_COLS, asked)
+    (D / "leads.json").write_text(json.dumps({r["id"]: {"urls": []} for r in rows}, indent=1))
+    print(len(rows), "groups:", dict(Counter(r["why"] for r in rows)), "|", len(asked), "searches")
+
+
+def again():
+    before = {r["funder_id"]: r for r in read(W / "data/money/industry/ninety_2026-12-24/items.csv") for r in [{**r, "funder_id": r["id"]}]}
+    other = {k: names for x in (D / "method/aliases.txt").read_text().splitlines() for k, *names in [x.split("|")]}  # the full or right spelling of a name filed short or misspelled
+    rows, asked = [], []
+    for line in (D / "method/queries.txt").read_text().splitlines():
+        k, *queries = line.split("|")
+        r = before[f"funder-{k}"]
+        r = {**r, "terms": "|".join(dict.fromkeys([*r["terms"].split("|"), *other.get(k, [])] if len(r["terms"]) > 5 else other.get(k, [r["terms"]])))}
+        rows.append({**r, "why": "no clear answer in ninety_2026-12-24"})
+        asked += [{"entity": r["id"], "blank": "who", "query": q, "terms": r["terms"]} for q in queries]
+    write(D / "items.csv", ["id", "name", "what", "terms", "why"], rows)
+    write(D / "work/queries.csv", E.QUERY_COLS, asked)
+    (D / "leads.json").write_text(json.dumps({r["id"]: {"urls": []} for r in rows}, indent=1))
+    print(len(rows), "groups |", len(asked), "searches")
+
+
 def items():
+    if AGAIN:
+        return again()
+    if THIRD:
+        return ninety()
     if SECOND:
         return unlabelled()
     con = sqlite3.connect(f"file:{W}/app/trackva.db?mode=ro", uri=True)
@@ -140,7 +206,7 @@ def urls():
 def evidence():
     run, rows = E.Run(SPEC, None), []
     for k, i in run.items.items():
-        ok = [u for u in pages(run, k) if run.index.get(u, {}).get("status") == "ok"]
+        ok = [u for u in pages(run, k) if page_text(u, run.index, W / SPEC["pages"])]  # a page read on another machine is in the index without its text
         mine = [u for u in ok if E.names_it({"title": page_text(u, run.index, W / SPEC["pages"]), "snippet": "", "url": u}, "|".join(run.terms(k)))][:5]
         seen = {r["url"]: r for x in run.by_entity[k] for r in x["results"] if r["url"] not in mine}
         text = "\n".join([f"NAME IN THE STATE'S FILINGS: {i['name']}", "", "### PAGES WE OPENED", *[E.show_page(run, u, run.terms(k), 5000) for u in mine], "",
@@ -216,4 +282,4 @@ assert fate({"r1_industry": "guns", "r2_industry": "guns"}, None) == "no page" a
 assert fate({"r1_industry": "unclear", "r2_industry": "unclear"}, None) == "unclear" and fate({"r1_industry": "guns", "r2_industry": "guns"}, ("u", "q")) == "applied"
 
 if __name__ == "__main__":
-    {"items": items, "urls": urls, "evidence": evidence, "apply": apply}[sys.argv[1]]()
+    {"registered": registered, "items": items, "urls": urls, "evidence": evidence, "apply": apply}[sys.argv[1]]()

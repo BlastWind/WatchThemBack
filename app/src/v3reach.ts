@@ -4,15 +4,18 @@ import { billName, billRow, box, cap, db, entry, ENOUGH, facts, filterBox, fold,
   type BillRow, type Body, type Dir, type Kid, type Member, type View } from './v3lib.js';
 import { billsOn, SIDES, toward, votesToward, type BillKey, type FinalVotesDTO, type Placed, type Side } from './v3sums.js';
 
-type DirectionsDTO = Record<string, Placed[]>;
+export type DirectionsDTO = Record<string, Placed[]>;
 interface LawsDTO { total: number; titles: [number: string, name: string][]; sections: SectionDTO[] }
 type SectionDTO = [section: string, heading: string, title: number, chapter: string, url: string, bills: BillKey[]];
 
-// ---- directions ----
-const sideOf = (d: Dir, s: Side): string => s === 1 ? d.side_1 : d.side_2;
-/** The page of a direction, or of one member's votes on it. */
-export const directionHref = (d: Dir, m?: Member): string => govHref('direction/' + d.id + (m ? '/' + encodeURIComponent(m.id) : ''));
-const placements = (): Promise<DirectionsDTO> => get<DirectionsDTO>('v3-directions');
+// ---- political axes ("directions" in the code and the data) ----
+export const sideOf = (d: Dir, s: Side): string => s === 1 ? d.side_1 : d.side_2;
+export const BY_AXIS = 'axes';
+const AXES: [text: string, href: string][] = [['Issues', govHref('issues')], ['Political axes', govHref('issues/' + BY_AXIS)]];
+/** An axis on the Issues page, or one member's votes on it. */
+export const directionHref = (d: Dir, m?: Member): string => govHref(m ? 'axis/' + d.id + '/' + encodeURIComponent(m.id) : 'issues/' + BY_AXIS + '-' + d.id);
+export const standsHref = (d: Dir): string => govHref('axis/' + d.id);
+export const placements = (): Promise<DirectionsDTO> => get<DirectionsDTO>('v3-directions');
 const rowsOf = (keys: Iterable<BillKey>): BillRow[] => [...keys].map(k => db.bill.get(k)).filter((b): b is BillRow => !!b);
 type Tag = { d: Dir; side: Side };
 const tag = ({ d, side }: Tag): HTMLElement => label(cap(sideOf(d, side)), directionHref(d));
@@ -31,29 +34,27 @@ function byChamber(heading: Kid, draw: (body: Body) => Kid): HTMLElement {
 }
 const middle = (i: number, body: Body, party: string): number => median(shares(i, m => m.body === body && m.party === party));
 
-export async function directionsView(): Promise<View> {
-  const all = await placements(), rows = db.site.directions.map((d, i) => ({ d, i, topics: (all[d.id] || []).length, bills: SIDES.reduce((a, s) => a + billsOn(all[d.id] || [], s).size, 0) })).sort((a, b) => b.bills - a.bills);
+/** Every axis as a track, with the median of each party on it. */
+export function axesOverview(all: DirectionsDTO): HTMLElement {
+  const rows = db.site.directions.map((d, i) => ({ d, i, topics: (all[d.id] || []).length, bills: SIDES.reduce((a, s) => a + billsOn(all[d.id] || [], s).size, 0) })).sort((a, b) => b.bills - a.bills);
   const row = (body: Body) => ({ d, i, topics, bills }: typeof rows[number]): HTMLElement => {
     const [D, R] = ['D', 'R'].map(p => middle(i, body, p));
-    return h('li', null, h('span', { class: 'line' }, link(directionHref(d), h('b', null, d.name)), h('small', null, facts(plural(topics, 'topic'), plural(bills, 'bill')))),
+    return h('li', null, h('span', { class: 'line' }, link(directionHref(d), h('b', null, d.name)), h('small', null, facts(plural(topics, 'issue'), plural(bills, 'bill')))),
       db.usable[i] ? track('Median Democrat ' + pct(D) + ' toward ' + d.side_1 + ', median Republican ' + pct(R), [['tick pD', D], ['tick pR', R]], d)
-        : [h('span', { class: 'track' }), h('span', { class: 'poles' }, h('small', null, d.side_2), h('small', null, d.side_1)), h('small', null, bills ? 'Too few votes to place the parties.' : 'No bill moves in this direction yet.')]);
+        : [h('span', { class: 'track' }), h('span', { class: 'poles' }, h('small', null, d.side_2), h('small', null, d.side_1)), h('small', null, bills ? 'Too few votes to place the parties.' : 'No bill is on this axis yet.')]);
   };
-  return { title: 'Directions', body: [
-    pageHead('Directions', 'A more abstract, political theory-oriented categorization of bills.'),
-    byChamber('Where the parties stand', body => [h('p', { class: 'sub' }, 'The ticks are the median ', h('i', { class: 'key tick pD' }), 'Democrat and the median ', h('i', { class: 'key tick pR' }), 'Republican in the ' + body + '.'), h('ul', { class: 'leanings two' }, rows.map(row(body)))]),
-    sourceVotes(), sourceTopics()] };
+  return byChamber('Where the parties stand', body => [h('p', { class: 'sub' }, 'The ticks are the median ', h('i', { class: 'key tick pD' }), 'Democrat and the median ', h('i', { class: 'key tick pR' }), 'Republican in the ' + body + '.'), h('ul', { class: 'leanings two' }, rows.map(row(body)))]);
 }
 
 export async function directionView(id: string, member: string): Promise<View> {
   const i = db.site.directions.findIndex(d => d.id === id), d = db.site.directions[i], m = db.member.get(member);
   if (!d || (member && !m)) throw new Error('no direction ' + id);
   const placed = (await placements())[id] || [];
-  return m ? memberOn(d, i, placed, m) : wholeDirection(d, i, placed);
+  return m ? memberOn(d, i, placed, m) : wholeDirection(d, i);
 }
 /** Every bill that moves in a direction, latest first, each marked with its side. The arrows point as on the track: side 2 left, side 1 right. */
-function billsIn(d: Dir, placed: Placed[]): HTMLElement {
-  const on = { 1: billsOn(placed, 1), 2: billsOn(placed, 2) }, el = h('div', { class: 'swap' }), all = db.bills.filter(b => on[1].has(b[0]) || on[2].has(b[0]));
+export function billsIn(d: Dir, placed: Placed[], from: BillRow[]): HTMLElement {
+  const on = { 1: billsOn(placed, 1), 2: billsOn(placed, 2) }, el = h('div', { class: 'swap' }), all = from.filter(b => on[1].has(b[0]) || on[2].has(b[0]));
   const lean = (s: Side): HTMLElement => h('span', { class: 'label lean' }, s === 1 ? [cap(d.side_1), ' →'] : ['← ', cap(d.side_2)]);
   const show = (pick: string): void => {
     const rows = all.filter(b => !pick || on[Number(pick) as Side].has(b[0])).map(b => billRow(b, true, lean(on[1].has(b[0]) ? 1 : 2)));
@@ -63,19 +64,12 @@ function billsIn(d: Dir, placed: Placed[]): HTMLElement {
   show('');
   return el;
 }
-function wholeDirection(d: Dir, i: number, placed: Placed[]): View {
-  const rows = placed.filter(p => p[2].length + p[3].length).map(p => {
-    const t = db.topic.get(p[0])!, inside = h('div', { class: 'tbills' });
-    const fill = (): void => { if (!inside.childNodes.length) inside.append(h('p', null, link(topicHref(t.id), 'See where each member stands on this topic')), ...SIDES.filter(s => toward(p, s).length).flatMap(s => [
-      h('p', { class: 'toward' }, h('b', null, cap(sideOf(d, s))), h('small', null, cap(s === p[1] ? t.end_a : t.end_b))), h('ul', { class: 'list' }, fold(rowsOf(toward(p, s)).map(b => billRow(b, false)), 10, 'bills'))])); };
-    return h('details', { class: 'trow', ontoggle: fill }, h('summary', null, h('span', null, h('b', null, t.question), h('small', null, facts(...SIDES.map(s => toward(p, s).length ? cap(sideOf(d, s)) + ': ' + num(toward(p, s).length) : null)))), h('span', { class: 'count' }, plural(p[2].length + p[3].length, 'bill'))), inside);
-  });
+/** Where each member stands on an axis. Its issues and bills are on the Issues page. */
+function wholeDirection(d: Dir, i: number): View {
   return { title: d.name, body: [
-    pageHead(d.name, 'Each bill leans the way its topic does; none was judged alone.', ['Directions', govHref('directions')], [d.name]),
-    rows.length ? billsIn(d, placed) : h('p', { class: 'blank' }, 'No bill moves in this direction yet.'),
+    pageHead(d.name, [link(directionHref(d), 'See its issues and bills')], ...AXES, [d.name]),
     byChamber('Where each member stands', body => spectrum(db.site.members.filter(m => m.body === body && m.dirs[i][0] + m.dirs[i][1] >= ENOUGH).map(m => { const v = share(m, i)!, n = m.dirs[i][0] + m.dirs[i][1]; return { m, at: v, note: pct(Math.max(v, 1 - v)) + ' of ' + n + ' votes toward: ' + sideOf(d, v >= 0.5 ? 1 : 2), href: directionHref(d, m) }; }),
       [cap(d.side_2), 'Split', cap(d.side_1)], 'Members with at least ' + ENOUGH + ' final votes here. Pick one to see those votes.', 'No ' + body + ' member has ' + ENOUGH + ' final votes here.')),
-    rows.length ? box([h('b', null, 'By topic ', h('span', { class: 'count' }, rows.length)), filterBox('Find a topic', () => rows)], h('div', { class: 'trows' }, fold(rows, 12, 'topics'))) : null,
     sourceVotes(), sourceTopics()] };
 }
 /** The bills behind one member's dot. */
@@ -86,14 +80,14 @@ async function memberOn(d: Dir, i: number, placed: Placed[], m: Member): Promise
     const rows = cast[s].map(({ bill, yes, side }) => ({ b: db.bill.get(bill), yes, side })).filter((x): x is typeof x & { b: BillRow } => !!x.b).map(({ b, yes, side }) => { const t = db.topic.get(via.get(b[0])!);
       return h('li', null, h('p', null, label('Voted ' + (yes ? 'yes' : 'no'), undefined, yes ? 'yes' : 'no'), ' ', yes ? null : [label('Bill: ' + sideOf(d, side)), ' '], link(billHref(b[0]), h('b', null, billName(b[0]))), ' ', b[2]),
         t ? h('small', null, link(topicHref(t.id), t.question)) : null); });
-    list.replaceChildren(box([seg('Votes toward', SIDES.map(x => [String(x), cap(sideOf(d, x)) + ' ' + num(cast[x].length)]), String(s), v => show(Number(v) as Side)), filterBox('Find a bill or topic', () => rows)],
+    list.replaceChildren(box([seg('Votes toward', SIDES.map(x => [String(x), cap(sideOf(d, x)) + ' ' + num(cast[x].length)]), String(s), v => show(Number(v) as Side)), filterBox('Find a bill or issue', () => rows)],
       rows.length ? h('ul', { class: 'list' }, fold(rows, 20, 'votes')) : h('p', { class: 'sub' }, 'No vote toward this side.')));
   };
   const v = share(m, i), most: Side = cast[2].length > cast[1].length ? 2 : 1, all = cast[1].length + cast[2].length;
   show(most);
   const marks = ['D', 'R'].map((p): [string, number] => ['tick p' + p, middle(i, m.body, p)]);
   return { title: m.name + ', ' + d.name.toLowerCase(), body: [
-    pageHead(d.name, all ? ['How ', link(memberHref(m), title(m)), ' voted. A no on a bill counts toward the opposite side.'] : [link(memberHref(m), title(m)), ' has no final vote here.'], ['Directions', govHref('directions')], [d.name, directionHref(d)], [m.name]),
+    pageHead(d.name, all ? ['How ', link(memberHref(m), title(m)), ' voted. A no on a bill counts toward the opposite side.'] : [link(memberHref(m), title(m)), ' has no final vote here.'], ...AXES, [d.name, directionHref(d)], [m.name]),
     v == null ? null : box(null, leanKey(m), h('div', { class: 'leanings' }, track(pct(v) + ' toward ' + d.side_1, [...(db.usable[i] ? marks : []), ['at', v]], d))),
     all ? list : null, sourceVotes(), sourceTopics()] };
 }
@@ -115,8 +109,8 @@ export async function lawsView(open: string): Promise<View> {
   };
   find();
   return { title: 'Laws', body: [
-    pageHead('Laws', num(d.sections.length) + ' of the ' + num(d.total) + ' sections of ' + db.meta.names.law + ' were changed by a bill we list. Open a section to see which.'),
-    late.length ? h('p', { class: 'sub' }, 'Laws of the ' + late.map(([, name]) => name).join(' and the ') + ' are not here yet: ' + db.meta.names.law + ' online does not cite them so far.') : null,
+    pageHead('Laws', num(d.sections.length) + ' of the ' + num(d.total) + ' sections of ' + db.meta.names.law + ' were changed by a bill we list.'
+      + (late.length ? ' Laws of the ' + late.map(([, name]) => name).join(' and the ') + ' are not here yet: ' + db.meta.names.law + ' online does not cite them so far.' : '')),
     h('label', { class: 'filter lawfind' }, icon('search'), h('span', { class: 'hide' }, 'Find a section'), h('input', { type: 'search', placeholder: 'Find a section by number or word', oninput: find })), list] };
 }
 export async function lawView(section: string): Promise<View> {

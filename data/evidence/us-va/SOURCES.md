@@ -10,3 +10,5 @@
 - The deeper-browsing trial, 2026-12-22: the addresses, dates and answers are in `deeper_trial/pages/index.csv` (new pages) and
   `deeper_trial/pages_links/index.csv` (pages opened a second time for their links), under the same rules.
 - Joining names, 2026-12-22 (`data/money/join_names/`): 73 searches in its `searches.jsonl`, pages in `pages/index.csv`, same rules.
+- Industry labels, 2026-12-24 (`data/money/industry/ninety_2026-12-24/` and `again_2026-12-24/`): each run's searches are in its `searches.jsonl`. Every page opened, new sites
+  included, is in `pages/index.csv` with its address, date and status, under the same rules; sites whose robots.txt refused us were not read.

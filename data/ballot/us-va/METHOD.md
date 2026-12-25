@@ -27,3 +27,7 @@
 - `disagreements.csv` lists the 41 the user may want to rule on, the real differences first. Unanswered ones stay as they are in `committees.csv`.
 
 **Dollars:** the last amendment of each report, Schedule A, with a gift that appears in both a large-gift report and a regular report counted once.
+
+## Local campaign groups and their questions (2026-12-24)
+
+`raters/local_groups.py`, `local_match/`. Of the 79 groups on local questions, the 24 that filed in or after August 2023 were put to two raters beside our 97 local questions. They agreed on all 24: 23 groups matched, two of them to two questions each, over 15 questions. Greene Water Authority (Greene County, 2025) matched none: the results site shows no such question. The other 55 filed only before our first local question. A group on two questions shows its whole money on both. No person has checked the matches: `local_match/handcheck.csv`.

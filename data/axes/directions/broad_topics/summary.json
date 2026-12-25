@@ -1,0 +1,23 @@
+{
+ "topics": 165,
+ "judged_by_both": 162,
+ "agreed": 138,
+ "not_agreed": 45,
+ "opposite_sides": 0,
+ "topics_with_an_agreed_tag": 127,
+ "by_direction": {
+  "D03": 35,
+  "D01": 26,
+  "D06": 16,
+  "D02": 13,
+  "D07": 9,
+  "D10": 9,
+  "D09": 8,
+  "D04": 7,
+  "D08": 6,
+  "D15": 4,
+  "D13": 2,
+  "D11": 2,
+  "D16": 1
+ }
+}

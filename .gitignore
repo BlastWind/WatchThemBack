@@ -55,3 +55,9 @@ data/samples/14_lis_sessions/*/
 data/axes/all_sessions/work/
 # Budget request pages and PDFs (governments/us-va/fetch/budget_fetch.py).
 data/samples/15_budget_requests/raw/
+# Raw web search results from the donor label runs: snippets carry street addresses and phone numbers.
+data/money/industry/again_2026-12-24/searches.jsonl
+data/money/industry/ninety_2026-12-24/searches.jsonl
+# Local tools and downloads
+/.claude/
+/Claude.dmg

@@ -4,6 +4,7 @@
 // ---- DOM: every string reaches the page as a text node, never as markup ----
 import { slot, type PackIndexDTO } from './v3pack.js';
 import { countAt, prefs } from './v3settings.js';
+import { yearsPicked } from './v3people.js';
 export type Kid = Node | string | number | null | false | undefined | Kid[];
 export type Attrs = Record<string, unknown> | null;
 export const flat = (k: Kid): (Node | string)[] => Array.isArray(k) ? k.flatMap(flat) : k == null || k === false ? [] : [typeof k === 'number' ? String(k) : k];
@@ -36,9 +37,11 @@ export interface Meta { session: string; retrieved: string; source_name: string;
 /** What this government calls things, and where its records are (governments/<id>/names.json). The shared views name nothing themselves. */
 export interface NamesDTO { place: string; legislature: string; bills_site: string; law: string; elections_office: string; results_from: string; money: { name: string; gifts: string; payments: string; report: string }; budget: { name: string; url: string }; news: { since: string; outlets: string[] } }
 export type BillRow = [key: string, number: string, title: string, outcome: string | null, patronId: string | null, patronName: string | null,
-  topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string, session: string, /** The committee it was first sent to, or ''. */ committee: string, /** What kind of routine business it is, '' if not settled, null if it is not routine. */ routine: string | null];
+  topics: string[], house: [number, number] | null, senate: [number, number] | null, introduced: string, session: string, /** The committee it was first sent to, or ''. */ committee: string, /** What kind of routine business it is, '' if not settled, null if it is not routine. */ routine: string | null, /** The end it moves toward on each of its topics, in their order: A, B, or m for both. */ ends: string, /** Its own subjects, if it is on no topic. */ subjects: string[],
+  /** The rest are only on a row of v3-measures.json: what it is, its page (ours, or an address), a note for the right edge, and the money raised for yes and for no. */ kind?: 'honor' | 'ballot' | 'order', href?: string, note?: string, raised?: [yes: number, no: number] | null];
+export interface MeasuresDTO { rows: BillRow[]; axes: Record<string, [topic: string, endA: 1 | 2, one: string[], two: string[]][]> }
 export interface Roll { body: Body; stage: string; date: string; yeas: number; nays: number; url: string; committee: string; /** The count the record prints, when its list of names is one short. */ printed?: [number, number]; votes: Record<'Y' | 'N' | 'O', string[]>; by_party: Split }
-export interface BillPage { number: string; title: string; lis_url: string; summary: string; summary_kind: string; introduced: string; patron: { id: string | null; name: string } | null;
+export interface BillPage { number: string; subjects: string[]; title: string; lis_url: string; summary: string; summary_kind: string; introduced: string; patron: { id: string | null; name: string } | null;
   outcome: { outcome: string; chamber: string; place: string; date: string; line: string } | null; topics: { id: string; end: string; reason: string; basis: string; centrality: 'main' | 'secondary' }[];
   history: [date: string, chamber: string, text: string, roll: string][]; rolls: Record<string, Roll>; referred: string[]; session: string; routine: string | null; patrons: [member: string, role: string][];
   laws?: [section: string, heading: string, url: string][] | null;
@@ -96,6 +99,8 @@ export function load(gov: string): Promise<void> {
 /** The larger lists, each downloaded by the pages that need it (NEEDS in v3.ts) and by the search box. */
 export async function loadTopics(): Promise<void> { const gov = here.gov, topics = await get<Topics>('topics'); if (here.gov === gov) Object.assign(db, { topics, topic: new Map(topics.topics.map(t => [t.id, t])) }); }
 export async function loadFunders(): Promise<void> { const gov = here.gov, funders = await get<FunderRow[]>('v3-funders'); if (here.gov === gov) Object.assign(db, { funders }); }
+/** What is listed beside the bills. None when this government has no such file. */
+export const measures = (): Promise<MeasuresDTO> => get<MeasuresDTO>('v3-measures').catch(() => ({ rows: [], axes: {} }));
 export async function loadBills(): Promise<void> { const gov = here.gov, [bills] = await Promise.all([get<BillRow[]>('v3-bills'), loadTopics()]); if (here.gov === gov) Object.assign(db, { bills, bill: new Map(bills.map(b => [b[0], b])) }); }
 
 // ---- words and numbers ----
@@ -121,11 +126,11 @@ export const share = (m: Member, d: number): number | null => { const [a, b] = m
 export const shares = (d: number, keep: (m: Member) => boolean): number[] => db.site.members.filter(keep).map(m => share(m, d)).filter((v): v is number => v != null);
 
 // ---- addresses ----
-/** An address inside the government in view: govHref('topics') is '/us-va/topics'. */
+/** An address inside the government in view: govHref('issues') is '/us-va/issues'. */
 export const govHref = (path = ''): string => '/' + here.gov + (path ? '/' + path : '');
-export const memberHref = (m: { id: string }): string => govHref('member/' + encodeURIComponent(m.id));
-export const topicHref = (id: string): string => govHref('topic/' + encodeURIComponent(id));
-export const funderHref = (id: string): string => govHref('funder/' + encodeURIComponent(id));
+export const memberHref = (m: { id: string }): string => govHref('politician/' + encodeURIComponent(m.id));
+export const topicHref = (id: string): string => govHref('issue/' + encodeURIComponent(id));
+export const funderHref = (id: string): string => govHref('donor/' + encodeURIComponent(id));
 export const politicianHref = (id: string): string => govHref('politician/' + encodeURIComponent(id));
 /** The money web, with one name chosen: a donor, a member, a politician or a network node. */
 export const moneyHref = (id = ''): string => govHref(id && 'money/' + encodeURIComponent(id));
@@ -152,8 +157,19 @@ const ICONS: Record<string, string> = {
   next: 'm5.5 3.5 4.5 4.5-4.5 4.5 1 1L12 8 6.5 2.5l-1 1Z',
   chevron: 'm3.5 5.5 4.5 4.5 4.5-4.5 1 1L8 12 2.5 6.5l1-1Z',
   search: 'M7 2.5a4.5 4.5 0 0 1 3.6 7.2l3 3-1 1-3-3A4.5 4.5 0 1 1 7 2.5Zm0 1.4a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Z',
+  // The four links on About us, from Bootstrap Icons (MIT, github.com/twbs/icons).
+  website: 'M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855A8 8 0 0 0 5.145 4H7.5zM4.09 4a9.3 9.3 0 0 1 .64-1.539 7 7 0 0 1 .597-.933A7.03 7.03 0 0 0 2.255 4zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a7 7 0 0 0-.656 2.5zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5zM8.5 5v2.5h2.99a12.5 12.5 0 0 0-.337-2.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5zM5.145 12q.208.58.468 1.068c.552 1.035 1.218 1.65 1.887 1.855V12zm.182 2.472a7 7 0 0 1-.597-.933A9.3 9.3 0 0 1 4.09 12H2.255a7 7 0 0 0 3.072 2.472M3.82 11a13.7 13.7 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5zm6.853 3.472A7 7 0 0 0 13.745 12H11.91a9.3 9.3 0 0 1-.64 1.539 7 7 0 0 1-.597.933M8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855q.26-.487.468-1.068zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.7 13.7 0 0 1-.312 2.5m2.802-3.5a7 7 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7 7 0 0 0-3.072-2.472c.218.284.418.598.597.933M10.855 4a8 8 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4z',
+  x: 'M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z',
+  instagram: 'M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334',
+  facebook: 'M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951',
 };
 export const icon = (name: string): SVGElement => s('svg', { class: 'ic', viewBox: '0 0 16 16', 'aria-hidden': 'true' }, s('path', { d: ICONS[name], 'fill-rule': 'evenodd' }));
+/** Two lists of years, and a button back to the usual ones. `picked` is null while those are shown; `set` also gets the id of the control to focus once the page is redrawn. */
+export function yearRange(years: string[], picked: [string, string] | null, usual: [string, string], back: string, set: (picked: [string, string] | null, focus: string) => void): HTMLElement {
+  const shown = picked || usual, ids = ['year-from', 'year-to'] as const;
+  const end = (i: 0 | 1): HTMLElement => h('span', { class: 'nend' }, h('span', { class: 'npick' }, h('select', { id: ids[i], 'aria-label': i ? 'Last year' : 'First year', onchange: (e: Event) => { const now: [string, string] = [...shown]; now[i] = (e.target as HTMLSelectElement).value; set(yearsPicked(now[0], now[1], !!i, usual), ids[i]); } }, years.map(y => h('option', { value: y, selected: y === shown[i] }, y))), icon('chevron')));
+  return h('div', { class: 'nsize nwhen years', role: 'group', 'aria-label': 'Years shown' }, end(0), h('span', null, 'to'), end(1), picked ? h('button', { type: 'button', class: 'btn', onclick: () => set(null, ids[0]) }, back) : null);
+}
 
 // ---- members ----
 export const title = (m: Member): string => (m.body === 'House' ? 'Del. ' : 'Sen. ') + m.name;
@@ -247,28 +263,30 @@ export function spectrum(placed: { m: Member; at: number; note: string; href?: s
 }
 
 // ---- bills ----
-const TONE: Record<string, string> = { 'became law': 'done', 'agreed to': 'done', vetoed: 'fail', 'died without a final vote': 'fail', 'defeated on the floor': 'fail', 'died in committee': 'fail', 'died in conference': 'fail' };
+const TONE: Record<string, string> = { 'became law': 'done', 'agreed to': 'done', 'approved by voters': 'done', signed: 'done', 'rejected by voters': 'fail', 'approved by voters, then struck down in court': 'fail', vetoed: 'fail', 'died without a final vote': 'fail', 'defeated on the floor': 'fail', 'died in committee': 'fail', 'died in conference': 'fail' };
 export const tone = (outcome: string | null): string => outcome ? TONE[outcome] || 'muted' : 'muted';
 export const statePill = (outcome: string | null): HTMLElement => h('span', { class: 'state ' + tone(outcome) }, icon(tone(outcome)), cap(outcome || 'no outcome found'));
 export const label = (text: Kid, href?: string, cls = ''): HTMLElement => h(href ? 'a' : 'span', { class: 'label ' + cls, href }, text);
 /** One bill as a row of a list, in the manner of an issue list. `tagged`: name its topics, for lists that are not already under one. */
 /** Routine business: bills with no two ends. A label, never a topic. The kinds are the raters' words, for every government. */
 const ROUTINE: Record<string, string> = { study: 'orders a study or report', honor: 'names, honors or marks a day', appointment: 'elects a judge or confirms an official', procedure: 'the legislature\'s own rules and schedule', budget: 'the budget or bonds',
-  charter: 'one place\'s charter or boundary', 'one-person': 'a claim or relief for one person or body', wording: 'changes wording only', statement: 'states a view, or asks Congress to act', '': 'kind not settled' };
+  charter: 'one place\'s charter or boundary', 'one-person': 'a claim or relief for one person or body', wording: 'changes wording only', emergency: 'declares, extends or ends an emergency', duties: 'moves an office or a duty within the government', statement: 'states a view, or asks Congress to act', '': 'kind not settled' };
 export const routineName = (kind: string): string => 'Routine: ' + ROUTINE[kind];
-export const ROUTINE_ID = 'routine', routineHref = (): string => govHref('topics/' + ROUTINE_ID);
+export const ROUTINE_ID = 'routine', routineHref = (): string => govHref('issues/' + ROUTINE_ID);
 /** Each kind as a card the Topics page can list bills under. */
-export const routineCards: TopicCard[] = Object.keys(ROUTINE).map(k => ({ id: ROUTINE_ID + '-' + k, question: routineName(k), end_a: '', end_b: '', subject_ids: [ROUTINE_ID], parent_id: null, bills: {}, contested: {} }));
+export const routineCards: TopicCard[] = Object.keys(ROUTINE).map(k => ({ id: ROUTINE_ID + '-' + k, question: cap(ROUTINE[k]), end_a: '', end_b: '', subject_ids: [ROUTINE_ID], parent_id: null, bills: {}, contested: {} }));
+/** A subject by its id, as a label that leads to its bills. */
+export const subjectLabel = (id: string): HTMLElement => label(db.topics.subjects.find(s => s.id === id)?.name || id, govHref('issues/' + encodeURIComponent(id)));
 export function billRow(b: BillRow, tagged = true, lead: Kid = null): HTMLElement {
   const patron = b[4] ? db.member.get(b[4]) : null, topics = b[6].map(id => db.topic.get(id)).filter((t): t is TopicCard => !!t);
-  return h('li', { class: 'brow', 'data-text': b[0] + ' ' + billName(b[0]) + ' ' + b[2] + ' ' + (b[5] || '') },
+  return h('li', { class: 'brow', 'data-text': b[0] + ' ' + b[1] + ' ' + billName(b[0]) + ' ' + b[2] + ' ' + (b[5] || '') },
     h('span', { class: 'st ' + tone(b[3]), title: cap(b[3] || '') }, icon(tone(b[3]))),
     h('div', null,
-      h('a', { class: 'btitle', href: billHref(b[0]) }, b[2]),
-      h('p', null, facts(h('span', { class: 'mono' }, billName(b[0])), cap(b[3] || 'no outcome found'), [b[9] ? 'introduced ' + day(b[9], true) : '',
-        patron ? [b[9] ? ' by ' : 'by ', link(memberHref(patron), title(patron))] : b[5] ? ' by ' + b[5] : ''])),
-      tagged && topics.length ? h('p', { class: 'labels' }, lead, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : tagged && b[12] != null ? h('p', { class: 'labels' }, label(routineName(b[12]), routineHref())) : null),
-    h('span', { class: 'bvotes mono' }, b[7] ? h('span', null, 'House ' + b[7][0] + '–' + b[7][1]) : null, b[8] ? h('span', null, 'Senate ' + b[8][0] + '–' + b[8][1]) : null));
+      /^http/.test(b[16] || '') ? h('a', { class: 'btitle', href: b[16], target: '_blank', rel: 'noopener' }, b[2], ' ', icon('ext')) : h('a', { class: 'btitle', href: b[16] ? govHref(b[16]) : billHref(b[0]) }, b[2]),
+      h('p', null, facts(h('span', { class: 'mono' }, b[15] ? b[1] : billName(b[0])), b[15] === 'order' ? '' : cap(b[3] || 'no outcome found'), [b[9] ? (b[15] === 'order' ? 'Signed ' : b[15] === 'ballot' ? 'voted on ' : 'introduced ') + day(b[9], true) : '',
+        patron ? [b[9] ? ' by ' : 'by ', link(memberHref(patron), title(patron))] : b[5] ? ' by ' + b[5] : ''], b[18] ? 'raised ' + usdK(b[18][0]) + ' for yes, ' + usdK(b[18][1]) + ' for no' : '')),
+      !tagged ? lead && h('p', { class: 'labels' }, lead) : topics.length ? h('p', { class: 'labels' }, lead, topics.slice(0, 2).map(t => label(t.question, topicHref(t.id))), topics.length > 2 ? h('small', null, '+' + (topics.length - 2)) : null) : b[12] != null ? h('p', { class: 'labels' }, label(routineName(b[12]), routineHref()), b[14].map(subjectLabel)) : b[14].length ? h('p', { class: 'labels' }, b[14].map(subjectLabel)) : null),
+    h('span', { class: 'bvotes mono' }, b[17] ? h('span', null, b[17]) : null, b[7] ? h('span', null, 'House ' + b[7][0] + '–' + b[7][1]) : null, b[8] ? h('span', null, 'Senate ' + b[8][0] + '–' + b[8][1]) : null));
 }
 
 // ---- page furniture ----
@@ -291,6 +309,16 @@ export function fold(items: HTMLElement[], first: number, noun: string): Kid {
   items.slice(first).forEach(i => { i.hidden = true; });
   const more = h('button', { type: 'button', class: 'btn more', onclick: () => { items.forEach(i => { i.hidden = false; }); more.remove(); } }, 'Show all ' + num(items.length) + ' ' + noun);
   return [items, more];
+}
+/** A long list, made a part at a time: some hold thousands of rows. */
+export function parts(count: number, row: (i: number) => HTMLElement, noun: string, step = 60): HTMLElement[] {
+  const more = h('li', { class: 'morerow' }), next = (from: number): HTMLElement[] => {
+    const made = Array.from({ length: Math.min(step, count - from) }, (_, i) => row(from + i)), at = from + made.length;
+    if (at < count) more.replaceChildren(h('button', { type: 'button', class: 'btn', onclick: () => { more.before(...next(at)); if (!more.childNodes.length) more.remove(); } }, 'Show more of ' + num(count) + ' ' + noun)); else more.replaceChildren();
+    return made;
+  };
+  const first = next(0);
+  return count > step ? [...first, more] : first;
 }
 /** A group of buttons of which one is pressed. */
 export function seg<T extends string>(name: string, options: [T, string][], current: T, pick: (v: T) => void): HTMLElement {
@@ -323,4 +351,4 @@ export const newsList = (items: NewsItem[], name: string): Kid => items.length ?
     h('li', null, h('span', { class: 'line' }, out(url, headline), h('small', null, facts(outlet, date))), h('small', null, (about === 'subject' ? 'About ' + name + '. ' : 'Names ' + name + '. ') + (quote ? '“' + quote + '”' : ''), summary != null ? 'Wider search. ' + (summary && 'Our summary: ' + summary) : '')))),
   items.some(x => x[7] != null) ? h('p', { class: 'source' }, 'Articles marked “Wider search” were found by a separate web search over more outlets. The note below is about the others.') : null, sourceNews()] : [h('p', { class: 'blank' }, 'No article found by us in the outlets we read.'), sourceNews()];
 export const sourceNews = (): HTMLElement => h('p', { class: 'source' }, 'News: articles since ' + db.meta.names.news.since + ' from ' + new Intl.ListFormat('en-GB').format(db.meta.names.news.outlets) + ' that name this person or group, found through each site\'s own search. Two AI raters agreed that each is about this one and not a namesake; nobody has checked them yet. Other outlets were not searched, so this is not all the coverage.');
-export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Topic wording, which end a bill moves toward, and the tags behind each direction were agreed by two AI raters, or two of three, and have not been checked by a person.');
+export const sourceTopics = (): HTMLElement => h('p', { class: 'source' }, 'Issue wording, which end a bill moves toward, the political axis of each issue and the subjects of bills on no issue were agreed by two AI raters, or two of three, and have not been checked by a person.');

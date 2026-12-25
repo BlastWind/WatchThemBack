@@ -35,3 +35,12 @@ export function votesToward(placed: Placed[], votes: FinalVotesDTO): Record<Side
   for (const s of SIDES) for (const bill of billsOn(placed, s)) if (yes.has(bill) || no.has(bill)) out_[yes.has(bill) ? s : s === 1 ? 2 : 1].push({ bill, yes: yes.has(bill), side: s });
   return out_;
 }
+
+// ---- measures ----
+/** Every kind of measure: what is decided by a vote, by the voters or by a governor's order. The word for all of them together. */
+export type MeasureKind = 'bill' | 'resolution' | 'honor' | 'ballot' | 'order';
+export const MEASURES: [MeasureKind, string][] = [['bill', 'Bills'], ['resolution', 'Resolutions'], ['honor', 'Resolutions honoring someone'], ['ballot', 'Ballot questions'], ['order', 'Executive orders']];
+export const kindOf = (b: { 1: string; 15?: MeasureKind }): MeasureKind => b[15] || (b[1][1] === 'B' ? 'bill' : 'resolution');
+/** Passed and in effect: became law, agreed to, approved by voters or signed. One that passed and was then vetoed or struck down is `stopped`, never "not passed". */
+export const adopted = (b: { 3: string | null }): boolean => ['became law', 'agreed to', 'approved by voters', 'signed'].includes(b[3] || '');
+export const stopped = (b: { 3: string | null }): boolean => /^vetoed|struck down/.test(b[3] || '');

@@ -324,8 +324,9 @@ for _c, _x in _b["committees"].items():
     assert abs(sum(d[2] for d in _x["donors"]) + _x["small"] - _x["raised"]) < 2 + len(_x["donors"]), (_c, _x["raised"])
     assert abs(_x["raised"] - (one(f"SELECT SUM(total) FROM network_flow WHERE to_id = 'va-cf-{_c}'") or 0)) < 1, _c
 assert one("SELECT COUNT(*) FROM bill_routine WHERE bill_id IN (SELECT bill_id FROM assignment)") == 0
+assert one("SELECT COUNT(*) FROM bill_subject WHERE bill_id IN (SELECT bill_id FROM assignment) OR subject_id NOT IN (SELECT id FROM subject)") == 0 < one("SELECT COUNT(*) FROM bill_subject")
 _rows, _coms = json.loads((server.OUT / "v3-bills.json").read_text()), json.loads((server.OUT / "v3-committees.json").read_text())
-assert all(not r[11] or (r[11] in _coms and not _coms[r[11]][2]) for r in _rows) and sum(bool(r[11]) for r in _rows) == one("SELECT COUNT(DISTINCT bill_id) FROM bill_committee")  # each bill under one full committee
+assert all(not r[11] or (r[11] in _coms and not _coms[r[11]][2]) for r in _rows) and all(len(r[13]) == len(r[6]) and not (r[6] and r[14]) for r in _rows) and sum(bool(r[11]) for r in _rows) == one("SELECT COUNT(DISTINCT bill_id) FROM bill_committee")  # each bill under one full committee
 _tv = json.loads((server.OUT / "v3-topic-votes.json").read_text())
 _live, _mem = {i for i, in con.execute("SELECT id FROM topic")}, {i for i, in con.execute("SELECT id FROM member")}
 assert set(_tv) <= _mem and all(t in _live and a + b > 0 for rs in _tv.values() for t, a, b in rs)
@@ -336,6 +337,12 @@ _CONTACT = re.compile(r"[\w.+-]+@[\w-]+\.[a-z]{2,}|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\
 for _f in [server.OUT / "v3-ballot.json", server.OUT / "v3-acts.json", *(server.OUT / "v3/budget").glob("*.json")]:
     _hit = _CONTACT.search(re.sub(r"https?://[^\s\"]+", "", _f.read_text()))
     assert not _hit, (_f.name, _hit.group(0))
+# Every kind of measure (views.measures): each once, on live topics with an end for each, and none of them a bill.
+_m = json.loads((server.OUT / "v3-measures.json").read_text())
+_rows, _bills = _m["rows"], {b[0] for b in json.loads((server.OUT / "v3-bills.json").read_text())}
+assert len({r[0] for r in _rows}) == len(_rows) and not {r[0] for r in _rows} & _bills and {r[15] for r in _rows} == {"honor", "ballot", "order"}
+assert all(len(r[6]) == len(r[13]) and not (r[6] and (r[12] is not None or r[14])) for r in _rows) and all(r[12] == "honor" and not r[6] for r in _rows if r[15] == "honor")
+assert {i for ts in _m["axes"].values() for t in ts for i in t[2] + t[3]} <= {r[0] for r in _rows if r[6]}
 print(f"other views: {len(_b['questions'])} ballot questions, {len(_b['committees'])} committees on them, {len(_tv)} members with topic votes")
 
 # Years: the list of governments states the months the money covers, and each year's file holds what the database holds.

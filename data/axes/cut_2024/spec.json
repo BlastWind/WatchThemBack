@@ -1,0 +1,12 @@
+{
+ "name": "bills of 2024 judged again on the full summary",
+ "prompt": "data/axes/cut_2024/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 6,
+ "batch_size": 60,
+ "tools": "Read,Write",
+ "ext": "csv",
+ "model": "haiku",
+ "seed": 20261223,
+ "out": "data/axes/cut_2024"
+}

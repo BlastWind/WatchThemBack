@@ -11,6 +11,7 @@ All retrieved 2026-12-23, without an account, one request a second to any one si
 | Results, 2014 | https://en.wikipedia.org/wiki/2014_Virginia_ballot_measures |
 | Results, 2024 and 2026 | https://enr.elections.virginia.gov/results/public/virginia/elections/ |
 | Court ruling, May 2026 | https://www.whro.org/virginia-government/2026-05-08/supreme-court-of-virginia-strikes-down-redistricting-amendment-keeps-current-maps-in-place |
+| Local questions since 2023, words and results (retrieved 2026-12-24) | https://enr.elections.virginia.gov/results/public/api/elections/<county or city>/<election id>/data, read by `governments/us-va/fetch/local_questions_fetch.py`; the page a reader sees is the `url` column of `local.csv` |
 | Committees and money | state money files, `data/samples/01_contributions` |
 | Registrations | https://cf.elections.virginia.gov/Printable/StatementOfOrganization/ (address per committee in `method/registrations.csv`). The PDFs hold addresses and phone numbers and are not kept here. |
 | Older committees' sides | news and group pages, address per committee in `committees.csv` |

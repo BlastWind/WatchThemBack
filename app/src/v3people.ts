@@ -18,8 +18,8 @@ export function politiciansOf(seats: SeatDTO[]): Politician[] {
   const by = all.reduce((m, x) => m.set(x.p[0], [...(m.get(x.p[0]) || []), x]), new Map<PoliticianId, typeof all>());
   return [...by].map(([id, xs]) => ({ id, name: xs[0].p[1], party: partyOf(xs[0].p[2]), member: xs[0].p[3], raised: xs[0].p[7], from: xs[0].p[8], runs: xs.map(x => x.run) }));
 }
-/** The share of the money that came from one kind of giver; -1 with no money, so they sort last. */
-export const shareFrom = (from: Sources | null | undefined, kind: 0 | 1 | 2): number => { const all = from ? from[0] + from[1] + from[2] : 0; return all > 0 ? from![kind] / all : -1; };
+/** The years after one end of a range was changed: an end moved past the other takes the other with it. null is the whole period. */
+export const yearsPicked = (from: string, to: string, late: boolean, [first, last]: [string, string]): [string, string] | null => { const [a, b] = from > to ? late ? [to, to] : [from, from] : [from, to]; return a === first && b === last ? null : [a, b]; };
 const decided = (r: Run): boolean => /^(won|lost)/.test(r.result);
 /** The run that says most about someone: the latest with a result, or else the latest of any. */
 export const latest = (p: Politician): Run => { const held = p.runs.filter(decided); return [...(held.length ? held : p.runs)].sort((a, b) => b.cycle.localeCompare(a.cycle))[0]; };

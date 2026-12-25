@@ -42,9 +42,9 @@ button.primary { background: var(--accent); border-color: var(--accent); color: 
 section { display: flex; flex-direction: column; gap: 10px; }
 .head { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; }
 .head .count { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--muted); }
-.item { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--line); border-radius: 6px;
+.item { background: var(--card); border: 1px solid var(--line); border-radius: 6px;
   padding: 12px; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 12px 16px; }
-.item.answered { border-left-color: var(--done); }
+.item.answered { border-color: var(--done); }
 .item.hidden { display: none; }
 dl { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 10px; }
 dt { color: var(--muted); font-size: 13px; padding-top: 1px; }

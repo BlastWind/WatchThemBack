@@ -1,0 +1,26 @@
+{
+ "name": "again-2026-12-24",
+ "items": 143,
+ "agreed": 134,
+ "disagreed": 9,
+ "agreed_by_value": {
+  "gambling": 3,
+  "unclear": 65,
+  "party-candidate": 23,
+  "retail-hospitality": 1,
+  "law-lobbying": 3,
+  "energy-utilities-environment": 3,
+  "labour-unions": 5,
+  "construction": 2,
+  "tobacco-cannabis": 2,
+  "finance-insurance": 4,
+  "real-estate": 3,
+  "health": 3,
+  "technology-media": 8,
+  "transport-automotive": 2,
+  "alcohol": 2,
+  "multi-issue": 4,
+  "business-professional": 1
+ },
+ "blind_test": {}
+}

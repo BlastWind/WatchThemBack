@@ -1,0 +1,10 @@
+topic_id,direction_id,end_a_side,r1_reason,basis
+veterans-emergency-17,D01,1,"Adds, extends or tightens a limit","Claude, asked by the user to decide, 2026-12-24"
+veterans-emergency-17,D02,1,"Adds, extends or tightens a limit","Claude, asked by the user to decide, 2026-12-24"
+environment-26,D03,1,"Adds a plan, duty or commitment","Claude, asked by the user to decide, 2026-12-24"
+environment-27,D03,1,"Adds or carries out a duty, plan or review","Claude, asked by the user to decide, 2026-12-24"
+environment-28,D06,1,"Adds a service, a fee or money","Claude, asked by the user to decide, 2026-12-24"
+behavioral-social-26,D03,1,"Adds staff, a deadline, a target or a check","Claude, asked by the user to decide, 2026-12-24"
+state-government-32,D03,1,"Adds a deadline, tracking or a public report","Claude, asked by the user to decide, 2026-12-24"
+state-government-32,D09,1,"Adds a deadline, tracking or a public report","Claude, asked by the user to decide, 2026-12-24"
+local-land-use-24,D06,1,Adds or widens money,"Claude, asked by the user to decide, 2026-12-24"

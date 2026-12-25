@@ -61,3 +61,7 @@ session,bill_number,topic_id,end,centrality,reason,basis
 20251,SB1182,firearms-08,A,main,Narrows the exemption for college buildings.,"Claude, asked by the user to decide after two raters disagreed"
 20231,HB2110,taxes-13,A,main,Gives owners more time to pay and to get land back.,"Claude, asked by the user to decide after two raters disagreed"
 20231,HB1527,agriculture-animals-04,B,main,Exempts volunteers from the abandonment and licensing rules.,"Claude, asked by the user to decide after two raters disagreed"
+20231,HB1574,k12-40,A,main,Would let voters choose direct election of the school board.,"Claude, asked by the user to decide, 2026-12-24"
+20251,SB1404,k12-40,A,main,Would require school boards to be elected.,"Claude, asked by the user to decide, 2026-12-24"
+20261,HB389,environment-26,A,main,Orders a climate adaptation plan for fisheries.,"Claude, asked by the user to decide, 2026-12-24"
+20241,HB1056,environment-26,A,main,Adds university research to the coastal resilience policy.,"Claude, asked by the user to decide, 2026-12-24"

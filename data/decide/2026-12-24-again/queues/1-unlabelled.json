@@ -1,0 +1,694 @@
+{
+ "order": 5,
+ "title": "Face-value labels still open",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, could not tell, or had no page to show. These replace the section “Industries the two raters split on”. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-26f923911e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Haulover Creek Developments Co., LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page describes this group"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a3e9d8a527",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "First Principles Action"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page describes this group"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Multi-issue and other causes",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-357cc05f3e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Community-Owned Power PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Not shown by the pages read"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Energy and utilities",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities",
+     "label": "Energy and utilities"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7d8feef476",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Operators for Skill"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page was opened for this group"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Gambling and gaming",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "gambling",
+     "label": "Gambling and gaming"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-4c508be701",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Patria Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name in filings; no page opened says what it is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Virginia political action committee; no stated issue or sponsor"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-15f34383d7",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Vision Management Services"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name in filings; no page found says what it is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Opened page is about a different Swiss firm of this name"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Tobacco and cannabis",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "tobacco-cannabis",
+     "label": "Tobacco and cannabis"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1e8256db0c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "VADPAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name in filings; no page opened says what it is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this committee is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Health care",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-36ae7ee86f",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Strong Start PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Political action committee; no page states what it is about"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Political committee funding candidates; no stated issue shown"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Multi-issue and other causes",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a7946ef6be",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "2023 PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name matches a Virginia PAC; no page shows its purpose or owner"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Committee name only; no page shows what it is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Party and candidate groups",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6926e147f0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Future PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name matches other committees; no page opened shows this one"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page opened; name alone does not show what it is"
+    },
+    {
+     "k": "Earlier label",
+     "v": "Real estate",
+     "num": "given under the old rule; taken off the site until you say"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9409517b1b",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia Taxicab Association PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Transportation and automotive",
+     "num": "Virginia taxicab trade association and its PAC"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Named for a taxicab association; no opened page describes it"
+    },
+    {
+     "k": "Page",
+     "v": "Virginia Taxicab Association Inc",
+     "url": "https://projects.propublica.org/nonprofits/organizations/541039304"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-82460ba2cf",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "NextEra Energy Capital Holdings Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Energy, utilities, environment",
+     "num": "Financing arm of NextEra Energy; parent runs electric utility"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Bond issuer named NextEra Energy Capital Holdings; business not stated"
+    },
+    {
+     "k": "Page",
+     "v": "NextEra Energy owns Florida Power & Light, a regulated electric utility, and NextEra Energy Resources, which develops and operates generation",
+     "url": "https://btugraph.com/companies/nextera-energy/"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9c0f06ced4",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "EDS HoldCo, LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Limited liability company; business industry listed as General"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Limited liability company; registry shows no industry"
+    },
+    {
+     "k": "Page",
+     "v": "is a business entity in Lexington registered with the Clerk's Information System",
+     "url": "https://opencorpdata.com/us-va/11854748"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-4b36c073b0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Republican Campaign Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Party and candidate groups",
+     "num": "House Republican Campaign Committee, Virginia state filing"
+    },
+    {
+     "k": "Page",
+     "v": "House Republican Campaign Committee (PP-12-00088)",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/509901"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7a47cb620f",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Lewis for Delegate"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Candidate committee named for Democratic legislator Lynwood Lewis"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name only; no opened page shows this committee"
+    },
+    {
+     "k": "Page",
+     "v": "Democratic Sen. Lynwood Lewis, from Accomack on the Eastern Shore, also said Tuesday he would not seek re-election.",
+     "url": "https://www.wtvr.com/news/local-news/eileen-filler-corn-lynwood-lewis-stepping-down-march-7-2023"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-016c253f7b",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "TAXI-PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Transportation and automotive",
+     "num": "Virginia Taxicab Association PAC, promoting the taxicab industry's business efforts"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Taxicab PAC page found; identity with filing name not shown"
+    },
+    {
+     "k": "Page",
+     "v": "To promote competition and to promote the business efforts of those persons in the taxicab industry.",
+     "url": "https://www.campaignmoney.com/political/527/virginia-taxicab-association-pac.asp"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-010bb97bc0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "McEachin for Senate"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows this committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Party and candidate groups",
+     "num": "Candidate committee for a Democratic Senate candidate"
+    },
+    {
+     "k": "Page",
+     "v": "In 2007, McEachin ran for the state senate, challenging 9th district incumbent Benjamin Lambert",
+     "url": "https://en.wikipedia.org/wiki/Donald_McEachin"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-b70a521228",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "United Food and Commercial Workers Active Ballot Club Education Fund"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this fund is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Labour unions",
+     "num": "Political action committee of the United Food and Commercial Workers union"
+    },
+    {
+     "k": "Page",
+     "v": "United Food and Commercial Workers Active Ballot Club is a political action committee founded by United Food and Commercial Workers International Union in 1975.",
+     "url": "https://www.influencewatch.org/political-party/united-food-and-commercial-workers-active-ballot-club-abc/"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-4b689da87c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Virginia First Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Multi-issue and other causes",
+     "num": "PAC raising funds for state legislative candidates"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Political action committee raising funds for state legislative elections"
+    },
+    {
+     "k": "Page",
+     "v": "This political action committee will raise funds and make contributions in connection with elections for state legislative offices.",
+     "url": "https://www.campaignmoney.com/political/527/virginia_first_pac.asp"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
+}

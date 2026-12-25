@@ -1,0 +1,912 @@
+funder_id,name,code,type,dollars
+funder-5dc77a0804,House Democratic Caucus,PP-12-00331,party,44625325
+funder-32d0852c31,House Republican Campaign Committee,PP-12-00088,party,2787136
+funder-715184f908,Friends of Tommy Norment,CC-12-00205,candidate,2697128
+funder-23ff9ea989,Democratic Party of Virginia,PP-12-00537,party,2603578
+funder-e200439e60,Kilgore for Delegate,CC-12-00170,candidate,2495625
+funder-e58629eda5,Gilbert for Delegate,CC-12-00914,candidate,2229168
+funder-7b3c6cffa3,Colonial Leadership Trust PAC,PP-17-00276,party,2102660
+funder-4d9938e9a3,McDougle for Virginia,CC-12-00287,candidate,1955301
+funder-798e416091,"Republican Party of Virginia, Inc.",PP-12-00157,party,1706962
+funder-0c62e6af22,Friends of Barry D. Knight,CC-12-00548,candidate,1117000
+funder-b3f5790fdf,O'Quinn for Delegate,CC-12-00171,candidate,1049250
+funder-0dae465b25,Friends of Mark Obenshain,CC-12-00166,candidate,978600
+funder-8ba7db6085,Howell for Delegate,CC-12-00169,candidate,936750
+funder-ef16c9bb48,Corey Stewart for Chairman,CC-12-00269,candidate,793000
+funder-131344d84c,Friends of Kirk Cox,CC-12-00826,candidate,772025
+funder-e856367609,Saslaw for State Senate,CC-12-00904,candidate,690600
+funder-243ea2b0f7,Friends of S. Chris Jones,CC-12-00046,candidate,591500
+funder-b733908e5d,Michael Webert for Delegate,CC-12-00944,candidate,562212
+funder-0c08ff23fd,Ruff for Senate,CC-12-01161,candidate,526426
+funder-f2e6c96be3,Friends of Paul Milde (Supervisor),CC-21-00417,candidate,500000
+funder-4cd8dfe4c5,Friends of Kathy Byron,CC-12-00946,candidate,479450
+funder-3de188bd65,Friends of Bill Desteph for Senate,CC-15-00187,candidate,472220
+funder-d3f692ad0f,Surovell for State Senate,CC-15-00273,candidate,469481
+funder-4189679690,Terry Austin for House of Delegates,CC-13-00163,candidate,416200
+funder-a216c9cad1,Friends of Luke Torian,CC-12-00293,candidate,389650
+funder-236ba4498b,Leftwich for Delegate,CC-13-00284,candidate,379384
+funder-718e1ba07e,Chris Runion for Delegate,CC-19-00355,candidate,362000
+funder-4214182e56,Rob Bell for Delegate,CC-12-01033,candidate,351337
+funder-fbaab246f0,Stuart for Senate,CC-12-00084,candidate,314991
+funder-293f863925,Peake for Senate,CC-16-00292,candidate,293210
+funder-ef26368de8,Locke for Senate,CC-25-00878,candidate,268300
+funder-e6f991e1e7,Taylor For VA,CC-12-01122,candidate,239386
+funder-65773ed304,Favola for State Senate,CC-12-01249,candidate,237300
+funder-89b8c2221a,Stanley For Senate,CC-12-00109,candidate,229808
+funder-e01b32f324,Ebbin for Virginia,CC-12-00942,candidate,225431
+funder-0cc008ad61,Friends of Chris Jones,CC-22-00238,candidate,214200
+funder-ae814fc137,Fairfax County Democratic Committee,PP-12-00583,party,195880
+funder-235d1b2a12,Friends of Charniele Herring,CC-12-01191,candidate,191625
+funder-b0a3ef23d6,Friends of Steve Newman for Senate,CC-12-00081,candidate,186750
+funder-9e92e55c18,Sickles for Delegate,CC-12-01059,candidate,183325
+funder-400b36cd3d,Marsden for Senate,CC-12-01232,candidate,182825
+funder-163f9bfaca,7th District Republican Committee (State PAC),PP-12-00421,party,178100
+funder-ca0f73241e,Friends of Greg Habeeb,CC-12-00154,candidate,170750
+funder-293b419b77,Friends of Jackson Miller,CC-12-01001,candidate,165551
+funder-25b404ca0f,Friends of Emily Brewer,CC-17-00024,candidate,153690
+funder-17dcab85f6,Chafin for Senate,CC-14-00214,candidate,151500
+funder-588fbe1b29,Massie for Delegate,CC-12-01042,candidate,147000
+funder-1073b51bbf,Joseph McNamara for Delegate,CC-18-00354,candidate,146900
+funder-c9231eeb67,Friends of Lamont Bagby,CC-15-00319,candidate,144700
+funder-8f29888ea8,Terry for Virginia,CC-20-00332,candidate,141500
+funder-3328e031c3,Ransone For Delegate,CC-12-00045,candidate,137750
+funder-38b17e4ec9,Friends of Nick Freitas,CC-15-00030,candidate,133282
+funder-df6232d4fd,Lewis for Senate,CC-13-00558,candidate,131595
+funder-8e75cd6d78,Friends of Bryce Reeves,CC-12-01096,candidate,131000
+funder-3df4164354,Wilt for Delegate,CC-12-00173,candidate,123250
+funder-75e4f93a61,Deeds for State Senate,CC-12-00996,candidate,123029
+funder-637e56746b,Parrish For Mayor,CC-16-00144,candidate,120520
+funder-13fd2497fe,John Bell for State Senate,CC-18-00460,candidate,115908
+funder-8bf93eebb9,Carrico for Senate,CC-12-00311,candidate,114000
+funder-08b82b9c86,Danny Marshall Election Committee,CC-12-00150,candidate,113999
+funder-760669fc4a,Friends of Siobhan Dunnavant,CC-15-00113,candidate,113300
+funder-ba2fe179e0,Friends of Jennifer Boysko,CC-18-00505,candidate,112224
+funder-63e716c645,Ballard for Delegate,CC-21-00184,candidate,106750
+funder-0af019ff62,Diggs for Sheriff,CC-12-01414,candidate,105394
+funder-2966e83d85,Karl Frisch for School Board,CC-19-00068,candidate,105275
+funder-abde86f42d,Friends of Tim Hugo,CC-12-00233,candidate,103000
+funder-d0f155b6f9,Friends of Ghazala Hashmi,CC-18-00537,candidate,99700
+funder-2bb2bfe150,Cosgrove for Senate,CC-13-00220,candidate,99629
+funder-d4e01b313e,Wren Williams for Delegate,CC-21-00151,candidate,99500
+funder-a8ca495afb,McPike for Senate,CC-14-00386,candidate,97797
+funder-9d6a057bfe,Friends of John Watkins,CC-12-00436,candidate,97013
+funder-8ee3413c69,Krizek for Delegate,CC-15-00061,candidate,95018
+funder-ad92efa655,Edwards for Virginia Senate,CC-12-00417,candidate,93500
+funder-263baa8ff4,O'Bannon for House,CC-12-00086,candidate,89250
+funder-ffdde1f60a,Friends of Jay Jones,CC-17-00012,candidate,88610
+funder-5c2e3b52a2,Friends of Lee Ware,CC-12-00978,candidate,87100
+funder-42dd003511,Friends of Mike Cherry,CC-20-00372,candidate,84250
+funder-18435db805,Friends of Lamont,CC-23-00416,candidate,83000
+funder-5df08f050e,Kathleen Murphy for Delegate,CC-13-00014,candidate,82748
+funder-0f7a0e41f2,Friends of Delegate Ken Plum,CC-12-01136,candidate,81570
+funder-95e5f8ad8d,REID FOR DELEGATE,CC-16-00444,candidate,81169
+funder-9b074a1697,Hackworth for Virginia,CC-21-00027,candidate,80700
+funder-9a7cf3e3aa,Friends of Chris Head,CC-22-00569,candidate,80000
+funder-59dc28750c,Friends of Nick Rush,CC-12-01026,candidate,79500
+funder-b8d76043d4,Petersen for State Senate,CC-12-01095,candidate,79050
+funder-18092ad3ac,Tom Garrett for Delegate,CC-22-00719,candidate,76000
+funder-90e2b69e0a,Friends of Roxann Robinson,CC-12-01148,candidate,75482
+funder-c04fb473a9,Wendell Walker for Delegate,CC-19-00596,candidate,73551
+funder-98acc2e979,J Ward for Delegate,CC-12-00836,candidate,72850
+funder-685f9cd65f,Wiley for Delegate,CC-20-00299,candidate,72750
+funder-3b9e202c59,Chesterfield County Republican Committee,PP-12-00378,party,71000
+funder-15d926cc77,Friends of Monty Mason,CC-16-00164,candidate,68000
+funder-ef03a40769,Stolle for Sheriff,CC-12-00062,candidate,67500
+funder-50563f5c00,Helmer for Virginia,CC-18-00353,candidate,67075
+funder-ac0ecaf7c9,Suetterlein for Senate,CC-15-00343,candidate,66980
+funder-cd42e565b3,Montgomery County Democratic Committee,PP-12-00672,party,62400
+funder-c8410fbd86,Friends of Matt Fariss,CC-12-01211,candidate,59255
+funder-5dbc961f98,James Walkinshaw for Braddock Supervisor,CC-18-00508,candidate,57850
+funder-97b9c3130c,Will Morefield for Delegate,CC-12-00853,candidate,57041
+funder-8e50488b13,Coyner for School Board,CC-12-00851,candidate,56967
+funder-8150f62fa1,Candi King for VA,CC-20-00397,candidate,55720
+funder-6256f540d5,Carr for Delegate,CC-12-01270,candidate,55355
+funder-6d751dd732,Elect Chris Head,CC-12-00044,candidate,55000
+funder-17f218edf6,Hanover County Republican Committee,PP-12-00422,party,54575
+funder-233e9fa80a,Friends of Walter Stosch,CC-12-01069,candidate,53500
+funder-993857b076,Friends of John McGuire,CC-17-00231,candidate,53130
+funder-7795dda77e,The Campaign for Ronnie Campbell for VA Delegate,CC-18-00403,candidate,52796
+funder-a3c7bec4c8,Friends of Manoli Loupassi,CC-12-00829,candidate,52000
+funder-dae024d05c,Friends of JJ Singh,CC-24-00541,candidate,49035
+funder-8a9b030086,Jennifer Carroll Foy for State Senate,CC-22-00016,candidate,48950
+funder-3e129a3ac2,Friends Of Don Scott,CC-19-00758,candidate,48298
+funder-2f8863ae80,Friends of Scott Garrett,CC-12-00107,candidate,47451
+funder-17bc168201,Mike Jones for Council,CC-21-00631,candidate,47384
+funder-f5f901ef0b,Friends of Carrie Coyner,CC-18-00066,candidate,45000
+funder-f71eb7456e,Alexander for Mayor,CC-15-00913,candidate,44000
+funder-b3f8cad63c,Evans Poston for Commissioner,CC-12-01459,candidate,43275
+funder-e15d18b9da,Hillary Pugh Kent for Delegate,CC-23-00535,candidate,43000
+funder-9aaa950bb6,Wexton for State Senate,CC-13-00564,candidate,42800
+funder-2d6b2508b6,Locke for State Senate,CC-12-01111,candidate,42500
+funder-e505874e68,Laura Jane Cohen for School Board,CC-18-00210,candidate,42485
+funder-ef48c0f64e,Dave Albo for Delegate,CC-12-00094,candidate,42470
+funder-bc7aec4350,Friends of Tom Rust,CC-12-01109,candidate,41750
+funder-554459e31e,John Adams for Virginia,CC-16-00030,candidate,41294
+funder-27343ef670,VanValkenburg For Virginia,CC-22-00704,candidate,41000
+funder-9e19ef1c74,Wampler for Delegate,CC-19-00466,candidate,41000
+funder-ad593f8541,Farrell for Delegate,CC-12-01091,candidate,40950
+funder-b54cec4687,Toscano for Delegate,CC-12-00951,candidate,40425
+funder-818c5fe25c,Friends of Sonia Vasquez Luna,CC-22-00121,candidate,40417
+funder-7d25bc03c2,Ron Meyer for Supervisor,CC-15-00185,candidate,40000
+funder-a76d63e8e7,Friends of Dave Butler,CC-12-01361,candidate,39537
+funder-3b55db9fc7,Eileen Filler-Corn for Delegate,CC-12-01184,candidate,39440
+funder-36343e4f5a,Friends of Jeff Bourne,CC-17-00005,candidate,39369
+funder-eae5815a2b,Women's Caucus of the Democratic Party of Virginia,PP-15-00248,party,38750
+funder-ec45375e8d,Friends of Mick Staton,CC-19-01082,candidate,38563
+funder-e2c4dcd698,Commonwealth Victory Fund,PP-12-00332,party,38218
+funder-6380ceafea,Missy for Senate,CC-18-00546,candidate,37850
+funder-bb682dd23a,Friends of Sam Rasoul for Delegate,CC-13-00560,candidate,37570
+funder-d4189b4b6b,Friends of Keith Hodges,CC-12-01297,candidate,37500
+funder-e1e628b305,Kathy Tran for Delegate,CC-17-00109,candidate,37062
+funder-1530290f0a,Roanoke County Republican Committee,PP-12-00599,party,36750
+funder-07184e563c,Friends of Amanda Batten,CC-19-00399,candidate,35234
+funder-ed63078040,Albemarle County Democratic Committee,PP-12-00053,party,35000
+funder-df8fc4276b,Friends of Ed Scott,CC-12-00971,candidate,34800
+funder-a69d429d7e,Whitbeck for Chairman,CC-19-00174,candidate,33700
+funder-b949cb828d,Mark Cole for Delegate,CC-12-00945,candidate,33250
+funder-9c8e2e9a9f,Puller for Senate,CC-12-01080,candidate,33043
+funder-ceab89392a,Eighth District Democratic Committee,PP-12-00112,party,32000
+funder-8643a60041,Friends of Baxter Ennis,CC-23-00138,candidate,31738
+funder-22ecdf6f9c,Hanover County Democratic Committee,PP-17-00292,party,31262
+funder-a0dde55eb5,Kirk for Alexandria,CC-21-00022,candidate,31071
+funder-d431ed6270,Citizens for Don Merricks,CC-12-00438,candidate,31000
+funder-b5ed01c65b,Northam for Governor,CC-15-00330,candidate,30700
+funder-ec3f5fb297,Black for Senate,CC-12-00572,candidate,30665
+funder-c0b9993899,Friends of Chris Stolle,CC-12-00813,candidate,30488
+funder-aeb053c09c,Will Davis for Delegate,CC-22-00255,candidate,29500
+funder-826d1da86b,Friends of Chris Peace,CC-12-00165,candidate,29164
+funder-0df36b62a2,Christie New Craig for Senate,CC-23-00831,candidate,27800
+funder-ef3a5d13d0,Ken Cuccinelli for Governor,CC-12-00188,candidate,27500
+funder-67fd97abe2,Friends of Pat Herrity,CC-12-01077,candidate,26541
+funder-787f22f563,Elect Elizabeth Bennett-Parker,CC-21-00059,candidate,25433
+funder-e6c48ffdcf,Historic Triangle Democrats,PP-18-00008,party,25250
+funder-2d504ce156,"Robert D. Bobby"" Orrock for House Committee""",CC-12-00825,candidate,25000
+funder-b71b4e1fbb,Friends of Jeff Campbell,CC-13-00145,candidate,25000
+funder-ce94a817bc,Friends of Charles Poindexter,CC-12-01049,candidate,24750
+funder-0b9f961148,Henrico County Republican Committee,PP-12-00463,party,24660
+funder-2578f5a547,Puja for Dulles,CC-22-00560,candidate,24577
+funder-7661a5479d,Chris Hurst for Delegate,CC-17-00096,candidate,24257
+funder-30a1d7d295,Friends of Anne Ferrell Tata,CC-21-00255,candidate,23820
+funder-bb5f229352,Friends of Marcia Price,CC-15-00001,candidate,23759
+funder-7c3d0850d3,Friends of Chad Green,CC-22-00156,candidate,23700
+funder-2439845254,Rodney Willett for Delegate,CC-19-00477,candidate,23542
+funder-1437b42d88,Ghazala Hashmi for Virginia,CC-24-00253,candidate,23500
+funder-b7aae38127,Arnold for Delegate,CC-23-00857,candidate,23500
+funder-d603e3079b,Guy for Delegate,CC-19-00166,candidate,23225
+funder-2071355ac5,Friends of Michael Jones,CC-20-00096,candidate,23185
+funder-220ebc4ebf,Friends of Patrick Hope,CC-12-01326,candidate,23150
+funder-a440977b1b,Simonds for Delegate,CC-17-00614,candidate,22133
+funder-4fbb1babad,Surovell for Delegate,CC-12-01093,candidate,22000
+funder-5833b846be,Steve Heretick for Delegate,CC-15-00299,candidate,22000
+funder-80b1aca03c,Keam for Delegate,CC-12-01278,candidate,22000
+funder-b8d1868f86,Rockingham County Democratic Committee,PP-12-00592,party,21500
+funder-f9cf0c0ce4,Elect Bill Wiley for City Council,CC-18-00238,candidate,21322
+funder-2c5ef67b8b,Wagner for Senate,CC-12-00160,candidate,20900
+funder-3197ff172f,Rappahannock County Democratic Committee,PP-26-00014,party,20518
+funder-d0a9d10561,Friends of Geary Higgins,CC-18-00304,candidate,20442
+funder-378a1b2dae,Nadarius Clark for Delegate,CC-21-00052,candidate,20250
+funder-2408272b2f,John Bell for Delegate,CC-15-00454,candidate,20237
+funder-3f95dc6bbf,Lopez for Delegate,CC-12-01196,candidate,20050
+funder-fb85bd1137,Friends of Saddam Azlan Salim,CC-23-00080,candidate,19850
+funder-025da1688a,Holtzman Vogel for Senate,CC-12-00051,candidate,19411
+funder-7d0bcab874,"W.D. WILL"" SESSOMS FOR MAYOR""",CC-12-00108,candidate,19250
+funder-e2447c8d31,Harrisonburg Democratic Committee,PP-17-00650,party,19000
+funder-14bc716f50,Todd Holtzman for Senate,CC-12-00149,candidate,18985
+funder-093a3d4e31,Michael Jones For Delegate,CC-22-00239,candidate,18905
+funder-8551595967,Chesterfield County Democratic Committee,PP-12-00240,party,18759
+funder-c8c35182a3,Friends of Angelia Williams Graves,CC-22-00658,candidate,18350
+funder-95e63b3a2b,Friends of Otto Wachsmann,CC-19-00961,candidate,18240
+funder-dec6dd52f2,Friends of Alex Askew,CC-19-00503,candidate,18030
+funder-661899d9bb,Elect Bloxom for Delegate,CC-14-00058,candidate,18000
+funder-61271a3b02,Terry McAuliffe for Governor,CC-12-01470,candidate,17533
+funder-c08207b519,Sally For Virginia,CC-19-00022,candidate,17138
+funder-c1db1beee5,Phillips for Virginia,CC-23-02482,candidate,17050
+funder-711e0c3de0,Dippert for Senate,CC-14-00137,candidate,17000
+funder-775ed4d1d5,Ellen McLaughlin for Delegate,CC-22-00776,candidate,17000
+funder-7829507a15,Friends of Lashrecse Aird,CC-22-00169,candidate,17000
+funder-65aae4b90f,Friends of Briana Sewell,CC-20-00407,candidate,16795
+funder-5c4a420d1b,Joe May for Delegate,CC-12-00842,candidate,16750
+funder-c2734c747c,4th District Republican Party of Virginia,PP-12-00487,party,16700
+funder-ec9061cc6b,Aird for Delegate,CC-15-00370,candidate,16534
+funder-1240765606,Timmy French for Senate,CC-23-00380,candidate,16500
+funder-92ea221a66,Dawn Adams for Senate,CC-23-00913,candidate,15750
+funder-3bf2843e8c,Friends of David Bulova,CC-12-00316,candidate,15636
+funder-4c040143c9,Obenshain for Attorney General,CC-12-00167,candidate,15500
+funder-28863feb15,Friends of Paul Milde (Delegate),CC-23-00059,candidate,15450
+funder-f4e8a3a0d4,Karrie Delaney for Delegate,CC-16-00320,candidate,15390
+funder-3ee8c7b9e3,Henrico County Democratic Committee,PP-12-00712,party,15374
+funder-395bd2c8f4,Zehr for Virginia,CC-23-00139,candidate,15250
+funder-ea23f92f3a,Friends of Les Adams,CC-13-00139,candidate,15000
+funder-a51c1db587,Buddy Fowler for Delegate,CC-13-00114,candidate,14521
+funder-cf09264a62,VA First Republican Committee,PP-16-00427,party,14507
+funder-55f91adede,Lacey for Delegate,CC-22-00572,candidate,14366
+funder-8d17098442,Friends of James Edmunds,CC-12-01035,candidate,14150
+funder-93db9c8430,Nelson County Democratic Committee,PP-18-00466,party,13750
+funder-aab1b701e9,Friends of Bob Marshall,CC-12-01028,candidate,13700
+funder-724c2f5841,Friends of Mike Watson,CC-12-00242,candidate,13550
+funder-9c64721a62,FRIENDS OF HARRY BLEVINS,CC-12-01037,candidate,13500
+funder-83ce535cda,Hayes for Delegate,CC-16-00336,candidate,13420
+funder-fd62d1db62,John Foust for Supervisor,CC-12-01061,candidate,13300
+funder-9d896ca148,Friends of Tag Greason,CC-12-01183,candidate,13188
+funder-eefe16bff9,Chad Green for Supervisor,CC-21-00065,candidate,13139
+funder-83e089d3e8,Brenda Pogge for Delegate,CC-12-00172,candidate,13025
+funder-46d0662cc7,Fauquier County Democratic Committee,PP-12-00431,party,13010
+funder-25509747ea,5th Congressional District of Virginia Republican Committee,PP-12-00562,party,13000
+funder-58605be101,Spanberger for Governor,CC-23-02436,candidate,13000
+funder-a8bf787225,Delores for Delegate,CC-22-00312,candidate,13000
+funder-fd12cdbc56,Loudoun County Republican Committee,PP-12-00123,party,12900
+funder-4c43a30cce,Ingram for Delegate,CC-12-00881,candidate,12875
+funder-819a6bb32e,Friends of Phillip Scott,CC-21-00203,candidate,12750
+funder-a68165b2be,McWaters for Senate,CC-12-00061,candidate,12750
+funder-a9ce5e37d5,Friends of Ron Villanueva PAC,CC-12-00835,candidate,12686
+funder-6fdba1efae,Friends of May Nivar,CC-24-00388,candidate,12508
+funder-3980eb50f7,Griffin for Virginia,CC-23-00668,candidate,12500
+funder-f4877fcd5d,Friends of Irene Shin,CC-21-00094,candidate,12441
+funder-e11fb1facc,Prince William County Democratic Committee,PP-12-00155,party,12360
+funder-5a3650d604,Friends of Glenn Davis,CC-12-00715,candidate,12200
+funder-b3a75c86ed,Democratic Victory 2015,PP-15-00809,party,12028
+funder-4a1f988254,Kastelberg for House,CC-19-00075,candidate,11898
+funder-dd78eb235d,Friends of Jane Dittmar,CC-13-00447,candidate,11750
+funder-fa1b685d16,Friends of Nancy Dye,CC-14-00307,candidate,11690
+funder-8b48266e0c,Page County Democratic Committee,PP-25-00007,party,11600
+funder-ed3b59c38a,Friends of Alexsis Rodgers,CC-20-00252,candidate,11500
+funder-40b7718f1f,Friends of Joe Baron,CC-17-00017,candidate,11350
+funder-6065c38952,Storm for Virginia,CC-24-00570,candidate,11016
+funder-22982fd1c0,Caleb 4 Catoctin,CC-23-01089,candidate,11000
+funder-51741ab418,Friends of Tara Durant,CC-22-00215,candidate,11000
+funder-7cda18605f,Virginia Beach Democratic Committee,PP-12-00782,party,10800
+funder-00f412e5f2,Andria McClellan for Norfolk City Council,CC-16-00008,candidate,10790
+funder-1f2045e718,Bell for Delegate,CC-12-00449,candidate,10500
+funder-be9b9eca41,Scott Taylor for Delegate,CC-13-00042,candidate,10500
+funder-cd64bb7eba,Lancaster County Republican Committee,PP-13-00505,party,10500
+funder-0aa929bb64,Friends of Marcus Simon for Delegate,CC-13-00098,candidate,10329
+funder-772d941425,Whittle for Danville City Council,CC-24-00383,candidate,10319
+funder-325931cbca,Josh Thomas for Delegate,CC-22-00309,candidate,10310
+funder-be45020c07,Culpeper County Democratic Committee,PP-21-00012,party,10182
+funder-3f488a30e9,Friends of Jason Miyares,CC-15-00188,candidate,10100
+funder-09ca54dd04,Friends of Dr. Lateef,CC-18-00215,candidate,10000
+funder-2e3c35bdea,Friends of Mark Miller,CC-22-00547,candidate,10000
+funder-37a45e3e43,Justin Pence for Delegate,CC-25-00793,candidate,10000
+funder-5a5ecc60be,Dance for Senate,CC-14-00282,candidate,10000
+funder-7ef3665da8,Wittkamp For Delegate,CC-17-00128,candidate,10000
+funder-9880b46231,Norfolk City Democratic Committee,PP-12-00714,party,9850
+funder-0dfc8bd3c3,Michael Feggans for Virginia,CC-22-00158,candidate,9667
+funder-7d1236f7ae,Friends of Larry Barnett,CC-17-00125,candidate,9550
+funder-7e9a452559,James City County Democratic Committee,PP-13-00053,party,9550
+funder-7e89cbf605,Friends of Mayor Rick West,CC-17-00770,candidate,9500
+funder-3aa5f31717,Culpeper County Republican Committee,PP-22-00003,party,9280
+funder-2e1fe6f857,Marsh for Senate,CC-12-01027,candidate,9221
+funder-528c012d8e,Friends of Victor Angry,CC-19-00301,candidate,9170
+funder-6f34792da3,Rouse for Senate,CC-22-00004,candidate,9150
+funder-c473806f85,Rip Sullivan for Delegate,CC-14-00237,candidate,9085
+funder-536c095ec0,Friends of Danica Roem,CC-16-00452,candidate,8882
+funder-163b26ed45,Friends of Anne B Crockett-Stark,CC-12-00343,candidate,8800
+funder-5849ca925c,Northumberland County Republican Committee,PP-20-00004,party,8700
+funder-70f5bab3a5,Makee for Delegate,CC-17-00613,candidate,8599
+funder-052042e1d7,Woolf for Senate,CC-23-00811,candidate,8592
+funder-cb262ecc0f,Friends of Robin Abbott,CC-12-01311,candidate,8577
+funder-6a8bfbff3b,Jim for Fauquier,CC-23-00092,candidate,8500
+funder-bf27106559,Friends of Sal Iaquinto,CC-12-01164,candidate,8500
+funder-edb9342b2f,Adams for Senate,CC-22-00259,candidate,8420
+funder-925df730eb,Karen Keys-Gamarra for School Board,CC-15-00244,candidate,8352
+funder-92519f33e6,Clinton For VA,CC-23-00693,candidate,8348
+funder-47310e0d2d,Friends of Michelle Maldonado,CC-21-00244,candidate,8300
+funder-3445683c7c,Lawson for Supervisor,CC-12-01253,candidate,8250
+funder-f0d26c5898,Republican Party of the City of Richmond,PP-12-00723,party,8250
+funder-1347625b3b,Watts for Delegate,CC-12-01081,candidate,8161
+funder-2e3bccd426,Adele for Delegate,CC-22-00007,candidate,8160
+funder-7fe77f8b7c,Friends of Bill Cleaveland,CC-12-01412,candidate,8143
+funder-12fb03e95e,Mavis Taintor for Delegate,CC-17-00207,candidate,8000
+funder-df5f6a2ef0,Elizabeth Guzman for Delegate,CC-16-00383,candidate,8000
+funder-cad1e6f906,Ben Cline for Virginia House of Delegates,CC-12-01192,candidate,7800
+funder-35e0aab8e8,Friends of Rich Anderson,CC-12-00168,candidate,7700
+funder-025205e094,Davenport for Mayor,CC-18-00256,candidate,7500
+funder-1db724a287,Fisette for Arlington,CC-12-00124,candidate,7500
+funder-f50ae2339a,Friends of Krupicka,CC-12-01175,candidate,7450
+funder-32e181a52b,Staunton Democratic Committee,PP-24-00003,party,7354
+funder-d1259ad8a0,Spruill for Senate,CC-16-00214,candidate,7200
+funder-4532564192,Friends of Elizabeth Guzman,CC-25-00058,candidate,7168
+funder-0216181abe,8th Congressional District Republican Committee,PP-12-00184,party,7000
+funder-32b64c6f51,Dyer Difference,CC-18-00247,candidate,7000
+funder-4feafcdcf9,Fraim for Mayor,CC-13-00358,candidate,7000
+funder-aaf95d3a79,Hyland for Supervisor,CC-12-00464,candidate,7000
+funder-def7754040,Laquan Austion Election Committee,CC-17-00044,candidate,7000
+funder-f0347ad728,Friends of David Yancey,CC-12-00174,candidate,7000
+funder-f95bda1803,Krasnoff for Mayor,CC-12-00719,candidate,7000
+funder-2686383bf2,Kaye Kory for House of Delegates,CC-12-01304,candidate,6775
+funder-d81fc34008,Diggs for Senate,CC-22-00138,candidate,6562
+funder-d9049d8aaa,Friends of John Jenkins,CC-12-00330,candidate,6550
+funder-15ab6aea40,Hanger Campaign Committee,CC-12-01246,candidate,6450
+funder-ce1aa57d64,Friends of Dave Foster,CC-14-00247,candidate,6450
+funder-8eee02550c,Prince WIlliam County Republican Committee,PP-12-00411,party,6429
+funder-c7e3ebf4e7,Minchew for Delegate,CC-12-00956,candidate,6414
+funder-53cb22e50f,Mike Mullin for Virginia,CC-16-00322,candidate,6351
+funder-7eaf4745ef,Friends of Walter Alcorn,CC-19-00104,candidate,6323
+funder-5249222ff1,Kannan Srinivasan for Loudoun Treasurer,CC-19-00463,candidate,6236
+funder-ccecb6116d,Benny Zhang for Williamsburg City Council,CC-16-00105,candidate,6150
+funder-3d1a85654f,Roanoke United 4 Trish,CC-20-00008,candidate,6024
+funder-431687e99f,John Cox for Delegate,CC-12-00189,candidate,6000
+funder-8120216c32,Fredericksburg Democratic Committee,PP-22-00001,party,6000
+funder-b84d6497d8,Friends of Yesli Vega,CC-18-00564,candidate,6000
+funder-cb8841d87c,Friends for Jen Kiggans,CC-19-00498,candidate,5989
+funder-142c23836a,Goochland County Republican Committee,PP-23-00024,party,5984
+funder-67955c0012,PHIL FOR VIRGINIA,CC-19-00242,candidate,5850
+funder-6543ba5554,Sharon Bulova for Chairman,CC-12-01101,candidate,5750
+funder-6678e526a9,Gloucester County Democratic Committee,PP-24-00014,party,5700
+funder-cf39c214d0,The Committee to Elect Atoosa Reaser,CC-18-00401,candidate,5656
+funder-2802cbe556,Vote Elizabeth Bennett-Parker,CC-18-00147,candidate,5547
+funder-6ae2ce0851,Margaret Franklin for Woodbridge,CC-25-00932,candidate,5500
+funder-a3eb31f7ca,Friends of Phyllis Randall,CC-14-00415,candidate,5500
+funder-a8163aa591,Friends of Colin Stolle,CC-13-00003,candidate,5500
+funder-a998d7672b,Friends of Gordon Helsel,CC-12-00921,candidate,5500
+funder-717d82fde8,Jennifer Carroll Foy for Delegate,CC-17-00071,candidate,5495
+funder-2256316150,Joseph Lindsey for House of Delegates,CC-14-00246,candidate,5415
+funder-7ae171a8bc,Friends of Steve Descano,CC-18-00369,candidate,5300
+funder-c54647e8d3,Gloucester County Republican Party,PP-23-00004,party,5250
+funder-ca0341bc6c,Friends of Sean Monteiro,CC-22-00714,candidate,5250
+funder-d8312fe332,New Kent County Republican Committee,PP-25-00003,party,5250
+funder-ec32afa6d8,Friends of Debra Rodman,CC-19-00396,candidate,5250
+funder-7b66ec82b1,Henson for Virginia,CC-22-00098,candidate,5243
+funder-6c9000af33,Dave LaRock for Delegate,CC-13-00086,candidate,5200
+funder-1e689d8313,Roanoke City Democratic Committee 1,PP-20-00005,party,5150
+funder-d74a5ea9e5,Friends of Travis Nembhard,CC-23-00514,candidate,5060
+funder-09364365b9,Portsmouth Democratic Committee,PP-12-00090,party,5000
+funder-105c1a9f1f,Winsome for Governor,CC-24-00519,candidate,5000
+funder-16eb516889,Jett for Sheriff of Stafford County,CC-12-00314,candidate,5000
+funder-33527ff39e,Chafin for Delegate,CC-13-00112,candidate,5000
+funder-3d261bbcec,Friends of Duane Adams for Supervisor,CC-25-00260,candidate,5000
+funder-6954639f86,Friends of Vaughters for Supervisor,CC-22-00730,candidate,5000
+funder-81289ecaa4,Bonita Anthony for Delegate,CC-22-00285,candidate,5000
+funder-877832d444,Prince Edward County Republican Committee,PP-26-00019,party,5000
+funder-a8b7659b5a,Joannou Campaign,CC-12-00401,candidate,5000
+funder-ab88abe2f5,Neri for Delegate,CC-19-00826,candidate,5000
+funder-ae738af251,Angelia Williams Graves for Delegate,CC-20-00377,candidate,5000
+funder-c645d5e790,Republican Party of Chesapeake,PP-12-00358,party,5000
+funder-e541382bc8,AWard for Virginia,CC-25-00013,candidate,5000
+funder-ee643e7efd,Matthew James For the House of Delegates,CC-12-01248,candidate,5000
+funder-eb20e3bb5b,Alexandria Democratic Committee,PP-12-00410,party,4999
+funder-94d48a0eca,Flax for Delegate,CC-21-00317,candidate,4902
+funder-1dc6853c14,Elect Kyle McDaniel,CC-23-00457,candidate,4852
+funder-575899b4b0,Friends of Ross Spicer,CC-19-00097,candidate,4850
+funder-fb44442c87,Stafford County Democratic Committee,PP-12-00848,party,4840
+funder-1f6d4093ca,Campaign to Elect Marshall Pattie,CC-12-01213,candidate,4835
+funder-5ff6d2b6a8,April for Algonkian,CC-22-00757,candidate,4800
+funder-ed0a56c687,Friends of Glenn R. Davis,CC-13-00108,candidate,4800
+funder-7cd4eb4cc4,Friends of Kenneth Alexander,CC-12-01363,candidate,4750
+funder-862ecba92c,Katrina Callsen for Delegate,CC-22-00740,candidate,4750
+funder-980f890a88,McKinley Price for Mayor,CC-12-01121,candidate,4750
+funder-eba67626ba,LeMunyon for Delegate,CC-12-01063,candidate,4750
+funder-14fa7312f5,Fraser for Council,CC-24-00119,candidate,4500
+funder-73c54c9e61,Debra Gardner for Delegate,CC-20-00402,candidate,4500
+funder-a1ccaa7779,Arben for Sterling,CC-23-00394,candidate,4500
+funder-0f04ce4d19,Friends of John Uhrin,CC-18-00423,candidate,4450
+funder-b0113ee80e,Mark for Manassas,CC-21-00980,candidate,4442
+funder-d907a50c32,Jonathan Lyle for Supervisor,CC-23-00030,candidate,4375
+funder-e901e1042e,Friends of Karl Leonard,CC-13-00603,candidate,4330
+funder-25a7d3eaf4,Citizens For Kiesha Preston,CC-20-00160,candidate,4275
+funder-2d9683d3e6,Laufer for Delegate,CC-22-00344,candidate,4000
+funder-392b46841d,Wampler for Senate,CC-12-01114,candidate,4000
+funder-6db3353127,Penny Gross for Supervisor,CC-12-01473,candidate,4000
+funder-aadf3ffbf4,Fauquier County Republican Committee,PP-12-00453,party,4000
+funder-aecbf0ed10,Shannon Taylor for Virginia,CC-24-00375,candidate,4000
+funder-06886d624f,Friends of Robert Ike,CC-12-00010,candidate,3975
+funder-46896f25db,Kondratick for Delegate,CC-12-00187,candidate,3883
+funder-ae80093019,Washington County Democratic Committee,PP-21-00011,party,3850
+funder-5ca00f7f7e,Friends of Russet Perry,CC-22-00661,candidate,3835
+funder-84977c303f,Friends of Stella G Pekarsky,CC-23-00095,candidate,3822
+funder-1b322e4f0e,Mark Levine for Delegate,CC-15-00290,candidate,3800
+funder-802e79b5e8,Cole for VA,CC-18-00583,candidate,3750
+funder-959bbd64ad,Virginians for Suhas Subramanyam,CC-23-00669,candidate,3750
+funder-826f023027,Sara for Virginia,CC-21-00227,candidate,3720
+funder-f53af17269,Friends of Kelly McGinn,CC-19-00358,candidate,3692
+funder-85658ac2a2,Friends of Kim Melnyk,CC-14-00269,candidate,3687
+funder-03994be416,Miller for Clerk,CC-17-00152,candidate,3565
+funder-25e52f8907,Friends of Frank Principi,CC-12-00276,candidate,3550
+funder-5da08a81bf,Turpin for Senate,CC-19-00425,candidate,3550
+funder-41bdaaa84f,Marty for Delegate,CC-22-00002,candidate,3525
+funder-2949d07be2,Friends of Michael Frey,CC-12-00388,candidate,3500
+funder-31a9036e5b,Friends of NagiReddi,CC-19-00450,candidate,3500
+funder-86008a3c30,Collins for Delegate,CC-15-00204,candidate,3500
+funder-a55530d7e2,Friends of Steve Elswick,CC-12-01171,candidate,3500
+funder-bb5966a962,Elect Atoosa Reaser,CC-22-00534,candidate,3500
+funder-d93033070b,Pete for Governor,CC-20-00424,candidate,3500
+funder-f6332907d9,Ridgeway For Delegate,CC-19-00430,candidate,3290
+funder-1b1e18aed9,Andria McClellan for Senate,CC-13-00499,candidate,3250
+funder-333f1b2695,Norton for Delegate,CC-21-00247,candidate,3250
+funder-70a0e9fb41,Republican Party of Hampton,PP-12-00068,party,3250
+funder-b9d47e7d47,Friends of Greg Underwood,CC-12-01286,candidate,3250
+funder-418f099704,Friends of Blythe A Scott,CC-21-00302,candidate,3188
+funder-9f0ef28c0e,DuBois for Delegate,CC-20-00412,candidate,3184
+funder-b12049afa4,Friends of Ronnie Ross,CC-18-00265,candidate,3181
+funder-cda81f7b9e,Friends of Laura Jane Cohen,CC-22-00695,candidate,3125
+funder-3fa785db5e,Albemarle County Republican Committee,PP-12-00327,party,3122
+funder-04f71b0a84,Friends of Blakely Lockhart,CC-21-00246,candidate,3108
+funder-850de5457d,Rasoul Works for Virginia,CC-20-00369,candidate,3050
+funder-081b82fb5c,Friends of Linwood Branch,CC-22-00376,candidate,3000
+funder-182c2d68bf,Downey for Virginia,CC-18-00529,candidate,3000
+funder-8eebc4d6db,Dwight Jones for Mayor,CC-12-00832,candidate,3000
+funder-9d6adb9e1f,Katie Cristol for County Board,CC-15-00153,candidate,3000
+funder-a5cd68e1a2,Ed Gillespie for Governor,CC-16-00419,candidate,3000
+funder-a72b64f34f,Friends of Jennifer Wexton,CC-12-01170,candidate,3000
+funder-c72bcc7d18,Friends of Anton Bell,CC-19-00124,candidate,3000
+funder-d1e4577513,Mulchi4Senate,CC-23-02485,candidate,3000
+funder-df2390fc48,Friends of Suzanne Volpe,CC-18-00355,candidate,3000
+funder-eb7c61c54f,Lucas for Senate Campaign,CC-12-01237,candidate,3000
+funder-dd6d22e385,Rockbridge Area Republican Committee,PP-21-00002,party,2956
+funder-672777755d,Hank Partin for Sheriff,CC-15-00516,candidate,2950
+funder-86f4442004,Luke Priddy for Roanoke,CC-22-00300,candidate,2914
+funder-5a3a8ea76b,Friends of Amanda Chase,CC-14-00257,candidate,2800
+funder-a378ef9473,Friends of Richard Prado,CC-25-00588,candidate,2790
+funder-a8be258b64,Friends of Heather Mitchell,CC-19-00284,candidate,2771
+funder-395fb8a0d6,Waymack for Clerk,CC-21-00890,candidate,2750
+funder-86bafb6437,Newport News Republican City Committee,PP-12-00262,party,2750
+funder-af8f412fdb,Colgan for State Senate,CC-12-00226,candidate,2750
+funder-f7eceb82a7,Friends of Kevin Carroll,CC-19-00056,candidate,2633
+funder-e2236ab91a,Friends of Katherine Jordan,CC-20-00110,candidate,2600
+funder-84aa7a9cbb,Arlington County Democratic Committee,PP-12-00503,party,2593
+funder-64f9137b35,Carter For Virginia,CC-16-00043,candidate,2586
+funder-19e110c6f6,Friends of Wendy Gooditis,CC-17-00091,candidate,2579
+funder-4145390990,Friends of Rue Willis,CC-24-00206,candidate,2572
+funder-b033e1b67b,Loudoun County Democratic Committee,PP-12-00587,party,2570
+funder-4202ac952e,Friends of Kelly Fowler,CC-17-00066,candidate,2550
+funder-19343d50ea,Jessica Swanson for School Board,CC-19-00049,candidate,2500
+funder-2bdbd67667,Tanner For Delegate,CC-17-00110,candidate,2500
+funder-3e9e827a69,Friends of Bill Bolling,CC-12-01296,candidate,2500
+funder-50db8abe8d,Friends of Kelly Convirs-Fowler,CC-24-00501,candidate,2500
+funder-758a802267,Re-Elect Delegate Bob Brink,CC-12-00864,candidate,2500
+funder-b26a5bebb0,Friends of Rodney Lusk,CC-18-00562,candidate,2500
+funder-beece2b997,9th District Democratic Committee,PP-12-00859,party,2500
+funder-bf24f43de6,Stacey Kincaid for Sheriff,CC-13-00424,candidate,2500
+funder-f430f0cef1,Friends of Garrett McGuire,CC-25-00953,candidate,2500
+funder-f52ac18d86,"Youngkin for Governor, Inc.",CC-21-00082,candidate,2500
+funder-e523563493,Virginians for Jamie,CC-25-00220,candidate,2499
+funder-a75cc9e5b5,Friends of Barclay Winn,CC-13-00592,candidate,2450
+funder-50fe58c0fc,Schaefer4Clerk,CC-12-01269,candidate,2401
+funder-44f9a65170,Suffolk Democratic Committee,PP-24-00007,party,2400
+funder-8821946595,Valley Leadership Trust,PP-12-00771,party,2353
+funder-d2c6782ccb,Friends of Andrea Bailey,CC-15-00011,candidate,2290
+funder-4648b90a7e,Friends of Bill Euille,CC-12-00313,candidate,2250
+funder-60d5150514,George Clark for Supervisor,CC-22-00780,candidate,2250
+funder-c398a045e0,Friends of Sue Sadler,CC-14-00406,candidate,2250
+funder-f0b8f9cd11,Mark Berg For Delegate,CC-13-00136,candidate,2250
+funder-e3e5e360c9,Friends of Jim O'Sullivan,CC-12-01379,candidate,2200
+funder-e20925e50d,Hester for Treasurer,CC-17-00080,candidate,2188
+funder-2c0a9c7d35,Friends of Justin Fairfax,CC-16-00165,candidate,2150
+funder-bde2c99a33,John Cook for Supervisor,CC-12-00873,candidate,2150
+funder-18a287a918,Friends of Tavarris Spinks,CC-20-00254,candidate,2100
+funder-420ef8e4af,JD for Arlington,CC-24-00229,candidate,2100
+funder-79747ba304,Friends of Tommy Branin,CC-15-00203,candidate,2100
+funder-7df176f1d0,FRIENDS OF BRIAN KEITH TRIPLETT,CC-25-00195,candidate,2100
+funder-cc7d70d1cc,Bethany Harrison For Commonwealth's Attorney,CC-17-00078,candidate,2100
+funder-6294ce52f5,Friends of Rob Coleman,CC-12-00325,candidate,2092
+funder-5bbde87be4,Wheeler for PWC,CC-18-00478,candidate,2083
+funder-871b1930b1,Friends of Travis Bird,CC-14-00396,candidate,2050
+funder-0dc2c29d7d,Dudenhefer for Delegate,CC-12-01139,candidate,2000
+funder-190dd7cead,Evans for Delegate,CC-19-00282,candidate,2000
+funder-23277ff0e9,Wright For Va,CC-22-00223,candidate,2000
+funder-29ad5fc232,Friends of Karen Schultz,CC-12-01293,candidate,2000
+funder-44ec6183d8,Chase for Governor,CC-20-00107,candidate,2000
+funder-6486b68a8d,Wilson For Mayor,CC-17-00739,candidate,2000
+funder-649e3d7c1b,Riley for Delegate,CC-23-00643,candidate,2000
+funder-a194b86a21,Samirah for Delegate,CC-18-00469,candidate,2000
+funder-d076135983,Stafford County Republican Committee,PP-12-00077,party,2000
+funder-d19cf4774e,Landes for Delegate,CC-12-01006,candidate,2000
+funder-ead720e4d9,Colin4VA,CC-13-00044,candidate,2000
+funder-ee61b49831,King for Prince William County Sheriff,CC-18-00359,candidate,2000
+funder-efb61ba3fc,Friends of Kevin Onizuk,CC-13-00151,candidate,1943
+funder-d660d6d62f,Friends of Rusty McGuire,CC-23-00526,candidate,1903
+funder-0aee5e0730,Tilly for Delegate,CC-17-00124,candidate,1900
+funder-2fe878ff74,Tara for Virginia,CC-22-00545,candidate,1900
+funder-3ab4035f1a,Lawson for PWC Chair,CC-23-00698,candidate,1892
+funder-cbd546f6d2,VanValkenburg for Delegate,CC-17-00047,candidate,1878
+funder-74ba641689,Friends of B. J. Roberts,CC-19-00125,candidate,1850
+funder-944944186b,Dance for Delegate,CC-12-00300,candidate,1850
+funder-cd322f0448,Shippee for Delegate,CC-22-00290,candidate,1850
+funder-37c41bf242,Slutzky for Supervisor,CC-18-00568,candidate,1810
+funder-6bb2755473,McCabe for Senate,CC-15-00400,candidate,1789
+funder-a6e5546f7c,Friends of Robyn Lady,CC-23-00226,candidate,1760
+funder-3fbcc5fd07,Friends of Emily Jordan,CC-23-00140,candidate,1750
+funder-5a65702868,Friends of Ruth Anderson,CC-15-00054,candidate,1750
+funder-cd42ffe1f7,Friends of Christopher Holmes,CC-21-00352,candidate,1750
+funder-0e45572fbb,Jon Pepper for School Board,CC-25-00621,candidate,1748
+funder-b4e763a167,Friends of Jennifer Baker,CC-14-00062,candidate,1725
+funder-33eff112a1,Manassas Manassas Park Cities Democratic Committee,PP-20-00003,party,1700
+funder-8b27777800,Citizens for Jones,CC-12-00290,candidate,1700
+funder-6db44696fe,Amy Laufer for City Council,CC-17-00035,candidate,1694
+funder-352a57fc14,Roday for Richmond,CC-24-00133,candidate,1681
+funder-40dcab65c4,11th Congressional District Democratic Committee,PP-12-00366,party,1615
+funder-0a509fd2b8,Fairfax County Republican Committee,PP-12-00456,party,1610
+funder-1863f9b508,Rod Hall for Delegate,CC-15-00041,candidate,1600
+funder-01caa12f69,Kenny Meteiver for Delegate,CC-21-00389,candidate,1597
+funder-744f69957e,Augusta County Democratic Committee,PP-24-00013,party,1577
+funder-3960347d44,Newbille for City Council,CC-19-00142,candidate,1550
+funder-ccf306e952,Friends of Farinholt,CC-13-00065,candidate,1550
+funder-60d8a1eff3,Parisa For Justice,CC-18-00540,candidate,1545
+funder-32b0519438,Warren for Sheriff,CC-12-00176,candidate,1525
+funder-647e854e54,Jason for Virginia,CC-23-01340,candidate,1513
+funder-0de543a20b,Spotsylvania County Democratic Committee,PP-12-00127,party,1500
+funder-390d2cb932,Stamos for Commonwealth's Attorney,CC-12-00266,candidate,1500
+funder-3b262742fd,Amherst County Republican Committee,PP-22-00005,party,1500
+funder-47f1e8c215,Friends of Elaine Tholen,CC-19-00340,candidate,1500
+funder-5563418d2a,Ram for Virginia,CC-24-00551,candidate,1500
+funder-56e0e8c4ed,Friends of Dave Rosado,CC-23-02223,candidate,1500
+funder-6a00b30406,Friends of Rhonda Seltz,CC-19-01002,candidate,1500
+funder-75eada4921,"Friends of Tom P. Barbour, Jr.",CC-21-00001,candidate,1500
+funder-7f5aba9955,Lynchburg Republican City Committee,PP-12-00297,party,1500
+funder-85c2b94a25,Friends of David Ramadan,CC-12-00446,candidate,1500
+funder-8f45aa7d36,Friends of Cliff Hayes,CC-19-00141,candidate,1500
+funder-c629bc36c9,Rouse for Virginia,CC-24-00242,candidate,1500
+funder-da9e76e6b9,Friends of Canek,CC-18-00084,candidate,1500
+funder-f4e4b9df9a,Colonial Area Republican Men's Association (CARMA),PP-12-00048,party,1500
+funder-9085b65db8,Stephanie For Lynchburg,CC-22-00201,candidate,1450
+funder-3dac4bacaa,Friends of Shannon Kane,CC-13-00598,candidate,1433
+funder-4d17964dd0,Sue Dibble For Supervisor,CC-19-00213,candidate,1412
+funder-88fb55f96c,Chris Butler for Supervisor,CC-15-00058,candidate,1400
+funder-e045ef1f7c,Friends of Barbara Kanninen,CC-20-00191,candidate,1400
+funder-3c872dde94,Friends of Jacob for Virginia,CC-22-00759,candidate,1356
+funder-2db5c7343b,11th Congressional District of VA Republican Committee,PP-12-00457,party,1350
+funder-fd7da5903d,Chaz for Clerk,CC-12-00177,candidate,1350
+funder-c4fa56652e,Richmond City Democratic Committee,PP-12-00372,party,1315
+funder-4f55ad37c8,Dillender for Delegate,CC-21-00182,candidate,1300
+funder-9beca2b0a8,Friends of Scott C. Hook,CC-19-00236,candidate,1300
+funder-ac49a8e9b6,Evelyn Powers for Treasurer,CC-13-00181,candidate,1300
+funder-dc143f1915,Friends of Suzy Kelly,CC-12-01178,candidate,1300
+funder-fc30c1b8ca,Suzanne Fox for Leesburg,CC-18-00306,candidate,1300
+funder-0aa4c07e25,Friends of Melody Scalley,CC-14-00073,candidate,1275
+funder-000698af0e,Mamie B Johnson for Norfolk,CC-14-00166,candidate,1250
+funder-1a8f5561d6,Holly Seibold for Delegate,CC-22-00610,candidate,1250
+funder-21a3f0d525,Monty Mason for Delegate,CC-12-01458,candidate,1250
+funder-24f14fe189,Friends of Shelly Simonds,CC-14-00320,candidate,1250
+funder-31e6bbc455,Friends of Steven Jansen,CC-17-00015,candidate,1250
+funder-44088e8048,Amelia for Virginia Beach,CC-22-00164,candidate,1250
+funder-4b8bbb62f5,Friends of Wayne Coleman,CC-13-00340,candidate,1250
+funder-66818bf713,Josh For Virginia,CC-26-00166,candidate,1250
+funder-6e4bdcf649,Friends of Nicole M. Price,CC-12-01300,candidate,1250
+funder-765b9cc103,Friends of Janet Howell,CC-12-01138,candidate,1250
+funder-87ecf6f23b,Mark Herring for Attorney General,CC-12-01349,candidate,1250
+funder-a4e5869a91,George Barker for Senate,CC-12-01231,candidate,1250
+funder-ad8dcdbb2b,Lizzie for Virginia,CC-17-00148,candidate,1250
+funder-1409d42821,Lewis Walker for Delegate,CC-12-01368,candidate,1200
+funder-162767e9a0,Luther Cifers for Virginia,CC-24-00542,candidate,1200
+funder-23d8591b03,Pleas for Suffolk VA,CC-21-00129,candidate,1200
+funder-581de4cc9b,Justin Wilk for Prince William,CC-15-00132,candidate,1200
+funder-7334856fd9,Stimpson for Lt. Governor,CC-12-01377,candidate,1200
+funder-3e465d7fc9,Friends of Rocky Holcomb,CC-22-00161,candidate,1198
+funder-fb2ce4c6f5,Friends of Ramin Fatehi,CC-20-00320,candidate,1187
+funder-3ab321ee5e,Andrew Owen for Treasurer,CC-25-00057,candidate,1179
+funder-a1fef67f9c,Carnegie for Delegate,CC-25-00041,candidate,1179
+funder-239b0c94cf,Friends of Kelly Burk,CC-18-00033,candidate,1150
+funder-747095e785,Friends of Jennifer Chronis,CC-15-00073,candidate,1126
+funder-fb25483096,Boddye for Progress,CC-16-00382,candidate,1120
+funder-4399ece06f,Tony Barney for Supervisor,CC-13-00048,candidate,1106
+funder-4ab09779fc,Friends of Jeffrey Feld,CC-20-00155,candidate,1094
+funder-470798e2e3,Friends of Andrew Resnick,CC-14-00329,candidate,1075
+funder-9a8c0a10be,Friends of Dutch Hillenburg,CC-19-01011,candidate,1038
+funder-746a082be6,Friends of Connor Wood,CC-18-00345,candidate,1033
+funder-11ed2bd2c8,Friends of Tumay II,CC-24-00555,candidate,1015
+funder-71ae05f39d,Jackie Glass for Norfolk,CC-21-00405,candidate,1011
+funder-e3bde8ad94,Friends of Rick Bookwalter,CC-22-00403,candidate,1010
+funder-0410d751d8,Friends of Andy Pittman,CC-22-00769,candidate,1000
+funder-0ee7fab8ba,City of Manassas Republican Party,PP-24-00012,party,1000
+funder-11cf789e27,Boddye for Supervisor,CC-18-00418,candidate,1000
+funder-14a173fb3e,Maynard Keller for City Council,CC-20-00130,candidate,1000
+funder-18dbc25f6d,Chris Falcon for Fairfax Clerk,CC-22-00277,candidate,1000
+funder-1df8a7d522,Friends of Karl Frisch,CC-22-00641,candidate,1000
+funder-24d5cce548,City of Fairfax Democratic Committee,PP-24-00005,party,1000
+funder-26d8f53d0c,Friends of Barbara Comstock,CC-12-00153,candidate,1000
+funder-272b03d670,Dave For Courtland,CC-19-00129,candidate,1000
+funder-2bec71fe60,Karen Greenhalgh for Delegate,CC-20-00381,candidate,1000
+funder-2f104570a5,Rishell for Manassas Park,CC-16-00044,candidate,1000
+funder-2f13533759,Friends of Kim Melnyk 2022,CC-22-00404,candidate,1000
+funder-33909d9d0e,Friends of Andy Protogyrou,CC-14-00033,candidate,1000
+funder-3ced95822d,Friends of Toni Radler,CC-13-00302,candidate,1000
+funder-42070e36b4,Re-Elect Sen Mary Margaret Whipple,CC-12-00865,candidate,1000
+funder-4bdd4b6d4c,Karen Mallard for Delegate,CC-19-00080,candidate,1000
+funder-51c88b9869,Mike Jones for Delegate,CC-21-00077,candidate,1000
+funder-61be7690fa,Hala for Virginia,CC-20-00306,candidate,1000
+funder-6bedaf37e7,Friends of Koran T. Saines,CC-15-00026,candidate,1000
+funder-718ce4c43c,Friends of David Radford,CC-19-00192,candidate,1000
+funder-760c5f4f5d,Jarris Taylor For Delegate,CC-23-01047,candidate,1000
+funder-7696bdf298,Friends of Harvey Morgan,CC-12-01118,candidate,1000
+funder-79decd81a2,McCabe for Mayor,CC-15-00815,candidate,1000
+funder-7a7bfa4c53,Ward for Delegate,CC-21-00294,candidate,1000
+funder-86aa6d0418,Friends of Tyrone Nelson,CC-12-00981,candidate,1000
+funder-903835e67a,Friends of Eric Schmidt,CC-23-00767,candidate,1000
+funder-98addd6c1e,Lynchburg Democratic Committee,PP-12-00234,party,1000
+funder-9ba2c3b7ad,Committee to Elect Deshundra,CC-23-00174,candidate,1000
+funder-9c17722d52,Jennifer Rouse for Council,CC-22-00188,candidate,1000
+funder-a021da1c64,Friends of Rick Smith,CC-14-00334,candidate,1000
+funder-a62a8a8e87,Arlington County Republican Committee,PP-12-00131,party,1000
+funder-ae1164a423,Friends of Andres Jimenez,CC-19-00083,candidate,1000
+funder-b8d1b91405,Chichester for Senate,CC-12-01132,candidate,1000
+funder-bc8ce9ea06,Don Sloan For Sheriff,CC-17-00317,candidate,1000
+funder-beda025df4,Miller for Delegate,CC-13-00084,candidate,1000
+funder-c12006f2ca,Freiling for Council,CC-21-01000,candidate,1000
+funder-c22c8dd930,Friends of Jim Ingle,CC-19-00297,candidate,1000
+funder-c9fec6dfa5,Friends of Stacey Carroll,CC-25-00105,candidate,1000
+funder-d2d567dfa4,Madison County Democratic Committee,PP-26-00003,party,1000
+funder-dd1daec34f,Cosgrove for Delegate,CC-12-01082,candidate,1000
+funder-ecf79b4cde,Bob Tata for House of Delegates,CC-12-00852,candidate,1000
+funder-eff36d9d2c,HERB JONES FOR VIRGINIA,CC-18-00362,candidate,1000
+funder-f5e41e8312,Friends of Dana H. Barakat,CC-23-01916,candidate,1000
+funder-f734a94c9a,Hampton Democratic Committee,PP-12-00605,party,1000
+funder-fa9ae4a40b,Friends of Stephen Ferguson,CC-22-00294,candidate,1000
+funder-fbcd7a052a,Friends of J. Shane Newcombe,CC-19-00888,candidate,1000
+funder-45fdbeb2de,Nate For Treasurer,CC-25-00303,candidate,989
+funder-1b7f2baf79,Rebecca Leser for Virginia,CC-18-00533,candidate,967
+funder-6e31b0fd35,Re-elect Laura Dent,CC-24-00154,candidate,953
+funder-8c6e733e51,Meredith Hutton for Supervisor,CC-23-01016,candidate,944
+funder-4b4779a579,Friends of Martha Mugler,CC-19-00014,candidate,932
+funder-d4b50a5317,Stan for Virginia,CC-19-00060,candidate,925
+funder-ecabc4f8b8,Friends of Elaine Walters,CC-25-00175,candidate,924
+funder-5147718a58,Friends of John Frey,CC-13-00170,candidate,910
+funder-049c1d5d1f,Friends of Gary Pan,CC-19-00411,candidate,900
+funder-46d40b0885,Friends of Elizabeth Bennett-Parker,CC-26-00023,candidate,900
+funder-698c1ea8f9,Earnie Porta for Supervisor,CC-14-00368,candidate,900
+funder-c848f6b8ca,Chesapeake Democratic Committee,PP-12-00474,party,900
+funder-275961668f,Charlottesville Democratic Committee,PP-12-00047,party,895
+funder-10cd9f5d23,Friends of Ken Peterson,CC-12-01179,candidate,850
+funder-2a8f748615,Patrick County Democratic Committee,PP-26-00006,party,850
+funder-9ff696e31a,Williamson For Supervisor,CC-13-00325,candidate,850
+funder-5cee2e81b4,Paul Mahoney for Supervisor,CC-23-00307,candidate,800
+funder-bc5525da51,West for Council,CC-12-00148,candidate,800
+funder-5a4e87a3fc,SCOTT SEATON FOR AUGUSTA BOARD OF SUPERVISORS,CC-23-01224,candidate,775
+funder-8e423456d9,Friends of Esther Nizer,CC-23-00190,candidate,756
+funder-325997119a,Kahlon For Delegate,CC-16-00429,candidate,750
+funder-5515dc8fb4,Elizabeth Miller for Delegate,CC-13-00292,candidate,750
+funder-57eea9f6e2,Kim Taylor for Virginia,CC-21-00057,candidate,750
+funder-818c1126f4,Friends of John Taylor Chapman,CC-12-00439,candidate,750
+funder-9653d32578,de la Pava For Treasurer,CC-13-00094,candidate,750
+funder-973592b34d,Critzer for Delegate,CC-25-00087,candidate,750
+funder-a224b0c244,Gerhardt For Supervisor,CC-15-00137,candidate,750
+funder-a9da1ab07d,David R. Hines for Sheriff,CC-12-00591,candidate,750
+funder-aa34c6273b,Friends of Sheila Noll,CC-21-00193,candidate,750
+funder-b1e2089fdf,Amy Darby for City Council,CC-21-00988,candidate,750
+funder-b678e6dfa8,Kenya Gibson for Council,CC-24-00041,candidate,750
+funder-c240985b47,Bill Dale for City Council,CC-20-00260,candidate,750
+funder-cdef98a525,Friends of Michelle Davis-Younger,CC-18-00266,candidate,750
+funder-d44ad6049d,Friends of Jen Wall,CC-19-00474,candidate,750
+funder-e80d967887,Alexandria Republican City Committee,PP-12-00183,party,750
+funder-7f2d4fccfa,Chuck Pace for School Board,CC-24-00326,candidate,748
+funder-05389f1472,Boysko for Delegate,CC-12-01395,candidate,745
+funder-3ebddec235,Friends of Alicia E. Smith,CC-21-01118,candidate,731
+funder-3097c0dd95,Friends of Steve Best,CC-18-00047,candidate,725
+funder-5bb666cc97,KSumers for Supervisor,CC-22-00788,candidate,717
+funder-10996623bf,Cody Conner For City Council,CC-24-00131,candidate,717
+funder-32ba44d161,Friends of Duane Adams,CC-17-00420,candidate,716
+funder-826fa8446e,Friends of John Sitka,CC-22-00250,candidate,710
+funder-9b1af2321b,Denise for School Board,CC-20-00316,candidate,704
+funder-57d6130177,Friends of John Miller,CC-12-01153,candidate,700
+funder-61b7dc903d,Scott 4 Chancellor,CC-19-00547,candidate,693
+funder-a7a38b859c,Caffrey For VA,CC-17-00750,candidate,687
+funder-82d12bd766,Kristen Nelson for Clerk of Court,CC-15-00004,candidate,650
+funder-f4a129feaf,Friends of Kristen Larson,CC-16-00185,candidate,650
+funder-f6d2f32b3c,Friends of Lynda Fairman,CC-23-02001,candidate,650
+funder-a25722de79,FRIENDS OF CANOVA PETERSON,CC-12-00961,candidate,646
+funder-38d3d9e73b,Jimmy Bierman for Supervisor,CC-22-00732,candidate,641
+funder-233b454dbb,Friends of Willie Deutsch,CC-15-00084,candidate,638
+funder-d000aae133,Friends of Karen Keys-Gamarra,CC-23-00530,candidate,625
+funder-d239863aa7,Jim Wood for City Council,CC-12-01058,candidate,625
+funder-312993285c,Republican Party of Norfolk,PP-12-00685,party,620
+funder-6fbc848309,Committee to Elect Liz Altieri for Radford School Board,CC-18-00068,candidate,615
+funder-0b3c320d5a,Campaign Committee of Mike Callan for School Board,CC-22-00050,candidate,600
+funder-1b4380f7f0,Friends of Stephen Roane,CC-21-00332,candidate,600
+funder-2e0db443d4,Friends of John Rector,CC-22-00432,candidate,600
+funder-731bc4320f,Adams4Delegate,CC-17-00086,candidate,600
+funder-a17a02761b,Parker for Council,CC-18-00115,candidate,600
+funder-d1ab8e7bc3,Johnson for Delegate,CC-17-00075,candidate,600
+funder-ecddb8e910,Mamye BaCote for House of Delegates,CC-12-00885,candidate,600
+funder-8754a844c8,"Friends of Raymond A. Bell, Jr.",CC-12-00877,candidate,600
+funder-f5498ed2fa,Friends of Harold Pyon,CC-20-00423,candidate,575
+funder-06e5b9ee14,Briskman for Supervisor,CC-18-00409,candidate,564
+funder-de0074c100,Friends of Nicole Cole,CC-21-00195,candidate,559
+funder-177c35cb18,Friends of Deborah Frazier,CC-19-00722,candidate,550
+funder-33c44d0f55,Jeff Bruzzesi for Virginia,CC-23-00933,candidate,540
+funder-40f80e473d,Friends of Petra Nadal,CC-15-00458,candidate,537
+funder-229a5449e6,Morgan Goodman for Virginia,CC-17-00270,candidate,530
+funder-efbe3add41,Bill Rossello for City Council,CC-21-00174,candidate,525
+funder-f99e101706,Pettitt for School Board,CC-12-01205,candidate,521
+funder-7b41a64d3a,Friends of Roger Zurn,CC-19-00032,candidate,516
+funder-897b92de52,Friends of Chris Obenshain,CC-22-00009,candidate,512
+funder-02b12107b8,Friends of William Andrew Reese,CC-21-00775,candidate,500
+funder-09f28dabe4,Friends of Charlie Schmidt,CC-25-00900,candidate,500
+funder-0d57369fb5,Ralph Smith Senate Committee,CC-12-01150,candidate,500
+funder-16d230842b,Friends of Zuraya,CC-24-00096,candidate,500
+funder-179c9b37b8,McCarty4Change,CC-15-00603,candidate,500
+funder-205a2b5d45,DeHaven for Chairman,CC-19-00050,candidate,500
+funder-25a6988fb7,Friends of Tim Anderson,CC-20-00374,candidate,500
+funder-2655271d25,Friends of Gerald Childress,CC-23-00398,candidate,500
+funder-28348f53a6,Elizabeth Guzman For Virginia,CC-20-00363,candidate,500
+funder-293a2faa8a,Friends of Sheriff McCabe,CC-13-00161,candidate,500
+funder-29fa7e6cf1,Michael Moore Family and Friends of,CC-17-00308,candidate,500
+funder-2ddd66264b,Friends of Bob Purkey,CC-12-00934,candidate,500
+funder-35724c962e,Mugler for Council,CC-22-00459,candidate,500
+funder-3a3e3c5ea4,Lovain for Council,CC-12-00470,candidate,500
+funder-42bdadbbca,Hollingshead for Senate LLC,CC-15-00128,candidate,500
+funder-473b07e6f1,Friends of Tommy Smigiel,CC-12-01009,candidate,500
+funder-5d3afd6df2,Stephens for Supervisor,CC-21-00386,candidate,500
+funder-6aaf55a8f9,Hippen for Virginia Beach 96,CC-22-00033,candidate,500
+funder-6c39f6e9cc,Andria McClellan for Virginia,CC-20-00388,candidate,500
+funder-6cec59eba3,Friends of Brandon Hutchins,CC-22-00145,candidate,500
+funder-71a5e99789,Scott Jacobs for Brentsville District Supervisor,CC-14-00232,candidate,500
+funder-743de9eb5e,Luke Priddy for Virginia,CC-23-00687,candidate,500
+funder-775c80e05a,Mike Caudill for Commonwealth's Attorney,CC-21-00083,candidate,500
+funder-77769c5de4,Friends of Jeremy Falls,CC-22-00053,candidate,500
+funder-7b7c1150d3,Friends of Tony Pham,CC-15-00160,candidate,500
+funder-7e2c5d2269,Andy For Tazewell,CC-21-00621,candidate,500
+funder-7fcefbb71d,Citizens for Jim Scott,CC-12-00939,candidate,500
+funder-96072c9c54,Mike Hymes for Senate,CC-14-00238,candidate,500
+funder-99c90b9841,Ray A. Conner Re-Election Campaign,CC-12-01128,candidate,500
+funder-9bbea6dbdb,FRIENDS OF DENNIS PROFFITT,CC-12-01078,candidate,500
+funder-9d0cc83cd2,Virginians for Mike Signer,CC-12-01252,candidate,500
+funder-a0502da123,Scott Jenkins for Sheriff,CC-21-00379,candidate,500
+funder-a22a8c5e67,Friends of Millie Corsoro,CC-23-00560,candidate,500
+funder-a71636c57f,Floyd County Democratic Committee,PP-26-00002,party,500
+funder-bdee2fbc90,Friends of Tim Demeria,CC-21-00112,candidate,500
+funder-c1bac51c0c,Rodman for Delegate,CC-17-00122,candidate,500
+funder-c5c386e463,Friends of TiJuana Gholson,CC-25-00124,candidate,500
+funder-c62f536f89,Friends of Robert Walter,CC-18-00144,candidate,500
+funder-ca2f6e0c59,Friends of Laird Knights For Supervisor,CC-23-02319,candidate,500
+funder-ccdb123c98,Committee For Bob Mosier,CC-14-00341,candidate,500
+funder-cd95992167,Josh King for Delegate,CC-15-00673,candidate,500
+funder-ceeff9c53f,FRIENDS OF JIM FISHER,CC-14-00260,candidate,500
+funder-d02f0afe67,McQuinn For the 81st District House Of Delegates,CC-13-00353,candidate,500
+funder-dbfebd6770,Friends of Fannon,CC-12-00182,candidate,500
+funder-ddafafc1a2,Sterling for Supervisor,CC-12-01140,candidate,500
+funder-e1356a2d65,Friends of Dhakar,CC-14-00156,candidate,500
+funder-e415a4b97f,Peterson For Senate,CC-16-00231,candidate,500
+funder-ea17b5ce1c,Glen Hill for Sheriff,CC-15-00101,candidate,500
+funder-eb1ecc1678,Friends of Hahns Copeland,CC-21-00219,candidate,500
+funder-f3eb0f5ee7,Durant for Delegate,CC-21-00167,candidate,500
+funder-f61ee46beb,Hazzard For Supervisor,CC-12-01014,candidate,500
+funder-f88a77ce5e,Matt Ward for Sheriff,CC-19-00086,candidate,500
+funder-fb000d0222,Friends of Sandy Evans,CC-15-00111,candidate,500
+funder-ff4f862755,Psimas Campaign,CC-12-00794,candidate,500
+funder-77b2020f59,Destiny for Virginia,CC-23-00736,candidate,488
+funder-03e2a8b6d2,Friends of Timothy Johnson,CC-24-00291,candidate,457
+funder-8082abc4c1,Justin Fairfax for Virginia,CC-12-01390,candidate,454
+funder-3b0957ec29,Friends of Hailey Dollar,CC-25-00015,candidate,450
+funder-1adcb060bc,Friends of Nancy Van Doren,CC-13-00575,candidate,450
+funder-550cfb666b,Yost for Delegate,CC-12-01084,candidate,450
+funder-5d6d443e0f,"Friends of Noelle Gabriel, MD",CC-16-00031,candidate,450
+funder-85c8ac9fc3,7th Congressional District Democratic Committee,PP-12-00673,party,450
+funder-671350c267,Friends of Donna,CC-23-01312,candidate,433
+funder-b1bf24ae41,Friends of Steve Martin,CC-12-01030,candidate,415
+funder-10a1e13ec5,Moon for School Board,CC-19-00003,candidate,400
+funder-372190ec9b,Friends of Charlotte McConnell,CC-18-00348,candidate,400
+funder-6f51e3d4a5,Friends of Paula Miller,CC-12-01266,candidate,400
+funder-ab8e62a776,Bateman for City Council,CC-12-01261,candidate,400
+funder-caa620c242,Vote Belote - Virginia Senate,CC-14-00367,candidate,400
+funder-e26b4733ff,Lawhorne for Sheriff,CC-12-00963,candidate,400
+funder-e990cd0b49,Citizens for Deanna Reed,CC-20-00135,candidate,400
+funder-9105a6b13f,Friends of Shyamali Hauth,CC-19-00008,candidate,395
+funder-52483cf263,Friends of Linwood Blizzard,CC-21-00115,candidate,395
+funder-d3fea67e2e,Friends of Tanya Gould,CC-21-00111,candidate,376
+funder-efeb9ac0e2,Friends of Michael Berlucchi,CC-19-00757,candidate,375
+funder-ac96b1f329,Stirrup for Delegate 21,CC-22-00710,candidate,370
+funder-84be64aef3,Friends of Laura Thompson,CC-19-00839,candidate,366
+funder-090bd0956f,Friends of Donna Price,CC-19-00478,candidate,357
+funder-2f40d6e994,Neighbors for McGlennon,CC-12-01076,candidate,350
+funder-7735a7ca21,Friends of Larry Lewis Taylor,CC-22-00352,candidate,350
+funder-ab9c7076eb,Friends of Erika Yalowitz,CC-18-00213,candidate,350
+funder-f13112c89c,Friends of Danica Roem for Senate,CC-22-00280,candidate,345
+funder-12ab4d8552,kevin Carter for Supervisor,CC-23-00387,candidate,344
+funder-881947fe19,Julian Waters for School Board,CC-17-00271,candidate,305
+funder-1aa5b8c4e2,Friends of Bruce Goodson,CC-12-01339,candidate,300
+funder-22cb09e6bb,Friends of Maggie Hansford,CC-18-00288,candidate,300
+funder-278d7ccad8,Friends of Chris Winslow,CC-15-00037,candidate,300
+funder-44709683de,Friends of Mike O'Reilly,CC-18-00575,candidate,300
+funder-44cae9d0a1,Virginia 3rd District GOP,PP-12-00626,party,300
+funder-5d4ffce096,Friends of Laura Wood Habr,CC-19-00776,candidate,300
+funder-5e1986d94e,John Reid for Virginia,CC-25-00064,candidate,300
+funder-867873cc9c,Marcia4Schools,CC-23-00618,candidate,300
+funder-98fb68faa8,"John Clay"" Atkinson for Treasurer""",CC-19-00190,candidate,300
+funder-9ea141d5b5,Sowers for Supervisor,CC-18-00480,candidate,300
+funder-b00b6c0dbe,Phil for VA,CC-22-00017,candidate,300
+funder-b583381099,Friends of Danny Plaugher,CC-15-00352,candidate,300
+funder-db8e459b15,Supporters of Jeff Reeves,CC-22-00544,candidate,300
+funder-ddb55719a0,Catell for Falmouth Supervisor,CC-25-00373,candidate,300
+funder-6a9576ca19,Mugler for Commissioner,CC-19-00002,candidate,290
+funder-9ad3226d94,Keating4Kids,CC-17-00514,candidate,287
+funder-c1bc7dec2f,Friends of Trip Chalkley,CC-12-00434,candidate,265
+funder-b9ecc0cf70,Michael Storrs,CC-22-00093,candidate,262
+funder-63135a30f7,Randy Zackrisson for School Board,CC-21-01027,candidate,255
+funder-04afc79943,Friends of Shawn Williams,CC-12-01279,candidate,250
+funder-06ed210481,Friends of Daniel W. Whitaker,CC-22-00088,candidate,250
+funder-0abd5ec0b3,Friends of Melinda Rogers for School Board,CC-23-02458,candidate,250
+funder-0ba71cefcd,Victor For Virginia,CC-22-00113,candidate,250
+funder-2f260e0105,Hudgins for Supervisor,CC-12-01094,candidate,250
+funder-32caf7c633,Friends of Fred Quayle,CC-12-01160,candidate,250
+funder-3b458d961f,Friends of Jer'Mykeal McCoy,CC-19-00813,candidate,250
+funder-47a668f590,SCOTT MILES FOR CHESTERFIELD CA,CC-18-00331,candidate,250
+funder-501da31c35,Earley for Delegate II,CC-22-00150,candidate,250
+funder-52b27028d1,Friends of Dr. Sumera Rashid,CC-23-01790,candidate,250
+funder-5a41142811,Blaine for Commonwealth's Attorney,CC-23-01519,candidate,250
+funder-5d5121a9a5,Friends of A.C. Cordoza,CC-20-00108,candidate,250
+funder-651a11ad8f,Friends of Matt Rogers,CC-20-00281,candidate,250
+funder-660f9104a6,Laufer for Virginia,CC-19-00260,candidate,250
+funder-68f9344aa5,Simonds for Senate,CC-16-00178,candidate,250
+funder-69d287b51d,LISA L LUCAS BURKE FOR PORTSMOUTH CITY COUNCIL,CC-16-00145,candidate,250
+funder-82bfcce414,Re-Elect Ben Hahn Commonwealth's Attorney,CC-21-00996,candidate,250
+funder-862320b882,Friends of Paul Walther,CC-21-00023,candidate,250
+funder-9f08dfe1f1,Friends of Ryan McElveen,CC-19-00019,candidate,250
+funder-ac35e20411,Davis for LG,CC-16-00129,candidate,250
+funder-ad2755c645,Justin Brown for Delegate,CC-15-00268,candidate,250
+funder-adcc5f950f,Krasnoff for Clerk,CC-17-00528,candidate,250
+funder-c7ac12db19,Lisa Lucas-Burke for Portsmouth City Council,CC-26-00052,candidate,250
+funder-ce1edcf14f,LaFountain for Roanoke,CC-21-00254,candidate,250
+funder-d05a125455,Micky Ogburn for School Board,CC-14-00132,candidate,250
+funder-de58418aca,Frederick County Republican Committee,PP-12-01381,party,250
+funder-e42ee4bca3,Friends of Garrison R. Coward,CC-19-00045,candidate,250
+funder-ea9eaccd64,Davis for Delegate,CC-24-00562,candidate,250
+funder-eda1c5a467,Friends of Zoran Pajevic,CC-23-02093,candidate,250
+funder-f44f5acf0f,Friends of Vernon Tillage,CC-20-00084,candidate,250
+funder-fb26d54044,Friends of Forest Hayes,CC-18-00402,candidate,250
+funder-fb55bc915a,Mayor Hager-Smith for Blacksburg,CC-17-00368,candidate,250
+funder-fbaf5a24a6,"wandablackwell4garrisonville, llc",CC-21-00914,candidate,250
+funder-c5cc461e48,Friends of Lori Silverman,CC-21-00575,candidate,245
+funder-7890006b69,Siker For Delegate,CC-21-00079,candidate,235
+funder-2dbad73c68,Vote Foster,CC-18-00531,candidate,225
+funder-4115d0afc7,Chapman for Delegate,CC-12-01064,candidate,224
+funder-d03de9fcc9,Friends of Marvin Franz,CC-23-00771,candidate,213
+funder-0a874576da,CITIZENS FOR DAUN HESTER,CC-12-01410,candidate,200
+funder-106b09cc32,Shawn L Graber for Back Creek Supervisor,CC-19-00403,candidate,200
+funder-150a85ca22,Cynthia P. Morrison for Clerk,CC-19-00102,candidate,200
+funder-18274e5cbe,Annette Serves Virginia,CC-17-00196,candidate,200
+funder-2309e8aeea,Greenfield for City Council,CC-21-00993,candidate,200
+funder-37fec67133,Friends of Sylvia Glass,CC-18-00388,candidate,200
+funder-3d2b9ddbb7,Friends of Leigh Henderson,CC-19-00145,candidate,200
+funder-40a23b3979,Friends of Melody Cartwright,CC-23-02489,candidate,200
+funder-41d45b0364,Friends of Lynn Briley,CC-14-00210,candidate,200
+funder-5d2b6684ef,Ed Jewett for Clerk,CC-19-00025,candidate,200
+funder-889f287381,"Friends of Raymond A. Bell, Jr. Campaign Committee",CC-19-00100,candidate,200
+funder-9c94c68f72,Friends of Cameron Boone,CC-23-00197,candidate,200
+funder-b7d04c2ff1,Sara Townsend for Delegate,CC-15-00256,candidate,200
+funder-c6d2151326,Friends of Billy Hobbs,CC-12-00663,candidate,200
+funder-cfd8bdb97a,Kathy Sterne For Clerk,CC-15-00078,candidate,200
+funder-d0ee148a22,Patillo for Portsmouth,CC-18-00237,candidate,200
+funder-e1fef3f9a2,Loyola for Commissioner,CC-21-00841,candidate,200
+funder-ed43f42a23,Re-Elect Sheriff Beth Arthur,CC-12-00943,candidate,200
+funder-f19ea7eef1,Friends of Tracy Wainwright,CC-25-00399,candidate,200
+funder-f5bb475120,Joe Platania for Commonwealth's Attorney,CC-16-00392,candidate,200
+funder-39ff1dec16,Sabio 4 Fairfax,CC-23-00548,candidate,191
+funder-995c168d9d,Friends of Patty Reed,CC-12-01200,candidate,188
+funder-42f1e1edda,Friends of Debbie Bailey,CC-19-00061,candidate,184
+funder-873c194790,Indira for Virginia,CC-23-01209,candidate,182
+funder-3034cdb6a7,Jay Jones for Virginia,CC-24-00514,candidate,180
+funder-99ee4b146c,Joe Murray for State Senate,CC-15-00189,candidate,180
+funder-fd089aeb0f,Friends of Dan Moxley,CC-14-00254,candidate,180
+funder-7f1b8f849b,Friends Of Tumay,CC-23-00684,candidate,165
+funder-4a6403b500,Friends of Victoria Luevanos,CC-21-00149,candidate,159
+funder-2359c3d5ac,Les Smith for Office II,CC-18-00024,candidate,150
+funder-3c63f3c461,Phil C. North for Supervisor Committee,CC-20-00367,candidate,150
+funder-3ed5a3bdfe,Friends of Pam Garner,CC-23-00620,candidate,150
+funder-4811eb5a80,Rutherford for Commonwealth Attorney,CC-16-00053,candidate,150
+funder-771e89afab,Yes 2 Les for City Council,CC-22-00114,candidate,150
+funder-af2da7a7c0,Barbara Kanninen for School Board,CC-13-00059,candidate,150
+funder-c7e3a7cca8,Friends of Bob Matson,CC-17-00645,candidate,150
+funder-de41026742,Bestpitch for Council,CC-12-01242,candidate,150
+funder-ef6372fddf,Dianne Smith for School Board,CC-12-01177,candidate,150
+funder-16453a3665,Supporters of Andy Cullip Campaign,CC-23-00501,candidate,140
+funder-b2234a108e,Friends of Laura Walters,CC-22-00497,candidate,140
+funder-e776883b4b,Friends of Dirk Compton,CC-22-00521,candidate,140
+funder-002e322ce0,Djuna Osborne for City Council,CC-18-00186,candidate,135
+funder-1198494037,Friends of Mike Mullin,CC-15-00927,candidate,126
+funder-184a3ff280,Maria Martin For Virginia,CC-21-00242,candidate,125
+funder-210740128b,Karen Gautney for Delegate,CC-12-01031,candidate,125
+funder-2dbed9e83c,Friends of Shayne Snavely,CC-24-00469,candidate,125
+funder-8f456ded59,Friends of Yvonne Rorrer,CC-25-00138,candidate,125
+funder-93fc165824,Friends to Elect Priscilla Bele,CC-12-01307,candidate,125
+funder-8a92f44da2,Stoney for Lt. Governor,CC-24-00251,candidate,120
+funder-a25d079657,Friends of Susan L. Draper,CC-15-00090,candidate,115
+funder-5754421cc3,Friends of Mike Woods,CC-19-00033,candidate,110
+funder-70403cb6a5,Cooper for Sheriff,CC-12-01015,candidate,110
+funder-e9cc77c484,Stewart for Virginia,CC-12-00196,candidate,110
+funder-a46a9d0043,Friends of Randy Riffle,CC-23-00927,candidate,105
+funder-ea484dec1a,Friends of Bob Deeds,CC-12-00009,candidate,105
+funder-710d2de67f,Smedberg for Council,CC-12-00628,candidate,100
+funder-ea89000077,Stockton for Supervisor,CC-12-00114,candidate,100
+funder-37fa51816e,Slokovitz for JCC,CC-25-00221,candidate,75
+funder-72102b82b6,Cathy Revell for City Council,CC-18-00263,candidate,50
+funder-78471b1865,Friends of Bev Anderson 2020,CC-19-01181,candidate,50
+funder-8908b9be1f,Friends of Sandra Young,CC-15-00611,candidate,24

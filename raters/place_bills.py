@@ -16,6 +16,7 @@ from pathlib import Path
 W = Path(__file__).resolve().parents[1]
 sys.dont_write_bytecode = True
 sys.path[:0] = [str(W / "governments/us-va/normalize"), str(W / "raters")]
+import lis  # noqa: E402
 from build_partB import clean, norm, read_csv  # noqa: E402
 
 OUT, LIS = W / "data/axes/all_sessions", W / "data/samples/14_lis_sessions"
@@ -36,7 +37,7 @@ def write(path, cols, rows):
 def bills(session):
     """{bill number: (title, summary as introduced)} for the House and Senate bills of one session."""
     first = {}
-    for r in read_csv(LIS / session / "Summaries.csv"):  # a few rows of the older files are cut short: no text
+    for r in lis.rows(session, "Summaries.csv"):
         first.setdefault(norm(r["SUM_BILNO"] or ""), clean(r["SUMMARY_TEXT"] or ""))
     return {n: (clean(r["Bill_description"]), first.get(n, "")) for r in read_csv(LIS / session / "Bills.csv")
             for n in [norm(r["Bill_id"])] if re.fullmatch(r"[HS]B\d+", n)}

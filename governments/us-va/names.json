@@ -5,7 +5,7 @@
   "law": "the Code of Virginia",
   "elections_office": "the Department of Elections",
   "results_from": "2023",
-  "money": { "name": "Virginia Department of Elections", "gifts": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "payments": "https://cfreports.elections.virginia.gov/", "report": "https://cfreports.elections.virginia.gov/Report/Index/" },
+  "money": { "name": "Virginia Department of Elections", "gifts": "https://www.elections.virginia.gov/candidatepac-info/reporting/", "payments": "https://cfreports.elections.virginia.gov/", "report": "https://cfreports.elections.virginia.gov/Report/Index/" },
   "budget": { "name": "State Budget site", "url": "https://budget.lis.virginia.gov/" },
   "news": { "since": "2024", "outlets": ["Cardinal News", "VPM", "WRIC", "Virginia Business"] }
 }

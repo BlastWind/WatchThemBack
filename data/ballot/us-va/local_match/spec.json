@@ -1,0 +1,10 @@
+{
+ "name": "campaign groups to local ballot questions",
+ "prompt": "data/ballot/us-va/local_match/method/rater_prompt.md",
+ "raters": 2,
+ "batch_size": 50,
+ "tools": "Read,Write",
+ "model": "haiku",
+ "seed": 20261224,
+ "out": "data/ballot/us-va/local_match"
+}

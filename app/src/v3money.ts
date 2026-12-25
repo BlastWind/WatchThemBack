@@ -3,7 +3,7 @@
 // A bubble is sized by its own payments, one step only: never by a donor's dollars traced through a committee. Where bubbles and faces go: v3flow.ts.
 import type * as MotionLib from 'motion';
 import { h, flat, fold, likeness, db, get, entry, saidOf, newsList, usd, usdK, pct, num, plural, cap, visit, moneyDates, share, shares, bar, face, mark, title, partyWord, fundedBy, familyLine, track, link, out, seg, tabs, funderHref,
-  ENOUGH, facts, firstName, median, partyChip, govHref, politicianHref, moneyHref, sourceVotes, safeUrl, day, month, icon, related, type Claim, type Dir, type Evidence, type FunderPage, type Kid, type Member, type NewsItem, type View } from './v3lib.js';
+  ENOUGH, facts, firstName, median, partyChip, politicianHref, moneyHref, sourceVotes, safeUrl, day, month, icon, related, type Claim, type Dir, type Evidence, type FunderPage, type Kid, type Member, type NewsItem, type View } from './v3lib.js';
 import { donorTopics } from './v3more.js';
 import { directionHref } from './v3reach.js';
 import { network, nameBox, kindOf, sourcePayments, type NodePage, type Row as PaidRow } from './v3net.js';
@@ -89,9 +89,8 @@ const nameOf = (p: Person): string => p.body === 'Statewide' ? p.name : title(p)
 const SECTIONS: [keyof Omit<Evidence, 'checked_by' | 'date'>, string][] = [['who', 'Who is behind it'], ['stake', 'What it wants from the government'], ['did', 'What it did'],
   ['dispute', 'In dispute'], ['own_case', 'Its own case'], ['other_side', 'The other side']];
 const claim = (c: Claim): HTMLElement => h('li', null, c.text, h('small', null, facts(out(c.url, c.outlet || 'Source'), c.date)));
-/** What was researched about a funder, each claim with its source; undefined when it was not researched. */
-const evidenceView = (e: Evidence | undefined): Kid => !e ? h('p', { class: 'sub' }, 'Who is behind it and what it wants: not researched by us yet.')
-  : [SECTIONS.map(([key, heading]) => [h('h3', null, heading), e[key]?.length ? h('ul', { class: 'claims' }, e[key]!.map(claim)) : h('p', { class: 'sub' }, 'Not found by us.')]),
+/** What was researched about a funder, each claim with its source. A heading with nothing found is left out; with nothing at all, it says so (the user, 2026-12-24). */
+const evidenceView = (e: Evidence | undefined): Kid => !e || !SECTIONS.some(([key]) => e[key]?.length) ? [h('h3', null, 'Who they are'), h('p', { class: 'sub' }, 'Nothing yet.')] : [SECTIONS.map(([key, heading]) => e[key]?.length ? [h('h3', null, heading), h('ul', { class: 'claims' }, e[key]!.map(claim))] : null),
     h('p', { class: 'source' }, 'Researched with AI help' + (e.date ? ', ' + e.date : '') + '. Checked by: ' + (e.checked_by || 'nobody yet') + '.')];
 /** How the members a donor gave to voted, each counted in proportion to the money; shown only with three or more of them. */
 function votesOf(to: [Member, Dollars][]): Kid {
@@ -109,7 +108,7 @@ function votesOf(to: [Member, Dollars][]): Kid {
 function apartFromParty(m: Member): Kid {
   const middle = (i: number, party: string): number => median(shares(i, k => k.body === m.body && k.party === party));
   const rows = m.party !== 'D' && m.party !== 'R' ? [] : db.site.directions.flatMap((d, i) => { const v = share(m, i); return !db.usable[i] || v == null || m.dirs[i][0] + m.dirs[i][1] < ENOUGH ? [] : [{ d, v, D: middle(i, 'D'), R: middle(i, 'R') }]; }).sort((a, b) => Math.abs(b.v - b[m.party as 'D' | 'R']) - Math.abs(a.v - a[m.party as 'D' | 'R'])).slice(0, 5);
-  return rows.length ? [h('h3', null, 'Directions where they differ most from their party'), h('ul', { class: 'leanings' }, rows.map(({ d, v, D, R }) => { const up = v >= 0.5, of = (x: number): string => pct(up ? x : 1 - x);
+  return rows.length ? [h('h3', null, 'Political axes where they differ most from their party'), h('ul', { class: 'leanings' }, rows.map(({ d, v, D, R }) => { const up = v >= 0.5, of = (x: number): string => pct(up ? x : 1 - x);
     return h('li', null, link(directionHref(d, m), h('b', null, cap(up ? d.side_1 : d.side_2))), h('small', null, facts(firstName(m.name) + ' ' + of(v), partyWord(m.party) + 's ' + of(m.party === 'D' ? D : R))),
       track(pct(v) + ' toward ' + d.side_1 + '. Median Democrat ' + pct(D) + ', median Republican ' + pct(R), [['tick pD', D], ['tick pR', R], ['at', v]], d)); })), sourceVotes()] : null;
 }
@@ -131,8 +130,7 @@ const mixedNote = ({ d, f, counted }: Facts, where: string): Kid => f && d && d.
 const alsoAs = ({ others }: Facts, href: (id: NodeId) => string): Kid => others.length ? h('p', { class: 'sub' }, 'The same person or group also appears as ', others.map((o, i) => [i ? ', ' : '', link(href(o.id), o.name)]), '.') : null;
 
 /** Where 'Full record' leads. */
-const recordHref = (e: Entity): string => e.tag === 'name' ? funderHref(e.id) : personHref(idOf(e));
-const personHref = (id: string): string => db.member.has(id) ? govHref('member/' + encodeURIComponent(id)) : politicianHref(id);
+const recordHref = (e: Entity): string => e.tag === 'name' ? funderHref(e.id) : politicianHref(idOf(e));
 /** A donor's, group's or committee's own page: all its payments, what was researched about it, how the members it funded voted, its news. */
 export async function funderPage(id: NodeId, tab: string): Promise<View> {
   const [net, runs] = await Promise.all([network(), get<Pick<GiftsDTO, 'statewide'> & Pick<FlowsDTO, 'ran'>>('v3-ran')]);
@@ -154,13 +152,13 @@ export async function funderPage(id: NodeId, tab: string): Promise<View> {
       d.reported_out ? h('p', { class: 'sub' }, 'Its own filings say it spent ' + usd(d.reported_out) + ' in all. That includes costs such as advertising and staff, so it is more than the payments out listed here.') : null, sourcePayments(net.graph)]
       : [h('p', { class: 'sub' }, 'It has no total over $5,000 with any one name in the network of payments, so only its gifts to politicians are listed.'), block(list('Gave to', gaveTo, open)), sourcePayments(net.graph)]];
   const funded = (f?.gave_to || []).filter(r => r.total > 0 && db.member.has(r.member_id)).map(r => r.member_id);
-  const views: [id: string, text: string, count: number | null, show: () => Kid | Promise<Kid>][] = [['', 'Payments', null, payments], ['about', 'Who they are', claims, () => block(evidenceView(known)) || h('p', { class: 'blank' }, 'Not researched by us yet.')],
-    ...(votes ? [['votes', 'How those it funded voted', null, () => block(votes)] as [string, string, null, () => Kid]] : []), ...(funded.length >= 3 ? [['topics', 'Topic by topic', null, () => donorTopics(funded)] as [string, string, null, () => Kid | Promise<Kid>]] : []), ['news', 'News', said.length, () => newsList(said, name)]];
+  const views: [id: string, text: string, count: number | null, show: () => Kid | Promise<Kid>][] = [['', 'Payments', null, payments], ['about', 'Who they are', claims, () => block(evidenceView(known))],
+    ...(votes ? [['votes', 'How those it funded voted', null, () => block(votes)] as [string, string, null, () => Kid]] : []), ...(funded.length >= 3 ? [['issues', 'Issue by issue', null, () => donorTopics(funded)] as [string, string, null, () => Kid | Promise<Kid>]] : []), ...(said.length ? [['news', 'News', said.length, () => newsList(said, name)] as [string, string, number, () => Kid]] : [])];
   const now = views.find(v => v[0] === tab) || views[0], fact = (what: string, value: string): HTMLElement => h('div', null, h('dt', null, what), h('dd', { class: 'mono' }, value));
   const col = h('aside', { class: 'pcol' }, mark(name, id, n?.funder_id, fid), h('h1', { tabindex: -1 }, name), h('p', { class: 'lede' }, small ? small.kindName : kindLine(x)),
-    h('dl', { class: 'facts' }, d ? [fact('Paid out', usd(d.out.total)), fact('Received', n?.ends && !d.in.total ? 'Not found by us' : usd(d.in.total))] : null, f ? [fact(joint ? 'With its PAC, to politicians' : 'Given to politicians', usd(f.gave_to.reduce((a, r) => a + r.total, 0))), fact('Politicians it gave to', num(f.gave_to.length))] : null,
+    h('dl', { class: 'facts' }, d ? [fact('Paid out', usd(d.out.total)), n?.ends && !d.in.total ? null : fact('Received', usd(d.in.total))] : null, f ? [fact(joint ? 'With its PAC, to politicians' : 'Given to politicians', usd(f.gave_to.reduce((a, r) => a + r.total, 0))), fact('Politicians it gave to', num(f.gave_to.length))] : null,
       small ? ([['Given to politicians', small.sums.politicians], ['To PACs and parties', small.sums.groups], ['To other campaigns', small.sums.campaigns], ['To ballot measures', small.sums.ballot]] as [string, Dollars][]).filter(([, v]) => v > 0).map(([what, v]) => fact(what, usd(v))) : null),
-    n?.politician_id || n?.member_id ? h('p', null, link(personHref(n.member_id || n.politician_id), 'Politician page')) : null,
+    n?.politician_id || n?.member_id ? h('p', null, link(politicianHref(n.member_id || n.politician_id), 'Politician page')) : null,
     aboutLine(x), x.kin, alsoAs(x, funderHref), h('p', null, link(moneyHref(id), 'See it in the money web')),
     d && d.spellings.length > 1 ? h('details', { class: 'sub' }, h('summary', null, 'Filed under ' + d.spellings.length + ' spellings'), d.spellings.join('; ')) : null);
   return { title: name, body: [h('nav', { class: 'crumbs', 'aria-label': 'You are here' }, link(moneyHref(), 'Money web'), h('span', { 'aria-hidden': 'true' }, '/'), h('b', { 'aria-current': 'page' }, name)),
@@ -543,14 +541,14 @@ export async function money(arg: string): Promise<View> {
   async function politicianPanel(p: Person): Promise<Kid> {
     const m = db.member.get(p.id), said = (await saidOf(p.id)).news;
     return [h('header', { class: 'phead' }, portrait(p), h('div', null, h('h2', null, nameOf(p)), h('p', null, m ? partyChip(m) : h('span', { class: 'pchip p' + p.party }, partyWord(p.party))))), fullRecord(entityFor(p)),
-      ranking('Largest donors', givenBy(p.id).map(d => listed(d, d.to.get(p.id)!))) || [h('h3', null, 'Largest donors'), h('p', { class: 'sub' }, 'None found by us' + inRange() + '.')], m ? apartFromParty(m) : null, inTheNews(said, p.name, personHref(p.id))];
+      ranking('Largest donors', givenBy(p.id).map(d => listed(d, d.to.get(p.id)!))) || [h('h3', null, 'Largest donors'), h('p', { class: 'sub' }, 'None found by us' + inRange() + '.')], m ? apartFromParty(m) : null, inTheNews(said, p.name, politicianHref(p.id))];
   }
   async function donorPanel(d: Giver): Promise<Kid> {
     const x = await funderFacts(d.id, net!);
     return [h('header', { class: 'phead' }, mark(d.name, d.id, x.n?.funder_id, x.fid), h('div', null, h('h2', null, d.name), h('p', { class: 'sub' }, d.kindName))), fullRecord({ tag: 'name', id: d.id, name: d.name }), aboutLine(x),
       ranking('Politicians it gave most to', [...d.to].map(([id, total]): Listed => { const p = person.get(id)!; return { id, name: nameOf(p), total, person: p }; })),
       ranking('Groups and campaigns it gave most to', [...d.paid].flatMap(([id, total]) => givers.has(id) ? [listed(givers.get(id)!, total)] : [])),
-      ranking('Largest donors to it', [...givers.values()].filter(o => o.paid.has(d.id)).map(o => listed(o, o.paid.get(d.id)!))), inTheNews(x.said, d.name, funderHref(d.id))];
+      ranking('Largest donors to it', [...givers.values()].filter(o => o.paid.has(d.id)).map(o => listed(o, o.paid.get(d.id)!))), evidenceView(x.known)];
   }
 
   const keyAt = (e: Event): Key => (e.target as Element).closest<HTMLElement>('[data-key]')?.dataset.key || '';

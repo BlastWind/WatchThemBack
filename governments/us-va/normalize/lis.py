@@ -44,13 +44,25 @@ assert number("HB0019") == number("HB 19") == "HB19" and date("01/03/22") == dat
 assert person("Ware, R. Lee, Jr.   ") == "R. Lee Ware, Jr." and person("Jeion A. Ward  ") == "Jeion A. Ward" and person("R. Lee Ware, Jr.") == "R. Lee Ware, Jr." and person('Fowler, Hyland F."Buddy," Jr. ') == 'Hyland F. "Buddy" Fowler, Jr.'
 
 
+ROW = re.compile(r'^("[A-Z]+\d+ *","[^"\n]*","[^"\n]*",")(.*?)"[ \t]*(?=\n"[A-Z]+\d+ *","[^"\n]*","[^"\n]*","|\s*\Z)', re.M | re.S)
+
+
+def quoted(text):
+    """A Summaries.csv whose texts hold bare quotes (2024 regular session), with those doubled as csv wants them: read as it is, a text ends at its first comma."""
+    return ROW.sub(lambda m: m[1] + m[2].replace('"', '""') + '"', text) if re.search(r'<p class="sumtext"', text) else text
+
+
+_cut = '"SUM_BILNO","A","B","T"\n"HB1","HB1S ","KIND","<p class="sumtext">One, "two",\nthree."\n"HB2","HB2S ","KIND","<p class="sumtext">Four."\n'
+assert [r[3] for r in csv.reader(quoted(_cut).splitlines(keepends=True))] == ["T", '<p class="sumtext">One, "two",\nthree.', '<p class="sumtext">Four.']
+
+
 def _open(session, name):
     path = DIR / session / name
     try:
         text = path.read_text(encoding="utf-8-sig")
     except UnicodeDecodeError:
         text = path.read_text(encoding="cp1252", errors="replace")
-    return text.splitlines(keepends=True)
+    return (quoted(text.replace("\r\n", "\n")) if name == "Summaries.csv" else text).splitlines(keepends=True)
 
 
 @functools.cache

@@ -1,0 +1,10 @@
+{
+ "name": "a third rater on the orders two split on",
+ "prompt": "data/axes/measures/third/method/rater_prompt.md",
+ "raters": 2,
+ "batch_size": 60,
+ "tools": "Read,Write",
+ "model": "haiku",
+ "seed": 20261224,
+ "out": "data/axes/measures/third"
+}
