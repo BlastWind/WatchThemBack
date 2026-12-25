@@ -810,3 +810,5 @@ Asked on the decision page, `data/decide/2026-12-25-md-and-fairfax/`. Ten of 13 
 - **Fairfax County.** Its id is `us-va-fairfax-county`. Votes and money from January 2020. The Commonwealth's Attorney, Sheriff and Clerk are in; so is the School Board, with its vote gap shown. Yes votes may be worked out from
   the minutes (who was present, less everyone named as an exception), and a vote whose printed count disagrees is dropped. The conclusion is agreed.
   By default: no soil and water directors. Their district is a separate body: its own voters-and-state-appointed board governs it (Code of Virginia, § 10.1-529).
+- **Later the same day the user replaced two of those defaults:** "I want maryland judges, soil and water directors". Maryland's report holds its Circuit Court judges and the Supreme and Appellate Court judges voters keep or remove; Fairfax
+  County's holds the three elected soil and water directors, said to be a separate body.
