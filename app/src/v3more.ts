@@ -128,7 +128,7 @@ export function budgetTab(rows: RequestDTO[], m: Member): Kid {
         h('p', null, text), h('small', null, facts(billNameOf(bill) + (item && item !== '0' ? ', item ' + item : ''), out(url, 'See the request'))))), 20, 'requests'))])); };
   show(years[0]);
   return [h('p', { class: 'sub' }, 'Changes to the state budget that ' + m.name + ' asked for. We cannot tell which ones were approved, because the budget site does not say. An amount with a minus sign is a cut.'), list,
-    h('p', { class: 'source' }, 'From the member requests on the ', out(db.meta.names.budget.url, db.meta.names.budget.name), '. Requests made during floor debate, and those a member only joined, are not here.')];
+    h('p', { class: 'source' }, 'From the member requests on the ', out(db.meta.names.budget!.url, db.meta.names.budget!.name), '. Requests made during floor debate, and those a member only joined, are not here.')];
 }
 const billNameOf = (b: string): string => b.replace(/^([A-Z]+)/, '$1 ');
 

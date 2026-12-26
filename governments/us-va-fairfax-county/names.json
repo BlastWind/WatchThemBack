@@ -11,7 +11,8 @@
   "law": "The Code of the County of Fairfax",
   "elections_office": "the Fairfax County Office of Elections",
   "results_from": "2019",
-  "money": { "name": "Virginia Department of Elections", "gifts": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "payments": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "report": "https://cfreports.elections.virginia.gov/Report/Index/" },
-  "budget": { "name": "Fairfax County Department of Management and Budget", "url": "https://www.fairfaxcounty.gov/budget/" },
+  "money": { "name": "Virginia Department of Elections", "gifts": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "payments": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "report": "https://cfreports.elections.virginia.gov/Report/Index/",
+    "wider": "Money to politicians means Fairfax County's own. Outside groups that gave to those politicians, or were paid by one, are counted in full: their other giving, and what they received, is everything in their state filings, wherever it came from or went." },
+  "patron": "introducer",
   "news": { "since": "2020", "outlets": ["Annandale Today", "Cardinal News", "Connection Newspapers", "Falls Church News-Press", "Potomac Local News", "The Zebra", "Washingtonian"] }
 }

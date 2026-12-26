@@ -74,6 +74,34 @@ Tested on ten meetings, 2000 to 2026: 366 votes, 215 of them unanimous. In the o
 - **Two kinds of outcome.** An ordinance or a rezoning "became law"; anything else is "agreed to".
 - **Who brought it** is filled only for Board Matters, which a member brings.
 
+## What the user ruled, 2026-12-26
+
+`data/decide/2026-12-25-fairfax-donors/`, applied in the ledger and `data/name_questions/us-va-fairfax-county/answers.json`.
+
+- **Kyle McDaniel** is one person: Springfield 2019 (lost) and at large 2023 (won). No page we could open ties the two campaigns; the user decided.
+- **Local 2068** is the firefighters' union itself, related to its PAC and never the same donor. Family: "IAFF Local 2068 groups". A donor has one family, so these names left the national union's.
+- **Outside groups stay** on the Money web, both those that gave and those that were paid. It opens on money to the county's own politicians; `names.json`, `money.wider`, says what the larger totals count.
+- **An industry taken from a filing** stays, marked "by rule".
+- **Not answered, so not published:** 78 news items the raters split on, 52 that may accuse somebody, one held research claim, and the industries raters split on. One of the 37 splits the user's rule covers was marked by a rater as possibly accusing, which the question did not say; it is held.
+- The suggested tie between Northern Virginia Realtors PAC and the state Realtors PAC was not applied: each already has its own family, and the tie would chain them.
+
+## What is missing, worst for a voter first (stage 12)
+
+1. **How any School Board member votes.** The record is on a site that refuses programs. Twelve elected people, the county's schools.
+2. **What the Commonwealth's Attorney, Sheriff and Clerk did in office.** Not found by us, and no page is designed for it.
+3. **Most of the money behind the November 2019 campaigns,** and gifts too small to itemise ($1.1 million), goods and services ($2.1 million) and loans ($0.5 million).
+4. **Who sits on the Board's committees and who voted how there.** Published, not loaded: ours.
+5. **Who asked for a measure.** A supervisor is named only on Board Matters, so "bills introduced" is a small part of the agenda.
+6. **What a rezoning's conditions say.** The board packages are not loaded, so issues rest on titles and summaries.
+7. **Bond questions:** neither the results nor the money are loaded.
+8. **Lobbying:** no county register found by us.
+9. **Soil and water directors' votes:** minutes say "voice vote" without names.
+10. **Most local news:** the outlets that cover the county most refuse AI agents.
+11. **The County Code** and what each ordinance changed in it.
+12. **17.7% of the dollars from organisations have no industry,** and 17.9% rest only on a filing. The goal is 90%.
+
+Weak: yes votes are our reading of who was present; issues, names and industries were settled by AI raters and checked by nobody.
+
 ## News and pictures
 
 The outlets that cover the county most (FFXnow, Fairfax Times, WTOP, InsideNoVa) refuse AI agents by name; the School Board's site (fcps.edu) does too, so

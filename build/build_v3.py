@@ -471,7 +471,8 @@ def flows(web):
             assert abs(sum(sum(x for _, x in f['small'][k][1]) + sum(f['small'][k][2]) for f in parts if k in f['small']) - sum(t.values()) - sum(w)) <= slack * (1 + len(t)), k
     return {'years': list(by_year), 'months': months, 'ran': ran, 'donors': donors, 'ran_to': ran_to, 'flow': out, 'within': {k: round(x) for k, x in within.items()}, 'owner': {i: d for i, d in owner.items() if i != d and d in out},
             'small': {k: [count[k], side(t, 'm'), side(t, 's'), side(t, 'r'), [round(x) for x in w]] for k, (t, w) in small.items()},
-            'industry': added, 'industries': {i: industries[i] for i in {*added.values(), *(k for k in small if k in industries)}}}, {**by_year, **by_month}
+            'industry': added, 'industries': {i: industries[i] for i in {*added.values(), *(k for k in small if k in industries)}},
+            'stated': sorted(f for f, in con.execute("SELECT funder_id FROM funder_industry WHERE basis LIKE '%declared.csv'") if f in out)}, {**by_year, **by_month}
 
 
 def thumbnails():

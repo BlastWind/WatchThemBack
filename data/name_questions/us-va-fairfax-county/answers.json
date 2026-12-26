@@ -1,0 +1,42 @@
+{
+ "rule_family_names": {
+  "value": "use",
+  "note": "",
+  "at": "2026-12-26T04:53:33.347Z"
+ },
+ "join_funder-bbd9392d83_funder-c8d75e9ac3": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-26T04:56:41.050Z"
+ },
+ "join_funder-01fdc1b4ea_va-fairfax-county-cf-CC-19-00083": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-26T04:56:38.314Z"
+ },
+ "join_funder-bbd9392d83_funder-9ccb4cd964": {
+  "value": "related",
+  "note": "The user first answered \"same\" on the page, then settled it on 2026-12-26 (plan.md): Local 2068 is the union itself, separate from its PAC and related to it.",
+  "at": "2026-12-26"
+ },
+ "join_funder-aca221b7b8_funder-17358b5f6c": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-26T04:56:08.611Z"
+ },
+ "join_funder-82f235573a_funder-9ccb4cd964": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-26T04:56:17.057Z"
+ },
+ "join_funder-c8d75e9ac3_funder-9ccb4cd964": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-26T04:56:15.337Z"
+ },
+ "join_funder-a5533cbcd7_funder-cabe46b0af": {
+  "value": "",
+  "note": "suggested answer, both raters: related. The user, 2026-12-26: \"Please used the suggested ansewrs for rest.\" Not applied: the two are already in two approved families (Virginia Realtors; Northern Virginia Association of Realtors), and a tie would chain them into one.",
+  "at": "2026-12-26"
+ }
+}

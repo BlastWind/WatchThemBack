@@ -220,6 +220,15 @@
    "source": "data/money/industry/propose/decide/answers.json"
   },
   {
+   "id": "public-campaign-funds",
+   "name": "Public campaign funds",
+   "description": "Money a government itself gives to campaigns under a public financing law: grants and matching funds, whichever office, fund or agency pays them out.",
+   "not_included": "Groups whose issue is how campaigns are paid for (Elections and representation); public employees' unions (Labour unions); a government-owned business, which has its own kind.",
+   "status": "approved",
+   "decided_by": "the user",
+   "source": "data/decide/2026-12-25-maryland-donors/answers.json md_public_funds"
+  },
+  {
    "id": "unclear",
    "name": "Unclear",
    "description": "The name does not say what the funder is, and no public source found by the rater settles it.",

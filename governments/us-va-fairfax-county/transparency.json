@@ -1006,7 +1006,7 @@
   {
    "id": "L2",
    "name": "Donors' industries",
-   "answer": "81.2% of the dollars from organisations and committees have an industry. For 19.0% it is only the business a campaign stated for its donor, with no page behind it.",
+   "answer": "82.3% of the dollars from organisations and committees have an industry. For 17.9% it is only the business a campaign stated for its donor, with no page behind it: marked \"by rule\" on the donor's page.",
    "pages": [
     "money",
     "politicians"
@@ -1019,7 +1019,7 @@
     "2020",
     "2026"
    ],
-   "short": "18.8% of the dollars from organisations and committees have no industry."
+   "short": "17.7% of the dollars from organisations and committees have no industry."
   },
   {
    "id": "L3",
@@ -1078,7 +1078,7 @@
       "M2",
       "M5"
      ],
-     "missing": "18.8% of the dollars from organisations and committees have no industry yet."
+     "missing": "17.7% of the dollars from organisations and committees have no industry yet."
     },
     {
      "id": "issues",

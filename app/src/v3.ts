@@ -2,7 +2,7 @@
 // Data: what build/build_v2.py and build/build_v3.py write, plus the topic, money and funder files of the first site.
 // Wording stays neutral: what was voted, what was given, never why.
 import { bodies, bodyShown, bodySwitch, roleOf, seatOf, subjectLabel, routineCards, routineName, routineHref, ROUTINE_ID, visit, missedNote, moneyDates, h, flat, likeness, photoCredit, db, get, entry, load, loadBills, loadFunders, loadTopics, saidOf, newsList, usd, usdK, pct, num, times, plural, cap, median, day, billName, partyWord, splitText, partyTicks, ticksSaid, share, shares, kindsBar, 
-  memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, facts, leanKey, tallyBar, bar, track, statePill, tone, label, billRow,
+  memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, facts, leanKey, tallyBar, bar, track, statePill, tone, label, billRow, patronWord,
   countBreaks, tabs, filterBox, fold, seg, drop, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   crumbsOf as crumbs, measures, parts, pageHead, spectrum, type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
 import { about, govName, home, homeLinks, limits } from './v3home.js';
@@ -78,7 +78,7 @@ async function bill(key: string, tab: string): Promise<View> {
     h('p', null, t.reason), h('p', { class: 'sub' }, cap(t.basis) + '.' + (t.centrality === 'secondary' ? ' A side provision of this bill: votes on it do not count toward where a member stands on this issue.' : '')))), sourceTopics()] : h('p', { class: 'blank' }, b.routine == null ? 'This bill is not placed on any issue.' : [label(routineName(b.routine), routineHref()), ' It has no two ends to take, so it is on no issue. Two AI raters agreed on this; no person has checked it.']);
 
   const side = h('aside', { class: 'side' },
-    h('section', null, h('h2', null, 'Chief patron'), patron ? who(patron) : h('p', null, b.patron?.name || 'Not found by us'), b.patrons.length ? [h('h2', null, 'Co-patrons ', h('span', { class: 'count' }, b.patrons.length)), h('ul', { class: 'plain' }, fold(b.patrons.map(([id, role]) => { const p = db.member.get(id); return h('li', null, p ? link(memberHref(p), title(p) + (p.party && ' (' + p.party + ')')) : id, role === 'chief co-patron' ? h('small', null, 'chief co-patron') : null); }), 6, 'co-patrons'))] : h('p', { class: 'sub' }, 'No co-patron listed.')),
+    h('section', null, h('h2', null, cap(patronWord())), patron ? who(patron) : h('p', null, b.patron?.name || 'Not found by us'), b.patrons.length ? [h('h2', null, 'Co-patrons ', h('span', { class: 'count' }, b.patrons.length)), h('ul', { class: 'plain' }, fold(b.patrons.map(([id, role]) => { const p = db.member.get(id); return h('li', null, p ? link(memberHref(p), title(p) + (p.party && ' (' + p.party + ')')) : id, role === 'chief co-patron' ? h('small', null, 'chief co-patron') : null); }), 6, 'co-patrons'))] : db.meta.names.patron ? null : h('p', { class: 'sub' }, 'No co-patron listed.')),
     h('section', null, h('h2', null, 'Outcome'), statePill(o?.outcome || null), o ? h('p', { class: 'sub' }, o.line + (o.date ? ', ' + day(o.date, true) : '')) : null),
     question ? h('section', null, h('h2', null, 'Put to the voters'), h('p', null, link(govHref('ballot/' + question.id), question.title)), h('p', { class: 'sub' }, cap(question.result) + ' ' + day(question.date, true))) : null,
     finals.length ? h('section', null, h('h2', null, 'Final votes'), finals.map(r => h('a', { class: 'tally', href: base + '/votes' }, h('span', { class: 'mono' }, r.body + ' ' + r.yeas + '–' + r.nays), tallyBar(r)))) : null,
@@ -91,9 +91,9 @@ async function bill(key: string, tab: string): Promise<View> {
     topics.length ? h('section', null, h('h2', null, 'Issues'), h('p', { class: 'labels' }, topics.map(t => label(t.t.question, topicHref(t.id))))) : null,
     b.subjects.length ? h('section', null, h('h2', null, plural(b.subjects.length, 'Subject').replace(/^\d+ /, '')), h('p', { class: 'labels' }, b.subjects.map(subjectLabel))) : null,
     tags.length ? h('section', null, h('h2', null, tags.length === 1 ? 'Political axis' : 'Political axes'), h('p', { class: 'labels' }, tags), h('p', { class: 'sub' }, 'Taken from its issue, not judged on this bill alone.')) : null,
-    patron?.top.length ? h('section', null, h('h2', null, 'Largest donors of the chief patron'),
+    patron?.top.length ? h('section', null, h('h2', null, 'Largest donors of the ' + patronWord()),
       h('ol', { class: 'plain' }, patron.top.slice(0, 5).map(([id, fname, total]) => h('li', { class: 'line' }, link(moneyHref(id), fname), h('span', { class: 'mono' }, usdK(total))))),
-      h('p', { class: 'sub' }, 'Given to the patron\'s campaign, ' + moneyDates() + '. Not tied to this bill.')) : null,
+      h('p', { class: 'sub' }, 'Given to their campaign, ' + moneyDates() + '. Not tied to this bill.')) : null,
     h('section', null, out(b.lis_url, 'This bill on ' + db.meta.names.bills_site, icon('ext'))));
 
   return { title: name + ': ' + b.title, body: [
@@ -227,10 +227,10 @@ async function legislator(m: Member): Promise<{ facts: [string, string][]; seats
       h('p', { class: 'sub' }, m.compared ? 'Out of ' + plural(m.compared, 'final vote') + ' where ' + agreed + ' of the party voted one way. You can change that share in Settings.' + (m.breaks ? ' The loneliest votes come first.' : '') : 'No final votes found by us.'),
       rows.length ? h('ul', { class: 'list' }, fold(rows, 12, 'votes')) : null), sourceVotes()];
   };
-  const patroned = (): Kid => introduced.length ? [h('p', { class: 'sub' }, plural(introduced.length, 'bill or resolution', 'bills and resolutions') + ' introduced as chief patron, ' + db.meta.session + '; ' + introduced.filter(b => b[3] === 'became law').length + ' became law.'),
-    h('div', { class: 'box flush' }, h('ul', { class: 'list' }, fold(introduced.map(b => billRow(b)), 30, 'bills'))), sourceVotes()] : h('p', { class: 'blank' }, 'No bill names this member as chief patron.');
+  const patroned = (): Kid => introduced.length ? [h('p', { class: 'sub' }, plural(introduced.length, 'bill or resolution', 'bills and resolutions') + ' that name them as ' + patronWord() + ', ' + db.meta.session + '; ' + (['became law', 'agreed to'].map(o => [introduced.filter(b => b[3] === o).length, o] as const).filter(([n]) => n).map(([n, o]) => num(n) + ' ' + o).join(', ') || 'none passed') + '.'),
+    h('div', { class: 'box flush' }, h('ul', { class: 'list' }, fold(introduced.map(b => billRow(b)), 30, 'bills'))), sourceVotes()] : h('p', { class: 'blank' }, 'No bill names this member as ' + patronWord() + '.');
   return { facts: [...(m.party && compared ? [[session + ': voted with ' + own + ' when ' + agreed + ' agreed', m.compared ? withParty(m) : 'No votes'] as [string, string]] : []), [session + ': bills introduced', num(introduced.length)]], seats: seatList,
-    tabs: [['', 'Overview', undefined, overview], ...(m.party && compared ? [['breaks', 'Broke with party', m.breaks, breaks] as [string, string, number, () => Kid]] : []), ['bills', 'Bills', introduced.length, patroned], ['budget', 'Budget requests', asked.length, () => budgetTab(asked, m)]] };
+    tabs: [['', 'Overview', undefined, overview], ...(m.party && compared ? [['breaks', 'Broke with party', m.breaks, breaks] as [string, string, number, () => Kid]] : []), ['bills', 'Bills', introduced.length, patroned], ...(db.meta.names.budget ? [['budget', 'Budget requests', asked.length, () => budgetTab(asked, m)] as [string, string, number, () => Kid]] : [])] };
 }
 
 /** build/build_v3.py, quarters(): each politician's money by the quarter it was given, the first being `first` ('2024-1'). */
@@ -449,7 +449,7 @@ async function topics(arg: string): Promise<View> {
   return { title: 'Issues', body: [
     pageHead('Issues', coms && 'Each bill is under the first committee it was sent to; the other chamber\'s committee may have seen it later.'),
     h('div', { class: 'toolbar' }, seg('Arrange by', [['', 'By subject'], [BY_AXIS, 'By political axis'], [BY_COMMITTEE, 'By committee']], coms ? BY_COMMITTEE : axes ? BY_AXIS : '', v => visit(govHref('issues' + (v && '/' + v)))),
-      h('label', { class: 'filter grow' }, icon('search'), h('span', { class: 'hide' }, 'Find an issue or bill'), h('input', { type: 'search', value: st.q, placeholder: 'Find an issue, or a bill by number, title or patron', oninput: search })),
+      h('label', { class: 'filter grow' }, icon('search'), h('span', { class: 'hide' }, 'Find an issue or bill'), h('input', { type: 'search', value: st.q, placeholder: 'Find an issue, or a bill by number, title or who introduced it', oninput: search })),
       h('label', { class: 'pick narrow' }, h('span', { class: 'hide' }, coms ? 'Chamber' : axes ? 'Political axis' : 'Subject'), pick),
       h('label', { class: 'pick' }, h('span', { class: 'hide' }, 'Kind'), sort), h('label', { class: 'pick' }, h('span', { class: 'hide' }, 'Session'), when),
       seg('Outcome', [['all', 'All ' + num(inSession.length)], ['law', 'Passed ' + num(ends('law'))], ['stopped', 'Vetoed or struck down ' + num(ends('stopped'))], ['not', 'Not passed ' + num(ends('not'))], ...(ends('open') || st.state === 'open' ? [['open', 'Not decided ' + num(ends('open'))] as ['open', string]] : [])], st.state, v => { st.state = v; route(); }),

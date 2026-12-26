@@ -149,15 +149,15 @@ Stages 3 to 10, 2026-12-25.
 
 | Loaded | Years | Count | Checked against |
 | --- | --- | --- | --- |
-| News | 2020 to December 2026 | 715 items shown, 166 held for the user | Two raters; read through once for namesakes and accusations |
+| News | 2020 to December 2026 | 745 items shown. Off the site: 52 that may accuse somebody and 78 the raters split on, 1 of them marked as possibly accusing | Two raters; 36 splits shown as "names them" by the user's rule (2026-12-26); read through once for namesakes and accusations |
 | Pictures | December 2026 | 14 of 87 people, 21 donors | Each looked at once |
 | Board meetings | 14 January 2020 to 8 December 2026 | 154 | The index and the 2026 schedule page. The 2020 and 2021 schedule pages are gone, so for those years the index is the only list |
 | Votes by name | the same | 3,224 votes, on 3,844 measures; 566 honors | The printed count of each vote. 13 of 4,220 disagree and are left out |
 | Issues, our own work | the same | 1,825 measures on an issue, 1,759 routine, 260 on neither | Two raters, or two of three; the agent decided 107 by rule or from the text. Nobody has checked them: `data/axes/us-va-fairfax-county/METHOD.md` |
-| Elections | November 2019 to March 2026 | 24 seats, 112 people | The results PDFs, and the state's file for the three shared offices in 2023 |
-| Gifts | January 2020 to December 2026 | 16,832, $7,100,580, to 114 committees of 103 people | The total each report states: 1,191 reports, no difference |
+| Elections | November 2019 to March 2026 | 24 seats, 111 people | The results PDFs, and the state's file for the three shared offices in 2023 |
+| Gifts | January 2020 to December 2026 | 16,832, $7,100,580, to 114 committees of 102 people | The total each report states: 1,191 reports, no difference |
 | Payments | the same | 15,702, $8,413,089 | The same 1,191 reports, no difference |
-| Donors' industries, our own work | the same | 81.2% of the dollars from organisations and committees | Two raters and an opened page, or a rule: `data/money/us-va-fairfax-county/METHOD.md` |
+| Donors' industries, our own work | the same | 82.3% of the dollars from organisations and committees | Two raters and an opened page, or a rule: `data/money/us-va-fairfax-county/METHOD.md` |
 | What spending was for, our own work | the same | 92.9% of the dollars | Two raters; 95 of 100 known answers right |
 
 Not loaded: School Board votes, soil and water directors' votes, committees, ballot questions, the text in the board packages, budget requests, the June 2019 primary.

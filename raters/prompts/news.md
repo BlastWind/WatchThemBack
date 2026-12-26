@@ -18,7 +18,7 @@ their campaigns. For each row of a batch, decide whether the article is about th
    - `other`: the name belongs to a different person or group (a namesake), or the text names something else that
      only contains these words (a street, a building, a law named after someone, a quoted phrase);
    - `unclear`: the lines shown do not settle it.
-   A politician here holds or ran for a local office in the place named above, and later may have run for another. The same name with a different
+   A politician here holds or ran for an office of the place named above, and later may have run for another. The same name with a different
    job, town or state is a namesake: `other`. A donor's name is often a common phrase: `other` unless the lines show this group.
    And `alleges`: `yes` if the headline or quote says or suggests that any named person or group did something criminal, corrupt or improper, or was
    charged, sued for it, arrested or investigated; a prosecutor or sheriff doing their work on such a case counts too, because the accused is named.

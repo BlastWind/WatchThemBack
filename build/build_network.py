@@ -203,16 +203,18 @@ def tie_all(gifts, names, ruled, m):
 
 
 SPELLED = "same name once abbreviations are spelled out"
+ORDERED = "the same words in another order"
 FLAGGED = "; the state's file flags the donor as an individual"
 
 
 def possible(gifts, paid, names, name_of, held, m):
     """Donors that may be a registered committee but are not tied: [{...}], largest dollars first."""
-    by_core, by_word, by_norm, by_full = (defaultdict(set) for _ in range(4))
+    by_core, by_word, by_norm, by_full, by_order = (defaultdict(set) for _ in range(5))
     for n, codes in names.items():
         by_core[core(n)] |= codes
         by_norm[L.norm_org(n)] |= codes
         by_full[L.spelled_out(n)] |= codes
+        by_order[L.any_order(L.spelled_out(n))] |= codes
         for w in core(n):
             by_word[w] |= {(core(n), c) for c in codes}
     pays = defaultdict(list)
@@ -240,6 +242,8 @@ def possible(gifts, paid, names, name_of, held, m):
             why[code] = f"same words apart from {G.NAMES['place']}, PAC, committee and the like"
         for code in by_norm[L.norm_org(ex)] if not flagged else ():
             why[code] = "same name apart from the word PAC"
+        for code in by_order[L.any_order(L.spelled_out(ex))] if not flagged else ():
+            why[code] = ORDERED
         for code in by_full[L.spelled_out(ex)]:
             why[code] = SPELLED
         for code in names.get(ex, ()):

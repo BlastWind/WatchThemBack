@@ -69,7 +69,7 @@ What differs between governments and how shared code learns it:
 | What an office can do besides vote | `offices.json`: powers, never titles. `powers`: `signs`, `ties` (with `presides`, the body). `acts`: `orders`, `clemency`, `opinions`, `cases`, each a file in `data/offices/<id>/acts/` |
 | What is recorded, missing, and for which years | `transparency.json` |
 
-`names.json`: each body's `member` must be spelled as in `offices`; `seats` is the most members one district elects (1 if left out; Maryland's House has 3). `build.json`, beyond the example's keys, all optional:
+`names.json`: each body's `member` must be spelled as in `offices`; `seats` is the most members one district elects (1 if left out; Maryland's House has 3). Optional: `votes_note` (how votes were read, if the record does not name every yes), `terms_start` (when winners take office), `money.wider` (what an outside group's totals count), `patron` (the word for who introduces a measure); `budget` may be left out. `build.json`, beyond the example's keys, all optional:
 
 | Key | When |
 | --- | --- |
@@ -259,7 +259,6 @@ Each names what to do when a second government needs it. Move it, do not copy it
 - Someone appointed to an office the whole place elects (`took office`) is not on the Money web.
 - An executive's veto of part of a bill (a budget line) has no word or count of its own.
 - 17 issues in the registry still name Virginia in their question or ends. Raters of other governments see them; rewording a published issue is the user's to decide.
-- The site's pages for a body's members say "patron" and "chief patron" for who introduced a measure.
 
 # How AI-made data must be produced
 

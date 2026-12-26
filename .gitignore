@@ -55,6 +55,8 @@ data/money/us-*/join_names/work/
 
 # Pictures found on the web (governments/us-va/fetch/pictures.py): they belong to others. The lists of what and from where are kept.
 data/pictures/*/files/
+# Portraits from a legislature: its own files, fetched again by the government's fetch script.
+data/photos/
 data/pictures/*/rate*/evidence/
 
 # LIS bulk files of every session (governments/us-va/fetch/lis_fetch.py): LIS does not approve redistributing them.

@@ -1,1 +1,8 @@
-kind,id_a,name_a,id_b,name_b,dollars,stopped_by
+kind,id_a,name_a,id_b,name_b,dollars,rule,stopped_by
+funder,funder-d267aeb63b,Delaney for Delegate - Karrie,funder-f4e8a3a0d4,Karrie Delaney for Delegate,200.0,order,
+funder,funder-a4ffb75972,Cedar Stone Mountain Corp,funder-839ec06577,Cedar Mountain Stone Corp,500.0,order,
+funder,funder-202f14a769,Don Beyer Friends of,funder-a2f972036e,FRIENDS OF DON BEYER,1000.0,order,
+funder,funder-e65ca95e24,Local 2068 Fire PAC,funder-82f235573a,Fire Pac Local 2068,500.0,order,
+funder,funder-e0476f7420,Democratic Party Of Virginia Womens Caucus,funder-b0f377f8ad,Women's Caucus Democratic Party of Virginia,500.0,order,
+funder,funder-ce070ad826,Climate Action Cabinet,funder-bd810dbe42,Climate Cabinet Action,2750.0,order,
+committee,funder-d267aeb63b,Delaney for Delegate - Karrie,va-fairfax-county-cf-CC-16-00320,Karrie Delaney for Delegate,200.0,order,

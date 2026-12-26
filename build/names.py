@@ -355,6 +355,26 @@ def spelled_out(norm):
     return " ".join(ABBREV.get(w, w) for w in norm.split())
 
 
+def any_order(norm):
+    """The words of a normalised name in no order, a "the" left out: "Friends of Jane Doe" and "Doe, Jane Friends of" are one key (the user, 2026-12-26)."""
+    norm = re.sub(r"\b\w( \w\b)+", lambda m: m[0].replace(" ", "."), norm)  # initials keep their own order: "I.M.A." is not "A.I.M.", nor "IMA"
+    return " ".join(sorted(w for w in norm.split() if w != "the"))
+assert len({any_order(x) for x in ("i m a", "a i m", "ima")}) == 3 and any_order("marshall c l for delegate") == any_order("c l marshall for delegate")
+assert any_order("doe jane friends of") == any_order("friends of jane doe") != any_order("friends of john doe") and any_order("justice association pac the state") == any_order("state justice association pac")
+
+
+NOT_A_PERSON = ORG_SUFFIX | set("friends friend of for to the and citizens committee elect people team vote association council union local fund club group party democratic republican state county city bank center "
+                                "services foundation society institute company partners slate".split()) - {"co"}
+
+
+def reads_as_person(norm, given):
+    """Whether a name filed as an organisation's may be a private person's: two to four words, none of an organisation, one of them a given name (given: a set).
+    Their words are never put in another order to join two of them: "James Henry" and "Henry James" are two people."""
+    w = [x for x in norm.split() if x not in PERSON_SUFFIX and len(x) > 1]
+    return len(w) in (2, 3, 4) and not NOT_A_PERSON & set(norm.split()) and any(x in given for x in w)
+assert reads_as_person("doe jane", {"jane"}) and not reads_as_person("friends of jane doe", {"jane"}) and not reads_as_person("tile world", {"jane"})
+
+
 def _person_alike(a, b):
     """Two individuals' names worth a look: same number of words and each word close (O'Neill/ONeil), so that
     William Murray does not meet William Ray or William Murdy."""

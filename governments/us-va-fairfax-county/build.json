@@ -42,6 +42,7 @@
     "placements": ["data/axes/us-va-fairfax-county/unplaced/placements.csv", "data/axes/us-va-fairfax-county/unplaced_2/placements.csv"],
     "routine": ["data/axes/us-va-fairfax-county/unplaced/routine.csv", "data/axes/us-va-fairfax-county/unplaced_2/routine.csv"],
     "bill_subjects": ["data/axes/us-va-fairfax-county/bill_subjects/subjects.csv"],
-    "direction_tags": ["data/axes/directions/local_board_2026-12-25/new_issues.csv"]
+    "direction_tags": ["data/axes/directions/local_board_2026-12-25/new_issues.csv"],
+    "news_answers": ["data/news/us-va-fairfax-county/decide/answers.json"]
   }
 }

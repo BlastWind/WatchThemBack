@@ -33,14 +33,14 @@ def build():
     every, ours = load_money.held()
     filed = {r["CommitteeCode"]: (r["CommitteeName"].strip(), r["Party"]) for r in every if r["CommitteeCode"] in ours}
     runs = [r for r in ballots.runs() if not (r["kind"] == "primary" and r["result"].startswith("won"))]
-    for r in runs:
+    for r in sorted(runs, key=lambda r: r["cycle"]):  # so that a person goes by the name on their newest ballot
         name, office, district = r["name"], r["office"], r["district"] or ("At Large" if r["office"] == ballots.SCHOOL else "")
         pid = person(name, members)
         slug = "-".join(L.re.findall(r"[a-z]+", f"{office} {district}".lower().replace("'", "")))
         oid, eid = f"{G.ID}-office-{slug}", f"{G.ID}-election-{slug}-{r['cycle']}"
         con.execute("INSERT OR IGNORE INTO office VALUES (?,?,?,?,?,?)", (oid, G.PREFIX, office, BODY.get(office) or G.body_of(office), district, LAW + SOURCES[office] + "/"))
         con.execute("INSERT OR IGNORE INTO election VALUES (?,?,?,?)", (eid, oid, r["cycle"], r["kind"]))
-        con.execute("INSERT OR IGNORE INTO politician VALUES (?,?,?,?,?)", (pid, G.PREFIX, name, pid if pid in members.values() else "", "on the official results"))
+        con.execute("INSERT INTO politician VALUES (?,?,?,?,?) ON CONFLICT DO UPDATE SET name = excluded.name", (pid, G.PREFIX, name, pid if pid in members.values() else "", "on the official results"))
         # the newest committee they had opened for this office by that year (its code starts with the year)
         codes = [c for c, (n, o, _) in ours.items() if n == name and o == office and int(c[3:5]) <= int(r["cycle"][2:4])]
         code = max(codes, default="")

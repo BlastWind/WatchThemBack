@@ -12,7 +12,7 @@
   "by_reason": {
    "agree": {
     "gap": 0.42,
-    "pairs": 931
+    "pairs": 932
    },
    "not explained: the payer lists more": {
     "gap": -298290.26,
@@ -47,79 +47,79 @@
     "pairs": 1
    },
    "the receiver lists gifts of the same amount and time under another donor name": {
-    "gap": -2223151.31,
-    "pairs": 569
+    "gap": -2222951.31,
+    "pairs": 568
    },
    "the receiver's latest report ends before the last payment": {
     "gap": -140457.05,
     "pairs": 74
    }
   },
-  "dollars_found_gift_by_gift_on_both_sides": 87462981.4,
+  "dollars_found_gift_by_gift_on_both_sides": 87463181.4,
   "pairs": 2447,
-  "pairs_both_sides_report": 1244,
+  "pairs_both_sides_report": 1245,
   "payer_reports": 169672085.38,
-  "receiver_reports": 99001533.52
+  "receiver_reports": 99001733.52
  },
  "dollars_from_a_donor_named_like_the_committee_kept_apart": 336849.93,
  "dollars_not_loaded_gifts_too_small_to_itemise": 34329880.46,
  "dollars_not_loaded_goods_and_services_given": 53726735.72,
  "dollars_not_loaded_loans_received": 20959090.48,
- "families": 22,
- "family_members": 49,
+ "families": 23,
+ "family_members": 52,
  "flow_dollars": 727812778.48,
- "flows": 122093,
+ "flows": 122092,
  "funded_by_dollars": {
-  "Agriculture and food": 83750,
-  "Alcohol and beverages": 168527,
-  "Business and professional groups": 187300,
-  "Construction and engineering": 344763,
-  "Defense and government contracting": 2200500,
+  "Agriculture and food": 86500,
+  "Alcohol and beverages": 218527,
+  "Business and professional groups": 197575,
+  "Construction and engineering": 273763,
+  "Defense and government contracting": 2290500,
   "Elections and representation": 4241500,
-  "Energy, utilities, environment": 13304288,
-  "Finance and insurance": 483387,
-  "Gambling and gaming": 2509000,
-  "Guns": 112150,
-  "Health care": 686350,
+  "Energy, utilities, environment": 13337538,
+  "Finance and insurance": 549419,
+  "Gambling and gaming": 2529000,
+  "Guns": 456650,
+  "Health care": 864100,
   "Individuals": 167364338,
-  "Labour unions": 13145660,
-  "Law, lobbying and consulting": 981558,
-  "Manufacturing and industry": 189250,
-  "Multi-issue and other causes": 11253879,
-  "Not labelled yet": 65184506,
-  "Other registered committees": 5454636,
-  "Party and candidate groups": 84241203,
+  "Labour unions": 5401526,
+  "Law, lobbying and consulting": 982058,
+  "Manufacturing and industry": 189750,
+  "Multi-issue and other causes": 11276379,
+  "Not labelled yet": 71533768,
+  "Other registered committees": 5454136,
+  "Party and candidate groups": 84776518,
   "Public safety and criminal justice": 0,
-  "Real estate": 1892350,
-  "Retail and hospitality": 138150,
+  "Real estate": 1980850,
+  "Retail and hospitality": 144650,
   "Technology, telecom and media": 1580150,
-  "Tobacco and cannabis": 893000,
+  "Tobacco and cannabis": 911000,
   "Transportation and automotive": 407737
  },
  "funder_merges_that_differ_from_build_money": 0,
  "graph": {
-  "all_node_files_bytes": 35397896,
-  "bytes": 1008540,
+  "all_node_files_bytes": 35399080,
+  "bytes": 1008362,
   "dollars": 512663411.51,
   "edges": 7242,
   "floor": 10000,
-  "largest_node_file_bytes": 5688531,
-  "nodes": 4615,
+  "largest_node_file_bytes": 5688589,
+  "nodes": 4614,
   "nodes_by_kind": {
    "committee": 741,
-   "organisation": 813,
+   "organisation": 812,
    "person": 3061
   },
-  "pages": 16247
+  "pages": 16244
  },
  "individuals_given_a_new_id": 0,
- "merges_from_ledger": 978,
+ "merges_from_ledger": 986,
  "names_flagged_individual_that_read_as_a_committee": {
   "dollars": 6539.0,
   "spellings": 9
  },
  "new_ids_saved_in_register": true,
- "nodes": 50410,
+ "nodes": 50402,
  "other_committees_that_gave_to_them_or_were_paid": 176,
  "paid": {
   "dollars_in_kept_reports": 791626020.19,
@@ -129,15 +129,15 @@
  },
  "people_giving": 593079,
  "people_named": 44334,
- "possible_donor_dollars": 1986201.52,
- "possible_donors": 194,
- "possible_pairs": 194,
+ "possible_donor_dollars": 1977943.37,
+ "possible_donors": 192,
+ "possible_pairs": 192,
  "possible_pairs_by_reason": {
-  "one name has one word more than the other": 154,
+  "one name has one word more than the other": 153,
   "same name apart from the word PAC": 2,
   "same name once abbreviations are spelled out": 2,
   "same name; the state's file flags the donor as an individual": 7,
-  "same words apart from Fairfax County, PAC, committee and the like": 28,
+  "same words apart from Fairfax County, PAC, committee and the like": 27,
   "two committees hold this name": 1
  },
  "received": {
@@ -170,15 +170,15 @@
  "reports_whose_payments_were_compared": 4709,
  "reports_with_no_stated_total_for_gifts": 6,
  "reports_with_no_stated_total_for_payments": 6,
- "single_payments_listed": 536344,
+ "single_payments_listed": 536345,
  "tied_by_exact_name": {
   "dollars": 80769611.44,
   "donor_names": 202,
   "gifts": 4400
  },
  "tied_by_ruling_in_the_ledger": {
-  "dollars": 18231922.08,
-  "donor_names": 51,
-  "gifts": 562
+  "dollars": 18232122.08,
+  "donor_names": 52,
+  "gifts": 563
  }
 }

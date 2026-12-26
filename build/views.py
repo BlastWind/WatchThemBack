@@ -60,6 +60,11 @@ def ballot(con):
     for r in G.read_all(G.rulings('ballot')):  # what each question is about (raters/measures.py)
         assert r['topic_id'] in known, r
         topics[r['question_id']].append([r['topic_id'], r['end'], r['centrality'], r['reason']])
+    ruled_on = {*topics, *(r['id'] for r in G.read_all(G.rulings('measures_decided')))}  # those rulings win over what the raters said below
+    for run in G.rulings('measures'):
+        for r in read(run / 'placements.csv'):
+            if r['id'] not in ruled_on:
+                topics[r['id']].append([r['topic_id'], r['end'], r['centrality'], r['reason']])
     questions = [{**{k: q.get(k) or '' for k in keep}, 'topics': topics[q['id']], 'yes': int(q['yes_votes'] or 0) or None, 'no': int(q['no_votes'] or 0) or None,
                   'committees': sorted((c for c, x in committees.items() if q['id'] in x['questions']), key=lambda c: -committees[c]['raised'])} for q in read(BALLOT / 'questions.csv')]
     assert all(q in {x['id'] for x in questions} for c in committees.values() for q in c['questions'])

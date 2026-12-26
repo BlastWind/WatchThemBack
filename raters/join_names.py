@@ -1,6 +1,7 @@
 """Joining the names of organisations (AGENTS.md, 2026-12-22): same, related or different.
 
     python3 -I raters/join_names.py <government> evidence   what the filings say -> join_names/{pairs,rule_merges}.csv
+    python3 -I raters/join_names.py <government> rules      only the merges the user's rules settle, to the ledger (settle does it too)
     python3 -I raters/join_names.py <government> queries    the pairs that need a web page -> work/queries.csv (raters/search.py)
     python3 -I raters/join_names.py <government> urls       the pages to open -> work/urls.csv (raters/pages.py)
     python3 -I raters/join_names.py <government> items      what the raters read -> items.csv, blind.csv (raters/raters.py prep)
@@ -22,6 +23,7 @@ from search import no_contacts, read_log  # noqa: E402
 
 OUT, CF = G.data("money") / "join_names", f"{G.PREFIX}-cf-"  # a committee's id: CF + its code
 RULE = "the user's rule of 2026-12-22: names alike once abbreviations are spelled out are one entity"
+ORDER = "the user's rule of 2026-12-26: the same words in another order are one donor"
 LOWEST, MOST = 5000, 250
 OWN = G.CONFIG.get("names_asked_from")  # set where the filings are a parent's: ask only about donors who gave this government's politicians this much
 TWO_DONORS = "two donor names: "
@@ -30,23 +32,27 @@ F.GENERIC.update(w for x in L.PLACE.items() for y in x for w in y.split())
 
 def one_by_rule(a, b):
     """'' if the abbreviation rule makes a and b one entity, else what stops it. Each: {forms: names with every abbreviation
-    spelled out, individual, codes: registered committees it is, paid: ids it paid}, id."""
+    spelled out, individual, codes: registered committees it is, paid: ids it paid}, id. The same words in another order are the same name, but for a person's."""
     if a["individual"] or b["individual"]:
         return "a person"
     if not a["forms"] & b["forms"]:
-        return "the names differ"
+        a, b = ({**x, "forms": {L.any_order(f) for f in x["forms"]}} for x in (a, b))
+        if not a["forms"] & b["forms"]:
+            return "the names differ"
+        if a["person"] or b["person"]:
+            return "the same words in another order, and they read as a person's name"
     if a["codes"] and b["codes"] and a["codes"] != b["codes"]:
         return "registered as separate committees"
-    if b["codes"] and b["id"].startswith(CF) and {f for f in a["forms"] if f.removesuffix(" pac") not in b["forms"]} - b["forms"]:
-        return "also filed under a name that is not the committee's"  # the group behind a PAC shares its id with the PAC's short name
     if b["id"] in a["paid"] or a["id"] in b["paid"]:
         return "one paid the other"
+    if b["codes"] and b["id"].startswith(CF) and {f for f in a["forms"] if " ".join(w for w in f.split() if w != "pac") not in b["forms"]} - b["forms"]:
+        return "also filed under a name that is not the committee's"  # the group behind a PAC shares its id with the PAC's short name
     return ""
 
 
-def entity(i, forms, codes=(), paid=(), individual=False):
+def entity(i, forms, codes=(), paid=(), individual=False, person=False):
     return {"id": i, "forms": {f for f in forms if f and "removed" not in f.split()},  # a name we redacted (an address) is no name
-             "codes": set(codes), "paid": set(paid), "individual": individual}
+             "codes": set(codes), "paid": set(paid), "individual": individual, "person": person}  # person: filed as an organisation, reads as a person's name
 
 
 full = lambda name: L.spelled_out(N.exact(name))
@@ -55,6 +61,9 @@ assert one_by_rule(_a, _b) == "" and one_by_rule(entity("a", [full("State Beer A
 assert one_by_rule(_a | {"codes": {"C2"}}, _b) == "registered as separate committees" and one_by_rule(_a | {"individual": True}, _b) == "a person"
 assert one_by_rule(entity("a", [full("State Beer Assn PAC"), full("State Beer Assn")]), _b | {"id": CF + "C1"}).startswith("also filed")
 assert one_by_rule(entity("a", ["removed"]), entity("b", ["removed"])) == "the names differ"
+_c, _d = entity("a", [full("Friends of Jane Doe")]), entity("b", [full("Doe, Jane Friends of")], ["C1"])
+assert one_by_rule(_c, _d) == "" and one_by_rule(_c | {"codes": {"C2"}}, _d) == "registered as separate committees" and one_by_rule(_c | {"paid": {"b"}}, _d) == "one paid the other"
+assert one_by_rule(entity("a", ["henry james"], person=True), entity("b", ["james henry"], person=True)).endswith("a person's name") and one_by_rule(entity("a", ["henry james"], person=True), entity("b", ["henry james"], person=True)) == ""
 assert one_by_rule(_a | {"paid": {"b"}}, _b) == one_by_rule(_a, _b | {"paid": {"a"}}) == "one paid the other"
 
 
@@ -83,7 +92,13 @@ def evidence():
     for d in paid:
         if d["key"][0] == "o":
             pays[(d["rep"]["CommitteeCode"], d["key"][1])].append(d)
-    ent = {d: entity(d, {full(a["raw"]) for a in rows if not a["code"]} or {full(a["raw"]) for a in rows}, {a["code"] for a in rows if a["code"]}, {CF + a["rep"]["CommitteeCode"] for a in rows})
+    first = defaultdict(set)  # a given name: the first word of the names of at least ten people who gave
+    for a in gifts:
+        if a["key"][0] == "i" and len(w := a["key"][1].split()) > 1:
+            first[w[0]].add(w[-1])
+    given = {n for n, lasts in first.items() if len(lasts) >= 10} - {w for p in (*L.PLACE, *L.PLACE.values()) for w in p.split()}
+    ent = {d: entity(d, {full(a["raw"]) for a in rows if not a["code"]} or {full(a["raw"]) for a in rows}, {a["code"] for a in rows if a["code"]}, {CF + a["rep"]["CommitteeCode"] for a in rows},
+                     person=any(L.reads_as_person(full(a["raw"]), given) for a in rows))
            for d, rows in donors.items()}
     group = {a["donor"]: a["fid"] for a in gifts if a["donor"]}
 
@@ -91,8 +106,8 @@ def evidence():
     for a in gifts:
         if a["donor"] and not a["code"]:
             group_gave[(a["fid"], a["rep"]["CommitteeCode"])] += a["amount"]
-    fits = Counter(r["donor_id"] for r in asked if r["why_listed"] == N.SPELLED)
-    is_of = {r["donor_id"]: r["committee_code"] for r in asked if r["why_listed"] == N.SPELLED}  # names that are a committee's own
+    fits = Counter(r["donor_id"] for r in asked if r["why_listed"] in (N.SPELLED, N.ORDERED))
+    is_of = {r["donor_id"]: r["committee_code"] for r in asked if r["why_listed"] in (N.SPELLED, N.ORDERED)}  # names that are a committee's own
 
     gave = dict(con.execute("SELECT donor_id, SUM(amount) FROM contribution GROUP BY 1"))  # to this government's politicians
     ours = lambda *ids: OWN is None or any(gave.get(i, 0) >= OWN for i in ids)
@@ -105,13 +120,14 @@ def evidence():
         why = one_by_rule(a, b)
         if not why and any(group_gave[(group.get(x), is_of.get(y) or y.removeprefix(CF))] for x, y in ((a["id"], b["id"]), (b["id"], a["id"]))):
             why = "a name in the same group paid the committee the other name belongs to"
-        (stopped if why else merges).append({"kind": kind, "id_a": a["id"], "id_b": b["id"], "name_a": name_a, "name_b": name_b, "dollars": dollars, "stopped_by": why})
+        (stopped if why else merges).append({"rule": "" if a["forms"] & b["forms"] else "order", "kind": kind, "id_a": a["id"], "id_b": b["id"], "name_a": name_a, "name_b": name_b, "dollars": dollars, "stopped_by": why})
     most = lambda rows: L.by_count(Counter(a["raw"] for a in rows))[0][0]
     ruled = {frozenset(p) for p, r in LG.current(LG.load(LG.path(W)), "funder").items() if r["relation"] == "different"}
     same_form = defaultdict(set)
     for d, e in ent.items():
         for f in sorted(e["forms"]):
             same_form[f].add(d)
+            same_form["any order", L.any_order(f)].add(d)
     seen = set()
     for ids in same_form.values():
         big = sorted(ids, key=lambda d: (-N.money(donors[d]), d))
@@ -121,12 +137,15 @@ def evidence():
             seen.add((d, big[0]))
             rule("funder", ent[d], ent[big[0]], most(donors[d]), most(donors[big[0]]), N.money(donors[d]))
     for r in asked:
-        if r["why_listed"] == N.SPELLED and fits[r["donor_id"]] == 1:
+        if r["why_listed"] in (N.SPELLED, N.ORDERED) and fits[r["donor_id"]] == 1:
             c = r["committee_code"]
             back = {r["donor_id"]} if any(p for f in {a["key"][1] for a in donors[r["donor_id"]]} for p in pays[(c, f)]) else set()
             rule("committee", ent[r["donor_id"]], entity(CF + c, [L.spelled_out(n) for n, cs in names.items() if c in cs], [c], back), r["donor_name"], r["committee_name"], r["dollars"])
+    same = [(x["id_a"], x["id_b"]) for e in ("funder", "committee") for x in LG.current(N.rulings(), e).values() if x["relation"] == "same"]
+    merges, more = unchained(merges, stopped, same + [(d, CF + c) for d, e in ent.items() for c in e["codes"]])
+    stopped += more
     settled = {(x["id_a"], x["id_b"]) for x in merges}
-    B.write_csv(OUT / "rule_merges.csv", ["kind", "id_a", "name_a", "id_b", "name_b", "dollars", "stopped_by"], merges + stopped)
+    B.write_csv(OUT / "rule_merges.csv", ["kind", "id_a", "name_a", "id_b", "name_b", "dollars", "rule", "stopped_by"], merges + stopped)
 
     # ---- the other pairs, with what the filings say about each
     usd, rows = lambda x: f"${x:,.0f}", []
@@ -385,6 +404,25 @@ def components(ties):
 assert components([("b", "c"), ("a", "b"), ("x", "y")]) == {"b": "a", "c": "a", "a": "a", "x": "x", "y": "x"}
 
 
+PAID = ("one paid the other", "registered as separate committees", "a name in the same group paid the committee the other name belongs to")
+
+
+def unchained(merges, stopped, same):
+    """(merges kept, merges stopped): two names stopped for a payment or for two registrations are not joined through a third spelling either. same: pairs already one."""
+    one = components(same)
+    apart = [p for x in stopped if x["stopped_by"] in PAID and one.get((p := (x["id_a"], x["id_b"]))[0], p[0]) != one.get(p[1], p[1])]
+    kept, out = [], []
+    for x in merges:
+        now = components(same + [(k["id_a"], k["id_b"]) for k in kept] + [(x["id_a"], x["id_b"])])
+        joins = any(now.get(a, a) == now.get(b, b) for a, b in apart)
+        (out if joins else kept).append(x | {"stopped_by": "it would join, through another spelling, two names that paid each other or are separately registered"} if joins else x)
+    return kept, out
+
+
+_m = [{"id_a": "a", "id_b": "b"}, {"id_a": "b", "id_b": "c"}]
+assert [len(x) for x in unchained(_m, [{"id_a": "a", "id_b": "c", "stopped_by": PAID[0]}], [])] == [1, 1] and [len(x) for x in unchained(_m, [], [])] == [2, 0]
+
+
 def record(rows):
     """Append the rulings the ledger never held (a recorded decision is not imported twice, AGENTS.md)."""
     old = {(r["entity"], r["relation"], r["id_a"], r["id_b"], r["source"]) for r in LG.load(LG.path(W))}
@@ -405,14 +443,23 @@ def rater_rows():
     return out
 
 
+def by_rule():
+    """The merges a rule of the user's settles, as rulings."""
+    return [{"entity": r["kind"], "relation": "same", "id_a": r["id_a"], "id_b": r["id_b"], "decided_by": "follows from the user's rule",
+             "basis": f"{ORDER if r.get('rule') else RULE}: {r['name_a']} = {r['name_b']}", "source": f"{OUT.relative_to(W)}/rule_merges.csv"} for r in read(OUT / "rule_merges.csv") if not r["stopped_by"]]
+
+
+def rules():
+    rows = by_rule()
+    for e in ("funder", "committee"):  # fails, before anything is written, on a "different" pair that "same" rulings join
+        LG.groups([*N.rulings(), *({"n": "", "detail": "", **x} for x in rows)], e)
+    print(record(rows), "new rulings by rule")
+
+
 def settle():
     pairs, said = {r["pair"]: r for r in read(OUT / "pairs.csv")}, rater_rows()
     answers = {k: v.get("value") for k, v in (json.loads(FIRST.read_text()) if FIRST.exists() else {}).items()}
-    rows, src = [], f"{OUT.relative_to(W)}/"
-    for r in read(OUT / "rule_merges.csv"):
-        if not r["stopped_by"]:
-            rows.append({"entity": r["kind"], "relation": "same", "id_a": r["id_a"], "id_b": r["id_b"], "decided_by": "follows from the user's rule",
-                         "basis": f"{RULE}: {r['name_a']} = {r['name_b']}", "source": src + "rule_merges.csv"})
+    rows = by_rule()
     con = sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)  # people the site showed that are committees: the old id points to the new one
     was = set(con.execute("SELECT DISTINCT c.funder_id, c.raw_donor_name FROM contribution c JOIN funder f ON f.id = c.funder_id WHERE f.kind = 'individual' AND c.raw_donor_name != ''"))
     for i, n in sorted(was):
@@ -529,7 +576,7 @@ def apply():
         a, b = k.removeprefix("join_").split("_", 1)
         line = {x["k"]: x["v"] for x in q[k]["lines"]}
         # say truthfully who decided: a click, the agent's suggestion taken, or the user's rule
-        who = "user took the agent's suggestion" if v["note"].startswith("took the agent") else "follows from the user's rule" if v["note"].startswith("follows from") else "Claude, asked by the user to decide" if v["note"].startswith("decided by Claude") else "user"
+        who = "user took the agent's suggestion" if v["note"].startswith("took the agent") else "follows from the user's rule" if v["note"].startswith("follows from") else "Claude, asked by the user to decide" if v["note"].startswith("decided by Claude") else "user, accepting two raters" if v["note"].startswith("suggested answer") else "user"
         basis = f"{v['value']} ({who}, decision page, {TODAY}): {q[k]['lines'][0]['v']} / {q[k]['lines'][1]['v']}. {v['note']}"[:600]
         kind = "committee" if b.startswith(CF) else "funder"
         if v["value"] == "related":
@@ -596,4 +643,4 @@ def questions(ask, answers):
 
 
 if __name__ == "__main__" and len(sys.argv) > 1:  # with no command, only the checks above run
-    G.run_step({f.__name__: f for f in (evidence, queries, urls, items, closed, settle, apply)})
+    G.run_step({f.__name__: f for f in (evidence, rules, queries, urls, items, closed, settle, apply)})

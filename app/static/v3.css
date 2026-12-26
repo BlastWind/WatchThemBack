@@ -391,6 +391,7 @@ p.split { display: flex; justify-content: space-between; font-size: 12px; color:
   .money > .panel { inset: auto 0 0; width: auto; height: var(--sheet); border: 1px solid var(--line-2); border-radius: 14px 14px 0 0; }
 }
 
+.nwider { flex: 1 1 100%; margin: 0; font-size: 12px; }
 .wkey { flex: 1 1 300px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12px; color: var(--ink-2); } .wkey i { width: 96px; height: 10px; border-radius: 3px; background: linear-gradient(to right in oklab, var(--lean-R), var(--even), var(--lean-D)); }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

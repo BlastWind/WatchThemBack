@@ -1,0 +1,51 @@
+{
+ "rule_family_names": {
+  "value": "use",
+  "note": "suggested answer, accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)",
+  "date": "2026-12-26"
+ },
+ "join_funder-2cd07b3cf6_md-cf-1014814": {
+  "value": "related",
+  "note": "suggested answer: both raters said related; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ },
+ "join_funder-4486994916_md-cf-1009384": {
+  "value": "related",
+  "note": "suggested answer: both raters said related; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ },
+ "join_funder-8bf504aafb_md-cf-3007870": {
+  "value": "related",
+  "note": "follows from the user's rule, accepted 2026-12-26 (data/decide/2026-12-25-maryland-donors/rest.json rule_group_and_its_pac): a group and its own registered PAC are related"
+ },
+ "join_funder-3ea57ec52c_md-cf-1011915": {
+  "value": "related",
+  "note": "suggested answer: both raters said related; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ },
+ "join_funder-0b5d19d21c_md-cf-3008048": {
+  "value": "same",
+  "note": "suggested answer: both raters said same; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ },
+ "join_funder-73a30f987b_md-cf-1011813": {
+  "value": "related",
+  "note": "suggested answer: both raters said related; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ },
+ "join_funder-f13b1495bb_md-cf-16017132": {
+  "value": "related",
+  "note": "suggested answer: both raters said related; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ },
+ "join_funder-6afb3899ad_md-cf-1011829": {
+  "value": "related",
+  "note": "suggested answer: both raters said related; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ },
+ "join_funder-9d21df41e9_md-cf-3008075": {
+  "value": "related",
+  "note": "follows from the user's rule, accepted 2026-12-26 (data/decide/2026-12-25-maryland-donors/rest.json rule_group_and_its_pac): a group and its own registered PAC are related"
+ },
+ "join_funder-38a8758357_md-cf-16018857": {
+  "value": "related",
+  "note": "suggested answer: both raters said related; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ },
+ "join_funder-2b037c002f_md-cf-1007253": {
+  "value": "same",
+  "note": "suggested answer: both raters said same; accepted by the user (data/decide/2026-12-25-maryland-donors/rest.json)"
+ }
+}
