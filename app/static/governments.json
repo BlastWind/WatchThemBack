@@ -11,6 +11,46 @@
       "money": "Jan 2012 – Dec 2026",
       "download": "https://github.com/BlastWind/WatchThemBack/releases/download/data/data-us-va.tar.gz",
       "examples": { "bill": "HB1", "legislator": "va-member-H0173", "topic": "labor-01", "politician": "va-politician-c3c87d5feb", "funder": "funder-2035762271" }
+    },
+    {
+      "id": "us-va-fairfax-county",
+      "name": "Fairfax County",
+      "level": "county",
+      "parent": {
+        "id": "us-va",
+        "name": "Virginia"
+      },
+      "body": "Board of Supervisors",
+      "session": "2020 to 2026 meetings",
+      "money": "Jan 2020 – Dec 2026",
+      "download": "https://github.com/BlastWind/WatchThemBack/releases/download/data/data-us-va-fairfax-county.tar.gz",
+      "examples": {
+        "bill": "",
+        "legislator": "va-fairfax-county-member-patrick-s-herrity",
+        "topic": "",
+        "politician": "va-fairfax-county-member-jeffrey-c-mckay",
+        "funder": ""
+      }
+    },
+    {
+      "id": "us-md",
+      "name": "Maryland",
+      "level": "state",
+      "parent": {
+        "id": "us",
+        "name": "United States"
+      },
+      "body": "General Assembly",
+      "session": "2023 to 2026 sessions",
+      "money": "Nov 2018 – Nov 2026",
+      "download": "https://github.com/BlastWind/WatchThemBack/releases/download/data/data-us-md.tar.gz",
+      "examples": {
+        "bill": "HB862",
+        "legislator": "md-member-ferguson",
+        "topic": "",
+        "politician": "md-politician-2f40d21ea8",
+        "funder": "funder-c84efb293a"
+      }
     }
   ]
 }
