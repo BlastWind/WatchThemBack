@@ -823,3 +823,5 @@ Where they split, had no page, or no answer was suggested, the page's own defaul
 - **Fairfax County:** outside groups stay on the Money web both when they gave to its politicians and when they were paid by them. Kyle McDaniel's two records are one person. An industry a campaign stated in its filing stays, marked as by rule.
   Near-same names of 123 pairs of people stay apart. News that both raters say names somebody is shown as "names them". The 151 family names are used.
 - **Maryland:** food and drink for fundraisers is Events. Angela McIntosh's records are one person. Industry labels stop at 52.1% of the dollars, and the pages say so.
+- **Local 2068 (the user, 2026-12-26):** it is the firefighters' union itself, separate from its PAC and related to it. This replaces the "same" given on the page for "Local 2068" and "FirePAC Local 2068, Inc.", which could not hold beside the
+  answer on "Fire Pac Local 2068". The PAC's two spellings are one donor.
