@@ -1,0 +1,10 @@
+item,site_is,pick,why
+i0001,its parent's,1,"Site is ABC Virginia; item is the chapter's PAC; logo shows ABC Virginia."
+i0002,its own,1,"Site title and footer name the firm; mark alone is its logo."
+i0003,another's,0,"Site is a national funeral directory, not this funeral home."
+i0004,its parent's,1,"Item is a local of SEIU; site is national SEIU; square SEIU mark."
+i0005,its own,1,"Site title is ARUStek Consulting; logo shows the same name."
+i0006,its own,1,"Site title is The Pruitt Corporation; logo shows Pruitt corporation."
+i0007,its own,1,"Site title is Zartek Solutions LLC; ZS mark matches the name."
+i0008,another's,0,"Site belongs to IBEW Local 3, a different organisation from the PAC's parent."
+i0009,its own,2,"Site title is UFCW Local 400; logo shows UFCW Local 400."

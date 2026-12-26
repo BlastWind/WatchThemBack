@@ -6,7 +6,7 @@
            of the person's Wikipedia page, with its author and licence -> people.csv
   logos    the home page of each site already on file as a donor's own, and the pictures it calls its logo -> sites.csv, candidates.csv
   sheets   one numbered sheet per donor for the rater -> rate/input.csv
-  (raters/raters.py prep and final, raters/run_claude.py, on method/spec.json: one rater, the user's choice)
+  (raters/raters.py prep and final, raters/run_claude.py, on method/spec.json, which sheets writes: one rater, the user's choice)
   apply    -> logos.csv, the pictures published
 
 Every request goes through raters/pages.py: our own client name, robots.txt first, at most five requests a second to a site, a refusal
@@ -29,7 +29,7 @@ ROUND = sys.argv[2] if len(sys.argv) > 2 else ""  # "2": a later round judges on
 RATE = OUT / f"rate{'_' + ROUND if ROUND else ''}"
 FILES, SHEETS = OUT / "files", RATE / "evidence"
 TODAY = datetime.date.today().isoformat()
-OFFICIAL = G.CONFIG.get("portraits", {})  # {an office the whole place elects: its own page, which shows who holds it}
+OFFICIAL = G.CONFIG.get("portraits", {})  # {an office the whole place elects: its own page, which shows who holds it}, or {a politician's id: [their official page, the picture on it that someone looked at]}
 OFFICE = G.CONFIG.get("offices_in_words", {})  # {office: how Wikipedia writes it, a pattern}: a page that does not name it is about somebody else
 MEMBER = {b["name"]: b["member"] for b in G.NAMES["bodies"]}
 FREE = re.compile(r"^(cc0|cc[ -]by(-sa)?[ -]\d|public domain|pd\b)", re.I)  # never NC or ND, never "fair use"
@@ -165,7 +165,14 @@ def portrait(office, name):
 
 def person(row):
     k, name, offices, holds = row
+    page_, url = OFFICIAL.get(k, ("", ""))
     blank = {"id": k, "name": name, "file": "", "status": "", "page": "", "page_says": "", "image_url": "", "credit": "", "licence": "", "licence_url": "", "source": "", "retrieved": TODAY, "your_judgment": ""}
+    if page_:
+        status, _, _, body = load(page_)
+        shown = url.rsplit("/", 1)[1] in body.decode("utf-8", "replace")  # still the page's own picture: another holder would bring another
+        if im := picture(load(url)[3]) if shown else None:
+            return blank | {"file": save(shrink(im.convert("RGB"), (420, 560)), k + ".jpg"), "status": "ok", "page": page_, "page_says": "portrait on their official page", "image_url": url, "credit": G.NAMES["place"], "source": page_}
+        return blank | {"status": f"the official page no longer shows the picture ({status})", "page": page_}
     if holds and (got := portrait(holds, name)):
         im, url, home, _ = got
         return blank | {"file": save(shrink(im.convert("RGB"), (420, 560)), k + ".jpg"), "status": "ok", "page": home, "page_says": f"portrait on the page of the {holds}", "image_url": url, "credit": f"Office of the {holds} of {G.NAMES['place']}", "source": home}
@@ -217,8 +224,9 @@ def own(name, url):
 
 def sites():
     """{home page: [(funder id, name, what it is)]} from the pages that settled the industry labels."""
-    names = {r["funder_id"]: r["name"] for f in MONEY.glob("funders.csv") for r in read(f)} | {r["funder_id"]: r["name"] for f in sorted(MONEY.glob("*/labels.csv")) for r in read(f)}
     con = sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)
+    names = dict(con.execute("SELECT id, name FROM names WHERE kind = 'funder' AND valid_to IS NULL")) | {  # a donor another government labelled has its name only here
+        r["funder_id"]: r["name"] for f in [*MONEY.glob("funders.csv"), *sorted(MONEY.glob("*/labels.csv"))] for r in read(f)}
     people_ = {r[0] for r in con.execute("SELECT id FROM funder WHERE kind = 'individual'")}  # a private person never gets a picture
     out = collections.defaultdict(list)
     for r in read(MONEY / "assignments.csv"):
@@ -310,7 +318,14 @@ def sheets():
         sheet.save(path)
         rows += [{"id": k, "name": n, "what": what, "site": site[home]["final_url"], "site_title": site[home]["title"], "site_says": site[home]["description"], "sheet": str(path), "home": home} for k, n, what in groups]
     write(RATE / "input.csv", list(rows[0]), rows)
-    print(len(rows), "groups on", len({r["home"] for r in rows}), "sites")
+    of, method = (lambda p: str(p.relative_to(W))), OUT / "method"
+    method.mkdir(exist_ok=True)
+    if not (prompt := method / "rater_prompt.md").exists():
+        prompt.write_text((W / "raters/prompts/logos.md").read_text(encoding="utf-8"), encoding="utf-8")
+    if not (spec := method / f"spec{'_' + ROUND if ROUND else ''}.json").exists():
+        spec.write_text(json.dumps({"name": f"logos-{G.ID}-{TODAY}", "date": TODAY, "input": of(RATE / "input.csv"), "id": "id", "show": ["name", "what", "site", "site_title", "site_says", "sheet"], "prompt": of(prompt),
+            "raters": 1, "batches": max(1, -(-len(rows) // 12)), "fields": {"site_is": ["its own", "its parent's", "another's", "unclear"], "pick": ["0", "1", "2", "3", "4"]}, "agree_on": ["site_is", "pick"], "free": ["why"], "out": of(RATE), "tools": "Read,Write"}, indent=1))
+    print(len(rows), "groups on", len({r["home"] for r in rows}), "sites; next: raters.py on", of(spec))
 
 
 def apply():

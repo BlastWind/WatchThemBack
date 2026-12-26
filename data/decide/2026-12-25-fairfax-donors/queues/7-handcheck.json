@@ -1,5 +1,5 @@
 {
- "order": 7,
+ "order": 8,
  "title": "Optional: Hand check: 30 published claims",
  "about": "A random sample (fixed seed) of the claims that passed. Open the page and say whether it supports the claim. The share you call wrong is the only measured error rate; nothing is changed if you leave these unanswered.",
  "stack": true,

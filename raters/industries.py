@@ -9,7 +9,7 @@
   final       labels.csv: applied only where both raters agree and a quote is word for word on a page we opened; the rest listed, and splits put on the decision page.
               Read the applied ones: a page can be about another group of the same name. decided.csv (funder_id, industry or blank, source, quote or why, decided_by)
               takes a label off or settles a split, and still needs a quote from a page we opened
-  publish     assignments.csv, what the build reads: every run's labels, a donor another government already labelled, the register, and last the business stated in
+  publish     assignments.csv, what the build reads: every run's labels, those the research agreed on, the same words in another order, a donor another government already labelled, the register, and last the business stated in
               the filings (raters/declared_business.py). It says what share of the dollars has an industry: below 90%, go round again under a new run name
 
 Between items and final:
@@ -28,6 +28,7 @@ sys.dont_write_bytecode = True
 sys.path[:0] = [str(W / "raters"), str(W / "build")]
 import evidence as E  # noqa: E402
 import government as G  # noqa: E402
+import ledger as LG  # noqa: E402
 from raters import read, write  # noqa: E402
 from verify import page_text, quote_found  # noqa: E402
 
@@ -188,7 +189,7 @@ def proof(r, index):
     for n in "12":
         u, q = r[f"r{n}_source"].strip(), r[f"r{n}_quote"]
         text = page_text(u, index, PAGES)
-        if text and not quote_found(q, text):
+        if text and not E.CONTACT.search(u) and not quote_found(q, text):  # a directory that writes a phone number into its address cannot be linked
             return u, q
     return None
 
@@ -243,6 +244,17 @@ def final():
     print(dict(Counter(r["status"] for r in rows)), "|", len(ask), "for the user, in", (D / "decide").relative_to(W))
 
 
+def with_merged(out, root):
+    """A label given under one spelling holds for every id the ledger joined to it. root: {id: its group}."""
+    of = {}
+    for k, r in out.items():
+        of.setdefault(root.get(k, k), r)
+    return {k: of[g] | {"funder_id": k} for k, g in root.items() if g in of} | out
+
+
+assert with_merged({"a": {"funder_id": "a", "industry": "guns"}}, {"a": "a", "b": "a", "c": "c"}) == {x: {"funder_id": x, "industry": "guns"} for x in "ab"}
+
+
 def published():
     """{donor id: its row of assignments.csv}. The first that has a label gives it: this government's runs, newest first; another government's; the register; the filings."""
     out = {}
@@ -250,16 +262,23 @@ def published():
         for r in read(f):
             if r["status"] == "applied":
                 out.setdefault(r["funder_id"], {**{c: r.get(c, "") for c in COLS}, "behind": r["what"], "basis": str(f.relative_to(W))})
+    f = G.data("evidence") / "funders/published.json"  # the research: its writer and its blind checker named the same industry, and a page says who the group is
+    for k, v in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).items():
+        page = next((c for c in v["who"] if c["url"].startswith("http")), None)
+        if v["industry"] and v["industry"] != "unclear" and page:
+            out.setdefault(k, dict(zip(COLS, (k, v["industry"], "", page["text"], "one writer and one blind checker", str(f.relative_to(W)), page["url"]))))
     for g in G.HELD:  # a donor's id is the same in every government, and so is what it openly is
         f = G.data("money", g) / "industry/assignments.csv"
         for r in read(f) if g != G.ID and f.exists() else []:
-            if not r["decided_by"].startswith("by rule"):
+            if not r["decided_by"].startswith("by rule") and not r["basis"].endswith("industry/assignments.csv"):  # a copy of a third government's, or of ours that was taken off since
                 out.setdefault(r["funder_id"], r | {"basis": str(f.relative_to(W))})
     for f in I.glob("*/registered.csv"):
         for r in read(f):
             what = {"party": "A party's committee", "inaugural": "An inaugural committee"}.get(r["type"], "A candidate's committee")
             out.setdefault(r["funder_id"], dict(zip(COLS, (r["funder_id"], "party-candidate", "party or candidate group", f"{what}, registered as {r['code']}", "by rule: the register of committees", str(f.relative_to(W)), G.NAMES["money"]["gifts"]))))
-    return out
+    out = with_merged(out, LG.groups(LG.load(LG.path(W)), "funder"))
+    names = {k: " ".join(HERE.get(w, w) or G.NAMES["place"] for w in words(n)).lower() for k, _, n in givers(database())}
+    return with_merged(out, {k: n for k, n in names.items() if len(n.split()) > 2})  # "Bankers PAC, Maryland" is what "Maryland Bankers PAC" is
 
 
 def publish():

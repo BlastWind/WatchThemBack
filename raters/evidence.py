@@ -26,6 +26,7 @@ from raters import read, write  # noqa: E402
 from search import names_it, read_log  # noqa: E402
 from verify import REGISTRY, check_claim, final_text, load_output, outputs, page_text, quote_found  # noqa: E402
 
+CONTACT = re.compile(r"@[\w-]+\.[a-z]|\b\d{3}[-.]\d{3}[-.]\d{4}\b")  # an address that holds an email or a phone number cannot be linked
 PAGE_CHARS, FIGHT_PAGE_CHARS, FIGHTS_EACH, PREVIEWS = 6000, 2500, 2, 12
 # never worth a page: social sites, bill trackers and other people's copies of the same filings
 SKIP = ("facebook.com", "linkedin.com", "x.com", "twitter.com", "instagram.com", "youtube.com", "tiktok.com", "reddit.com",
@@ -97,7 +98,7 @@ def pick(urls, index, skip, most, taken):
         host = urlsplit(u).netloc
         if len(out) == most:
             break
-        if u in taken or on(host, skip) or sites[host] >= 2 or (u in index and index[u]["status"] != "ok"):
+        if u in taken or CONTACT.search(u) or on(host, skip) or sites[host] >= 2 or (u in index and index[u]["status"] != "ok"):
             continue
         out.append(u)
         taken.add(u)

@@ -308,13 +308,15 @@ def politician_id(name):
 
 # ---- the name shown, and possible repeats --------------------------------------------------------------------
 
-# an email, phone, street address or "VA 24112" typed into a name or purpose field
+# an email, phone, street address, post box or "VA 24112" typed into a name or purpose field
 CONTACT = re.compile(r"\S+@\S+\.\w+|\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b"
                      r"|\b\d{1,6}\s+(?:[A-Za-z0-9.'-]+\s+){1,4}(?:street|st|avenue|ave|road|rd|drive|dr|lane|ln|boulevard|blvd|court|ct|way|"
                      r"parkway|pkwy|highway|hwy|place|pl|circle|cir|terrace|ter|pike|trail|trl|square|sq)\b\.?"
+                     r"|p\.?\s?o\.?\s?box\s*#?\s*\d+"
                      r"|(?-i:\b[A-Z]{2}\s+\d{5}(?:-\d{4})?\b)", re.I)
 assert CONTACT.sub("[removed]", "Cards by Quantum Copy located at 1874 Virginia Ave Martinsville VA 24112 via Card") == \
     "Cards by Quantum Copy located at [removed] Martinsville [removed] via Card"
+assert CONTACT.sub("[removed]", "USPS - PO BOX 12 for 1 Yr") == "USPS - [removed] for 1 Yr"
 assert CONTACT.sub("[removed]", "Friends of 2025 for Delegate") == "Friends of 2025 for Delegate"
 assert CONTACT.sub("[removed]", "rent of 12000 for May") == "rent of 12000 for May"
 

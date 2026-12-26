@@ -1,0 +1,29 @@
+{
+ "order": 2,
+ "title": "News: one rule",
+ "about": "Unanswered takes the first answer. The other 97 waiting items (funeral notices, namesakes, unclear ones) stay off the site unless you ask for them.",
+ "stack": true,
+ "items": [
+  {
+   "id": "fx_news_split",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "For 37 articles both raters say it names this person or group. They differ only on whether it is mainly about them. Show these as \"names them\"?"
+    }
+   ],
+   "options": [
+    {
+     "value": "show",
+     "label": "Show them as \"names them\"",
+     "sub": "The smaller claim, which both raters support"
+    },
+    {
+     "value": "out",
+     "label": "Leave them out",
+     "sub": ""
+    }
+   ]
+  }
+ ]
+}

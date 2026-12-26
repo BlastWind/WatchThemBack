@@ -687,7 +687,7 @@
      "id": "N1",
      "name": "Local news",
      "status": "partial",
-     "answer": "Two local outlets let us read them; three refuse AI agents. No news is loaded yet.",
+     "answer": "Seven outlets let us read them and are searched. Those that cover the county most, such as FFXnow and Fairfax Times, refuse AI agents.",
      "sources": [
       [
        "Annandale Today",
@@ -707,13 +707,12 @@
        "pages"
       ]
      ],
-     "note": "Most coverage is in outlets that refuse AI agents, and we have not loaded the rest.",
+     "note": "Most coverage is in outlets that refuse AI agents.",
      "short": "all news",
      "here": [
-      "0",
-      "0"
-     ],
-     "unsearched": true
+      "2020",
+      "2026"
+     ]
     },
     {
      "id": "N3",
@@ -966,14 +965,14 @@
    "fix": "Give the date on the members page."
   },
   {
-   "title": "No news yet",
+   "title": "Most local news is closed to us",
    "items": [
     "N1"
    ],
-   "cannot": "What was reported about these politicians.",
+   "cannot": "What the outlets that cover the county most reported about these politicians.",
    "holder": "The outlets",
    "whose": "outlets",
-   "fix": "Outlets' own choice; we add the two that let us read them."
+   "fix": "Outlets' own choice."
   },
   {
    "title": "Budget requests are not listed",

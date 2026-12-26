@@ -445,7 +445,7 @@ def build():
     m["descriptions_published"] = len(about)
     industry_of = lambda fid: {"id": tags[fid]["industry"], "name": industry_name[tags[fid]["industry"]], "behind": tags[fid]["behind"], "source": tags[fid]["source"]} if fid in tags else None
     payments = S.payments(kept, m)
-    category = {r["key"]: r["category"] for r in G.read_held(OUT / "spending/assignments.csv")}
+    category = {CONTACT.sub("[removed]", r["key"]): r["category"] for r in G.read_held(OUT / "spending/assignments.csv")}
     alike = defaultdict(set)  # the same words with other punctuation or spacing: one category, when all spellings sorted so far agree on it
     for k, c in category.items():
         alike[L.purpose_key(k)].add(c)

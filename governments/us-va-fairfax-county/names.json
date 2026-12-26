@@ -13,5 +13,5 @@
   "results_from": "2019",
   "money": { "name": "Virginia Department of Elections", "gifts": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "payments": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "report": "https://cfreports.elections.virginia.gov/Report/Index/" },
   "budget": { "name": "Fairfax County Department of Management and Budget", "url": "https://www.fairfaxcounty.gov/budget/" },
-  "news": { "since": "2020", "outlets": [] }
+  "news": { "since": "2020", "outlets": ["Annandale Today", "Cardinal News", "Connection Newspapers", "Falls Church News-Press", "Potomac Local News", "The Zebra", "Washingtonian"] }
 }

@@ -1,11 +1,42 @@
 {
-  "about": "What the shared build has to be told about Fairfax County (build/government.py). Paths are from the repository's root; first in a list is first in force. Stages 3 to 9 have been run; 10 has not.",
+  "about": "What the shared build has to be told about Fairfax County (build/government.py). Paths are from the repository's root; first in a list is first in force. Stages 3 to 10 have been run.",
   "prefix": "va-fairfax-county",
   "place_words": { "va": "virginia", "ffx": "fairfax", "nova": "northern virginia" },
   "committees_registered_with": "us-va",
   "names_asked_from": 500,
+  "news_sites": {
+    "Connection Newspapers": "www.connectionnewspapers.com/search/vertical/news.story/",
+    "Annandale Today": "annandaletoday.com",
+    "Falls Church News-Press": "www.fcnp.com",
+    "Potomac Local News": "www.potomaclocal.com",
+    "The Zebra": "thezebra.org",
+    "Washingtonian": "washingtonian.com",
+    "Cardinal News": "cardinalnews.org"
+  },
   "network_floors": [10000, 2500],
   "money_processors": { "PAC-12-00545": "ActBlue Virginia passes gifts on. The campaigns report the original donor, and none of ours reports a gift from it." },
+  "portraits": {
+    "va-fairfax-county-member-jeffrey-c-mckay": ["https://www.fairfaxcounty.gov/chairman/", "https://www.fairfaxcounty.gov/chairman/sites/chairman/files/Assets/SocialMediaMain.jpg"],
+    "va-fairfax-county-member-rachna-sizemore-heizer": ["https://www.fairfaxcounty.gov/braddock/about-supervisor-sizemore-heizer", "https://www.fairfaxcounty.gov/braddock/sites/braddock/files/Assets/images/FFX-Supervisor%20Sizemore%20Heizer-576-720.jpg"],
+    "va-fairfax-county-member-james-n-bierman-jr": ["https://www.fairfaxcounty.gov/dranesville/about-supervisor-bierman", "https://www.fairfaxcounty.gov/dranesville/sites/dranesville/files/Assets/images/Bierman-portrait.jpg"],
+    "va-fairfax-county-member-walter-l-alcorn": ["https://www.fairfaxcounty.gov/huntermill/", "https://www.fairfaxcounty.gov/huntermill/sites/huntermill/files/Assets/images2/Walter%20Alcorn%20-%20Hunter%20Mill.jpg"],
+    "va-fairfax-county-member-andres-f-jimenez": ["https://www.fairfaxcounty.gov/mason/", "https://www.fairfaxcounty.gov/mason/sites/mason/files/Assets/images/Jimenez-portrait.jpg"],
+    "va-fairfax-county-member-dalia-a-palchik": ["https://www.fairfaxcounty.gov/providence/", "https://www.fairfaxcounty.gov/providence/sites/providence/files/Assets/images/Palchik%20Headshot%20WR.png"],
+    "va-fairfax-county-member-patrick-s-herrity": ["https://www.fairfaxcounty.gov/springfield/", "https://www.fairfaxcounty.gov/springfield/sites/springfield/files/ImportedResources/Pat-Herrity-Springfield_0.jpg"],
+    "va-fairfax-county-member-kathy-l-smith": ["https://www.fairfaxcounty.gov/sully/about-supervisor-smith", "https://www.fairfaxcounty.gov/sully/sites/sully/files/Assets/Supervisor%20Smith%20Picture.png"],
+    "va-fairfax-county-politician-c59500fc8f": ["https://www.fairfaxcounty.gov/sheriff/sheriff-stacey-ann-kincaid", "https://www.fairfaxcounty.gov/sheriff/sites/sheriff/files/Assets/images/260105-Kincaid-6620.jpg"],
+    "va-fairfax-county-politician-a85bdfc275": ["https://www.fairfaxcounty.gov/commonwealthattorney/about-us", "https://www.fairfaxcounty.gov/commonwealthattorney/sites/commonwealthattorney/files/Assets/images/FFX-2023%20Portrait-Descano-4.jpg"],
+    "va-fairfax-county-member-rodney-l-lusk": ["https://www.fairfaxcounty.gov/franconia/", "https://www.fairfaxcounty.gov/franconia/sites/franconia/files/Assets/documents/PDF/FFX-2023%20Portrait-Lusk-4%20%281%29.jpg"]
+  },
+  "offices_in_words": {
+    "Supervisor": "fairfax county board of supervisors",
+    "Chairman": "fairfax county board of supervisors",
+    "School Board Member": "fairfax county (public schools )?(school )?board(?! of supervisors)",
+    "Sheriff": "sheriff of fairfax|fairfax county sheriff",
+    "Commonwealth's Attorney": "commonwealth.?s attorney.{0,40}fairfax|fairfax.{0,40}commonwealth.?s attorney",
+    "Clerk of the Circuit Court": "clerk.{0,40}fairfax",
+    "Soil and Water Conservation Director": "northern virginia soil and water"
+  },
   "session_when_none": "2026",
   "rulings": {
     "placements": ["data/axes/us-va-fairfax-county/unplaced/placements.csv", "data/axes/us-va-fairfax-county/unplaced_2/placements.csv"],

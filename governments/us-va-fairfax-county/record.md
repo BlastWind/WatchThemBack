@@ -73,3 +73,10 @@ Tested on ten meetings, 2000 to 2026: 366 votes, 215 of them unanimous. In the o
 - **Names, industries, spending** (stages 7 and 9): `data/money/us-va-fairfax-county/METHOD.md`. The filings state each donor's business in free text; it is used to search and, where nothing else is found, as the label.
 - **Two kinds of outcome.** An ordinance or a rezoning "became law"; anything else is "agreed to".
 - **Who brought it** is filled only for Board Matters, which a member brings.
+
+## News and pictures
+
+The outlets that cover the county most (FFXnow, Fairfax Times, WTOP, InsideNoVa) refuse AI agents by name; the School Board's site (fcps.edu) does too, so
+its members have no official portrait here. The Connection Newspapers run on Ellington, not WordPress: a search page and one request for each article.
+Supervisors' portraits are on each district's own page, under no fixed name. See `data/news/us-va-fairfax-county/SOURCES.md` and
+`data/pictures/us-va-fairfax-county/METHOD.md`.

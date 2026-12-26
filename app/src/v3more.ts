@@ -79,6 +79,7 @@ export const askedRow = ({ q, end, reason }: Asked): HTMLElement => h('li', { cl
 /** Every campaign group on a local question. Those since 2023 lead to their question; we hold no question from before. */
 function localMoney(d: BallotDTO): View {
   const local = Object.values(d.committees).filter(c => c.local).sort((a, b) => b.raised - a.raised), heading = 'Money on local ballot questions';
+  if (!local.length) return { title: heading, body: [head(heading, ['We hold no campaign group on a local question. ', link(govHref('transparency'), 'See what the public record holds'), '.'], ['Issues', govHref('issues')], [heading])] };
   return { title: heading, body: [head(heading, null, ['Issues', govHref('issues')], [heading]), box([h('b', null, 'Campaign groups ', h('span', { class: 'count' }, local.length))], h('ul', { class: 'list' }, fold(local.map(c => ballotCommittee(c)), 10, 'groups'))), sourceBallot()] };
 }
 /** The question a resolution put to the voters, if we have it: 'HJ1 2025' is how the question's file names one. */

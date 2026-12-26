@@ -39,4 +39,6 @@ assert held == {"School Board Member": 12, "Soil and Water Conservation Director
 # money for another office is not counted here, and a renamed district is one district
 assert not con.execute("SELECT 1 FROM committee_politician WHERE code IN ('CC-24-00571', 'CC-25-00641')").fetchone()  # Lieutenant Governor
 assert not con.execute("SELECT 1 FROM office WHERE district = 'Lee'").fetchone()
+# a supervisor's request to hear a rezoning case sooner is not an ordinance
+assert not con.execute("SELECT 1 FROM bill WHERE kind = 'bill' AND (title_raw LIKE '%EXPEDIT%' OR title_raw LIKE 'DEFERRAL%' OR title_raw LIKE '%WORK PROGRAM')").fetchone()
 print("ok")

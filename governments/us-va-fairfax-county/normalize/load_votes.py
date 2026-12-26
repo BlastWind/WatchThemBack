@@ -28,6 +28,8 @@ ID = {k: f"{G.PREFIX}-member-{slug(n)}" for k, (n, _, _) in MEMBERS.items()}
 NOT_A_MEASURE = re.compile(r"CERTIFICATION BY|CLOSED SESSION|^(BOARD )?RECESS|ORDERS OF THE DAY|REMOTE PARTICIPATION|MOMENT OF SILENCE|ADJOURN|MINUTES OF|LATE ARRIVAL|INTENT TO DEFER|SOLID WASTE AUTHORITY", re.I)
 HONOR = re.compile(r"PROCLAMATION|RECOGNITION|RECOGNIZ|CERTIFICATES? OF|TO HONOR|HONORING|CONGRATULAT|COMMEND", re.I)
 ORDINANCE = re.compile(r"ORDINANCE|\bREZON|\bRZ\b|\bPCA\b|PROFFERED CONDITION|CODE OF THE COUNTY|COUNTY CODE|AMENDMENTS? TO (?:THE )?(?:CODE|CHAPTER)", re.I)
+# A motion about a rezoning case (hear it sooner, let the county be a party) names an ordinance and adopts none.
+ADOPTS = re.compile(r"^PUBLIC HEARING|^PH ON|ADOPTI|DECISION ONLY|EMERGENCY ORDINANCE", re.I)
 ADVERTISE = re.compile(r"ADVERTIS|AUTHORIZ\w+ (?:OF |FOR )?(?:A )?PUBLIC HEARING", re.I)
 CASE = re.compile(r"\b(RZPA|RZ|PRCA|PRC|PCA|SEA|SE|CDPA|CDP|FDPA|CSPA|CSP|DPA|AF|AR|AA|SSA|2232)(?:/[A-Z]+)*[ /-]+((?:[A-Z]-)?\d{2,4}-(?:[A-Z]{1,3}-)?\d{2,5}(?:-\d+)*)")
 DEFER = re.compile(r"\b(?:defer|deferred|deferral|postpone|be withdrawn from today)\b", re.I)
@@ -232,7 +234,7 @@ def build():
                 bid = f"{G.PREFIX}-{year}-{number}"
                 assert bid not in seen, bid
                 seen.add(bid)
-                law = ORDINANCE.search(title) and not ADVERTISE.search(title) and x["word"] == "ITEM"
+                law = ORDINANCE.search(title) and ADOPTS.search(title) and not ADVERTISE.search(title) and x["word"] == "ITEM"
                 put("bill", bid, G.PREFIX, BODY, year, number, title, url, number if year == years[-1] else f"{year}-{number}", "bill" if law else "resolution", label, year, day,
                     said[:900], "What the Clerk's summary says was moved" if x["word"] == "ITEM" else "The Clerk's summary of the item", ID.get(chief), MEMBERS[chief][0] if chief else "")
                 put("names", bid, "bill", label, day, None, G.PREFIX, url)

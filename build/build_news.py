@@ -1,7 +1,10 @@
-"""News, a hidden noun (plan.md, step 8): python3 -I build/build_news.py items | build [government]
+"""News, a hidden noun (plan.md, step 8): python3 -I build/build_news.py items | questions | build [government]
 
 items: the raters' input (data/news/<government>/judge/items.csv) from the fetched candidates: one row per article and
-       entity, with the entity's name, what it is, and the article's outlet, date, headline and quoted sentence.
+       entity, with the entity's name, what it is, and the article's outlet, date, headline and quoted sentence;
+       and judge/method/ (the prompt, raters/prompts/news.md, and spec.json for raters/raters.py and run_claude.py).
+questions: after the raters, decide/queues/1-news.json: the splits, and every article that may allege wrongdoing by somebody (either rater said so, or
+       judge/held.csv, mention_id, entity, why, lists it after someone read the rest). Until the user answers, neither is shown.
 build: tables news_article (outlet, date, address, headline) and news_mention (article -> politician or funder, about,
        bill, the quote, who decided), and the page data news.json: for each entity, the articles judged about it
        ("subject" or "mentioned"; namesakes and unsettled ones left out). Two raters agreeing; the user's answers on
@@ -57,15 +60,52 @@ def items():
     with open(J / "items.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader(), w.writerows(rows)
+    of, method = (lambda p: str(p.relative_to(W))), J / "method"
+    method.mkdir(exist_ok=True)
+    if not (method / "rater_prompt.md").exists():
+        (method / "rater_prompt.md").write_text((W / "raters/prompts/news.md").read_text(encoding="utf-8").replace("{place}", G.NAMES["place"]), encoding="utf-8")
+    if not (method / "spec.json").exists():
+        (method / "spec.json").write_text(json.dumps({"name": f"news-{G.ID}", "input": of(J / "items.csv"), "id": "mention_id", "show": ["entity", "what", "outlet", "date", "headline", "quote"],
+            "prompt": of(method / "rater_prompt.md"), "raters": 2, "batches": max(1, -(-len(rows) // 50)), "fields": {"about": ["subject", "mentioned", "other", "unclear"], "alleges": ["yes", "no"], "bill": ["yes", "no"]},
+            "agree_on": ["about"], "free": [], "out": of(J), "tools": "Read,Write"}, indent=1))
     print(len(rows), "mentions to judge")
+
+
+def held(r, listed=()):
+    """Whether an agreed row waits for the user: it is about our entity and may allege wrongdoing by somebody. A run made before raters were asked holds nothing."""
+    return r["about"] in ("subject", "mentioned") and ("yes" in (r.get("r1_alleges"), r.get("r2_alleges")) or r["mention_id"] in listed)
+
+
+assert held({"mention_id": "a", "about": "subject", "r1_alleges": "no", "r2_alleges": "yes"}) and held({"mention_id": "a", "about": "mentioned"}, {"a"})
+assert not held({"mention_id": "a", "about": "other", "r1_alleges": "yes"}) and not held({"mention_id": "a", "about": "subject"})
+
+
+def listed():
+    """{mention: why it waits}, from someone's own reading of what the raters let through."""
+    return {r["mention_id"]: r["why"] for r in read(J / "held.csv")} if (J / "held.csv").exists() else {}
+
+
+def questions():
+    item = {r["mention_id"]: r for r in read(J / "items.csv")}
+    url = {f"{r['article_id']}~{r['entity_id']}": r["url"] for r in read(N / "candidates.csv")}
+    wait = listed()
+    ask = [(r["mention_id"], wait.get(r["mention_id"]) or "It may allege wrongdoing by somebody") for r in read(J / "agreed.csv") if held(r, wait)] + [(r["mention_id"], f"The raters split: {r['r1_about']} / {r['r2_about']}") for r in read(J / "disagreements.csv")]
+    q = N / "decide/queues/1-news.json"
+    q.parent.mkdir(parents=True, exist_ok=True)
+    q.write_text(json.dumps({"order": 1, "title": "News to show or leave out", "stack": True, "about": "Unanswered ones are not shown.", "items": [
+        {"id": f"m_{m}", "lines": [{"k": "Name", "v": item[m]["entity"], "num": item[m]["what"]}, {"k": "Headline", "v": item[m]["headline"], "num": f"{item[m]['outlet']} {item[m]['date']}", "url": url[m]}, {"k": "Quote", "v": item[m]["quote"]}, {"k": "Why it waits", "v": why}],
+         "options": [{"value": "subject", "label": "Show: it is about them"}, {"value": "mentioned", "label": "Show: it names them"}, {"value": "other", "label": "Leave it out"}]} for m, why in ask]}, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(len(ask), "for the user, in", q.relative_to(W))
 
 
 def build():
     con = sqlite3.connect(DB)
     tables.fresh(con, tables.NEWS)
     cand = {f"{r['article_id']}~{r['entity_id']}": r for r in G.read_held(N / "candidates.csv")}
-    rul = {}
+    rul, wait = {}, listed()
     for r in G.read_held(J / "agreed.csv"):
+        if held(r, wait):
+            continue
         rul[r["mention_id"]] = (r["about"], r["r1_bill"] if r["r1_bill"] == r["r2_bill"] else "unclear", "two raters agreeing")
     for ans in G.rulings("news_answers"):  # the user's rulings on splits: value is the "about" chosen
         for k, v in json.loads(ans.read_text()).items():
@@ -93,4 +133,4 @@ def build():
 
 
 if __name__ == "__main__":
-    {"items": items, "build": build}[sys.argv[1]]()
+    {"items": items, "questions": questions, "build": build}[sys.argv[1]]()

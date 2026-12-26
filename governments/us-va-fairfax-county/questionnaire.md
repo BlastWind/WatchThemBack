@@ -110,7 +110,7 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 
 | ID | Status | Answer |
 | --- | --- | --- |
-| N1 | Partial | robots.txt lets us read [Annandale Today](https://annandaletoday.com/robots.txt) and [Connection Newspapers](https://www.connectionnewspapers.com/robots.txt). [FFXnow](https://www.ffxnow.com/robots.txt), [Fairfax Times](https://www.fairfaxtimes.com/robots.txt) and [WTOP](https://wtop.com/robots.txt) refuse AI agents by name |
+| N1 | Partial | Seven outlets let us read and search them: [Annandale Today](https://annandaletoday.com/robots.txt), [Cardinal News](https://cardinalnews.org/robots.txt), [Connection Newspapers](https://www.connectionnewspapers.com/robots.txt), [Falls Church News-Press](https://www.fcnp.com/robots.txt), [Potomac Local News](https://www.potomaclocal.com/robots.txt), [The Zebra](https://thezebra.org/robots.txt) and [Washingtonian](https://washingtonian.com/robots.txt). [FFXnow](https://www.ffxnow.com/robots.txt), [Fairfax Times](https://www.fairfaxtimes.com/robots.txt), [WTOP](https://wtop.com/robots.txt) and others refuse AI agents by name (`data/news/us-va-fairfax-county/SOURCES.md`) |
 | N2 | Not tested | Groups' own sites, looked up when donors are labelled |
 | N3 | Not found by us | One search, no county lobbyist register |
 | N4 | Partial | One member's [consideration items for 2023](https://www.fairfaxcounty.gov/springfield/sites/springfield/files/assets/documents/pdf/allconsiderationitemsandalternative%20budget.pdf), seen in a search and not opened. No list for all members found |
@@ -128,7 +128,7 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 | Bills they introduced | Partly: who moved the motion |
 | Money raised, largest donors, spending, by quarter | Full |
 | What they did in office | No: powers only |
-| News about them | Partly: two local outlets |
+| News about them | Partly: seven outlets |
 | List of bills with outcome; final vote by member; what the bill does | Full |
 | Bill timeline | Partly: the meeting it was decided in |
 | Committee vote, member by member | Partly: the few votes the minutes count |
@@ -145,10 +145,12 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 
 ## Step 4: What have we built?
 
-Stages 3 to 9, 2026-12-25. There is no news or picture (stage 10).
+Stages 3 to 10, 2026-12-25.
 
 | Loaded | Years | Count | Checked against |
 | --- | --- | --- | --- |
+| News | 2020 to December 2026 | 715 items shown, 166 held for the user | Two raters; read through once for namesakes and accusations |
+| Pictures | December 2026 | 14 of 87 people, 21 donors | Each looked at once |
 | Board meetings | 14 January 2020 to 8 December 2026 | 154 | The index and the 2026 schedule page. The 2020 and 2021 schedule pages are gone, so for those years the index is the only list |
 | Votes by name | the same | 3,224 votes, on 3,844 measures; 566 honors | The printed count of each vote. 13 of 4,220 disagree and are left out |
 | Issues, our own work | the same | 1,825 measures on an issue, 1,759 routine, 260 on neither | Two raters, or two of three; the agent decided 107 by rule or from the text. Nobody has checked them: `data/axes/us-va-fairfax-county/METHOD.md` |

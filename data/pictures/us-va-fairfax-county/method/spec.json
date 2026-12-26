@@ -1,0 +1,41 @@
+{
+ "name": "logos-us-va-fairfax-county-2026-12-25",
+ "date": "2026-12-25",
+ "input": "data/pictures/us-va-fairfax-county/rate/input.csv",
+ "id": "id",
+ "show": [
+  "name",
+  "what",
+  "site",
+  "site_title",
+  "site_says",
+  "sheet"
+ ],
+ "prompt": "data/pictures/us-va-fairfax-county/method/rater_prompt.md",
+ "raters": 1,
+ "batches": 3,
+ "fields": {
+  "site_is": [
+   "its own",
+   "its parent's",
+   "another's",
+   "unclear"
+  ],
+  "pick": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ "agree_on": [
+  "site_is",
+  "pick"
+ ],
+ "free": [
+  "why"
+ ],
+ "out": "data/pictures/us-va-fairfax-county/rate",
+ "tools": "Read,Write"
+}

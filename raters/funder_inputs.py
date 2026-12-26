@@ -39,7 +39,7 @@ assert "1 gift to 1 committees of politicians in Acme, 2023 to 2023; its gifts t
 def write():
     most, con = int(sys.argv[2]), sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)
     label = {r["funder_id"]: r for r in I.read(I.I / "assignments.csv")}
-    donors = [(k, name) for k, _, name in I.givers(con) if label.get(k, {}).get("industry") not in LEAVE_OUT and not name.startswith("Other committees")][:most]
+    donors = [(k, name) for k, _, name in I.givers(con) if label.get(k, {}).get("industry") not in LEAVE_OUT and not name.startswith("Other committees") and not (I.NOBODY and re.search(I.NOBODY, name))][:most]
     ids, given, spelled = defaultdict(list), defaultdict(list), defaultdict(list)
     for i, f in con.execute("SELECT id, funder_id FROM network_node WHERE funder_id != ''"):
         ids[f].append(i)
