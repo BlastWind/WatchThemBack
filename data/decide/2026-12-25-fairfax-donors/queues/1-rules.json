@@ -47,14 +47,14 @@
    ],
    "options": [
     {
-     "value": "same",
-     "label": "One person",
-     "sub": "Recorded as your ruling"
-    },
-    {
      "value": "apart",
      "label": "Keep them apart",
      "sub": "Each page says they may be the same person"
+    },
+    {
+     "value": "same",
+     "label": "One person",
+     "sub": "Recorded as your ruling"
     }
    ]
   },
