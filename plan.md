@@ -813,3 +813,13 @@ Asked on the decision page, `data/decide/2026-12-25-md-and-fairfax/`. Ten of 13 
 - **Later the same day the user replaced two of those defaults:** "I want maryland judges, soil and water directors". Maryland's report holds its Circuit Court judges and the Supreme and Appellate Court judges voters keep or remove; Fairfax
   County's holds the three elected soil and water directors, said to be a separate body.
 - **Request rate (the user, 2026-12-25):** five requests a second to any one site is the default from now on, in place of one. A slower rate asked for in robots.txt still wins, and a refusal is still final.
+
+## Donor questions of Maryland and Fairfax County (the user, 2026-12-26)
+
+Answered on two decision pages (`data/decide/2026-12-25-fairfax-donors/`, `2026-12-25-maryland-donors/`), then: "Please used the suggested answers for rest." For a pair of names both raters settled the same way, that is the user accepting the raters.
+Where they split, had no page, or no answer was suggested, the page's own default holds: apart, unlabelled, unpublished. Nothing that may accuse somebody is published.
+
+- **Every government:** the same words in another order are one donor, unless the two are separate registered committees or one paid the other. A new kind of donor, "Public campaign funds": money a government itself gives to campaigns.
+- **Fairfax County:** outside groups stay on the Money web both when they gave to its politicians and when they were paid by them. Kyle McDaniel's two records are one person. An industry a campaign stated in its filing stays, marked as by rule.
+  Near-same names of 123 pairs of people stay apart. News that both raters say names somebody is shown as "names them". The 151 family names are used.
+- **Maryland:** food and drink for fundraisers is Events. Angela McIntosh's records are one person. Industry labels stop at 52.1% of the dollars, and the pages say so.

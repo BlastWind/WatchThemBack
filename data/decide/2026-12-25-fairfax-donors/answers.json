@@ -1,0 +1,62 @@
+{
+ "fx_outside_groups": {
+  "value": "both",
+  "note": "",
+  "at": "2026-12-26T04:52:29.341Z"
+ },
+ "fx_mcdaniel": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-26T04:52:32.905Z"
+ },
+ "fx_stated_business": {
+  "value": "keep",
+  "note": "",
+  "at": "2026-12-26T04:52:48.852Z"
+ },
+ "fx_people_pairs": {
+  "value": "apart",
+  "note": "",
+  "at": "2026-12-26T04:53:05.729Z"
+ },
+ "fx_news_split": {
+  "value": "show",
+  "note": "",
+  "at": "2026-12-26T04:53:29.765Z"
+ },
+ "rule_family_names": {
+  "value": "use",
+  "note": "",
+  "at": "2026-12-26T04:53:33.347Z"
+ },
+ "join_funder-bbd9392d83_funder-c8d75e9ac3": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-26T04:56:41.050Z"
+ },
+ "join_funder-01fdc1b4ea_va-fairfax-county-cf-CC-19-00083": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-26T04:56:38.314Z"
+ },
+ "join_funder-bbd9392d83_funder-9ccb4cd964": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-26T04:54:38.200Z"
+ },
+ "join_funder-aca221b7b8_funder-17358b5f6c": {
+  "value": "same",
+  "note": "",
+  "at": "2026-12-26T04:56:08.611Z"
+ },
+ "join_funder-82f235573a_funder-9ccb4cd964": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-26T04:56:17.057Z"
+ },
+ "join_funder-c8d75e9ac3_funder-9ccb4cd964": {
+  "value": "related",
+  "note": "",
+  "at": "2026-12-26T04:56:15.337Z"
+ }
+}

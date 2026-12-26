@@ -144,7 +144,7 @@ Propose them from answers Y1 to Y6, get them agreed, then fetch.
 
 ## One organisation, several names (the user, 2026-12-22)
 
-- **Same.** Names that differ only by abbreviation (VA and Virginia, Assn and Association) are merged without asking, and the spelled-out name is shown. Every spelling as filed stays recorded and searchable. Not when the two are registered as separate committees, or one paid the other: those are never one entity on spelling alone.
+- **Same.** Names that differ only by abbreviation (VA and Virginia, Assn and Association) or by the order of the same words ("Friends of Jane Doe", "Doe, Jane Friends of"; the user, 2026-12-26) are merged without asking, and the spelled-out name is shown. Every spelling as filed stays recorded and searchable. Not when the two are registered as separate committees, or one paid the other: those are never one entity on spelling alone.
 - **Related.** Groups that are tied but separate (a national group and its state PAC, a union and its fund, a campaign and its victory PAC) both stay, with their own money, under a **family** with its own name, such as "Planned Parenthood groups". Payments between members stay visible, and their money is never added up as if it were one group's.
 - **Different, or not settled.** They stay apart.
 - Use more than spelling: the filings first (does the committee report paying the same gifts, did one pay the other), then the groups' own sites and the news. Every ruling keeps the page or filing that settled it. Only what the evidence leaves open goes to the user.
