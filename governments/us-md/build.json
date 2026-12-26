@@ -23,7 +23,39 @@
     ],
     "bill_subjects": [
       "data/axes/us-md/bill_subjects/subjects.csv"
+    ],
+    "measures": [
+      "data/axes/us-md/measures",
+      "data/axes/us-md/measures/local"
+    ],
+    "news_answers": [
+      "data/news/us-md/decide/answers.json"
     ]
   },
-  "names_nobody": "the State's file does not name|^Lump Sum$"
+  "names_nobody": "the State's file does not name|^Lump Sum$",
+  "news_sites": {
+    "Maryland Reporter": "marylandreporter.com",
+    "Baltimore Fishbowl": "baltimorefishbowl.com",
+    "The Southern Maryland Chronicle": "southernmarylandchronicle.com",
+    "Montgomery Community Media": "www.mymcmedia.org",
+    "Source of the Spring": "www.sourceofthespring.com",
+    "Southern Maryland News Net": "smnewsnet.com",
+    "The Washington Informer": "www.washingtoninformer.com",
+    "Baltimore Beat": "baltimorebeat.com",
+    "Baltimore Jewish Times": "www.jewishtimes.com"
+  },
+  "offices_in_words": {
+    "Governor": "governor of maryland",
+    "Lieutenant Governor": "lieutenant governor of maryland",
+    "Attorney General": "attorney general of maryland|maryland attorney general",
+    "Comptroller": "comptroller of maryland",
+    "Senator": "maryland (state )?senate",
+    "Delegate": "maryland house of delegates",
+    "Circuit Court Judge": "circuit court.{0,80}(maryland|county)",
+    "Appellate Court Judge": "appellate court of maryland|maryland (court of special appeals|appellate court)",
+    "Supreme Court Justice": "supreme court of maryland|maryland (supreme court|court of appeals)"
+  },
+  "pictures_taken_off": {
+    "funder-dbac3232d5": "the logo names Baltimore Towing Group LLC, and nothing on file says it is the same company"
+  }
 }

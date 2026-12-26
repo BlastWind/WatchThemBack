@@ -20,7 +20,7 @@ FILES = [("GG26_LegislativeBreakDown.csv", "2026-11", "general", "2026/election_
          ("GG22_LegislativeBreakDown.csv", "2022-11", "general", "archive/2022/election_data/index.html"), ("GP22_LegislativeBreakDown*.csv", "2022-07", "primary", "archive/2022/election_data/index.html"),
          *((f"State_Congressional_Districts_{y}_General.csv", f"{y}-11", "general", f"archive/{y}/election_data/index.html") for y in (2020, 2018, 2016, 2014, 2012))]
 OFFICE = {"Comptroller": "Comptroller", "Attorney General": "Attorney General", "State Senator": "Senator", "House of Delegates": "Delegate"}
-PARTY = {"DEM": "D", "REP": "R"}
+PARTY = {"DEM": "D", "REP": "R", "GRN": "Green", "LIB": "Libertarian", "WCP": "Working Class", "UNA": "Unaffiliated"}  # the page prints any other word as it is
 # elected in November and gave the seat up before the new term's first session: the State's own page says so
 LEFT = {("2022-11", "Delegate", "Eric Luedtke"): MANUAL + "08conoff/gov/staff/former/html/msa15447.html"}  # in the House to 11 January 2023, on the Governor's staff from 18 January
 COUNTIES = {}  # the files' own number -> name

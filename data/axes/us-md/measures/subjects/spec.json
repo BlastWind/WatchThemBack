@@ -1,0 +1,11 @@
+{
+ "name": "subjects of executive orders and ballot questions",
+ "prompt": "data/axes/us-md/measures/subjects/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 1,
+ "batch_size": 86,
+ "tools": "Read,Write",
+ "model": "haiku",
+ "seed": 20261224,
+ "out": "data/axes/us-md/measures/subjects"
+}

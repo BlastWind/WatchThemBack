@@ -112,6 +112,12 @@ if __name__ == "__main__":
                 have |= between(kind, {"committeeType": t}, json.loads(plan.read_text()), have)
             done[f"{kind} {t}"] = {"search": want, "ids": len(have)}
             print(time.strftime("%H:%M"), kind, t, "the search counts", want, "different transactions held", len(have), CRIS.speed(), flush=True)
+    # The registration form of each ballot committee this report loads: the only place that names its question and its side.
+    ours = {r["code"] for r in csv.DictReader(open(W / "data/ballot/us-md/committees.csv", encoding="utf-8"))}
+    for c in (c for p in RAW.glob("committees_*.json.gz") for c in json.loads(gzip.decompress(p.read_bytes()))["items"]):
+        form = RAW / f"registration_{c['filingEntityId']}.pdf"
+        if str(c["filingEntityId"]) in ours and c["registrationDocumentGuid"] and not form.exists():
+            form.write_bytes(CRIS.ask(API.replace("PublicGrid", "PublicFilerDetails") + f"PublicDownloadFile/?documentGuid={c['registrationDocumentGuid']}") or b"")
     done["finished"] = time.strftime("%Y-%m-%d %H:%M")
     (RAW / "complete.json").write_text(json.dumps(done, indent=1))
     print("COMPLETE", flush=True)

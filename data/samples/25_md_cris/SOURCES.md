@@ -38,3 +38,5 @@ A CSV was kept only when it had exactly the rows its search counted. TCON: contr
 
 `TCON_CC_between.csv.gz` holds 44 contributions that no part had: they carry a time of day, and a search that ends on their day leaves them out.
 `committees_*.json.gz`: 7,412 committees. `reports_*.json.gz`: 48,018 reports.
+
+`registration_*.pdf`: the registration forms of the ballot issue committees this report loads (six of seven; the one of 2008 has none online), by the public list's own button, https://api-campaignfinance.maryland.gov/api/PublicFilerDetails/PublicDownloadFile/, 2026-12-25. They hold addresses and phones. `bulk_TCMD.csv` (`4f5a17fe45805f7e`): the State's file of committees, 2,271 of them; it names the issue of active ballot committees only.

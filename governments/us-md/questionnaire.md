@@ -54,7 +54,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | P1 | Every elected office, its area, who holds it now | Published, needs scraping | [House](https://mgaleg.maryland.gov/mgawebsite/Members/Index/house), [Senate](https://mgaleg.maryland.gov/mgawebsite/Members/Index/senate): name, district, counties, party. Statewide offices: Articles II, V, VI, and [the 2026 result](https://elections.maryland.gov/elections/2026/general_results/index.html) |
 | P2 | Everyone who ran, their votes, who won | Published as data | [2026](https://elections.maryland.gov/elections/2026/election_data/index.html): sample file has office, district, candidate, party, winner, write-in, votes by district; its winners are 47 senators and 141 delegates, the right numbers. [2022](https://elections.maryland.gov/elections/archive/2022/election_data/index.html), [2018](https://elections.maryland.gov/elections/archive/2018/election_data/index.html) and older years back to [2000](https://elections.maryland.gov/elections/archive/2000/index.html) are listed. Opened and loaded: 2026, 2024 and 2022, and the statewide files of 2012 to 2020 for judges. Not opened: 2000 to 2010, and legislative results before 2022 |
 | P3 | Party | Published as data | Member pages and result files |
-| P5 | Official photo | Published, needs scraping | On each member's page, kept by session |
+| P5 | Official photo | Published, needs scraping | On each member's page, kept by session: loaded for all 208 who sat since 2023 |
 | P6 | One id for a person across offices | Partial: published, needs scraping | MGA gives each member a short name that stays across sessions. No id ties it to the elections or money files |
 | P7 | Dates each person took and left office | Published, needs scraping | "Tenure" on the member's page, with the day of an appointment. No list of departures found |
 
@@ -106,7 +106,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | --- | --- | --- | --- |
 | Q1 | Text and date | Published, needs scraping | [2026](https://elections.maryland.gov/elections/2026/ballot_questions.html); older years from the archive |
 | Q2 | Result | Published as data | 2026 and 2022 have files of questions; [page for question 1](https://elections.maryland.gov/elections/2026/general_results/gen_qresults_2026_1.html) |
-| Q3 | Money for and against | Published as data | CRIS lists 89 ballot issue committees of every level since 2018; the committee file has the issue and the position. Not matched to questions yet |
+| Q3 | Money for and against | Published as data | CRIS lists 89 ballot issue committees of every level since 2018; the registration form of each (a PDF) has the question and the side. 7 have money to or from the campaigns here; 5 of those are matched, and 2 name questions of 2008 and 2016 |
 
 ### Money
 
@@ -127,7 +127,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 
 | ID | Data we want | Status | Source, years |
 | --- | --- | --- | --- |
-| N1 | News that programs can read | Partial | Open by robots.txt: The Baltimore Banner, Maryland Reporter, WMAR. Refused by name: Maryland Matters, Baltimore Sun, Capital Gazette, WYPR, WBAL-TV, Fox Baltimore, The Daily Record, Washington Post. 403: cnsmaryland.org |
+| N1 | News that programs can read | Partial | Loaded: nine outlets that let us read them and have a search, articles since 2023. Refused by name (22) or with a 403 (6): The Baltimore Sun, Maryland Matters, WYPR, The Daily Record and others. Allowed but with no search a program can use: The Baltimore Banner, WMAR and four others. The full lists are in `record.md` |
 | N2 | Pages that say who a group is | Not found by us | Groups' own sites, for the rater stage. No State register was tried |
 | N3 | Lobbying filings with client and bill | Partial: published as data | [Ethics Commission](https://lobby-ethics.maryland.gov/public_access): lobbyist, client, spending, subject matter; CSV export. No bill number in the files opened. Years offered: 2022 to 2027 |
 | N4 | Budget requests by member | Not found by us | Member pages have a list of bond initiatives, with sponsors and amounts; no list was opened |
@@ -149,7 +149,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | Money raised, and largest donors | Full from November 2018 |
 | How the campaign spent its money | Full from November 2018 |
 | What they did in office | Partly: the Governor's bills and orders. Not pardons, nor the Attorney General, Comptroller, Lieutenant Governor or judges |
-| News about them | Partly: most large outlets refuse AI readers |
+| News about them | Partly: nine outlets since 2023; most large ones refuse AI readers |
 | Money raised in each quarter | Full from November 2018 |
 
 ### Bills and topics
@@ -177,7 +177,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 | Donor profile: who is behind it and what it wants | Partly: few news sources; lobbying shows subjects, not bills |
 | Donor profile: who funds this group | Full from November 2018 |
 | Donor profile: how the politicians it funded voted | Full |
-| Money for and against a ballot question | Partly: committees found, not matched to questions yet |
+| Money for and against a ballot question | Partly: 5 of the 7 committees loaded are matched; the other 82 of the State's 89 are not loaded |
 | Money given in one year | Full |
 
 ### Others
@@ -192,7 +192,7 @@ Short names: **MGA** = [General Assembly site](https://mgaleg.maryland.gov/mgawe
 
 ## Step 4: What have we built?
 
-Loaded on 2026-12-25 (`governments/us-md/normalize/`); checked by `test_us_md.py`.
+Loaded on 2026-12-25 and 12-26 (`governments/us-md/normalize/`); checked by `test_us_md.py`.
 
 | Data | What is loaded | Against the source |
 | --- | --- | --- |
@@ -203,16 +203,20 @@ Loaded on 2026-12-25 (`governments/us-md/normalize/`); checked by `test_us_md.py
 | Payments by candidates | 160,248, $158,034,207 | Every row the search counts is held; no total to compare with |
 | Elections | 2022 and 2026, primaries and generals; judges since 2012 | Winners as above |
 | Judges who sit | 161 Circuit, 15 Appellate, 7 Supreme | The Maryland Manual's lists |
+| Ballot questions | 13 statewide (2018 to 2026, all approved) and 262 local | The totals of question 1 of 2024 and questions 1 and 3 of 2026 equal the State's own pages |
 
 | View | Built? |
 | --- | --- |
 | Politicians: who is in office, who ran, votes, money by quarter, donors | Built |
 | Bills: list, timeline, every vote by name | Built |
 | Committees | Built |
-| Money web, donor pages, who funds a group | Built; 52.1% of the dollars from groups has an industry, and every purpose the raters agreed on a category |
+| Money web, donor pages, who funds a group | Built; 53.7% of the dollars from groups has an industry, short of our goal of 90% (the user stopped there, 2026-12-26), and every purpose the raters agreed on a category |
 | In office: the Governor's signatures and vetoes | Built. Orders, and the other offices' work: not built |
 | Issues, topic pages, axes | Built; bills the raters could not place are listed apart |
-| Laws, ballot questions, news, photos | Not built |
+| Ballot questions | Built: 13 statewide since 2018 and 262 of counties and Baltimore City, with counts; 5 committees' money |
+| Photos | Built: 208 members from the Assembly's site, 35 others from Wikipedia; logos of 175 donors |
+| News | Built in part: 1,881 mentions from nine outlets since 2023. 268 that may accuse someone or be of someone else wait for the user, and 406 on which the raters differ are not shown |
+| Laws | Not built: the open data names the section each bill changes, and we have not loaded it |
 | Transparency | Built |
 
 A bill that became law without the Governor's signature, and a bill the Governor let pass under Article II, section 17(c), is counted as law and as no act of the Governor's.
@@ -223,10 +227,10 @@ Worst for a voter first.
 
 | Missing dataset | Status | Office that holds it | What a voter cannot find out | Views lost or cut down | The one change that would fix it |
 | --- | --- | --- | --- | --- | --- |
-| Subcommittee votes (C4) | Not found by us | General Assembly | Who voted on a bill in the small group that hears it first | Committee votes | Publish a sheet for each, as for committees |
+| Money before November 2018 (M2) | Not found by us | State Board of Elections | Who paid for earlier campaigns | Money web before 2018 | Carry the old filings into the new system |
 | Employer or occupation of donors (M7) | Partial | State Board of Elections | Which companies' people fund a politician | Industries, donor pages | Add the field to the export |
 | Names of some donors of 2018 to 2020 (M7) | Partial | State Board of Elections | Who gave $2.1 million to candidates, mostly other committees | Donor pages | Put the names back in the new system |
-| Money before November 2018 (M2) | Not found by us | State Board of Elections | Who paid for earlier campaigns | Money web before 2018 | Carry the old filings into the new system |
+| Subcommittee votes (C4) | Not found by us | General Assembly | Who voted on a bill in the small group that hears it first | Committee votes | Publish a sheet for each, as for committees |
 | The Attorney General's cases and opinions (R2) | Not found by us | Attorney General | What the State's lawyer did | In office | A list by date |
 | The Comptroller's work (R2) | Not found by us | Comptroller; Board of Public Works | How the Comptroller used the office | In office | Agree a panel; publish the Board's votes as a list |
 | What judges decided (R2) | Not found by us: the site refuses programs | Maryland Judiciary | How an elected judge used the office | In office | Let programs read the public pages |
@@ -239,6 +243,8 @@ Worst for a voter first.
 | Dates people left office (P7) | Partial | General Assembly | When a member left | Profiles | A dated list |
 | One id across votes, elections and money (P6) | Partial | All three offices | Nothing, but every link must be proved | All | A shared id |
 | News that programs can read (N1) | Partial | The outlets | What the press reported | News | - |
+| Money of 82 ballot issue committees (Q3) | Partial | State Board of Elections | Who paid for and against a ballot question, in full | Ballot questions | Ours: load the committees that never dealt with a candidate |
+| Which law each bill changes (B7) | Published as data | General Assembly | Every bill that changed one section | Laws | Ours: load it |
 | Smallest gift reported (M8) | Not found by us | State Board of Elections | How much is never itemised | Money | Ours: read the rule |
 | Budget requests by member (N4) | Not found by us | General Assembly | What each member asked for | Budget requests | Ours: open the bond lists |
 | Who a group is (N2), completeness of orders (R3), names (R4), terms of reuse (N5) | Not found by us | Several | - | Donor pages, in office | Ours: next stages |
@@ -252,7 +258,7 @@ Worst for a voter first.
 
 **Verdict for this government: full for votes and money, with gaps in the offices that do more than vote.** By the table's rule the word is "Votes and money, with gaps", because core items C4, R2 and N2 are not met.
 
-**Views we can still show in full:** politicians, elections, floor and committee votes, bills, issues, laws, committees, money web and donors.
+**Views we can still show in full:** politicians, elections, floor and committee votes, bills, issues, committees, money web and donors. (Laws: published, not loaded.)
 
 **Views we can show in part:** in office (Governor's bills and orders only), news, who is behind a donor, ballot money.
 

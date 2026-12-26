@@ -1,7 +1,7 @@
 {
  "about": "Maryland's answers to the questionnaire (questionnaire.md beside this file). build/transparency.py checks it.",
  "name": "Maryland",
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "verdict": "Votes and money, with gaps",
  "summary": "Maryland publishes how every member voted, on the floor and in committee, and every campaign gift since November 2018. Votes come as one PDF each. {placed} of {bills} bills are on an issue; {unplaced} wait for one.",
  "groups": [
@@ -110,13 +110,21 @@
        "pages"
       ]
      ],
-     "status": "choice",
-     "answer": "On each member's page. We have not loaded them yet.",
+     "status": "pages",
+     "answer": "The General Assembly's own portrait of everyone who has sat since 2023.",
      "sources": [
       [
        "House of Delegates",
        "https://mgaleg.maryland.gov/mgawebsite/Members/Index/house"
       ]
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "2023",
+      "2026"
      ]
     },
     {
@@ -610,6 +618,13 @@
      "name": "Questions put to voters",
      "provided": [
       [
+       "bulk",
+       [
+        "2018",
+        "2026"
+       ]
+      ],
+      [
        "pages",
        [
         "2012",
@@ -617,14 +632,31 @@
        ]
       ]
      ],
-     "status": "choice",
-     "answer": "The text and result of each question are online. We have not made pages for them yet.",
+     "status": "pages",
+     "answer": "13 statewide questions since 2018, and 262 of counties and Baltimore City, with the State's official counts and the words voters saw.",
      "sources": [
       [
        "Questions of 2026",
        "https://elections.maryland.gov/elections/2026/ballot_questions.html"
+      ],
+      [
+       "Counts of 2026",
+       "https://elections.maryland.gov/elections/2026/election_data/index.html"
+      ],
+      [
+       "Election archive",
+       "https://elections.maryland.gov/elections/archive/index.html"
       ]
-     ]
+     ],
+     "here": [
+      "2018",
+      "2026"
+     ],
+     "state": [
+      "2012",
+      "2026"
+     ],
+     "note": "The counts are files; the words are web pages and PDFs, two of them scanned letters that we typed out."
     },
     {
      "id": "Q3",
@@ -636,16 +668,32 @@
         "2018",
         "2026"
        ]
+      ],
+      [
+       "pages",
+       [
+        "2018",
+        "2026"
+       ]
       ]
      ],
      "status": "choice",
-     "answer": "89 ballot issue committees are in the same system as campaigns. They are not matched to questions yet.",
+     "answer": "Seven of the 89 ballot issue committees are here: those that gave to or were paid by a campaign on this site. Five are matched to a question by their own registration forms, so the money on a question's page is not all that was raised on it.",
      "sources": [
       [
        "MD CRIS",
        "https://campaignfinance.maryland.gov/"
       ]
-     ]
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "state": [
+      "2018",
+      "2026"
+     ],
+     "note": "The registration forms are PDFs."
     }
    ]
   },
@@ -849,14 +897,28 @@
      "id": "N1",
      "name": "News programs can read",
      "status": "partial",
-     "answer": "The Baltimore Banner, Maryland Reporter and WMAR allow it.",
-     "note": "Eight large outlets refuse AI readers by name, and one refused our program.",
+     "answer": "Nine outlets, mostly in the suburbs of Washington and southern Maryland. Two raters (AI) check that each article is about the right person or group.",
+     "note": "28 outlets refuse AI readers by name or refused our program; six more, The Baltimore Banner among them, have no search a program can use. Articles that may accuse someone wait for a person to read them.",
      "sources": [
       [
        "Maryland Reporter",
        "https://marylandreporter.com/"
       ]
-     ]
+     ],
+     "pages": [
+      "politicians",
+      "money"
+     ],
+     "provided": [
+      [
+       "pages"
+      ]
+     ],
+     "here": [
+      "2023",
+      "2026"
+     ],
+     "short": "most large outlets"
     },
     {
      "id": "N3",
@@ -1024,7 +1086,7 @@
   {
    "id": "L-industry",
    "name": "A donor's industry",
-   "answer": "Two raters (AI) label what a group openly is, from a page we opened. We go down from the largest donors; many small companies have no page that says what they do. People never get a label.",
+   "answer": "Two raters (AI) label what a group openly is, from a page we opened. We go down from the largest donors, and stopped with 53.7% of the dollars from groups labelled, short of our goal of 90%: many small companies have no page that says what they do. People never get a label.",
    "pages": [
     "money"
    ],
@@ -1110,11 +1172,11 @@
     {
      "id": "news",
      "name": "News",
-     "status": "not-built",
+     "status": "some",
      "needs": [
       "N1"
      ],
-     "missing": "not gathered yet"
+     "missing": "before 2023; most large outlets"
     }
    ]
   },
@@ -1190,12 +1252,12 @@
     {
      "id": "ballot",
      "name": "Ballot questions and their money",
-     "status": "not-built",
+     "status": "some",
      "needs": [
       "Q1",
       "Q3"
      ],
-     "missing": "not matched yet"
+     "missing": "committees that had no money to or from the campaigns here"
     }
    ]
   }

@@ -43,4 +43,11 @@ assert one("SELECT COUNT(DISTINCT politician_id) FROM governor_action") == 1 and
 # money: one report whose stated total we read by eye, 19 October to 10 November 2026: $41,610.00
 total = one("SELECT ROUND(SUM(amount), 2) FROM contribution WHERE committee_id = 'md-cf-1005740' AND date BETWEEN '2026-10-19' AND '2026-11-10'")
 assert total == 41610.0, total
+
+# ballot questions: the count of three of them as the State's own result pages print it, every one with its words, and the five committees whose registration names one
+read = lambda name: list(csv.DictReader(open(W / "data/ballot/us-md" / name, encoding="utf-8")))
+asked = {q["id"]: q for q in read("questions.csv")}
+assert [(asked[f"us-md-ballot-{i}"]["yes_votes"], asked[f"us-md-ballot-{i}"]["no_votes"]) for i in ("2024-11-1", "2026-11-1", "2026-11-3")] == [("2199319", "692219"), ("1608115", "500180"), ("1352309", "824320")]
+assert len(asked) == 13 and len(read("local.csv")) == 262 and all(q["question_text"] and q["title"] for q in [*asked.values(), *read("local.csv")])
+assert sorted(c["side"] for c in read("committees.csv")) == ["no", "no", "no", "not found", "not found", "yes", "yes"]
 print("Maryland: all checks passed;", off, "roll calls differ from their printed count")

@@ -18,3 +18,5 @@ The special sessions of December 2025 and August 2026 are in the years they belo
 | `sheet/` | The PDFs those pages link, and the text read from each, such as https://mgaleg.maryland.gov/2026RS/votes/house/0076.pdf (40,066 files, `7d408bb5ad1577d2`) |
 | `<year>/member/` | https://mgaleg.maryland.gov/mgawebsite/Members/Details/<member>?ys=<session> |
 | `problems.json` | Written by the loader: sheets, names and committees it left out |
+
+`portraits.csv`: the address of the General Assembly's own portrait of each of the 208 people who have sat since 2023, https://mgaleg.maryland.gov/2027RS/images/, 2026-12-25, by `fetch/portraits.py`. No robots.txt and no terms of use found. The pictures are in `data/photos/us-md/`, out of git.

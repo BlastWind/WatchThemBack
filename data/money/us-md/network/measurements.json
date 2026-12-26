@@ -18,58 +18,58 @@
   "by_reason": {
    "agree": {
     "gap": 0.31,
-    "pairs": 4539
+    "pairs": 4948
    },
    "not explained: the payer lists more": {
-    "gap": -781936.06,
-    "pairs": 358
+    "gap": -783147.99,
+    "pairs": 360
    },
    "not explained: the receiver lists more": {
-    "gap": 3714576.72,
-    "pairs": 981
+    "gap": 3763524.39,
+    "pairs": 1057
    },
    "the payer does not call it a contribution (a fee, a ticket, a refund, a service)": {
-    "gap": -400505.38,
-    "pairs": 128
+    "gap": -402263.92,
+    "pairs": 135
    },
    "the payer has no payment lines in these files": {
-    "gap": 102467.16,
-    "pairs": 70
+    "gap": 105384.91,
+    "pairs": 72
    },
    "the payer lists payments of the same amount and time to another payee name": {
-    "gap": 2317332.51,
-    "pairs": 1350
+    "gap": 2343296.51,
+    "pairs": 1387
    },
    "the payer's latest report ends before the last gift": {
-    "gap": 601435.63,
-    "pairs": 185
+    "gap": 606575.63,
+    "pairs": 187
    },
    "the receiver has no gift lines in these files": {
     "gap": -53583.68,
     "pairs": 28
    },
    "the receiver lists gifts of the same amount and time under another donor name": {
-    "gap": -5512518.26,
-    "pairs": 4425
+    "gap": -5252594.91,
+    "pairs": 4169
    },
    "the receiver's latest report ends before the last payment": {
-    "gap": -122468.58,
-    "pairs": 58
+    "gap": -124568.58,
+    "pairs": 60
    }
   },
-  "dollars_found_gift_by_gift_on_both_sides": 42550174.48,
-  "pairs": 12122,
-  "pairs_both_sides_report": 6936,
-  "payer_reports": 50543744.91,
-  "receiver_reports": 50408545.28
+  "dollars_found_gift_by_gift_on_both_sides": 43142844.66,
+  "pairs": 12403,
+  "pairs_both_sides_report": 7447,
+  "payer_reports": 50942705.39,
+  "receiver_reports": 51145328.06
  },
  "dollars_from_a_donor_named_like_the_committee_kept_apart": 83907.97,
  "dollars_ours_that_cycle": 200302819,
  "dollars_stated_that_cycle": 200762542,
- "families": 60,
- "family_members": 128,
+ "families": 65,
+ "family_members": 138,
  "flow_dollars": 368544160.74,
- "flows": 138091,
+ "flows": 137907,
  "funded_by_dollars": {
   "Agriculture and food": 21116,
   "Alcohol and beverages": 148825,
@@ -83,37 +83,38 @@
   "Guns": 12538000,
   "Health care": 855709,
   "Individuals": 59031052,
-  "Labour unions": 1723232,
-  "Law, lobbying and consulting": 863398,
+  "Labour unions": 1738232,
+  "Law, lobbying and consulting": 864398,
   "Manufacturing and industry": 14275,
   "Multi-issue and other causes": 9083025,
-  "Not labelled yet": 67121423,
-  "Other registered committees": 270650,
-  "Party and candidate groups": 40476207,
+  "Not labelled yet": 66776669,
+  "Other registered committees": 272100,
+  "Party and candidate groups": 40777011,
+  "Public campaign funds": 0,
   "Real estate": 449393,
-  "Retail and hospitality": 181283,
+  "Retail and hospitality": 205283,
   "Technology, telecom and media": 919553,
   "Tobacco and cannabis": 99970,
-  "Transportation and automotive": 260725
+  "Transportation and automotive": 263225
  },
  "funder_merges_that_differ_from_build_money": 0,
  "gifts_returned": 2901,
  "gifts_with_no_donor_name": 7811,
  "gifts_with_no_donor_name, dollars": 3630456.02,
  "graph": {
-  "all_node_files_bytes": 31847169,
-  "bytes": 141914,
-  "dollars": 146801783.84,
+  "all_node_files_bytes": 31924684,
+  "bytes": 142064,
+  "dollars": 146807496.2,
   "edges": 578,
   "floor": 25001,
-  "largest_node_file_bytes": 1939363,
+  "largest_node_file_bytes": 1938821,
   "nodes": 616,
   "nodes_by_kind": {
-   "committee": 249,
-   "organisation": 275,
+   "committee": 253,
+   "organisation": 271,
    "person": 92
   },
-  "pages": 7203
+  "pages": 7183
  },
  "individuals_given_a_new_id": 0,
  "largest_differences": {
@@ -161,13 +162,13 @@
  "left out: Rebate/Refund - Credit Card": 9,
  "left out: Rebate/Refund - Electronic Fund Transfer (EFT)": 100,
  "left out: no kind given": 8990,
- "merges_from_ledger": 365,
+ "merges_from_ledger": 732,
  "names_flagged_individual_that_read_as_a_committee": {
   "dollars": 3125.0,
   "spellings": 3
  },
  "new_ids_saved_in_register": true,
- "nodes": 55677,
+ "nodes": 55348,
  "other_committees_loaded": 510,
  "paid": {
   "dollars_in_kept_reports": 256951798.5,
@@ -179,13 +180,14 @@
  },
  "people_giving": 334307,
  "people_named": 27458,
- "possible_donor_dollars": 1956517.15,
- "possible_donors": 676,
- "possible_pairs": 690,
+ "possible_donor_dollars": 1216963.46,
+ "possible_donors": 486,
+ "possible_pairs": 496,
  "possible_pairs_by_reason": {
-  "one name has one word more than the other": 308,
-  "same name apart from the word PAC": 46,
-  "same words apart from Maryland, PAC, committee and the like": 330,
+  "one name has one word more than the other": 301,
+  "same name apart from the word PAC": 44,
+  "same words apart from Maryland, PAC, committee and the like": 129,
+  "the same words in another order": 16,
   "two committees hold this name": 6
  },
  "received": {
@@ -198,15 +200,15 @@
  },
  "report_versions": 18836,
  "reports_kept_latest_version": 18836,
- "single_payments_listed": 441575,
+ "single_payments_listed": 441777,
  "tied_by_exact_name": {
   "dollars": 48705021.22,
   "donor_names": 785,
   "gifts": 17057
  },
  "tied_by_ruling_in_the_ledger": {
-  "dollars": 1703524.06,
-  "donor_names": 115,
-  "gifts": 1363
+  "dollars": 2440306.84,
+  "donor_names": 309,
+  "gifts": 2417
  }
 }

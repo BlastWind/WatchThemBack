@@ -10,7 +10,7 @@ government does not have is written empty, and the page leaves it out. Writes, u
   v3-measures.json        what the Issues page lists beside bills: resolutions that only honour someone, ballot questions, executive orders
   v3-topic-votes.json     {member id: [[topic id, votes toward A, votes toward B], ...]}, for the page of a donor
 Run by build_v3.py, after build_network.py and build_v2.py."""
-import csv, json, re, sqlite3, sys
+import csv, json, re, shutil, sqlite3, sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -260,6 +260,8 @@ def build(con, kept, held):
     print(reach(con))
     questions = ballot(con)
     sizes = {name: write(name, data) for name, data in (('v3-ballot.json', questions), ('v3-measures.json', measures(con, questions['questions'], questions['local'], questions['committees'])), ('v3-acts.json', acts(held)), ('v3-topic-votes.json', topic_votes()))}
+    for folder in ('v3/said', 'v3/budget'):  # an article now held, or a person joined to another, leaves the site
+        shutil.rmtree(D / folder, ignore_errors=True)
     for i, x in said().items():
         write(f'v3/said/{i}.json', x)
     asked = budget(kept)

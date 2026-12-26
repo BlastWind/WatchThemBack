@@ -1,6 +1,6 @@
 # Maryland: what the public record holds
 
-Checked 2026-12-25. The answers, item by item, are in `questionnaire.md`; samples and addresses in `data/samples/20_md_mga/` to `23_md_offices/`.
+Checked 2026-12-25 and 12-26. The answers, item by item, are in `questionnaire.md`; samples and addresses in `data/samples/20_md_mga/` to `23_md_offices/`.
 
 ## Sources
 
@@ -11,6 +11,9 @@ Checked 2026-12-25. The answers, item by item, are in `questionnaire.md`; sample
 | General Assembly vote sheets | Names behind each floor vote (from 1996) and committee vote (from 2010) | PDF from 2018 or 2019, HTML before for the floor; PDF for committees | same |
 | [MD CRIS](https://campaignfinance.maryland.gov/) | Contributions, payments, committees, reports, from 14 November 2018 | Yearly bulk CSV for filing years 2021 to 2026; CSV export up to 50,000 rows a search; API of 100 rows a page | No robots.txt; no terms found. Rows hold home addresses: private |
 | [State Board of Elections](https://elections.maryland.gov/elections/archive/index.html) | Results, candidates, ballot questions | CSV with a winner mark (2026 checked); pages for older years, listed from 1986 | robots.txt closes `/elections/results_data/` only for our purposes |
+| [Ballot questions](https://elections.maryland.gov/elections/2026/ballot_questions.html) and their result files | 13 statewide questions of 2018 to 2026 and 262 of counties and Baltimore City, with words and counts | Pages, PDFs and CSV; the letters of 2022 and 2024 are scans, their words typed by hand | same as above |
+| Registration forms of ballot issue committees, in MD CRIS | Which question a committee was formed for, and its side | One PDF a committee | same as MD CRIS |
+| Nine news sites (`names.json`, "outlets") | Articles since 2023 that name a politician or a large donor | WordPress search; `data/news/us-md/SOURCES.md` | Each one's robots.txt lets us read it |
 | [Governor's official actions](https://governor.maryland.gov/official-actions) | 121 executive orders, 26 veto and signature letters | Pages linking PDFs; this Governor only | Allowed |
 | [State Ethics Commission](https://lobby-ethics.maryland.gov/public_access) | Lobbyists, employers, spending, subject matters | CSV export; reports are kept four years | No limits stated |
 | [Maryland Manual](https://msa.maryland.gov/msa/mdmanual/43const/html/02art2.html) | The law behind each office (articles II to VI opened); every judge who sits, with a page each; first days of the statewide officers | Pages | none found |
@@ -20,8 +23,9 @@ Checked 2026-12-25. The answers, item by item, are in `questionnaire.md`; sample
 - campaignfinancemd.us, the finance site before December 2025, answers 403.
 - legiscan.com answers a program with a Cloudflare challenge: not used, and not needed.
 - www.mdcourts.gov, the Judiciary's site, answers a program with a CAPTCHA: nothing on what judges decided, and no list of judges from there.
-- News sites whose robots.txt names Claude or Anthropic crawlers: Maryland Matters, Baltimore Sun, Capital Gazette, WYPR, WBAL-TV, Fox Baltimore, The Daily Record, Washington Post. cnsmaryland.org answers 403. These are gaps.
-- Readable by their robots.txt: The Baltimore Banner (its paywall was not tested), Maryland Reporter, WMAR.
+- News sites whose robots.txt names Claude or Anthropic crawlers: Maryland Matters, Baltimore Sun, Capital Gazette, WYPR, WBAL-TV, WTOP, WMDT, Fox Baltimore, The Daily Record, Washington Post, AFRO, Baltimore Times, Bay Journal, The BayNet, Conduit Street, Frederick News-Post, Greater Greater Washington, Jmore, MoCo Show, Ocean City Today, The Sentinel, Streetcar Suburbs. These are gaps.
+- News sites that answered 403: cnsmaryland.org, Talbot Spy, Chestertown Spy, Herald-Mail, Delmarva Now, Coastal TV. Baltimore Brew answered 502. Eye on Annapolis (100 seconds a page) and WBAL radio (300) ask for a pace too slow to search.
+- Let us read, but have no search a program can use: The Baltimore Banner, WMAR, Star Democrat, Cecil Daily, SoMdNews, Carroll County Times.
 
 ## Traps for the loaders
 
@@ -85,6 +89,14 @@ Elections
 - Eight people won a primary in 2022 or 2026 and are not among November's candidates: shown as `not on a ballot found by us`, since "won the primary" reads as a seat won.
 - A ballot name can change between primary and general ("Joseline Pena-Melnyk", "Joseline A. Peña-Melnyk"): joined only within one office and district.
 
+Ballot questions
+- A committee's question and side are on its registration form, not in the committee list. Of the State's 89 ballot issue committees only the 7 with money to or from the campaigns here are loaded, and 5 of those name a question we hold. **So the money beside a question is not all of it**: at least two more committees opposed question 1 of 2024 (Freedom From Violence Maryland, Reproductive Trojan Horse).
+- Only a question's own committee is matched. AFSCME's form (2008) is not online; ReCharge At-Large was formed for a question of 2016, before the years loaded.
+
+Names of donors
+- The State prints a committee's name with the last word first ("Bankers PAC, Maryland", "Doe, Jane Friends of"), and campaigns write it the other way. The same words in another order are one donor (the user, 2026-12-26), unless one paid the other or both are registered, checked through every spelling in the group. That keeps some that look the same apart, such as the Maryland Hospital Association and the Maryland Association for Justice, whose registered PACs report paying them.
+- Money of $874,649 from the "Comptroller of Maryland" is the State's public campaign financing, to one campaign for Governor in 2022. It has its own kind, "Public campaign funds" (the user, 2026-12-26).
+
 ## Labels we added (2026-12-25)
 
-52.1% of the dollars politicians got from organisations and committees has an industry (`data/money/us-md/METHOD.md`, "Judged"). Trap: the State's register often writes a group's name with the place last ("Bankers PAC, Maryland") or cuts it short, so a search for the name as filed finds the right page and does not recognise it. Research on the 40 largest donors: `data/evidence/us-md/METHOD.md`.
+53.7% of the dollars politicians got from organisations and committees has an industry, short of our goal of 90% (`data/money/us-md/METHOD.md`, "Judged"); labelling stopped there (the user, 2026-12-26). Trap: the State's register often writes a group's name with the place last ("Bankers PAC, Maryland") or cuts it short, so a search for the name as filed finds the right page and does not recognise it. Research on the 40 largest donors: `data/evidence/us-md/METHOD.md`.

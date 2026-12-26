@@ -47,7 +47,7 @@ export async function committeeView(id: CommitteeId): Promise<View> {
       h('ol', { class: 'list tight' }, fold(all.slice(0, 100).map(d => row(link(funderHref(d.id), nameOf(d.id)), d.total, all[0].total, facts('to ' + d.to + ' of ' + members.length + ' members', g.industry[d.id] && g.industries[g.industry[d.id]]))), 15, 'donors')),
       all.length > 100 ? h('p', { class: 'sub' }, 'The 100 largest of ' + num(all.length) + ' named donors.') : null),
     kinds.length ? box(h('b', null, 'By industry'), h('p', { class: 'sub' }, 'Labelled donors only: ' + share(kinds.reduce((a, [, x]) => a + x, 0), total) + ' of the money.'), h('ol', { class: 'list tight' }, kinds.map(([k, x]) => row(g.industries[k], x, kinds[0][1], share(x, total) + ' of the money')))) : null,
-    sourceMoney(), h('p', { class: 'source' }, 'Seats: the committee lists of the Legislative Information System.')] };
+    sourceMoney(), h('p', { class: 'source' }, 'Seats: the committee lists published by ' + db.meta.names.legislature + '.')] };
 }
 
 // ---- ballot questions ----
@@ -68,7 +68,7 @@ function ballotCommittee(c: BallotCommitteeDTO, here = ''): HTMLElement {
     c.donors.length ? h('details', null, h('summary', null, plural(c.donors.length, 'named donor')), h('ol', { class: 'plain' }, fold(c.donors.map(([id, name, x]) => h('li', { class: 'line' }, link(funderHref(id), name), h('span', { class: 'mono' }, usd(x)))), 12, 'donors')), c.small ? h('p', { class: 'sub' }, 'And ' + usd(c.small) + ' in smaller gifts from people.') : null) : h('p', { class: 'sub' }, c.raised ? 'Only smaller gifts from people.' : 'No gift found in its filings.'),
     h('small', null, 'Its side: ', out(c.source, 'source'), c.quote ? ' “' + c.quote.slice(0, 220) + (c.quote.length > 220 ? '…' : '') + '”' : '', ' (' + c.basis + ')'));
 }
-const sourceBallot = (): HTMLElement => h('p', { class: 'source' }, 'Money: what each campaign group (a "referendum committee" in state filings) reported receiving. Which side a group is on comes from its own state registration, its site or the news: two AI raters looked each one up, and no person has checked them yet. One group can pay another, so a side\'s total can count a dollar twice.');
+const sourceBallot = (): HTMLElement => h('p', { class: 'source' }, 'Money: what each campaign group reported receiving. Which side a group is on comes from the source beside it, with who judged it; no person has checked them yet. One group can pay another, so a side\'s total can count a dollar twice.');
 /** The questions put to voters that are about a topic, latest first. None when this government has no ballot file. */
 export type Asked = { q: QuestionDTO; end: string; reason: string };
 export const asked = (): Promise<Map<string, Asked[]>> => get<BallotDTO>('v3-ballot').then(d => d.questions.reduce((m, q) => { for (const [t, end, , reason] of q.topics) m.set(t, [...(m.get(t) || []), { q, end, reason }]); return m; }, new Map<string, Asked[]>())).catch(() => new Map<string, Asked[]>());

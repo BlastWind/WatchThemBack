@@ -1,0 +1,41 @@
+{
+ "name": "logos-us-md-2026-12-25",
+ "date": "2026-12-25",
+ "input": "data/pictures/us-md/rate/input.csv",
+ "id": "id",
+ "show": [
+  "name",
+  "what",
+  "site",
+  "site_title",
+  "site_says",
+  "sheet"
+ ],
+ "prompt": "data/pictures/us-md/method/rater_prompt.md",
+ "raters": 1,
+ "batches": 19,
+ "fields": {
+  "site_is": [
+   "its own",
+   "its parent's",
+   "another's",
+   "unclear"
+  ],
+  "pick": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ]
+ },
+ "agree_on": [
+  "site_is",
+  "pick"
+ ],
+ "free": [
+  "why"
+ ],
+ "out": "data/pictures/us-md/rate",
+ "tools": "Read,Write"
+}
