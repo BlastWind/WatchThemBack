@@ -227,6 +227,7 @@ const LIMITS: [heading: string, ...text: Kid[][]][] = [
   ['We are trusting institutions', ['We rely on politicians\' own financial reports, on auditors, and on the news media.']],
   ['Corruption is sophisticated', ['Corruption in the United States can be extremely sophisticated. Laws might “secretly” combine to enable corruption and loopholes. An example we think about is Iowa giving filmmakers tax credits worth up to half of what they spent, and the ability to sell those credits. Buy a 747, use it in the background of a single shot, sell it for 95 cents on the dollar, and still collect a credit for half of what you paid.'],
     ['We think AI agents scrutinizing our laws will be how we find loopholes. ', out('https://github.com/lexifina', 'Some startups have started looking into this'), '.']],
+  ['Omission is a silent veto', ['If a much-needed measure isn\'t proposed in the first place, the outcome is the same as if it had been raised and rejected. But it\'s not recorded publicly, and it flies under our radar.']],
 ];
 export const limits = (): View => ({ title: 'Disclaimer', wide: true, body: h('div', { class: 'home about' }, h('section', { class: 'band close' },
   h('h1', { tabindex: -1 }, 'Disclaimer'), LIMITS.map(([heading, ...text]) => h('section', { class: 'limit' }, h('h2', null, heading), text.map(t => h('p', null, t)))))) });
