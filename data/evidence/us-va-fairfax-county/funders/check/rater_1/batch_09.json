@@ -1,0 +1,17 @@
+{"entities": [
+{"id": "funder-4a8ac4587e", "claims": [
+{"n": 1, "supported": "partly", "why": "Homepage says seven locals, but a 2026 UA release says six; the count is contested and comes only from the group's own pages.", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "weakened", "why": "Searched all pages for disproof. The 2026 UA release says six locals, not seven, which weakens the count in claim 1; the 8,500 figure rests on the group's own pages."}, "kind": "union", "industry": "labour-unions", "industry_why": "The group is a collaboration of seven local unions of the United Association; it is a labour body.", "missing": ["The 2026 UA release counting six locals, not seven", "The group's stated aims on apprenticeships, wages and safety, in its own words", "Whether the gifts came from the association or a member local's PAC"]},
+{"id": "funder-6433a3dfb4", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Searched for disproof. Buzzfile, the restaurant listing and bizapedia agree on the Chantilly location; the South Carolina LLC in court filings is not shown to be this company."}, "kind": "business", "industry": "retail-hospitality", "industry_why": "Buzzfile and the restaurant listing describe a pizza restaurant business with one location.", "missing": ["The South Carolina LLC court cases, not shown to be this company", "The owner's own account of the gifts and any response", "Any other Virginia business records on the company's ownership"]},
+{"id": "funder-db073c96de", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "partly", "why": "'Only recorded gift' overreaches: the state file counts only gifts to Fairfax County politicians and says other gifts are not counted.", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Searched all pages; none contradicts the $10,001 gift. The search previews are unopened and do not settle the company's identity."}, "kind": "business", "industry": "unclear", "industry_why": "The name does not say what the company does; the only description is an unopened search preview.", "missing": ["What the company does; no opened page describes it", "Whether the company or its owners made the gift", "The candidate's or committee's response"]}
+]}

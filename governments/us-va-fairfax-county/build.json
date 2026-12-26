@@ -1,7 +1,9 @@
 {
-  "about": "What the shared build has to be told about Fairfax County (build/government.py). Paths are from the repository's root; first in a list is first in force. Stage 8 has been run; 7, 9 and 10 have not.",
+  "about": "What the shared build has to be told about Fairfax County (build/government.py). Paths are from the repository's root; first in a list is first in force. Stages 3 to 9 have been run; 10 has not.",
   "prefix": "va-fairfax-county",
   "place_words": { "va": "virginia", "ffx": "fairfax", "nova": "northern virginia" },
+  "committees_registered_with": "us-va",
+  "names_asked_from": 500,
   "network_floors": [10000, 2500],
   "money_processors": { "PAC-12-00545": "ActBlue Virginia passes gifts on. The campaigns report the original donor, and none of ours reports a gift from it." },
   "session_when_none": "2026",

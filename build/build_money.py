@@ -80,21 +80,39 @@ def drop_large_report_repeats(lines, m):
 REGISTER = OUT / "private/individual_ids.csv"  # (name, ZIP key) -> id; holds ZIP codes, so out of git
 
 
-def assign_ids(groups, base=None, register=REGISTER):
+def ids_elsewhere():
+    """{(name, ZIP key): id} from every other government's register, the parent's first: one ledger rules on people for all of them, so
+    one id must mean one person. An id two registers gave to two people stays with the first."""
+    out, taken = {}, set()
+    for g in sorted(G.HELD, key=lambda g: (not G.ID.startswith(g + "-"), g)):
+        path = G.data("money", g) / "private/individual_ids.csv"
+        for r in G.read_csv(path) if g != G.ID and path.exists() else []:
+            k = (r["name"], r["zip_key"])
+            if k not in out and r["id"] not in taken:
+                out[k] = r["id"]
+                taken.add(r["id"])
+    return out
+
+
+def assign_ids(groups, base=None, register=REGISTER, elsewhere=None):
     """groups: {key: [lines]}. Returns {key: funder id}. Organisations: a hash of the normalised name.
-    Individuals: a hash of the normalised name plus a counter over the ZIP codes that name appears with. Once given,
+    Individuals: the id another government's register gave the same name and ZIP code (elsewhere: ids_elsewhere()), else
+    a hash of the normalised name plus a counter over the ZIP codes that name appears with. Once given,
     an individual's id is kept in the register and never changes; a new one takes the next counter for its name, in
-    order of first gift date. An empty register is seeded with the ids the members-only build gave (base: the same
+    order of first gift date. The first government's empty register is seeded with the ids the members-only build gave (base: the same
     groups restricted to gifts to members' committees), which are the ids the ledger and published data use."""
-    held = {}
+    held, elsewhere = {}, ids_elsewhere() if elsewhere is None else elsewhere
     if register.exists():
         with open(register, encoding="utf-8", newline="") as f:
             held = {(r["name"], r["zip_key"]): r["id"] for r in csv.DictReader(f)}
-    elif base is not None:
+    elif base is not None and not elsewhere:
         held = {k: v for k, v in counter_ids(base).items() if k[0] == "i"}
         held = {(k[1], k[2]): v for k, v in held.items()}
     ids, new = {}, defaultdict(list)
+    ours = set(held.values())
     for key in groups:
+        if key[0] == "i" and key[1:] not in held and (known := elsewhere.get(key[1:])) and known not in ours:
+            held[key[1:]] = known
         if key[0] == "o":
             ids[key] = "funder-" + L.name_hash("o", key[1])
         elif (key[1], key[2]) in held:
@@ -102,7 +120,7 @@ def assign_ids(groups, base=None, register=REGISTER):
         else:
             new[key[1]].append(key)
     top = defaultdict(int)  # by the hash, not the name: among some hundred thousand names two can share one
-    for i in held.values():
+    for i in (*held.values(), *elsewhere.values()):
         of, n = i.rsplit("-", 1)
         top[of] = max(top[of], int(n))
     for name, keys in new.items():
@@ -157,7 +175,8 @@ def rulings(review, ledger_path):
 def merge_plan(same, diff, totals):
     """same, diff: [(id, id, answer)]. totals: {id: dollars} for the funders in this build. Returns {id: (id kept,
     answer)} for every id merged into another. The id kept in a group is the one with the most dollars (ties: the
-    smaller id). Pairs naming an id not in this build are skipped. Fails if two ids ruled different would end up
+    smaller id). An id not in this build is never kept or merged, but still links two that are: the ledger is shared, and the
+    spelling that ties two names may be found only in another government. Fails if two ids ruled different would end up
     in one group: that is a contradiction for the user to settle, never guessed."""
     parent = {}
     def find(x):
@@ -166,13 +185,12 @@ def merge_plan(same, diff, totals):
         return x
     why = {}
     for a, b, ans in same:
-        if a in totals and b in totals:
-            parent[find(a)] = find(b)
-            why[a] = why[b] = ans
+        parent[find(a)] = find(b)
+        why |= {x: ans for x in (a, b) if x in totals}
     clash = [(a, b) for a, b, _ in diff if a in totals and b in totals and find(a) == find(b)]
     assert not clash, f"ruled different but joined by 'same' rulings: {clash}"
     groups = defaultdict(list)
-    for x in why:  # every id named in a "same" pair of this build
+    for x in why:  # every id of this build named in a "same" pair
         groups[find(x)].append(x)
     plan = {}
     for members in groups.values():

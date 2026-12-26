@@ -42,6 +42,7 @@ data/money/network/questions.json
 data/money/us-*/network/questions.json
 # Evidence runs (raters/pages.py, raters/evidence.py): saved page text is other people's writing; the evidence files repeat it. The index of pages is kept.
 data/evidence/*/pages/text/
+data/people/*/pages/text/
 data/evidence/*/*/*/evidence/
 data/money/industry/*/rate/evidence/
 data/money/us-*/industry/*/rate/evidence/

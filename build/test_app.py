@@ -100,7 +100,7 @@ for body in G.BODIES:
     assert per and all(n <= SEATS[body] for district, n in per if district), (body, per)
 assert not {body for body, in con.execute("""SELECT DISTINCT a.body FROM member a JOIN member b ON a.body = b.body AND a.district = b.district AND a.id < b.id
               WHERE a.district != '' AND EXISTS (SELECT 1 FROM member_vote x JOIN member_vote y USING (roll_call_id)
-                                                 WHERE x.member_id = a.id AND y.member_id = b.id)""") if SEATS[body] == 1}
+                                                 WHERE x.member_id = a.id AND y.member_id = b.id AND x.body = a.body)""") if SEATS[body] == 1}
 assert one("SELECT COUNT(*) FROM member WHERE seat_source IS NULL OR (district = '' AND seat_source = '')") == 0
 assert one("SELECT COUNT(*) FROM topic_subject WHERE subject_id NOT IN (SELECT id FROM subject)") == 0
 assert one("SELECT COUNT(*) FROM topic WHERE id NOT IN (SELECT topic_id FROM topic_subject)") == 0  # every topic has a subject

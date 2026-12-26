@@ -1,0 +1,35 @@
+{
+ "name": "join-names-us-va-fairfax-county-2026-12-25",
+ "input": "data/money/us-va-fairfax-county/join_names/items.csv",
+ "id": "pair",
+ "show": [
+  "donor_name",
+  "committee_name",
+  "why_listed",
+  "filings",
+  "filing_url",
+  "committee_url",
+  "pages"
+ ],
+ "prompt": "data/money/us-va-fairfax-county/join_names/method/prompt.md",
+ "raters": 2,
+ "batches": 5,
+ "fields": {
+  "call": [
+   "same",
+   "related",
+   "different",
+   "unclear"
+  ]
+ },
+ "agree_on": [
+  "call"
+ ],
+ "free": [
+  "family_name",
+  "source",
+  "reason"
+ ],
+ "tools": "Read,Write",
+ "out": "data/money/us-va-fairfax-county/join_names"
+}

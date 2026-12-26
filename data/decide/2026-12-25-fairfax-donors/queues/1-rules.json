@@ -1,0 +1,112 @@
+{
+ "order": 1,
+ "title": "Four rules that settle the most",
+ "about": "Anything left unanswered takes the recommended answer, which is listed first.",
+ "stack": true,
+ "items": [
+  {
+   "id": "fx_outside_groups",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Which outside groups belong on Fairfax County's Money web?"
+    },
+    {
+     "k": "Now",
+     "v": "Every group that gave to a Fairfax politician or was paid by one. That brings in 176, including ActBlue, a national donation service."
+    },
+    {
+     "k": "Effect",
+     "v": "The page opens on bubbles of $108 to $182 million, beside the $7.1 million its politicians raised."
+    }
+   ],
+   "options": [
+    {
+     "value": "gave",
+     "label": "Only groups that gave to its politicians",
+     "sub": "Payments to the others still show on each politician's page"
+    },
+    {
+     "value": "both",
+     "label": "Keep both kinds",
+     "sub": "As it is now"
+    }
+   ]
+  },
+  {
+   "id": "fx_mcdaniel",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Kyle McDaniel has two records, for 2019 and for 2023. Are they one person?"
+    },
+    {
+     "k": "Evidence",
+     "v": "The names match. We found no page we could open that ties the two campaigns together."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "One person",
+     "sub": "Recorded as your ruling"
+    },
+    {
+     "value": "apart",
+     "label": "Keep them apart",
+     "sub": "Each page says they may be the same person"
+    }
+   ]
+  },
+  {
+   "id": "fx_stated_business",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "May a donor's industry come from the business the campaign wrote in its filing, when we found no web page?"
+    },
+    {
+     "k": "Effect",
+     "v": "These are 19.0% of the dollars from organisations and committees. With them 81.2% has an industry; without them 62.2%. Your goal is 90%."
+    }
+   ],
+   "options": [
+    {
+     "value": "keep",
+     "label": "Keep them, marked \"by rule\"",
+     "sub": "The filing is the source"
+    },
+    {
+     "value": "drop",
+     "label": "Take them off",
+     "sub": "They show as unlabelled"
+    }
+   ]
+  },
+  {
+   "id": "fx_people_pairs",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "123 pairs of people who gave have nearly the same name, and the raters did not call them the same person. Keep each pair apart?"
+    },
+    {
+     "k": "Evidence",
+     "v": "In a test with known answers, these raters leaned towards calling people different."
+    }
+   ],
+   "options": [
+    {
+     "value": "apart",
+     "label": "Keep them apart",
+     "sub": "Two smaller totals are possible for one person"
+    },
+    {
+     "value": "ask",
+     "label": "Show me the pairs",
+     "sub": "A second page, later"
+    }
+   ]
+  }
+ ]
+}

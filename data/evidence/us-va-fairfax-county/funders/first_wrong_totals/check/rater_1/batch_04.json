@@ -1,0 +1,17 @@
+{"entities": [
+{"id": "funder-7554fbbeb5", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "Searched the company site and the state record and search previews for anything contradicting the general contractor description; the site and preview listings agree (contractor, developer, property manager). Nothing disproves it."}, "kind": "business", "industry": "real-estate", "industry_why": "Describes itself as a general contractor, but its history is industrial development and property management, and developers and property managers fall under real estate.", "missing": ["No response from the company or its principals", "Its own website is the only source for its self-description; no independent account of its projects", "No link shown between the 2023 gift and any county contract or land matter"]},
+{"id": "funder-76e132b584", "claims": [
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 2, "stands": "yes", "why": "Recorded totals (three gifts, two committees, $25,000) match the state record; no page contradicts them. A Berne, Indiana directory page is not tied to this filer and does not contradict the record."}, "kind": "business", "industry": "defense-contracting", "industry_why": "Search previews describe federal IT and management services contracts (GAO bid protest, USCIS contract); main business is government contracting, though it also serves commercial clients.", "missing": ["Its business description rests only on search previews; no opened page describes its work", "Identity link to the McLean, Virginia federal contractor is not shown beyond the name match", "No response from the company; no link shown between the gifts and any county matter"]},
+{"id": "funder-f1a9f17bb5", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "The committee index page opened shows this exact name and PAC-13-00456; no page or record line contradicts the listing."}, "kind": "union", "industry": "labour-unions", "industry_why": "Name indicates a laborers' union PAC; search previews describe it as tied to the Baltimore-Washington Laborers' District Council, a LiUNA affiliate.", "missing": ["The PAC's own contribution and donor reports were not opened (the index page shows an empty report table)", "The union's or PAC's view of its political spending and member-funded giving", "No link shown between the Friends of Don Scott gifts and any Fairfax County matter"]}
+]}

@@ -138,6 +138,14 @@ def gifts(kept, m):
     return lines("ScheduleA", kept)
 
 
+def stated_business():
+    """(report, donor, type of business as filed) of every gift that did not come from a person."""
+    every, ours = held()
+    for a in rows("ScheduleA", {r["ReportId"] for r in every if r["CommitteeCode"] in ours}):
+        if a["IsIndividual"] != "True" and a["OccupationOrTypeOfBusiness"].strip():
+            yield a["ReportId"], L.raw_name(a), a["OccupationOrTypeOfBusiness"]
+
+
 def payments(kept, m):
     out = lines("ScheduleD", kept)
     paid = defaultdict(float)

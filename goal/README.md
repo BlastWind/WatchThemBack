@@ -103,7 +103,8 @@ dropped or odd; it ends up in `measurements.json`.
 | `SOURCE`, `REPORT` | the address of the filings; what a report's id is added to for its own page |
 | `PERIOD_FROM`, `RECENT`, `SINCE` | the first day loaded; the first day of the years the review files look at; the days from which the build also counts what stayed unmatched (a tuple) |
 | `BASIS`, `KIND_BASIS` | one sentence said under the totals; why a donor counts as a person (`individual`) or as a committee (`registered`) |
-| `stated_business()`, `filed_for(codes)` | optional: a donor's type of business as filed; the office each committee said it was for |
+| `registered_names()` | optional: (name, code, type) of every committee of the register, those not loaded too: lets the industry step know a candidate's or a party's committee by its name |
+| `stated_business()`, `filed_for(codes)` | optional: a donor's type of business as filed; {committee: [(first day, last day, final report?, no activity?)]} of each report's latest version, which tells `join_names.py` that a committee was closed |
 
 A **report** row: `ReportId` (digits), `ReportUID` (the same for every version), `AmendmentCount`, `FilingType`, `SubmittedDate`, `StartDate`,
 `EndDate`, `ReportYear`, `month`, `source`, `CommitteeCode`, `CommitteeName`, `CommitteeType`, `CandidateName`, `Party` (as filed), `party` (D, R, I or

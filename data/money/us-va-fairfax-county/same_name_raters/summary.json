@@ -1,0 +1,15 @@
+{
+ "name": "us-va-fairfax-county same-name people 2026-12-25",
+ "items": 255,
+ "agreed": 238,
+ "disagreed": 17,
+ "agreed_by_value": {
+  "different": 106,
+  "same": 132
+ },
+ "blind_test": {
+  "agreed, right": 26,
+  "agreed, wrong": 9,
+  "split, -": 5
+ }
+}

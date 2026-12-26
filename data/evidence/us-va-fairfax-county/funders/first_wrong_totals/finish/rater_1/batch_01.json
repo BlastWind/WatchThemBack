@@ -1,0 +1,35 @@
+{"entities": [
+ {"id": "funder-bbd9392d83", "kind": "union", "industry": "labour-unions", "claims": [
+  {"blank": "did", "text": "FirePAC Local 2068, Inc. gave $315,650 in 152 gifts to 39 committees from 2020 to 2026, per Virginia's campaign finance records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $315,650 in 152 gifts to 39 committees, 2020 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "It gave $50,000 in 7 gifts, from 2021 to 2025, to Friends of Jeff McKay, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Jeff McKay. (candidate committee): $50,000 in 7 gifts, 2021-04-22 to 2025-08-13", "allegation": false},
+  {"blank": "who", "text": "According to Red Virginia News, it is the political action committee affiliated with IAFF Local Union 2068, which represents Fairfax County firefighters, paramedics and 911 dispatchers.", "url": "https://redvirginianews.com/news/firefighters-union-pac-transfers-nearly-10000-to-local-affiliate-in-fairfax", "quote": "is the political action committee affiliated with IAFF Local Union 2068, representing Fairfax County Professional Fire Fighters, Paramedics and 911 Dispatchers.", "allegation": false},
+  {"blank": "money", "text": "Received a $9,961.72 transfer on July 1, 2026, from Fire Fighters Interested in Registration and Education PAC Virginia Non-Federal, according to Red Virginia News.", "url": "https://redvirginianews.com/news/firefighters-union-pac-transfers-nearly-10000-to-local-affiliate-in-fairfax", "quote": "Fire Fighters Interested in Registration and Education PAC Virginia Non-Federal transferred $9,961.72 to FIREPAC Local 2068 on July 1, 2026.", "allegation": false}
+ ], "missing": {
+  "stake": "The only related search previews were not opened, and no opened page ties this PAC to a county bill, contract or decision.",
+  "dispute": "No opened page shows a lawsuit, investigation, broken deal or public fight involving this PAC; the 2016 union preview is unopened and concerns another matter.",
+  "other_side": "No opened page names an opponent or critic of this PAC.",
+  "own_case": "No opened page quotes this PAC or its officers stating their own case."
+ }},
+ {"id": "funder-aca221b7b8", "kind": "union", "industry": "labour-unions", "claims": [
+  {"blank": "did", "text": "IBEW PAC Voluntary Fund gave $1,000,000 in 107 gifts to 57 committees from 2020 to 2026, per Virginia's campaign finance records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $1,000,000 in 107 gifts to 57 committees, 2020 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "It gave $350,000 in 2 gifts, in September 2021, to Terry for Virginia, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Terry for Virginia (candidate committee): $350,000 in 2 gifts, 2021-09-23 to 2021-09-29", "allegation": false},
+  {"blank": "who", "text": "The Open Count lists IBEW PAC Voluntary Fund as a separate filer among related IBEW committees.", "url": "https://theopencount.com/money/org/international-brotherhood-of-electrical-workers-political-action-committee/", "quote": "IBEW PAC Voluntary Fund, Local Union 164 IBEW State C.o.p.e. Fund (separate filers, never merged).", "allegation": false}
+ ], "missing": {
+  "money": "No opened page names who funds this PAC; the Open Count page is for a different filer, the International Brotherhood Of Electrical Workers Political Action Committee.",
+  "stake": "The search previews about county labour matters were not opened and do not name this PAC, so they cannot show what it wants from county government.",
+  "dispute": "No lawsuit, investigation or settlement involving this PAC appears in any opened page.",
+  "other_side": "No opened page names an opponent or critic of this PAC.",
+  "own_case": "No opened page quotes this PAC or its officers stating their own case."
+ }},
+ {"id": "funder-76e132b584", "kind": "business", "industry": "defense-contracting", "claims": [
+  {"blank": "who", "text": "Its website says Heartland Consulting delivers IT, management consulting and program support to U.S. federal agencies.", "url": "https://heartlandconsulting.com/", "quote": "Heartland Consulting delivers mission-critical IT, management consulting, and program support to U.S. federal agencies.", "allegation": false},
+  {"blank": "did", "text": "Heartland Consulting gave $25,000 in three gifts to two committees in 2023, according to the state's campaign finance record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $25,000 in 3 gifts to 2 committees, 2023 to 2023, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Heartland Consulting's largest recorded recipient was Puneet for Dranesville Supervisor, a candidate committee, which received $15,000 in two gifts from October 30 to November 4, 2023.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Puneet for Dranesville Supervisor (candidate committee): $15,000 in 2 gifts, 2023-10-30 to 2023-11-04", "allegation": false}
+ ], "missing": {
+  "stake": "No opened page or state record ties it to a county bill, licence, rate, tax or project; its business is described only in search previews.",
+  "money": "No opened page names its owners, parent or donors; the directory page opened for this name gives an address in Indiana and no ownership.",
+  "dispute": "No opened page shows a lawsuit or public fight; a GAO bid-protest preview names a McLean, Virginia Heartland Consulting, not yet confirmed as this group.",
+  "other_side": "No opponent or critic is named in the evidence.",
+  "own_case": "No opened page states its case; only search previews describe it."
+ }}
+]}

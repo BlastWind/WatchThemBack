@@ -1,0 +1,35 @@
+{"entities": [
+{"id": "funder-c8d75e9ac3", "kind": "union", "industry": "labour-unions", "claims": [
+{"blank": "who", "text": "IAFF Local 2068's website is headed 'Fairfax County Professional Firefighters, Paramedics & 911 Dispatchers'.", "url": "https://www.local2068.org/", "quote": "Fairfax County Professional Firefighters, Paramedics & 911 Dispatchers", "allegation": false},
+{"blank": "stake", "text": "IAFF Local 2068's website says its medical director, Dr. Dan Avstreih, has fought to get members with occupational illnesses the coverage and benefits they deserve.", "url": "https://www.local2068.org/", "quote": "From fighting to ensure members battling occupational illnesses receive the coverage and benefits they deserve", "allegation": false},
+{"blank": "stake", "text": "A 2022 FFXnow preview says firefighters would decide whether IAFF Local 2068 represents them in contract talks with the county.", "url": "https://www.ffxnow.com/2022/10/12/fairfax-county-firefighters-could-let-union-negotiate-work-conditions-for-first-time-in-decades/", "quote": "firefighters, medics, fire marshals and other Fairfax County Fire and Rescue Department workers will determine whether the union IAFF Local 2068 can represent them in upcoming contract negotiations with the county government", "allegation": false},
+{"blank": "did", "text": "FirePAC Local 2068 gave $10,000 in four gifts from April to November 2023 to Friends of Walter Alcorn, a candidate committee, state records show.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Walter Alcorn (candidate committee): $10,000 in 4 gifts, 2023-04-07 to 2023-11-02", "allegation": false},
+{"blank": "dispute", "text": "Statter911 reported that IAFF Local 2068's president came out very strongly against Guy Morgan.", "url": "https://statter911.com/2016/06/01/union/", "quote": "Yesterday (Tuesday), the president of IAFF Local 2068, John Niemiec, came out very strongly against Guy Morgan", "allegation": false},
+{"blank": "own_case", "text": "IAFF Local 2068 says that protecting its firefighters is an investment in protecting the community.", "url": "https://www.local2068.org/", "quote": "Protecting our firefighters is an investment in protecting our community.", "allegation": false}
+], "missing": {
+"money": "No page says who pays for FirePAC Local 2068 or how the union's funds are raised; the pages opened describe the union only.",
+"other_side": "No opponents of the union or its PAC appear in the pages opened."
+}},
+{"id": "funder-743eacc9e9", "kind": "association", "industry": "construction", "claims": [
+{"blank": "who", "text": "Associated Builders and Contractors Virginia Chapter is a statewide association representing construction and construction-related firms, according to its website.", "url": "https://abcva.org/about-us", "quote": "is a statewide, pro-business association representing construction and construction-related firms", "allegation": false},
+{"blank": "did", "text": "The group gave $8,500 in three gifts to Friends of Pat Herrity, a candidate committee, from August 2022 to May 2024, according to state records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Pat Herrity (candidate committee): $8,500 in 3 gifts, 2022-08-19 to 2024-05-15", "allegation": false},
+{"blank": "dispute", "text": "Loudoun County cancelled a procurement two days before a court hearing rather than contest the lawsuit in court.", "url": "https://www.vtca.org/news/--loudoun-county-cancels-procurement-after-contractors-sue-over-illegal-pla-mandate", "quote": "Rather than contest the lawsuit in court, the County cancelled the solicitation two days before a court hearing on the plaintiff", "allegation": false},
+{"blank": "dispute", "text": "Associated Builders and Contractors Virginia Chapter was a plaintiff, with two contractors, in the lawsuit over that Loudoun County procurement.", "url": "https://www.vtca.org/news/--loudoun-county-cancels-procurement-after-contractors-sue-over-illegal-pla-mandate", "quote": "filed by Coakley & Williams Construction, Ennis Electric, and the Associated Builders and Contractors Virginia Chapter", "allegation": false},
+{"blank": "own_case", "text": "The chapter says it supports the merit shop philosophy and will speak for its members to state and local legislators.", "url": "https://abcva.org/about-us", "quote": "we support the merit shop philosophy and will be the voice of our members when meeting with state and local legislators", "allegation": false}
+], "missing": {
+"stake": "No page shows a Fairfax County bill, licence, rate or project that the chapter stands to gain or lose.",
+"money": "No opened page says who funds the chapter; the revenue figures are estimates from a data site.",
+"other_side": "The evidence names no opponent of the chapter's position in Fairfax County."
+}},
+{"id": "funder-683d80332d", "kind": "business", "industry": "business-professional", "claims": [
+{"blank": "who", "text": "Fairfax Memorial Funeral Home is a funeral home in Fairfax, Virginia, with a chapel that holds up to 175 people, according to a directory listing.", "url": "https://www.funeralus.com/directory/funeral-home/fairfax-memorial-funeral-home-fairfax-va-20786", "quote": "Fairfax Memorial Funeral Home in Fairfax, Virginia, has a chapel that holds up to 175 people", "allegation": false},
+{"blank": "did", "text": "The group gave $8,200 in six gifts to two Fairfax County politicians' committees from 2020 to 2025, according to state records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $8,200 in 6 gifts to 2 committees of politicians in Fairfax County, 2020 to 2025; its gifts to anyone else are not counted here.", "allegation": false},
+{"blank": "did", "text": "Its largest recipient was James Walkinshaw's candidate committee, which received $7,000 in four gifts from 2021 to 2025, according to state records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To James Walkinshaw for Braddock Supervisor (candidate committee): $7,000 in 4 gifts, 2021-09-30 to 2025-05-02", "allegation": false}
+], "missing": {
+"money": "No opened page says who owns or funds the home; the directory pages give only address and prices.",
+"stake": "No page links the home to a Fairfax County bill, licence, rate or project.",
+"dispute": "No lawsuit, investigation or public fight appears in the opened pages or the state's record.",
+"other_side": "No opponent is named in the evidence.",
+"own_case": "No page quotes the home itself on its gifts or on county policy; directory copy is not its own statement on policy."
+}}
+]}

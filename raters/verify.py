@@ -20,10 +20,10 @@ W = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pages import read_index  # noqa: E402
 from raters import SEED, write  # noqa: E402
-from search import read_log  # noqa: E402
+from search import no_contacts, read_log  # noqa: E402
 
 REGISTRY = W / "data/registry/industries.json"
-DECIDE = W / "data/decide/2026-12-22"
+DECIDE = "data/decide/2026-12-22"  # the first run's decision page; a later spec names its own ("decide"), so no run writes over another's questions
 MIN_QUOTE, HAND = 25, 30
 GLYPHS = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201b": "'", "\u201c": '"', "\u201d": '"', "\u201e": '"', "\u2013": "-", "\u2014": "-",
                         "\u2011": "-", "\u2010": "-", "\u2212": "-", "\u00ad": None, "\u200b": None, "\ufeff": None})
@@ -41,10 +41,10 @@ def norm(text):
 
 def quote_found(quote, page):
     """'' if the quote is in the page word for word, else what is wrong."""
-    q = norm(quote)
+    q = no_contacts(norm(quote))  # a rater's file has them taken out already (run_claude.py)
     if len(q) < MIN_QUOTE:
         return "quote too short to check"
-    return "" if q in norm(page) else "quote not found in the page"
+    return "" if q in no_contacts(norm(page)) else "quote not found in the page"
 
 
 def page_text(url, index, folder):
@@ -79,6 +79,8 @@ def fate(claim, problem, call, main, ruling):
         return f"unpublished: checker says {call['supported']}"
     if main.get("n") == call["n"] and main.get("stands") == "no":
         return "unpublished: the checker disproved it"
+    if "[contact removed]" in claim["text"] or re.search(r"(?<!\d)\d{3}-\d{3}-\d{4}(?!\d)", claim["url"]):
+        return "unpublished: gives an address or a phone number"
     if OUR_SEARCH.search(claim["text"]):
         return "unpublished: speaks of our own search"
     why = "may allege a crime or misconduct" if alleges(claim) or call.get("allegation") is True else \
@@ -170,15 +172,16 @@ def item(r, names, options):
         {"k": "The checker", "v": r["checker_why"] or "supported"}], "options": options}
 
 
-def section(name, order, title, about, items):
-    path = DECIDE / f"queues/{name}.json"
+def section(folder, name, order, title, about, items):
+    path = folder / f"queues/{name}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"order": order, "title": title, "about": about, "stack": True, "items": items}, indent=1, ensure_ascii=False))
 
 
 def main(specs):
     today = datetime.date.today().isoformat()
-    answers = json.loads((DECIDE / "answers.json").read_text()) if (DECIDE / "answers.json").exists() else {}
+    folder, = {W / spec.get("decide", DECIDE) for spec in specs}  # one page for all the specs of a run
+    answers = json.loads((folder / "answers.json").read_text()) if (folder / "answers.json").exists() else {}
     held, published, splits, names = [], [], [], {}
     for spec in specs:
         out = W / spec["out"]
@@ -191,18 +194,18 @@ def main(specs):
         published += [r for r in rows if r["status"] == "published"]
         splits += [(eid, w, c, chk) for eid, (w, c, chk) in picks.items() if spec["kind"] == "funders" and chk and w != c]
         print(spec["name"], len(picks), "entities;", dict(Counter(r["status"] for r in rows)))
-    section("2-held-claims", 2, "Claims held for you",
+    section(folder, "2-held-claims", 2, "Claims held for you",
             "Each passed the quote check and the blind checker, but it may say that a named person or group did something criminal or improper, or it rests on a court docket that may be about another group of the same name. "
             "Anything left unanswered stays unpublished.",
             [item(r, names, [{"value": "publish", "label": "Publish it", "sub": "as worded, linked to its source"}, {"value": "drop", "label": "Leave it out"}]) for r in held])
     sample = random.Random(SEED).sample(published, min(HAND, len(published)))
-    section("3-evidence-handcheck", 3, f"Hand check: {len(sample)} published claims",
+    section(folder, "3-evidence-handcheck", 3, f"Hand check: {len(sample)} published claims",
             "A random sample (fixed seed) of the claims that passed. Open the page and say whether it supports the claim. The share you call wrong is the only "
             "measured error rate; nothing is changed if you leave these unanswered.",
             [item(r, names, [{"value": "right", "label": "Right"}, {"value": "partly", "label": "Partly"}, {"value": "wrong", "label": "Wrong"}])
              | {"id": "hc_" + ruling_id(r["id"], r)} for r in sample])
     label = {i["id"]: i["name"] for i in json.loads(REGISTRY.read_text())["industries"]} | {"unclear": "Unclear"}
-    section("4-evidence-industry", 4, "Industries the two raters split on", "Unanswered ones show no industry from this run.",
+    section(folder, "4-evidence-industry", 4, "Industries the two raters split on", "Unanswered ones show no industry from this run.",
             [{"id": f"evind_{eid}", "lines": [{"k": "Funder", "v": names[eid]}, {"k": "Writer", "v": label.get(w, w)},
                                               {"k": "Checker, blind", "v": label.get(c, c), "num": chk.get("industry_why", "")}],
               "options": [{"value": x, "label": label[x]} for x in dict.fromkeys([w, c, "unclear"]) if x in label]} for eid, w, c, chk in splits])

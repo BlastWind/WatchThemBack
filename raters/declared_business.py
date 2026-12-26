@@ -21,7 +21,7 @@ D = I / (sys.argv[1] if len(sys.argv) > 1 else "declared_2026-12-24")
 SHARE = .75
 WORDS = {
     "party-candidate": r"candidate|campaign (committee|account|fund)|political (campaign|party|club)|party committee|(democrat\w*|republican|gop) (party|committee|club|women\w*|pac|campaign|organization)|women'?s club|local party|leadership (pac|committee)|\b(delegate|senator|senate)\b",
-    "labour-unions": r"\b(labou?r|trade) (union|organi[sz]ation|pac)|\bunions?\b(?! (bank|station))|^labor$",
+    "labour-unions": r"\blabou?r (union|organi[sz]ation|pac)|\btrade union|\bunions?\b(?! (bank|station))|^labor$",
     "health": r"health|biotech|medic(al|ine)(?! (marijuana|cannabis))|dent(al|ist)|physician|doctor|hospital(?!ity)|pharma|optometr|nurs(e|ing)|chiropract|eye care|orthodont|assisted living|surg(eon|ery)|therap|clinic",
     "finance-insurance": r"insur|bank|financ|lend(ing|er)|\bloans?\b|credit union|accounting|accountant|\bcpa\b|invest(ment|or)(?!.*real estate)|private equity|venture capital|mortgage|title company",
     "real-estate": r"real estate|realt(y|or)|property (manag|develop|rental)|rental/property|apartment|land develop|home ?build|\bhousing\b|self storage",
@@ -66,20 +66,22 @@ def tidy(s):
     return " ".join((s or "").lower().split())
 
 
+def stated(con):
+    """{donor id: {type of business as its filings state it: times}} of donors that are not people; {} where the filings state none."""
+    people = {i for i, in con.execute("SELECT id FROM funder WHERE kind = 'individual'")}
+    gift = {(str(report), tidy(name)): f for f, report, name in con.execute("SELECT funder_id, report_id, raw_donor_name FROM contribution") if f not in people}
+    out = collections.defaultdict(collections.Counter)
+    for report, name, business in load_money.stated_business() if hasattr(load_money, "stated_business") else ():
+        if f := gift.get((report, tidy(name))):
+            out[f][tidy(business)] += 1
+    return out
+
+
 def main():
     if not hasattr(load_money, "stated_business"):
         return print("the filings here state no type of business (load_money.py has no stated_business): nothing to do")
     con = sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)
-    people = {i for i, in con.execute("SELECT id FROM funder WHERE kind = 'individual'")}
-    gift, dollars = {}, collections.Counter()
-    for f, report, name, amount in con.execute("SELECT funder_id, report_id, raw_donor_name, amount FROM contribution"):
-        if f not in people:
-            gift[(str(report), tidy(name))] = f
-            dollars[f] += amount
-    said_of = collections.defaultdict(collections.Counter)
-    for report, name, business in load_money.stated_business():
-        if f := gift.get((report, tidy(name))):
-            said_of[f][tidy(business)] += 1
+    dollars, said_of = dict(con.execute("SELECT funder_id, SUM(amount) FROM contribution GROUP BY 1")), stated(con)
     assert said_of, "no filing states a donor's business"
     with open(I / "assignments.csv", newline="", encoding="utf-8") as fh:
         label = {r["funder_id"]: r["industry"] for r in csv.DictReader(fh) if not r["basis"].endswith("declared.csv")}

@@ -1,0 +1,520 @@
+{
+ "order": 1,
+ "title": "What some donors openly are",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, or had no page to show. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-63e0251562",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Advertel Inc"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Marketing firm offering telephone and internet media services for businesses"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Telephone and internet marketing and branding services for businesses"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-bc2501ee41",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Walkinshaw for Congress"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Federal committee of the Walkinshaw for Congress campaign"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Party and candidate groups",
+     "num": "Federal campaign committee named Walkinshaw for Congress"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-93d6e14f8a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Sampan Cafe Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Retail and hospitality",
+     "num": "Restaurant at [contact removed], Alexandria, Virginia"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Retail and hospitality",
+     "num": "Restaurant in Alexandria, Virginia"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-0006bfbcef",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Cafferty Commercial Real Estate Services Corporation"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name in a building sale and a sponsor list; pages do not say its business"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Real estate",
+     "num": "Commercial real estate company that sold an office building in Mason District"
+    },
+    {
+     "k": "Page",
+     "v": "purchased the 48,000-square foot building, at [contact removed], from Cafferty Commercial Real Estate Services for $6.1 million",
+     "url": "https://annandaletoday.com/dc-based-company-buys-office-building/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-da32d8a599",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Prince William Marine Sales, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Retail and hospitality",
+     "num": "Marina offering recreational lifestyle services at Lake Anna resort area"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Pages show a marina of the same name; not confirmed as this funder"
+    },
+    {
+     "k": "Page",
+     "v": "Prince William Marina is dedicated to providing our customers with the ultimate family-oriented recreational lifestyle in a casual resort environment.",
+     "url": "https://lakeanna.guide/business-listing/prince-william-marine-sales/"
+    }
+   ],
+   "options": [
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7af029fcc0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Justice For All"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Opened homepage covers many countries' causes; no page ties it to this PAC"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Multi-issue and other causes",
+     "num": "Advocacy group on human rights issues in several countries"
+    },
+    {
+     "k": "Page",
+     "v": "Burma Task Force: Since 2012, our focus has been to raise awareness regarding the persecution of ethnic and religious minorities in Burma",
+     "url": "https://www.justiceforall.org/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9b3f2537d1",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Han Gang Corporation"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Restaurant of this name; no page links it to the corporation"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Retail and hospitality",
+     "num": "Korean restaurant in Annandale, Virginia"
+    },
+    {
+     "k": "Page",
+     "v": "Han Gang Restaurant specializes in traditional Korean food, featuring a wide variety of dishes, notably Korean BBQ.",
+     "url": "https://han-gang-restaurant.wheree.com/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a6e9bc41cd",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Optotraffic"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Company providing road traffic safety, software and public transport"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Transportation and automotive",
+     "num": "Company providing road traffic safety, software and public transport products"
+    },
+    {
+     "k": "Page",
+     "v": "Optotraffic LLC is a company that provides Road traffic safety, Software, Public transport and more.",
+     "url": "https://discovery.patsnap.com/company/optotraffic"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-e40c5ecf02",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "VETS GSA LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Law, lobbying and consulting",
+     "num": "Consultant helping companies win GSA Schedule government contracts"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "GSA Schedule contract consulting firm, McLean Virginia"
+    },
+    {
+     "k": "Page",
+     "v": "Vetsgsa having experienced GSA Consultants who helped companies to obtain and maintain their GSA Schedule contracts.",
+     "url": "https://www.lacartes.com/business/Vets-GSA-LLC/270219"
+    }
+   ],
+   "options": [
+    {
+     "value": "law-lobbying",
+     "label": "Law, lobbying and consulting"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-189da26d05",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Ikhlas Enterprises"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Energy, utilities, environment",
+     "num": "Gas and check-cashing business, d/b/a 208 Gas and Check Cashing"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Company doing business as 208 Gas and Check Cashing"
+    },
+    {
+     "k": "Page",
+     "v": "Ikhlas Enterprises LLC d/b/a 208 Gas and Check Cashing",
+     "url": "https://sccvirginiagov-lb01-production.terminalfour.net/media/sccvirginiagov-home/consumer-home/banks-amp-consumer-lenders/regulated-financial-institutions-verify-a-license/check.pdf"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-ee56afbdde",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Medocracy Inc"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Directory entry only; no page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Health care",
+     "num": "Listed as a certified medical examiner practice in Fairfax, Virginia"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-f289e4b9fd",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Hayfield Animal Hospital"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Health care",
+     "num": "Veterinary animal hospital in Alexandria, Virginia"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Locally owned veterinary animal hospital in Alexandria, Virginia"
+    },
+    {
+     "k": "Page",
+     "v": "As your neighborhood veterinarian in Alexandria, VA, we care for dogs, cats, and exotic pets",
+     "url": "https://hayfieldanimalhospital.com/"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-272e9e709c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Providence District Democratic Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Democratic Party district committee, by its name"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-b9b6cb7c64",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Sang Yi for Fairfax City Mayor"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Committee for a candidate for Fairfax City mayor, by its name"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-ce81f265de",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Kingstowne Shopping Center"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Retail and hospitality",
+     "num": "Shopping center in Kingstowne with shops, dining and entertainment"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "The Kingstowne Shopping Center is a favorite gathering spot, providing a variety of dining options, shopping experiences, and entertainment venues",
+     "url": "https://www.nellisgroup.com/kingstowne"
+    }
+   ],
+   "options": [
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
+}

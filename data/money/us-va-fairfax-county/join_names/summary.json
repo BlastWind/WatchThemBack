@@ -1,0 +1,13 @@
+{
+ "name": "join-names-us-va-fairfax-county-2026-12-25",
+ "items": 74,
+ "agreed": 64,
+ "disagreed": 10,
+ "agreed_by_value": {
+  "same": 34,
+  "unclear": 11,
+  "related": 13,
+  "different": 6
+ },
+ "blind_test": {}
+}

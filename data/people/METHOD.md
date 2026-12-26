@@ -25,3 +25,7 @@ Weakest: Ian Lovejoy, Victoria Luevanos and Bill Carico rest on state campaign f
 ## Joined on 2026-12-24
 
 The user asked for the data to be made clean and to fix what can be fixed. The rule above, run again after names damaged in the state's files were mended (`shown()` in `build_politicians.py`), found four more people held as two records: Terence McAuliffe (2013 and 2021, same seat), Sam Rasoul (his 2021 campaign for Lieutenant Governor and his House campaign paid each other), Elizabeth Belt Webster and James Leslie (same seat). "Terrance" was added to the shared list of names that mean the same. A fifth, Joseph Edward Preston, rests on a $760 payment between his two campaigns and on Wikipedia. No person has checked these five. To undo one, add a "different" ruling and rebuild.
+
+## Maryland, 2026-12-25
+
+`us-md/pairs.csv`: 1,032 records, 12 pairs. The rule settled six (delegates who became senators in one session). The agent settled five by a page it opened (`us-md/pages.csv`): Carl Jackson and Ariana Kelly (delegates, then senators), C. T. Wilson (delegate, elected senator in 2026; Wikipedia), Renaud Brown (candidate in 2022 and 2026; their own site), and two judges who are different people. That is ten people held as twenty records. Open: Angela McIntosh (Senate 3 in 2022, House 3 in 2026), only the name and party. The rule called Carl Jackson's two records different people, because the House printed the name once, as absent, days after the Senate had it: one stray line on a vote sheet is enough to mislead that rule. No person has checked these.

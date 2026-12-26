@@ -1,0 +1,29 @@
+{
+ "name": "us-va-fairfax-county spending categories 2026-12-25",
+ "items": 1777,
+ "agreed": 1677,
+ "disagreed": 100,
+ "agreed_by_value": {
+  "office": 215,
+  "events": 296,
+  "software": 238,
+  "mail": 267,
+  "canvassing": 46,
+  "fees": 160,
+  "travel": 85,
+  "fundraising": 28,
+  "giving": 93,
+  "advertising": 58,
+  "unclear": 99,
+  "staff": 33,
+  "loans": 3,
+  "consultants": 42,
+  "refunds": 11,
+  "polling": 3
+ },
+ "blind_test": {
+  "agreed, right": 95,
+  "split, -": 4,
+  "agreed, wrong": 1
+ }
+}

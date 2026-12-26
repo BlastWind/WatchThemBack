@@ -1,0 +1,40 @@
+{
+ "name": "us-va-fairfax-county spending categories 2026-12-25",
+ "input": "data/money/us-va-fairfax-county/spending/sort/items.csv",
+ "id": "purpose_id",
+ "show": [
+  "purpose",
+  "dollars",
+  "payments"
+ ],
+ "prompt": "data/money/us-va-fairfax-county/spending/sort/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 7,
+ "fields": {
+  "category": [
+   "advertising",
+   "mail",
+   "canvassing",
+   "polling",
+   "consultants",
+   "staff",
+   "fundraising",
+   "fees",
+   "events",
+   "software",
+   "travel",
+   "office",
+   "giving",
+   "refunds",
+   "loans",
+   "unclear"
+  ]
+ },
+ "agree_on": [
+  "category"
+ ],
+ "free": [],
+ "out": "data/money/us-va-fairfax-county/spending/sort",
+ "tools": "Read,Write",
+ "known": "data/money/us-va-fairfax-county/spending/sort/known.csv"
+}

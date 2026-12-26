@@ -1,0 +1,32 @@
+{
+ "name": "evidence-us-va-fairfax-county-funders",
+ "kind": "funders",
+ "place": "Fairfax County",
+ "out": "data/evidence/us-va-fairfax-county/funders",
+ "method": "data/evidence/us-va-fairfax-county/funders/method",
+ "searches": "data/evidence/us-va-fairfax-county/searches.jsonl",
+ "pages": "data/evidence/us-va-fairfax-county/pages",
+ "decide": "data/evidence/us-va-fairfax-county/decide",
+ "blanks": [
+  "who",
+  "money",
+  "stake",
+  "did",
+  "dispute",
+  "other_side",
+  "own_case"
+ ],
+ "starts": 3,
+ "followups": 1,
+ "lead_pages": 4,
+ "pages_per_search": 2,
+ "skip": [],
+ "batch": {
+  "ask": 25,
+  "write": 3,
+  "finish": 3,
+  "check": 3
+ },
+ "raters": "one writer and one blind checker, both Haiku",
+ "checked_by": "one writer and one blind checker (Haiku); every quote found by code in the saved page"
+}

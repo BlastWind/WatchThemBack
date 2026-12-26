@@ -1,0 +1,15 @@
+{
+ "name": "us-va-fairfax-county-second_2026-12-25",
+ "items": 45,
+ "agreed": 44,
+ "disagreed": 1,
+ "agreed_by_value": {
+  "unclear": 36,
+  "construction": 2,
+  "manufacturing": 1,
+  "technology-media": 1,
+  "party-candidate": 1,
+  "real-estate": 3
+ },
+ "blind_test": {}
+}

@@ -12,6 +12,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 W = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from search import no_contacts  # noqa: E402
 TOOLS = "Read,Write,WebSearch,WebFetch"
 BLOCKED = "Your IT Admin has blocked this request"
 
@@ -48,7 +50,9 @@ def run(prompt, model, tools=None, ext="csv"):
         log = p.stdout + ("\n[stderr]\n" + p.stderr if p.stderr else "")
     except subprocess.TimeoutExpired:
         log = "[timed out after 60 minutes]"
-    (prompt.parent / f"log_{prompt.stem[7:]}.txt").write_text(log)
+    (prompt.parent / f"log_{prompt.stem[7:]}.txt").write_text(no_contacts(log))
+    if out.exists():  # a quote may hold an address or a phone number, and these files are in git
+        out.write_bytes(no_contacts(out.read_text(encoding="utf-8")).encode())
     return f"{'ok' if out.exists() else 'NO OUTPUT'} {prompt.stem}"
 
 

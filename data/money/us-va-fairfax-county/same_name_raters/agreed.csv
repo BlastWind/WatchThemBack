@@ -1,0 +1,239 @@
+pair,item,decision,r1_decision,r1_reason,r2_decision,r2_reason
+funder-af02f0eb44-1|funder-af02f0eb44-2,i0001,different,different,William and Peterson are both common; the added middle initial E is not a conflict but does not settle it.,different,William and Peterson are both common; the added middle initial does not conflict but does not make the name distinctive
+funder-f0add244d5-4|funder-f0add244d5-1,i0003,different,different,Todd and House are both fairly common.,different,Todd and House are both common enough to coincide
+funder-e032e444c5-2|funder-e032e444c5-1,i0004,same,same,Lippolis is a rare surname and the added middle initial J does not conflict.,same,Lippolis is a rare surname and the added middle initial does not conflict
+funder-0aa4a96f66-3|funder-0aa4a96f66-2,i0005,different,different,John is very common and Lindner is only moderately uncommon.,different,John is very common and Lindner is only moderately uncommon
+funder-d2a0544f80-1|funder-d2a0544f80-2,i0006,same,same,Beaty is an uncommon surname and the middle initial L does not conflict.,same,Beaty is a fairly rare surname with Laura and the middle initial is only on one side
+funder-97693e6b42-1|funder-97693e6b42-2,i0008,same,same,Lagana is a rare surname paired with a first name that is not decisive.,same,Lagana is a rare surname for a Dan Lagana combination
+funder-7321057893-1|funder-7321057893-2,i0009,same,same,Viani is a rare surname.,same,Viani is a rare surname
+funder-7fa5456ee5-1|funder-7fa5456ee5-2,i0010,same,same,Bulova is a rare surname and the first-and-last pairing is distinctive in this county.,same,Bulova is a distinctive Fairfax surname and Gretchen Bulova is a rare combination
+funder-a40d3d855a-2|funder-a40d3d855a-1,i0011,same,same,Crabtree is an uncommon surname paired with the uncommon first name Rosanna.,same,Crabtree is moderately rare and Rosanna is uncommon
+funder-e4036a1ce4-1|funder-e4036a1ce4-2,i0014,different,different,Rajiv and Narang are both fairly common.,different,Narang and Rajiv are both common in the Northern Virginia South Asian community
+funder-b3a0beb130-2|funder-b3a0beb130-1,i0015,same,same,Zarrar is rare and the pairing with Husain is distinctive.,same,Zarrar is a rare first name with a surname that is distinctive in combination
+funder-1886c33966-1|funder-1886c33966-2,i0016,same,same,Cilman is a rare surname.,same,Cilman is a rare surname
+funder-b9d60db65f-1|funder-b9d60db65f-4,i0017,different,different,John Harrison is a very common name.,different,John and Harrison are both very common
+funder-3d2618bc7f-1|funder-3d2618bc7f-3,i0018,same,same,Bulova is a rare surname.,same,Bulova is a rare surname with David and the same first and last name recurs in this county
+funder-46c3455b72-2|funder-46c3455b72-1,i0019,different,different,Randy and Butler are both common.,different,Randy and Butler are both common
+funder-581648de1f-2|funder-581648de1f-1,i0020,same,same,Bloomquist is an uncommon surname.,same,Bloomquist is a rare surname
+funder-ecbf806b9c-1|funder-ecbf806b9c-2,i0021,same,same,Ulwick is a rare surname.,same,Ulwick is a rare surname
+funder-6f0e205bc6-1|funder-c1b9c75f91-1,i0022,different,different,"Alexander is a common surname; Alexandria is a city name, not a real surname, so the two are likely different people.",different,Alexander and Alexandria are different real names
+funder-3d2618bc7f-2|funder-3d2618bc7f-3,i0023,same,same,Bulova is a rare surname.,same,Bulova is a rare surname with David and the same first and last name recurs in this county
+funder-b165a75fbe-1|funder-b165a75fbe-3,i0024,different,different,Scott is a very common surname and the middle initial C is added on only one side.,different,Nancy and Scott are both common and the middle initial conflicts with a bare name
+funder-3d2618bc7f-2|funder-3d2618bc7f-1,i0025,same,same,Bulova is a rare surname.,same,Bulova is a rare surname with David and the same first and last name recurs in this county
+funder-c90d31471e-1|funder-c90d31471e-2,i0026,same,same,Over is a rare surname.,same,Over is an uncommon surname with Nick
+funder-9ed2eabba8-3|funder-9ed2eabba8-1,i0027,same,same,Valio is a rare surname.,same,Valio is a rare surname
+funder-7c22995aaf-2|funder-7c22995aaf-1,i0028,same,same,Morrissette is an uncommon surname.,same,Morrissette is a moderately rare surname with Kenneth
+funder-9cc1adbce8-2|funder-9cc1adbce8-3,i0029,different,different,Thomas and Goodwin are both common.,different,Thomas and Goodwin are both common
+funder-f2cdec5263-1|funder-02e991684f-1,i0031,same,same,Spooner is an uncommon surname and Spponer reads as a one-letter typing slip.,same,Spponer is a typing slip for the uncommon surname Spooner
+funder-aa8424382f-3|funder-aa8424382f-2,i0032,different,different,John and Peterson are both very common.,different,John and Peterson are both very common
+funder-372a92c4ee-1|funder-372a92c4ee-2,i0033,same,same,Saifaldin is a rare first name paired with Rahman.,same,Saifaldin is a rare first name and Rahman with it is distinctive
+funder-8499bd9b27-1|funder-8499bd9b27-2,i0034,same,same,Bleeker is an uncommon surname.,same,Bleeker is a rare surname
+funder-619702f785-1|funder-619702f785-2,i0035,same,same,Barbari is a rare surname.,same,Barbari is a rare surname
+funder-58c425062d-2|funder-58c425062d-1,i0036,same,same,Bausserman is a rare surname and the middle initial M matches.,same,Bausserman is a rare surname and the middle initial matches
+funder-42345fd69d-1|funder-42345fd69d-2,i0037,different,different,Adam is very common and Gooch is only moderately uncommon.,different,Adam is a very common first name and Gooch is only moderately uncommon
+funder-571150e57f-1|funder-571150e57f-2,i0038,different,different,Richard is common and Knox is only moderately uncommon.,different,Richard is common and Knox is only moderately uncommon
+funder-539875bf1b-9|funder-539875bf1b-16,i0041,different,different,David and Brown are both very common.,different,David and Brown are both very common
+funder-65371d9dab-1|funder-65371d9dab-2,i0042,different,different,Scott and Perry are both common.,different,Scott and Perry are both common
+funder-390f19b156-1|funder-390f19b156-3,i0044,different,different,Ronald and Henry are both common.,different,Ronald and Henry are both common
+funder-c7ea73fb03-2|funder-c7ea73fb03-1,i0045,different,different,Michael and Clancy are both common.,different,Michael and Clancy are both common enough to coincide
+funder-fdc88752f5-1|funder-fdc88752f5-3,i0046,same,same,Frisch is an uncommon surname.,same,Frisch is a rare surname and Karl with it is uncommon
+funder-e5a622f0cd-1|funder-33a0c79b0f-1,i0048,different,different,"Cammarata and Camarata are two real, different surnames, so they are likely different people.",different,Cammarata and Camarata are two real surnames that differ in spelling
+funder-df0a5ccf76-2|funder-df0a5ccf76-3,i0049,same,same,Krizek is a rare surname and the difference is only in case.,same,Krizek is a rare surname and only the letter case differs
+funder-fb0d5bddb3-3|funder-fb0d5bddb3-4,i0051,different,different,Thomas and White are both very common.,different,Thomas and White are both very common
+funder-8300f42652-1|funder-8300f42652-2,i0052,different,different,Roy and Baldwin are both fairly common.,different,Baldwin is moderately common and Roy is only moderately common
+funder-0b1cee8906-1|funder-0b1cee8906-4,i0053,different,different,Smith is a very common surname.,different,Smith is very common and the middle name only adds a bare-name mismatch
+funder-69b7ea053f-1|funder-69b7ea053f-2,i0054,same,same,Sickles is an uncommon surname.,same,Sickles is an uncommon surname
+funder-adc806cd0c-3|funder-adc806cd0c-4,i0055,same,same,Sirh is a rare surname.,same,Sirh is a rare surname
+funder-ceef03897c-1|funder-ceef03897c-2,i0056,same,same,Tysse is a rare surname.,same,Tysse is a rare surname
+funder-c7ea73fb03-3|funder-c7ea73fb03-1,i0057,different,different,Michael and Clancy are both common.,different,Michael and Clancy are both common enough to coincide
+funder-22df3fe565-2|funder-824818518e-1,i0059,same,same,Marsden is an uncommon surname and Mardsen reads as a letter-swap typing slip.,same,Mardsen is a typing slip for the uncommon surname Marsden
+funder-e17be8bdc9-1|funder-eaca848d01-1,i0060,same,same,Peddibhotla is a rare surname and Peddibhtla reads as a dropped-letter typing slip.,same,Peddibhotla is a rare surname and the missing letter is a typing slip
+funder-c7ea73fb03-3|funder-c7ea73fb03-2,i0061,different,different,Michael and Clancy are both common.,different,Michael and Clancy are both common enough to coincide
+funder-b4375848b4-2|funder-b4375848b4-3,i0062,same,same,Culipher is a rare surname.,same,Culipher is a rare surname
+funder-36c1af9eba-1|funder-36c1af9eba-2,i0064,same,same,Culipher is a rare surname and this is the same family name as i0062.,same,Culipher is a rare surname
+funder-df25f5b297-3|funder-df25f5b297-4,i0065,different,different,David is very common and Gill is fairly common.,different,David and Gill are both common enough to coincide
+funder-250af2fbb6-2|funder-250af2fbb6-3,i0066,same,same,Descano is a rare surname.,same,Descano is a rare surname
+funder-3b7ac24a18-1|funder-3b7ac24a18-2,i0067,same,same,Shelton is uncommon and the pairing with Rhodes is distinctive enough.,same,Shelton is uncommon and Rhodes with it is a distinctive combination
+funder-9cc1adbce8-4|funder-9cc1adbce8-3,i0069,different,different,Thomas and Goodwin are both common.,different,Thomas and Goodwin are both common
+funder-e6578fba06-1|funder-e6578fba06-2,i0071,different,different,William is very common and Hwang is a common surname.,different,Hwang is a common surname and William is very common
+funder-e17be8bdc9-1|funder-e17be8bdc9-2,i0072,same,same,Peddibhotla is a rare surname.,same,Peddibhotla is a rare surname
+funder-fdc88752f5-3|funder-fdc88752f5-2,i0073,same,same,Frisch is an uncommon surname.,same,Frisch is a rare surname and Karl with it is uncommon
+funder-0f0ae09258-1|funder-5d6dc450e2-1,i0074,different,different,"Gandee and Grandee are two different surnames, one of them a real word, so they are likely different people.",different,Gandee and Grandee are two different real surnames
+funder-979c2eb5f7-2|funder-979c2eb5f7-4,i0076,same,same,Thomas K. Healy with matching middle initial; Healy is uncommon.,same,Thomas K. Healy has a matching middle initial and an uncommon surname
+funder-11ffc61eef-1|funder-42d52b084f-1,i0077,same,same,Sunmer is a one-letter transposition of the distinctive surname Sumner.,same,Sumner and Sunmer look like a typing slip in a distinctive surname
+funder-791a3be49b-4|funder-791a3be49b-3,i0078,different,different,Robert Garcia is a very common first and last name pair.,different,Robert Garcia is a very common first and last name
+funder-df25f5b297-1|funder-df25f5b297-4,i0079,different,different,David Gill has a common first name and a short fairly common surname.,different,David is very common and Gill is a common surname
+funder-bc52f0ff2b-5|funder-bc52f0ff2b-7,i0081,different,different,Steven Harris is a very common name pair.,different,Steven Harris is a very common name
+funder-7cb67f3c03-1|funder-7cb67f3c03-2,i0082,different,different,Sean Chang is common and the middle name appears on only one record.,different,Sean Chang is a fairly common name and the added middle name is not enough to tie them
+funder-140da43aba-1|funder-140da43aba-2,i0083,same,same,Bauman is an uncommon surname paired with a common first name.,same,Bauman is an uncommon surname
+funder-65999dd627-2|funder-65999dd627-1,i0084,same,same,Pence is uncommon and the middle initial only adds information.,same,Pence is an uncommon surname and the added initial does not conflict
+funder-182904b9a5-1|funder-c47bb2ce0b-1,i0085,different,different,Murdoch and Murdock are two different real surnames.,different,Murdoch and Murdock are two different real surnames
+funder-84e4b501bc-1|funder-84e4b501bc-3,i0086,same,same,Basim Mansour is a distinctive full name.,same,Basim Mansour is a distinctive name
+funder-bf65f7fc5d-1|funder-bcf55c5db8-1,i0087,same,same,Nowadly is rare and the second spelling is a one-letter swap.,same,Nowadly and Nowaldy look like a typing slip in an uncommon surname
+funder-bb721a8003-6|funder-bb721a8003-5,i0088,different,different,Richard Weiss is a common first name with a fairly common surname.,different,Richard Weiss is a common name
+funder-1cf31c400e-2|funder-1cf31c400e-3,i0089,same,same,Ginsberg is moderately uncommon and the spelling matches exactly.,same,Ginsberg is an uncommon surname and Michael does not make it common
+funder-0df46f4c12-2|funder-560e008b3e-1,i0090,different,different,David Frederick and Fredrick are different surnames on a common first name.,different,David Frederick is a common first and last combination with a near-identical spelling
+funder-ebfcf1f206-2|funder-ebfcf1f206-1,i0091,same,same,Mioduski is a rare surname and the only difference is letter case.,same,Mioduski is a very rare surname and only the capitalization differs
+funder-b6dda67006-2|funder-b6dda67006-1,i0092,different,different,Collins is a common surname and Cody is a common first name.,different,Cody Collins is a common name
+funder-f8cfa65871-2|funder-f8cfa65871-1,i0093,same,same,John Scott Plank has a matching middle name and an uncommon surname.,same,John Scott Plank has a full matching middle name and an uncommon surname
+funder-3436c25bcb-1|funder-fcadaa17ba-1,i0094,different,different,Harter and Heater are different surnames on a common first name.,different,Harter and Heater are two different surnames
+funder-331e3364ef-1|funder-331e3364ef-2,i0095,same,same,Clemente is uncommon and the full name matches exactly.,same,Clemente is an uncommon surname with a matching first name
+funder-653d223662-1|funder-f771952234-1,i0096,same,same,Morrissette is rare; the extra letter is a typing slip and the middle initial is consistent.,same,Morrissette is a rare surname and the extra letter and initial look like typing noise
+funder-da1246f2e2-1|funder-da1246f2e2-2,i0097,same,same,Muha is a rare surname with an exact match.,same,Muha is a rare surname
+funder-31d0c77e83-2|funder-54f3a71c84-2,i0098,different,different,Kelley and Kelly are two different surnames on a common first name.,different,Kelley and Kelly are both common surnames
+funder-025ae6ed40-2|funder-67d24068ec-1,i0099,different,different,McKeon and McKean are different surnames on a common first name.,different,McKeon and McKean are two different real surnames with a common first name
+funder-5b9d526ba2-1|funder-5b9d526ba2-2,i0100,different,different,Earle Jones: Jones is one of the most common surnames.,different,Earle Jones is a common name
+funder-997202bb9e-2|funder-997202bb9e-3,i0101,different,different,Andrew Boyd is a common first name with a fairly common surname.,different,Andrew Boyd is a common name
+funder-de9448bd6a-1|funder-de9448bd6a-2,i0102,same,same,Segal is uncommon and the full name matches exactly.,same,Segal is an uncommon surname
+funder-a8d19b577c-1|funder-a8d19b577c-2,i0103,same,same,Jesson is a rare surname with an exact match.,same,Jesson is a rare surname
+funder-7a05bb7558-1|funder-9242560b98-1,i0104,same,same,Schoeneman is distinctive and the second spelling is a typing slip.,same,Schoeneman is a rare surname and Shoeneman looks like a typo
+funder-9a9c3393d5-1|funder-cb9e52964d-1,i0106,same,same,Wohlleben is rare and the other record differs only by case and an l/I slip.,same,Wohlleben is a rare surname and the spelling differences look like OCR or typing noise
+funder-96cb15132d-2|funder-96cb15132d-3,i0107,same,same,Bochner is rare and the full name matches exactly.,same,Bochner is a rare surname
+funder-1027f0ae20-1|funder-1027f0ae20-2,i0108,same,same,Boysko is rare and the full name matches exactly.,same,Boysko is a rare surname
+funder-df25f5b297-3|funder-df25f5b297-1,i0109,different,different,David Gill has a common first name and a short fairly common surname.,different,David Gill is a common first name with a common surname
+funder-48627cbf6b-1|funder-48627cbf6b-3,i0110,different,different,Susan Hoffman is a common name pair.,different,Susan Hoffman is a common name
+funder-2075f50e62-1|funder-2075f50e62-2,i0111,same,same,Adler is moderately common but the middle initial is consistent and the full name matches.,same,Adler is a moderately uncommon surname and the added initial does not conflict
+funder-a148ff4fe6-1|funder-a148ff4fe6-2,i0112,same,same,Greenlief is rare and the only difference is letter case.,same,Greenlief is a rare surname and only the capitalization differs
+funder-dfef34e26b-1|funder-dfef34e26b-2,i0113,same,same,Pekarsky is a rare surname with an exact match.,same,Pekarsky is a rare surname
+funder-abe7b1fae5-2|funder-abe7b1fae5-1,i0114,same,same,Dyke is uncommon and the middle initial and Jr. suffix are consistent.,same,Dyke is an uncommon surname and the Jr suffix matches
+funder-b3b5b47219-1|funder-b3b5b47219-2,i0115,same,same,Sargeant is uncommon and the full name matches exactly.,same,Sargeant is an uncommon surname
+funder-f771952234-1|funder-f771952234-2,i0116,same,same,Morrissette IV is rare and the middle initial is consistent.,same,Morrissette IV is a rare name and the added middle initial does not conflict
+funder-a148ff4fe6-1|funder-a148ff4fe6-3,i0117,same,same,Greenlief is rare and the only difference is letter case.,same,Greenlief is a rare surname and only the capitalization differs
+funder-ce419b7115-1|funder-ce419b7115-2,i0118,same,same,Qreitem is extremely rare with an exact match.,same,Qreitem is a very rare surname
+funder-7fb6ff3ac0-2|funder-7fb6ff3ac0-1,i0119,same,same,Falcon is uncommon enough and the middle initial is consistent.,same,Falcon is an uncommon surname and the added initial does not conflict
+funder-3abc2784a1-1|funder-3abc2784a1-2,i0120,same,same,Ebeler is rare with an exact match.,same,Ebeler is a rare surname
+funder-6f0e205bc6-2|funder-c1b9c75f91-1,i0121,different,different,Alexandria is a different name from Alexander,different,Alexander and Alexandria are different names
+funder-993bc70faa-1|funder-993bc70faa-2,i0122,same,same,Rappaport is moderately rare and the middle initial is consistent.,same,Rappaport is an uncommon surname and the added initial does not conflict
+funder-9cc1adbce8-2|funder-9cc1adbce8-4,i0125,different,different,Thomas Goodwin is a common first name with a common surname.,different,Thomas Goodwin is a common name
+funder-6f0e205bc6-1|funder-6f0e205bc6-2,i0127,different,different,Debi Alexander is a common surname on a common first name.,different,Alexander is a common surname with a common first name
+funder-28552cee79-1|funder-28552cee79-3,i0128,same,same,Scrafford is rare with an exact match.,same,Scrafford is a rare surname
+funder-695a5482b1-2|funder-695a5482b1-1,i0129,same,same,Sheehy is uncommon with an exact match.,same,Sheehy is an uncommon surname
+funder-cb1705966b-1|funder-6df4197211-1,i0130,different,different,Strauss and Struss are two different surnames on a common first name.,different,Strauss and Struss are two different real surnames
+funder-139bc5454a-1|funder-139bc5454a-2,i0131,same,same,Sirh is rare with an exact match.,same,Sirh is a rare surname
+funder-db2389f068-1|funder-db2389f068-2,i0132,same,same,Brantner is rare with an exact match.,same,Brantner is a rare surname
+funder-68cf72873d-1|funder-68cf72873d-2,i0133,different,different,Elizabeth is common and Sommers is moderately common.,different,Elizabeth Sommers is a common-enough name
+funder-e008ac2c3c-2|funder-e008ac2c3c-1,i0134,same,same,Rizer is rare with an exact match.,same,Rizer is a rare surname
+funder-b4e6bd1857-1|funder-219c285fc7-1,i0135,different,different,Barone and Barton are different surnames and Barton is common.,different,Barone and Barton are two different real surnames with a common first name
+funder-b618acb8a0-1|funder-b618acb8a0-2,i0136,different,different,Simon is a very common surname.,different,Simon is a common surname with a common first name
+funder-18039208f0-2|funder-18039208f0-1,i0137,different,different,Margaret is common and Power is a common word-surname.,different,Power is a common surname with a common first name
+funder-66d6309a87-1|funder-66d6309a87-2,i0139,same,same,Malkin is rare with an exact match.,same,Malkin is a rare surname
+funder-88dbece279-1|funder-c2e197bc4e-1,i0141,different,different,Stephens and Stevens are two different common surnames.,different,Stephens and Stevens are two different common surnames
+funder-c840baad28-2|funder-c840baad28-1,i0142,same,same,Detter is rare and the middle initial only adds information.,same,Detter is a rare surname and the added initial does not conflict
+funder-70dea60b9d-3|funder-70dea60b9d-8,i0143,different,different,William Walsh is a common name pair.,different,William Walsh is a common name
+funder-987ab45dd4-2|funder-987ab45dd4-1,i0144,same,same,Bochner is rare with an exact match.,same,Bochner is a rare surname
+funder-dc42b304f7-2|funder-dc42b304f7-1,i0145,same,same,Iannelli is rare with an exact match.,same,Iannelli is a rare surname
+funder-39f72428c3-1|funder-39f72428c3-2,i0147,same,same,Edson is uncommon with an exact match.,same,Edson is an uncommon surname
+funder-16d10523cd-3|funder-16d10523cd-2,i0149,same,same,Rare surname with a matching middle initial.,same,Thaddeus G. Weed: rare surname with a matching middle initial.
+funder-6e785cf442-1|funder-6e785cf442-2,i0151,same,same,Tholen is a rare surname.,same,Elaine Tholen: Tholen is a rare surname.
+funder-1a4415b2c1-1|funder-264fa37fae-1,i0152,same,same,Sheinbaum is a distinctive surname; one letter off reads as a typing slip.,same,Sheinbaum is a distinctive surname; Sheinbaun is a one-letter typo.
+funder-e6578fba06-1|funder-e6578fba06-3,i0153,different,different,William is very common and Hwang is a common surname with no middle name.,different,William Hwang: common first name and common surname.
+funder-410c101c22-2|funder-410c101c22-1,i0155,same,same,Wordsworth Ayyadurai is a very rare first-and-last combination.,same,Wordsworth Ayyadurai: extremely rare name.
+funder-97d9944ba5-1|funder-97d9944ba5-4,i0156,different,different,Kevin and O'Neill are both common; the apostrophe is a punctuation difference only.,different,Kevin O'Neill: common first name and common surname; the apostrophe is only punctuation.
+funder-8ed6daa5b7-3|funder-8ed6daa5b7-2,i0157,same,same,Un is a rare surname and the middle initial J matches Jae.,same,Un is a rare surname and the middle initial J matches Jae.
+funder-2d55a6b31b-1|funder-2f3a50e992-1,i0158,different,different,McDonnell and McDowell are two different real surnames.,different,McDonnell and McDowell are two real but different surnames.
+funder-487e8c4897-2|funder-487e8c4897-3,i0159,different,different,Frank is common and Leone is a modest surname with no middle name.,different,Frank Leone: common first name with a moderately common surname.
+funder-653d223662-1|funder-f771952234-2,i0160,same,same,Morrissette is a rare surname with a matching middle initial and suffix; the extra letter reads as a typo.,same,Morrissette is distinctive; the extra e is a typo and the middle initial and suffix match.
+funder-68f35564f9-1|funder-68f35564f9-2,i0163,same,same,Chaskin is a rare surname.,same,Chaskin is a rare surname with a matching first name.
+funder-ea5424744a-2|funder-ea5424744a-1,i0165,different,different,Steve Lee is a very common name.,different,Steve Lee: very common name.
+funder-d7b8d2cb47-2|funder-d7b8d2cb47-3,i0166,different,different,Carlos is common and Heard is a modest surname with no middle name.,different,Carlos Heard: common first name with a moderately common surname.
+funder-9d9fc9c279-3|funder-9d9fc9c279-4,i0167,different,different,Wang is a very common surname and Alis is uncommon but not rare enough to settle it.,different,Wang is a very common surname even though Alis is uncommon.
+funder-a148ff4fe6-3|funder-a148ff4fe6-2,i0168,same,same,GreenLief is a rare surname written in different case.,same,GreenLief is a rare surname; only the capitalization differs.
+funder-0b69b5e3c4-1|funder-0b69b5e3c4-2,i0169,same,same,Groennings is a rare surname.,same,Groennings is a rare surname.
+funder-8c67779696-2|funder-8c67779696-1,i0170,same,same,Full middle name matches and Modglin is a rare surname.,same,Modglin is rare and the full middle name matches.
+funder-c5876583dc-1|funder-c5876583dc-2,i0171,different,different,Matthew and Crowley are both common.,different,Matthew Crowley: common first name with a common surname.
+funder-aac303fb81-3|funder-aac303fb81-1,i0172,different,different,Robert is common and Hartwell is a modest surname; a missing middle initial is not a conflict but does not settle it.,different,Robert is very common; the middle initials are present on one side only and do not conflict.
+funder-3c50ea6b84-1|funder-3c50ea6b84-2,i0173,different,different,Rogers is a very common surname and Gale is modest.,different,Rogers is a common surname with a common first name.
+funder-011908f3c1-2|funder-011908f3c1-1,i0175,different,different,Dana Evans is a common name.,different,Dana Evans: common first name and common surname.
+funder-fb179a166b-1|funder-fb179a166b-2,i0177,different,different,Walter is common and Alcorn is a modest surname with no middle name.,different,Walter Alcorn: common first name; the surname is not rare enough to rule out a second donor.
+funder-f2549d7029-1|funder-f2549d7029-2,i0178,different,different,Joe Hoy is short and common-sounding; Hoy is not rare enough to settle it.,different,Joe Hoy: common first name with a short but moderately common surname.
+funder-e6578fba06-2|funder-e6578fba06-3,i0179,different,different,William is very common and Hwang is a common surname with no middle name.,different,William Hwang: common first name and common surname.
+funder-ae5bd30a77-1|funder-b731259e76-1,i0180,same,same,Hyphenated Niedzielski-Eichner is very rare; one letter off reads as a typing slip.,same,Niedzielski-Eichner is a very distinctive hyphenated surname; one letter differs.
+funder-191fde9d0c-2|funder-191fde9d0c-1,i0181,same,same,Traill is a rare surname.,same,Traill is a rare surname.
+funder-6483e75ef6-1|funder-6483e75ef6-2,i0182,same,same,Altmaier is a rare surname.,same,Altmaier is a rare surname.
+funder-4f2771552c-1|funder-4f2771552c-4,i0183,same,same,Palchik is a rare surname.,same,Palchik is a rare surname.
+funder-fdc88752f5-3|funder-fdc88752f5-4,i0185,same,same,Frisch is an uncommon surname and Karl is modest; the pair is fairly distinctive.,same,Frisch is a fairly distinctive surname with a matching first name.
+funder-e17be8bdc9-2|funder-eaca848d01-1,i0187,same,same,Peddibhotla is a very rare surname; the missing letter reads as a typing slip.,same,Peddibhotla is a rare surname; one letter is missing in the other record.
+funder-a8f3031a19-2|funder-a8f3031a19-1,i0188,different,different,Julie and Shepard are both common.,different,Julie Shepard: common first name and a moderately common surname.
+funder-cb41dee3fc-2|funder-cb41dee3fc-1,i0189,same,same,"Elgeo is a rare first name, so the combination is distinctive even with Harris.",same,Elgeo is a rare first name.
+funder-f0cc46f2b2-1|funder-dff94aaf63-3,i0190,different,different,Petersen and Peterson are different surnames and the middle name appears on one side only.,different,Petersen and Peterson are different surnames and both names are common.
+funder-a2ee658a18-1|funder-a2ee658a18-2,i0191,same,same,Germinario is a rare surname with a matching middle initial.,same,Germinario is a rare surname with a matching middle initial.
+funder-1d73baae5e-1|funder-f1eadab947-1,i0192,different,different,Linder and Lindner are two different real surnames.,different,Linder and Lindner are two real but different surnames.
+funder-1109669a19-1|funder-33b2d52fab-1,i0193,different,different,Lowcock and Locock are two different real surnames.,different,Lowcock and Locock are two real but different surnames; Harry is common.
+funder-d9637c5a33-1|funder-6ef7e8faef-2,i0194,different,different,Michael is very common and Carlin and Caplin are different real surnames.,different,Carlin and Caplin are different real surnames; Michael is very common.
+funder-29a51874f6-1|funder-29a51874f6-3,i0195,different,different,Kyle is modest and McDaniel is a common surname with no middle name.,different,Kyle and McDaniel are both common.
+funder-aaa357850c-1|funder-1acb3152fd-1,i0196,different,different,Amanda and Kelly/Kelley are both common and are real variant spellings.,different,Kelley and Kelly are both common and both spellings are real.
+funder-5fa8129205-1|funder-5fa8129205-2,i0198,same,same,Weissberg is an uncommon surname.,same,Weissberg is a rare surname.
+funder-1f1100d3a4-2|funder-1f1100d3a4-1,i0199,different,different,Carolyn and Small are both common; a matching middle initial alone does not settle it.,different,Carolyn Small: common first name and common surname; the matching middle initial does not offset that.
+funder-b4375848b4-1|funder-b4375848b4-3,i0200,same,same,Culipher is a very rare surname.,same,Culipher is a very rare surname.
+funder-451a41fbe8-1|funder-451a41fbe8-2,i0201,same,same,Noorishad is a very rare surname.,same,Noorishad is a rare surname.
+funder-1cdc283a16-1|funder-1cdc283a16-2,i0202,same,same,Full middle name Young matches and Abbott is a modest surname.,same,Stephanie Young Abbott: the full middle name matches.
+funder-f941dbd8da-15|funder-f941dbd8da-6,i0205,different,different,James Williams is very common and the middle initial is only on one side.,different,Williams is very common; the middle initial is present on one side only.
+funder-5c0a3b4920-1|funder-3572d9cced-1,i0206,same,same,Jaksetic/Jakesetic is a rare surname; one letter off reads as a typing slip.,same,Jaksetic and Jakesetic differ by one letter in a rare surname.
+funder-7ca9eeee18-1|funder-7ca9eeee18-2,i0207,different,different,Jill is common and Deutsch is a modest surname with no middle name.,different,Jill Deutsch: common first name with a moderately common surname.
+funder-0f0ee1c568-2|funder-0f0ee1c568-1,i0208,different,different,Jeffrey is common and Fairfield is a modest surname with no middle name.,different,Jeffrey is common and Fairfield is only moderately uncommon.
+funder-e9bef1c8fb-1|funder-e9bef1c8fb-2,i0209,different,different,Don Simon is a common name.,different,Don Simon: both names are common.
+funder-d7465a1fe4-1|funder-d7465a1fe4-2,i0210,different,different,The middle initials conflict (M and S).,different,The middle initials conflict (M vs S).
+funder-6a13167b71-2|funder-6a13167b71-1,i0211,different,different,Reddy is a very common surname and the middle name appears on one side only.,different,Reddy is a common surname and Jayant Reddy is common in the county's donor pool.
+funder-134fb73e68-2|funder-134fb73e68-1,i0212,same,same,Forkas is a rare surname.,same,Forkas is a rare surname.
+funder-f97d79886d-1|funder-f97d79886d-2,i0214,same,same,"Wooyoung is a distinctive first name, so the pair is fairly distinctive despite the common surname Moon.",same,Wooyoung is a distinctive first name.
+funder-80d6757163-1|funder-80d6757163-2,i0216,different,different,Robert is common and Bassam is a modest surname with no middle name.,different,Robert is very common; Bassam is only moderately uncommon.
+funder-ba98580164-2|funder-ba98580164-3,i0217,different,different,Glenn Miller is a very common name.,different,Glenn Miller: both names are common.
+funder-2d984df6d9-2|funder-e88f8e6dbc-1,i0218,different,different,David is common; Jones and Jonas are different real surnames.,different,David Jones and David Jonas: common first name and common surname; Jonas is a different real surname.
+funder-d7b8d2cb47-1|funder-d7b8d2cb47-2,i0219,different,different,"Carlos Heard is a modest-frequency name, the same name as i0166.",different,Carlos Heard: common first name with a moderately common surname.
+funder-0b9d0355ff-1|funder-e37b4b5140-1,i0220,same,same,"Jehanne is a rare first name; Arslan and Arsian differ by one letter, a likely typing slip.",same,Jehanne is a rare first name; Arslan and Arsian differ by one letter.
+funder-2991a9eef9-2|funder-2991a9eef9-1,i0221,same,same,"Hadeed is a rare surname and the middle initial P is only added, not conflicting.",same,Hadeed is a rare surname; the middle initial is added on one side only.
+funder-47357c059b-1|funder-47357c059b-2,i0222,different,different,Mitchell is a common surname and the middle initial is only on one side.,different,Norris Mitchell: Mitchell is common and the middle initial is absent on one side.
+funder-cb3b0c6eed-1|funder-cb3b0c6eed-2,i0223,same,same,Manish Saraf is an uncommon surname with a specific first name.,same,Saraf is an uncommon surname and the full name is distinctive.
+funder-9d5d974902-1|funder-9d5d974902-2,i0224,same,same,Aucoin is a rare surname mostly found in Louisiana.,same,Aucoin is a rare surname.
+funder-1d830c5fd9-1|funder-1d830c5fd9-6,i0225,different,different,Robert Webb is a very common name.,different,Robert Webb is a common first and last name.
+funder-7427127ef8-1|funder-c7057763e6-1,i0226,different,different,Callender and Callendar are two spellings of different surnames; doubt goes to different.,different,"Callender and Callendar are both real surnames, so the spelling gap may not be a typo."
+funder-8ef23e1960-1|funder-1de882d0be-1,i0227,different,different,Almasi and Almase are different surnames; Nancy is common.,different,Almasi and Almase are different surnames and Nancy is common.
+funder-e3f4c8350b-1|funder-4b12939c31-2,i0229,same,same,Shrivastava is a distinctive surname and the first spelling is a typing slip.,same,"Shrivastava is a distinctive surname, and the spelling gap reads as a typing slip."
+funder-372a92c4ee-1|funder-372a92c4ee-3,i0231,same,same,Saifaldin is a distinctive first name with a less common surname.,same,Saifaldin Rahman is a distinctive full name.
+funder-4b717fde31-4|funder-4b717fde31-5,i0232,different,different,Sandra Williams is a very common name.,different,Sandra Williams is a very common name.
+funder-adc806cd0c-1|funder-adc806cd0c-4,i0233,same,same,Sirh is a rare surname.,same,Sirh is a very rare surname.
+funder-178468f7cb-1|funder-178468f7cb-2,i0234,different,different,Anthony and Chang are both common.,different,Anthony Chang is a common name.
+funder-192b16c422-2|funder-192b16c422-1,i0235,same,same,Koefoot is a rare surname.,same,Koefoot is a rare surname.
+funder-645c7c978d-1|funder-645c7c978d-17,i0236,different,different,Robert Johnson is a very common name.,different,Robert Johnson is one of the most common name pairs.
+funder-a64896b3fd-1|funder-a64896b3fd-2,i0237,same,same,Schar is a rare surname and the added middle initial does not conflict.,same,Schar is a rare surname and the added middle initial does not conflict.
+funder-3c96c5ad32-1|funder-50ad15ac6c-1,i0238,different,different,Petersen and Peterson are different surnames; Chapman is distinctive but the surnames differ.,different,"Petersen and Peterson are both real surnames, so they are different people."
+funder-68d2b6173f-2|funder-68d2b6173f-3,i0241,same,same,Carlyle is uncommon and Gregory is a moderately uncommon surname.,same,"Carlyle is a distinctive first name paired with Gregory, not a common full name."
+funder-824818518e-1|funder-22df3fe565-3,i0242,same,same,Mardsen reads as a slip for the uncommon surname Marsden.,same,Marsden is a real surname and Mardsen reads as a transposition slip.
+funder-667a1af3ad-1|funder-667a1af3ad-2,i0243,same,same,Rosenblum is a fairly distinctive surname.,same,Rosenblum is an uncommon surname and the full name is distinctive.
+funder-22df3fe565-2|funder-22df3fe565-3,i0244,same,same,Marsden is a moderately uncommon surname.,same,"Marsden is an uncommon surname, and the name is identical."
+funder-4c86916acf-1|funder-4c86916acf-2,i0245,different,different,Vega is a common surname and Albert is not rare.,different,Vega is a common surname and Albert is not distinctive.
+funder-68fdb09311-3|funder-68fdb09311-4,i0250,different,different,Linda Cook is a common name; the middle name on one record is not matched.,different,Linda Cook is a common name and the middle names conflict.
+funder-2510928c14-3|funder-2510928c14-4,i0252,different,different,James Perry is a very common name.,different,James Perry is a common name.
+funder-765483a851-1|funder-765483a851-2,i0253,different,different,James is very common and Quigley is only moderately uncommon; doubt goes to different.,different,"James is the most common male first name, so the match is weak."
+funder-1e04d3452b-4|funder-1e04d3452b-3,i0254,different,different,Nancy Hoffman is a common name.,different,Nancy Hoffman is a common name.
+funder-f5e1a31d10-1|funder-f5e1a31d10-3,i0255,different,different,Bryan Graham is a common name.,different,Bryan Graham is a common name.
+funder-b393727413-1|funder-b393727413-2,i0256,different,different,Hossain is a very common surname.,different,Hossain is a very common surname in the Bengali community.
+funder-eac89ece7c-1|funder-eac89ece7c-2,i0257,same,same,Mortimer Downey is an uncommon name.,same,Mortimer is a rare first name and Downey is uncommon.
+funder-fd507f77ea-2|funder-fd507f77ea-3,i0258,different,different,John Regan is a common name.,different,John Regan is a common name.
+funder-e153837bc0-4|funder-e153837bc0-1,i0259,different,different,Alan Davis is a very common name.,different,Alan Davis is a very common name.
+funder-e7eb98f20f-1|funder-e7eb98f20f-2,i0260,same,same,Asher Huey is an uncommon name.,same,Huey is a rare surname and Asher is uncommon.
+funder-175541c5b6-2|funder-175541c5b6-1,i0261,same,same,Bustillos is a rare surname.,same,Bustillos is a rare surname.
+funder-0d81960e98-1|funder-1d82d7161c-1,i0262,different,different,Gallivan and Galligan are different surnames.,different,"Gallivan and Galligan are both real surnames, and Michael is very common."
+funder-fdc88752f5-1|funder-fdc88752f5-2,i0263,same,same,Frisch is an uncommon surname and Karl is not common.,same,Frisch is an uncommon surname and the name is identical.
+funder-adc806cd0c-1|funder-adc806cd0c-3,i0264,same,same,Sirh is a rare surname.,same,Sirh is a very rare surname.
+funder-57db733308-2|funder-57db733308-3,i0265,different,different,Harry Jackson is a very common name.,different,Harry Jackson is a common name.
+funder-b4375848b4-1|funder-b4375848b4-2,i0266,same,same,Culipher is an extremely rare surname.,same,Culipher is a rare surname.
+funder-d3086092eb-2|funder-d3086092eb-1,i0267,same,same,Grimm is an uncommon surname.,same,Grimm is an uncommon surname and the name is identical.
+funder-ee228e581a-3|funder-ee228e581a-5,i0270,different,different,Richard Porter is a common name.,different,Richard Porter is a common name.
+funder-3aee91d18c-2|funder-3aee91d18c-3,i0272,different,different,Samuel Walker is a common name.,different,Samuel Walker is a common name.
+funder-74ed5cec7d-1|funder-0a25fc9074-1,i0273,same,same,Ralston is a distinctive surname; the dropped letter reads as a slip and the Jr. matches.,same,"Ralston is distinctive, and Ralsto with a dropped letter reads as a typing slip."
+funder-c4e552eb87-2|funder-c4e552eb87-1,i0274,same,same,Miscavage is a very rare surname.,same,Miscavage is a rare surname.
+funder-e7eddfd0d3-1|funder-e7eddfd0d3-2,i0275,same,same,Brountas is a rare surname.,same,Brountas is a rare surname.
+funder-f2eedb7524-1|funder-f2eedb7524-2,i0277,different,different,Chi is a common surname and Steve is common; doubt goes to different.,different,"Steve Chi is a short, common-looking name and the middle initial alone is weak."
+funder-56c6b6591c-1|funder-56c6b6591c-2,i0278,same,same,Borinsky is a rare surname and the middle initial matches.,same,Borinsky is a rare surname and the name is identical.
+funder-52ed6501f8-2|funder-52ed6501f8-1,i0279,same,same,Dintersmith is a very rare surname.,same,Dintersmith is a very rare surname.
+funder-fdc88752f5-2|funder-fdc88752f5-4,i0281,same,same,Frisch is an uncommon surname.,same,Frisch is an uncommon surname and the name is identical.
+funder-fdc88752f5-1|funder-fdc88752f5-4,i0282,same,same,Frisch is an uncommon surname.,same,Frisch is an uncommon surname and the name is identical.
+funder-ac1c1184a0-2|funder-ac1c1184a0-1,i0284,same,same,Laura Bianchi Payne is a distinctive full name.,same,Bianchi Payne is a distinctive compound surname.
+funder-b52b2e06c9-1|funder-28b8743140-1,i0286,same,same,Chisholm is a real surname; Chrisholm reads as a typing slip.,same,Chisholm is a real surname and Chrisholm reads as a typing slip.
+funder-71736dc6e3-1|funder-71736dc6e3-2,i0287,same,same,Kasprowicz is a very rare surname.,same,Kasprowicz is a rare surname.
+funder-372a92c4ee-2|funder-372a92c4ee-3,i0288,same,same,Saifaldin Rahman is a distinctive name.,same,Saifaldin Rahman is a distinctive full name.
+funder-af08cb4767-1|funder-af08cb4767-2,i0289,same,same,Zuhl is a rare surname.,same,Zuhl is a rare surname.
+funder-bd121483f4-1|funder-0fa09a295a-1,i0290,same,same,Makheja is distinctive; the letter swap reads as a typing slip.,same,"Makheja is a rare surname and the letters are transposed, which reads as a typing slip."
+funder-e88f8e6dbc-1|funder-2d984df6d9-1,i0292,different,different,Jonas and Jones are different common-ish surnames.,different,"Jones is very common, and Jonas is a different real surname."
+funder-5ebc17dd54-2|funder-5ebc17dd54-1,i0295,same,same,Spain is an uncommon surname and the middle initial matches.,same,Spain is an uncommon surname and the name is identical.

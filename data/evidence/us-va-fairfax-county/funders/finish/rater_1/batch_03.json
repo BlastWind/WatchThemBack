@@ -1,0 +1,54 @@
+{"entities": [
+ {
+  "id": "funder-3af8848402",
+  "kind": "union",
+  "industry": "labour-unions",
+  "claims": [
+   {"blank": "did", "text": "Greater VA Carpenters PEC gave $16,000 in six gifts in 2023 to five committees of politicians in Fairfax County, according to the State Board of Elections record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $16,000 in 6 gifts to 5 committees of politicians in Fairfax County, 2023 to 2023; its gifts to anyone else are not counted here.", "allegation": false},
+   {"blank": "did", "text": "It gave $6,000 in two gifts, 2023-03-28 to 2023-10-23, to Andres for Supervisor, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Andres for Supervisor (candidate committee): $6,000 in 2 gifts, 2023-03-28 to 2023-10-23", "allegation": false},
+   {"blank": "who", "text": "The State Board of Elections lists Greater VA Carpenters PEC under committee number PAC-19-01046.", "url": "https://cfreports.elections.virginia.gov/Report/Index/356418", "quote": "Greater VA Carpenters PEC (PAC-19-01046)", "allegation": false},
+   {"blank": "money", "text": "Its large expenditure report lists a $5,000 contribution to Friends of Russet Perry, dated 10/10/2023.", "url": "https://cfreports.elections.virginia.gov/Report/Index/356418", "quote": "Friends of Russet Perry [contact removed] Herndon, [contact removed] | Contribution | 10/10/2023 | $ 5000.00", "allegation": false}
+  ],
+  "missing": {
+   "stake": "No opened page or state record says what this committee wants from or stands to gain from county government.",
+   "dispute": "No lawsuit, investigation or public dispute involving it appears in the evidence.",
+   "other_side": "No opponent of this committee is named in the evidence.",
+   "own_case": "The council statements in the evidence (a 2025 endorsement and a 2023 political-director notice) do not name this committee and do not argue a county matter."
+  }
+ },
+ {
+  "id": "funder-4a8ac4587e",
+  "kind": "association",
+  "industry": "labour-unions",
+  "claims": [
+   {"blank": "who", "text": "Mid-Atlantic Pipe Trades Association, a collaboration of seven local unions, says it represents over 8500 skilled tradesmen in MD, DC and VA.", "url": "http://www.midatlanticpipetrades.org/", "quote": "The Mid Atlantic Pipe Trades Association is a collaboration of seven Local Unions, 400 Union contractors and over 8500 skilled tradesmen who live and work in MD, DC, and VA.", "allegation": false},
+   {"blank": "own_case", "text": "Its homepage says it runs a three-tier market share recovery program through organizing, marketing and legislative channels.", "url": "http://www.midatlanticpipetrades.org/", "quote": "We have developed a three-tier market share recovery program through organizing, marketing and legislative channels.", "allegation": false},
+   {"blank": "did", "text": "Mid-Atlantic Pipe Trades Association gave $11,500 in 17 gifts to 8 committees of Fairfax County politicians, 2021 to 2024, per state records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $11,500 in 17 gifts to 8 committees of politicians in Fairfax County, 2021 to 2024; its gifts to anyone else are not counted here.", "allegation": false},
+   {"blank": "did", "text": "Its largest recipient was Andres for Supervisor, a candidate committee that received $5,000 in four gifts from 2023 to 2024.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Andres for Supervisor (candidate committee): $5,000 in 4 gifts, 2023-04-05 to 2024-06-30", "allegation": false}
+  ],
+  "missing": {
+   "stake": "The opened pages cover Arlington and Frederick County endorsements and a 2026 governor endorsement; none ties it to a Fairfax County bill, contract, licence or rate.",
+   "money": "No donors, parent body or non-gift spending found in the opened pages.",
+   "dispute": "No lawsuit, investigation or public fight found in the pages or records.",
+   "other_side": "No opponent of the association is named in the pages."
+  }
+ },
+ {
+  "id": "funder-6433a3dfb4",
+  "kind": "business",
+  "industry": "retail-hospitality",
+  "claims": [
+   {"blank": "who", "text": "Capital Restaurant Group, Inc. is located in Chantilly, Virginia and also operates under the name Paisano's Corporate Office, per Buzzfile.", "url": "https://www.buzzfile.com/business/Paisano!s-Corporate-Office-703-865-6592", "quote": "Capital Restaurant Group, which also operates under the name Paisano's Corporate Office, is located in Chantilly, Virginia.", "allegation": false},
+   {"blank": "who", "text": "Fouad Qreitem is named as the sole principal on record and president, per a Bizapedia search listing.", "url": "https://www.bizapedia.com/va/capital-restaurant-group-inc.html", "quote": "Fouad Qreitem is the sole principal on record and serves as President.", "allegation": false},
+   {"blank": "did", "text": "Capital Restaurant Group, Inc. gave $11,000 in 3 gifts to 2 committees of Fairfax County politicians, 2021 to 2023, per state records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $11,000 in 3 gifts to 2 committees of politicians in Fairfax County, 2021 to 2023; its gifts to anyone else are not counted here.", "allegation": false},
+   {"blank": "did", "text": "Its largest recipient was Friends of Pat Herrity, a candidate committee that received $6,000 in two gifts from 2021 to 2022.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Pat Herrity (candidate committee): $6,000 in 2 gifts, 2021-07-14 to 2022-08-18", "allegation": false}
+  ],
+  "missing": {
+   "stake": "No page or state record ties it to a Fairfax County bill, contract, licence or rate; the opened pages are a directory listing, a business profile and court dockets.",
+   "money": "No parent, donors or non-gift spending found in the opened pages; the Buzzfile revenue figure is an estimate, not spending.",
+   "dispute": "The only opened lawsuit, Hollimon v. Capital Restaurant Group LLC (South Carolina, 2014), names the LLC; the Kingdom and Leviner cases are previews naming an LLC. None is shown to be this Inc.",
+   "other_side": "No opponents named in the opened pages.",
+   "own_case": "The only opened description of the business is a third-party restaurant directory, not a statement by the company."
+  }
+ }
+]}

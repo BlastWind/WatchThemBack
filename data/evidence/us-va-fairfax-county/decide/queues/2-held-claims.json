@@ -1,0 +1,43 @@
+{
+ "order": 2,
+ "title": "Claims held for you",
+ "about": "Each passed the quote check and the blind checker, but it may say that a named person or group did something criminal or improper, or it rests on a court docket that may be about another group of the same name. Anything left unanswered stays unpublished.",
+ "stack": true,
+ "items": [
+  {
+   "id": "ev_funder-c8d75e9ac3_18a7b25b",
+   "lines": [
+    {
+     "k": "About",
+     "v": "International Assocation of Firefighters, FirePAC Local 2068 (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Statter911 reported that IAFF Local 2068's president came out very strongly against Guy Morgan.",
+     "num": "dispute"
+    },
+    {
+     "k": "The quote",
+     "v": "Yesterday (Tuesday), the president of IAFF Local 2068, John Niemiec, came out very strongly against Guy Morgan",
+     "num": "Statter911 2016-06-01",
+     "url": "https://statter911.com/2016/06/01/union/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "publish",
+     "label": "Publish it",
+     "sub": "as worded, linked to its source"
+    },
+    {
+     "value": "drop",
+     "label": "Leave it out"
+    }
+   ]
+  }
+ ]
+}

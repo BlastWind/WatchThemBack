@@ -1,0 +1,28 @@
+{"entities": [
+{"id": "funder-7af029fcc0", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 1, "stands": "yes", "why": "No stake claim, so claim 1 is used. Nothing in the state record or the opened pages contradicts the total, the six gifts, or the Friends of Steve Descano gifts."}, "kind": "cause group", "industry": "public-safety-justice", "industry_why": "Filing alias 'Virginia Criminal Justice Reform' presents it as a criminal-justice issue group; no opened page describes its mission.", "missing": ["The group's own mission, leadership and funding; none of its own pages was opened", "Gifts to committees outside Fairfax County or to non-committees, which the record does not count", "The prosecutor's campaign response to the gifts; none was opened"]},
+{"id": "funder-5056ae115a", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "yes", "why": "", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 8, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "partly", "why": "Quoted from a Google Play listing whose developer is E&M Management, LLC, not the association; attribution to the association is not shown.", "allegation": false}
+], "main": {"n": 5, "stands": "yes", "why": "Looked for contrary evidence on the monthly meetings. The county page dated 2026-12-22 lists a Dec. 17, 2026 past meeting, consistent with monthly. Nothing disputes it."}, "kind": "association", "industry": "real-estate", "industry_why": "Political arm of NVBIA, a home-builders' association; home builders and their associations fall under Real estate.", "missing": ["NVBIA's own account of why it funds the PAC and of its meetings with county staff", "The PAC's other donors and its filings beyond the Fairfax county gift counts", "Red Virginia News's framing of the PAC's candidates and 'free enterprise' remark is opinion, with no response from NVBIA or the PAC"]},
+{"id": "funder-5597ef728e", "claims": [
+{"n": 1, "supported": "yes", "why": "", "allegation": false},
+{"n": 2, "supported": "yes", "why": "", "allegation": false},
+{"n": 3, "supported": "yes", "why": "", "allegation": false},
+{"n": 4, "supported": "partly", "why": "Quote shows the county recognizes SEIU Virginia 512, a local union, not COPE or the international union it is the PAC of.", "allegation": false},
+{"n": 5, "supported": "yes", "why": "", "allegation": false},
+{"n": 6, "supported": "yes", "why": "", "allegation": false},
+{"n": 7, "supported": "yes", "why": "", "allegation": false},
+{"n": 9, "supported": "partly", "why": "Quote says 'critics such as InfluenceWatch', an example, not a stated source; the sentence attributes the view to InfluenceWatch specifically.", "allegation": false},
+{"n": 10, "supported": "yes", "why": "", "allegation": false}
+], "main": {"n": 4, "stands": "yes", "why": "Looked for contrary evidence. The CBA excerpt recognizes SEIU VA 512; the seiuva.org page says the CBA was ratified in Oct 2025. A 2025 lawsuit over the election petition appears only as an unopened search preview."}, "kind": "union", "industry": "labour-unions", "industry_why": "PAC of the Service Employees International Union, a labour union; a union's PAC takes the union's industry.", "missing": ["Rival Fairfax Workers Coalition's lawsuit over SEIU's 2025 election petition (search preview only, not opened)", "SEIU's answer that COPE money is kept separate from dues, reported on the page but absent from the claims", "COPE's $13.0 million in transfers from affiliated committees, and its gifts outside Fairfax County"]}
+]}

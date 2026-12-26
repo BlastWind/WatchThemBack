@@ -1,0 +1,1148 @@
+{
+ "order": 7,
+ "title": "Optional: Hand check: 30 published claims",
+ "about": "A random sample (fixed seed) of the claims that passed. Open the page and say whether it supports the claim. The share you call wrong is the only measured error rate; nothing is changed if you leave these unanswered.",
+ "stack": true,
+ "items": [
+  {
+   "id": "hc_ev_funder-6433a3dfb4_b5d5c9c3",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Capital Restaurant Group Inc. (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Its largest recipient was Friends of Pat Herrity, a candidate committee that received $6,000 in two gifts from 2021 to 2022.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Friends of Pat Herrity (candidate committee): $6,000 in 2 gifts, 2021-07-14 to 2022-08-18",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-0ab5e0b422_68277c42",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Intelligent Business Platforms, LLC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Intelligent Business Platforms, LLC gave $20,000 to Puneet for Dranesville Supervisor, a candidate committee, on October 26, 2023.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Puneet for Dranesville Supervisor (candidate committee): $20,000 in 1 gift, 2023-10-26 to 2023-10-26",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-db073c96de_c7f1aec2",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Boome Technologies, LLC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Boome Technologies, LLC gave $10,001 in one gift to a Fairfax County politician's committee in 2023, per state records.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "Gave $10,001 in 1 gift to 1 committees of politicians in Fairfax County, 2023 to 2023; its gifts to anyone else are not counted here.",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-c8d75e9ac3_1041a112",
+   "lines": [
+    {
+     "k": "About",
+     "v": "International Assocation of Firefighters, FirePAC Local 2068 (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "FirePAC Local 2068 gave $10,000 in four gifts from April to November 2023 to Friends of Walter Alcorn, a candidate committee, state records show.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Friends of Walter Alcorn (candidate committee): $10,000 in 4 gifts, 2023-04-07 to 2023-11-02",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-c38e78f5b4_259cf333",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Amerikor Investment Group LLC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Amerikor Investment Group LLC is a Maryland-based company, according to a January 2015 Annandale Today article.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "Amerikor Investment Group, the Maryland-based company that",
+     "num": "Annandale Today 2015-01-29",
+     "url": "https://annandaletoday.com/redevelopment-under-consideration-for_28/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-b1f4e58a12_b8954359",
+   "lines": [
+    {
+     "k": "About",
+     "v": "The Anderson Company LLC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Anderson Company LLC is a large excavation contractor, according to its own careers page from 2019.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "The Anderson Company, LLC is a large excavation contractor who is seeking qualified employees and accepting applications for the positions below.",
+     "num": "The Anderson Company 2019-04-03",
+     "url": "https://www.theanderco.com/careers/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-f1a9f17bb5_de4bb3be",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Baltimore Washington Construction & Public Employees Laborers PAC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Red Virginia News reports that the Baltimore Washington Construction & Public Employees Laborers PAC is Maryland-based and operates from Camp Springs.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "The donation supports activities for Virginia candidates through the Maryland-based PAC, which maintains its operations from Camp Springs.",
+     "num": "Red Virginia News 2026-07-15",
+     "url": "https://redvirginianews.com/news/maryland-laborers-union-check-off-fund-donates-20000-to-virginia-pac"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-c38e78f5b4_0c64439d",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Amerikor Investment Group LLC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Amerikor Investment Group gave $12,000 in two gifts to two Fairfax County committees of politicians between 2020 and 2025.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "Gave $12,000 in 2 gifts to 2 committees of politicians in Fairfax County, 2020 to 2025; its gifts to anyone else are not counted here.",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-5056ae115a_2279610b",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Northern Virginia Build PAC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Northern Virginia Building Industry Association (NVBIA) is a membership group for the home building industry.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "Becoming a member of the Northern Virginia Building Industry Association is money well spent. Many changes are happening within the home building industry today",
+     "num": "Northern Virginia Building Industry Association ",
+     "url": "https://www.nvbia.com/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-756132b925_6affcdce",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Building a Remarkable Virginia PAC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Building a Remarkable Virginia PAC says it aims to ensure the industry has a voice in the policy and legislative process.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "The Building a Remarkable Virginia PAC aims to ensure the industry has a voice in the policy and legislative process.",
+     "num": "buildingaremarkablevirginiapac.org ",
+     "url": "https://buildingaremarkablevirginiapac.org/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-30d47b0a92_e69c39fa",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Humming Birds Consulting, LLC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Humming Birds Consulting LLC gave $10,000 in one gift on 2023-09-29 to Puneet for Dranesville Supervisor, a candidate committee.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Puneet for Dranesville Supervisor (candidate committee): $10,000 in 1 gift, 2023-09-29 to 2023-09-29",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-5056ae115a_cdda1e7c",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Northern Virginia Build PAC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Red Virginia News reports that the Northern Virginia Building Industry Association is the primary contributor to NoVa Build PAC, citing campaign finance records.",
+     "num": "money"
+    },
+    {
+     "k": "The quote",
+     "v": "NVBIA serves as the primary contributor to the PAC according to available campaign finance records.",
+     "num": "Red Virginia News 2026-10-20",
+     "url": "https://redvirginianews.com/news/nvbia-donates-nearly-19000-to-nova-build-pac-supporting-virginia-candidates"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-5056ae115a_222d00eb",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Northern Virginia Build PAC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "The Northern Virginia Build PAC gave $27,750 in 17 gifts to seven committees of politicians in Fairfax County, 2020 to 2026.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "Gave $27,750 in 17 gifts to 7 committees of politicians in Fairfax County, 2020 to 2026; its gifts to anyone else are not counted here.",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-c376f540e8_41a9c949",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Chunyun 1000 Limited (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Chunyun 1000 Limited gave $20,000 to Friends of Jeff McKay, a candidate committee, on April 24, 2023.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Friends of Jeff McKay. (candidate committee): $20,000 in 1 gift, 2023-04-24 to 2023-04-24",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-3a4e3000ab_bc5f6d86",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Mezeh Mediterianean Grill (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "A 2021 Whatnow article says Mezeh is not a franchise, and its original owners personally supervise every location.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "they are not a franchise. Every Mezeh is personally supervised by the original owners to ensure that every single location meets the core Mezeh vision.",
+     "num": "Whatnow 2021-09-28",
+     "url": "https://whatnow.com/new-york/restaurants/mezeh-mediterranean-grill-makes-its-way-to-columbus-circle/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-743eacc9e9_92072bb9",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Associated Builders & Contractors (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "The chapter says it supports the merit shop philosophy and will speak for its members to state and local legislators.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "we support the merit shop philosophy and will be the voice of our members when meeting with state and local legislators",
+     "num": "ABC Virginia 2022-12-21",
+     "url": "https://abcva.org/about-us"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-98a5fcc3e2_db59d4d7",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Baileys Star LLC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Baileys Star LLC gave $13,000 in two gifts to Friends of Pat Herrity, a candidate committee, from June 2023 to May 2024.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Friends of Pat Herrity (candidate committee): $13,000 in 2 gifts, 2023-06-20 to 2024-05-08",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-3bf61fd4e2_da08a7de",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Tysons West Assemblage LLC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Tysons West Assemblage LLC gave $10,000 to Friends of Jeff McKay, a candidate committee, on November 7, 2023.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Friends of Jeff McKay. (candidate committee): $10,000 in 1 gift, 2023-11-07 to 2023-11-07",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-4a8ac4587e_53388328",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Mid-Atlantic Pipe Trades Association (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Its homepage says it runs a three-tier market share recovery program through organizing, marketing and legislative channels.",
+     "num": "own_case"
+    },
+    {
+     "k": "The quote",
+     "v": "We have developed a three-tier market share recovery program through organizing, marketing and legislative channels.",
+     "num": "Mid-Atlantic Pipe Trades Association ",
+     "url": "http://www.midatlanticpipetrades.org/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-189da26d05_4876e24e",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Ikhlas Enterprises (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Ikhlas Enterprises gave $10,000 in one gift on 2023-10-11 to Puneet for Dranesville Supervisor, a candidate committee.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Puneet for Dranesville Supervisor (candidate committee): $10,000 in 1 gift, 2023-10-11 to 2023-10-11",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-a5533cbcd7_f3941925",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Northern Virginia Realtors Political Action Committee (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Its largest recorded recipient was Friends of Jeff McKay, a candidate committee, which received $20,000 in six gifts from 2021 to 2026.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Friends of Jeff McKay. (candidate committee): $20,000 in 6 gifts, 2021-09-27 to 2026-05-13",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-f1a9f17bb5_c19d8301",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Baltimore Washington Construction & Public Employees Laborers PAC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Red Virginia News reports that the Laborers District Council Check-Off Fund gave the PAC $20,000 on June 4, 2026.",
+     "num": "money"
+    },
+    {
+     "k": "The quote",
+     "v": "The Laborers District Council Check-Off Fund contributed $20,000 to the Baltimore Washington Construction & Public Employees Laborers PAC on June 4, 2026.",
+     "num": "Red Virginia News 2026-07-15",
+     "url": "https://redvirginianews.com/news/maryland-laborers-union-check-off-fund-donates-20000-to-virginia-pac"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-683d80332d_ac474dbd",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Fairfax Memorial Funeral Home (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Its largest recipient was James Walkinshaw's candidate committee, which received $7,000 in four gifts from 2021 to 2025, according to state records.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To James Walkinshaw for Braddock Supervisor (candidate committee): $7,000 in 4 gifts, 2021-09-30 to 2025-05-02",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-5056ae115a_df317cfd",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Northern Virginia Build PAC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Red Virginia News reports that the association gave NoVa Build PAC $18,929.41 on August 26, 2026.",
+     "num": "money"
+    },
+    {
+     "k": "The quote",
+     "v": "The Northern Virginia Building Industry Association made a donation of $18,929.41 to NoVa Build PAC on August 26, 2026.",
+     "num": "Red Virginia News 2026-10-20",
+     "url": "https://redvirginianews.com/news/nvbia-donates-nearly-19000-to-nova-build-pac-supporting-virginia-candidates"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-6b3a495e0e_55d9a0a1",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Fairfax Commonsense PAC (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "It gave $15,000 on 2023-03-10 to Stacey Kincaid for Sheriff, a candidate committee.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Stacey Kincaid for Sheriff (candidate committee): $15,000 in 1 gift, 2023-03-10 to 2023-03-10",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-7554fbbeb5_4662f004",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Pruitt Corporation (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Pruitt Corporation calls itself a Class A general contractor offering turnkey construction solutions.",
+     "num": "who"
+    },
+    {
+     "k": "The quote",
+     "v": "As a Class A General Contractor, The Pruitt Corporation provides responsive, responsible and collaborative turnkey solutions",
+     "num": "pruittcorp.com ",
+     "url": "https://pruittcorp.com/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-5597ef728e_3a92e264",
+   "lines": [
+    {
+     "k": "About",
+     "v": "SEIU COPE (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "SEIU says COPE is a voluntary fund that members use to support candidates, voter turnout and legislation.",
+     "num": "money"
+    },
+    {
+     "k": "The quote",
+     "v": "SEIU describes COPE as a voluntary fund members use to support candidates, voter turnout and legislation for better wages, benefits and the right to organize.",
+     "num": "SEIU COPE (Service Employees International Union Committee on Political Education) 2026-12-20",
+     "url": "https://polling-desk.com/es/campaign-money/c00004036"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-5760101d06_193a4e48",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Salsas Mexican Grill (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Salsas Mexican Grill gave $9,800 to Puneet for Dranesville Supervisor, a candidate committee, on 2023-10-02, according to Virginia's campaign finance record.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Puneet for Dranesville Supervisor (candidate committee): $9,800 in 1 gift, 2023-10-02 to 2023-10-02",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-76e132b584_ef47bf68",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Heartland Consulting (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Heartland Consulting gave $15,000 in two gifts to Puneet for Dranesville Supervisor, a candidate committee, from October 30 to November 4, 2023.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Puneet for Dranesville Supervisor (candidate committee): $15,000 in 2 gifts, 2023-10-30 to 2023-11-04",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  },
+  {
+   "id": "hc_ev_funder-9d845f68fe_e035362e",
+   "lines": [
+    {
+     "k": "About",
+     "v": "Merrifield Apartments Company II (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "The claim",
+     "v": "Merrifield Apartments Company II gave $15,000 in three gifts to Friends of Jeff McKay, a candidate committee, from 2022 to 2025.",
+     "num": "did"
+    },
+    {
+     "k": "The quote",
+     "v": "To Friends of Jeff McKay. (candidate committee): $15,000 in 3 gifts, 2022-10-11 to 2025-09-11",
+     "num": "apps.elections.virginia.gov ",
+     "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/"
+    },
+    {
+     "k": "The checker",
+     "v": "supported"
+    }
+   ],
+   "options": [
+    {
+     "value": "right",
+     "label": "Right"
+    },
+    {
+     "value": "partly",
+     "label": "Partly"
+    },
+    {
+     "value": "wrong",
+     "label": "Wrong"
+    }
+   ]
+  }
+ ]
+}

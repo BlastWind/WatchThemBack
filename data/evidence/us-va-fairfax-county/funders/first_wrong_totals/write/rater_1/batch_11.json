@@ -1,0 +1,36 @@
+{"entities": [
+{"id": "funder-756132b925", "kind": "association", "industry": "real-estate",
+ "claims": [
+  {"blank": "did", "text": "The state's record shows the PAC gave $405,900 in 23 gifts to 19 committees from 2023 to 2025.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $405,900 in 23 gifts to 19 committees, 2023 to 2025, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recorded recipient was Surovell for State Senate, which got $120,000 in three gifts from October 2023 to May 2025.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Surovell for State Senate (candidate committee): $120,000 in 3 gifts, 2023-10-23 to 2025-05-15", "allegation": false},
+  {"blank": "who", "text": "Building a Remarkable Virginia PAC describes itself as a nonpartisan coalition that supports political causes and candidates.", "url": "https://buildingaremarkablevirginiapac.org/", "quote": "It is a nonpartisan coalition designed to support political causes and candidates that understand the positive impact the industry has on", "allegation": false},
+  {"blank": "money", "text": "Patch reported in November 2023 that the PAC was formed on Sept. 22 with $244,500 in donations, $129,500 of them from the developer's own employees, associates and entities.", "url": "https://patch.com/virginia/reston/250k-donated-casino-developer-pac-candidates-other-pacs", "quote": "The developer formed the Building a Remarkable Virginia PAC on Sept. 22 with $ 244,500 in donations, including $129,500 from its own employees, associates, and entities.", "allegation": false}
+ ],
+ "missing": {"stake": "No opened page or state record ties the PAC to a county bill, project or rate; the only stake leads are search previews about state legislation, so nothing is claimed.", "dispute": "No lawsuit, investigation or public fight involving the PAC appears in an opened page or the state's record.", "other_side": "No opponent of the PAC appears in an opened page or the state's record.", "own_case": "Left out to stay within the ten-claim limit; the group's own words exist only in a search preview."},
+ "followups": [
+  {"blank": "stake", "query": "Building a Remarkable Virginia PAC Fairfax County position", "why": "stake blank is empty; need what the PAC wants from Fairfax County government"}
+ ]
+},
+{"id": "funder-a6e902aabf", "kind": "business", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "The state's record shows Saboo Homescapes LLC gave $10,000 in two 2023 gifts, $5,000 each, to two candidate committees.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $10,000 in 2 gifts to 2 committees, 2023 to 2023, every committee type.", "allegation": false},
+  {"blank": "who", "text": "The Virginia Public Access Project lists Saboo Homescapes LLC as a garden center, nursery and landscape business in Vienna, VA.", "url": "https://www.vpap.org/donors/464756-saboo-homescapes-llc/?party=dem", "quote": "Industry: Garden Centers/Nurseries/Landscape Location: Vienna, VA", "allegation": false}
+ ],
+ "missing": {"money": "No opened page or state record shows who pays for the business.", "stake": "No opened page or state record ties the business to a county bill, project, licence or rate.", "dispute": "No lawsuit, investigation or public fight involving the business appears in the evidence.", "other_side": "No opponent of the business appears in the evidence.", "own_case": "The business has no opened page or spokesperson statement in the evidence."},
+ "followups": [
+  {"blank": "stake", "query": "Saboo Homescapes LLC Fairfax County project or development", "why": "stake blank is empty; the industry is also unclear, and a project would show what the business does in the county"}
+ ]
+},
+{"id": "funder-c8d75e9ac3", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "stake", "text": "Local 2068 says it fights to get Fairfax firefighters with occupational illnesses the coverage and benefits they deserve.", "url": "https://www.local2068.org/", "quote": "From fighting to ensure members battling occupational illnesses receive the coverage and benefits they deserve", "allegation": false},
+  {"blank": "who", "text": "IAFF Local 2068 is the union of Fairfax County professional firefighters, paramedics and 911 dispatchers, per its own page.", "url": "https://www.local2068.org/", "quote": "Fairfax County Professional Firefighters, Paramedics & 911 Dispatchers", "allegation": false},
+  {"blank": "did", "text": "The state's record shows FirePAC Local 2068 gave $10,000 in four 2023 gifts, all to Friends of Walter Alcorn, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Walter Alcorn (candidate committee): $10,000 in 4 gifts, 2023-04-07 to 2023-11-02", "allegation": false},
+  {"blank": "own_case", "text": "The union says it supports research that strengthens the health, safety and readiness of firefighters who serve Fairfax County.", "url": "https://www.local2068.org/", "quote": "We are proud to support research that strengthens the health, safety, and readiness of those who serve Fairfax County every day.", "allegation": false}
+ ],
+ "missing": {"money": "No opened page or state record shows what pays for the local; its parent is named only in a search preview.", "dispute": "The only fights in the evidence are search previews about other matters, so none is claimed.", "other_side": "No opponent of the local appears in an opened page or the state's record."},
+ "followups": [
+  {"blank": "dispute", "query": "IAFF Local 2068 Fairfax County contract dispute", "why": "dispute blank is empty; a 2022 FFXnow preview on bargaining is only a lead"}
+ ]
+}
+]}

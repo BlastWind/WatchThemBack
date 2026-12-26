@@ -145,7 +145,7 @@ Answers to `playbook/QUESTIONNAIRE.md`. Every item was checked on 2026-12-25 unl
 
 ## Step 4: What have we built?
 
-Stages 3 to 6 and 8, 2026-12-25. Donors have no industry, spending is not sorted, donors' names have not been checked for doubles, and there is no news or picture (stages 7, 9 and 10).
+Stages 3 to 9, 2026-12-25. There is no news or picture (stage 10).
 
 | Loaded | Years | Count | Checked against |
 | --- | --- | --- | --- |
@@ -155,6 +155,8 @@ Stages 3 to 6 and 8, 2026-12-25. Donors have no industry, spending is not sorted
 | Elections | November 2019 to March 2026 | 24 seats, 112 people | The results PDFs, and the state's file for the three shared offices in 2023 |
 | Gifts | January 2020 to December 2026 | 16,832, $7,100,580, to 114 committees of 103 people | The total each report states: 1,191 reports, no difference |
 | Payments | the same | 15,702, $8,413,089 | The same 1,191 reports, no difference |
+| Donors' industries, our own work | the same | 81.2% of the dollars from organisations and committees | Two raters and an opened page, or a rule: `data/money/us-va-fairfax-county/METHOD.md` |
+| What spending was for, our own work | the same | 92.9% of the dollars | Two raters; 95 of 100 known answers right |
 
 Not loaded: School Board votes, soil and water directors' votes, committees, ballot questions, the text in the board packages, budget requests, the June 2019 primary.
 

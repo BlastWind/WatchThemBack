@@ -1,0 +1,51 @@
+{"entities": [
+{"id": "funder-189da26d05", "kind": "unclear", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "Ikhlas Enterprises gave $10,000 to the committee Puneet for Dranesville Supervisor on October 11, 2023, according to the state's record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Puneet for Dranesville Supervisor (candidate committee): $10,000 in 1 gift, 2023-10-11 to 2023-10-11", "allegation": false}
+ ],
+ "missing": {
+  "who": "No page was opened; the only mentions are search previews of namesakes in other countries, plus an unconfirmed business-directory listing.",
+  "money": "No page or state record shows who funds or owns this group.",
+  "stake": "No page or state record ties this group to a Fairfax County bill, licence, rate, tax or project.",
+  "dispute": "No lawsuit, investigation or public fight was found for this group.",
+  "other_side": "No opponent of this group was found in the evidence.",
+  "own_case": "No statement by this group or its spokesperson was found in the evidence."
+ },
+ "followups": [
+  {"blank": "who", "query": "Ikhlas Enterprises LLC Virginia owner", "why": "The who blank is empty; a D&B listing for IKHLAS Enterprises LLC may be this Virginia funder."}
+ ]
+},
+{"id": "funder-30d47b0a92", "kind": "business", "industry": "technology-media",
+ "claims": [
+  {"blank": "who", "text": "Humming Birds Consulting LLC is a federally registered firm in McLean, Virginia, whose registered main business code is custom computer programming.", "url": "https://www.highergov.com/awardee/humming-birds-consulting-llc-12435282/", "quote": "Humming Birds Consulting is federally registered (UEI UNY2WF6LMMF8; CAGE 7LWP6). It is headquartered in Mc Lean, VA. Its primary registered NAICS is 541511: Custom Computer Programming Services.", "allegation": false},
+  {"blank": "did", "text": "Humming Birds Consulting LLC gave $10,000 to the committee Puneet for Dranesville Supervisor on September 29, 2023, according to the state's record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Puneet for Dranesville Supervisor (candidate committee): $10,000 in 1 gift, 2023-09-29 to 2023-09-29", "allegation": false}
+ ],
+ "missing": {
+  "money": "No page or state record shows who funds or owns this firm.",
+  "stake": "No page or state record ties this firm to a Fairfax County bill, licence, rate, tax or project.",
+  "dispute": "No lawsuit, investigation or public fight was found for this firm.",
+  "other_side": "No opponent of this firm was found in the evidence.",
+  "own_case": "No statement by this firm or its spokesperson was found; the opened page is federal registration data."
+ },
+ "followups": [
+  {"blank": "who", "query": "HummingBirds Consulting LLC McLean Virginia owner", "why": "The who blank lacks an owner; a LinkedIn preview of HummingBirds Consulting LLC may be a namesake or this firm."}
+ ]
+},
+{"id": "funder-5d196cbb9a", "kind": "business", "industry": "real-estate",
+ "claims": [
+  {"blank": "who", "text": "A 2016 Northern Virginia corporate giving publication describes Comstock as a Reston-based company that has been selling homes.", "url": "https://www.cfnova.org/images/goodbusiness/GoodBusiness_Winter2016.pdf", "quote": "has been selling homes and creating large", "allegation": false},
+  {"blank": "stake", "text": "A November 2026 FFXnow preview says Comstock will contribute about $1.3 million to the county for its planned Wiehle Avenue redesign.", "url": "https://www.ffxnow.com/2026/11/24/redevelopment-plan-for-south-side-of-wiehle-metro-station-wins-praise/", "quote": "Comstock will contribute approximately $1.3 million to the county for its planned Wiehle Avenue redesign", "allegation": false},
+  {"blank": "did", "text": "Comstock Development Services LC gave $32,500 in three gifts to committees from 2020 to 2023, according to the state's record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $32,500 in 3 gifts to 3 committees, 2020 to 2023, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Comstock Development Services LC gave $12,500 to Main Street Virginia Political Action Committee on October 19, 2020, its largest gift, according to the state's record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Main Street Virginia Political Action Committee (PAC committee): $12,500 in 1 gift, 2020-10-19 to 2020-10-19", "allegation": false}
+ ],
+ "missing": {
+  "money": "No page or state record shows who owns or funds this company.",
+  "dispute": "Herndon lawsuit previews name only 'Comstock' and do not confirm this company is the defendant.",
+  "other_side": "No opponent of this company was found in the evidence.",
+  "own_case": "No statement by this company or its spokesperson was found; the opened page is a 2016 publication about it."
+ },
+ "followups": [
+  {"blank": "dispute", "query": "Herndon Comstock downtown site lawsuit summary judgment defendant", "why": "The dispute blank is empty; Herndon lawsuit previews say only Comstock, so the defendant entity must be confirmed."}
+ ]
+}
+]}

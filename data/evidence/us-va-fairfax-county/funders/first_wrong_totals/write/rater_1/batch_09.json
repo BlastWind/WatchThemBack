@@ -1,0 +1,28 @@
+{"entities": [
+{"id": "funder-4a8ac4587e", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "who", "text": "The Mid-Atlantic Pipe Trades Association says it is an affiliate of the United Association of Plumbers, Steamfitter, Welders and HVAC Techs, made up of local unions in Maryland, D.C., Delaware and Virginia.", "url": "http://www.midatlanticpipetrades.org/about", "quote": "We are an affiliate of the United Association of Plumbers, Steamfitter, Welders, and HVAC Techs and is made up of Local Unions representing Maryland, D.C., Delaware, and Virginia.", "allegation": false},
+  {"blank": "money", "text": "The association's own about page lists its member locals, which include Plumbers Local 5 and Plumbers and Steamfitters Local 10.", "url": "http://www.midatlanticpipetrades.org/about", "quote": "Our member locals include Plumbers Local 5, Plumbers and Steamfitters Local 10, Plumbers and Pipefitters Local 110, Plumbers and Pipefitters Local 74,", "allegation": false},
+  {"blank": "did", "text": "The state's record shows the association gave $56,750 in 92 gifts to 40 committees from 2020 to 2026.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $56,750 in 92 gifts to 40 committees, 2020 to 2026, every committee type.", "allegation": false}
+ ],
+ "missing": {"stake": "The about page describes its work but names no Fairfax County bill, licence, rate or tax that it stands to gain or lose.", "dispute": "No lawsuit, investigation or settlement appears in the evidence.", "other_side": "No opponent of the association is named in the evidence.", "own_case": "The about page describes its work but states no argument on a county issue."},
+ "followups": [{"blank": "stake", "query": "Mid-Atlantic Pipe Trades Association Virginia Fairfax County legislation position", "why": "stake blank is empty; its legislative page may name Virginia or county measures it backs."}]
+},
+{"id": "funder-6433a3dfb4", "kind": "business", "industry": "retail-hospitality",
+ "claims": [
+  {"blank": "who", "text": "Capital Restaurant Group, Inc. lists Fouad Qreitem as its sole principal on record and president, according to a business-registry search preview.", "url": "https://www.bizapedia.com/va/capital-restaurant-group-inc.html", "quote": "Fouad Qreitem is the sole principal on record and serves as President.", "allegation": false},
+  {"blank": "who", "text": "A 2025 video post describes Fouad Qreitem as owner of Capital Restaurant Group and Paisano's Pizza.", "url": "https://www.facebook.com/MasonSupAndres/videos/hear-from-fouad-qreitem-owner-of-paisanos-pizza-and-capital-restaurant-group-on-/734595589599689/", "quote": "Hear from Fouad Qreitem, owner of Paisano’s Pizza and Capital Restaurant Group, on Reimagine Mason!", "allegation": false},
+  {"blank": "did", "text": "The state's record shows Capital Restaurant Group Inc. gave $21,000 in 4 gifts to 3 committees from 2021 to 2023.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $21,000 in 4 gifts to 3 committees, 2021 to 2023, every committee type.", "allegation": false},
+  {"blank": "did", "text": "The state's record shows it gave $10,000 to Fairfax Commonsense PAC on May 19, 2021, its largest recipient in the record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Fairfax Commonsense PAC (PAC committee): $10,000 in 1 gift, 2021-05-19 to 2021-05-19", "allegation": false}
+ ],
+ "missing": {"stake": "No permit, licence, contract or county bill tied to this company appears in the evidence; the permit pages named are for other businesses.", "money": "No page names a parent, donors or other revenue for this company.", "dispute": "Only search previews mention lawsuits against a Capital Restaurant Group LLC; none ties them to this Inc. or shows an outcome.", "other_side": "No opponent of the company is named in the evidence.", "own_case": "No page of the company's own was opened, so no argument of its own is available."},
+ "followups": [{"blank": "dispute", "query": "Kingdom Restaurants Capital Restaurant Group asset purchase lawsuit outcome", "why": "dispute blank is empty; a 2024 suit names Capital Restaurant Group, LLC, which may or may not be this Inc.; need its outcome."}]
+},
+{"id": "funder-db073c96de", "kind": "business", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "The state's record shows Boome Technologies, LLC gave $10,001 in one gift, on October 10, 2023, to Puneet for Dranesville Supervisor, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Puneet for Dranesville Supervisor (candidate committee): $10,001 in 1 gift, 2023-10-10 to 2023-10-10", "allegation": false}
+ ],
+ "missing": {"who": "Only search previews name this LLC; none opened says what it does or who owns it.", "stake": "No county contract, bill, licence or rate tied to this LLC appears in the evidence; the Iron Bow contract preview concerns a different company.", "money": "No page names its owners, parent or donors.", "dispute": "No lawsuit, investigation or settlement appears in the evidence.", "other_side": "No opponent is named in the evidence.", "own_case": "No page of the company's own was opened."},
+ "followups": [{"blank": "who", "query": "Boome Technologies LLC Virginia registered agent business owner", "why": "who blank is empty; a state business record would name its business and owner, which would also settle the industry."}]
+}
+]}

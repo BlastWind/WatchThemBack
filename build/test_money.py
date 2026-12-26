@@ -11,6 +11,7 @@ import government as G, names as L, build_money as B  # noqa: E402
 plan = B.merge_plan([("a", "b", "same (user)"), ("b", "c", "same (user)"), ("x", "gone", "same (user)")], [],
                     {"a": 5.0, "b": 50.0, "c": 1.0, "x": 9.0})
 assert plan == {"a": ("b", "same (user)"), "c": ("b", "same (user)")}, plan  # "gone" is not in this build: skipped
+assert B.merge_plan([("a", "gone", "same"), ("gone", "b", "same")], [], {"a": 5.0, "b": 9.0}) == {"a": ("b", "same")}  # it still links two that are
 assert B.merge_plan([("a", "b", "same")], [], {"a": 3.0, "b": 3.0}) == {"b": ("a", "same")}  # tie: smaller id kept
 try:
     B.merge_plan([("a", "b", "same"), ("b", "c", "same")], [("a", "c", "different")], {"a": 1.0, "b": 1.0, "c": 1.0})
@@ -196,9 +197,12 @@ print("money checks passed:", len(money), "politician files,", len(list((B.PAGE 
 with tempfile.TemporaryDirectory() as tmp:
     reg = Path(tmp) / "ids.csv"
     one = {("i", "jane doe", "22301"): [{"date": "2025-03-01"}]}
-    first = B.assign_ids(one, one, reg)
+    first = B.assign_ids(one, one, reg, {})
     both = {**one, ("i", "jane doe", "23220"): [{"date": "2024-01-01"}]}
-    second = B.assign_ids(both, None, reg)
+    second = B.assign_ids(both, None, reg, {})
     assert second[("i", "jane doe", "22301")] == first[("i", "jane doe", "22301")] and first[("i", "jane doe", "22301")].endswith("-1")
     assert second[("i", "jane doe", "23220")].endswith("-2")
+    # Another government's register is asked first, so one id is one person in all of them; a person new to both takes a number neither has used.
+    third = B.assign_ids(both, both, Path(tmp) / "new.csv", {("jane doe", "23220"): first[("i", "jane doe", "22301")]})
+    assert third[("i", "jane doe", "23220")].endswith("-1") and third[("i", "jane doe", "22301")].endswith("-2")
 print("id register check passed")

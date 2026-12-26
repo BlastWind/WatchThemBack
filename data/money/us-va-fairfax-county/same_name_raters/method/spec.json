@@ -1,0 +1,30 @@
+{
+ "name": "us-va-fairfax-county same-name people 2026-12-25",
+ "input": "data/money/us-va-fairfax-county/same_name_raters/pairs.csv",
+ "id": "pair",
+ "show": [
+  "name_a",
+  "total_a",
+  "name_b",
+  "total_b",
+  "why_listed"
+ ],
+ "prompt": "data/money/us-va-fairfax-county/same_name_raters/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 4,
+ "fields": {
+  "decision": [
+   "same",
+   "different"
+  ]
+ },
+ "agree_on": [
+  "decision"
+ ],
+ "free": [
+  "reason"
+ ],
+ "out": "data/money/us-va-fairfax-county/same_name_raters",
+ "known": "data/money/us-va-fairfax-county/same_name_raters/known.csv",
+ "tools": "Read,Write"
+}

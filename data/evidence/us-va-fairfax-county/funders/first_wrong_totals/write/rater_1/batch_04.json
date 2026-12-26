@@ -1,0 +1,53 @@
+{"entities": [
+{"id": "funder-7554fbbeb5", "kind": "business", "industry": "construction",
+ "claims": [
+  {"blank": "who", "text": "Its website describes The Pruitt Corporation as a Class A general contractor.", "url": "https://pruittcorp.com/", "quote": "As a Class A General Contractor, The Pruitt Corporation provides responsive, responsible and collaborative turnkey solutions", "allegation": false},
+  {"blank": "who", "text": "Its website says Cecil Pruitt, Jr. founded the company, which it says was the first industrial developer to break ground in Chantilly, Virginia.", "url": "https://pruittcorp.com/", "quote": "Founded by Cecil Pruitt, Jr. the Pruitt Corporation was the first industrial developer to break ground in now flourishing Chantilly, Virginia", "allegation": false},
+  {"blank": "did", "text": "The Pruitt Corporation gave $25,000 in one gift to Friends of Pat Herrity, a candidate committee, on May 25, 2023, according to the state's record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Pat Herrity (candidate committee): $25,000 in 1 gift, 2023-05-25 to 2023-05-25", "allegation": false},
+  {"blank": "own_case", "text": "The Pruitt Corporation says its property management services are meant to maximize ownership value and increase tenant retention.", "url": "https://pruittcorp.com/", "quote": "Property Management Services are tailored to provide proactive, individualized service intended to maximize ownership value and increase tenant retention.", "allegation": false}
+ ],
+ "missing": {
+  "stake": "No opened page or state record ties it to a county bill, licence, rate, tax or project; the 2025 data-center site sale is only an unopened search preview.",
+  "money": "No page names its owners, parent or donors beyond its founder.",
+  "dispute": "No lawsuit or public fight appears on an opened page; the 1998 Georgia case is a search preview that is probably a namesake.",
+  "other_side": "No opponent or critic is named in the evidence."
+ },
+ "followups": [
+  {"blank": "dispute", "query": "Pruitt Corporation Virginia lawsuit Chantilly", "why": "dispute blank is empty; the 1998 Georgia case preview is probably a namesake and no Virginia case was found."}
+ ]
+},
+{"id": "funder-76e132b584", "kind": "business", "industry": "defense-contracting",
+ "claims": [
+  {"blank": "who", "text": "Its website says Heartland Consulting delivers IT, management consulting and program support to U.S. federal agencies.", "url": "https://heartlandconsulting.com/", "quote": "Heartland Consulting delivers mission-critical IT, management consulting, and program support to U.S. federal agencies.", "allegation": false},
+  {"blank": "did", "text": "Heartland Consulting gave $25,000 in three gifts to two committees in 2023, according to the state's campaign finance record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $25,000 in 3 gifts to 2 committees, 2023 to 2023, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Heartland Consulting's largest recorded recipient was Puneet for Dranesville Supervisor, a candidate committee, which received $15,000 in two gifts from October 30 to November 4, 2023.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Puneet for Dranesville Supervisor (candidate committee): $15,000 in 2 gifts, 2023-10-30 to 2023-11-04", "allegation": false}
+ ],
+ "missing": {
+  "stake": "No opened page or state record ties it to a county bill, licence, rate, tax or project; its business is described only in search previews.",
+  "money": "No page names its owners, parent or donors.",
+  "dispute": "No opened page shows a lawsuit or public fight; a GAO bid-protest preview names a McLean, Virginia Heartland Consulting, not yet confirmed as this group.",
+  "other_side": "No opponent or critic is named in the evidence.",
+  "own_case": "No opened page states its case; only search previews describe it, and those are used under who."
+ },
+ "followups": [
+  {"blank": "dispute", "query": "Heartland Consulting McLean Virginia GAO protest", "why": "dispute blank is empty; the GAO bid-protest preview may be this group and needs a checked source."}
+ ]
+},
+{"id": "funder-f1a9f17bb5", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "The Baltimore Washington Construction & Public Employees Laborers PAC gave $817,000 in 149 gifts to 55 committees from 2020 to 2026, according to the state's campaign finance record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $817,000 in 149 gifts to 55 committees, 2020 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "One of its largest recorded recipients was Friends Of Don Scott, a candidate committee, which received $85,000 in three gifts from 2022 to 2025.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends Of Don Scott (candidate committee): $85,000 in 3 gifts, 2022-09-01 to 2025-01-07", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page describes this PAC; the Laborers' council named in an unchecked note appears only in 2018 and other search previews, not tied to this PAC.",
+  "money": "No opened page names its parent, members or donors; the parent in the unchecked note is not yet tied to this PAC.",
+  "stake": "No opened page or state record ties it to a Fairfax County bill, licence, rate or project; the Silver Line statement preview concerns the district council, not this PAC.",
+  "dispute": "No opened page shows a case; a 2024 case preview names a different council, the Philadelphia-Baltimore-Washington Laborers' District Council.",
+  "other_side": "No opponent or critic is named in the evidence.",
+  "own_case": "No opened page states its case; only search previews mention the council, not this PAC."
+ },
+ "followups": [
+  {"blank": "money", "query": "Baltimore Washington Laborers District Council Virginia PAC", "why": "money and who blanks are empty; the council is named only in an unchecked note and 2018 previews, not tied to this PAC."}
+ ]
+}
+]}

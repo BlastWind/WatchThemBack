@@ -1,0 +1,51 @@
+{"entities": [
+{"id": "funder-98a5fcc3e2", "kind": "business", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "Baileys Star LLC gave $15,500 in three gifts to two Fairfax County politicians' committees, 2023 to 2024, the state's record shows.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $15,500 in 3 gifts to 2 committees of politicians in Fairfax County, 2023 to 2024; its gifts to anyone else are not counted here.", "allegation": false},
+  {"blank": "did", "text": "Baileys Star LLC gave $13,000 in two gifts to Friends of Pat Herrity, a candidate committee, from June 2023 to May 2024.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Pat Herrity (candidate committee): $13,000 in 2 gifts, 2023-06-20 to 2024-05-08", "allegation": false}
+ ],
+ "missing": {
+  "who": "Only a name-match directory preview (Bizapedia) was seen; no opened page says what it is or who owns or runs it.",
+  "money": "No opened page reports who funds the LLC or what it spends besides gifts.",
+  "stake": "No opened page ties this LLC to a Fairfax County bill, project or approval; the Food Star plan amendment previews name other owners.",
+  "dispute": "The only lawsuit seen (GS Bailey's Project Owner, LLC) is a different name; no dispute is shown for this LLC.",
+  "other_side": "No opened page names opponents of this LLC.",
+  "own_case": "No opened page or statement by this LLC was found."
+ },
+ "followups": [
+  {"blank": "stake", "query": "Baileys Star LLC owner Food Star Bailey's Crossroads", "why": "Stake blank: no opened page ties this LLC to the Food Star site, whose 2023 county plan amendment is in the previews; check whether it owns the site."}
+ ]
+},
+{"id": "funder-3a4e3000ab", "kind": "business", "industry": "retail-hospitality",
+ "claims": [
+  {"blank": "who", "text": "A 2021 Whatnow article says Mezeh Mediterranean Grill, a chain, was founded in 2012 by Saleh Mohamadi and Steve Walker in Fairfax Station, Virginia.", "url": "https://whatnow.com/new-york/restaurants/mezeh-mediterranean-grill-makes-its-way-to-columbus-circle/", "quote": "Mezeh Mediterranean Grill was founded by Saleh Mohamadi and Steve Walker in 2012, in Fairfax Station, Virginia.", "allegation": false},
+  {"blank": "who", "text": "A 2021 Whatnow article says Mezeh is not a franchise, and its original owners personally supervise every location.", "url": "https://whatnow.com/new-york/restaurants/mezeh-mediterranean-grill-makes-its-way-to-columbus-circle/", "quote": "they are not a franchise. Every Mezeh is personally supervised by the original owners to ensure that every single location meets the core Mezeh vision.", "allegation": false},
+  {"blank": "did", "text": "Mezeh Mediterranean Grill gave $15,000 to Friends of Pat Herrity, a candidate committee, on September 1, 2023, the state's record shows.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Pat Herrity (candidate committee): $15,000 in 1 gift, 2023-09-01 to 2023-09-01", "allegation": false}
+ ],
+ "missing": {
+  "money": "No opened page reports who funds the restaurant company or what it spends besides gifts.",
+  "stake": "No opened page ties the company to a Fairfax County bill, licence or project; the only county item is an unopened preview of a Tysons restaurant permit.",
+  "dispute": "No lawsuit, investigation or public fight involving this company was found.",
+  "other_side": "No opened page names opponents of this company.",
+  "own_case": "The pages seen only describe its food, not any position on county government."
+ },
+ "followups": []
+},
+{"id": "funder-3bf61fd4e2", "kind": "business", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "Tysons West Assemblage LLC gave $15,000 in two gifts to two Fairfax County politicians' committees, 2023 to 2026, the state's record shows.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $15,000 in 2 gifts to 2 committees of politicians in Fairfax County, 2023 to 2026; its gifts to anyone else are not counted here.", "allegation": false},
+  {"blank": "did", "text": "Tysons West Assemblage LLC gave $10,000 to Friends of Jeff McKay, a candidate committee, on November 7, 2023.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Jeff McKay. (candidate committee): $10,000 in 1 gift, 2023-11-07 to 2023-11-07", "allegation": false}
+ ],
+ "missing": {
+  "who": "Only a directory page for a differently named, related company (Tysons West Assemblage Management, Inc.) was seen; its link to this LLC is by name only.",
+  "money": "No opened page reports who funds the LLC or what it spends besides gifts.",
+  "stake": "No opened page ties this LLC to a Fairfax County rezoning, bill or approval; the Tysons West pages seen are about a different developer's project or a county pipeline.",
+  "dispute": "The lawsuit previews name other companies (Basic Burger Tysons West LLC); none is shown for this LLC.",
+  "other_side": "No opened page names opponents of this LLC.",
+  "own_case": "No opened page or statement by this LLC was found."
+ },
+ "followups": [
+  {"blank": "stake", "query": "Tysons West Assemblage LLC Tysons property rezoning", "why": "Stake blank: no page ties this LLC to a county matter; the name suggests Tysons land assembly, so check its rezonings or approvals."}
+ ]
+}
+]}

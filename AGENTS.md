@@ -80,6 +80,7 @@ What differs between governments and how shared code learns it:
 | `skip_pages`, `news_sites` | sites a search should not open again; {news outlet: host} whose robots.txt lets us read it |
 | `portraits`, `offices_in_words` | for pictures: {office: its own page}; {office: how Wikipedia writes it, a pattern}, needed for every office |
 | `pictures_taken_off` | {donor: why} |
+| `names_nobody` | a pattern of donor names that name nobody ("Lump Sum"): never sent to the industry raters, still counted in the share |
 | `terms`, `raw`, `may_be_empty` | for a published snapshot (`build/snapshot.py`): the terms of use, the raw files it rests on, tables that are rightly empty |
 
 If a new kind of thing turns up, first fit it to a shared one. If it does not fit, add it to the shared list with a plain definition and check whether the governments already loaded have it too. Do not add a type before a real government needs it. This covers views, topics, offices' powers, kinds of decision, vote stages and outcomes, industries, spending categories, families, abbreviations, links between nouns, checklist questions, and reading methods such as a reader for agenda software many places use. A new noun, link, checklist question, or a change to a published topic's name or ends still needs the user first.

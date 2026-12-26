@@ -1,0 +1,24 @@
+{
+ "name": "us-va-fairfax-county-first_2026-12-25",
+ "items": 200,
+ "agreed": 188,
+ "disagreed": 12,
+ "agreed_by_value": {
+  "unclear": 134,
+  "business-professional": 6,
+  "retail-hospitality": 7,
+  "party-candidate": 4,
+  "transport-automotive": 8,
+  "law-lobbying": 6,
+  "labour-unions": 4,
+  "finance-insurance": 2,
+  "public-safety-justice": 2,
+  "technology-media": 3,
+  "real-estate": 5,
+  "energy-utilities-environment": 2,
+  "defense-contracting": 2,
+  "multi-issue": 2,
+  "construction": 1
+ },
+ "blind_test": {}
+}

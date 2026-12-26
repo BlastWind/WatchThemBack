@@ -1,0 +1,36 @@
+{"entities": [
+{"id": "funder-7554fbbeb5", "kind": "business", "industry": "construction",
+ "claims": [
+  {"blank": "who", "text": "Pruitt Corporation calls itself a Class A general contractor offering turnkey construction solutions.", "url": "https://pruittcorp.com/", "quote": "As a Class A General Contractor, The Pruitt Corporation provides responsive, responsible and collaborative turnkey solutions", "allegation": false},
+  {"blank": "did", "text": "Pruitt Corporation gave $25,000 in one gift to Friends of Pat Herrity, a candidate committee, on May 25, 2023, according to the state's record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Pat Herrity (candidate committee): $25,000 in 1 gift, 2023-05-25 to 2023-05-25", "allegation": false},
+  {"blank": "own_case", "text": "Its website says its property management services aim to maximize ownership value and increase tenant retention.", "url": "https://pruittcorp.com/", "quote": "tailored to provide proactive, individualized service intended to maximize ownership value and increase tenant retention", "allegation": false}
+ ],
+ "missing": {"stake": "no opened page ties it to a Fairfax County bill, project, rate, tax or licence", "money": "no page reports who funds it or what it spends beyond its own gifts", "dispute": "the lawsuits found name other Pruitt parties (plaintiffs Pruitt et al.; Pruitt Title, LLC), not this group", "other_side": "no opponent is named in any opened page"},
+ "followups": [
+  {"blank": "stake", "query": "Pruitt Corporation Fairfax County development project approval", "why": "stake blank is empty; need a county project or bill this company is tied to"}
+ ]
+},
+{"id": "funder-76e132b584", "kind": "business", "industry": "law-lobbying",
+ "claims": [
+  {"blank": "who", "text": "Craft.co says Heartland Consulting serves federal agencies, electric utilities and private clients.", "url": "https://craft.co/heartland_consulting", "quote": "The company serves federal government agencies, electric utilities, and private sector clients.", "allegation": false},
+  {"blank": "did", "text": "The state's record shows Heartland Consulting gave $25,000 in three gifts to two committees of politicians in Fairfax County in 2023.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $25,000 in 3 gifts to 2 committees of politicians in Fairfax County, 2023 to 2023", "allegation": false},
+  {"blank": "did", "text": "Heartland Consulting gave $15,000 in two gifts to Puneet for Dranesville Supervisor, a candidate committee, from October 30 to November 4, 2023.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Puneet for Dranesville Supervisor (candidate committee): $15,000 in 2 gifts, 2023-10-30 to 2023-11-04", "allegation": false}
+ ],
+ "missing": {"stake": "no opened page ties it to a Fairfax County bill, project, rate, tax or licence", "money": "no page reports who funds it or what it spends on lobbying or advertising", "dispute": "a GAO bid protest over a federal contract appears, but the opened text does not show its outcome and it is not a county matter", "other_side": "no opponent is named in any opened page", "own_case": "its own site was seen only as a search preview"},
+ "followups": [
+  {"blank": "dispute", "query": "Heartland Consulting GAO protest B-419228.4 decision outcome", "why": "dispute blank: the GAO decision was opened only in part and its outcome is not shown"}
+ ]
+},
+{"id": "funder-f1a9f17bb5", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "who", "text": "Red Virginia News reports that the Baltimore Washington Construction & Public Employees Laborers PAC is Maryland-based and operates from Camp Springs.", "url": "https://redvirginianews.com/news/maryland-laborers-union-check-off-fund-donates-20000-to-virginia-pac", "quote": "The donation supports activities for Virginia candidates through the Maryland-based PAC, which maintains its operations from Camp Springs.", "allegation": false},
+  {"blank": "money", "text": "Red Virginia News reports that the Laborers District Council Check-Off Fund gave the PAC $20,000 on June 4, 2026.", "url": "https://redvirginianews.com/news/maryland-laborers-union-check-off-fund-donates-20000-to-virginia-pac", "quote": "The Laborers District Council Check-Off Fund contributed $20,000 to the Baltimore Washington Construction & Public Employees Laborers PAC on June 4, 2026.", "allegation": false},
+  {"blank": "did", "text": "The state's record shows the PAC gave $21,000 in eight gifts to six committees of politicians in Fairfax County, 2022 to 2023.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $21,000 in 8 gifts to 6 committees of politicians in Fairfax County, 2022 to 2023", "allegation": false},
+  {"blank": "did", "text": "The PAC gave $5,000 in one gift to Friends of Jeff McKay, a candidate committee, on January 4, 2023, according to the state's record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Jeff McKay. (candidate committee): $5,000 in 1 gift, 2023-01-04 to 2023-01-04", "allegation": false}
+ ],
+ "missing": {"stake": "no opened page ties it to a Fairfax County bill, project, rate, tax or licence; the Silver Line statement is only a search preview", "dispute": "no lawsuit, investigation or public fight in the opened pages names this PAC; other Laborers entities appear only in previews", "other_side": "no opponent is named in any opened page", "own_case": "no statement from the PAC itself was opened; the training-fund pages describe a different body"},
+ "followups": [
+  {"blank": "stake", "query": "Baltimore Washington Laborers District Council Fairfax County bill position", "why": "stake blank is empty; the unchecked notes name the District Council as its parent, and its county positions are needed"}
+ ]
+}
+]}

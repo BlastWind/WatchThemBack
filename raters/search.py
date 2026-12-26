@@ -29,7 +29,8 @@ OPTIONS = {"max_results": 10, "engines": ["startpage", "yandex", "yahoo", "googl
 
 
 CONTACT = re.compile(r"[\w.+-]+@[\w-]+(\.[a-z]{2,})+|(?<![\d/=_-])(\+?1[-. ])?(\(\d{3}\) ?|\d{3}[-. ])\d{3}[-. ]\d{4}(?![\d-])"
-                     r"|\b\d{2,5} (?!Supreme |General |House |Senate " + "".join(f"|{re.escape(p)} " for p in PLACES) + r")([A-Z][a-z]+ ){1,3}(Street|Road|Avenue|Drive|Lane|Court|Boulevard|Suite|St\.|Rd\.?|Ave\.?|Dr\.|Ln\.?|Blvd\.?)(?!\w)")
+                     r"|\bP\.? ?O\.? Box \d+|\b[A-Z]{2},? \d{5}(-\d{4})?(?![\d-])"  # a post box; a state and its ZIP code
+                     r"|\b\d{2,5} (?:[NSEW]\.? )?(?!Supreme |General |House |Senate " + "".join(f"|{re.escape(p)} " for p in PLACES) + r")([A-Z][a-z]+ ){1,3}(Street|Road|Avenue|Drive|Lane|Court|Boulevard|Highway|Pike|Suite|St\.?|Rd\.?|Ave\.?|Dr\.?|Ln\.?|Blvd\.?|Ct\.?|Hwy\.?)(?!\w)")
 
 
 def no_contacts(text):

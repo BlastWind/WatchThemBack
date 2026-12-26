@@ -1,0 +1,42 @@
+{
+ "order": 4,
+ "title": "What some donors openly are",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, or had no page to show. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-76e132b584",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Heartland Consulting"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Opened pages describe different companies with this name"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Management and technology consulting firm in Vienna, Virginia"
+    },
+    {
+     "k": "Page",
+     "v": "Heartland provides management and technology consulting services focused on program and project management,",
+     "url": "https://www.valligent.com/2024/06/04/valligent-partners-with-heartland-consulting-to-support-the-usda-nationwide/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "order": 5,
+ "title": "Industries the two raters split on",
+ "about": "Unanswered ones show no industry from this run.",
+ "stack": true,
+ "items": [
+  {
+   "id": "evind_funder-76e132b584",
+   "lines": [
+    {
+     "k": "Funder",
+     "v": "Heartland Consulting (gave to politicians in Fairfax County)"
+    },
+    {
+     "k": "Writer",
+     "v": "Law, lobbying and consulting"
+    },
+    {
+     "k": "Checker, blind",
+     "v": "Defense and government contracting",
+     "num": "Management, IT and program services to federal agencies; GAO decision and USCIS and DHA contracts show a government services contractor."
+    }
+   ],
+   "options": [
+    {
+     "value": "law-lobbying",
+     "label": "Law, lobbying and consulting"
+    },
+    {
+     "value": "defense-contracting",
+     "label": "Defense and government contracting"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
+}

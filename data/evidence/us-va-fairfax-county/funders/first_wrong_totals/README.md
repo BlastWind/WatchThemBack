@@ -1,0 +1,1 @@
+Set aside 2026-12-25. The writers were given each donor's total over the committees loaded for this county as if it were all it gave in Virginia, so claims such as "gave $2,380,786 to 74 committees" were wrong. funder_inputs.py now counts only gifts to this county's politicians and says so. Nothing here is published.

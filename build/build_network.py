@@ -17,6 +17,32 @@ sys.path[:0] = [str(W / "build"), str(W / "raters")]  # -I leaves the script's f
 import build_money as B, government as G, ledger as LG, names as L, tables  # noqa: E402
 
 S, CF = B.S, f"{G.PREFIX}-cf-"  # this government's filings; the ids of its registered committees
+# Committees registered with another government (a county's with its state) have one code in both, and the ledger rules on them under that government's id.
+LEDGER_CF = CF if not (at := G.CONFIG.get("committees_registered_with")) else json.loads((W / "governments" / at / "build.json").read_text(encoding="utf-8"))["prefix"] + "-cf-"
+
+
+def rulings():
+    """The ledger, with the committees we share under our own ids."""
+    here = lambda i: CF + i.removeprefix(LEDGER_CF) if i.startswith(LEDGER_CF) else i
+    return [r | {"id_a": here(r["id_a"]), "id_b": here(r["id_b"])} for r in LG.load(LG.path(W))]
+
+
+def settled(filed):
+    """({(donor, committee): the ledger's word on them}, {family: its members}). Tied groups that stay separate are "related", and not asked about again.
+    filed: the codes of the committees we loaded; a ruling on another government's committee says nothing here."""
+    rows = [r for r in rulings() if all(not i.startswith(CF) or i.removeprefix(CF) in filed for i in (r["id_a"], r["id_b"]))]
+    held = {(r["id_a"], r["id_b"]) if r["id_a"].startswith("funder-") else (r["id_b"], r["id_a"]): r["relation"] for r in LG.current(rows, "committee").values()}
+    members = defaultdict(list)
+    for x, f in LG.families(rows).items():
+        members[f].append(x)
+    return held | {(d, c): "related" for xs in members.values() for d in xs for c in xs if d.startswith("funder-") and c.startswith(CF)}, members
+
+
+def in_ledger(i):
+    """The id the ledger knows a committee by."""
+    return LEDGER_CF + i.removeprefix(CF) if i.startswith(CF) else i
+
+
 OUT = B.OUT / "network"
 PAGE = B.PAGE / "network"
 QUEUE = OUT / "questions.json"  # the pairs only a person can settle, ready to copy into a decision page run
@@ -452,13 +478,7 @@ def build(register=False):
     m["committees"], m["committees_by_type"] = len(latest), dict(Counter(r["CommitteeType"] for r in latest.values()))
 
     shown = funder_ids(gifts, con, m, register)
-    held = {(r["id_a"], r["id_b"]) if r["id_a"].startswith("funder-") else (r["id_b"], r["id_a"]): r["relation"]
-            for r in LG.current(LG.load(LG.path(W)), "committee").values()}
-    kin = LG.families(LG.load(LG.path(W)))  # tied groups that stay separate: not asked about again
-    in_kin = defaultdict(list)
-    for x, f in kin.items():
-        in_kin[f].append(x)
-    held |= {(d, c): "related" for xs in in_kin.values() for d in xs for c in xs if d.startswith("funder-") and c.startswith(CF)}
+    held, in_kin = settled(latest)
     tie_all(gifts, names, {d: c.removeprefix(CF) for (d, c), rel in held.items() if rel == "same" and c.startswith(CF)}, m)
     also = defaultdict(set)  # a payee is tied as a donor is: by exact name, or a spelling the rulings tie
     for a in gifts:

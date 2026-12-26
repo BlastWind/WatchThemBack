@@ -2,8 +2,8 @@
 
     python3 -I raters/industries.py <government> <step> <name of this run, such as first_2027-01-10>
 
-  registered  registered.csv: committees the register itself lists as a party's or a candidate's. By rule, no rater
-  items       items.csv: the MOST largest donors with no label (people left out), and work/queries.csv, one or two searches for each
+  registered  registered.csv: committees the register itself lists as a party's or a candidate's, by number or, where the government's load_money.py has registered_names(), by name. By rule, no rater
+  items       items.csv: the MOST largest donors with no label (people left out), those never judged first, and work/queries.csv, one or two searches for each
   urls        work/urls.csv: the pages to open. raters/pages.py, then this again, until it says "0 not tried" (four rounds at most)
   evidence    rate/evidence/<donor>.txt from the pages opened, rate/input.csv, method/spec.json. Then raters.py prep, run_claude.py, raters.py final
   final       labels.csv: applied only where both raters agree and a quote is word for word on a page we opened; the rest listed, and splits put on the decision page.
@@ -36,6 +36,7 @@ I, PAGES = G.data("money") / "industry", G.data("evidence") / "pages"
 D = I / RUN
 MOST, TWICE = 400, 200_000  # donors judged in a run; dollars above which a donor gets a second search
 SPEC = {"kind": "funders", "out": str(D.relative_to(W)), "searches": f"{D.relative_to(W)}/searches.jsonl", "pages": str(PAGES.relative_to(W)), "lead_pages": 3, "pages_per_search": 2, "skip": []}
+NOBODY = G.CONFIG.get("names_nobody", "")  # names in the filings that no page can settle
 KINDS = ["business", "association", "union", "cause group", "party or candidate group", "government", "other", "unclear"]
 COLS = ["funder_id", "industry", "kind", "behind", "decided_by", "basis", "source"]
 WORDS = re.compile(r"\b(inc|llc|lp|corp|corporation|incorporated|pac|political action committee|the)\b\.?|[,.]", re.I)
@@ -43,18 +44,28 @@ FIRM = re.compile(r"(\s+(co|company|companies|pllc|pc|ltd|pa|plc))+$", re.I)
 LONG = {"dist": "distributing", "assn": "association", "assoc": "association", "mgmt": "management", "dev": "development", "med": "medical", "ctr": "center", "natl": "national", "intl": "international", "svcs": "services"}
 
 
+HERE = {**{a: b for a, b in G.CONFIG.get("place_words", {}).items() if " " not in a and b.lower() == G.NAMES["place"].lower()}, G.NAMES["place"].lower(): ""}
+AT_END = re.compile(rf"(.+?)(?:,|\bpac\b|\bpolitical action committee\b)[\s,(]*((?:the )?(?:{'|'.join(map(re.escape, HERE))})\b\.?(?: state)?)[\s)]*(?:\(.*)?", re.I)
+
+
 def spelled(name):
-    """A name as a page would write it: no legal form, common abbreviations written out."""
+    """A name as a page would write it: no legal form, common abbreviations written out, and the place first where a register puts it last ("Bankers PAC, Maryland")."""
+    if m := AT_END.fullmatch(name):
+        name = f"{m[2]} {m[1]}"
+    name = re.sub(r",?\s+political( a\w*( c\w*)?)?$", "", re.sub(r"\(.*?\)", " ", name), flags=re.I)  # "Political Action Commi", cut short in the filings
+    name = " ".join(G.NAMES["place"] if HERE.get(w.lower().strip(".")) else w for w in name.split())
     plain = FIRM.sub("", " ".join(WORDS.sub(" ", name).split()))
     return " ".join("District" if w.lower() == "dist" and "council" in plain.lower() else LONG[w.lower()].capitalize() if w.lower() in LONG else w for w in plain.split())
 
 
+_p = G.NAMES["place"]
+assert spelled(f"Bankers PAC, {_p}") == f"{_p} Bankers" == spelled(f"Bankers PAC, {_p} (B-PAC)") == spelled(f"{_p} Bankers Political Action Commi") and spelled("Lee, Ann and Sons LLC") == "Lee Ann and Sons"
 assert spelled("Virginia Eagle Dist. Co.") == "Virginia Eagle Distributing" and spelled("Laborers Dist. Council Trust 2") == "Laborers District Council Trust 2"
 
 
 def givers(con):
     """[(donor id, dollars to politicians, a name)] of every donor that is not a person, largest first."""
-    return con.execute("""SELECT g.funder_id, sum(g.amount), coalesce((SELECT name FROM network_node n WHERE n.funder_id = g.funder_id AND n.id = g.funder_id), (SELECT name FROM network_node n WHERE n.funder_id = g.funder_id), f.id)
+    return con.execute("""SELECT g.funder_id, sum(g.amount), coalesce((SELECT name FROM network_node n WHERE n.funder_id = g.funder_id AND n.id = g.funder_id), (SELECT name FROM network_node n WHERE n.funder_id = g.funder_id), (SELECT name FROM names WHERE id = f.id AND valid_to IS NULL), f.id)
         FROM contribution g JOIN funder f ON f.id = g.funder_id WHERE f.kind <> 'individual' GROUP BY 1 ORDER BY 2 DESC, 1""").fetchall()
 
 
@@ -79,6 +90,25 @@ def register(con):
     return {f: rows[-1] for f, rows in held.items() if {t for _, t in rows} <= {"party", "candidate", "inaugural"}}
 
 
+def words(name):
+    """The words of a name in any order, those that say nothing left out: a register writes "Friends of Ann Lee" as "Lee, Ann Friends of"."""
+    return tuple(sorted(w for w in re.findall(r"[a-z0-9]+", name.lower().replace("'", "")) if w not in ("the", "of", "and", "for", "to", "inc")))
+
+
+assert words("Lee, Ann Friends of") == words("Friends of Ann Lee")
+
+
+def registered_by_name(con, reg):
+    """[(donor id, dollars, name, code, type)] of donors we hold no registration number for, whose name in any order is that of candidates' or parties' registered committees and of no other
+    committee. load_money.registered_names() gives (name, code, type) of every committee of the register; without it, none."""
+    import declared_business  # here only: it needs the government's load_money.py
+    named = {}
+    for name, code, t in getattr(declared_business.load_money, "registered_names", lambda: ())():
+        named.setdefault(words(name), []).append((code, t))
+    hits = [(k, x, n, named.get(words(n), [])) for k, x, n in givers(con) if k not in reg]
+    return [(k, x, n, *found[0]) for k, x, n, found in hits if found and {t for _, t in found} <= {"party", "candidate", "inaugural"}]
+
+
 def database():
     return sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True)
 
@@ -87,6 +117,7 @@ def registered():
     con = database()
     reg = register(con)
     rows = [{"funder_id": k, "name": n, "code": reg[k][0], "type": reg[k][1], "dollars": round(x)} for k, x, n in givers(con) if k in reg]
+    rows += [{"funder_id": k, "name": n, "code": code, "type": t, "dollars": round(x)} for k, x, n, code, t in registered_by_name(con, reg)]
     write(D / "registered.csv", ["funder_id", "name", "code", "type", "dollars"], rows)
     print(len(rows), "labelled by the register,", sum(r["dollars"] for r in rows), "dollars")
 
@@ -94,13 +125,19 @@ def registered():
 def items():
     con = database()
     has = {*published(), *register(con)}
-    tried = {r["funder_id"] for f in I.glob("*/labels.csv") if f.parent != D for r in read(f)}
+    seen = {(r["entity"], r["query"]) for f in I.glob("*/work/queries.csv") if f.parents[1] != D for r in read(f)}
+    ask = lambda n, said="": " ".join(dict.fromkeys([n, *([said] if said else []), *([] if G.NAMES["place"].lower() in n.lower() else [G.NAMES["place"]])]))
+    import declared_business  # here only: it needs the government's load_money.py
+    says = declared_business.stated(con)
     rows, asked = [], []
-    for k, x, name in [g for g in givers(con) if g[0] not in has][:MOST]:
+    todo = [(k, x, name, next((p for p, _ in says.get(k, Counter()).most_common() if p != name.lower()), "")) for k, x, name in givers(con)  # "food service" finds the restaurant; "political donor" finds lists of donors
+            if k not in has and not (NOBODY and re.search(NOBODY, name))]
+    tried = {k for k, _, name, said in todo if (k, ask(spelled(name), said)) in seen}  # the same search in an earlier run, or in one still being judged: those come last
+    for k, x, name, said in sorted(todo, key=lambda t: t[0] in tried)[:MOST]:
         full = spelled(name)
-        terms = "|".join(dict.fromkeys(t for t in (" ".join(WORDS.sub(" ", name).split()), full) if t))
-        rows.append({"id": k, "name": name, "what": f"gave to campaigns in {G.NAMES['place']}", "terms": terms, "why": "tried before with no clear answer" if k in tried else "never judged"})
-        asked += [{"entity": k, "blank": "who", "query": q, "terms": terms} for q in (f"what is {full} {G.NAMES['place']} political donor", f"{full} about")[:2 if x >= TWICE else 1]]
+        terms = "|".join(dict.fromkeys(t for t in (" ".join(WORDS.sub(" ", name).split()), full, re.sub(r" (and|&) ", " ", full)) if t))
+        rows.append({"id": k, "name": name, "what": f"gave to campaigns in {G.NAMES['place']}" + (f"; the filings call its business: {said}" if said else ""), "terms": terms, "why": "tried before with no clear answer" if k in tried else "never judged"})
+        asked += [{"entity": k, "blank": "who", "query": q, "terms": terms} for q in (ask(full, said), f"{full} about")[:2 if x >= TWICE else 1]]
     write(D / "items.csv", ["id", "name", "what", "terms", "why"], rows)
     write(D / "work/queries.csv", E.QUERY_COLS, asked)
     (D / "leads.json").write_text(json.dumps({r["id"]: {"urls": []} for r in rows}, indent=1))
@@ -124,7 +161,7 @@ def evidence():
         ok = [u for u in pages(run, k) if page_text(u, run.index, PAGES)]  # a page read on another machine is in the index without its text
         mine = [u for u in ok if E.names_it({"title": page_text(u, run.index, PAGES), "snippet": "", "url": u}, "|".join(run.terms(k)))][:5]
         seen = {r["url"]: r for x in run.by_entity[k] for r in x["results"] if r["url"] not in mine}
-        text = "\n".join([f"NAME IN THE FILINGS: {i['name']}", "", "### PAGES WE OPENED", *[E.show_page(run, u, run.terms(k), 5000) for u in mine], "",
+        text = "\n".join([f"NAME IN THE FILINGS: {i['name']}", f"It {i['what']} (a lead, not a source)." if "business:" in i["what"] else "", "", "### PAGES WE OPENED", *[E.show_page(run, u, run.terms(k), 5000) for u in mine], "",
                           "### SEARCH PREVIEWS ONLY: leads, never a source", *[f"- {r['title']} | {r['url']} | {r['snippet'][:240]}" for r in list(seen.values())[:10]]])
         p = D / f"rate/evidence/{k}.txt"
         p.parent.mkdir(parents=True, exist_ok=True)

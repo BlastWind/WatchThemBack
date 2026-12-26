@@ -1,0 +1,1114 @@
+{
+ "order": 1,
+ "title": "Same, related or different?",
+ "stack": false,
+ "about": "Names the filings and two raters could not settle, or where they disagree with an answer you gave. Rules first, then pairs, largest dollars first. Unanswered pairs stay two separate entries with no family.",
+ "items": [
+  {
+   "id": "rule_family_names",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "Use these 151 family names? Each covers groups that are tied but stay separate. The wording came from a rater.",
+     "num": "151 names"
+    },
+    {
+     "k": "Names",
+     "v": "AT&T groups; Amalgamated Transit Union groups; American Council of Life Insurers groups; American Electric Power groups; American Federation of State, County and Municipal Employees groups; American Federation of Teachers groups; American Property Casualty Insurance Association groups; Associated Builders and Contractors groups; Associated General Contractors of Virginia groups; Association of Maryland Pilots groups; BSC America groups; Baltimore Gas and Electric groups; Baltimore Washington Construction and Public Employees Laborers groups; CP&O groups; CareFirst BlueCross BlueShield groups; Carpenters PEC groups; Catalist groups; Clean Virginia groups; Commissioner of Revenue groups; Commonwealth Sportsmen's Alliance groups; Communications Workers of America groups; Community Owned Power groups; Conservative Leadership PAC groups; Consulting Engineers Council of Maryland groups; David Trone committees; Debra Gardner committees; Democratic Asian Americans of Virginia groups; Dominion Energy groups; Eli Lilly and Company groups; End Citizens United groups; Energized for Change groups; Engineering Companies of Virginia groups; Everytown for Gun Safety groups; Exelon groups; Fairfax Education Association groups; FedEx groups; Friends of Emily Brewer groups; Fund for Children and Public Education groups; GEICO groups; GOPAC groups; Geary Higgins committees; Ghazala Hashmi committees; Greater Baltimore Board of Realtors groups; Hampton Roads Business Roundtable groups; Heavy Construction Contractors Association groups; Home Builders Association of Virginia groups; International Association of Fire Fighters groups; International Longshoremen's Association groups; International Union of Painters and Allied Trades groups; Johnson & Johnson groups; Joseph D. Morrissey committees; KCI Holdings groups; Kim Taylor committees; LGBTQ+ Victory Fund groups; Lamont Bagby committees; Leaders for An Equitable Tomorrow groups; LifePoint Hospitals groups; Lillie Louise Lucas committees; Loudoun County Democratic Committee groups; MCGEO UFCW Local 1994 groups; Mark Earley committees; Maryland Academy of Audiology groups; Maryland Association for Justice groups; Maryland Association of Nurse Anesthetists groups; Maryland Farm Bureau groups; Maryland Geothermal Association groups; Maryland Horse Breeders Association groups; Maryland Hospital Association groups; Maryland Land Title Association groups; Maryland Motor Truck Association groups; Maryland New Car and Truck Dealers Association groups; Maryland Optometric Association groups; Maryland Psychological Association groups; Maryland Retail Merchants Association groups; Maryland Society of Eye Physicians and Surgeons groups; Maryland State Dental Association groups; Maryland State Licensed Beverage Association groups; Maryland Transportation Builders and Materials Association groups; Medical Mutual groups; Medical Society of Virginia groups; Metallurgical Coal Producers Association groups; Michael A. Jackson committees; NAIOP groups; NARAL Pro-Choice groups; National Democratic Redistricting groups; National Federation of Independent Business groups; Nationwide Mutual Insurance groups; New Virginia Majority groups; Nicolas Shawn Hagen committees; Northern Virginia Association of Realtors groups; Northern Virginia Chamber of Commerce groups; Pfizer groups; Planned Parenthood groups; Plumbers and Steamfitters Local 486 groups; Prince William Chamber PAC groups; Rae Cousins committees; Reed Smith groups; Restaurant Association of Maryland groups; Richmond Area Municipal Contractors groups; Richmond Association of REALTORS groups; Roanoke Valley Democratic Women groups; Rock Holdings groups; SEIU groups; SEIU groups; Sam Rasoul committees; Service Corporation International groups; Sierra Club groups; Steamfitters Local Union No. 602 groups; Truist groups; UFCW Local 400 groups; US Wind groups; Underground to Uplift groups; United Auto Workers groups; Universal Leaf Tobacco Company PAC (State) groups; Venable groups; Virgil Thornton committees; Virginia Apartment Management Association groups; Virginia Asphalt Association groups; Virginia Association of Mutual Insurance Companies groups; Virginia Automobile Dealers groups; Virginia Bankers Association groups; Virginia Beer Wholesalers Association groups; Virginia Beverage Association groups; Virginia Citizens Defense League groups; Virginia Council of Nurse Practitioners groups; Virginia Credit Union groups; Virginia Health Care Association groups; Virginia Hospital & Healthcare Association groups; Virginia Hospitality and Travel Association Inc. groups; Virginia Land Title Association groups; Virginia League of Conservation Voters groups; Virginia Manufactured and Modular Housing Association groups; Virginia Manufacturers Association groups; Virginia Maritime Association groups; Virginia Oil and Gas Association groups; Virginia Optometric Association groups; Virginia Realtors groups; Virginia Retail Federation groups; Virginia Sheriffs' Association groups; Virginia Society for Human Life groups; Virginia Society of Anesthesiologists groups; Virginia State Police Association groups; Virginia Transportation Construction Alliance groups; Virginia Trial Lawyers groups; Virginia Wine Wholesalers Association groups; Virginians for Fair Maps groups; Washington Area New Automobile Dealers Association groups; Washington D.C. Maryland Delaware Service Station and Automotive Repair Association groups; Whiteford Taylor and Preston groups; Wills Group groups; Women Speak Out groups"
+    },
+    {
+     "k": "Unanswered",
+     "v": "They are used, marked as not yet seen by you."
+    }
+   ],
+   "options": [
+    {
+     "value": "use",
+     "label": "Use them"
+    },
+    {
+     "value": "change",
+     "label": "Some need changing",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-bbd9392d83_funder-c8d75e9ac3",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "FirePAC Local 2068, Inc.",
+     "num": "$10,000 in 4 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "International Assocation of Firefighters, FirePAC Local 2068",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/329613"
+    },
+    {
+     "k": "The filings",
+     "v": "\"FirePAC Local 2068, Inc.\": 149 gifts, $305,650, 2020-02-28 to 2026-10-27, most often to Kathy Smith For Supervisor; Friends of David Bulova; Helmer for Virginia; Andres for Supervisor. Also written FirePAC Local 2068; FirePAC Local 2068, Inc; FirePAC Local 2068, INC; Firepac Local 2068. No committee is registered under this name. \"International Assocation of Firefighters, FirePAC Local 2068\": 4 gifts, $10,000, 2023-04-07 to 2023-11-02, most often to Friends of Walter Alcorn. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/315147"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Cited report calls FIREPAC Local 2068 the PAC affiliated with IAFF Local 2068; the IAFF-named giver is a national union writing its chapter PAC. / related: The union's international name gave 4 gifts, its local PAC name gave 149; the IAFF page shows Local 2068 is an IAFF affiliate."
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “International Association of Firefighters groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-01fdc1b4ea_va-fairfax-county-cf-CC-19-00083",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Andres Jimenez (For Delegate)",
+     "num": "$8,058 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Andres Jimenez",
+     "num": "CC-19-00083",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/302195"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $8,058). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mr Andres Felipe Jimenez. Its largest givers: (people, together) $6,975; IBEW Local 26 $5,000. The donor name's gifts run 2022-12-27 to 2022-12-27.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/307644"
+    },
+    {
+     "k": "The raters",
+     "v": "related: The committee's own reports list none of the 1 gift ($8,058), so the donor name is likely another committee of the same candidate. / unclear: Same candidate name plus a 'For Delegate' tag points to one committee, but the committee's reports list none of the $8,058 gift",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/302195"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Andres Jimenez committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-bbd9392d83_funder-9ccb4cd964",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "FirePAC Local 2068, Inc.",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Local 2068",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/311277"
+    },
+    {
+     "k": "The filings",
+     "v": "\"FirePAC Local 2068, Inc.\": 149 gifts, $305,650, 2020-02-28 to 2026-10-27, most often to Kathy Smith For Supervisor; Friends of David Bulova; Helmer for Virginia; Andres for Supervisor. Also written FirePAC Local 2068; FirePAC Local 2068, Inc; FirePAC Local 2068, INC; Firepac Local 2068. No committee is registered under this name. \"Local 2068\": 1 gifts, $5,000, 2022-10-19 to 2022-10-19, most often to Friends of Dalia Palchik.. No committee is registered under this name. 1 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/315147"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Local 2068 is the Fairfax fire local and gives in its own name; FirePAC Local 2068 bears the local's name as its PAC. / unclear: Shares the local number and words only; no filing or opened page shows whether 'Local 2068' is the local itself or its PAC",
+     "url": "https://www.local2068.org/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “IAFF Local 2068 groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-aca221b7b8_funder-17358b5f6c",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "IBEW PAC Voluntary Fund",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "IBEW OAC Voluntary Fund",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/384336"
+    },
+    {
+     "k": "The filings",
+     "v": "\"IBEW PAC Voluntary Fund\": 105 gifts, $996,400, 2020-02-20 to 2026-08-28, most often to Virginia Future Generations PAC; Helmer for Virginia; Andres for Supervisor; Kathy Tran for Delegate. Also written IBEW PAC VOLUNTARY FUND; IBEW Pac Voluntary Fund. No committee is registered under this name. \"IBEW OAC Voluntary Fund\": 1 gifts, $5,000, 2023-11-04 to 2023-11-04, most often to Friends of Albert Vega. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/258005"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: PAC versus OAC in two IBEW fund names; the OAC account's one gift cannot show whether it is a slip or a separate fund. / related: Both names are IBEW funds, not a slip: the OAC fund gave 1 gift and the PAC gave 105, so two funds.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/384336"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “IBEW groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-82f235573a_funder-9ccb4cd964",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Fire Pac Local 2068",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Local 2068",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/311277"
+    },
+    {
+     "k": "The filings",
+     "v": "\"Fire Pac Local 2068\": 3 gifts, $10,000, 2023-06-15 to 2023-11-07, most often to Friends of Rodney Lusk. No committee is registered under this name. \"Local 2068\": 1 gifts, $5,000, 2022-10-19 to 2022-10-19, most often to Friends of Dalia Palchik.. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/338867"
+    },
+    {
+     "k": "The raters",
+     "v": "related: IAFF Local 2068 is the Fairfax fire local and gives in its own name (1 gift); FIREPAC Local 2068 bears the local's name as its PAC. / unclear: Shares the local number only; no filing or opened page shows whether 'Local 2068' is the local itself or its PAC's short name",
+     "url": "https://www.local2068.org/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “IAFF Local 2068 groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c8d75e9ac3_funder-9ccb4cd964",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "International Assocation of Firefighters, FirePAC Local 2068",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Local 2068",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/311277"
+    },
+    {
+     "k": "The filings",
+     "v": "\"International Assocation of Firefighters, FirePAC Local 2068\": 4 gifts, $10,000, 2023-04-07 to 2023-11-02, most often to Friends of Walter Alcorn. No committee is registered under this name. \"Local 2068\": 1 gifts, $5,000, 2022-10-19 to 2022-10-19, most often to Friends of Dalia Palchik.. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/329613"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Cited report ties FIREPAC Local 2068 to IAFF Local 2068; the 'Local 2068' giver is the local union and the other is its national-union-named PAC. / unclear: 'Local 2068' alone could be the union local or its PAC; the filings and pages do not say which, so the tie is not settled."
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “International Association of Firefighters groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-17358b5f6c_funder-a5598f4797",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "IBEW OAC Voluntary Fund",
+     "num": "$3,600 in 2 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "IBEW Pac Voluntary",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/330582"
+    },
+    {
+     "k": "The filings",
+     "v": "\"IBEW OAC Voluntary Fund\": 1 gifts, $5,000, 2023-11-04 to 2023-11-04, most often to Friends of Albert Vega. No committee is registered under this name. \"IBEW Pac Voluntary\": 2 gifts, $3,600, 2022-12-05 to 2023-06-06, most often to Dan Storck for Supervisor. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/384336"
+    },
+    {
+     "k": "The raters",
+     "v": "related: IBEW PAC Voluntary Fund is a fund of the IBEW PAC; the IBEW OAC Voluntary Fund is another IBEW fund, so two separate groups. / unclear: Both are IBEW voluntary funds, but no opened page or filing ties OAC to the PAC Voluntary Fund; the only tie is a search preview"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “International Brotherhood of Electrical Workers groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-e6a4d58e8e_va-fairfax-county-cf-CC-23-01916",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "FRIENDS OF DANA BARAKAT",
+     "num": "$3,000 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Friends of Dana H. Barakat",
+     "num": "CC-23-01916",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497852"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 6 gifts as payments it made ($0 of $3,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Dana H. Barakat. Its largest givers: (people, together) $7,000; Mason District Democratic Committee $250; Penny Gross For Supervisor $250. The donor name's other spellings: Friends of Dana Barakat. The donor name's gifts run 2023-08-30 to 2023-10-29.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/348052"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Same candidate committee with one word missing; its own reports list none of the 6 gifts, so the tie is not settled. / unclear: Same pair as i0058 with no pages; the committee's reports list none of the 6 gifts, so it is not settled.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/497852"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “FRIENDS OF DANA BARAKAT groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-0f56f8746c_va-fairfax-county-cf-PAC-12-00560",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Northern Virginia Realtors Political Political Action Committee",
+     "num": "$2,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Northern Virginia Realtors Political Action Committee",
+     "num": "PAC-12-00560",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510115"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $2,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $644,002; NORTHERN VIRGINIA ASSOCIATION OF REALTORS $62,500; Interstate Moving Relocation L $6,100; RLAH Real Estate $5,000. The donor name's gifts run 2025-12-17 to 2026-12-01.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/476489"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: A doubled 'Political' looks like a typing mistake, but the committee's own reports list none of the 2 gifts under this name. / unclear: 'Political Political' is a typing slip, but the committee's reports list 0 of the 2 gifts, so the count sign is absent.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/510115"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Northern Virginia Realtors Political Political Action Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a5533cbcd7_funder-0f56f8746c",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Northern Virginia Realtors PAC",
+     "num": "$2,000 in 2 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Northern Virginia Realtors Political Political Action Committee",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/476489"
+    },
+    {
+     "k": "The filings",
+     "v": "\"Northern Virginia Realtors PAC\": 106 gifts, $154,000, 2020-01-08 to 2026-05-13, most often to Friends of Jeff McKay.; Andres for Supervisor; Dan Storck for Supervisor; Friends of David Bulova. Also written Northern Virginia Realtors Political Action Committee; Northern Virginia Realtors; Northern Virginia Realtors Pac; Northern Virginia REALTORS PAC. It is the registered committee Northern Virginia Realtors Political Action Committee (PAC-12-00560). The reports of Northern Virginia Realtors Political Action Committee list 0 of the 2 gifts under \"Northern Virginia Realtors Political Political Action Committee\" as payments it made. \"Northern Virginia Realtors Political Political Action Committee\": 2 gifts, $2,000, 2025-12-17 to 2026-12-01, most often to Friends of Rachna Sizemore Heizer 2025. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/243000"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: The doubled 'Political' looks like a typo of the same PAC, but its reports list 0 of the 2 gifts under that name, so not settled. / same: The doubled 'Political Political' is a typing slip in the registered name; its reports list 0 of the 2 gifts, but the typo is the stronger sign.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/476489"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Northern Virginia Realtors PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-96821af820_funder-7dc9f0fe9f",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Cherokee Management",
+     "num": "$2,000 in 2 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Cherokee Management Systems LLC",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/289296"
+    },
+    {
+     "k": "The filings",
+     "v": "\"Cherokee Management\": 6 gifts, $6,000, 2021-08-24 to 2026-10-07, most often to Friends of Rodney Lusk; Friends of Dalia Palchik.; Friends of Nick Clemente. No committee is registered under this name. \"Cherokee Management Systems LLC\": 2 gifts, $2,000, 2022-06-30 to 2023-03-29, most often to Kathy Smith For Supervisor. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/253959"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: 'Cherokee Management' may shorten the LLC, but a different Cherokee Management Services LLC in Fairfax appears in search previews; not settled / unclear: 'Cherokee Management' may be the Systems LLC shortened, or another Cherokee firm; the filings and non-preview pages do not settle it.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/289296"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Cherokee Management groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-e6a4d58e8e_funder-f5e41e8312",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "FRIENDS OF DANA BARAKAT",
+     "num": "$1,375 in 18 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "FRIENDS OF DANA H. BARAKAT",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/356290"
+    },
+    {
+     "k": "The filings",
+     "v": "\"FRIENDS OF DANA BARAKAT\": 6 gifts, $3,000, 2023-08-30 to 2023-10-29, most often to ActBlue Virginia; Andres for Supervisor; Ricardy for School Board. Also written Friends of Dana Barakat. No committee is registered under this name. \"FRIENDS OF DANA H. BARAKAT\": 18 gifts, $8,500, 2023-09-12 to 2023-09-23, most often to ActBlue Virginia; Friends of Karl Frisch 2023; Arben for Sterling; Friends of Albert Vega. Also written Friends of Dana H. Barakat; Friends Of Dana H Barakat. It is the registered committee Friends of Dana H. Barakat (CC-23-01916). The reports of Friends of Dana H. Barakat list 0 of the 6 gifts under \"FRIENDS OF DANA BARAKAT\" as payments it made. 1 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/348052"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: A middle initial H. may be the same candidate's committee, but the registered committee's reports list none of the 6 gifts. / unclear: A dropped middle initial fits, but the committee's reports list none of the 6 gifts, so the count sign is unresolved.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/356290"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “FRIENDS OF DANA BARAKAT groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-5b2f4963b2_funder-09e41e4a51",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "ATU Cope Voluntary Account",
+     "num": "$1,200 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "ATU Voluntary Account",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/410299"
+    },
+    {
+     "k": "The filings",
+     "v": "\"ATU Cope Voluntary Account\": 18 gifts, $69,900, 2021-10-10 to 2025-09-24, most often to Andres for Supervisor; Friends of Virgil Thornton, Sr.; Carnegie for Delegate; Committee to Elect Deshundra. Also written ATU COPE Voluntary Account; ATU COPE VOLUNTARY ACCOUNT. No committee is registered under this name. \"ATU Voluntary Account\": 1 gifts, $1,200, 2023-11-15 to 2023-11-15, most often to Jimmy Bierman for Supervisor. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461492"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Dropping 'COPE' from the ATU fund name is not settled; one $1,200 gift; the pages are Washington state, not Virginia filings / unclear: Dropping 'COPE' could be a slip or another ATU account; neither name is registered and no committee lists both.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/410299"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “ATU Cope Voluntary Account groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-09e41e4a51_funder-cfa7f9f050",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "ATU Voluntary Account",
+     "num": "$1,200 in 3 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Amalgamated Transit Union",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/461612"
+    },
+    {
+     "k": "The filings",
+     "v": "\"ATU Voluntary Account\": 1 gifts, $1,200, 2023-11-15 to 2023-11-15, most often to Jimmy Bierman for Supervisor. No committee is registered under this name. \"Amalgamated Transit Union\": 3 gifts, $8,200, 2023-11-04 to 2025-09-22, most often to Friends of Elizabeth Guzman; Friends of Stacey Carroll; Kathy Smith For Supervisor. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/410299"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: The name omits COPE, so it is not clear whether this voluntary account is the union's PAC, a local's fund, or the union itself; the filings do not settle it. / related: The ATU voluntary account gave 1 gift. The union gave 3 gifts in its own name, so it also gives directly, apart from its PAC."
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Amalgamated Transit Union groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a10cfa9fa2_va-fairfax-county-cf-CC-12-01061",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Foust for Supervisor",
+     "num": "$1,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "John Foust for Supervisor",
+     "num": "CC-12-01061",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/493813"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $1,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate John W. Foust. Its largest givers: (people, together) $450. The donor name's gifts run 2025-10-20 to 2025-10-20.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/471608"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Short form of the candidate's committee name, but the candidate committee's reports list none of the one gift under it, so not settled. / unclear: Short name fits the candidate's campaign, but its reports list 0 of the 1 gift under that name; no committee is registered under it.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/493813"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Foust for Supervisor groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-fd62d1db62_funder-a10cfa9fa2",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "John Foust for Supervisor",
+     "num": "$1,000 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Foust for Supervisor",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/471608"
+    },
+    {
+     "k": "The filings",
+     "v": "\"John Foust for Supervisor\": 42 gifts, $24,006, 2020-09-18 to 2026-06-28, most often to Fairfax County Democratic Committee; Friends of Irene Shin; Jimmy Bierman for Supervisor; Friends of Jeff McKay.. Also written John Foust For Supervisor; JOHN FOUST FOR SUPERVISOR. It is the registered committee John Foust for Supervisor (CC-12-01061). The reports of John Foust for Supervisor list 0 of the 1 gifts under \"Foust for Supervisor\" as payments it made. \"Foust for Supervisor\": 1 gifts, $1,000, 2025-10-20 to 2025-10-20, most often to Friends of Rachna Sizemore Heizer 2025. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/436643"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Short form of the candidate's own committee name, but its reports list none of the single gift under it, so not settled. / unclear: Short name fits the candidate's campaign, but its reports list 0 of the 1 gift under that name; no committee is registered under it.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/471608"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “John Foust for Supervisor groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c1137206c8_funder-f8bbb19902",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Service Employees International Union - Local 32BJ",
+     "num": "$1,000 in 17 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "32BJ United ADF",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/345537"
+    },
+    {
+     "k": "The filings",
+     "v": "\"Service Employees International Union - Local 32BJ\": 11 gifts, $33,750, 2021-10-30 to 2026-05-08, most often to Lopez for Delegate; Surovell for State Senate; Andres for Supervisor; Friends Of Don Scott. Also written Service Employees International Union, Local 32BJ. No committee is registered under this name. \"32BJ United ADF\": 17 gifts, $33,250, 2022-01-03 to 2024-12-16, most often to Friends of Jennifer Boysko; Helmer for Virginia; Kathy Tran for Delegate; Ebbin for Virginia. Also written 32BJ United Adf. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/316178"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: The tie to SEIU Local 32BJ appears only in a search preview, and the filings do not show how many union-name gifts the PAC lists. / unclear: Shares only the 32BJ local number; the page tying 32BJ United ADF to the union is a search preview, so it does not settle it",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/345537"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Service Employees International Union - Local 32BJ groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-2e10d84518_funder-fdddd7950b",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Alcalde & Fay",
+     "num": "$1,000 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Alcalde & Fay-Virgina LLC",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/230393"
+    },
+    {
+     "k": "The filings",
+     "v": "\"Alcalde & Fay\": 3 gifts, $13,500, 2020-10-26 to 2023-04-24, most often to Friends of Jeff McKay.; Lopez for Delegate; Terry for Virginia. Also written Alcalde & Fay, LTD. No committee is registered under this name. \"Alcalde & Fay-Virgina LLC\": 1 gifts, $1,000, 2020-10-13 to 2020-10-13, most often to Friends of Pat Herrity. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/272937"
+    },
+    {
+     "k": "The raters",
+     "v": "related: The firm's own site says Alcalde & Fay, Virginia, LLC is its subsidiary for Virginia clients; the two separate entities both give. / unclear: 'Virgina' typo plus LLC suffix. The Virginia LLC's subsidiary tie to the firm appears only in an unopened search preview, so it is unverified.",
+     "url": "https://www.alcalde-fay.com/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Alcalde & Fay groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-0f56f8746c_funder-cabe46b0af",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Northern Virginia Realtors Political Political Action Committee",
+     "num": "$750 in 123 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Realtors Political Action Committee of Virginia",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483312"
+    },
+    {
+     "k": "The filings",
+     "v": "\"Northern Virginia Realtors Political Political Action Committee\": 2 gifts, $2,000, 2025-12-17 to 2026-12-01, most often to Friends of Rachna Sizemore Heizer 2025. No committee is registered under this name. \"Realtors Political Action Committee of Virginia\": 123 gifts, $560,750, 2020-06-25 to 2026-01-13, most often to Surovell for State Senate; Friends of David Bulova; Ebbin for Virginia; Virginia Senate Democratic Caucus.. Also written Realtors PAC of Virginia; Realtors Political Action Committee Of Virginia; Realtors PAC Of Virginia; REALTORS Political Action Committee of Virginia. It is the registered committee REALTORS Political Action Committee of Virginia (PAC-12-00247). The reports of REALTORS Political Action Committee of Virginia list 0 of the 2 gifts under \"Northern Virginia Realtors Political Political Action Committee\" as payments it made. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/476489"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: A Northern Virginia association's PAC and the state Realtors PAC: a tie is plausible, but no page or filing shows it openly / unclear: Both are Realtors PACs in Virginia; nothing in the filings or non-preview pages ties the Northern Virginia PAC to the state PAC.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483312"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Northern Virginia Realtors Political Political Action Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-32e1aaf625_funder-cabe46b0af",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "NOVA Realtors Political Action",
+     "num": "$750 in 123 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Realtors Political Action Committee of Virginia",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483312"
+    },
+    {
+     "k": "The filings",
+     "v": "\"NOVA Realtors Political Action\": 1 gifts, $1,000, 2024-02-27 to 2024-02-27, most often to Friends of Dalia Palchik.. No committee is registered under this name. \"Realtors Political Action Committee of Virginia\": 123 gifts, $560,750, 2020-06-25 to 2026-01-13, most often to Surovell for State Senate; Friends of David Bulova; Ebbin for Virginia; Virginia Senate Democratic Caucus.. Also written Realtors PAC of Virginia; Realtors Political Action Committee Of Virginia; Realtors PAC Of Virginia; REALTORS Political Action Committee of Virginia. It is the registered committee REALTORS Political Action Committee of Virginia (PAC-12-00247). The reports of REALTORS Political Action Committee of Virginia list 0 of the 1 gifts under \"NOVA Realtors Political Action\" as payments it made. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/410049"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: The NOVA name is a regional fund of NVAR; the state committee's reports list none of its one gift, and no page ties the regional and state funds. / unclear: The NOVA name is the regional PAC of the Northern Virginia Realtors association. The state PAC lists none of its one gift. No page shows a tie between them.",
+     "url": "https://www.nvar.com/advocacy/nvrpac/"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “NOVA Realtors Political Action groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a5533cbcd7_funder-cabe46b0af",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Northern Virginia Realtors PAC",
+     "num": "$750 in 123 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Realtors Political Action Committee of Virginia",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483312"
+    },
+    {
+     "k": "The filings",
+     "v": "\"Northern Virginia Realtors PAC\": 106 gifts, $154,000, 2020-01-08 to 2026-05-13, most often to Friends of Jeff McKay.; Andres for Supervisor; Dan Storck for Supervisor; Friends of David Bulova. Also written Northern Virginia Realtors Political Action Committee; Northern Virginia Realtors; Northern Virginia Realtors Pac; Northern Virginia REALTORS PAC. It is the registered committee Northern Virginia Realtors Political Action Committee (PAC-12-00560). The reports of Northern Virginia Realtors Political Action Committee list 6 of the 123 gifts under \"Realtors Political Action Committee of Virginia\" as payments it made. \"Realtors Political Action Committee of Virginia\": 123 gifts, $560,750, 2020-06-25 to 2026-01-13, most often to Surovell for State Senate; Friends of David Bulova; Ebbin for Virginia; Virginia Senate Democratic Caucus.. Also written Realtors PAC of Virginia; Realtors Political Action Committee Of Virginia; Realtors PAC Of Virginia; REALTORS Political Action Committee of Virginia. It is the registered committee REALTORS Political Action Committee of Virginia (PAC-12-00247). The reports of REALTORS Political Action Committee of Virginia list 9 of the 106 gifts under \"Northern Virginia Realtors PAC\" as payments it made. 14 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/243000"
+    },
+    {
+     "k": "The raters",
+     "v": "related: The state Realtors PAC's own reports list 9 of 106 gifts under the Northern Virginia name, so two separate chapter and state committees. / related: Two separate registered Realtors PACs, a local and a state one; each one's reports list gifts to the other as payments.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/483312"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Realtors groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-bbd9392d83_funder-3631af3635",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "FirePAC Local 2068, Inc.",
+     "num": "$250 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "FirePAC Local 2598",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/327917"
+    },
+    {
+     "k": "The filings",
+     "v": "\"FirePAC Local 2068, Inc.\": 149 gifts, $305,650, 2020-02-28 to 2026-10-27, most often to Kathy Smith For Supervisor; Friends of David Bulova; Helmer for Virginia; Andres for Supervisor. Also written FirePAC Local 2068; FirePAC Local 2068, Inc; FirePAC Local 2068, INC; Firepac Local 2068. No committee is registered under this name. \"FirePAC Local 2598\": 1 gifts, $250, 2023-05-10 to 2023-05-10, most often to Friends of John Nowadly. No committee is registered under this name. 1 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/315147"
+    },
+    {
+     "k": "The raters",
+     "v": "different: Local numbers differ: 2068 is Fairfax County's fire local and 2598 is Prince William County's, per this article. / related: Two FirePAC names for two locals in different places; the page lists Fairfax Local 2068 and Prince William Local 2598 as separate locals",
+     "url": "https://www.iaff.org/news/fairfax-county-local-2068-honored-after-successful-first-contract-negotiations/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “FirePAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f7448c51d6_funder-b0b390703d",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Virginia Project",
+     "num": "$200 in 1 gifts"
+    },
+    {
+     "k": "Other name",
+     "v": "Virginia Project Election CFO, LLC",
+     "num": "",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/355047"
+    },
+    {
+     "k": "The filings",
+     "v": "\"Virginia Project\": 5 gifts, $3,000, 2021-04-22 to 2024-11-15, most often to Committee to Elect Paul Beran; Fairfax County Republican Committee; Friends of Max Fisher; Loudoun Conservatives Care. It is the registered committee The Virginia Project (PAC-19-01064). The reports of The Virginia Project list 0 of the 1 gifts under \"Virginia Project Election CFO, LLC\" as payments it made. \"Virginia Project Election CFO, LLC\": 1 gifts, $200, 2023-08-07 to 2023-08-07, most often to Puneet for Dranesville Supervisor. No committee is registered under this name. 0 committees list gifts under both names.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/357126"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Election CFO LLC is a firm the Project paid for compliance work; no filing or page shows it is the Project's own fund, so the tie would be a guess. / unclear: The registered Virginia Project paid Election CFO as a vendor. The LLC gave one $200 gift. Its tie to the PAC is not shown.",
+     "url": "https://cfreports.elections.virginia.gov/Report/Index/357126"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Virginia Project groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  }
+ ]
+}

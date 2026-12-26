@@ -1,0 +1,6 @@
+{
+ "name": "evidence-us-va-fairfax-county-funders-write",
+ "out": "data/evidence/us-va-fairfax-county/funders/write",
+ "tools": "Read,Write",
+ "ext": "json"
+}

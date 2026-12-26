@@ -1,0 +1,32 @@
+{"entities": [
+{"id": "funder-bbd9392d83", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "FirePAC Local 2068, Inc. gave $315,650 in 152 gifts to 39 committees from 2020 to 2026, per Virginia's campaign finance records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $315,650 in 152 gifts to 39 committees, 2020 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "It gave $50,000 in 7 gifts, from 2021 to 2025, to Friends of Jeff McKay, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Jeff McKay. (candidate committee): $50,000 in 7 gifts, 2021-04-22 to 2025-08-13", "allegation": false}
+ ],
+ "missing": {"who": "Only the state's record and search previews mention it; no opened page says what it is or who runs it", "money": "No opened page or state record line says who funds this PAC", "stake": "The only related search previews do not name this PAC, so they cannot show what it wants from county government", "dispute": "No lawsuit, investigation or settlement involving this PAC appears in the evidence", "other_side": "No opened page names any opponent of this PAC", "own_case": "No statement by this PAC or its spokesperson appears in the evidence"},
+ "followups": [
+  {"blank": "who", "query": "FirePAC Local 2068 Fairfax firefighters union political action committee", "why": "who is blank; the unchecked notes name the parent as IAFF Local 2068, which no opened page confirms"}
+ ]
+},
+{"id": "funder-d1995c426d", "kind": "unclear", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "Main Street Virginia Political Action Committee gave $258,850 in 31 gifts to 14 committees from 2020 to 2025, per Virginia's campaign finance records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $258,850 in 31 gifts to 14 committees, 2020 to 2025, every committee type.", "allegation": false},
+  {"blank": "did", "text": "It gave $96,500 in 10 gifts, from 2020 to 2023, to Friends of Pat Herrity, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Pat Herrity (candidate committee): $96,500 in 10 gifts, 2020-10-22 to 2023-11-07", "allegation": false}
+ ],
+ "missing": {"who": "The name alone does not say what this PAC is, and no opened page or state record line says who runs it", "money": "No opened page or state record line says who funds this PAC", "stake": "No opened page or search preview ties this PAC to any county bill, licence, rate or project", "dispute": "No lawsuit, investigation or settlement involving this PAC appears in the evidence", "other_side": "No opened page names any opponent of this PAC", "own_case": "No statement by this PAC or its spokesperson appears in the evidence"},
+ "followups": [
+  {"blank": "who", "query": "Main Street Virginia Political Action Committee Fairfax sponsor", "why": "who is blank; the name alone does not say what the PAC is or who runs it"}
+ ]
+},
+{"id": "funder-aca221b7b8", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "IBEW PAC Voluntary Fund gave $1,000,000 in 107 gifts to 57 committees from 2020 to 2026, per Virginia's campaign finance records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $1,000,000 in 107 gifts to 57 committees, 2020 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "It gave $350,000 in 2 gifts, in September 2021, to Terry for Virginia, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Terry for Virginia (candidate committee): $350,000 in 2 gifts, 2021-09-23 to 2021-09-29", "allegation": false}
+ ],
+ "missing": {"who": "Only the unchecked notes name the parent union; no opened page confirms who runs this PAC", "money": "No opened page or state record line says who funds this PAC beyond its name", "stake": "The search previews about county labour matters do not name this PAC, so they cannot show what it wants from county government", "dispute": "No lawsuit, investigation or settlement involving this PAC appears in the evidence", "other_side": "No opened page names any opponent of this PAC", "own_case": "No statement by this PAC or its spokesperson appears in the evidence"},
+ "followups": [
+  {"blank": "who", "query": "IBEW PAC Voluntary Fund International Brotherhood of Electrical Workers", "why": "who is blank; the unchecked notes name the IBEW as parent, which no opened page confirms"}
+ ]
+}
+]}

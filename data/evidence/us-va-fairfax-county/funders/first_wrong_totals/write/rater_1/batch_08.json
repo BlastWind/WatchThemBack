@@ -1,0 +1,35 @@
+{"entities": [
+{"id": "funder-47720009d1", "kind": "unclear", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "World Service LLC gave $15,000 in two gifts to one committee from 2021 to 2023, according to Virginia campaign finance records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $15,000 in 2 gifts to 1 committees, 2021 to 2023, every committee type.", "allegation": false},
+  {"blank": "did", "text": "World Service LLC gave $15,000 in two gifts, from October 2021 to November 2023, to Friends of Rodney Lusk, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Rodney Lusk (candidate committee): $15,000 in 2 gifts, 2021-10-19 to 2023-11-07", "allegation": false}
+ ],
+ "missing": {"who": "No opened page says what World Service LLC is or who runs it; only search previews name unrelated companies.", "money": "No page reports who funds or what the LLC spends besides gifts.", "stake": "No opened page or state record ties the LLC to a Fairfax County bill, licence, rate, tax or project.", "dispute": "No lawsuit, investigation or public fight involving this LLC was found in opened pages.", "other_side": "No page names opponents of this LLC.", "own_case": "No statement by the LLC or its spokesperson was found."},
+ "followups": [
+  {"blank": "who", "query": "World Service LLC Virginia company owner Fairfax", "why": "The who blank is empty; no opened page says what the LLC is or who runs it."}
+ ]
+},
+{"id": "funder-b1f4e58a12", "kind": "business", "industry": "construction",
+ "claims": [
+  {"blank": "who", "text": "The Anderson Company LLC is a large excavation contractor, according to its 2019 careers page.", "url": "https://www.theanderco.com/careers/", "quote": "The Anderson Company, LLC is a large excavation contractor who is seeking qualified employees", "allegation": false},
+  {"blank": "stake", "text": "A company history page, seen only in a search preview, says The Anderson Company won a $9.5 million contract to remove rock and soil for a water treatment plant in Fairfax County.", "url": "https://www.theanderco.com/history/", "quote": "First Major Contract TAC secures $9.5 million contract through Blake Construction to remove 250,000 cubic yards of rock and soil for new water treatment plant in Fairfax County.", "allegation": false},
+  {"blank": "did", "text": "The Anderson Company LLC gave $17,500 in three gifts to two committees in 2023, according to Virginia campaign finance records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $17,500 in 3 gifts to 2 committees, 2023 to 2023, every committee type.", "allegation": false},
+  {"blank": "did", "text": "The Anderson Company LLC gave $15,000 in two gifts, from June to July 2023, to Friends of Pat Herrity, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Pat Herrity (candidate committee): $15,000 in 2 gifts, 2023-06-07 to 2023-07-05", "allegation": false}
+ ],
+ "missing": {"money": "No page reports who funds the company or what it spends besides gifts.", "dispute": "No lawsuit, investigation or public fight involving this company was found in opened pages; search previews show only unrelated people with the same surname.", "other_side": "No page names opponents of this company.", "own_case": "No statement by the company or its spokesperson on its political giving or county work was found."},
+ "followups": [
+  {"blank": "stake", "query": "Blake Construction Fairfax County water treatment plant rock removal contract", "why": "New name Blake Construction and the water plant contract come from a search preview only; confirm the stake claim."}
+ ]
+},
+{"id": "funder-c38e78f5b4", "kind": "business", "industry": "real-estate",
+ "claims": [
+  {"blank": "who", "text": "Amerikor Investment Group LLC is a Maryland-based company, named in a 2015 Annandale Today article about the Annandale Kmart site.", "url": "https://annandaletoday.com/redevelopment-under-consideration-for_28/", "quote": "Amerikor Investment Group, the Maryland-based company that", "allegation": false},
+  {"blank": "did", "text": "Amerikor Investment Group LLC gave $12,000 in two gifts to two committees from 2020 to 2025, according to Virginia campaign finance records.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $12,000 in 2 gifts to 2 committees, 2020 to 2025, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Amerikor Investment Group LLC gave $10,000 on November 3, 2025, to Andres for Supervisor, a candidate committee.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Andres for Supervisor (candidate committee): $10,000 in 1 gift, 2025-11-03 to 2025-11-03", "allegation": false}
+ ],
+ "missing": {"stake": "The only opened page names the company in 2015 Kmart redevelopment talks, but no quote states what it wants or gains; no current county record was found.", "money": "No page reports who funds the company or what it spends besides gifts.", "dispute": "No lawsuit, investigation or public fight involving this company was found in opened pages.", "other_side": "No page names opponents of this company.", "own_case": "No statement by the company or its spokesperson was found."},
+ "followups": [
+  {"blank": "who", "query": "Americo Villanueva Amerikor Investment Group owner", "why": "New name Americo Villanueva, named as company owner in a search preview; the who blank needs an owner."}
+ ]
+}
+]}

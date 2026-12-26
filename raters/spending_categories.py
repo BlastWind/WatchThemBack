@@ -3,7 +3,7 @@
   python3 -I raters/spending_categories.py <government> <step>; the folder is spending/ in the government's money folder
 
   purposes  rebuild data/money/spending/purposes.csv from the payment table (one row per purpose as typed, case
-            and outer spaces ignored; the rater input). This is the code run inline on 2026-12-21, saved here.
+            and outer spaces ignored), and sort/items.csv, the rater input: those no other government's list has sorted. This is the code run inline on 2026-12-21, saved here.
   more      write data/money/spending/more/items.csv: the MORE purposes with the most dollars among those with no category yet
             (money from 2012 to 2023, loaded 2026-12-23), and known.csv, 150 sorted ones as a blind test. Then raters.py.
   apply     write data/money/spending/assignments.csv: the category of every purpose and who decided it, from the
@@ -52,7 +52,21 @@ def purposes():
     if not out:
         return print("no payments loaded: nothing to sort")
     write(D / "purposes.csv", list(out[0]), out)
-    print(len(out), "purposes")
+    known = elsewhere()
+    left = [r for r in out if key(r["purpose"]) not in known]
+    write(D / "sort/items.csv", list(out[0]), left)
+    print(len(out), "purposes;", len(left), "for the raters (sort/items.csv): the rest is sorted already where another government's campaigns wrote the same words")
+
+
+def elsewhere():
+    """{purpose as typed: its row} sorted for another government. The same words mean the same; a loan repaid is that committee's own, so it is not carried over."""
+    out = {}
+    for g in G.HELD:
+        f = G.data("money", g) / "spending/assignments.csv"
+        for r in read(f) if g != G.ID and f.exists() else []:
+            if r["category"] != "loans" and not r["decided_by"].startswith("nobody"):
+                out.setdefault(r["key"], r | {"basis": str(f.relative_to(W))})
+    return out
 
 
 MORE = 6000  # with those already sorted, about 98 of every 100 dollars; the rest stay "Not yet sorted"
@@ -86,7 +100,7 @@ def apply():
     split = {r["purpose_id"] for r in read(D / "sort/disagreements.csv")}
     assert "loans" in cats
     rest = answers.get("rule_rest", {}).get("value")
-    out = []
+    out, known = [], elsewhere()
     for r in read(D / "purposes.csv"):
         pid = r["purpose_id"]
         if pid in LOANS:
@@ -96,6 +110,8 @@ def apply():
         elif pid in answers:
             assert pid in asked and answers[pid]["value"] in cats, pid
             cat, who, basis = answers[pid]["value"], "the user", "the raters split; decision page, 2026-12-21"
+        elif pid not in split and key(r["purpose"]) in known:
+            cat, who, basis = (known[key(r["purpose"])][c] for c in ("category", "decided_by", "basis"))
         elif not asked:
             assert pid in split, pid
             cat, who, basis = "unclear", "nobody yet: the raters split", str((D / "sort/disagreements.csv").relative_to(W))

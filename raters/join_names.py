@@ -16,13 +16,16 @@ from pathlib import Path
 W = Path(__file__).resolve().parents[1]
 sys.dont_write_bytecode = True
 sys.path[:0] = [str(W / "raters"), str(W / "build")]
-import build_network as N, build_money as B, government as G, names as L, ledger as LG, evidence as E  # noqa: E402
+import build_network as N, build_money as B, government as G, names as L, ledger as LG, evidence as E, funder_second_pass as F  # noqa: E402
 from pages import read_index  # noqa: E402
 from search import no_contacts, read_log  # noqa: E402
 
 OUT, CF = G.data("money") / "join_names", f"{G.PREFIX}-cf-"  # a committee's id: CF + its code
 RULE = "the user's rule of 2026-12-22: names alike once abbreviations are spelled out are one entity"
 LOWEST, MOST = 5000, 250
+OWN = G.CONFIG.get("names_asked_from")  # set where the filings are a parent's: ask only about donors who gave this government's politicians this much
+TWO_DONORS = "two donor names: "
+F.GENERIC.update(w for x in L.PLACE.items() for y in x for w in y.split())
 
 
 def one_by_rule(a, b):
@@ -65,7 +68,7 @@ def evidence():
     names.pop("", None)
     name_of = {c: " ".join(L.CONTACT.sub("[removed]", r["CommitteeName"]).split()) for c, r in latest.items()}
     N.funder_ids(gifts, con, m, False)
-    held = {(r["id_a"], r["id_b"]): r["relation"] for r in LG.current(LG.load(LG.path(W)), "committee").values()}
+    held, extra = N.settled(latest)[0], OUT / "extra_pairs.csv"
     N.tie_all(gifts, names, {d: c.removeprefix(CF) for (d, c), rel in held.items() if rel == "same"}, m)
     for d in paid:
         d["to"] = N.tie(d["raw"], d["key"][0] == "i", d["rep"]["CommitteeCode"], names)
@@ -91,9 +94,14 @@ def evidence():
     fits = Counter(r["donor_id"] for r in asked if r["why_listed"] == N.SPELLED)
     is_of = {r["donor_id"]: r["committee_code"] for r in asked if r["why_listed"] == N.SPELLED}  # names that are a committee's own
 
+    gave = dict(con.execute("SELECT donor_id, SUM(amount) FROM contribution GROUP BY 1"))  # to this government's politicians
+    ours = lambda *ids: OWN is None or any(gave.get(i, 0) >= OWN for i in ids)
+
     # ---- the rule, donor with donor and donor with committee
     merges, stopped = [], []
     def rule(kind, a, b, name_a, name_b, dollars):
+        if OWN is not None and not {a["id"], b["id"]} & set(gave):
+            return
         why = one_by_rule(a, b)
         if not why and any(group_gave[(group.get(x), is_of.get(y) or y.removeprefix(CF))] for x, y in ((a["id"], b["id"]), (b["id"], a["id"]))):
             why = "a name in the same group paid the committee the other name belongs to"
@@ -124,7 +132,7 @@ def evidence():
     usd, rows = lambda x: f"${x:,.0f}", []
     for r in asked:
         d, c = r["donor_id"], r["committee_code"]
-        if r["dollars"] < LOWEST or len(rows) == MOST or (d, CF + c) in settled:
+        if not ours(d) or OWN is None and r["dollars"] < LOWEST or len(rows) == MOST or (d, CF + c) in settled:
             continue
         mine = [a for a in donors[d] if not a["code"]]  # the spellings already tied to a committee are not in question
         to_it, back = [a for a in mine if a["rep"]["CommitteeCode"] == c], [p for f in {a["key"][1] for a in mine} for p in pays[(c, f)]]
@@ -144,9 +152,58 @@ def evidence():
                 f"The donor name's gifts run {min(a['date'] for a in mine)} to {max(a['date'] for a in mine)}."]
         rows.append({"pair": f"{d}_{c}", **{k: r[k] for k in ("donor_id", "donor_name", "committee_code", "committee_name", "gifts", "dollars", "why_listed")},
                      "confirmed": r["gifts_the_committee_also_reports_paying"], "gave_to_it": N.money(to_it), "paid_back": N.money(back), "group_gave": round(group_gave[(group.get(d), c)], 2), "filings": " ".join(x for x in said if x),
-                     "filing_url": B.S.REPORT + (max(to_it, key=lambda a: a["amount"]) if to_it else first)["ReportId"], "committee_url": B.S.REPORT + rep["ReportId"]})
+                     "filing_url": B.S.REPORT + (max(to_it, key=lambda a: a["amount"]) if to_it else first)["ReportId"], "committee_url": B.S.REPORT + rep["ReportId"], "other_id": "", "apart": 0})
+    rows += two_donors(gave, donors, paid, group, name_of, settled, read(extra) if extra.exists() else []) if OWN is not None else []
     B.write_csv(OUT / "pairs.csv", list(rows[0]) if rows else ["pair", "donor_id", "donor_name", "committee_code", "committee_name", "gifts", "why_listed", "confirmed", "filings"], rows)
     print(f"rule: {len(merges)} merges, {len(stopped)} stopped; {len(rows)} other pairs")
+
+
+def two_donors(gave, donors, paid, group, name_of, settled, extra):
+    """Pairs of donors' names that may be one group, in the form of the other pairs; the second name's id stands in other_id. Listed when the spellings are close
+    (build_money.py's own list) or one name's distinctive words are all in the other's; extra_pairs.csv, in the same columns, adds pairs seen by eye."""
+    who, usd = {}, lambda x: f"${x:,.0f}"
+    for d in gave:
+        if d in donors:
+            raws = L.by_count(Counter(a["raw"] for a in donors[d]))
+            who[d] = {"name": raws[0][0], "raws": [n for n, _ in raws], "cores": {F.core(n) for n, _ in raws} - {()}, "codes": {a["code"] for a in donors[d] if a["code"]}}
+    kin = LG.families(N.rulings())
+    done = {frozenset(p) for p in [*LG.current(N.rulings(), "funder"), *settled]}
+    near = {(r["funder_a_id"], r["funder_b_id"]): r["why_listed"] for r in read(B.OUT / "possible_same_funder.csv") + extra}
+    pays, out = defaultdict(list), []
+    for p in paid:
+        pays[(p["rep"]["CommitteeCode"], p["to"])].append(p)
+    big = sorted(who, key=lambda d: (-gave[d], d))
+    for n, a in enumerate(big):
+        for b in big[n + 1:]:
+            why = near.get((a, b)) or near.get((b, a)) or next((w for x in who[a]["cores"] for y in who[b]["cores"] if (w := F.worth_a_look(x, y))), "")
+            if not why or gave[a] < OWN or group.get(a) == group.get(b) or frozenset((a, b)) in done or kin.get(a) and kin.get(a) == kin.get(b):
+                continue
+            said, ids = [], lambda i: {CF + c for c in who[i]["codes"]}
+            for x, y in ((a, b), (b, a)):
+                rows, w = donors[x], who[x]
+                to = L.by_count(Counter(a_["rep"]["CommitteeName"].strip() for a_ in rows))[:4]
+                said.append(f"\"{w['name']}\": {len(rows)} gifts, {usd(N.money(rows))}, {min(a_['date'] for a_ in rows)} to {max(a_['date'] for a_ in rows)}, most often to {'; '.join(t for t, _ in to)}."
+                            + (f" Also written {'; '.join(w['raws'][1:5])}." if w["raws"][1:] else "")
+                            + (f" It is the registered committee {'; '.join(f'{name_of[c]} ({c})' for c in sorted(w['codes']))}." if w["codes"] else " No committee is registered under this name."))
+                for c in sorted(w["codes"] - who[y]["codes"]):
+                    by = defaultdict(list)
+                    for a_ in donors[y]:
+                        by[a_["rep"]["CommitteeCode"]].append(a_)
+                    said.append(f"The reports of {name_of[c]} list {sum(len(N.pair_up(xs, pays[(c, t)])) for t, xs in by.items())} of the {len(donors[y])} gifts under \"{who[y]['name']}\" as payments it made.")
+            both = {a_["rep"]["CommitteeCode"] for a_ in donors[a]} & {a_["rep"]["CommitteeCode"] for a_ in donors[b]}
+            said.append(f"{len(both)} committees list gifts under both names.")
+            paid_it = sum(N.money([a_ for a_ in donors[x] if CF + a_["rep"]["CommitteeCode"] in ids(y)]) for x, y in ((a, b), (b, a)))
+            first = lambda i: B.S.REPORT + max(donors[i], key=lambda a_: a_["amount"])["ReportId"]
+            out.append({"pair": f"{a}_{b}", "donor_id": a, "donor_name": who[a]["name"], "committee_code": "", "committee_name": who[b]["name"], "gifts": len(donors[b]), "dollars": round(gave[b], 2),
+                        "why_listed": TWO_DONORS + why, "confirmed": 0, "gave_to_it": paid_it, "paid_back": 0, "group_gave": 0, "filings": " ".join(said), "filing_url": first(a), "committee_url": first(b),
+                        "other_id": b, "apart": int(bool(who[a]["codes"] and who[b]["codes"] and who[a]["codes"] != who[b]["codes"]))})
+    return out
+
+
+def second(r):
+    """The id of a pair's second name: a registered committee, or another donor."""
+    assert r.get("other_id") or r["committee_code"], f"no id for {r['committee_name']}"
+    return r.get("other_id") or CF + r["committee_code"]
 
 
 LOG, PAGES = OUT / "searches.jsonl", G.data("evidence") / "pages"  # the pages every evidence run shares
@@ -160,7 +217,9 @@ def read(p):
 
 def needs_page(r):
     """The filings do not settle it: fewer than half the gifts are in the committee's own reports, it is not simply a group
-    and its PAC, and no candidate's name says whose committee it is."""
+    and its PAC, and no candidate's name says whose committee it is. Two donors' names: unless one is a slip in typing the other."""
+    if r.get("other_id"):
+        return "similar spelling" not in r["why_listed"]
     return int(r["confirmed"]) < int(r["gifts"]) / 2 and r["why_listed"] != "same name apart from the word PAC" and "of the candidate" not in r["filings"]
 
 
@@ -241,6 +300,7 @@ def closed():
     pairs = read(OUT / "pairs.csv")
     if not hasattr(B.S, "filed_for"):
         return print("load_money.py has no filed_for: no pair is ruled out by a closed committee")
+    pairs = [r for r in pairs if r["committee_code"]]
     reports = B.S.filed_for({r["committee_code"] for r in pairs})
     con, rows = sqlite3.connect(f"file:{G.DB}?mode=ro", uri=True), []
     for r in pairs:
@@ -266,11 +326,13 @@ def closed():
 def fate(call, cited, user, r):
     """(what to do, relation, who decided). call: what both raters said, or '' if they split. user: the answer given when only same and
     different were offered. r: the filings' counts. A merge needs the filings; a family or a "different" needs only a cited agreement."""
-    gifts, sure = int(r["gifts"]), int(r["confirmed"])
+    gifts, sure = int(r["gifts"]), int(r["gifts"] if r.get("other_id") else r["confirmed"])  # two donors' names: no register to check against, the raters' agreement is all there is
     clean = not any(float(r[k]) for k in ("gave_to_it", "paid_back", "group_gave"))  # one paid the other: never one entity unasked
     other, person = "that of another registered committee" in r["filings"], " of the candidate " in r["filings"]
     if user == "different":
         return "ledger", "different", "user"
+    if r.get("apart") == "1" and call == "same":
+        return "ask", call, ""  # registered as separate committees
     if other and "same" in (user, call) or person and call == "related" and not other and clean:
         return "ask", call, ""  # two registrations are never one; one candidate's name written two ways is no second committee
     if r.get("shut") and "same" in (user, call):
@@ -291,12 +353,13 @@ assert fate("related", False, "", _r(10, 0))[0] == "ask" == fate("", True, "", _
 
 
 assert fate("same", True, "same", _r(10, 9) | {"shut": "closed"})[0] == "ask"
+assert fate("same", True, "", _r(10, 0) | {"other_id": "f"})[0] == "ledger" and fate("same", True, "", _r(10, 0) | {"other_id": "f", "apart": "1"})[0] == "ask"
 
 
 def bridged(plan, group, code, apart, linked):
     """A tie that would chain two families is asked about: the user said "different" of another spelling of the donor, or the
     donor already has a PAC of its very name and this is another committee."""
-    if plan[:2] == ("ledger", "related") and ((group, code) in apart or linked.get(group, {code}) - {code} and code not in linked[group]):
+    if code and plan[:2] == ("ledger", "related") and ((group, code) in apart or linked.get(group, {code}) - {code} and code not in linked[group]):
         return "ask", "related", ""
     return plan
 
@@ -325,6 +388,7 @@ assert components([("b", "c"), ("a", "b"), ("x", "y")]) == {"b": "a", "c": "a", 
 def record(rows):
     """Append the rulings the ledger never held (a recorded decision is not imported twice, AGENTS.md)."""
     old = {(r["entity"], r["relation"], r["id_a"], r["id_b"], r["source"]) for r in LG.load(LG.path(W))}
+    rows = [r | {"id_a": N.in_ledger(r["id_a"]), "id_b": N.in_ledger(r["id_b"])} for r in rows]
     return LG.append(LG.path(W), [{"date": TODAY, **r} for r in rows if (r["entity"], r["relation"], r["id_a"], r["id_b"], r["source"]) not in old])
 
 
@@ -356,16 +420,16 @@ def settle():
             rows.append({"entity": "funder", "relation": "same", "id_a": i, "id_b": "funder-" + L.name_hash("o", L.norm_org(n)), "decided_by": "follows from the user's rule",
                          "basis": f"same (the user's rule of 2026-12-22, decision page: a name flagged as an individual that reads as a committee is a committee): {n}",
                          "source": "data/decide/2026-12-22/answers.json rule_committee_flagged_individual"})
-    ask, kin, same_as = [], [], Counter()
+    ask, kin, same_as, kind = [], [], Counter(), lambda i: "committee" if i.startswith(CF) else "funder"
     for p in pairs:  # one the abbreviation rule gave up after the raters had run
         said.setdefault(p, {"call": "", "cited": False, "source": "", "names": [], "why": "Not put to the raters: the rule stopped this merge because a name in the donor's group paid the committee."})
     shut_out = {x["pair"]: x["why"] for x in read(OUT / "closed.csv")} if (OUT / "closed.csv").exists() else {}
     plans = {}
     for p, r in pairs.items():
         s, r["shut"] = said[p], shut_out.get(p, "")
-        plans[p] = fate(s["call"], s["cited"], answers.get(f"committee_{r['donor_id']}_{CF}{r['committee_code']}", ""), r)
-        same_as[r["donor_id"]] += plans[p][:2] == ("ledger", "same")
-    now = [(x["id_a"], x["id_b"]) for x in LG.current(LG.load(LG.path(W)) + [{"n": "", **x} for x in rows], "funder").values() if x["relation"] == "same"]
+        plans[p] = fate(s["call"], s["cited"], answers.get(f"committee_{r['donor_id']}_{second(r)}", ""), r)
+        same_as[r["donor_id"]] += bool(r["committee_code"]) and plans[p][:2] == ("ledger", "same")
+    now = [(x["id_a"], x["id_b"]) for x in LG.current(N.rulings() + [{"n": "", **x} for x in rows], "funder").values() if x["relation"] == "same"]
     one = components(now)
     who_is = lambda r: one.get(r["donor_id"], r["donor_id"])
     apart = {(who_is(pairs[p]), pairs[p]["committee_code"]) for p, x in plans.items() if x[1:] == ("different", "user")}
@@ -383,36 +447,52 @@ def settle():
         elif rel == "related":
             kin.append((r, s, who))
         else:
-            rows.append({"entity": "committee", "relation": rel, "id_a": r["donor_id"], "id_b": CF + r["committee_code"], "decided_by": who,
+            rows.append({"entity": kind(second(r)), "relation": rel, "id_a": r["donor_id"], "id_b": second(r), "decided_by": who,
                          "basis": f"{rel} ({who}{', decision page, ' + TODAY if who == 'user' else ''}): {r['donor_name']} / {r['committee_name']}. {s['why']}"[:600],
                          "source": s["source"] or r["filing_url"]})
-    made = families_from(kin, rows)
+    now, member, held = [(x["id_a"], x["id_b"]) for x in in_force(rows) if x["relation"] == "same"], LG.families(N.rulings()), []
+    for k in kin:  # a tie that would chain two families in force is asked about
+        try:
+            place([(x["donor_id"], second(x), "new") for x, _, _ in [*held, k]], now, member)
+            held.append(k)
+        except AssertionError:
+            ask.append(k[:2])
+    made = families_from(held, rows)
+    trial = [{"n": "", "detail": "", **x} for x in [*N.rulings(), *rows, *made]]
+    for e in ("funder", "committee"):  # fails, before the ledger is written, on a "different" pair that "same" rulings join
+        LG.groups(trial, e)
+    LG.families(trial)
     n = record(rows + made)
     print(f"{n} new rulings: {dict(Counter((x['entity'], x['relation'], x['decided_by']) for x in rows + made))}")
     questions(ask, answers)
 
 
+def in_force(rows):
+    """The rulings on donors and committees in force once these new ones are added."""
+    return [r for e in ("funder", "committee") for r in LG.current(N.rulings() + [{"n": "", **r} for r in rows], e).values()]
+
+
 def families_from(kin, rows):
     """One family per set of groups that hang together, through the ties and through every "same" in force. Writes the registry."""
-    now = [(r["id_a"], r["id_b"]) for e in ("funder", "committee") for r in LG.current(LG.load(LG.path(W)) + [{"n": "", **r} for r in rows], e).values() if r["relation"] == "same"]
-    ties = [(r["donor_id"], CF + r["committee_code"]) for r, _, _ in kin]
-    root, names = components(now + ties), defaultdict(Counter)
+    now = [(r["id_a"], r["id_b"]) for r in in_force(rows) if r["relation"] == "same"]
+    ties = [(r["donor_id"], second(r)) for r, _, _ in kin]
+    root, names, member = components(now + ties), defaultdict(Counter), LG.families(N.rulings())
     for r, s, _ in kin:
         names[root[r["donor_id"]]].update(s["names"])
     path = N.FAMILIES
     reg = json.loads(path.read_text()) if path.exists() else {"about": "Families of organisations that are tied but separate (AGENTS.md, 2026-12-22), shared by every government. A family is "
                                                              "a label with a permanent id, never an entity: its members' money is never added up as one group's. Membership: data/ledger/rulings.csv, relation related.", "families": []}
     known, out = {f["id"] for f in reg["families"]}, []
+    new = place([(a, b, "fam-" + L.name_hash("family", root[a])) for a, b in ties], now, member)  # a group already in a family brings the other into it
     for r, s, who in kin:
-        k = root[r["donor_id"]]
-        fam = "fam-" + L.name_hash("family", k)
+        fam, k = new[r["donor_id"]], root[r["donor_id"]]
         if fam not in known:
             known.add(fam)
             best = min(names[k], key=lambda n: (-names[k][n], len(n), n))
-            reg["families"].append({"id": fam, "name": best, "status": "in use, name not yet seen by the user", "decided_by": "a rater's wording", "source": "data/money/join_names/agreed.csv"})
-        out += [{"entity": e, "relation": "related", "id_a": i, "id_b": fam, "decided_by": who,
+            reg["families"].append({"id": fam, "name": best, "status": "in use, name not yet seen by the user", "decided_by": "a rater's wording", "source": str((OUT / "agreed.csv").relative_to(W))})
+        out += [{"entity": "committee" if i.startswith(CF) else "funder", "relation": "related", "id_a": i, "id_b": fam, "decided_by": who,
                  "basis": f"related ({who}): {r['donor_name']} / {r['committee_name']}. {s['why']}"[:600], "source": s["source"]}
-                for e, i in (("funder", r["donor_id"]), ("committee", CF + r["committee_code"]))]
+                for i in (r["donor_id"], second(r)) if member.get(i) != fam]
     path.write_text(json.dumps(reg, indent=1, ensure_ascii=False) + "\n")
     return list({(x["id_a"], x["id_b"]): x for x in out}.values())
 
@@ -441,7 +521,7 @@ assert place([("a", "c", "new")], [("a", "a2")], {"a2": "old"}) == {"a": "old", 
 def apply():
     answers = json.loads((DECIDE / "answers.json").read_text())
     q = {i["id"]: i for i in json.loads((DECIDE / "queues/1-names.json").read_text())["items"]}
-    held, src = LG.load(LG.path(W)), f"{(DECIDE / 'answers.json').relative_to(W)} "
+    held, src = N.rulings(), f"{(DECIDE / 'answers.json').relative_to(W)} "
     rows, ties, about, names = [], [], {}, {}
     for k, v in answers.items():
         if not k.startswith("join_") or not v.get("value"):
@@ -498,10 +578,10 @@ def questions(ask, answers):
             "options": [{"value": "related", "label": "Yes, related"}, {"value": "separate", "label": "No, ask one by one"}]})
     out = []
     for r, s in sorted(ask, key=lambda x: -float(x[0]["dollars"])):
-        before = answers.get(f"committee_{r['donor_id']}_{CF}{r['committee_code']}", "")
+        before = answers.get(f"committee_{r['donor_id']}_{second(r)}", "")
         family = s["names"][0] if s["names"] else f"{r['donor_name']} groups"
-        out.append({"id": f"join_{r['donor_id']}_{CF}{r['committee_code']}", "lines": [
-            {"k": "Donor", "v": r["donor_name"], "num": f"{usd(r['dollars'])} in {r['gifts']} gifts"}, {"k": "Committee", "v": r["committee_name"], "num": r["committee_code"], "url": r["committee_url"]},
+        out.append({"id": f"join_{r['donor_id']}_{second(r)}", "lines": [
+            {"k": "Donor", "v": r["donor_name"], "num": f"{usd(r['dollars'])} in {r['gifts']} gifts"}, {"k": "Other name" if r.get("other_id") else "Committee", "v": r["committee_name"], "num": r["committee_code"], "url": r["committee_url"]},
             *([{"k": "You said", "v": f"{before}, when only same and different were offered. The evidence below does not bear that out, so it was not applied."}] if before else []),
             {"k": "The filings", "v": r["filings"], "url": r["filing_url"]},
             {"k": "The raters", "v": s["why"], **({"url": s["source"]} if s["cited"] else {})},

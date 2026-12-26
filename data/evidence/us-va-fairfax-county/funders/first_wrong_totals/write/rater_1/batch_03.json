@@ -1,0 +1,53 @@
+{"entities": [
+{"id": "funder-7af029fcc0", "kind": "cause group", "industry": "public-safety-justice",
+ "claims": [
+  {"blank": "did", "text": "Justice For All gave $48,000 in 13 gifts to 5 committees from 2021 to 2026, according to the state's campaign finance record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $48,000 in 13 gifts to 5 committees, 2021 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recipient was Friends of Steve Descano, a candidate committee, which received $32,500 in 6 gifts from 2021 to 2024.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of Steve Descano (candidate committee): $32,500 in 6 gifts, 2021-12-19 to 2024-09-21", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page or state's-record line says what Justice For All is or who runs it; the filing names and the search previews do not settle it.",
+  "money": "No opened page or state's-record line says who funds or belongs to the group.",
+  "stake": "No opened page or state's-record line ties the group to a Fairfax County bill, licence, rate, tax or project.",
+  "dispute": "No lawsuit, investigation, settlement or public fight appears in the evidence.",
+  "other_side": "No opponents of the group are named in the evidence.",
+  "own_case": "The group's own words are not in the evidence; no page it runs was opened."
+ },
+ "followups": [
+  {"blank": "who", "query": "Justice For All Virginia Criminal Justice Reform Fairfax", "why": "who: the blank is empty; the filing names Virginia Criminal Justice Reform as an alias and no opened page says what the group is"}
+ ]
+},
+{"id": "funder-5056ae115a", "kind": "unclear", "industry": "unclear",
+ "claims": [
+  {"blank": "did", "text": "Northern Virginia Build PAC gave $143,500 in 79 gifts to 35 committees from 2020 to 2026, according to the state's campaign finance record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $143,500 in 79 gifts to 35 committees, 2020 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recipient was Friends of David Bulova, a candidate committee, which received $14,500 in 5 gifts from 2020 to 2025.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To Friends of David Bulova (candidate committee): $14,500 in 5 gifts, 2020-11-23 to 2025-10-14", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page or state's-record line says what the PAC is; the only link to a parent comes from unchecked notes, which are not quoted.",
+  "money": "No opened page or state's-record line says who pays for or belongs to the PAC.",
+  "stake": "No opened page or state's-record line ties the PAC to a Fairfax County bill, licence, rate, tax or project.",
+  "dispute": "No lawsuit, investigation, settlement or public fight appears in the evidence.",
+  "other_side": "No opponents of the PAC are named in the evidence.",
+  "own_case": "The PAC's own words are not in the evidence; no page it runs was opened."
+ },
+ "followups": [
+  {"blank": "who", "query": "Northern Virginia Build PAC NVBIA political action committee", "why": "who and money: unchecked notes say it is the PAC of the Northern Virginia Building Industry Association, but no opened page confirms the link, which also decides its industry"}
+ ]
+},
+{"id": "funder-5597ef728e", "kind": "union", "industry": "labour-unions",
+ "claims": [
+  {"blank": "did", "text": "SEIU COPE gave $2,380,786 in 583 gifts to 74 committees from 2020 to 2026, according to the state's campaign finance record.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "Gave $2,380,786 in 583 gifts to 74 committees, 2020 to 2026, every committee type.", "allegation": false},
+  {"blank": "did", "text": "Its largest recipient was ActBlue Virginia, a PAC committee, which received $854,500 in 395 gifts from 2020 to 2026.", "url": "https://apps.elections.virginia.gov/SBE_CSV/CF/", "quote": "To ActBlue Virginia (PAC committee): $854,500 in 395 gifts, 2020-12-22 to 2026-07-29", "allegation": false}
+ ],
+ "missing": {
+  "who": "No opened page says what SEIU COPE is or who runs it; the only opened page is about SEIU Virginia 512's Fairfax chapter, a different body that does not name COPE.",
+  "money": "No opened page or state's-record line says who funds or belongs to COPE; the parent named in unchecked notes is not quoted.",
+  "stake": "The only opened Fairfax page is SEIU Virginia 512's chapter page on county collective bargaining; it does not name SEIU COPE, so it cannot be tied to this funder.",
+  "dispute": "The Fairfax Workers Coalition lawsuit appears only in a search preview and concerns the Fairfax chapter's election petition, not COPE; its outcome is not in the evidence.",
+  "other_side": "The opponents named in the previews (the Fairfax Workers Coalition) are tied to the chapter's petition, not to COPE, so they are not used.",
+  "own_case": "COPE's own words are not in the evidence; the opened page is the Fairfax chapter's site."
+ },
+ "followups": [
+  {"blank": "money", "query": "SEIU COPE Service Employees International Union political committee", "why": "who and money: the filing name says Service Employees International Union; no opened page says who runs or funds COPE"}
+ ]
+}
+]}

@@ -197,12 +197,17 @@ def fetch(url, cache, exempt, links=False):
         if len(body) > MAX_BYTES:
             return row | {"status": "no page: too large"}, ""
         text, title, outlet, published = text_of(body, (head.get("Content-Type") or "").lower(), row["final_url"], links)
+        sys.path[:0] = [str(Path(__file__).resolve().parent)]  # a worker process does not start in this folder
+        from search import no_contacts  # here: search.py imports this file
+        title, outlet = no_contacts(title), no_contacts(outlet)  # the index is in git, the text is not
         row |= {"title": title, "outlet": outlet or on(host, [host.removeprefix("www.")]), "published": published, "chars": len(text)}
         if len(text) < 3000 and BLOCK_PAGE.search(title + " " + text):
             return row | {"status": "refused: a block page"}, ""
         if len(text) < MIN_CHARS:
             return row | {"status": "no page: too little text to read"}, ""
         return row | {"status": "ok", "file": hashlib.sha1(url.encode()).hexdigest()[:12] + ".txt"}, text
+    except ImportError:  # our own fault, never the site's: stop
+        raise
     except Exception as e:  # one bad page must not stop the run; it is logged and tried again next time
         return row | {"status": f"failed: {type(e).__name__} {str(e)[:80]}"}, ""
 
