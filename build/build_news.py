@@ -103,15 +103,18 @@ def build():
     tables.fresh(con, tables.NEWS)
     cand = {f"{r['article_id']}~{r['entity_id']}": r for r in G.read_held(N / "candidates.csv")}
     rul, wait = {}, listed()
-    for r in G.read_held(J / "agreed.csv"):
-        if held(r, wait):
+    joined = LG.people(W) | dict(con.execute("SELECT from_id, into_id FROM funder_merge"))  # judged under an id since joined to another
+    one = lambda mid: (mid.split("~")[0], joined.get(mid.split("~")[1], mid.split("~")[1]))
+    agreed = G.read_held(J / "agreed.csv")
+    stop = {one(r["mention_id"]) for r in agreed if held(r, wait)}  # held under one id of a person: held under all
+    for r in agreed:
+        if one(r["mention_id"]) in stop:
             continue
         rul[r["mention_id"]] = (r["about"], r["r1_bill"] if r["r1_bill"] == r["r2_bill"] else "unclear", "two raters agreeing")
     for ans in G.rulings("news_answers"):  # the user's rulings on splits: value is the "about" chosen
         for k, v in json.loads(ans.read_text()).items():
             if k.startswith("m_") and v.get("value"):
-                rul[k[2:]] = (v["value"], rul.get(k[2:], ("", "", ""))[1] or "unclear", "the user")
-    joined = LG.people(W) | dict(con.execute("SELECT from_id, into_id FROM funder_merge"))  # judged under an id since joined to another
+                rul[k[2:]] = (v["value"], rul.get(k[2:], ("", "", ""))[1] or "unclear", v.get("by") or "the user")
     arts = {}
     mentions = {}
     for mid, (about, bill, who) in rul.items():
