@@ -51,10 +51,6 @@
     "payments": "https://campaignfinance.maryland.gov/",
     "report": "https://campaignfinance.maryland.gov/?report="
   },
-  "budget": {
-    "name": "Department of Budget and Management",
-    "url": "https://dbm.maryland.gov/budget/"
-  },
   "news": {
     "since": "2023",
     "outlets": ["Maryland Reporter", "Baltimore Fishbowl", "The Southern Maryland Chronicle", "Montgomery Community Media", "Source of the Spring", "Southern Maryland News Net", "The Washington Informer", "Baltimore Beat", "Baltimore Jewish Times"]
