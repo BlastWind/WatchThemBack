@@ -5,7 +5,7 @@ import { bodies, bodyShown, bodySwitch, roleOf, seatOf, subjectLabel, routineCar
   memberHref, topicHref, moneyHref, billHref, link, out, icon, title, face, who, partyChip, facts, leanKey, tallyBar, bar, track, statePill, tone, label, billRow, patronWord,
   countBreaks, tabs, filterBox, fold, seg, drop, box, sourceVotes, sourceMoney, sourceTopics, here, govHref, politicianHref,
   crumbsOf as crumbs, measures, parts, pageHead, spectrum, type Kid, type Body, type Split, type Member, type TopicCard, type BillPage, type BillRow, type Roll, type View, type Gov, type Committees } from './v3lib.js';
-import { about, govName, home, homeLinks, limits } from './v3home.js';
+import { about, byState, govName, home, homeLinks, limits } from './v3home.js';
 import { money as moneyWeb, funderPage } from './v3money.js';
 import { gapLink, notLoaded, transparency } from './v3transparency.js';
 import { ACTS, billsBy, type ActKind, type OfficeDTO } from './v3office.js';
@@ -570,8 +570,11 @@ let govs: Gov[] = [], turn = 0, last = '', drawn = ''; // drawn: the path of the
 const notFound = (lede: Kid): View => ({ title: 'Not found', body: h('header', { class: 'head' }, h('h1', { tabindex: -1 }, 'That page is not here.'), h('p', { class: 'lede' }, lede)) });
 const menu = settingsMenu();
 /** Which government is open, and the way to another. */
-const govMenu = (open: Gov): HTMLElement => drop('govs', govName(open) + '. Switch government', [open.name, icon('chevron')],
-  govs.map(g => h('a', { href: '/' + g.id, 'aria-current': g === open ? 'true' : null }, h('b', null, govName(g)), h('small', null, g.body))), h('a', { href: '/' }, 'All governments'));
+function govMenu(open: Gov): HTMLElement {
+  const el = drop('govs', govName(open) + '. Switch government', [open.name, icon('chevron')], byState(govs, (g, ...text) => h('a', { href: '/' + g.id, 'aria-current': g === open ? 'true' : null }, text)), h('a', { href: '/' }, 'All governments'));
+  el.classList.add('govlist');
+  return el;
+}
 /** The top bar: a government's views and search inside one; the way into a report, who we are, the code and the theme everywhere else. */
 function topBar(gov: Gov | undefined, name: string): void {
   nav.hidden = search.hidden = menu.hidden = !gov;

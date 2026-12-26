@@ -1,6 +1,6 @@
 // The front page (/): what the site is, the map that opens a government, what is collected and how it links, how it is made,
 // what the record leaves out, and how to help. Its Virginia examples are named in static/governments.json.
-import { icon, flat, h, out, s, type Gov, type Kid, type View } from './v3lib.js';
+import { drop, icon, flat, h, out, s, type Gov, type Kid, type View } from './v3lib.js';
 import { meaning, picture, stage } from './v3art.js';
 
 const REPO = 'https://github.com/BlastWind/WatchThemBack';
@@ -16,7 +16,16 @@ const video = ({ id, name }: { id: YouTubeId; name: string }): HTMLElement => id
 
 // ---- the map: click a state to see which of its governments can be opened ----
 interface StateDTO { id: Gov['id']; name: string; d: string }
-export const govName = (g: Gov): string => g.name + ' ' + g.level.charAt(0).toUpperCase() + g.level.slice(1);
+/** What a list of governments calls one: "Virginia General Assembly", "Fairfax County". */
+export const govName = (g: Gov): string => g.level === 'state' ? g.name + ' ' + g.body : g.name;
+/** Every government under its state, states by name, the state's own first (the user, 2026-12-26). `row` draws one: a link in the bar, a choice on the front page. */
+export function byState(govs: Gov[], row: (g: Gov, ...text: Kid[]) => HTMLElement): HTMLElement[] {
+  const states = new Map<string, Gov[]>();
+  for (const g of govs) { const id = g.id.split('-').slice(0, 2).join('-'); states.set(id, [...states.get(id) || [], g]); } // 'us-va' for 'us-va-fairfax-county'
+  return [...states].map(([id, of]) => ({ of, name: of.find(g => g.id === id)?.name ?? of[0].parent?.name ?? id })).sort((a, b) => a.name.localeCompare(b.name))
+    .map(({ name, of }) => h('div', { class: 'under', role: 'group', 'aria-label': name }, h('b', { 'aria-hidden': 'true' }, name),
+      of.sort((a, b) => a.id.split('-').length - b.id.split('-').length || a.name.localeCompare(b.name)).map(g => row(g, h('span', null, govName(g)), h('small', null, g.level === 'state' ? 'State government' : g.body)))));
+}
 /** What the map is zoomed to: one state, or nothing. */
 type Place = StateDTO | null;
 const SHEET = { w: 1100, h: 610 }, MAX_ZOOM = 9;
@@ -58,7 +67,21 @@ function map(states: StateDTO[], govs: Gov[]): Kid {
   zoom(null);
   return root;
 }
-const govRow = (g: Gov): HTMLElement => h('li', null, h('a', { class: 'go', href: '/' + g.id }, 'See ' + g.name + '\'s Report', s('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' }, s('path', { d: 'M4 12h15M13 5.5 19.5 12 13 18.5' }))));
+/** "[Virginia]'s Report, Go": opens on the first government of the list. */
+function chooser(govs: Gov[]): Kid {
+  if (!govs.length) return null;
+  const name = h('span', null), go = h('a', { class: 'go' }, 'Go', s('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' }, s('path', { d: 'M4 12h15M13 5.5 19.5 12 13 18.5' })));
+  const rows = new Map<Gov, HTMLElement>(), list = byState(govs, (g, ...text) => { const el = h('button', { type: 'button', onclick: () => { choose(g); menu.removeAttribute('open'); menu.querySelector('summary')!.focus(); } }, text); rows.set(g, el); return el; });
+  const menu = drop('choose', '', [name, icon('chevron')], list);
+  menu.classList.add('govlist');
+  const choose = (to: Gov): void => {
+    name.textContent = to.name; go.setAttribute('href', '/' + to.id); go.setAttribute('aria-label', 'Go to ' + to.name + '\'s report');
+    menu.querySelector('summary')!.setAttribute('aria-label', to.name + '. Choose a government');
+    for (const [g, el] of rows) el.setAttribute('aria-pressed', String(g === to));
+  };
+  choose(govs[0]);
+  return h('div', { class: 'opens' }, h('span', { class: 'whose' }, menu, '\'s Report'), go);
+}
 
 // ---- the matrix: the same four subjects down the side and across the top; each box and each subject explains itself beside the grid ----
 type Example = NonNullable<Gov['examples']>;
@@ -243,7 +266,7 @@ export async function home(govs: Gov[]): Promise<View> {
     h('section', { class: 'band hero' },
       h('div', null, h('h1', { tabindex: -1 }, 'Politicians, donors, bills, issues, and news, ', h('s', null, 'scattered across the web'), ' aggregated in one platform and cross-referenced to reveal insights.'),
         h('p', null, 'We provide a methodology to analyze any government at any level. Brought to you by ', h('a', { href: '/about' }, 'Andrew Chen'), ', a candidate for Virginia State Senate. WatchThemBack is completely open-source and free. May we all live under the Sun!'),
-        waits(h('ul', { class: 'opens' }, govs.map(govRow)))),
+        waits(h('div', null, chooser(govs)))),
       map(states, govs)),
     demo?.examples ? h('section', { id: 'data', class: 'band data' }, h('div', { class: 'intro' },
       h('header', null, h('h2', null, 'The WatchThemBack™ Report'), h('p', null, 'We identified four main subjects: politicians, donors, bills, and issues. The cross-product of these subjects produces the bulk of our analysis. We also scrape for news about politicians and donors. Together, we hope to make the activity of US politics blatantly clear. You should not need to be a journalist to understand insights from the available records.')), video(VIDEOS.demo)),

@@ -825,3 +825,4 @@ Where they split, had no page, or no answer was suggested, the page's own defaul
 - **Maryland:** food and drink for fundraisers is Events. Angela McIntosh's records are one person. Industry labels stop at 52.1% of the dollars, and the pages say so.
 - **Local 2068 (the user, 2026-12-26):** it is the firefighters' union itself, separate from its PAC and related to it. This replaces the "same" given on the page for "Local 2068" and "FirePAC Local 2068, Inc.", which could not hold beside the
   answer on "Fire Pac Local 2068". The PAC's two spellings are one donor.
+- **Choosing a government (the user, 2026-12-26):** the front page says "[Virginia]'s Report, Go", the name being a menu; that menu and the one in a report's top bar list governments under their state, the state's own first (`byState` in `app/src/v3home.ts`).
