@@ -37,6 +37,14 @@
   "law": "the Maryland Code",
   "elections_office": "the State Board of Elections",
   "results_from": "2022",
+  "terms_start": {
+    "2026-11": {
+      "Delegate": "2027-01-13",
+      "Senator": "2027-01-13",
+      "Governor": "2027-01-20",
+      "Lieutenant Governor": "2027-01-20"
+    }
+  },
   "money": {
     "name": "State Board of Elections",
     "gifts": "https://campaignfinance.maryland.gov/",

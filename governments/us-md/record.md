@@ -26,10 +26,12 @@ Checked 2026-12-25. The answers, item by item, are in `questionnaire.md`; sample
 ## Traps for the loaders
 
 People and terms
-- **A new legislature is about to sit.** All seats and statewide offices were elected on 3 November 2026. Members' terms begin on the second Wednesday of January (13 January 2027), the Governor's on the third (20 January). Until then the site's member list is the old one.
+- **A new legislature is about to sit.** All seats and statewide offices were elected on 3 November 2026. Members' terms begin on the second Wednesday of January (13 January 2027), the Governor's on the third (20 January). Until then the site's member list is the old one, and the winners who hold no seat yet are shown as elected, with that day (`terms_start` in `names.json`).
 - The member list ignores `?ys=`: it always shows today's members. A member's page and a committee's page do follow the session.
 - Vote sheets print last names only, with an initial for namesakes ("Jones, A.", "Washington, M."), and "Speaker" or "Mr. President" for whoever presides. The Speaker changed in December 2025. The member's own page has a slug (`jones`, `barnes`, `moon01`), which is the source's id; sponsors link to it.
-- **Whoever moved from the House to the Senate has two short names** (`love01`, `love02`), so two member records until the ledger joins them: eight people since 2023.
+- **Whoever moved from the House to the Senate has two short names** (`love01`, `love02`), so two member records: eight people since 2023, joined in the ledger on 2026-12-25 (`data/people/us-md/`). The House printed Carl Jackson's name once more, as absent, after the Senate had it.
+- **Eric Luedtke won District 14 again in November 2022 and never sat in the years loaded**: in the House from 12 January 2011 to 11 January 2023, then the Governor's Chief Legislative Officer from 18 January ([Maryland Manual](https://msa.maryland.gov/msa/mdmanual/08conoff/gov/staff/former/html/msa15447.html)). Shown as "won, then left office".
+- Four sitting judges were delegates (Finifter, Dumais, Vitale, Malone), all before the votes loaded: none has a second record here.
 - Nine members left in January 2023, before or just after the session began. Their pages for it state no district and no party; both come from the 2022 result.
 - District numbers and shapes changed for the 2022 election. A House district is whole (3 seats) or split into A, B, C (1 or 2 seats): `seats` is 3.
 
@@ -57,6 +59,7 @@ Judges
 - A judge may stand in both parties' primaries. The files print the primary, not the judge's party: no party is kept.
 - Names differ between the ballot and the Manual (a judge who married, a nickname). A judge is matched to an election only within one court and county, and after they took the seat.
 - An appointed judge who has not faced voters yet has `took office`.
+- A judge's term runs from the election (Article IV, section 3), and no list gives a first day for a new one. Winners of 2026 who are not in the Manual yet are shown as elected, "not on the official list yet".
 
 Money
 - **A returned contribution is a positive amount** with `isReturn` true (API), `Return State` Yes and `Monetary (Return)` (CSV export). Turn it negative.
@@ -81,3 +84,7 @@ Elections
 - Files of 2018 and earlier are named differently from those of 2022 and 2026. Only their judges are loaded.
 - Eight people won a primary in 2022 or 2026 and are not among November's candidates: shown as `not on a ballot found by us`, since "won the primary" reads as a seat won.
 - A ballot name can change between primary and general ("Joseline Pena-Melnyk", "Joseline A. Peña-Melnyk"): joined only within one office and district.
+
+## Labels we added (2026-12-25)
+
+52.1% of the dollars politicians got from organisations and committees has an industry (`data/money/us-md/METHOD.md`, "Judged"). Trap: the State's register often writes a group's name with the place last ("Bankers PAC, Maryland") or cuts it short, so a search for the name as filed finds the right page and does not recognise it. Research on the 40 largest donors: `data/evidence/us-md/METHOD.md`.

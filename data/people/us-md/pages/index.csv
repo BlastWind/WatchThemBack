@@ -1,0 +1,9 @@
+url,final_url,date,status,file,title,outlet,published,chars
+https://en.wikipedia.org/wiki/C._T._Wilson,https://en.wikipedia.org/wiki/C._T._Wilson,2026-12-25,failed: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-,,,,,0
+https://renaudbrowndelegate45.com/,https://renaudbrowndelegate45.com/,2026-12-25,failed: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-,,,,,0
+https://www.wfmd.com/2022/06/20/get-to-know-angela-mcintosh-for-maryland-state-senate-district-3/,https://www.wfmd.com/2022/06/20/get-to-know-angela-mcintosh-for-maryland-state-senate-district-3/,2026-12-25,failed: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-,,,,,0
+https://msa.maryland.gov/msa/mdmanual/05sen/former/html/msa15450.html,https://msa.maryland.gov/msa/mdmanual/05sen/former/html/msa15450.html,2026-12-25,ok,f7c8b88b27c6.txt,SENATE,msa.maryland.gov,,4497
+https://mgaleg.maryland.gov/mgawebsite/Members/Details/jackson04?ys=2025RS,https://mgaleg.maryland.gov/mgawebsite/Members/Details/jackson04?ys=2025RS,2026-12-25,ok,11a7ed542d97.txt,Members,mgaleg.maryland.gov,2025-12-22,2991
+https://renaudbrowndelegate45.com/,https://renaudbrowndelegate45.com/,2026-12-25,ok,9ee1f5abea3a.txt,Renaud Brown for Delegate 2026,Renaud Brown for Delegate 2026,,7641
+https://en.wikipedia.org/wiki/C._T._Wilson,https://en.wikipedia.org/wiki/C._T._Wilson,2026-12-25,ok,ef622689b482.txt,C. T. Wilson - Wikipedia,"Wikimedia Foundation, Inc.",2011-01-16,24771
+https://www.wfmd.com/2022/06/20/get-to-know-angela-mcintosh-for-maryland-state-senate-district-3/,https://www.wfmd.com/2022/06/20/get-to-know-angela-mcintosh-for-maryland-state-senate-district-3/,2026-12-25,ok,f0076fd3d3c0.txt,Get To Know: Angela McIntosh For Maryland State Senate District 3,930 Wfmd Free Talk,2022-06-20,791

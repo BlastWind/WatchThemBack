@@ -1,0 +1,60 @@
+{
+ "name": "us-md-third_2026-12-25",
+ "input": "data/money/us-md/industry/third_2026-12-25/rate/input.csv",
+ "id": "id",
+ "show": [
+  "name",
+  "evidence"
+ ],
+ "prompt": "data/money/us-md/industry/third_2026-12-25/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 50,
+ "fields": {
+  "industry": [
+   "party-candidate",
+   "energy-utilities-environment",
+   "gambling",
+   "labour-unions",
+   "health",
+   "finance-insurance",
+   "real-estate",
+   "construction",
+   "law-lobbying",
+   "alcohol",
+   "tobacco-cannabis",
+   "technology-media",
+   "transport-automotive",
+   "defense-contracting",
+   "manufacturing",
+   "agriculture-food",
+   "retail-hospitality",
+   "business-professional",
+   "elections-representation",
+   "multi-issue",
+   "guns",
+   "public-safety-justice",
+   "unclear",
+   "unclear"
+  ],
+  "kind": [
+   "business",
+   "association",
+   "union",
+   "cause group",
+   "party or candidate group",
+   "government",
+   "other",
+   "unclear"
+  ]
+ },
+ "agree_on": [
+  "industry"
+ ],
+ "free": [
+  "what",
+  "source",
+  "quote"
+ ],
+ "out": "data/money/us-md/industry/third_2026-12-25/rate",
+ "tools": "Read,Write"
+}

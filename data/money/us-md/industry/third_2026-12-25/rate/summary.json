@@ -1,0 +1,26 @@
+{
+ "name": "us-md-third_2026-12-25",
+ "items": 400,
+ "agreed": 369,
+ "disagreed": 31,
+ "agreed_by_value": {
+  "unclear": 207,
+  "construction": 14,
+  "law-lobbying": 19,
+  "real-estate": 20,
+  "retail-hospitality": 13,
+  "finance-insurance": 5,
+  "business-professional": 11,
+  "transport-automotive": 17,
+  "technology-media": 3,
+  "party-candidate": 8,
+  "defense-contracting": 3,
+  "health": 22,
+  "energy-utilities-environment": 8,
+  "labour-unions": 13,
+  "alcohol": 4,
+  "agriculture-food": 1,
+  "gambling": 1
+ },
+ "blind_test": {}
+}

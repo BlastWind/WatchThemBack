@@ -1,0 +1,13 @@
+{
+ "name": "join-names-us-md-2026-12-25",
+ "items": 196,
+ "agreed": 165,
+ "disagreed": 31,
+ "agreed_by_value": {
+  "same": 71,
+  "related": 85,
+  "unclear": 8,
+  "different": 1
+ },
+ "blind_test": {}
+}

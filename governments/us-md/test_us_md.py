@@ -31,6 +31,12 @@ assert one("SELECT COUNT(*) FROM candidacy c JOIN election e ON e.id = c.electio
 sits = dict(con.execute("SELECT office, COUNT(DISTINCT politician_id) FROM office_term GROUP BY 1"))
 assert (sits["Supreme Court Justice"], sits["Appellate Court Judge"]) == (7, 15) and sits["Circuit Court Judge"] > 150, sits
 
+# elected and not in office yet: nobody is listed among the judges who is not on the Manual's lists, and no term of 2026's winners begins before the law says
+pages = json.loads((W / "app/static/data/us-md/v3-flows.json").read_text())["ran"]
+judge = {p for p, in con.execute("SELECT politician_id FROM office_term WHERE office LIKE '%Judge' OR office LIKE '%Justice'")}
+assert not [p[1] for p in pages if p[6] == "Courts" and p[0] not in judge] and {p[6] for p in pages if p[1] == "Eric Luedtke"} == {"Left"}
+assert G.NAMES["terms_start"]["2026-11"]["Senator"] == G.NAMES["terms_start"]["2026-11"]["Delegate"] == "2027-01-13"
+
 # the Governor of the years loaded
 assert one("SELECT COUNT(DISTINCT politician_id) FROM governor_action") == 1 and one("SELECT COUNT(*) FROM governor_action WHERE politician_id = ''") == 0
 

@@ -1,0 +1,1142 @@
+{
+ "order": 1,
+ "title": "What some donors openly are",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, or had no page to show. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-164e67b984",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Integrity Title & Escrow Company, LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Title and escrow company, listed under real estate"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Real estate",
+     "num": "Title and escrow company listed under real estate"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-08e44b00d2",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Filemon Vela for Congress"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Party and candidate groups",
+     "num": "Committee of Filemon Vela for Congress, a candidate's federal campaign committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Party and candidate groups",
+     "num": "Campaign committee of a U.S. House candidate, Filemon Vela"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "party-candidate",
+     "label": "Party and candidate groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-17e718810a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Peloton LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Retail and hospitality",
+     "num": "Peloton store locations in Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Business with paid Peloton subscribers"
+    },
+    {
+     "k": "Page",
+     "v": "Look at the list of Peloton or find store on map.",
+     "url": "https://www.mallsinamerica.com/peloton-locations/maryland"
+    }
+   ],
+   "options": [
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-434acfc074",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Encore Capital Group"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Finance and insurance",
+     "num": "Financial company; complaints concern debt collection"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found showing what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "It ranks 10 of the 100 most complained-about financial companies we track.",
+     "url": "https://returntoshame.com/companies/encore-capital-group"
+    }
+   ],
+   "options": [
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7c1957457d",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "BSC America"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Transportation and automotive",
+     "num": "Auto auction company offering asset management and sales services"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Auction and asset-sale firm: real estate, equipment and other assets"
+    },
+    {
+     "k": "Page",
+     "v": "BSC America is the primary auto auction facility for the Edgewood and Bel Air MD area.",
+     "url": "https://businessyab.com/explore/united_states/maryland/harford_county/1_abingdon/edgewood/business_center_way/1300/bsc_america.html"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-26735e29ad",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Charles County Fraternal Order Of Police PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Labour unions",
+     "num": "Fraternal Order of Police lodge, listed as a labor union"
+    },
+    {
+     "k": "Page",
+     "v": "Organized Labor and Unions",
+     "url": "https://pro-unionsweb.com/unions/MarylandUnions.htm"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-185f1283c6",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Howard County Police Supervisors Alliance PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Fraternal benefit society of Howard County police supervisors"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Labour unions",
+     "num": "Police supervisors' fraternal membership benefit society"
+    },
+    {
+     "k": "Page",
+     "v": "Designated as a Fraternal beneficiary societies and associations, which provide payment of life, sickness, accident or other benefits to members.",
+     "url": "https://projects.propublica.org/nonprofits/organizations/320321429"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-3dfe77830d",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "David Layfield and Associates, Inc"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page states what this firm does"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Real estate",
+     "num": "Real estate company listed among Salisbury real estate companies"
+    },
+    {
+     "k": "Page",
+     "v": "Top Salisbury Real Estate Startups",
+     "url": "https://estateinnovation.com/17-top-salisbury-real-estate-startups-companies/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-3238af6a9b",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Guardian Termite & Pest Control Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name only; opened pages conflict on its business"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Pest control services business in Maryland"
+    },
+    {
+     "k": "Page",
+     "v": "Services offered: Pest Control Services",
+     "url": "https://www.thepestadvice.com/companies/local/guardian-termite-pest-control-8625-leonardtown-road-10405.html"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-4781903a24",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "1199 SEIU UHWE New York State PAF"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political action fund of the 1199 SEIU union"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9eef499d01",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Steamfitters Local Union 602 Political A"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political action fund of the Steamfitters Local 602 union"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-03f398b92f",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Tri County Abstract"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Title and abstract company in Leonardtown, Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Pages give conflicting categories: title company and insurance agency"
+    },
+    {
+     "k": "Page",
+     "v": "Title Company Near Me in Leonardtown, MD",
+     "url": "https://www.chamberofcommerce.com/business-directory/maryland/leonardtown/title-company/2856156-tri-county-abstract-inc"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-89fa5cf6ee",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Ravenwood Press"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Photographer's business with a publishing banner"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Technology, telecom and media",
+     "num": "Book publishing imprint of a Maryland photographer"
+    },
+    {
+     "k": "Page",
+     "v": "Middleton Evans is one of Maryland’s most devoted photographers.",
+     "url": "https://ravenwoodpress.com/about/"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-e6ac5fa35e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "C. Steinweg (USA), Inc. PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Import and export trading business, per trade data"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Company PAC of C. Steinweg (USA), Inc.; business not shown on pages"
+    },
+    {
+     "k": "Page",
+     "v": "primarily engages in the import and export business of products",
+     "url": "https://en.52wmb.com/buyer/3671789"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-d22db292d2",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Baltimore Fire Officers IAFF Local 964"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Fire officers' union local, IAFF Local 964"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Fire officers' group named IAFF Local 964"
+    },
+    {
+     "k": "Page",
+     "v": "Baltimore Fire Officers\nIAFF Local 964",
+     "url": "https://www.baltimorefireofficers.com/contact"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-e1578717c2",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Gerard E Evans, LTD"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Law, lobbying and consulting",
+     "num": "Annapolis lobbying firm; principal is Gerard E. Evans"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name of a lobbyist's firm; no opened page shows this entity"
+    },
+    {
+     "k": "Page",
+     "v": "Gerard E. Evans has been one of Annapolis’ top lobbyists for the past twenty-five years.",
+     "url": "https://www.lobbymd.com/about-us"
+    }
+   ],
+   "options": [
+    {
+     "value": "law-lobbying",
+     "label": "Law, lobbying and consulting"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1e35c39220",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Communications Workers of America-COPE P"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political committee of the Communications Workers of America union"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-f07cecdf50",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Maryland Green Industry Council Inc"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Agriculture and food",
+     "num": "Coalition of associations for Maryland green industry businesses"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Coalition of green-industry trade associations in Maryland"
+    },
+    {
+     "k": "Page",
+     "v": "The Maryland Green Industry Council (MaGIC) is a coalition of associations, established in 2002, whose purpose is to represent Green Industry interests",
+     "url": "https://www.mdarborist.com/content.asp?contentid=33"
+    }
+   ],
+   "options": [
+    {
+     "value": "agriculture-food",
+     "label": "Agriculture and food"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-0d4aec0e0a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Carl Belt, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Crane rental company in Cumberland, Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Construction and engineering",
+     "num": "Crane rental company in Cumberland, Maryland"
+    },
+    {
+     "k": "Page",
+     "v": "Carl Belt, Incorporated is a crane rental company in Cumberland, MD, offering all terrain crane, mobile crane, rough terrain crane rt and truck crane rentals.",
+     "url": "https://cranemap.com/listings/carl-belt-incorporated/"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-26d66449f7",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Plumbers and Steamfitters UA Local 486 PAC Fund"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political fund of a Plumbers and Steamfitters union local"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this fund is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-29dd09b6b0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Physician Assistants Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Health care",
+     "num": "Political action committee of physician assistants"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "A collaboration agreement must include a Physician Assistant and one or more Patient Care Team physicians.",
+     "url": "https://www.mbp.state.md.us/licensure_ahapp_pa.aspx"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-96cc8d23a1",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Architects PAC, Maryland"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Construction and engineering",
+     "num": "Political committee for architects in Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-e5843058bb",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Emergency Medicine PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Health care",
+     "num": "Political committee for emergency medicine physicians"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-5ab1a68798",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Apex CoVantage, LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Technology, telecom and media",
+     "num": "Company providing software and knowledge process outsourcing"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Pages found do not show what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "Apex CoVantage is a company that provides Software, Knowledge process outsourcing, Grid network and more.",
+     "url": "https://discovery.patsnap.com/company/apex-covantage/"
+    }
+   ],
+   "options": [
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-789ea41a38",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Asbestos Workers PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political action committee of the Asbestos Workers union"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Pages found do not show what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "Asbestos Workers is the recorded union reference, not a pollution-insurance or cleanup guarantee.",
+     "url": "https://thesouthernagency.com/bond/maryland-asbestos-workers-local-no-24-fringe-benefits-bond/"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-edf5b2d83e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Steamfitters Local Union 602 Political Account"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political account of Steamfitters Local Union 602"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page was opened that shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-20dc4378cd",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "AFSCME Local 3"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Local of the AFSCME labour union, by its name."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1b207c25aa",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Laborers District Council PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Laborers' district council PAC, by its name."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-5037f440a2",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Social Gaming and Leadership Alliance"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Gambling and gaming",
+     "num": "Trade association of online social casino-style game operators."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Technology, telecom and media",
+     "num": "Trade group for online social game operators"
+    },
+    {
+     "k": "Page",
+     "v": "Online social games are a mainstream digital entertainment category that delivers interactive board, card and casino-style games to millions of Americans.",
+     "url": "https://sgleadership.org/"
+    }
+   ],
+   "options": [
+    {
+     "value": "gambling",
+     "label": "Gambling and gaming"
+    },
+    {
+     "value": "technology-media",
+     "label": "Technology, telecom and media"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6c54208251",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Michael Baker International Inc"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Construction and engineering",
+     "num": "Engineering firm listed under engineers in a business directory."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "Michael Baker is a terrific place to work! Highly recommend for anyone in the engineering field!",
+     "url": "https://www.chamberofcommerce.com/business-directory/maryland/linthicum-heights/engineer/2003009302-michael-baker-international"
+    }
+   ],
+   "options": [
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-a3a9147eab",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Sysco Corporation"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Retail and hospitality",
+     "num": "Grocery merchant wholesaler, Pocomoke City workplace"
+    },
+    {
+     "k": "Page",
+     "v": "Sysco Eastern Maryland is a groceries, general-line, merchant wholesalers workplace in Pocomoke City, Maryland,",
+     "url": "https://topwarehouseemployers.com/companies/sysco-eastern-maryland-1464562/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-475d18d98e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "IAFF Local 964 Baltimore Fire Officers PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Political action committee of a Baltimore fire officers union local"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-28210b049e",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Brandywine Trucks & Equipment, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Transportation and automotive",
+     "num": "Dealer of new and used trucks, trailers and construction equipment, with rentals"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Construction and engineering",
+     "num": "Sells and rents new and used construction equipment, trucks and trailers"
+    },
+    {
+     "k": "Page",
+     "v": "We are specialized in Used Trucks and Used Trailers.",
+     "url": "https://www.everymachinery.com/em-brandywine-eqp/brandywine-trucks-equipment/home"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
+}

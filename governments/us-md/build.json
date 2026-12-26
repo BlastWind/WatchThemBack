@@ -1,9 +1,29 @@
 {
-  "about": "What the shared build has to be told about Maryland (build/government.py). No rulings yet: the raters have not run.",
+  "about": "What the shared build has to be told about Maryland (build/government.py). Rulings: first in the list is first in force (data/axes/us-md/METHOD.md).",
   "prefix": "md",
   "place_words": {
     "md": "maryland"
   },
   "session_when_none": "2026",
-  "rulings": {}
+  "rulings": {
+    "placements": [
+      "data/axes/us-md/recheck/moved.csv",
+      "data/axes/us-md/unplaced_2/placements.csv",
+      "data/axes/us-md/unplaced/placements.csv"
+    ],
+    "off": [
+      "data/axes/us-md/recheck/off.csv"
+    ],
+    "routine": [
+      "data/axes/us-md/unplaced_2/routine.csv",
+      "data/axes/us-md/unplaced/routine.csv"
+    ],
+    "direction_tags": [
+      "data/axes/directions/maryland_2026-12-25/tags.csv"
+    ],
+    "bill_subjects": [
+      "data/axes/us-md/bill_subjects/subjects.csv"
+    ]
+  },
+  "names_nobody": "the State's file does not name|^Lump Sum$"
 }

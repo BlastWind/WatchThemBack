@@ -242,6 +242,7 @@ def check(lines_by_report, kept, m):
     m["largest_differences"] = {committees()[int(c)]["committeeName"]: round(x) for c, x in sorted(gap.items(), key=lambda g: -abs(g[1]))[:15]}
 
 
-def filed_for(codes):
-    """{committee: the office its candidate's filings name}."""
-    return {c: committees()[int(c)]["office"] for c in codes if c.isdigit() and int(c) in committees()}
+def registered_names():
+    """(name, code, type) of every committee of the State's list, those of local offices too: a slate gathers several candidates, and public financing is a candidate's."""
+    kind = {"Candidate": "candidate", "Slate": "candidate", "Public Financing": "candidate", "Party Central": "party", "Legislative Party Caucus": "party", "Inaugural": "inaugural"}
+    return [(c["committeeName"], str(code), kind.get(c["committeeType"], "")) for code, c in committees().items()]

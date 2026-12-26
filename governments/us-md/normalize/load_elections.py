@@ -21,6 +21,8 @@ FILES = [("GG26_LegislativeBreakDown.csv", "2026-11", "general", "2026/election_
          *((f"State_Congressional_Districts_{y}_General.csv", f"{y}-11", "general", f"archive/{y}/election_data/index.html") for y in (2020, 2018, 2016, 2014, 2012))]
 OFFICE = {"Comptroller": "Comptroller", "Attorney General": "Attorney General", "State Senator": "Senator", "House of Delegates": "Delegate"}
 PARTY = {"DEM": "D", "REP": "R"}
+# elected in November and gave the seat up before the new term's first session: the State's own page says so
+LEFT = {("2022-11", "Delegate", "Eric Luedtke"): MANUAL + "08conoff/gov/staff/former/html/msa15447.html"}  # in the House to 11 January 2023, on the Governor's staff from 18 January
 COUNTIES = {}  # the files' own number -> name
 
 
@@ -233,6 +235,8 @@ def build():
         if x["kind"] == "primary" and result_of(x).startswith("won"):  # nominated, but not among November's candidates: 'won the primary' would read as a seat won
             notes["won a primary and not on November's ballot"] += 1
             add({**x, "cycle": x["cycle"][:4] + "-11", "kind": "general"}, "not on a ballot found by us", None, x["page"])
+        elif (x["cycle"], x["office"], x["name"]) in LEFT:
+            add(x, "won, then left office", x["votes"], LEFT[x["cycle"], x["office"], x["name"]])
         else:
             add(x, result_of(x), x["votes"], x["page"])
 

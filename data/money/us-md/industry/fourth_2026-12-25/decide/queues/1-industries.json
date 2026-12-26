@@ -1,0 +1,663 @@
+{
+ "order": 1,
+ "title": "What some donors openly are",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, or had no page to show. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-92e71e84d0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Reveal Real Estate Management"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Property management company with rental listings in Baltimore."
+    },
+    {
+     "k": "Rater 2",
+     "v": "Real estate",
+     "num": "Property management company, Baltimore"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-309b29dedf",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Global Wildlife Trust, INC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Named as a supporter of a wildlife preserve; no own statement found"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Energy, utilities, environment",
+     "num": "Wildlife education and conservation mission group"
+    },
+    {
+     "k": "Page",
+     "v": "Catoctin Wildlife Preserve is supported by the Global Wildlife Trust whose mission is dedicated to broadening human understanding of the animal world.",
+     "url": "https://catoctinwildlifepreserve.com/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-53147f559a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "RSC Electrical & Mechanical Contractors,"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Federal contract list shows a joint venture with this name; business not described"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Construction and engineering",
+     "num": "Electrical and mechanical contracting firm; federal contractor in a joint venture"
+    },
+    {
+     "k": "Page",
+     "v": "Sandow Construction/Rsc Electrical & Mechanical Contractors Jbab Macc JV LLP Bladensburg, MD",
+     "url": "https://ueilookup.com/states/maryland/bladensburg/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-36e3ac9a9c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Forest County Potawatomi Community"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Potawatomi tribe with about 980 members in Wisconsin"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Gambling and gaming",
+     "num": "Tribal nation that operates casinos, a hotel and shops"
+    },
+    {
+     "k": "Page",
+     "v": "Currently, the Potawatomi Tribe consists of approximately 980 tribal members, of which about half reside on or near the reservation.",
+     "url": "https://www.glitc.org/tribes-served/forest-county-potawatomi-community/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "gambling",
+     "label": "Gambling and gaming"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-4527eaadbf",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "AquaSafe Pool Management, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Pool company directory listing only; no page states its business"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Pool management and repair services business in Hanover, Maryland"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-79bfd736f0",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "MPC Development"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Development unit listed under a land company on a developers list"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Page",
+     "v": "MPC Development: Development Manager, Nashville",
+     "url": "https://rodneyhall.com/past-success/"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-171a65d76c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Maryland Geothermal Association"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Energy, utilities, environment",
+     "num": "Non-profit trade group promoting geothermal heating and cooling"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Construction and engineering",
+     "num": "Non-profit trade association for geothermal heating and cooling installers and distributors"
+    },
+    {
+     "k": "Page",
+     "v": "is a non-profit trade organization that was formed in 2013 in order to promote the development and installation of highly efficient geothermal heating and cooling systems",
+     "url": "https://www.mdgeothermal.org/"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    },
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-96f6a9722b",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Watt Watchers, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Energy, utilities, environment",
+     "num": "Clean-energy services: efficiency upgrades, solar, financing"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Provides clean-energy improvement services and financing for homes and businesses"
+    },
+    {
+     "k": "Page",
+     "v": "Support for installation of solar panels, geothermal, and energy storage on your home.",
+     "url": "https://mcgreenbank.org/directory/watt-watchers-inc/"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-33106f8b10",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "The Willis Group Inc. Political Action Committee"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Finance and insurance",
+     "num": "Political action committee named for Willis Group, an insurance brokerage"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this committee is"
+    },
+    {
+     "k": "Page",
+     "v": "Willis Group Holdings plc was a multinational risk advisor, insurance brokerage and reinsurance brokerage company",
+     "url": "https://en.wikipedia.org/wiki/Willis_Group"
+    }
+   ],
+   "options": [
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-de798f6c2c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Aphelion Cigar"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Tobacco and cannabis",
+     "num": "Cigar lounge and bar in Gambrills, Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Retail and hospitality",
+     "num": "Cigar bar and lounge in Gambrills, Maryland that serves alcohol"
+    },
+    {
+     "k": "Page",
+     "v": "Aphelion Cigar Lounge is a cigar bar in Gambrills, MD that serves alcohol.",
+     "url": "https://cigarloungefinder.net/venue/aphelion-cigar-lounge-gambrills"
+    }
+   ],
+   "options": [
+    {
+     "value": "tobacco-cannabis",
+     "label": "Tobacco and cannabis"
+    },
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-cf902260c6",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "E. Clark & Associates"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Manufacturing and industry",
+     "num": "Supplier of instrument and fluid control products to engineers"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page found says what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "E. Clark & Associates' mission is to provide the engineering community a reliable source of component, instrument, and fluid control products",
+     "url": "https://www.bioprocessonline.com/doc/e-clark-associates-0001"
+    }
+   ],
+   "options": [
+    {
+     "value": "manufacturing",
+     "label": "Manufacturing and industry"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-52d35d51c3",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Washington Strategy Group"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this company is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Law, lobbying and consulting",
+     "num": "Advisory firm for government affairs, public relations and advocacy"
+    },
+    {
+     "k": "Page",
+     "v": "Washington Strategy Group is a boutique advisory firm specializing in foreign policy.",
+     "url": "https://washingtonstrategygroup.com/about-washington-strategy-group/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "law-lobbying",
+     "label": "Law, lobbying and consulting"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-36e094b115",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Sheladia Associates"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Construction and engineering",
+     "num": "Land surveying firm, Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Land surveying business based in Rockville, Maryland"
+    },
+    {
+     "k": "Page",
+     "v": "Home » Land Surveyors » Sheladia Associates, Inc.",
+     "url": "https://land-surveyor-near-me.com/land-surveyor/sheladia-associates-inc/"
+    }
+   ],
+   "options": [
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-df7eedbdf2",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Gideon Properties, LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Real estate",
+     "num": "Real estate investor buying and reselling homes in the Hagerstown area"
+    },
+    {
+     "k": "Page",
+     "v": "GIDEON PROPERTIES LLC is a flipper real estate investor active in Hagerstown-Martinsburg, MD-WV with 16 recorded acquisitions",
+     "url": "https://sfranalytics.com/investors/md/hagerstown-martinsburg-md-wv/gideon-properties-llc-md"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-84d45d3661",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "O'Halloran Consulting"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Health care",
+     "num": "Consulting LLC whose division is a physical rehabilitation practice"
+    },
+    {
+     "k": "Page",
+     "v": "Dr. O’Halloran is the sole owner of O’Halloran Rehabilitation a division of O’Halloran Consulting, LLC.",
+     "url": "https://homeceuconnection.com/pages/authors/john-ohalloran-pt-dpt-ocs-cert-mdt-latc-cscs-retired"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7598a7dd98",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Scarlet Haven Residential Services, LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Health care",
+     "num": "Residential treatment provider for disabilities, registered as a healthcare organization"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Only an NPI registry page for a Virginia namesake; no page ties it to this LLC"
+    },
+    {
+     "k": "Page",
+     "v": "SCARLET HAVEN RESIDENTIAL SERVICES (NPI 1548631310) is a healthcare organization registered as a residential treatment facility",
+     "url": "https://npiprofile.com/npi/1548631310"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1f48cd3740",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Elite Contracting Solutions LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Construction and engineering",
+     "num": "Custom home building contractors in Odenton, Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Only a third-party directory listing for a similarly named builder"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-469f64c68a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "OMG RE Leasing Co LLC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "LLC listed in CMS data as owner of nursing homes"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Health care",
+     "num": "LLC linked to three Maryland nursing homes in CMS ownership records"
+    },
+    {
+     "k": "Page",
+     "v": "Organization listed in CMS PECOS ownership data (ID 1951480284).",
+     "url": "https://carescoreus.com/owner/omg-re-leasing-co-llc-1951480284/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-d5e8ff1323",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "BullDog Ventures, LTD"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name matches several unrelated companies; no page settles it"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Company with three ventures: training, trading education, music production"
+    },
+    {
+     "k": "Page",
+     "v": "Bulldog Ventures applies AI and proprietary Agentics technology across adaptive training, Forex trading education, and professional music production.",
+     "url": "https://bulldog-ventures.com/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    }
+   ]
+  }
+ ]
+}

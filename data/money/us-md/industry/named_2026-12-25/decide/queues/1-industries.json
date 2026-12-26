@@ -1,0 +1,664 @@
+{
+ "order": 1,
+ "title": "What some donors openly are",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, or had no page to show. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-055b1bfb53",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Brown, David S. Enterprises PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Owings Mills real-estate developer and landlord, David S. Brown Enterprises"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Real estate",
+     "num": "Real estate developer and leasing company in Owings Mills, Maryland"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-78c11ff5ad",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Strategic Campaign Initiatives Inc"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name in filings; only a 1994-2000 mention in another person's biography found"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Law, lobbying and consulting",
+     "num": "Political consulting firm, per a book author's bio"
+    },
+    {
+     "k": "Page",
+     "v": "Strategic Campaign Initiatives, Inc., a political consulting firm that helped elect and reelect hundreds of federal, state and local officials.",
+     "url": "https://www.abebooks.com/9780999102404/Voicing-Values-message-guide-policymakers-0999102400/plp"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "law-lobbying",
+     "label": "Law, lobbying and consulting"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-2236d5e7eb",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Retail Merchants Association, Maryland -MRMA PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Retail and hospitality",
+     "num": "Maryland retailers' association and its political action committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Pages found do not show what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "the President of the Maryland Retailers Association, Cailey Locklair",
+     "url": "https://www.wfmd.com/2022/11/30/md-retailers-association-forecasts-big-sales-increases-for-merchants-during-the-holiday-season/"
+    }
+   ],
+   "options": [
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-948c51ff3c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Washington Area New Automobile Dealers A"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Transportation and automotive",
+     "num": "Association of new automobile dealers in the Washington area"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page shows what this group does."
+    },
+    {
+     "k": "Page",
+     "v": "Washington Area New Automobile Dealers Association (WANADA) has a 4.3 star rating with 14 reviews.",
+     "url": "https://reviews.birdeye.com/washington-area-new-automobile-dealers-association-wanada-441548032"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-cf3aaef3df",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Martin Marietta"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Manufacturing and industry",
+     "num": "Producer of crushed stone and construction aggregates"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Construction and engineering",
+     "num": "Supplier of aggregates and heavy building materials"
+    },
+    {
+     "k": "Page",
+     "v": "Martin Marietta Aggregate is a company that provides Crushed stone, Dimension stone, Mining engineering and more.",
+     "url": "https://discovery.patsnap.com/company/martin-marietta-aggregate/"
+    }
+   ],
+   "options": [
+    {
+     "value": "manufacturing",
+     "label": "Manufacturing and industry"
+    },
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-5ad7ee4f79",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Baltimore Recycling Center"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "Waste transfer station and landfill operator"
+    },
+    {
+     "k": "Page",
+     "v": "The transfer station accepts tire, solid waste, hazardous waste, and inert material waste.",
+     "url": "https://nearestlandfill.com/org/baltimore-recycling-center-llc/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7c94041cb6",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "HFAM Maryland Nursing Home PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Rater 2",
+     "v": "Health care",
+     "num": "PAC of the Health Facilities Association of Maryland, a health-care group"
+    },
+    {
+     "k": "Page",
+     "v": "skilled nursing and rehabilitation centers have increasingly focused on innovative ways to enhance quality while cutting costs",
+     "url": "http://www.businessviewbrasil.com/health-facilities-association-of-maryland/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6d35fbdf9d",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Consulting Engineers Council MD PAC CEPAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page names this PAC or says what it is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Construction and engineering",
+     "num": "Association of engineering consulting firms in Maryland"
+    },
+    {
+     "k": "Page",
+     "v": "is a nonprofit association located in Baltimore and made up of over 80 engineering consulting firms",
+     "url": "https://me.umd.edu/news/story/bansleben-receives-2012-american-council-of-engineering-companiesmaryland-scholarship"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "construction",
+     "label": "Construction and engineering"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-ae55ebbd29",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Anne Arundel Fire PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page ties this PAC to a named owner"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Labour unions",
+     "num": "Union of professional firefighters and paramedics, Anne Arundel County"
+    },
+    {
+     "k": "Page",
+     "v": "IAFF Local 1563 represents nearly 900 full-time professional firefighters and paramedics",
+     "url": "https://www.provenexpert.com/en-us/anne-arundel-county-professional-fire-fighters/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-6292411647",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "State Professional Firefighters PAC, MD"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Labour unions",
+     "num": "Union representing Maryland firefighters"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Firefighters' political committee; no page shows its owner"
+    },
+    {
+     "k": "Page",
+     "v": "Today, the Maryland International Association of Fire Fighters announced they will endorse Governor Wes Moore",
+     "url": "https://wesmoore.com/maryland-international-association-of-fire-fighters-endorse-governor-wes-moore/"
+    }
+   ],
+   "options": [
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-520b45e757",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Patient Care & Access PAC, Maryland"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Health care",
+     "num": "Coalition voicing independent physician practices in Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name matches a physicians' coalition; no page shows this PAC"
+    },
+    {
+     "k": "Page",
+     "v": "For over 20 years, MPCAC has been the voice of independent physician practices in the State",
+     "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1896kIv_qbDS0MiEYKBqpCnMgt2_xhfB1.pdf"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-afa8e86d97",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "PHI PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Energy, utilities, environment",
+     "num": "Political committee named for Pepco Holdings, an electric utility"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Name alone; opened pages do not show who owns this PAC"
+    },
+    {
+     "k": "Page",
+     "v": "PHI has narrowed the focus of its business to electricity transmission and distribution.",
+     "url": "https://www.sec.gov/divisions/corpfin/cf-noaction/14a-8/2012/johncapozzi021012-14a8.pdf"
+    }
+   ],
+   "options": [
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-f8a7ba9061",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Skyline Technology Solutions"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Two pages call it a specialty contractor and an IT services firm"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Defense and government contracting",
+     "num": "Information technology firm serving transportation departments (DOTs)"
+    },
+    {
+     "k": "Page",
+     "v": "Skyline specializes in providing IT services to Departments of Transportation (DOTs), serving over a dozen such agencies nationally.",
+     "url": "https://www.esri.com/partners/skyline-technology-s-a2T5x000007uecgEAA"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "defense-contracting",
+     "label": "Defense and government contracting"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-51e90a0e61",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Briarcliff Apartments East Limited Partnership"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Apartment complex offered for rent in Cockeysville, Maryland"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": ""
+    },
+    {
+     "k": "Page",
+     "v": "Briarcliff Apartments offers 1-3 bed, 1-2 bath units. There are 18 units available for rent starting at $1,303/month.",
+     "url": "https://www.trulia.com/building/599-cranbrook-rd-599-cranbrook-rd-cockeysville-md-21030-1002374671"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-73467b2e9d",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "H&R Block"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Finance and insurance",
+     "num": "Tax preparation company with offices and software for individuals and businesses"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Business and professional groups",
+     "num": "American tax preparation company"
+    },
+    {
+     "k": "Page",
+     "v": "H&R Block, Inc. (or H&R Block) is an American tax preparation company operating in Canada, the United States, South Korea and Australia.",
+     "url": "https://en.wikipedia.org/wiki/H%26R_Block"
+    }
+   ],
+   "options": [
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-637dc75520",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Asian American Retailers Association of Maryland Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Retail and hospitality",
+     "num": "Maryland association of Asian American retailers"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what it is"
+    },
+    {
+     "k": "Page",
+     "v": "said Ashish Parikh, founder of the Asian American Retailers Association of Maryland.",
+     "url": "https://www.thebanner.com/opinion/column/anne-arundel-county-alcohol-sales-liquor-board-6Z6ZMAGTQVDPXDE5LWCF427UR4/"
+    }
+   ],
+   "options": [
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9750928e7c",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Chiropractic PAC - Maryland"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Health care",
+     "num": "Political committee named for Maryland's chiropractic profession"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page shows what this PAC is"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-435eb6362f",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Briarcliff Apartments East Limited"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Named for Briarcliff Apartments, a rental complex in Cockeysville"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Opened pages show an apartment complex, not the owning entity"
+    },
+    {
+     "k": "Page",
+     "v": "Briarcliff Apartments offers 1-3 bed, 1-2 bath units. There are 18 units available for rent starting at $1,303/month",
+     "url": "https://www.trulia.com/building/599-cranbrook-rd-599-cranbrook-rd-cockeysville-md-21030-1002374671"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9f49b937bf",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Love Maryland PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Multi-issue and other causes",
+     "num": "Group advocating consumer rights and medical autonomy in health care"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Health care",
+     "num": "Advocacy PAC on consumer rights in health care"
+    },
+    {
+     "k": "Page",
+     "v": "We Fight for Consumer Rights in the Healthcare Sector",
+     "url": "http://www.lovemarylandpac.org/"
+    }
+   ],
+   "options": [
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  }
+ ]
+}

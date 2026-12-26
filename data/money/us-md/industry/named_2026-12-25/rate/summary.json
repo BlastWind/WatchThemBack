@@ -1,0 +1,24 @@
+{
+ "name": "us-md-named_2026-12-25",
+ "items": 134,
+ "agreed": 116,
+ "disagreed": 18,
+ "agreed_by_value": {
+  "health": 7,
+  "labour-unions": 25,
+  "law-lobbying": 5,
+  "unclear": 51,
+  "gambling": 2,
+  "energy-utilities-environment": 3,
+  "alcohol": 1,
+  "finance-insurance": 5,
+  "retail-hospitality": 2,
+  "real-estate": 4,
+  "manufacturing": 1,
+  "construction": 2,
+  "transport-automotive": 5,
+  "multi-issue": 1,
+  "technology-media": 2
+ },
+ "blind_test": {}
+}

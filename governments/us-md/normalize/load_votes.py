@@ -289,7 +289,9 @@ def build():
             party = {"D": "Democrat", "R": "Republican"}.get(hits[0]["party"], "") if len(hits) == 1 else ""
             district = here[0]["district"] if len(here) == 1 else ""
         url = f"{SITE}/mgawebsite/Members/Details/{urllib.parse.quote(slug)}"
-        ids[slug] = mid(slug)
+        ids[slug] = E.L.KEPT.get(mid(slug), mid(slug))
+        if ids[slug] != mid(slug):  # the ledger joined it to another, usually the seat they moved to: one member, whose votes keep the house they were cast in
+            continue
         put("member", ids[slug], G.PREFIX, body, slug, name, PARTY.get(party, ""), district, party,
             f"official member list, {SITE}/mgawebsite/Members/Index/{'house' if body == HOUSE else 'senate'} (retrieved 2026-12-25)" if slug in today else f"their page for the {y} session, {url}?ys={y}RS")
         put("names", ids[slug], "legislator", name, f"{y}-01-01", None, G.PREFIX, url)

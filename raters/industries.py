@@ -270,7 +270,7 @@ def published():
     for g in G.HELD:  # a donor's id is the same in every government, and so is what it openly is
         f = G.data("money", g) / "industry/assignments.csv"
         for r in read(f) if g != G.ID and f.exists() else []:
-            if not r["decided_by"].startswith("by rule") and not r["basis"].endswith("industry/assignments.csv"):  # a copy of a third government's, or of ours that was taken off since
+            if not r["decided_by"].startswith("by rule") and not r["basis"].endswith("industry/assignments.csv") and not E.CONTACT.search(r["source"]):  # a copy of a third government's, or of ours that was taken off since
                 out.setdefault(r["funder_id"], r | {"basis": str(f.relative_to(W))})
     for f in I.glob("*/registered.csv"):
         for r in read(f):

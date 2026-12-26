@@ -1,11 +1,11 @@
 # Maryland's money: the rules as run, what was measured, what was not checked
 
-Built 2026-12-25 from `data/samples/25_md_cris/` by `governments/us-md/normalize/load_money.py` and the shared `build/build_money.py`, `build/build_network.py`. No rater has run: no donor has an industry, and spellings are joined by rule only. Numbers are from `measurements.json`, rewritten by each build.
+Built 2026-12-25 from `data/samples/25_md_cris/` by `governments/us-md/normalize/load_money.py` and the shared `build/build_money.py`, `build/build_network.py`. What raters judged (names, industries, spending) is under "Judged". Numbers are from `measurements.json`, rewritten by each build.
 
 ## Weak points first
 
 - **4,104 gifts, $2,065,683, have no donor name in the State's file**, nearly all of 2018 to 2020 and mostly transfers between committees. The State's own search shows none either. A page says "the State's file does not name", one line for each receiver. The payer's own report often lists the payment, so many could be named later by amount and date; not done.
-- **9 members have no committee**: H. Kevin Anderson, Dalya Attar, Nick Charles, Wanika Fisher, Shaneka Henson, Carl Jackson, Ariana B. Kelly, Sara Love, Alonzo T. Washington. Seven of them are the House record of someone who went on to the Senate (Kelly: the Senate one); the committee is on the other record until the ledger joins the two. For H. Kevin Anderson and Wanika Fisher: not found by us, not "raised nothing".
+- **2 members have no committee**: H. Kevin Anderson, Wanika Fisher. For H. Kevin Anderson and Wanika Fisher: not found by us, not "raised nothing".
 - **Eight committees were tied to seven members by an agent's reading, not checked by a person** (`confirmed_committees.csv`): the registered name is the member's in another form (M-D James, Mary-Dulany James).
 - **59 of 939 committees differ from the total the State's list states**, by a dollar or more; 890 are within 1%. All together: ours $78,496,564, stated $78,748,185. The largest: Addison, Jackie Citizens to Elect +37,162; Brooks, Amy For Maryland +11,066; Chang, Mark Citizens To Elect -7,875; Chiawah, Tambei Friends of,  for Maryland House of Delegates District 23 -7,300; Cox, Dan for Governor -25,406; Dixon, (Spencer) for MD -57,365; Friends of Ly Xinzhen Brown -13,323; Henson (Johnson), Shaneka Friends of -94,476. Not explained one by one.
 - **The stated totals cover 2023 to 2026 only.** 2018 to 2022 was not compared with any total; only that every row the search counts is held.
@@ -27,11 +27,31 @@ Built 2026-12-25 from `data/samples/25_md_cris/` by `governments/us-md/normalize
 | --- | --- |
 | Gifts to candidates loaded | 558,430, $166,337,142.81, 1,864 of them returns |
 | Payments by candidates | 160,248, $158,034,206.96 |
-| Members with a committee | Senate 54 of 55; House 153 of 161 (everyone who sat since 2023) |
+| Members with a committee | Senate 55 of 55; House 151 of 153 (everyone who sat since 2023) |
 | Politicians with money | 1,217 |
 | Lines dated outside the period, or undated | 73 |
 | Lines of a loaded committee with no report we hold | 135 gifts, 80 payments |
 
 ## For a person to check
 
-`handcheck_funders.csv`, `inspection_sample_50.csv`, `possible_same_funder.csv` (10,310 pairs that may be one donor): empty columns for a judgment.
+`handcheck_funders.csv`, `inspection_sample_50.csv`, `possible_same_funder.csv` (9,659 pairs that may be one donor): empty columns for a judgment.
+
+## Judged
+
+Two Haiku raters, blind to each other, and only what both said is applied. No person has checked any of it.
+
+**Names** (`join_names/`). 265 spellings joined by the user's rule for abbreviations; two more were stopped by it. 196 pairs went to the raters: 165 agreed (71 same, 85 related, 1 different, 8 unclear), 31 split. In the ledger: 69 same, 57 pairs in families, 1 different. A family's name is a rater's wording. 58 questions wait for the user. `same_words_other_order.csv`: 338 groups of donors, $7.9 million, whose names hold the same words in another order ("Bankers PAC, Maryland" and "Maryland Bankers PAC"); no rule joins them yet, so a page can show one group twice.
+
+**What payments were for** (`spending/`). The State has a fixed list of 149 purposes: 141 agreed, 8 split. "Other Expenses: Other" says nothing, and is most of the dollars left unclear.
+
+**Industries** (`industry/`): 52.1% of the dollars politicians got from organisations and committees has one; the goal is 90%. Stopped short of it on 2026-12-25 after five runs (1,734 tries; the last run went back to 134 donors the others left unclear). Counted then: 52.1% labelled, 17.9% judged with no page that settles it, 3.8% with no donor name in the State's file, 26.3% from 13,203 smaller donors never judged. So 90% could not be reached even if every donor left got a label; about four in ten do, and the next 400 donors hold 4.0% of the dollars, so each further run would add under two points. Labels by who decided: two raters agreeing 4,308; one writer and one blind checker 26; by rule: the register of committees 869; Claude, asked by the user to decide 22; the user 7 (this counts labels another government made for donors who gave in both). A candidate's or party's committee is labelled by the State's register, by its number, or by its exact name in any word order when no other kind of committee has that name; slates and publicly financed campaigns count as candidates'.
+
+| Run | Donors | Both raters said the same | Labelled | Unclear | Split | Taken off by the agent |
+| --- | --- | --- | --- | --- | --- | --- |
+| `first_2026-12-25` | 400 | 382 (96%) | 143 | 235 | 18 | 4 |
+| `second_2026-12-25` | 400 | 379 (95%) | 130 | 241 | 21 | 3 |
+| `third_2026-12-25` | 400 | 369 (92%) | 154 | 207 | 31 | 6 |
+| `fourth_2026-12-25` | 400 | 382 (96%) | 150 | 229 | 18 | 2 |
+| `named_2026-12-25` | 134 | 116 (87%) | 64 | 51 | 18 | 0 |
+
+"Unclear" mostly means no page could be opened: the sites that list donors refuse robots, and many donors are small companies with no page. The Comptroller of Maryland ($874,649, public campaign money) fits no industry on the list.

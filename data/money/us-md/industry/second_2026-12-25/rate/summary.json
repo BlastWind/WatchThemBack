@@ -1,0 +1,29 @@
+{
+ "name": "us-md-second_2026-12-25",
+ "items": 400,
+ "agreed": 379,
+ "disagreed": 21,
+ "agreed_by_value": {
+  "unclear": 241,
+  "construction": 10,
+  "business-professional": 6,
+  "labour-unions": 7,
+  "real-estate": 20,
+  "transport-automotive": 12,
+  "law-lobbying": 15,
+  "technology-media": 6,
+  "energy-utilities-environment": 15,
+  "alcohol": 8,
+  "health": 13,
+  "tobacco-cannabis": 1,
+  "multi-issue": 1,
+  "finance-insurance": 6,
+  "retail-hospitality": 8,
+  "guns": 1,
+  "manufacturing": 1,
+  "agriculture-food": 4,
+  "party-candidate": 3,
+  "gambling": 1
+ },
+ "blind_test": {}
+}

@@ -3,7 +3,7 @@
  "name": "Maryland",
  "checked": "2026-12-25",
  "verdict": "Votes and money, with gaps",
- "summary": "Maryland publishes how every member voted, on the floor and in committee, and every campaign gift since November 2018. Votes come as one PDF each. No bill is on an issue yet, and no donor has an industry yet: that is our work, still to do.",
+ "summary": "Maryland publishes how every member voted, on the floor and in committee, and every campaign gift since November 2018. Votes come as one PDF each. {placed} of {bills} bills are on an issue; {unplaced} wait for one.",
  "groups": [
   {
    "name": "People and elections",
@@ -1001,7 +1001,63 @@
    "fix": "Read the reporting rule; open the bond lists."
   }
  ],
- "labels": [],
+ "labels": [
+  {
+   "id": "L-issues",
+   "name": "The issue a bill is on",
+   "answer": "Two raters (AI) place each bill, without seeing votes, sponsors or party; a third picks when they differ. {placed} are placed, {routine} are routine, {unplaced} are on none yet.",
+   "pages": [
+    "topics",
+    "politicians"
+   ],
+   "here": [
+    "2023",
+    "2026"
+   ],
+   "short": [
+    {
+     "text": "# bills not placed yet",
+     "count": "unplaced"
+    }
+   ]
+  },
+  {
+   "id": "L-industry",
+   "name": "A donor's industry",
+   "answer": "Two raters (AI) label what a group openly is, from a page we opened. We go down from the largest donors; many small companies have no page that says what they do. People never get a label.",
+   "pages": [
+    "money"
+   ],
+   "here": [
+    "2018",
+    "2026"
+   ],
+   "short": [
+    {
+     "text": "# in gifts from groups with no industry",
+     "count": "unlabelled-gifts"
+    }
+   ]
+  },
+  {
+   "id": "L-spending",
+   "name": "What a payment was for",
+   "answer": "The State has a fixed list of 149 purposes; two raters (AI) sorted them into our categories. The largest one left out says only \"Other\".",
+   "pages": [
+    "politicians"
+   ],
+   "here": [
+    "2018",
+    "2026"
+   ],
+   "short": [
+    {
+     "text": "# in payments with no clear purpose",
+     "count": "unlabelled-spending"
+    }
+   ]
+  }
+ ],
  "views": [
   {
    "name": "Politicians",
@@ -1040,7 +1096,7 @@
       "M2",
       "M5"
      ],
-     "missing": "before November 2018; spending is not sorted by kind yet"
+     "missing": "before November 2018; some purposes say too little to sort"
     },
     {
      "id": "office",
@@ -1080,11 +1136,11 @@
     {
      "id": "issues",
      "name": "Issues and where members stand",
-     "status": "not-built",
+     "status": "some",
      "needs": [
       "B6"
      ],
-     "missing": "no bill has been placed on an issue yet"
+     "missing": "1996 to 2022; bills the raters could not place"
     },
     {
      "id": "laws",
@@ -1129,7 +1185,7 @@
       "M2",
       "M3"
      ],
-     "missing": "before November 2018; no donor has an industry yet"
+     "missing": "before November 2018; not every group has an industry yet"
     },
     {
      "id": "ballot",

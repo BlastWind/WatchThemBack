@@ -8,6 +8,7 @@ import pace  # noqa: E402
 
 RAW = Path(__file__).resolve().parents[3] / "data/samples/26_md_courts/raw"
 AT = "https://msa.maryland.gov"
+FORMER = "/msa/mdmanual/08conoff/gov/staff/former/html/msa15447.html"  # when Eric Luedtke left the House
 COURTS = ["/msa/mdmanual/29ap/html/ap.html", "/msa/mdmanual/30sp/html/sp.html", "/msa/mdmanual/31cc/html/ccname.html"]
 MSA = pace.Site()
 
@@ -24,4 +25,6 @@ if __name__ == "__main__":
     found = {u for c in COURTS for u in re.findall(r'href="(/msa/mdmanual/(?:29ap|30sp|31cc)/[^"#]+\.html)"', keep(c))} - set(COURTS)
     with cf.ThreadPoolExecutor(pace.MOST) as pool:
         list(pool.map(keep, sorted(found)))
+    if not (RAW / "former_msa15447.html").exists():
+        (RAW / "former_msa15447.html").write_bytes(MSA.ask(AT + FORMER) or b"")
     print(len(found), "pages linked from the three courts' pages;", MSA.speed())

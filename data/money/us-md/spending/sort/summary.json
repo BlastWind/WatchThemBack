@@ -1,0 +1,24 @@
+{
+ "name": "us-md spending categories 2026-12-25",
+ "items": 149,
+ "agreed": 141,
+ "disagreed": 8,
+ "agreed_by_value": {
+  "travel": 6,
+  "office": 27,
+  "giving": 9,
+  "mail": 10,
+  "software": 13,
+  "consultants": 11,
+  "advertising": 19,
+  "events": 11,
+  "unclear": 6,
+  "staff": 10,
+  "fundraising": 8,
+  "polling": 3,
+  "fees": 3,
+  "canvassing": 4,
+  "refunds": 1
+ },
+ "blind_test": {}
+}

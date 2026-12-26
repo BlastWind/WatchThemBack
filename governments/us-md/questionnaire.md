@@ -198,7 +198,7 @@ Loaded on 2026-12-25 (`governments/us-md/normalize/`); checked by `test_us_md.py
 | --- | --- | --- |
 | Bills and resolutions | 10,306 (2,284 in 2023, 2,728 in 2024, 2,617 in 2025, 2,671 in 2026, 6 in 2026S1) | Every number in the open data |
 | Votes | 20,033 roll calls, 10,031 of them in committee; 1,159,188 votes by name | 6 differ from the count the sheet prints |
-| Members | 216 who sat since 2023 | 47 senators and 141 delegates won in 2022 and in 2026 |
+| Members | 208 who sat since 2023 | 47 senators and 141 delegates won in 2022 and in 2026 |
 | Gifts to candidates | 558,430, $166,337,143 | Every row the State's search counts is held; 880 of 939 committees match the stated total of 2023 to 2026 to the dollar |
 | Payments by candidates | 160,248, $158,034,207 | Every row the search counts is held; no total to compare with |
 | Elections | 2022 and 2026, primaries and generals; judges since 2012 | Winners as above |
@@ -209,9 +209,9 @@ Loaded on 2026-12-25 (`governments/us-md/normalize/`); checked by `test_us_md.py
 | Politicians: who is in office, who ran, votes, money by quarter, donors | Built |
 | Bills: list, timeline, every vote by name | Built |
 | Committees | Built |
-| Money web, donor pages, who funds a group | Built; no donor has an industry yet, no payment a category |
+| Money web, donor pages, who funds a group | Built; 52.1% of the dollars from groups has an industry, and every purpose the raters agreed on a category |
 | In office: the Governor's signatures and vetoes | Built. Orders, and the other offices' work: not built |
-| Issues, topic pages, axes | Not built: no bill has been placed yet |
+| Issues, topic pages, axes | Built; bills the raters could not place are listed apart |
 | Laws, ballot questions, news, photos | Not built |
 | Transparency | Built |
 

@@ -1,0 +1,39 @@
+{
+ "name": "us-md spending categories 2026-12-25",
+ "input": "data/money/us-md/spending/purposes.csv",
+ "id": "purpose_id",
+ "show": [
+  "purpose",
+  "dollars",
+  "payments"
+ ],
+ "prompt": "data/money/us-md/spending/sort/method/rater_prompt.md",
+ "raters": 2,
+ "batches": 3,
+ "fields": {
+  "category": [
+   "advertising",
+   "mail",
+   "canvassing",
+   "polling",
+   "consultants",
+   "staff",
+   "fundraising",
+   "fees",
+   "events",
+   "software",
+   "travel",
+   "office",
+   "giving",
+   "refunds",
+   "loans",
+   "unclear"
+  ]
+ },
+ "agree_on": [
+  "category"
+ ],
+ "free": [],
+ "out": "data/money/us-md/spending/sort",
+ "tools": "Read,Write"
+}

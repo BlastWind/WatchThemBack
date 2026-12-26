@@ -1,0 +1,624 @@
+{
+ "order": 1,
+ "title": "What some donors openly are",
+ "stack": true,
+ "about": "What each group openly is, not who funds it. Two raters split, or had no page to show. Unanswered ones show no industry.",
+ "items": [
+  {
+   "id": "face_funder-0537d7b821",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "International Union of Operating Engineers, Loc #37 PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Labour unions",
+     "num": "Union PAC of International Union of Operating Engineers Local 37"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-87eb70657a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Baltimore County Licensed Beverage Association PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Alcohol and beverages",
+     "num": "Baltimore County licensed beverage association and its PAC"
+    },
+    {
+     "k": "Page",
+     "v": "Baltimore County Licensed Beverage Association Inc",
+     "url": "https://projects.propublica.org/nonprofits/organizations/521104307"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "alcohol",
+     "label": "Alcohol and beverages"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-15f34383d7",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Vision Management Services"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Limited liability company that The Open Count classes as business services"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Only a donation-tracking site lists it; its business is not described"
+    },
+    {
+     "k": "Page",
+     "v": "Industry (the site's own method): Business services, staffing and general business groups, Retail and services (2026-12-08).",
+     "url": "https://theopencount.com/money/org/vision-management-services-llc/"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-e1b1d0de18",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Atlantic Bingo Supply, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Opened page conflicting; no page settles what it is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Gambling and gaming",
+     "num": "Bingo equipment and supplies distributor"
+    },
+    {
+     "k": "Page",
+     "v": "Ticket counters, bingo consoles, bingo flashboards, electronic bingo machines, and handhelds.",
+     "url": "https://delsiebig66.github.io/atlantic-bingo-odenton-md/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "gambling",
+     "label": "Gambling and gaming"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7b4ba2d884",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Amerigroup Corporation"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Political action committee of Amerigroup Corporation"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Health care",
+     "num": "Company whose foundation funds Maryland food bank; has FEC-registered PAC"
+    },
+    {
+     "k": "Page",
+     "v": "AMERIGROUP CORPORATION POLITICAL ACTION COMMITTEE (AMERIGROUP PAC)",
+     "url": "https://www.fec.gov/data/committee/C00428102/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-c9ad7b74c5",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Maryland Association for Justice PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "PAC of the Maryland Association for Justice, backing state and local candidates"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Law, lobbying and consulting",
+     "num": "Political action committee of a trial lawyers' association"
+    },
+    {
+     "k": "Page",
+     "v": "The Maryland Association for Justice Political Action Committee (MAJ PAC) was created in 1986 to support candidates for State or Local elective office",
+     "url": "https://www.mdforjustice.com/?pg=pac"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "law-lobbying",
+     "label": "Law, lobbying and consulting"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-934a00e60b",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Southern MD Electric Co.-Choptank Electric Co. PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No opened page shows what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Energy, utilities, environment",
+     "num": "Political action committee named for Southern MD Electric and Choptank Electric"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "energy-utilities-environment",
+     "label": "Energy, utilities, environment"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-0eae98ef9d",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Maryland Jockey Club"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Sporting organization for horse racing; operates Laurel Park racecourse"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "Corporate name of company operating Laurel Park and Bowie racetracks"
+    },
+    {
+     "k": "Page",
+     "v": "The Maryland Jockey Club is a sporting organization dedicated to horse racing, founded in Annapolis in 1743.",
+     "url": "https://en.wikipedia.org/wiki/Maryland_Jockey_Club"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-f1145d44aa",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "SEIU COPE"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name only; no opened page states who sponsors this committee"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Labour unions",
+     "num": "Political action committee of the Service Employees International Union"
+    },
+    {
+     "k": "Page",
+     "v": "SEIU COPE (Service Employees International Union Committee on Political Education) is a lobbyist/registrant PAC, registered with the Federal Election Commission (FEC).",
+     "url": "https://election.org/committee/seiu-cope-service-employees-international-union-committee-on-political-education-c00004036"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "labour-unions",
+     "label": "Labour unions"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-081f15178a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Frank D. Boston III, Attorney at Law"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Law, lobbying and consulting",
+     "num": "Attorney at Law, filing under a personal name"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this person or firm is"
+    },
+    {
+     "k": "Page",
+     "v": "Frank D Boston III Attorney at Law",
+     "url": "https://www.messmerformaryland.org/hayes-corporate-donations"
+    }
+   ],
+   "options": [
+    {
+     "value": "law-lobbying",
+     "label": "Law, lobbying and consulting"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-1e2d31560a",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Thoroughbred Horsemen's PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Pages opened do not show what this PAC is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Gambling and gaming",
+     "num": "Political action committee for thoroughbred horsemen, funded from purse deductions"
+    },
+    {
+     "k": "Page",
+     "v": "$4 to the Thoroughbred Horsemen’s Political Action Committee (PAC)",
+     "url": "https://www.theracingbiz.com/2013/11/26/maryland-horsemen-outline-equine-retirement-plan/"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "gambling",
+     "label": "Gambling and gaming"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-e92ce9b439",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Maryland Realtors Political Action"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Real estate",
+     "num": "Association of Maryland REALTORS; PAC of that name"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No page we opened shows what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "Maryland REALTORS represents and advocates for its 28,000+ member REALTORS throughout Maryland.",
+     "url": "https://www.mdrealtor.org/"
+    }
+   ],
+   "options": [
+    {
+     "value": "real-estate",
+     "label": "Real estate"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-d56e468809",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "The Goodman-Gable-Gould Co."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Business and professional groups",
+     "num": "Public adjusting firm representing insurance policyholders in claims"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Finance and insurance",
+     "num": "Public adjusting firm that represents policyholders in insurance claims"
+    },
+    {
+     "k": "Page",
+     "v": "Goodman-Gable-Gould/Adjusters International (GGG/AI), founded in 1941 in Baltimore, Maryland, represents those who have sustained significant property damage.",
+     "url": "https://floridanationalnews.com/blog/goodman-gable-gould-adjusters-international-donates-25000-to-mission-resolve-to-assist-bahamian-victims-of-hurricane-dorian/"
+    }
+   ],
+   "options": [
+    {
+     "value": "business-professional",
+     "label": "Business and professional groups"
+    },
+    {
+     "value": "finance-insurance",
+     "label": "Finance and insurance"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-908143f8dc",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Maryland Horse Breeders Association"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "Name only; no opened page says what this association does"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Agriculture and food",
+     "num": "Maryland horse breeders' association, publisher of Maryland Horse"
+    },
+    {
+     "k": "Page",
+     "v": "Copyright 1980, Maryland Horse Breeders Association, Inc.",
+     "url": "https://archive.org/stream/nslm-maryland-horse-july-1980/MH_198007_djvu.txt"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "agriculture-food",
+     "label": "Agriculture and food"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-9cc4b2b6a8",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Washington Area New Automobile Dealers Association MD PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Transportation and automotive",
+     "num": "Trade association PAC of Washington-area new car dealers"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Unclear",
+     "num": "No opened page says what this group is"
+    },
+    {
+     "k": "Page",
+     "v": "Washington Area New Automobile Dealers Association MD PAC",
+     "url": "https://www.messmerformaryland.org/hayes-corporate-donations"
+    }
+   ],
+   "options": [
+    {
+     "value": "transport-automotive",
+     "label": "Transportation and automotive"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-f128b0e3f8",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Maryland Citizens' Health Initiative, Inc."
+    },
+    {
+     "k": "Rater 1",
+     "v": "Health care",
+     "num": "Maryland health care advocacy group"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Multi-issue and other causes",
+     "num": "Advocacy group for universal taxpayer-supported health coverage in Maryland"
+    },
+    {
+     "k": "Page",
+     "v": "Since its founding, HCA claims to advocate universal taxpayer-supported health care in Maryland and the United States.",
+     "url": "https://www.influencewatch.org/non-profit/maryland-citizens-health-initiative-healthcare-for-all/"
+    }
+   ],
+   "options": [
+    {
+     "value": "health",
+     "label": "Health care"
+    },
+    {
+     "value": "multi-issue",
+     "label": "Multi-issue and other causes"
+    },
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-7c94041cb6",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "HFAM Maryland Nursing Home PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page we opened says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Health care",
+     "num": "Political action committee of a nursing home association, by name in the filings"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "health",
+     "label": "Health care"
+    }
+   ]
+  },
+  {
+   "id": "face_funder-2236d5e7eb",
+   "lines": [
+    {
+     "k": "Group",
+     "v": "Retail Merchants Association, Maryland -MRMA PAC"
+    },
+    {
+     "k": "Rater 1",
+     "v": "Unclear",
+     "num": "No page we opened says what this group is"
+    },
+    {
+     "k": "Rater 2",
+     "v": "Retail and hospitality",
+     "num": "Political action committee of a retail merchants association, by name in the filings"
+    },
+    {
+     "k": "Page",
+     "v": "no page that settles it"
+    }
+   ],
+   "options": [
+    {
+     "value": "unclear",
+     "label": "Unclear"
+    },
+    {
+     "value": "retail-hospitality",
+     "label": "Retail and hospitality"
+    }
+   ]
+  }
+ ]
+}

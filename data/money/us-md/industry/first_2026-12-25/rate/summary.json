@@ -1,0 +1,29 @@
+{
+ "name": "us-md-first_2026-12-25",
+ "items": 400,
+ "agreed": 382,
+ "disagreed": 18,
+ "agreed_by_value": {
+  "unclear": 235,
+  "finance-insurance": 12,
+  "law-lobbying": 19,
+  "health": 22,
+  "alcohol": 4,
+  "real-estate": 17,
+  "party-candidate": 7,
+  "transport-automotive": 10,
+  "construction": 9,
+  "business-professional": 2,
+  "tobacco-cannabis": 7,
+  "retail-hospitality": 3,
+  "energy-utilities-environment": 12,
+  "agriculture-food": 2,
+  "technology-media": 1,
+  "defense-contracting": 2,
+  "labour-unions": 14,
+  "gambling": 2,
+  "elections-representation": 1,
+  "guns": 1
+ },
+ "blind_test": {}
+}

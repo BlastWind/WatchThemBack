@@ -1,0 +1,133 @@
+{
+ "order": 1,
+ "title": "Five rules that settle the most",
+ "about": "Leave one blank and nothing changes: names stay apart, no kind is added, spending stays as the raters filed it, and labelling stops here.",
+ "stack": true,
+ "items": [
+  {
+   "id": "md_word_order",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "When two donor names have the same words in a different order, are they the same donor?"
+    },
+    {
+     "k": "Effect",
+     "v": "338 groups of names, $7.9 million. Today one group can appear twice. Two registered as separate committees, or where one paid the other, would stay apart either way."
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Yes, join them",
+     "sub": "Recommended"
+    },
+    {
+     "value": "apart",
+     "label": "No, keep them apart",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "id": "md_public_funds",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Add a new kind of donor, \"Public campaign funds\", for money the government itself gives to campaigns?"
+    },
+    {
+     "k": "Why",
+     "v": "Maryland's largest donor in this data is the state Comptroller ($874,649), and no existing kind fits. The list is shared by every government."
+    }
+   ],
+   "options": [
+    {
+     "value": "add",
+     "label": "Add it",
+     "sub": "Recommended"
+    },
+    {
+     "value": "none",
+     "label": "Leave it unlabelled",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "id": "md_event_food",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Campaigns spent $3.7 million on food and drink for fundraisers. Is that Events or Fundraising?"
+    },
+    {
+     "k": "Now",
+     "v": "Both raters said Events."
+    }
+   ],
+   "options": [
+    {
+     "value": "events",
+     "label": "Events",
+     "sub": "As it is now"
+    },
+    {
+     "value": "fundraising",
+     "label": "Fundraising",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "id": "md_more_labels",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Industry labels cover 52.1% of the dollars from organisations and committees. Your goal is 90%. Keep going?"
+    },
+    {
+     "k": "What is left",
+     "v": "26.3% comes from 13,203 smaller donors nobody has judged. 17.9% was judged and no page settled it. 3.8% has no donor name. Labelling every small donor would reach at most 78%."
+    }
+   ],
+   "options": [
+    {
+     "value": "stop",
+     "label": "Stop here and show 52.1%",
+     "sub": ""
+    },
+    {
+     "value": "go",
+     "label": "Label the smaller donors too",
+     "sub": "About 33 more rounds of 400; at most 78%"
+    }
+   ]
+  },
+  {
+   "id": "md_mcintosh",
+   "lines": [
+    {
+     "k": "Question",
+     "v": "Angela McIntosh has more than one record. One person?"
+    },
+    {
+     "k": "Evidence",
+     "v": "The names fit; we found nothing that ties the records together."
+    }
+   ],
+   "options": [
+    {
+     "value": "apart",
+     "label": "Keep them apart",
+     "sub": "Recommended"
+    },
+    {
+     "value": "same",
+     "label": "One person",
+     "sub": "Recorded as your ruling"
+    }
+   ]
+  }
+ ]
+}

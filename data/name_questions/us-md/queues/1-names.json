@@ -1,0 +1,2697 @@
+{
+ "order": 1,
+ "title": "Same, related or different?",
+ "stack": false,
+ "about": "Names the filings and two raters could not settle, or where they disagree with an answer you gave. Rules first, then pairs, largest dollars first. Unanswered pairs stay two separate entries with no family.",
+ "items": [
+  {
+   "id": "rule_family_names",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "Use these 143 family names? Each covers groups that are tied but stay separate. The wording came from a rater.",
+     "num": "143 names"
+    },
+    {
+     "k": "Names",
+     "v": "AT&T groups; Amalgamated Transit Union groups; American Council of Life Insurers groups; American Electric Power groups; American Federation of State, County and Municipal Employees groups; American Federation of Teachers groups; American Property Casualty Insurance Association groups; Associated Builders and Contractors groups; Associated General Contractors of Virginia groups; Association of Maryland Pilots groups; BSC America groups; Baltimore Gas and Electric groups; CP&O groups; CareFirst BlueCross BlueShield groups; Carpenters PEC groups; Catalist groups; Clean Virginia groups; Commissioner of Revenue groups; Commonwealth Sportsmen's Alliance groups; Communications Workers of America groups; Community Owned Power groups; Conservative Leadership PAC groups; Consulting Engineers Council of Maryland groups; David Trone committees; Debra Gardner committees; Dominion Energy groups; Eli Lilly and Company groups; End Citizens United groups; Energized for Change groups; Engineering Companies of Virginia groups; Everytown for Gun Safety groups; Exelon groups; FedEx groups; Friends of Emily Brewer groups; Fund for Children and Public Education groups; GEICO groups; GOPAC groups; Geary Higgins committees; Ghazala Hashmi committees; Greater Baltimore Board of Realtors groups; Hampton Roads Business Roundtable groups; Heavy Construction Contractors Association groups; Home Builders Association of Virginia groups; International Longshoremen's Association groups; Johnson & Johnson groups; Joseph D. Morrissey committees; KCI Holdings groups; Kim Taylor committees; Lamont Bagby committees; Leaders for An Equitable Tomorrow groups; LifePoint Hospitals groups; Lillie Louise Lucas committees; Loudoun County Democratic Committee groups; MCGEO UFCW Local 1994 groups; Mark Earley committees; Maryland Academy of Audiology groups; Maryland Association for Justice groups; Maryland Association of Nurse Anesthetists groups; Maryland Farm Bureau groups; Maryland Geothermal Association groups; Maryland Horse Breeders Association groups; Maryland Hospital Association groups; Maryland Land Title Association groups; Maryland Motor Truck Association groups; Maryland New Car and Truck Dealers Association groups; Maryland Optometric Association groups; Maryland Psychological Association groups; Maryland Retail Merchants Association groups; Maryland Society of Eye Physicians and Surgeons groups; Maryland State Dental Association groups; Maryland State Licensed Beverage Association groups; Maryland Transportation Builders and Materials Association groups; Medical Mutual groups; Medical Society of Virginia groups; Metallurgical Coal Producers Association groups; Michael A. Jackson committees; NAIOP groups; NARAL Pro-Choice groups; National Democratic Redistricting groups; National Federation of Independent Business groups; Nationwide Mutual Insurance groups; New Virginia Majority groups; Nicolas Shawn Hagen committees; Northern Virginia Association of Realtors groups; Northern Virginia Chamber of Commerce groups; Pfizer groups; Planned Parenthood groups; Plumbers and Steamfitters Local 486 groups; Prince William Chamber PAC groups; Rae Cousins committees; Reed Smith groups; Restaurant Association of Maryland groups; Richmond Area Municipal Contractors groups; Richmond Association of REALTORS groups; Roanoke Valley Democratic Women groups; Rock Holdings groups; SEIU groups; Sam Rasoul committees; Service Corporation International groups; Sierra Club groups; Truist groups; UFCW Local 400 groups; US Wind groups; Underground to Uplift groups; United Auto Workers groups; Universal Leaf Tobacco Company PAC (State) groups; Venable groups; Virgil Thornton committees; Virginia Apartment Management Association groups; Virginia Asphalt Association groups; Virginia Association of Mutual Insurance Companies groups; Virginia Automobile Dealers groups; Virginia Bankers Association groups; Virginia Beer Wholesalers Association groups; Virginia Beverage Association groups; Virginia Citizens Defense League groups; Virginia Council of Nurse Practitioners groups; Virginia Credit Union groups; Virginia Health Care Association groups; Virginia Hospital & Healthcare Association groups; Virginia Hospitality and Travel Association Inc. groups; Virginia Land Title Association groups; Virginia League of Conservation Voters groups; Virginia Manufactured and Modular Housing Association groups; Virginia Manufacturers Association groups; Virginia Maritime Association groups; Virginia Oil and Gas Association groups; Virginia Optometric Association groups; Virginia Realtors groups; Virginia Retail Federation groups; Virginia Sheriffs' Association groups; Virginia Society for Human Life groups; Virginia Society of Anesthesiologists groups; Virginia State Police Association groups; Virginia Transportation Construction Alliance groups; Virginia Trial Lawyers groups; Virginia Wine Wholesalers Association groups; Virginians for Fair Maps groups; Washington Area New Automobile Dealers Association groups; Washington D.C. Maryland Delaware Service Station and Automotive Repair Association groups; Whiteford Taylor and Preston groups; Wills Group groups; Women Speak Out groups"
+    },
+    {
+     "k": "Unanswered",
+     "v": "They are used, marked as not yet seen by you."
+    }
+   ],
+   "options": [
+    {
+     "value": "use",
+     "label": "Use them"
+    },
+    {
+     "value": "change",
+     "label": "Some need changing",
+     "sub": "say which in the note"
+    }
+   ]
+  },
+  {
+   "id": "rule_group_and_its_pac",
+   "lines": [
+    {
+     "k": "Rule",
+     "v": "A company, union or association and its own registered PAC are related: two groups in one family, each with its own money. Apply this to the pairs named here?",
+     "num": "2 pairs below, $34,500"
+    },
+    {
+     "k": "Pairs",
+     "v": "Baltimore Fire Officers ($27,500); ABC Greater Baltimore ($7,000)"
+    },
+    {
+     "k": "Unanswered",
+     "v": "Each pair is asked below and stays apart until answered."
+    }
+   ],
+   "options": [
+    {
+     "value": "related",
+     "label": "Yes, related"
+    },
+    {
+     "value": "separate",
+     "label": "No, ask one by one"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-2cd07b3cf6_md-cf-1014814",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Smith, Will for Maryland",
+     "num": "$268,610 in 13 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Smith, Will Friends of",
+     "num": "1014814",
+     "url": "https://campaignfinance.maryland.gov/?report=26891"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 13 gifts as payments it made ($0 of $268,610). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Will Smith. It lists no givers in the years loaded. The donor name's gifts run 2020-11-23 to 2026-08-20.",
+     "url": "https://campaignfinance.maryland.gov/?report=72159"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Both are committees of candidate Will Smith under different names; the committee lists none of the donor name's 13 gifts. / related: Both are Will Smith's candidate committees; the committee's own reports list none of the 13 gifts written under the donor name.",
+     "url": "https://campaignfinance.maryland.gov/?report=72159"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Will Smith committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-48b13d5d1f_md-cf-3007843",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Mid-Atlantic Petroleum Distributors Association PAC",
+     "num": "$191,300 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Mid-Atlantic Petroleum Distributors PAC",
+     "num": "3007843",
+     "url": "https://campaignfinance.maryland.gov/?report=73986"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 7 of these 12 gifts as payments it made ($5,400 of $191,300). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: The Wills Group $12,000; Carroll Independent Fuel Company $7,000; Tevis Oil, Inc. $7,000; Cato Oil Company $6,750. The donor name's other spellings: Mid-Atlantic Petroleum Distributors Association Inc.; Mid-Atlantic Petroleum Distributors Association, Inc. PAC; Mid-Atlantic Petroleum Distributors Association; Mid-Atlantic Petroleum Distributors\" Association, Inc.. The donor name's gifts run 2019-12-01 to 2026-11-01.",
+     "url": "https://campaignfinance.maryland.gov/?report=14292"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Donor name already reads as an association PAC and the committee lists 7 of 12 gifts; the file does not settle whether they are one PAC under two names / related: Association and its own PAC; the committee's reports list 7 of 12 gifts, under four in five, so the association also gives in its own name.",
+     "url": "https://campaignfinance.maryland.gov/?report=73986"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Mid-Atlantic Petroleum Distributors Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c9ad7b74c5_md-cf-3007850",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Maryland Association for Justice PAC",
+     "num": "$180,080 in 240 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Association For Justice PAC, The Maryland",
+     "num": "3007850",
+     "url": "https://campaignfinance.maryland.gov/?report=74684"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 188 of these 240 gifts as payments it made ($97,855 of $180,080). This donor name gave nothing to the committee itself. The committee reports paying this name $101,436. The committee is a PAC committee. Its largest givers: (people, together) $1,039,180; Donors the State's file does not name, giving to committee 3007850 $5,523; Watson, Courtney Friends Of $250. The donor name's other spellings: Maryland Association for Justice; Maryland Association For Justice PAC; Maryland Association for Justice, Inc.; Maryland Association for Justice, Inc. -. The donor name's gifts run 2019-01-04 to 2026-10-19.",
+     "url": "https://campaignfinance.maryland.gov/?report=51284"
+    },
+    {
+     "k": "The raters",
+     "v": "same: The committee's own reports list 188 of these 240 gifts, most of them; the donor name is the PAC's name reordered. / related: Association and its PAC; the committee's own reports list 188 of 240 gifts (78%), just under four in five, so the association also gives in its own name",
+     "url": "https://campaignfinance.maryland.gov/?report=51284"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Maryland Association for Justice groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-59d00d6974_md-cf-3013551",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Progressive Era PAC",
+     "num": "$165,000 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Progressive Maryland New Era PAC",
+     "num": "3013551",
+     "url": "https://campaignfinance.maryland.gov/?report=74729"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 4 gifts as payments it made ($0 of $165,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $70,951; Friends of Jolene Ivey $6,000; Baltimore Washington Construction & Public Employees Laborers PAC $4,000; People\"s Action $2,500. The donor name's gifts run 2026-04-10 to 2026-10-21.",
+     "url": "https://campaignfinance.maryland.gov/?report=72816"
+    },
+    {
+     "k": "The raters",
+     "v": "different: Donor is a separate Progressive Era PAC; the Maryland committee is Progressive Maryland's New Era PAC, so only shared words link them. / unclear: Names share only Progressive and Era; pages show other, unrelated Progressive Era PACs, and nothing ties the donor name to this Maryland committee.",
+     "url": "https://deepcreektimes.com/progressive-maryland-is-hosting-a-virtual-launch-event-for-the-new-era-pac/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Progressive Era PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c310d84314_md-cf-1002810",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Citizens for Bryan Simonaire",
+     "num": "$129,500 in 7 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Simonaire, Bryan Citizens For",
+     "num": "1002810",
+     "url": "https://campaignfinance.maryland.gov/?report=74315"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 7 gifts as payments it made ($41,500 of $129,500). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Bryan W. Simonaire. Its largest givers: (people, together) $185,138; Republicans for the Future Slate $14,000; Realtors PAC $8,250; Friends of Meagan Simonaire $6,000. The donor name's other spellings: Citizen's For Bryan Simonaire. The donor name's gifts run 2022-07-20 to 2022-11-01.",
+     "url": "https://campaignfinance.maryland.gov/?report=25984"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's own reports list 3 of 7 gifts; the name matches Bryan Simonaire's candidate committee but the share is too mixed to settle it / unclear: Same candidate and reversed words, but the committee lists only 3 of 7 gifts; the file does not show one committee or two.",
+     "url": "https://campaignfinance.maryland.gov/?report=74315"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Citizens for Bryan Simonaire groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f1323f2d40_md-cf-3007726",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Maryland Bankers PAC",
+     "num": "$58,125 in 129 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Bankers PAC, MD",
+     "num": "3007726",
+     "url": "https://campaignfinance.maryland.gov/?report=74453"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 94 of these 129 gifts as payments it made ($42,225 of $58,125). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $205,118; Harford Bank $12,000; Queenstown Bank of Maryland $11,500; First United Bank and Trust $9,000. The donor name's other spellings: Maryland Bankers Political Action Committee; MARYLAND BANKERS POLITICAL ACTION COMMITTEE. The donor name's gifts run 2019-01-02 to 2026-09-29.",
+     "url": "https://campaignfinance.maryland.gov/?report=42585"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Donor name is this PAC's other spelling; the committee's own reports list 94 of 129 gifts, which is most of them. / related: Committee's reports list 94 of 129 gifts, under four in five, so the donor name also gives in its own name.",
+     "url": "https://campaignfinance.maryland.gov/?report=42585"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Maryland Bankers groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-4486994916_md-cf-1009384",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Johnny Mautz",
+     "num": "$33,240 in 8 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Mautz, (John) Johnny Friends of",
+     "num": "1009384",
+     "url": "https://campaignfinance.maryland.gov/?report=73762"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 8 gifts as payments it made ($250 of $33,240). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Johnny Mautz. Its largest givers: (people, together) $699,344; Harbor House Seafood $12,100; Donors the State's file does not name, giving to committee 1009384 $6,425; Harbourside INC $6,000. The donor name's gifts run 2019-05-21 to 2024-10-24.",
+     "url": "https://campaignfinance.maryland.gov/?report=28686"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Same candidate's name; committee's reports list only 1 of 8 gifts under the donor name, so two committees are more likely. / related: Committee's reports list only 1 of 8 gifts ($250 of $33,240) under the donor name; same candidate, so likely separate committees.",
+     "url": "https://campaignfinance.maryland.gov/?report=73762"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Johnny Mautz committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-8bf504aafb_md-cf-3007870",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Baltimore Fire Officers",
+     "num": "$27,500 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Baltimore Fire Officers PAC",
+     "num": "3007870",
+     "url": "https://campaignfinance.maryland.gov/?report=73360"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $27,500). This donor name gave the committee itself $0 in 1 gifts. The committee is a PAC committee. Its largest givers: (people, together) $238,621; Lump Sum $46,162; Baltimore County Firefighters PAC $6,000; Anne Arundel Fire PAC $6,000. The donor name's other spellings: Baltimore Fire Officers PAC. The donor name's gifts run 2024-08-06 to 2026-04-20.",
+     "url": "https://campaignfinance.maryland.gov/?report=60100"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list 0 of 2 gifts, so the group and its PAC are separate givers / unclear: Names differ only by PAC, but committee lists none of 2 gifts and nothing in the file says the donor is an association",
+     "url": "https://campaignfinance.maryland.gov/?report=73360"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Baltimore Fire Officers groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-8165f9be50_md-cf-1005474",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Marc Korman",
+     "num": "$24,300 in 45 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Korman, Marc Friends of",
+     "num": "1005474",
+     "url": "https://campaignfinance.maryland.gov/?report=73669"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 23 of these 45 gifts as payments it made ($12,850 of $24,300). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Marc Korman. Its largest givers: (people, together) $417,318; ATU Special Holding Account $6,000; Waymo LLC $6,000; AFSCME Maryland Council 3 $5,000. The donor name's other spellings: FRIENDS OF MARC KORMAN. The donor name's gifts run 2019-07-14 to 2026-10-19.",
+     "url": "https://campaignfinance.maryland.gov/?report=19022"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's own reports list 23 of 45 gifts, about half; the name matches the candidate committee but the share is too mixed to settle it / same: Same candidate committee with the same words reversed; the committee's reports list 23 of 45 gifts, a majority.",
+     "url": "https://campaignfinance.maryland.gov/?report=73669"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Friends of Marc Korman groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a014a64ef7_md-cf-8011513",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "MD/DC State Council SEIU",
+     "num": "$22,250 in 17 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "SEIU Md/DC State Council",
+     "num": "8011513",
+     "url": "https://campaignfinance.maryland.gov/?report=50946"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 13 of these 17 gifts as payments it made ($10,750 of $22,250). This donor name gave nothing to the committee itself. The committee is a out-of-state PAC committee. It lists no givers in the years loaded. The donor name's gifts run 2020-12-07 to 2022-12-01.",
+     "url": "https://campaignfinance.maryland.gov/?report=26701"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Same council name with words reordered; committee's reports list 13 of 17 gifts under the donor name. / related: Council's PAC lists 13 of 17 gifts under the donor name, fewer than four in five, so the council also gives in its own name.",
+     "url": "https://campaignfinance.maryland.gov/?report=50946"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Service Employees International Union groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-9ae3607f3c_md-cf-1011663",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Jason Gallion",
+     "num": "$18,200 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Gallion, Jason Friends of",
+     "num": "1011663",
+     "url": "https://campaignfinance.maryland.gov/?report=74266"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 6 gifts as payments it made ($5,700 of $18,200). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Jason C. Gallion. Its largest givers: (people, together) $110,867; Harford Mutual Ins. Co $7,000; Other committees the State's file does not name, giving to committee 1011663 $6,690; Glassman, Barry Friends Of $6,500. The donor name's other spellings: FRIENDS OF JASON GALLION. The donor name's gifts run 2021-10-08 to 2026-10-23.",
+     "url": "https://campaignfinance.maryland.gov/?report=77065"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Same candidate's name; committee's reports list 3 of 6 gifts under the donor name, half, so neither same nor a clear second committee. / related: Committee lists 3 of 6 gifts (31% of dollars) under the donor name; few listed, same candidate, so likely separate committees.",
+     "url": "https://campaignfinance.maryland.gov/?report=74266"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Jason Gallion committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-3e55e0f315_md-cf-1006977",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Citizens of Rosenberg",
+     "num": "$18,000 in 13 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Rosenberg, Sandy Citizens For",
+     "num": "1006977",
+     "url": "https://campaignfinance.maryland.gov/?report=74194"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 8 of these 13 gifts as payments it made ($39,440 of $18,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate S. I. \"Sandy\" Rosenberg. Its largest givers: (people, together) $241,318; Thoroughbred Horsemen's PAC $3,500; Maryland Realtors Political Action Committee $2,750; DaVita $2,000. The donor name's gifts run 2025-09-19 to 2026-06-05.",
+     "url": "https://campaignfinance.maryland.gov/?report=60588"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Donor name does not name candidate Rosenberg's committee; committee's reports list 8 of 13 gifts but payment totals exceed gift totals, so unsettled. / unclear: 'Of' versus 'for' could be a typo for the candidate's committee, but the odd amounts and 8 of 13 gifts do not settle it.",
+     "url": "https://campaignfinance.maryland.gov/?report=74194"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Citizens of Rosenberg groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-3ea57ec52c_md-cf-1011915",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Nawrocki, Ryan For Maryland",
+     "num": "$17,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Nawrocki, Ryan Friends of",
+     "num": "1011915",
+     "url": "https://campaignfinance.maryland.gov/?report=76059"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $17,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Ryan Nawrocki. Its largest givers: (people, together) $251,859; Platinum Improvements LLC $9,250; JAL JR Revocable Trust $7,500; Carroll Island Associates $7,000. The donor name's gifts run 2025-04-25 to 2025-04-25.",
+     "url": "https://campaignfinance.maryland.gov/?report=42753"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Both names are this candidate's committees; the committee's own reports list none of the donor name's gifts, so a separate committee. / related: Both are Ryan Nawrocki's candidate committees; the donor name's one gift is not in the committee's own reports.",
+     "url": "https://campaignfinance.maryland.gov/?report=42753"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Ryan Nawrocki committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a82365a783_md-cf-1013497",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Nkongolo, LaToya Friends of",
+     "num": "$16,175 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Nkongolo, LaToya Friends of",
+     "num": "1013497",
+     "url": "https://campaignfinance.maryland.gov/?report=22480"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $16,175). This donor name gave nothing to the committee itself. The donor name is itself that of another registered committee: Nkongolo, LaToya Friends of (1015012). The committee is a candidate committee of the candidate Latoya M. Caldwell-Nkongolo. Its largest givers: (people, together) $24,300; Walker, Jerry Supporters of $3,000; Kim Klacik for Congress $1,000; Greater Severna Park Chamber of Commerce $150. The donor name's gifts run 2026-09-29 to 2026-10-19.",
+     "url": "https://campaignfinance.maryland.gov/?report=74900"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Donor name is another registered committee (1015012) under the same candidate; committee lists 0 of 3 gifts / unclear: Two registered committees share this exact name; the evidence does not show whether they are one campaign or two",
+     "url": "https://campaignfinance.maryland.gov/?report=74900"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “LaToya Nkongolo committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-a82365a783_md-cf-1015012",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Nkongolo, LaToya Friends of",
+     "num": "$16,175 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Nkongolo, LaToya Friends of",
+     "num": "1015012",
+     "url": "https://campaignfinance.maryland.gov/?report=77685"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $16,175). This donor name gave nothing to the committee itself. The donor name is itself that of another registered committee: Nkongolo, LaToya Friends of (1013497). The committee is a candidate committee of the candidate Latoya M. Caldwell-Nkongolo. Its largest givers: (people, together) $67,193; Guaranteed Income Solutions $5,825; Volke, Nathan Friends of $4,000; Kipke, Nic Friends of $3,000. The donor name's gifts run 2026-09-29 to 2026-10-19.",
+     "url": "https://campaignfinance.maryland.gov/?report=74900"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Donor name is the exact name of another registered committee (1013497); the filings do not show whether that committee is the same campaign. / related: Donor name is another registered committee with this name (1013497), likely the same candidate's; committee lists none of its 3 gifts.",
+     "url": "https://campaignfinance.maryland.gov/?report=77685"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “LaToya Nkongolo committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c2af4dd41c_md-cf-1003229",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Citizens for Maggie McIntosh",
+     "num": "$15,750 in 10 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "McIntosh, Maggie Citizens For",
+     "num": "1003229",
+     "url": "https://campaignfinance.maryland.gov/?report=51598"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 10 gifts as payments it made ($500 of $15,750). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Maggie L. Mcintosh. Its largest givers: (people, together) $124,818; Other committees the State's file does not name, giving to committee 1003229 $35,850; Heartland Dental, LLC $6,000; DrFirst.com Inc $5,000. The donor name's gifts run 2018-12-14 to 2022-10-12.",
+     "url": "https://campaignfinance.maryland.gov/?report=19089"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Donor name and committee both name candidate Maggie McIntosh; committee's own reports list only 1 of 10 gifts, so two committees. / related: Same candidate's name in reverse order, but the committee's reports list only 1 of 10 gifts, so it is likely a separate committee.",
+     "url": "https://campaignfinance.maryland.gov/?report=51598"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Maggie McIntosh committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c2af4dd41c_md-cf-16018745",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Citizens for Maggie McIntosh",
+     "num": "$15,750 in 10 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Citizens for McIntosh",
+     "num": "16018745",
+     "url": "https://campaignfinance.maryland.gov/?report=73920"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 10 gifts as payments it made ($0 of $15,750). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Angela McIntosh. Its largest givers: (people, together) $900. The donor name's gifts run 2018-12-14 to 2022-10-12.",
+     "url": "https://campaignfinance.maryland.gov/?report=19089"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Donor name says Maggie McIntosh but committee is for Angela McIntosh; committee lists 0 of 10 gifts; the file does not show they are one person or one group / different: The committee is for candidate Angela McIntosh and the donor name is for Maggie McIntosh; only the surname is shared.",
+     "url": "https://campaignfinance.maryland.gov/?report=73920"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Citizens for Maggie McIntosh groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-fb6a54ba38_md-cf-5007574",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Republican State Central Committee",
+     "num": "$14,404 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Republican State Central Committee Of Maryland",
+     "num": "5007574",
+     "url": "https://campaignfinance.maryland.gov/?report=74559"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 12 gifts as payments it made ($2,856 of $14,404). This donor name gave nothing to the committee itself. The committee reports paying this name $725. The committee is a party committee. Its largest givers: (people, together) $2,618,678; Comcast Corporation $105,000; Other committees the State's file does not name, giving to committee 5007574 $84,863; Andy Harris For Congress $76,000. The donor name's gifts run 2019-11-18 to 2024-11-08.",
+     "url": "https://campaignfinance.maryland.gov/?report=54758"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's reports list only 3 of 12 gifts and it pays this name $725; the donor name has no state word, so I cannot tell if it is the same body. / unclear: Names match apart from 'Of Maryland', but the committee's reports list only 3 of 12 gifts and it paid this name $725.",
+     "url": "https://campaignfinance.maryland.gov/?report=54758"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Republican State Central Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-c28d568bc6_md-cf-3008071",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Maryland Hospital Assn PAC",
+     "num": "$13,950 in 13 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Hospital Association PAC, Maryland",
+     "num": "3008071",
+     "url": "https://campaignfinance.maryland.gov/?report=74720"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 10 of these 13 gifts as payments it made ($12,450 of $13,950). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $544,573; Maryland Hospital Association, Inc $1,000; The Salisbury Paramedic Foundation $500; Gamma Innovation Group LLC $250. The donor name's gifts run 2021-01-05 to 2026-01-13.",
+     "url": "https://campaignfinance.maryland.gov/?report=43140"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's reports list 10 of 13 gifts, under four in five; Maryland Hospital Association, Inc also gave to the committee directly. / same: Both names read as the same PAC with wording changed; committee's reports list 10 of 13 gifts written under the donor name",
+     "url": "https://campaignfinance.maryland.gov/?report=74720"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Maryland Hospital Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-882831a640_md-cf-3008361",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Maryland Patient Care and Access Coalition PAC",
+     "num": "$13,000 in 44 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Patient Care & Access PAC, Maryland",
+     "num": "3008361",
+     "url": "https://campaignfinance.maryland.gov/?report=74361"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 26 of these 44 gifts as payments it made ($7,200 of $13,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $34,250; Capital Digestive Care, LLC $6,000; Corridor Anesthesia LLC $6,000; Anne Arundel Urology, P.A. $6,000. The donor name's other spellings: Maryland Patient Care and Access Coalition - PAC; Maryland Patient Care and Access Coalition; Maryland Patient Care & Access Coalition PAC; MARYLAND PATIENT CARE AND ACCESS COALITION - PAC. The donor name's gifts run 2019-01-01 to 2026-10-19.",
+     "url": "https://campaignfinance.maryland.gov/?report=48562"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Coalition is an association; its PAC's reports list 26 of 44 gifts (59%), under four in five, so the coalition also gives in its own name. / unclear: Committee's reports list 26 of 44 gifts; the coalition's tie to this PAC is not shown in the names or filings, so unsettled.",
+     "url": "https://campaignfinance.maryland.gov/?report=48562"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Maryland Patient Care and Access Coalition groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-0b5d19d21c_md-cf-3008048",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Sierra Club Maryland Chapter PAC",
+     "num": "$12,100 in 11 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Sierra Club Political Committee - Maryland Chapter PAC",
+     "num": "3008048",
+     "url": "https://campaignfinance.maryland.gov/?report=73470"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 10 of these 11 gifts as payments it made ($7,100 of $12,100). This donor name gave nothing to the committee itself. The committee reports paying this name $228. The committee is a PAC committee. Its largest givers: (people, together) $115,910; Waldstreicher, Jeff Friends Of $500. The donor name's other spellings: SIERRA CLUB MARYLAND CHAPTER PAC. The donor name's gifts run 2022-05-20 to 2026-09-19.",
+     "url": "https://campaignfinance.maryland.gov/?report=72032"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's own reports list 10 of 11 gifts written under this name; same chapter PAC, only the words Political Committee differ. / same: Committee's reports list 10 of 11 gifts written under the donor name; same chapter PAC with wording changed",
+     "url": "https://campaignfinance.maryland.gov/?report=73470"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Sierra Club Maryland Chapter PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-4aa849e9fa_md-cf-16020303",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Dems Fight Back PAC",
+     "num": "$12,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Fight Back MD",
+     "num": "16020303",
+     "url": "https://campaignfinance.maryland.gov/?report=74980"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $12,000). This donor name gave nothing to the committee itself. The committee is a referendum committee. Its largest givers: (people, together) $819,551; DGA Action PAC $800,000; DGA Action $550,000; Democracy PAC $500,000. The donor name's gifts run 2026-10-16 to 2026-11-10.",
+     "url": "https://campaignfinance.maryland.gov/?report=72631"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Donor name gave $12,000 to the committee, but no opened page ties Dems Fight Back PAC to Fight Back MD; shared slogan only / different: Donor PAC gave money to Fight Back MD; the pages show no tie, only the shared words fight back",
+     "url": "https://campaignfinance.maryland.gov/?report=74980"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Dems Fight Back PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-d319fac274_md-cf-1009289",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Christian Miele",
+     "num": "$12,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Miele, Christian Friends of",
+     "num": "1009289",
+     "url": "https://campaignfinance.maryland.gov/?report=71122"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $12,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Christian Miele. Its largest givers: (people, together) $201,778; Citizens for Bryan Simonaire $6,000; Bailey, Jack (John) Friends of $6,000; Briarcliff Apartments East Limited Partnership $6,000. The donor name's gifts run 2022-10-03 to 2022-10-29.",
+     "url": "https://campaignfinance.maryland.gov/?report=28686"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Same candidate's name; committee's reports list 0 of 2 gifts under the donor name, so two committees are more likely. / related: Committee lists none of 2 gifts under the donor name; same candidate, so likely separate committees.",
+     "url": "https://campaignfinance.maryland.gov/?report=71122"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Christian Miele committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-242f2afb5b_md-cf-1000890",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Courtney Watson",
+     "num": "$11,096 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Watson, Courtney Friends Of",
+     "num": "1000890",
+     "url": "https://campaignfinance.maryland.gov/?report=73859"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 4 of these 12 gifts as payments it made ($2,350 of $11,096). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Courtney Watson. Its largest givers: (people, together) $185,631; Other committees the State's file does not name, giving to committee 1000890 $13,950; Farmers Employee & Agent PAC (Farmers Group Inc) $6,000; Crosby, Brian M. Committee to Elect $6,000. The donor name's gifts run 2019-04-03 to 2026-09-11.",
+     "url": "https://campaignfinance.maryland.gov/?report=26444"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's reports list only 4 of 12 gifts, so the donor name is more likely a separate committee of the same candidate. / related: Committee's own reports list only 4 of 12 gifts; both names are committees of candidate Courtney Watson",
+     "url": "https://campaignfinance.maryland.gov/?report=73859"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Courtney Watson committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-d20d933041_md-cf-1009796",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "FRIENDS OF MICHAEL JACKSON",
+     "num": "$11,000 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Jackson, Michael A., Friends of",
+     "num": "1009796",
+     "url": "https://campaignfinance.maryland.gov/?report=74884"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 4 gifts as payments it made ($6,500 of $11,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Michael A. Jackson. Its largest givers: (people, together) $244,957; Democratic Senate Caucus Committee, Maryland $31,880; Friends of Michael A. Jackson $12,905; The Wills Group Inc Political Action Committee $7,000. The donor name's other spellings: Friends of Michael Jackson. The donor name's gifts run 2022-04-26 to 2026-04-21.",
+     "url": "https://campaignfinance.maryland.gov/?report=60779"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee lists 2 of 4 gifts and a separate Friends of Michael A. Jackson committee gave to it; the donor name is a second committee of the same candidate / unclear: Same candidate and words, but the committee lists only 2 of 4 gifts and names a separate Friends of Michael A. Jackson giver.",
+     "url": "https://campaignfinance.maryland.gov/?report=74884"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Michael A. Jackson committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-00db7d6f3f_md-cf-2015444",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Freedom Caucus Fund",
+     "num": "$10,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Maryland Freedom Caucus Slate",
+     "num": "2015444",
+     "url": "https://campaignfinance.maryland.gov/?report=74347"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $10,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $86,551; Szeliga, Kathy Friends Of $49,500; Morgan, Matt Citizens For $44,700; Nawrocki, Ryan Friends of $34,500. The donor name's gifts run 2026-10-27 to 2026-10-27.",
+     "url": "https://campaignfinance.maryland.gov/?report=73709"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's reports list none of 1 gift; nothing shows whether this fund is part of the Maryland caucus or another group. / unclear: Pages show the Maryland Freedom Caucus Slate, not a Freedom Caucus Fund; no tie between the two names is shown",
+     "url": "https://campaignfinance.maryland.gov/?report=74347"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Freedom Caucus Fund groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-0f60b8ace8_md-cf-8015053",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "UNITE HERE State and Local Fund",
+     "num": "$10,000 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "UNITE HERE TIP State and Local Fund",
+     "num": "8015053",
+     "url": "https://campaignfinance.maryland.gov/?report=73627"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $10,000). This donor name gave nothing to the committee itself. The committee is a out-of-state PAC committee. It lists no givers in the years loaded. The donor name's gifts run 2026-04-26 to 2026-06-25.",
+     "url": "https://campaignfinance.maryland.gov/?report=68119"
+    },
+    {
+     "k": "The raters",
+     "v": "related: UNITE HERE's own page describes its state and local fund PAC; the donor is a UNITE HERE state fund; committee lists 0 of 2 gifts. / unclear: UNITE HERE TIP fund is named in the sources, but the donor name lacks TIP and sources do not settle which UNITE HERE state fund it is; committee lists none of its 2 gifts",
+     "url": "https://unitehere.org/about-unite-here-pacs/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “UNITE HERE groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-13b90e073d_md-cf-3007710",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "AT&T Maryland PAC",
+     "num": "$9,750 in 19 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "AT&T PAC MD",
+     "num": "3007710",
+     "url": "https://campaignfinance.maryland.gov/?report=74442"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 10 of these 19 gifts as payments it made ($5,250 of $9,750). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $58,460; Donors the State's file does not name, giving to committee 3007710 $600; Anonymous $2. The donor name's other spellings: AT & T Maryland Pac; AT and T Maryland PAc; At &T MARYLAND PAC; At&T Maryland PAC. The donor name's gifts run 2018-11-15 to 2026-10-02.",
+     "url": "https://campaignfinance.maryland.gov/?report=16262"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list 10 of 19 gifts (53%), under four in five, so the company also gives in its own name / unclear: Both names are PACs; committee's reports list only 10 of 19 gifts, so one PAC filed twice or two AT&T PACs cannot be told apart",
+     "url": "https://campaignfinance.maryland.gov/?report=74442"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “AT&T groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-73a30f987b_md-cf-1011813",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Katie Fry Hester",
+     "num": "$9,540 in 9 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Hester, Katie (Kathryn) Fry Friends of",
+     "num": "1011813",
+     "url": "https://campaignfinance.maryland.gov/?report=74413"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 4 of these 9 gifts as payments it made ($2,750 of $9,540). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Katie Fry Hester. Its largest givers: (people, together) $700,385; Other committees the State's file does not name, giving to committee 1011813 $28,300; Washington Gas Light Company PAC $15,500; IBEW Pac Voluntary Fund $10,000. The donor name's gifts run 2019-05-06 to 2026-10-16.",
+     "url": "https://campaignfinance.maryland.gov/?report=71830"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Candidate committee of Katie Fry Hester; committee's reports list 4 of 9 gifts, not most, so a separate committee of the same candidate. / related: Committee's reports list only 4 of 9 gifts; donor name is another committee for the same candidate",
+     "url": "https://campaignfinance.maryland.gov/?report=74413"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Katie Fry Hester committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-83efe315fc_md-cf-3007794",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Maryland Building Industry Association PAC",
+     "num": "$9,020 in 19 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Building Industry, Political Action Committee Maryland",
+     "num": "3007794",
+     "url": "https://campaignfinance.maryland.gov/?report=74723"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 11 of these 19 gifts as payments it made ($4,750 of $9,020). This donor name gave nothing to the committee itself. The committee reports paying this name $2,000. The committee is a PAC committee. Its largest givers: Elm Street Development, Inc. $2,500; Quality Window & Door, Inc. $1,000; Geo-Technology Associates Inc $1,000; Annandale Millwork & Allied Systems $1,000. The donor name's other spellings: Maryland Building Industry Association. The donor name's gifts run 2018-12-20 to 2026-06-23.",
+     "url": "https://campaignfinance.maryland.gov/?report=50776"
+    },
+    {
+     "k": "The raters",
+     "v": "same: The committee's own reports list 11 of these 19 gifts, most of them; the two names are variants of one PAC. / unclear: Committee name shares only 'Building Industry' with the association; no source ties it to the association; its reports list 11 of 19 gifts",
+     "url": "https://campaignfinance.maryland.gov/?report=50776"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Maryland Building Industry Association PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-8e9f398826_md-cf-3007809",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Maryland State Dental Assoc, PAC",
+     "num": "$8,600 in 18 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Dental Association PAC, Maryland State",
+     "num": "3007809",
+     "url": "https://campaignfinance.maryland.gov/?report=71201"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 11 of these 18 gifts as payments it made ($4,850 of $8,600). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $267,946; Administrative Correction $52,903; Friendship Dental Laboratories $10,000; Anne Arundal County Dental Society $1,000. The donor name's other spellings: Maryland State Dental Assoc. PAC; Maryland State Dental Assoc PAC. The donor name's gifts run 2019-01-07 to 2026-10-08.",
+     "url": "https://campaignfinance.maryland.gov/?report=17773"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list 11 of 18 gifts (61%), under four in five, so the association also gives in its own name / unclear: Both names carry PAC; committee's reports list 11 of 18 gifts, so one PAC filed twice or two association PACs cannot be told apart",
+     "url": "https://campaignfinance.maryland.gov/?report=71201"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Maryland State Dental Association groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-86c9e7dc7f_md-cf-12015703",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "KCI Holdings Inc. Political Action Commi",
+     "num": "$8,500 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "KCI HOLDINGS INC. POLITICAL ACTION COMMITTEE",
+     "num": "12015703",
+     "url": "https://campaignfinance.maryland.gov/?report=73097"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $8,500). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in the years loaded. The donor name's other spellings: KCI HOLDINGS INC. POLITICAL ACTION COMMI. The donor name's gifts run 2022-07-14 to 2023-12-06.",
+     "url": "https://campaignfinance.maryland.gov/?report=32671"
+    },
+    {
+     "k": "The raters",
+     "v": "same: The donor name is the committee's own name, cut short at 'Commi'; the committee's reports list none of 3 gifts. / related: Company's PAC; the committee's own reports list none of the 3 gifts written under the donor name, so the company also gives in its own name",
+     "url": "https://campaignfinance.maryland.gov/?report=32671"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “KCI Holdings groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f13b1495bb_md-cf-16017132",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Johnson & Johnson",
+     "num": "$8,300 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Johnson & Johnson Political Action Committee (Federal)",
+     "num": "16017132",
+     "url": "https://campaignfinance.maryland.gov/?report=69643"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 12 gifts as payments it made ($1,750 of $8,300). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in the years loaded. The donor name's other spellings: Johnson and Johnson. The donor name's gifts run 2019-01-09 to 2026-10-29.",
+     "url": "https://campaignfinance.maryland.gov/?report=38598"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list 2 of 12 gifts, far under four in five; the company also gives in its own name / related: Federal PAC lists 2 of 12 gifts, fewer than four in five, so the company also gives in its own name",
+     "url": "https://campaignfinance.maryland.gov/?report=69643"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Johnson & Johnson groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-2faa8310d8_md-cf-1003586",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Citizens to Elect Mark Chang",
+     "num": "$8,250 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Chang, Mark Citizens To Elect",
+     "num": "1003586",
+     "url": "https://campaignfinance.maryland.gov/?report=74251"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $8,250). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mark S. Chang. Its largest givers: (people, together) $220,103; Friends of Pam Beidle $6,750; Friends of Michael A. Jackson $6,000; Friends of Guy Guzzone $6,000. The donor name's gifts run 2019-11-13 to 2024-08-29.",
+     "url": "https://campaignfinance.maryland.gov/?report=38466"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Candidate committee of Mark S. Chang; committee's reports list none of the 3 gifts, so a separate committee of the same candidate. / related: Committee's reports list none of 3 gifts; donor name is another committee for the same candidate Mark S. Chang",
+     "url": "https://campaignfinance.maryland.gov/?report=74251"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Mark Chang committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-6afb3899ad_md-cf-1011829",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Nino Mangione",
+     "num": "$7,266 in 8 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Mangione, (Antonino) Nino Friends of",
+     "num": "1011829",
+     "url": "https://campaignfinance.maryland.gov/?report=76030"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 8 gifts as payments it made ($500 of $7,266). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Nino Mangione. Its largest givers: (people, together) $659,993; PITT LAND LLC. $6,000; Hayfields Inc. $6,000; Executive Center LLC $6,000. The donor name's gifts run 2022-03-21 to 2026-10-20.",
+     "url": "https://campaignfinance.maryland.gov/?report=73339"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list 1 of 8 gifts; donor name is another committee for the same candidate / related: Committee's reports list 1 of 8 gifts, so separate committees are likely; both names tie to candidate Nino Mangione",
+     "url": "https://campaignfinance.maryland.gov/?report=76030"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Nino Mangione committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-fef78b1783_md-cf-1002045",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Marylanders For Miller",
+     "num": "$7,200 in 5 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Miller, Mike Marylanders For",
+     "num": "1002045",
+     "url": "https://campaignfinance.maryland.gov/?report=51252"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 5 gifts as payments it made ($4,000 of $7,200). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Thomas V. Miller. Its largest givers: (people, together) $24,550; Other committees the State's file does not name, giving to committee 1002045 $15,375; Objectiv Growth $5,000; Facebook, Inc. $4,000. The donor name's other spellings: Marylanders for Miller. The donor name's gifts run 2018-12-31 to 2021-06-15.",
+     "url": "https://campaignfinance.maryland.gov/?report=15904"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's own reports list 1 of 5 gifts; name match alone does not tie the donor name to this committee / related: Committee's reports list 1 of 5 gifts, so separate committees are likely; both names tie to candidate Thomas V. Miller",
+     "url": "https://campaignfinance.maryland.gov/?report=51252"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Thomas V. Miller committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-9d21df41e9_md-cf-3008075",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "ABC Greater Baltimore",
+     "num": "$7,000 in 7 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "ABC Greater Baltimore PAC",
+     "num": "3008075",
+     "url": "https://campaignfinance.maryland.gov/?report=73446"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 7 gifts as payments it made ($3,000 of $7,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $1,375; Pugh, Catherine E. Committee to Elect $820; CBG Building Company $700; The Mullan Contracting Company $700. The donor name's gifts run 2020-12-21 to 2026-07-23.",
+     "url": "https://campaignfinance.maryland.gov/?report=13800"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list 3 of 7 gifts (43%), under four in five, so the group also gives in its own name / unclear: Names differ only by PAC, but committee lists 3 of 7 gifts and nothing in the file says what the donor name is",
+     "url": "https://campaignfinance.maryland.gov/?report=73446"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “ABC Greater Baltimore groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f26ab8b783_md-cf-1014899",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Kevin Ford",
+     "num": "$6,470 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Ford, Kevin Friends of Jr",
+     "num": "1014899",
+     "url": "https://campaignfinance.maryland.gov/?report=72253"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 6 gifts as payments it made ($0 of $6,470). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Kevin M. Ford. Its largest givers: (people, together) $252,613; Ford Medical Associates PA $6,000; GCI Residential Inc. $1,500; Simply Pure Trenton NJ Inc $1,000. The donor name's gifts run 2025-07-12 to 2026-10-28.",
+     "url": "https://campaignfinance.maryland.gov/?report=73339"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Donor name lacks the candidate's middle initial and the committee name has Jr; the filings do not show whether one person or two. / related: Committee's reports list none of 6 gifts; donor name is another committee for the same candidate Kevin M. Ford",
+     "url": "https://campaignfinance.maryland.gov/?report=72253"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Kevin Ford committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f26ab8b783_md-cf-1015391",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Kevin Ford",
+     "num": "$6,470 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Ford, Kevin Friends of",
+     "num": "1015391",
+     "url": "https://campaignfinance.maryland.gov/?report=77065"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 6 gifts as payments it made ($0 of $6,470). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Kevin C. Ford. Its largest givers: (people, together) $157,236; BALTIMORE FIRE OFFICERS LOCAL NO 964 $6,000; Fire Fighters PAC $6,000; Friends of Jack BAiley $6,000. The donor name's gifts run 2025-07-12 to 2026-10-28.",
+     "url": "https://campaignfinance.maryland.gov/?report=73339"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list 0 of 6 gifts; donor name is the same candidate's campaign name / related: Committee lists 0 of 6 gifts, so separate committees are likely; both names tie to candidate Kevin C. Ford",
+     "url": "https://campaignfinance.maryland.gov/?report=77065"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Kevin Ford committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-08d1851234_md-cf-1005740",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Citizens for Bill Ferguson",
+     "num": "$6,250 in 6 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Ferguson, Bill Citizens for",
+     "num": "1005740",
+     "url": "https://campaignfinance.maryland.gov/?report=74983"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 6 gifts as payments it made ($2,250 of $6,250). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Bill Ferguson. Its largest givers: (people, together) $1,871,091; Other committees the State's file does not name, giving to committee 1005740 $133,850; Anheuser Busch Companies $12,000; Olszewski, John Jr. Friends Of $12,000. The donor name's other spellings: Citizens For Bill Ferguson. The donor name's gifts run 2020-06-01 to 2024-12-31.",
+     "url": "https://campaignfinance.maryland.gov/?report=15733"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's own reports list 3 of 6 gifts, not most; the names match but the count does not settle same or a separate committee / unclear: Same campaign name reversed, but committee's reports list only 3 of 6 gifts, so one campaign or two committees cannot be told apart",
+     "url": "https://campaignfinance.maryland.gov/?report=74983"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Citizens for Bill Ferguson groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-38a8758357_md-cf-16018857",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Mark Fisher",
+     "num": "$6,120 in 2 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Mark Fisher for Maryland",
+     "num": "16018857",
+     "url": "https://campaignfinance.maryland.gov/?report=77215"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 2 gifts as payments it made ($0 of $6,120). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mark Fisher. Its largest givers: Howard County Republican Party $1,000; Howard County Republican Club $250. The donor name's gifts run 2023-12-02 to 2024-11-06.",
+     "url": "https://campaignfinance.maryland.gov/?report=36974"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's reports list none of 2 gifts, so the donor name is more likely a second committee of the same candidate. / related: Committee's own reports list none of 2 gifts under the donor name; both are committees of candidate Mark Fisher",
+     "url": "https://campaignfinance.maryland.gov/?report=77215"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Mark Fisher committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f880a84c07_md-cf-1011935",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Citizens for Brian Chisholm",
+     "num": "$6,100 in 4 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Chisholm, Brian Citizens for",
+     "num": "1011935",
+     "url": "https://campaignfinance.maryland.gov/?report=74774"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 4 gifts as payments it made ($0 of $6,100). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Brian A. Chisholm. Its largest givers: (people, together) $117,367; Citizens for Saab $6,500; Andy Harris for Congress $6,000; Chesapeake PAC $5,000. The donor name's other spellings: Citizens For Brian Chisholm. The donor name's gifts run 2022-08-14 to 2026-07-16.",
+     "url": "https://campaignfinance.maryland.gov/?report=36801"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Candidate committee of Brian A. Chisholm; committee's reports list none of the 4 gifts, so a separate committee of the same candidate. / related: Committee's reports list none of 4 gifts; donor name is another committee for the same candidate Brian A. Chisholm",
+     "url": "https://campaignfinance.maryland.gov/?report=74774"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Brian Chisholm committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-29343a920c_md-cf-1009217",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Meagan Simonaire",
+     "num": "$6,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Simonaire, Meagan Friends of",
+     "num": "1009217",
+     "url": "https://campaignfinance.maryland.gov/?report=48045"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $6,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Meagan C. Simonaire. It lists no givers in the years loaded. The donor name's gifts run 2019-01-01 to 2019-01-01.",
+     "url": "https://campaignfinance.maryland.gov/?report=49144"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list none of the 1 gift; the name matches a candidate committee of Meagan Simonaire, so two committees are more likely than one / unclear: Same candidate and reversed words, but the committee lists 0 of its 1 gift; the file does not show one committee or two.",
+     "url": "https://campaignfinance.maryland.gov/?report=48045"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Meagan Simonaire committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-2b037c002f_md-cf-1007253",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Doug Gansler",
+     "num": "$6,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Gansler, Doug Friends Of",
+     "num": "1007253",
+     "url": "https://campaignfinance.maryland.gov/?report=51209"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 1 gifts as payments it made ($6,000 of $6,000). This donor name gave nothing to the committee itself. The committee reports paying this name $150. The committee is a candidate committee of the candidate Douglas F. Gansler. Its largest givers: (people, together) $1,025,066; Donors the State's file does not name, giving to committee 1007253 $18,000; Blackstreet Capital Management $14,000; MDH LLC $12,000. The donor name's gifts run 2022-07-11 to 2022-07-11.",
+     "url": "https://campaignfinance.maryland.gov/?report=24469"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Committee's reports list its only gift (1 of 1, $6,000); \"Friends of\" and the candidate's name reversed describe the same committee. / same: Candidate's committee under the same campaign name; its reports list the one gift under the donor name ($6,000).",
+     "url": "https://campaignfinance.maryland.gov/?report=51209"
+    },
+    {
+     "k": "Suggested",
+     "v": "same"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Friends of Doug Gansler groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-4dd6003098_md-cf-12012944",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "General Motors Political Action Committe",
+     "num": "$6,000 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "General Motors Company Political Action Committee",
+     "num": "12012944",
+     "url": "https://campaignfinance.maryland.gov/?report=55040"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 3 gifts as payments it made ($1,000 of $6,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $10,000. The donor name's gifts run 2022-06-21 to 2024-06-04.",
+     "url": "https://campaignfinance.maryland.gov/?report=38483"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Typing mistake: the donor name drops the word Company from the committee's own name; same PAC. / related: Committee lists 1 of 3 gifts under the donor name, fewer than four in five, so the company also gives in its own name.",
+     "url": "https://campaignfinance.maryland.gov/?report=55040"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “General Motors groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-4ff97deb98_md-cf-12015313",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "UNITED PARCEL SERVICE INC. PAC",
+     "num": "$6,000 in 3 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "United Parcel Service, Inc. PAC (UPSPAC)",
+     "num": "12015313",
+     "url": "https://campaignfinance.maryland.gov/?report=47586"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 3 gifts as payments it made ($0 of $6,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in the years loaded. The donor name's other spellings: United Parcel Service Political Action Committee. The donor name's gifts run 2022-11-08 to 2025-10-05.",
+     "url": "https://campaignfinance.maryland.gov/?report=27650"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Names are variants of one PAC, but its reports list none of the 3 gifts, so the counts do not settle it. / related: Company and its PAC; the committee's own reports list none of the 3 gifts written under the donor name",
+     "url": "https://campaignfinance.maryland.gov/?report=27650"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “United Parcel Service groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-911876a2a0_md-cf-8015274",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Laborers District Council PAC Fund",
+     "num": "$6,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Laborers District Council PAC",
+     "num": "8015274",
+     "url": "https://campaignfinance.maryland.gov/?report=36805"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $6,000). This donor name gave nothing to the committee itself. The committee is a out-of-state PAC committee. It lists no givers in the years loaded. The donor name's gifts run 2022-02-05 to 2022-02-05.",
+     "url": "https://campaignfinance.maryland.gov/?report=17465"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Several Laborers District Council PACs exist in different states; filings and pages do not show which one this is, or that the fund is its fund. / unclear: Pages show other Laborers District Council PACs in other states; filings show no overlap, and nothing ties this donor name to this Maryland PAC.",
+     "url": "https://campaignfinance.maryland.gov/?report=36805"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Laborers District Council PAC Fund groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-f4fcbb6908_md-cf-5007598",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Republican Central Committee of Harford County",
+     "num": "$6,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Harford County Republican Central Committee",
+     "num": "5007598",
+     "url": "https://campaignfinance.maryland.gov/?report=73738"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $6,000). This donor name gave nothing to the committee itself. The committee is a party committee. Its largest givers: (people, together) $113,031; Harford County Republican Women $43,499; Other committees the State's file does not name, giving to committee 5007598 $19,130; EBL Engineers, LLC $6,100. The donor name's gifts run 2018-11-30 to 2018-11-30.",
+     "url": "https://campaignfinance.maryland.gov/?report=49042"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Same party committee with words reordered; the fetched page names Harford County Republican Central Committee with treasurer Sharon Price / unclear: Same county party body name reordered, but committee's reports list none of its one $6,000 gift, so the filings do not settle it",
+     "url": "http://www.daggerpress.com/2013/04/25/harford-county-republican-central-committee-holds-2nd-amendment-rally-saturday-in-bel-air/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Republican Central Committee of Harford County groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-bd31fe79ad_md-cf-3008250",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Maryland Architects PAC",
+     "num": "$5,800 in 21 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Architects PAC, Maryland",
+     "num": "3008250",
+     "url": "https://campaignfinance.maryland.gov/?report=74784"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 9 of these 21 gifts as payments it made ($3,400 of $5,800). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: (people, together) $8,250; AIA Potomac Valley Chapter $5,225; AIA Maryland $5,000; AIA Baltimore $4,200. The donor name's other spellings: Maryland Architects PaC. The donor name's gifts run 2018-12-26 to 2025-06-19.",
+     "url": "https://campaignfinance.maryland.gov/?report=13852"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Name words match, but committee's own reports list only 9 of 21 gifts; pages do not say which account is which / unclear: Names match the PAC, but its reports list only 9 of 21 gifts and no page shows whether the donor entries are the same PAC",
+     "url": "https://campaignfinance.maryland.gov/?report=74784"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Maryland Architects PAC groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-8c638ab192_md-cf-1007148",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Citizens to Elect Mike McKay",
+     "num": "$5,462 in 9 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "McKay, Mike Citizens to Elect",
+     "num": "1007148",
+     "url": "https://campaignfinance.maryland.gov/?report=73639"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 2 of these 9 gifts as payments it made ($1,200 of $5,462). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Mike McKay. Its largest givers: (people, together) $214,824; AFSCME Maryland Council 3 $9,500; Maryland Realtors Political Action $7,500; Geppert, McMullen, Paye & Getty $6,100. The donor name's other spellings: Citizens to elect Mike McKay; Citizens to Elect Mike Mckay; Citizens to elect Mike Mckay. The donor name's gifts run 2021-05-10 to 2026-09-22.",
+     "url": "https://campaignfinance.maryland.gov/?report=25984"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Same candidate's name; committee's reports list only 2 of 9 gifts under the donor name, so two committees are more likely. / related: Committee's reports list only 2 of 9 gifts under the donor name; both names are the same candidate's campaign, so likely separate committees.",
+     "url": "https://campaignfinance.maryland.gov/?report=73639"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Mike McKay committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-2b6bb33728_md-cf-1003077",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Kathy Klausmeier",
+     "num": "$5,275 in 7 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Klausmeier, Kathy Friends Of",
+     "num": "1003077",
+     "url": "https://campaignfinance.maryland.gov/?report=74700"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 3 of these 7 gifts as payments it made ($2,250 of $5,275). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Kathy Klausmeier. Its largest givers: (people, together) $73,952; Baltimore County Fire Fighters PAC $7,500; PhRMA $7,000; Olszewski, John Jr. Friends Of $6,500. The donor name's gifts run 2019-10-05 to 2026-10-22.",
+     "url": "https://campaignfinance.maryland.gov/?report=52288"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Committee's reports list 3 of 7 gifts, not most; cannot tell same campaign from a second committee. / related: Committee's own reports list only 3 of 7 gifts, so the donor name is likely another committee of candidate Kathy Klausmeier",
+     "url": "https://campaignfinance.maryland.gov/?report=74700"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Kathy Klausmeier committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-be0e3bd0e8_md-cf-1011442",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Jazz Lewis",
+     "num": "$5,250 in 12 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Lewis, Jazz Friends of",
+     "num": "1011442",
+     "url": "https://campaignfinance.maryland.gov/?report=73851"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 1 of these 12 gifts as payments it made ($2,000 of $5,250). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Jazz M. Lewis. Its largest givers: (people, together) $259,579; Other committees the State's file does not name, giving to committee 1011442 $19,550; Steamfitters Local Union NO 602 $9,500; MSEA's Fund For Children And Public Education PAC $7,500. The donor name's gifts run 2022-01-12 to 2024-11-21.",
+     "url": "https://campaignfinance.maryland.gov/?report=16060"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Committee's own reports list 1 of 12 gifts; donor name is the same candidate's campaign name / related: Committee lists 1 of 12 gifts, so separate committees are likely; both names tie to candidate Jazz M. Lewis",
+     "url": "https://campaignfinance.maryland.gov/?report=73851"
+    },
+    {
+     "k": "Suggested",
+     "v": "related"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Jazz Lewis committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-1a3eacc75c_md-cf-10011273",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Senate Republican Caucus Committee",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Senate Republican Caucus Committee, Maryland",
+     "num": "10011273",
+     "url": "https://campaignfinance.maryland.gov/?report=73464"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $5,000). This donor name gave nothing to the committee itself. The committee is a party committee. Its largest givers: (people, together) $243,141; Hershey, Steve Friends of $127,054; Citizens for Bryan Simonaire $93,500; Friends of Justin Ready $91,000. The donor name's gifts run 2024-11-14 to 2024-11-14.",
+     "url": "https://campaignfinance.maryland.gov/?report=38546"
+    },
+    {
+     "k": "The raters",
+     "v": "same: Names match apart from ', Maryland'; the fundraiser page names Republican Senate Caucus Committee as payee of checks, though only one gift is counted / unclear: Same name apart from Maryland, but committee's reports list none of its one gift, and no page ties the two filings",
+     "url": "https://mdlobbyist.com/fundraiser-events/maryland-republican-senate-caucus/"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Senate Republican Caucus Committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-2bceeb9ed7_md-cf-1014665",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Friends of Rocio Treminio-Lopez",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Treminio-Lopez, Rocio Friends of",
+     "num": "1014665",
+     "url": "https://campaignfinance.maryland.gov/?report=69598"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $5,000). This donor name gave nothing to the committee itself. The committee is a candidate committee of the candidate Rocio Treminio-Lopez. Its largest givers: (people, together) $20,050; Distribuidora Cuscatlan $3,926; Urge Food Coorpo2441 ration $2,500; La Colonia $2,463. The donor name's gifts run 2022-06-21 to 2022-06-21.",
+     "url": "https://campaignfinance.maryland.gov/?report=20320"
+    },
+    {
+     "k": "The raters",
+     "v": "related: Donor name and committee both name this candidate, but the committee lists none of the one gift ($0 of $5,000), so these are likely separate committees. / unclear: Name matches the candidate's committee, but its reports list none of the one gift ($5,000), so one group or two is not settled.",
+     "url": "https://campaignfinance.maryland.gov/?report=20320"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Rocio Treminio-Lopez committees”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-5075a2fb95_md-cf-2012089",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "25th district leadership team slate election committee",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "25th District Leadership Team Slate, The",
+     "num": "2012089",
+     "url": "https://campaignfinance.maryland.gov/?report=51552"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $5,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. Its largest givers: Charles, Nicholas Friends for $44,500; Barnes, Darryl Friends For $43,723; Griffith, Melony Citizens For $42,723; Citizens for Melony Griffith $16,000. The donor name's gifts run 2023-10-22 to 2023-10-22.",
+     "url": "https://campaignfinance.maryland.gov/?report=33699"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: One gift; committee's reports list none of it, and nothing shows whether the donor name is this slate's own committee. / unclear: Committee's own reports list none of the one donor-name gift; the slate page does not show whether the election committee is separate",
+     "url": "https://campaignfinance.maryland.gov/?report=33699"
+    },
+    {
+     "k": "Suggested",
+     "v": "unclear"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “25th district leadership team slate election committee groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  },
+  {
+   "id": "join_funder-de8ae03695_md-cf-12013092",
+   "lines": [
+    {
+     "k": "Donor",
+     "v": "Amalgamated Transit Union COPE Account PAC (Maryland)",
+     "num": "$5,000 in 1 gifts"
+    },
+    {
+     "k": "Committee",
+     "v": "Amalgamated Transit Union - COPE",
+     "num": "12013092",
+     "url": "https://campaignfinance.maryland.gov/?report=55029"
+    },
+    {
+     "k": "The filings",
+     "v": "The committee's own reports list 0 of these 1 gifts as payments it made ($0 of $5,000). This donor name gave nothing to the committee itself. The committee is a PAC committee. It lists no givers in the years loaded. The donor name's gifts run 2025-01-08 to 2025-01-08.",
+     "url": "https://campaignfinance.maryland.gov/?report=38532"
+    },
+    {
+     "k": "The raters",
+     "v": "unclear: Only one gift, and the committee's reports do not list it; the pages do not show the Maryland COPE account is this committee / related: Committee is the national ATU COPE PAC; donor is its Maryland COPE account; committee's reports list none of the one gift",
+     "url": "https://campaignfinance.maryland.gov/?report=55029"
+    },
+    {
+     "k": "Suggested",
+     "v": "none: the raters split"
+    }
+   ],
+   "options": [
+    {
+     "value": "same",
+     "label": "Same",
+     "sub": "one group, merged"
+    },
+    {
+     "value": "related",
+     "label": "Related",
+     "sub": "both stay, under “Amalgamated Transit Union groups”"
+    },
+    {
+     "value": "different",
+     "label": "Different",
+     "sub": "no tie"
+    }
+   ]
+  }
+ ]
+}

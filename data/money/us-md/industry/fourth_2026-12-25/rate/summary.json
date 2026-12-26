@@ -1,0 +1,27 @@
+{
+ "name": "us-md-fourth_2026-12-25",
+ "items": 400,
+ "agreed": 382,
+ "disagreed": 18,
+ "agreed_by_value": {
+  "business-professional": 11,
+  "construction": 23,
+  "unclear": 229,
+  "transport-automotive": 16,
+  "technology-media": 9,
+  "tobacco-cannabis": 7,
+  "health": 14,
+  "retail-hospitality": 10,
+  "party-candidate": 5,
+  "real-estate": 19,
+  "energy-utilities-environment": 6,
+  "elections-representation": 1,
+  "finance-insurance": 6,
+  "labour-unions": 6,
+  "law-lobbying": 17,
+  "gambling": 1,
+  "alcohol": 1,
+  "multi-issue": 1
+ },
+ "blind_test": {}
+}
